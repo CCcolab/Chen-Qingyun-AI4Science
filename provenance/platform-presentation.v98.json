@@ -1,0 +1,100 @@
+{
+  "schema_version": "98.0",
+  "presentation_id": "PLATFORM-A07-BIOGRAPHY-SITE-20261129-v98",
+  "publication_kind": "a07_biography_site",
+  "previous_presentation_commit": "396f76c625d9188059d3cf882c8e59cee28d727f",
+  "changed_html_paths": [
+    "topics/single-electron-transfer/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v97.json",
+    "sha256": "1401c278827c3be0893ad3be32a37890c5b665f179d0388d1a29e0ce2b5189e4",
+    "presentation_id": "PLATFORM-A07-BIOGRAPHY-FOLLOWUP-20261129-v97"
+  },
+  "change_reason": "将已核对的早期氯代物条件、2004年溶剂对照与获奖出处同步至A07正式专题。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "590034a2c13beb4087b92de786d1acc7c830eb2a099a6becbd8b783bf581a834",
+      "old_bytes": 13666,
+      "new_sha256": "0b07e87102c79a6619c58bb66fe4a67d18b6d7fb71a2e3d11092d57f0587508f",
+      "new_bytes": 13799,
+      "edits": [
+        {
+          "old_offset": 3180,
+          "replacement": 0
+        },
+        {
+          "old_offset": 9390,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "7c345a9c9264f7ba2adc8bc6fc4b2f0bff52cce838a6cf3d6f4f8c9f9795d8a9",
+      "old_bytes": 35690,
+      "new_sha256": "4ae375879212802f7eefeea81bd06cdc8366e57e23953c91908934217a01ae28",
+      "new_bytes": 36747,
+      "edits": [
+        {
+          "old_offset": 17405,
+          "replacement": 2
+        },
+        {
+          "old_offset": 18606,
+          "replacement": 3
+        },
+        {
+          "old_offset": 19962,
+          "replacement": 4
+        },
+        {
+          "old_offset": 26908,
+          "replacement": 5
+        },
+        {
+          "old_offset": 34754,
+          "replacement": 6
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import a07_biography_site_publication as a07_biography_site\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (a07_biography_site, a07_biography_site.V97_ADDITIONS)"
+    },
+    {
+      "old": "，传记年表将这项获奖记在1990年8月。同名项目另获1988年度中国科学院科学技术进步奖二等奖。<a href=\"#a07-source-book\">国家奖记载（传记年表第118页）</a> · ",
+      "new": "。传记年表在1990年8月条目记载这项获奖，上海有机所院士简历记载陈庆云排名第一。<a href=\"#a07-source-book\">传记年表第118页</a> · <a href=\"#ref-a07-sioc-award-profile\">上海有机所院士简历</a></p>\n  <p>同名项目另获1988年度中国科学院科学技术进步奖二等奖。"
+    },
+    {
+      "old": "",
+      "new": "  <p>据传记第71页，龙正宇与陈庆云先研究三氟乙基碘代物和溴代物，随后用二甲基亚砜（DMSO）作溶剂，在 <strong>70–80 °C</strong> 下实现了全氟烷基氯代物的脱卤亚磺化。<a href=\"#a07-source-book\">早期研究记载</a></p>\n"
+    },
+    {
+      "old": "据吴恺与陈庆云的论文摘要，在全氟己基氯与1-辛烯的对照实验中，二甲基亚砜是所比较的溶剂中最合适的，氯代物的转化随反应温度明显变化。<a href=\"#ref-a07-wu2004\">2004年论文",
+      "new": "传记第83页记述，研究组注意到二甲基亚砜能在较高温度下使用，随后通过实验和电化学方法继续研究溶剂效应。<a href=\"#a07-source-book\">溶剂效应研究经过</a></p>\n  <p>吴恺与陈庆云的2004年论文摘要分别报告了两组观察。在全氟己基氯与1-辛烯的实验中，二甲基亚砜在所比较的溶剂中最合适，氯代物的转化对温度敏感。另一组全氟烷基碘的实验中，使用二甲基亚砜时，反应温度可比乙腈／水体系 <strong>低 20 °C</strong>，达到相近收率。<a href=\"#ref-a07-wu2004\">2004年论文与作者摘要"
+    },
+    {
+      "old": "及第117–118页年表。另见<a href=\"https://sioc.cas.cn/sourcedb/cn/team/ys/200906/t20090621_6770739.html\">上海有机所院士简历</a>所列获奖记录",
+      "new": "，第117–118页年表，第141页论著目录第177项。</li>\n<li id=\"ref-a07-sioc-award-profile\">中国科学院上海有机化学研究所。<a href=\"https://sioc.cas.cn/sourcedb/cn/team/ys/200906/t20090621_6770739.html\">陈庆云院士简历</a>。获奖栏目记载国家自然科学奖二等奖一次，排名第一"
+    },
+    {
+      "old": "api.crossref.org/works/10.1002/cjoc.20040220411\">Crossref 题录",
+      "new": "onlinelibrary.wiley.com/toc/16147065/2004/22/4\">Wiley卷期目录</a> · <a href=\"https://api.crossref.org/works/10.1002%2Fcjoc.20040220411\">Crossref所载作者摘要"
+    }
+  ]
+}

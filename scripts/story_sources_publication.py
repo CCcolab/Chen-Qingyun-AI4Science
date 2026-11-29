@@ -54,6 +54,7 @@ import a06_reader_audit_publication as a06_reader_audit
 import a06_a08_reader_links_publication as a06_a08_reader_links
 import a07_reader_links_publication as a07_reader_links
 import a07_biography_followup_publication as a07_biography_followup
+import a07_biography_site_publication as a07_biography_site
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -160,7 +161,8 @@ def _previous(root):
                  (a06_reader_audit, a06_reader_audit.V93_ADDITIONS),
                  (a06_a08_reader_links, a06_a08_reader_links.V94_ADDITIONS),
                  (a07_reader_links, a07_reader_links.V95_ADDITIONS),
-                 (a07_biography_followup, a07_biography_followup.V96_ADDITIONS))
+                 (a07_biography_followup, a07_biography_followup.V96_ADDITIONS),
+                 (a07_biography_site, a07_biography_site.V97_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
