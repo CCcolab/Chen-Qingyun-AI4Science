@@ -1,0 +1,108 @@
+{
+  "schema_version": "97.0",
+  "presentation_id": "PLATFORM-A07-BIOGRAPHY-FOLLOWUP-20261129-v97",
+  "publication_kind": "a07_biography_followup",
+  "previous_presentation_commit": "c2a0d02bd5d2e46c11114ebbd0b2640d28aed2f1",
+  "changed_html_paths": [],
+  "changed_document_paths": [
+    "docs/A07_ACADEMIC_ACHIEVEMENTS_zh-CN.md"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v96.json",
+    "sha256": "feac3b47d6c395d7e44c55f286286f15709e5c615912f79e444b407f15e492ee",
+    "presentation_id": "PLATFORM-A07-READER-LINKS-20261129-v96"
+  },
+  "change_reason": "按传记和公开作者摘要补充A07成果文档中的溶剂对照、论文书目和获奖记载。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "docs/A07_ACADEMIC_ACHIEVEMENTS_zh-CN.md",
+      "old_sha256": "9936416f7349503962d730b655d7c4fbf1c4e7022c0c700ba3cbd9363b417e9a",
+      "old_bytes": 14380,
+      "new_sha256": "79600a01b433ae00360d1457c2ba0467a74bef183b8d96bc0c4047a9520884fb",
+      "new_bytes": 15841,
+      "edits": [
+        {
+          "old_offset": 1678,
+          "replacement": 0
+        },
+        {
+          "old_offset": 4669,
+          "replacement": 1
+        },
+        {
+          "old_offset": 5641,
+          "replacement": 2
+        },
+        {
+          "old_offset": 7312,
+          "replacement": 3
+        },
+        {
+          "old_offset": 10682,
+          "replacement": 4
+        },
+        {
+          "old_offset": 12532,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "03d60e8767c49e619406c67c46fbea7f61b584d6cbc3d1926dfc2c021d20a3fd",
+      "old_bytes": 13517,
+      "new_sha256": "590034a2c13beb4087b92de786d1acc7c830eb2a099a6becbd8b783bf581a834",
+      "new_bytes": 13666,
+      "edits": [
+        {
+          "old_offset": 3112,
+          "replacement": 6
+        },
+        {
+          "old_offset": 9241,
+          "replacement": 7
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "据《氟缘笃志：陈庆云传》第118页年表，陈庆云主持的“氟化学中单电子转移反应的研究”获1989年度国家自然科学奖二等奖。",
+      "new": "《氟缘笃志：陈庆云传》第118页年表在1990年8月记载，陈庆云主持的“氟化学中单电子转移反应的研究”获1989年度国家自然科学奖二等奖。上海有机所院士简历记载，陈庆云在这项国家自然科学奖二等奖中排名第一。[上海有机所院士简历](https://sioc.cas.cn/sourcedb/cn/team/ys/200906/t20090621_6770739.html)"
+    },
+    {
+      "old": "陈庆云与龙正宇在这一研究基础上，比较溶剂和温度等条件，将方法拓展到特定全氟或多氟烷基氯代物。1999年两人的论文以DMSO／连二亚硫酸钠体系中氯代物对烯烃、炔烃的氢全氟烷基化为具体研究对象",
+      "new": "第71页记述，陈庆云与龙正宇先从三氟乙基碘代物、溴代物入手，随后用二甲基亚砜（DMSO）作溶剂，在70–80 °C下实现了全氟烷基氯代物的脱卤亚磺化。1999年两人的论文报道了DMSO／连二亚硫酸钠体系中，特定全氟或多氟烷基氯代物对烯烃、炔烃的氢全氟烷基化"
+    },
+    {
+      "old": "",
+      "new": "\n传记第83页记述，团队注意到DMSO在当时的比较中能支持较高的反应温度，并用后续实验和电化学方法继续研究溶剂效应。吴恺与陈庆云2004年论文的作者摘要给出两组观察。全氟己基氯与1-辛烯的实验中，DMSO在所比较的溶剂里最合适，氯代物转化对温度敏感。另一组全氟烷基碘反应中，DMSO较乙腈／水可在低20 °C时达到相近收率。70–80 °C来自传记对早期氯代物工作的记述，降温20 °C则来自2004年作者摘要所列碘代物对照。[2004年论文与作者摘要](https://api.crossref.org/works/10.1002%2Fcjoc.20040220411)\n"
+    },
+    {
+      "old": "",
+      "new": "| 2004年 | 吴恺、陈庆云比较溶剂和反应温度，分别报告氯代物转化和碘代物收率的观察。 | 论文摘要；传记论著目录第141页第177项 |\n"
+    },
+    {
+      "old": "：《氟缘笃志：陈庆云传》；参考底本60–62、69–74、83–84页；相关年表117–118页及论著目录",
+      "new": "。《氟缘笃志：陈庆云传》。中国科学技术出版社，2024年。第60–62、69–74、83–84页，年表第117–118页，论著目录第141页第177项。"
+    },
+    {
+      "old": "",
+      "new": "- 吴恺、陈庆云。[Factors Influencing Sulfinatodehalogenation Reactions of Perhalocarbons](https://doi.org/10.1002/cjoc.20040220411)。*Chinese Journal of Chemistry* 22(4)，371–376（2004）。[出版方提交的作者摘要](https://api.crossref.org/works/10.1002%2Fcjoc.20040220411)\n"
+    },
+    {
+      "old": "",
+      "new": "import a07_biography_followup_publication as a07_biography_followup\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (a07_biography_followup, a07_biography_followup.V96_ADDITIONS)"
+    }
+  ]
+}
