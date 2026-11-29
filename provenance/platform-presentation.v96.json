@@ -1,0 +1,190 @@
+{
+  "schema_version": "96.0",
+  "presentation_id": "PLATFORM-A07-READER-LINKS-20261129-v96",
+  "publication_kind": "a07_reader_links",
+  "previous_presentation_commit": "050f0e32e61a71175f587ab281f723ad3f2a263b",
+  "changed_html_paths": [
+    "topics/index.html",
+    "topics/single-electron-transfer/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v95.json",
+    "sha256": "ad523aab0bdb0fc82502b44a48547284e34ec3695b3ec7c79e48392aa89215a1",
+    "presentation_id": "PLATFORM-A06-A08-READER-LINKS-20261129-v95"
+  },
+  "change_reason": "校准单电子转移专题的获奖、专利和跨专题定位，补齐原文与可读题录入口。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "57880dfd54c67fbfff1efbd369bd18431d11fe2665e2752491631ba81c5a0711",
+      "old_bytes": 13392,
+      "new_sha256": "03d60e8767c49e619406c67c46fbea7f61b584d6cbc3d1926dfc2c021d20a3fd",
+      "new_bytes": 13517,
+      "edits": [
+        {
+          "old_offset": 3056,
+          "replacement": 0
+        },
+        {
+          "old_offset": 9116,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/topics/index.html",
+      "old_sha256": "a31ab47e2e668bebbcfc44fff6aa56dc1daa1d7d55844611b6405f2fa0dff99d",
+      "old_bytes": 9301,
+      "new_sha256": "1659ed3864031e6dfba9241866a14ca1e345ddcc54edc5a0c523ba39c4c0577e",
+      "new_bytes": 9321,
+      "edits": [
+        {
+          "old_offset": 7214,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "91bc3a649098fe0f6e75a4b20b22a1169a90a90ebd8dedf99c53be21f0aac05d",
+      "old_bytes": 34435,
+      "new_sha256": "7c345a9c9264f7ba2adc8bc6fc4b2f0bff52cce838a6cf3d6f4f8c9f9795d8a9",
+      "new_bytes": 35690,
+      "edits": [
+        {
+          "old_offset": 17405,
+          "replacement": 3
+        },
+        {
+          "old_offset": 18961,
+          "replacement": 4
+        },
+        {
+          "old_offset": 19669,
+          "replacement": 5
+        },
+        {
+          "old_offset": 19762,
+          "replacement": 6
+        },
+        {
+          "old_offset": 20853,
+          "replacement": 7
+        },
+        {
+          "old_offset": 21657,
+          "replacement": 8
+        },
+        {
+          "old_offset": 22854,
+          "replacement": 9
+        },
+        {
+          "old_offset": 23200,
+          "replacement": 10
+        },
+        {
+          "old_offset": 28127,
+          "replacement": 11
+        },
+        {
+          "old_offset": 28849,
+          "replacement": 12
+        },
+        {
+          "old_offset": 30322,
+          "replacement": 13
+        },
+        {
+          "old_offset": 31481,
+          "replacement": 14
+        },
+        {
+          "old_offset": 31556,
+          "replacement": 15
+        },
+        {
+          "old_offset": 33590,
+          "replacement": 16
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import a07_reader_links_publication as a07_reader_links\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (a07_reader_links, a07_reader_links.V95_ADDITIONS)"
+    },
+    {
+      "old": "contributions\">完整研究分支",
+      "new": "initiation-systems\">不同引发方式与氟烷基化"
+    },
+    {
+      "old": "（1990年8月）。同名项目另获1988年度中国科学院科学技术进步奖二等奖。<a href=\"#a07-source-book\">国家奖记录",
+      "new": "，传记年表将这项获奖记在1990年8月。同名项目另获1988年度中国科学院科学技术进步奖二等奖。<a href=\"#a07-source-book\">国家奖记载（传记年表第118页）"
+    },
+    {
+      "old": "",
+      "new": "a href=\"#ref-cq-r06\">1999年论文</a><"
+    },
+    {
+      "old": "",
+      "new": "a href=\"#ref-a07-ni1991\">1991年还原研究</a> · <a href=\"#ref-heritage-s07\">2001年成键研究</a><"
+    },
+    {
+      "old": "吴恺与陈庆云进一步比较了全卤代烃脱卤亚磺化的条件。以所试全氟己基氯与1-辛烯为例，在其比较的溶剂和温度条件下，二甲基亚砜最适合该反应",
+      "new": "据吴恺与陈庆云的论文摘要，在全氟己基氯与1-辛烯的对照实验中，二甲基亚砜是所比较的溶剂中最合适的"
+    },
+    {
+      "old": "/p>\n  <p>在另一项研究中，两人用铜介导HCFC-123与苯酚或苯硫酚类化合物偶联，分别构建碳–氧键或碳–硫键。作者发现二乙胺兼作活化剂与铜配体，并提出两种可能的自由基途径。",
+      "new": "a href=\"#ref-a07-hcfc133a\">HCFC-133a论文</a></p>\n  <p>在另一项研究中，两人用铜介导HCFC-123与苯酚或苯硫酚类化合物偶联，分别构建碳–氧键或碳–硫键。作者发现二乙胺兼作活化剂与铜配体，并提出两种可能的自由基途径。<a href=\"#ref-a07-hcfc123\">HCFC-123论文</a>"
+    },
+    {
+      "old": "<a href=\"#a07-source-patent\">申请专利</a>，2007年获授权。授权稿实例4报告，从全氟辛基氯制得7.2克全氟辛基碘，产率为66%。",
+      "new": "申请专利，2006年公开，2007年获授权。授权说明书实例4报告，从全氟辛基氯制得7.2克全氟辛基碘，产率为66%。<a href=\"#a07-source-patent\">专利公开与授权记录</a>"
+    },
+    {
+      "old": "",
+      "new": "a href=\"#ref-a07-montreal\">议定书原文与物质清单</a><"
+    },
+    {
+      "old": "../fluoroporphyrins/index.html#fluoroalkylporphyrins\">阅读A08（交叉研究与晚年拓展）的氟烷基卟啉",
+      "new": "#ref-a07-cyclization2006\">2006年小分子环化论文</a> · <a href=\"../fluoroporphyrins/index.html#a08-porphyrin-cyclization\">阅读A08（交叉研究与晚年拓展）中的卟啉侧链环化"
+    },
+    {
+      "old": "",
+      "new": "a href=\"https://search.crossref.org/?from_ui=yes&amp;q=10.1039/P19880000563\">Crossref 题录</a>。<"
+    },
+    {
+      "old": "",
+      "new": "a href=\"https://search.crossref.org/?from_ui=yes&amp;q=10.1039/P19920001443\">Crossref 题录</a>。<"
+    },
+    {
+      "old": "/li>\r\n<li>陈庆云、吴建平。<a href=\"https://doi.org/10.1002/cjoc.19910090213\">由全氟烷基氯制备末端带氢的全氟烷烃</a>。Chin. J. Chem. 1991，9(2)：181–183",
+      "new": "a href=\"https://api.crossref.org/works/10.1021%2Fjo9900937\">Crossref 题录</a>。</li>\r\n<li id=\"ref-a07-ni1991\">陈庆云、吴建平。<a href=\"https://doi.org/10.1002/cjoc.19910090213\">由全氟烷基氯制备末端带氢的全氟烷烃</a>。Chin. J. Chem. 1991，9(2)：181–183。<a href=\"https://search.crossref.org/?from_ui=yes&amp;q=10.1002/cjoc.19910090213\">Crossref 题录</a>"
+    },
+    {
+      "old": "",
+      "new": "a href=\"https://hero.epa.gov/reference/10411254/\">美国环保署文献库所载摘要</a>。<"
+    },
+    {
+      "old": "陈庆云、曹海萍：<a href=\"https://patents.google.com/patent/CN1752059A/zh\">从全氟烷基氯制备全氟烷基碘</a>。申请200510031063.4，2005年10月21日；2006年3月29日<a href=\"https://patents.google.com/patent/CN1752059A/zh\">公开（CN1752059A）</a>，2007年2月7日<a href=\"https://patents.google.com/patent/CN1298686C/zh\">授权公告（CN1298686C）</a>。申请人：中国科学院上海有机化学研究所。</li>\r\n<li>唐小军、陈庆云。<a href=\"https://doi.org/10.1039/C2SC01083F\">HCFC-133a的选择性转化</a>。Chem. Sci. 2012，3：1694–1697。另见<a href=\"https://doi.org/10.1021/ol302962p\">HCFC-123与苯酚、苯硫酚的偶联</a>。Org. Lett. 2012，14(24)：6214–6217。</li>\n<li>联合国环境规划署臭氧秘书处。《蒙特利尔议定书》<a href=\"https://ozone.unep.org/treaties/montreal-protocol/articles/annex-c-controlled-substances\">附件C</a>列氢氯氟烃及HCFC-133同分异构体组，<a href=\"https://ozone.unep.org/lists-substances-and-blends\">物质清单</a>列HCFC-133a，<a href=\"https://ozone.unep.org/treaties/montreal-protocol/articles/annex-f-controlled-substances\">附件F</a>列HFC-143a。</li>\r\n<li",
+      "new": "发明人陈庆云、曹海萍。《从全氟烷基氯制备全氟烷基碘》。中国科学院上海有机化学研究所于2005年10月21日申请（200510031063.4）。2006年3月29日<a href=\"https://patents.google.com/patent/CN1752059A/zh\">公开（CN1752059A）</a>，2007年2月7日<a href=\"https://patents.google.com/patent/CN1298686C/zh\">授权公告（CN1298686C，见实例4）</a>。</li>\r\n<li id=\"ref-a07-hcfc133a\">唐小军、陈庆云。<a href=\"https://doi.org/10.1039/C2SC01083F\">HCFC-133a的选择性转化</a>。Chem. Sci. 2012，3：1694–1697。<a href=\"https://api.crossref.org/works/10.1039/c2sc01083f\">Crossref 题录</a>。</li>\r\n<li id=\"ref-a07-hcfc123\">唐小军、陈庆云。<a href=\"https://doi.org/10.1021/ol302962p\">HCFC-123与苯酚、苯硫酚的偶联</a>。Org. Lett. 2012，14(24)：6214–6217。<a href=\"https://openalex.org/works/W2063416128\">OpenAlex 题录</a>。</li>\n<li id=\"ref-a07-montreal\">联合国环境规划署臭氧秘书处。《蒙特利尔议定书》<a href=\"https://ozone.unep.org/treaties/montreal-protocol/articles/annex-c-controlled-substances\">附件C</a>列氢氯氟烃及HCFC-133同分异构体组，<a href=\"https://ozone.unep.org/lists-substances-and-blends\">物质清单</a>列HCFC-133a，<a href=\"https://ozone.unep.org/treaties/montreal-protocol/articles/annex-f-controlled-substances\">附件F</a>列HFC-143a。</li>\r\n<li id=\"ref-a07-cyclization2006\""
+    },
+    {
+      "old": "onlinelibrary.wiley.com/toc/16147065/2004/22/4\">出版社当期目录</a>。</li>\r\n<li id=\"ref-a07-cao2007\">曹海萍、陈庆云。<a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0022113907001650\">Practical and efficient synthesis of perfluoroalkyl iodides from perfluoroalkyl chlorides via modified sulfinatodehalogenation</a>。J. Fluorine Chem. 2007，128(10)：1187–1190",
+      "new": "api.crossref.org/works/10.1002/cjoc.20040220411\">Crossref 题录</a>。</li>\r\n<li id=\"ref-a07-cao2007\">曹海萍、陈庆云。<a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0022113907001650\">Practical and efficient synthesis of perfluoroalkyl iodides from perfluoroalkyl chlorides via modified sulfinatodehalogenation</a>。J. Fluorine Chem. 2007，128(10)：1187–1190。<a href=\"https://api.crossref.org/works/10.1016%2Fj.jfluchem.2007.04.018\">Crossref 题录</a>"
+    }
+  ]
+}
