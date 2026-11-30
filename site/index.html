@@ -9,26 +9,17 @@
 .case-main .supporting-record{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}.supporting-record h4{margin:0 0 12px;font-family:var(--serif);font-size:20px;line-height:1.4}.topic-directory-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;padding:0;list-style:none}.topic-directory-links a{display:block;padding:14px 16px;border:1px solid var(--line);background:var(--white);height:100%}details.supporting-record>summary{font-family:var(--serif);font-size:20px;line-height:1.4;color:var(--teal);cursor:pointer}details.supporting-record[open]>summary{margin-bottom:16px}
 .chen-feature{padding:30px 0 52px;scroll-margin-top:24px}.chen-feature-card{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(240px,.75fr);gap:28px;background:#fffefa;border:1px solid #baccc2;border-left:5px solid #aa7545;padding:30px;min-width:0}.chen-feature-label{font-size:13px;font-weight:700;letter-spacing:.08em;color:#135c55}.chen-feature h2{font-size:clamp(27px,3vw,38px);line-height:1.3;margin:.4em 0}.chen-feature p{line-height:1.85}.chen-feature-identity{padding:22px;background:#e8efea;min-width:0;align-self:start}.chen-feature-identity h3{font-size:19px;line-height:1.5;margin:0 0 12px}.chen-feature-formula{font-size:clamp(17px,2.1vw,24px);line-height:1.9;color:#123f39;overflow-wrap:anywhere}.chen-feature-formula span{display:inline-block}.chen-feature-meta{font-size:13px;color:#52605c}.chen-feature-actions{display:flex;flex-wrap:wrap;gap:12px}.chen-feature-actions a{display:inline-block;padding:10px 16px;text-decoration:none;border:1px solid #135c55;color:#135c55}.chen-feature-actions a:first-child{background:#135c55;color:#fffefa}.chen-feature-evidence{border-top:1px solid #d6ded6;margin-top:20px;padding-top:18px}.chen-feature-topic{margin:24px 0 32px;padding:26px;border:1px solid #baccc2;border-left:5px solid #aa7545;background:#fffefa}.chen-feature-topic h2{font-size:clamp(25px,3vw,34px);line-height:1.35}.chen-feature-topic h3{font-size:21px}.chen-feature-topic p{line-height:1.85}.chen-feature-topic .chen-feature-identity{margin:18px 0}.chen-feature-topic details{font-size:.92em;color:#52605c}@media(max-width:760px){.chen-feature-card{grid-template-columns:1fr;padding:20px;gap:18px}.chen-feature-identity{padding:18px}.chen-feature-topic{padding:20px}.chen-feature{padding:22px 0 36px}}
 
-.science-lines{grid-template-columns:repeat(4,minmax(0,1fr))}
-.science-lines strong,.science-lines span{display:block}
-.science-lines strong{color:var(--teal);font-size:1rem}
-.science-lines span{color:var(--ink);font-size:.92rem;margin-top:.25rem}
-.science-lines a{text-decoration:none}
-.science-lines a:hover strong,.science-lines a:focus-visible strong{text-decoration:underline}
-@media(max-width:960px){.science-lines{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.science-lines{grid-template-columns:minmax(0,1fr)}}
-
-.major-achievements,.home-biography{padding:24px 0;background:#f6f5ef;color:#172b29;font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif}
-.major-achievements-panel,.home-biography-panel{padding:clamp(18px,4vw,38px);background:#fffefa;border:1px solid #d6e0d9;border-top:4px solid #176e62;border-radius:12px}
-.major-achievements :is(h2,h3),.home-biography :is(h2,h3){font-family:inherit;line-height:1.35}
-.major-achievements h2,.home-biography h2{margin:0 0 .65em;font-size:clamp(1.45rem,3vw,2.05rem)}
-.major-achievement-grid,.home-biography-grid,.home-heritage-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.major-achievement-card,.home-biography-phase{min-width:0;padding:12px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;overflow-wrap:anywhere}
-.major-achievement-card{display:flex;flex-direction:column;margin:0}
-.major-achievement-card h3{margin:0 0 .35em;font-size:1.12rem}
-.major-achievement-card p{margin:0 0 .65rem}
-.major-achievement-card a{color:#155d55;text-underline-offset:.18em}
-.major-achievement-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:auto 0 0;padding:0;list-style:none;color:#506660;font-size:.88rem}
+:is(.major-achievements,.home-biography,.home-research-lines){padding:24px 0;background:#f6f5ef;color:#172b29;font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif}
+:is(.major-achievements-panel,.home-biography-panel,.home-research-lines-panel){padding:clamp(18px,4vw,38px);background:#fffefa;border:1px solid #d6e0d9;border-top:4px solid #176e62;border-radius:12px}
+:is(.major-achievements,.home-biography,.home-research-lines) :is(h2,h3){font-family:inherit;line-height:1.35}
+:is(.major-achievements,.home-biography,.home-research-lines) h2{margin:0 0 .65em;font-size:clamp(1.45rem,3vw,2.05rem)}
+.major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.major-achievement-card,.home-biography-phase,.home-line-card{min-width:0;padding:12px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;overflow-wrap:anywhere}
+.major-achievement-card,.home-line-card{display:flex;flex-direction:column;margin:0}
+.major-achievement-card h3,.home-line-card h3{margin:0 0 .35em;font-size:1.12rem}
+.major-achievement-card p,.home-line-card p{margin:0 0 .65rem}
+.major-achievement-card a,.home-research-lines a{color:#155d55;text-underline-offset:.18em}
+.major-achievement-links,.home-line-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:auto 0 0;padding:0;list-style:none;color:#506660;font-size:.88rem}
 .home-biography-lede{max-width:66em;margin:0 0 1.2rem}
 .home-biography-grid{margin:0;padding:0;list-style:none}
 .home-biography-phase .home-biography-period{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}
@@ -38,19 +29,13 @@
 .home-heritage-grid a,.home-biography-nav a{color:#155d55;text-underline-offset:.18em}
 .home-heritage-grid p+p{margin-top:.6rem}
 .home-biography-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin:1rem 0 0;font-size:.9rem}
-@media(max-width:640px){.major-achievement-grid,.home-biography-grid,.home-heritage-grid{grid-template-columns:minmax(0,1fr)}}
-.research-index-section .section-head h2{font-size:clamp(26px,3vw,36px)}
-.research-index-section{padding-top:40px;padding-bottom:44px}
-.research-index-section .section-head{margin-bottom:18px}
-.primary-research-map{font-size:.9rem;color:#135c55;margin-top:16px}
-.heritage-line-feature{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:28px;align-items:center;margin:22px 0 18px;padding:24px 28px;background:#173b37;color:#f5f7ef;border-left:5px solid var(--gold)}
-.heritage-line-feature h3{font-size:clamp(22px,2.5vw,30px);margin:.2rem 0}
-.heritage-line-feature a{color:#fff;text-decoration-thickness:1px;text-underline-offset:.22em}
-.heritage-line-feature p{margin:0;line-height:1.8}
-.heritage-line-kicker{font-size:14px;font-weight:700;letter-spacing:.08em;color:#cbded3}
-.case.heritage-case{border-top:4px solid var(--gold);padding-top:32px}
-.heritage-case .case-main{background:#f7f1e7;border-color:#c9ad86}
-@media(max-width:720px){.research-index-section{padding:36px 0 40px}.heritage-line-feature{grid-template-columns:1fr;gap:10px;padding:20px}}
+.home-line-alias{display:block;scroll-margin-top:24px}
+.home-research-lines :is(h2,h3){text-wrap:balance}
+.home-line-term{white-space:nowrap}
+.home-line-heritage{margin-top:12px;background:#e3efe9}
+.home-line-heritage .home-line-category{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}
+.home-lines-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin:1rem 0 0;font-size:.9rem}
+@media(max-width:640px){.major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style id="platform-presentation-css">@media(max-width:720px){#top.hero h1{font-size:clamp(32px,8.5vw,44px)}}</style>
 <!-- READER_JOURNEY_STYLE:BEGIN -->
@@ -195,76 +180,108 @@
 </style>
 
 <!-- READER_NAVIGATION:BEGIN -->
-<section class="shell-section research-index-section" id="achievement-lines-preview" aria-labelledby="science-lines-heading"><div class="wrap"><span id="topic-preview"></span><span id="overview"></span>
-<div class="section-head"><h2 id="science-lines-heading">完整科研脉络：八条科研成果线与一条学术传承线</h2></div>
-<nav aria-label="八条科研成果线主要贡献"><ul class="topic-directory-links science-lines"><li id="group-early"><a href="topics/early-fluoroketones/index.html#a01-contributions"><strong>A01（全氟酮化学：六氟丙酮与双酚AF）</strong><span>六氟丙酮反应、双酚AF与含氟结构效应</span></a></li>
-<li><a href="topics/fluoromonomers/index.html#a02-contributions"><strong>A02（含氟单体、氟橡胶与氟油）</strong><span>六氟丙烯、氟橡胶与调聚氟油</span></a></li>
-<li><a href="pftb/index.html#a03-contributions"><strong>A03（全氟叔丁基（PFtB）化学）</strong><span>卤化物制备、反应位置与电子效应</span></a></li>
-<li id="group-industry"><a href="topics/f53/index.html#a04-contributions"><strong>A04（F-53铬雾抑制剂）</strong><span>F-53研制、工业应用与含氟中间体</span></a></li>
-<li><a href="topics/refrigerants/index.html#a05-contributions"><strong>A05（制冷剂与配套技术）</strong><span>F-115／F-502、HFC-134a与冷冻机油</span></a></li>
-<li id="group-methods"><a href="topics/chen-reagent/index.html#a06-contributions"><strong>A06（磺酸酯、二氟卡宾与三氟甲基化）</strong><span>磺酸酯断键、二氟卡宾前体与三氟甲基化</span></a></li>
-<li><a href="topics/single-electron-transfer/index.html#a07-contributions"><strong>A07（单电子转移与C–Cl活化）</strong><span>多种引发体系、成键方法与碳氯键活化</span></a></li>
-<li><a href="topics/fluoroporphyrins/index.html#fluoroalkylporphyrins"><strong>A08（交叉研究与晚年拓展）</strong><span>含氟小环、卟啉大环与晚年方法和材料</span></a></li></ul></nav>
-<aside class="heritage-line-feature" id="group-community" aria-labelledby="heritage-line-feature-title"><div><p class="heritage-line-kicker">一条学术传承主线</p><h3 id="heritage-line-feature-title"><a href="#line-a09">A09（学科建设与人才培养）</a></h3></div><p>从自主选题、谱图讨论和论文写作，到团队带教、期刊工作与国际交流，呈现研究经验怎样传给后人。</p></aside>
-<p><a class="button" href="topics/index.html">打开完整专题目录</a></p>
-</div></section>
-<section class="shell-section research-index-section" id="achievement-detail"><div class="wrap"><span id="details"></span>
-<div class="section-head"><div><h2>科研成果线与学术传承详读</h2></div><p><a href="achievements/index.html#heritage-inventory">阅读成果汇总</a>，了解各项工作的科学问题、具体贡献和合作分工。</p></div>
-<article class="case" id="line-a01"><div class="case-side">1950年代后期—1960年代初</div><div class="case-main">
-<h3>A01（全氟酮化学：六氟丙酮与双酚AF）</h3>
-<p>留苏期间，陈庆云与合作者系统研究六氟丙酮的加成及衍生转化，制得双酚AF并提出单体用途。他们还通过含氟烯烃的加成方向和噁唑酮开环，考察三氟甲基对反应性的影响。</p>
-<nav class="cq-journey-actions" aria-label="A01（全氟酮化学：六氟丙酮与双酚AF）阅读入口"><a href="topics/early-fluoroketones/index.html#a01-contributions">主要贡献与研究分支</a><a href="topics/early-fluoroketones/index.html#a01-representative-study">代表成果</a><a href="topics/early-fluoroketones/index.html#a01-deep-reading">原文图解</a><a href="topics/early-fluoroketones/index.html#a01-representative-study-story">合作与育人</a></nav>
-<details class="cq-journey-fold"><summary>继续阅读</summary><p><a href="topics/early-fluoroketones/index.html#a01-original-achievements">含氟衍生物的结构与反应 →</a> · <a href="topics/early-fluoroketones/index.html#a01-first-report">1960年第一报原文与证据 →</a> · <a href="topics/early-fluoroketones/index.html#record-inventor-certificate">发明人证书与合作故事 →</a> · <a href="research/index.html#ai-a01">平台AI辅助整理与研究 →</a> · <a href="topics/early-fluoroketones/index.html#a01-historical-sources">查看来源、作者与阅读范围</a></p></details>
-</div></article>
-<article class="case" id="line-a02"><div class="case-side">1960年代材料攻关及后续</div><div class="case-main">
-<h3>A02（含氟单体、氟橡胶与氟油）</h3>
-<p>陈庆云与蒋锡夔等解决六氟丙烯的制取与低温分离，支撑氟橡胶2号、3号研制；迁沪后与同事研制调聚氟溴油，并由实验厂接续生产。后续合作又研究了偏氟乙烯调聚物的链长、端基和转化。</p>
-<nav class="cq-journey-actions" aria-label="A02（含氟单体、氟橡胶与氟油）阅读入口"><a href="topics/fluoromonomers/index.html#a02-contributions">主要贡献与研究分支</a><a href="topics/fluoromonomers/index.html#a02-representative-study">代表成果</a><a href="topics/fluoromonomers/index.html#a02-deep-reading">原文图解</a><a href="topics/fluoromonomers/index.html#a02-representative-study-story">合作与育人</a></nav>
-<details class="cq-journey-fold"><summary>继续阅读</summary><p><a href="topics/fluoromonomers/index.html#record-fluorinated-oils">氟油与调聚档案 →</a></p></details>
-</div></article>
-<article class="case" id="line-a03"><div class="case-side">1966及后续引用</div><div class="case-main">
-<h3>A03（全氟叔丁基（PFtB）化学）</h3>
-<p>陈庆云、蒋锡夔、陈秉启、梁梦兰研究全氟叔丁基碘和溴化物的制备、结构与反应。产物对照支持作者提出亲核试剂先作用于卤素的解释；紫外光谱及化学证据则用于在经验关系适用的前提下讨论基团的吸电子能力。</p>
-<nav class="cq-journey-actions" aria-label="A03（全氟叔丁基（PFtB）化学）阅读入口"><a href="pftb/index.html#a03-contributions">主要贡献与研究分支</a><a href="pftb/index.html#a03-representative-study">代表成果</a><a href="pftb/index.html#a03-deep-reading">原文图解</a><a href="pftb/index.html#a03-representative-study-story">合作与育人</a></nav>
-<details class="cq-journey-fold" id="case-pftb"><summary>全氟叔丁基：从结构到电子效应</summary><p>1966年，陈庆云、蒋锡夔、陈秉启、梁梦兰把结构证据、反应产物与紫外光谱联系起来，研究全氟叔丁基卤化物，呈现结构、反应和电子效应怎样互相支持。</p><p><a href="pftb/index.html">进入专题阅读 →</a></p></details>
-</div></article>
-<article class="case" id="line-a04"><div class="case-side">1970—1980年代</div><div class="case-main">
-<h3>A04（F-53铬雾抑制剂）</h3>
-<p>陈庆云带领研究组研制含醚键的F-53铬雾抑制剂，与电镀厂、顾子恺等实验厂工程人员合作，推进现场试用、工厂试制和扩大试验。制备中得到的含氟中间体，又为上海有机所多个团队研究磺酸衍生物和氟烷基反应提供了原料。</p>
-<p class="primary-research-map">对应的主要学术成就 · <a href="#major-achievement-f53">F-53铬雾抑制剂</a></p><nav class="cq-journey-actions" aria-label="A04（F-53铬雾抑制剂）阅读入口"><a href="topics/f53/index.html#a04-contributions">主要贡献与研究分支</a><a href="topics/f53/index.html#a04-design">分子设计</a><a href="topics/f53/index.html#a04-deep-reading">原刊精读</a><a href="topics/f53/index.html#a04-scale-up">试制与合作</a></nav>
-<details class="cq-journey-fold" id="case-f53"><summary>F-53：应用任务与基础研究相接</summary><p>F-53研制把含氟结构、合成路线与工厂应用连接起来；制备过程中形成的中间体和反应线索，又推动磺酸酯、二氟卡宾及三氟甲基化等基础研究。</p><p><a href="topics/f53/index.html">进入专题阅读 →</a></p></details>
-</div></article>
-<article class="case" id="line-a05"><div class="case-side">F-115／F-502 与 HFC-134a</div><div class="case-main">
-<h3>A05（制冷剂与配套技术）</h3>
-<p>陈庆云组织605研究小组开辟F-115制备路线，用它与F-22配制已有配方F-502。F-115研制项目于<a href="topics/refrigerants/index.html#a05-chronology">1980年2月获上海市重大科研成果奖三等奖</a>。后来团队发展HFC-134a液相工艺，林永达、杨映松等推进连续中试，再与材料和设备单位解决冷冻机油配套及整机试用。</p>
-<nav class="cq-journey-actions" aria-label="A05（制冷剂与配套技术）阅读入口"><a href="topics/refrigerants/index.html#a05-contributions">主要贡献与研究分支</a><a href="topics/refrigerants/index.html#a05-representative-study">代表成果</a><a href="topics/refrigerants/index.html#a05-deep-reading">原文图解</a><a href="topics/refrigerants/index.html#a05-representative-study-story">合作与育人</a></nav>
-<details class="cq-journey-fold" id="case-refrigerant"><summary>制冷剂：组分、工艺与设备协作</summary><p>从F-115制备和F-502试配，到HFC-134a液相工艺，团队把分子合成、连续中试、配套冷冻机油与整机试用连接成跨单位协作链。</p><p><a href="topics/refrigerants/index.html">进入专题阅读 →</a></p></details>
-</div></article>
-<article class="case" id="line-a06"><div class="case-side">1980年代起</div><div class="case-main">
-<h3>A06（磺酸酯、二氟卡宾与三氟甲基化）</h3>
-<p>陈庆云与合作者比较含氟磺酸酯的硫—氧和碳—氧断裂，发展多种二氟卡宾前体和三氟甲基化体系。陈庆云与吴生文开发甲酯MFSDA的三氟甲基化用途。其小组与多比尔团队共同发展硅酯TFDA，将二氟卡宾加成用于部分缺电子烯烃。</p>
-<p class="primary-research-map">对应的主要学术成就 · <a href="#major-achievement-reagents">陈试剂与二氟卡宾试剂</a></p><nav class="cq-journey-actions" aria-label="A06（磺酸酯、二氟卡宾与三氟甲基化）阅读入口"><a href="topics/chen-reagent/index.html#a06-contributions">主要贡献与研究分支</a><a href="topics/chen-reagent/index.html#a06-representative-study">发展“陈试剂”，引入三氟甲基</a><a href="topics/chen-reagent/index.html#a06-tfda-cooperation">用二氟卡宾构建含氟三元环</a><a href="topics/perfluorosulfonates/index.html#a06-deep-reading">原文图解（磺酸酯分支）</a><a href="topics/chen-reagent/index.html#a06-representative-study-story">合作与育人</a></nav>
-<details class="cq-journey-fold" id="case-reagent"><summary>陈试剂：一种合成工具的形成</summary><p>1989年，陈庆云与吴生文把反应线索发展为甲酯MFSDA的三氟甲基化方法，使其成为引入–CF₃的合成工具；后续合作又拓展了相关试剂与应用。</p><p><a href="topics/chen-reagent/index.html">进入专题阅读 →</a></p></details>
-</div></article>
-<article class="case" id="line-a07"><div class="case-side">1980—2010年代</div><div class="case-main">
-<h3>A07（单电子转移与C–Cl活化）</h3>
-<p>陈庆云与龙正宇先用连二亚硫酸钠体系使选定的含氟氯代物参与烯烃、炔烃加成，随后把方法用到富电子芳环。陈庆云与黄小庭又发展了零价镍体系。曹海萍、肖吉昌参与相关环化研究，唐小军与陈庆云研究了工业含氟氯代原料的转化。</p>
-<p class="primary-research-map">对应的主要学术成就 · <a href="#major-achievement-set">单电子转移反应</a></p><nav class="cq-journey-actions" aria-label="A07（单电子转移与C–Cl活化）阅读入口"><a href="topics/single-electron-transfer/index.html#a07-initiation-systems">引发体系与氟烷基化</a><a href="topics/single-electron-transfer/index.html#a07-representative-study">含氟氯代物的后续研究</a><a href="topics/single-electron-transfer/index.html#a07-representative-study-story">合作与育人</a></nav>
-<details class="cq-journey-fold" id="case-activation"><summary>含氟氯代物：拓展C–Cl转化</summary><p>龙正宇与陈庆云1999年的研究，以DMSO和连二亚硫酸钠体系推动特定含氟氯代物与烯烃、炔烃成键，把单电子转移方法拓展到较难反应的C–Cl底物。</p><p><a href="topics/single-electron-transfer/index.html#a07-deep-reading">阅读两种方法的产物与谱图 →</a></p></details>
-</div></article>
-<article class="case" id="line-a08"><div class="case-side">2000—2020年代</div><div class="case-main">
-<h3>A08（交叉研究与晚年拓展）</h3>
-<p>陈庆云与合作者将二氟卡宾用于含氟小环；卟啉方向从直接氟烷基化和位点控制出发，分别研究稠合大环与20π非芳香大环。A08（交叉研究与晚年拓展）还包括后续含三键的18π大环研究。晚年的共同研究还涉及脱氧氟化、氟磺酰化及含氟功能材料的合成与物性。</p>
-<p class="primary-research-map">卟啉研究分支对应的主要成就 · <a href="#major-achievement-porphyrins">氟烷基卟啉</a></p><nav class="cq-journey-actions" aria-label="A08（交叉研究与晚年拓展）阅读入口"><a href="topics/fluoroporphyrins/index.html#fluoroalkylporphyrins">主要成就：完整研究链</a><a href="topics/fluoroporphyrins/index.html#a08-other-branches">A08（交叉研究与晚年拓展）其他研究分支</a><a href="topics/fluoroporphyrins/index.html#a08-representative-study">分离并表征20π非芳香大环</a><a href="topics/fluoroporphyrins/index.html#a08-representative-study-story">合作与育人</a></nav>
-<span id="record-fluorinated-ionic-liquids" aria-hidden="true"></span><details class="cq-journey-fold" id="case-porphyrin"><summary>含氟大环：结构与性质的新问题</summary><p>2007年，刘超、沈冬梅、陈庆云共同分离并表征20π电子非芳香isophlorin，把含氟合成、选择性环化与大环结构性质研究连接起来。</p><p><a href="topics/fluoroporphyrins/index.html">进入专题阅读 →</a> · <a href="achievements/index.html#record-fluorinated-ionic-liquids">含氟离子液体相关记录 →</a></p></details>
-</div></article>
-<article class="case heritage-case" id="line-a09"><div class="case-side">独立研究与学术共同体</div><div class="case-main">
-<h3>A09（学科建设与人才培养）</h3>
-<p>陈庆云把方向开拓与人才梯队建设相结合，通过分阶段指导、自主选题、论文写作和谱图讨论培养独立研究能力，并借助团队带教、期刊和国际交流延续学术经验。</p>
-<nav class="cq-journey-actions" aria-label="A09（学科建设与人才培养）阅读入口"><a href="people/index.html#a09-representative-study">代表成果</a><a href="people/index.html#a09-deep-reading">原文图解</a><a href="people/index.html#a09-representative-study-story">合作与育人</a></nav>
-<span id="record-publication-index" aria-hidden="true"></span><details class="cq-journey-fold"><summary>继续阅读</summary><p>从自主选题、团队带教、论文写作到期刊与国际学术服务，更多经历与相关档案在A09（学科建设与人才培养）专题中分别呈现。</p><p><a href="people/index.html#a09-representative-study-story">合作与育人故事 →</a> · <a href="people/index.html#a09-independent">自主选题与论证训练</a> · <a href="people/index.html#a09-team">团队带教与人才接续</a> · <a href="people/index.html#a09-service">期刊与国际学术服务</a> · <a href="people/index.html#a09-academic-archive">学术档案 →</a></p></details>
-</div></article>
-</div></section>
+<section class="home-research-lines" id="achievement-lines-preview" aria-labelledby="science-lines-heading">
+  <div class="wrap home-research-lines-panel">
+    <span class="home-line-alias" id="topic-preview" aria-hidden="true"></span>
+    <span class="home-line-alias" id="overview" aria-hidden="true"></span>
+    <span class="home-line-alias" id="achievement-detail" aria-hidden="true"></span>
+    <span class="home-line-alias" id="details" aria-hidden="true"></span>
+    <h2 id="science-lines-heading">完整科研脉络：八条科研成果线与一条学术传承线</h2>
+    <div class="home-lines-grid" role="group" aria-label="八条科研成果线">
+      <article class="home-line-card" id="line-a01">
+        <span class="home-line-alias" id="group-early" aria-hidden="true"></span>
+        <h3><a href="topics/early-fluoroketones/index.html#a01-contributions">A01 全氟酮化学：六氟丙酮与<span class="home-line-term">双酚AF</span></a></h3>
+        <p>陈庆云与克鲁扬茨、甘巴里扬研究六氟丙酮的加成和衍生反应，制得双酚AF并提出它可用于合成高分子。他们还考察了三氟甲基对加成方向和噁唑酮开环反应的影响。</p>
+        <ul class="home-line-links">
+          <li><a href="topics/early-fluoroketones/index.html#a01-first-report">第一报的反应与产物</a></li>
+          <li><a href="topics/early-fluoroketones/index.html#a01-primary-records">双酚AF制备与署名</a></li>
+        </ul>
+      </article>
+      <article class="home-line-card" id="line-a02">
+        <h3><a href="topics/fluoromonomers/index.html#a02-contributions">A02 含氟单体、氟橡胶与氟油</a></h3>
+        <p>在氟橡胶1号制成后，陈庆云加入蒋锡夔课题组，参与六氟丙烯制取和低温分馏，为后续氟橡胶研制提供单体基础。迁沪后，他与同事研制调聚氟溴油，又研究偏氟乙烯调聚物的结构与转化。</p>
+        <ul class="home-line-links">
+          <li><a href="topics/fluoromonomers/index.html#a02-representative-study">六氟丙烯制取与分离</a></li>
+          <li><a href="topics/fluoromonomers/index.html#a02-materials">氟橡胶2号与3号</a></li>
+          <li><a href="topics/fluoromonomers/index.html#record-fluorinated-oils">调聚氟溴油</a></li>
+        </ul>
+      </article>
+      <article class="home-line-card" id="line-a03">
+        <span class="home-line-alias" id="case-pftb" aria-hidden="true"></span>
+        <h3><a href="pftb/index.html#a03-contributions">A03 全氟叔丁基（PFtB）化学</a></h3>
+        <p>1966年，陈庆云、蒋锡夔、陈秉启和梁梦兰研究全氟叔丁基碘和溴。作者根据产物对照提出亲核试剂可能先作用于卤素，并结合紫外光谱和化学证据，讨论不同全氟烷基的吸电子能力。</p>
+        <ul class="home-line-links">
+          <li><a href="pftb/index.html#a03-representative-study">卤化物结构与反应</a></li>
+          <li><a href="pftb/index.html#a03-deep-reading">紫外光谱与电子效应</a></li>
+        </ul>
+      </article>
+      <article class="home-line-card" id="line-a04">
+        <span class="home-line-alias" id="group-industry" aria-hidden="true"></span>
+        <span class="home-line-alias" id="case-f53" aria-hidden="true"></span>
+        <h3><a href="topics/f53/index.html#a04-contributions">A04 F-53铬雾抑制剂</a></h3>
+        <p>陈庆云带领研究组研制含醚键的 F-53，与顾子恺等实验厂工程人员和电镀厂合作推进试用与生产。研制中得到的含氟中间体为磺酸衍生物和氟烷基反应研究提供了原料。</p>
+        <ul class="home-line-links">
+          <li><a href="topics/f53/index.html#a04-scale-up">工厂试制与合作</a></li>
+          <li><a href="topics/f53/index.html#a04-science">合成新方法与基础研究</a></li>
+        </ul>
+      </article>
+      <article class="home-line-card" id="line-a05">
+        <span class="home-line-alias" id="case-refrigerant" aria-hidden="true"></span>
+        <h3><a href="topics/refrigerants/index.html#a05-contributions">A05 制冷剂与配套技术</a></h3>
+        <p>陈庆云组织605研究小组制得 F-115，再与 F-22 配制已有工质 F-502。F-115研制项目获1980年上海市重大科研成果奖三等奖。后来，林永达、杨映松等参与推进 HFC-134a 液相工艺中试，团队还开展了配套冷冻机油研制与整机试用。</p>
+        <ul class="home-line-links">
+          <li><a href="topics/refrigerants/index.html#a05-chronology">F-115制备与获奖</a></li>
+          <li><a href="topics/refrigerants/index.html#a05-representative-study">HFC-134a中试与设备应用</a></li>
+        </ul>
+      </article>
+      <article class="home-line-card" id="line-a06">
+        <span class="home-line-alias" id="group-methods" aria-hidden="true"></span>
+        <span class="home-line-alias" id="case-reagent" aria-hidden="true"></span>
+        <h3><a href="achievements/index.html#line-a06">A06 磺酸酯、<span class="home-line-term">二氟卡宾与三氟甲基化</span></a></h3>
+        <p>团队研究含氟磺酸酯在什么条件下断开硫—氧键或碳—氧键。陈庆云与吴生文用甲酯 MFSDA 引入三氟甲基。陈庆云小组与多比尔团队发展的硅酯 TFDA，为含氟三元环合成提供二氟卡宾。</p>
+        <ul class="home-line-links">
+          <li><a href="topics/perfluorosulfonates/index.html#a06-deep-reading">磺酸酯断键对照</a></li>
+          <li><a href="topics/chen-reagent/index.html#a06-contributions">陈试剂与二氟卡宾试剂</a></li>
+        </ul>
+      </article>
+      <article class="home-line-card" id="line-a07">
+        <span class="home-line-alias" id="case-activation" aria-hidden="true"></span>
+        <h3><a href="topics/single-electron-transfer/index.html#a07-contributions">A07 单电子转移与C–Cl活化</a></h3>
+        <p>陈庆云与合作者从溶剂效应追问成键怎样开始，研究金属、亲核试剂、氧化剂和光照引发的氟烷基化。后来，龙正宇、黄小庭分别与陈庆云研究含氟氯代物成键，团队也继续探索部分工业含氟原料的选择性转化。</p>
+        <ul class="home-line-links">
+          <li><a href="topics/single-electron-transfer/index.html#a07-initiation-systems">不同引发体系</a></li>
+          <li><a href="topics/single-electron-transfer/index.html#a07-representative-study">含氟氯代物成键</a></li>
+        </ul>
+      </article>
+      <article class="home-line-card" id="line-a08">
+        <span class="home-line-alias" id="case-porphyrin" aria-hidden="true"></span>
+        <h3><a href="achievements/index.html#line-a08">A08 交叉研究与晚年拓展</a></h3>
+        <p>卟啉研究从直接氟烷基化和定点引入三氟甲基，推进到分离和表征20π非芳香大环，后续合著研究还得到环内含三键的18π大环。其他分支包括含氟小环、脱氧氟化、氟磺酰化及含氟分子的物性研究。</p>
+        <ul class="home-line-links">
+          <li><a href="topics/fluoroporphyrins/index.html#fluoroalkylporphyrins">氟烷基卟啉</a></li>
+          <li><a href="topics/fluoroporphyrins/index.html#a08-other-branches">小环与晚年研究</a></li>
+          <li><a id="record-fluorinated-ionic-liquids" href="achievements/index.html#record-fluorinated-ionic-liquids">含氟离子液体</a></li>
+        </ul>
+      </article>
+    </div>
+    <div id="group-community">
+      <article class="home-line-card home-line-heritage" id="line-a09">
+        <p class="home-line-category">学术传承线</p>
+        <h3 id="heritage-line-feature-title"><a href="people/index.html#a09-discipline">A09 学科建设与人才培养</a></h3>
+        <p>陈庆云重视学生自主选题，通过实验记录、谱图讨论和论文写作训练独立研究能力，也让高年级同学带教新生。他还参与期刊编辑、国际交流和学术组织工作。</p>
+        <ul class="home-line-links">
+          <li><a href="people/index.html#a09-representative-study">选题、写作与带教</a></li>
+          <li><a href="people/index.html#a09-service">期刊与国际学术交流</a></li>
+          <li><a id="record-publication-index" href="people/index.html#a09-academic-archive">学术档案</a></li>
+        </ul>
+      </article>
+    </div>
+    <nav class="home-lines-nav" aria-label="成果线延伸阅读">
+      <a href="achievements/index.html#heritage-inventory">成果汇总</a>
+      <a href="topics/index.html">全部专题</a>
+    </nav>
+  </div>
+</section>
 <!-- READER_NAVIGATION:END -->
 <!-- HERITAGE_STORIES_BEGIN -->
 <section id="heritage-stories" class="wrap heritage-section"><h2>人物与合作的故事</h2><p>从材料研制与工程转化，到留苏训练和国际交流，沿具体人物与行动理解成果怎样形成、接续与传承。</p><p><a href="people/stories/index.html">深入阅读合作与育人故事 →</a></p><div class="heritage-grid"><article class="heritage-card" id="heritage-story-st09"><p class="heritage-meta">材料开拓与分工协作</p><h3>把少量六氟丙烯变成可用单体</h3><p class="heritage-meta">人物：陈庆云、蒋锡夔、胡亚东、氟橡胶课题组同事</p><p>六氟丙烯从裂解产物走向材料原料，需要制取、低温分离与同事的协作。</p><span class="heritage-tag">A02（含氟单体、氟橡胶与氟油）</span><p><a href="people/stories/index.html#stories-st09" aria-label="阅读全文：把少量六氟丙烯变成可用单体">阅读全文 →</a></p></article><article class="heritage-card" id="heritage-story-st03"><p class="heritage-meta">科研与工程协作</p><h3>从实验室到实验厂：与顾子恺共同推进F-53</h3><p class="heritage-meta">人物：陈庆云、顾子恺、研究组与工厂同事</p><p>F-53从实验室走向工厂，陈庆云与顾子恺、实验厂和电镀厂共同衔接化学研究与工程转化。</p><span class="heritage-tag">A04（F-53铬雾抑制剂）</span><p><a href="people/stories/index.html#stories-st03" aria-label="阅读全文：从实验室到实验厂：与顾子恺共同推进F-53">阅读全文 →</a></p></article><article class="heritage-card" id="heritage-story-st10"><p class="heritage-meta">中试接力与跨单位合作</p><h3>把制冷剂、润滑油与冰箱接起来</h3><p class="heritage-meta">人物：陈庆云、林永达、杨映松、上海有机所实验厂、嘉兴冰箱厂、广州化学所</p><p>制冷剂的应用把合成、中试、配套冷冻机油和冰箱试用连在一起，也连接了不同人员与单位。</p><span class="heritage-tag">A05（制冷剂与配套技术）</span><p><a href="people/stories/index.html#stories-st10" aria-label="阅读全文：把制冷剂、润滑油与冰箱接起来">阅读全文 →</a></p></article><article class="heritage-card" id="heritage-story-st17"><p class="heritage-meta">早期科研训练</p><h3>在“小导师”丹娘身边学习研究</h3><p class="heritage-meta">人物：陈庆云、甘巴里扬（丹娘）、克鲁扬茨</p><p>丹娘的日常指导与克鲁扬茨的严格要求，把样品操作、独立思考和平等讨论连成研究训练。</p><span class="heritage-tag">A01（全氟酮化学：六氟丙酮与双酚AF）</span><span class="heritage-tag">A09（学科建设与人才培养）</span><p><a href="people/stories/index.html#stories-st17" aria-label="阅读故事：在“小导师”丹娘身边学习研究">阅读全文 →</a></p></article><article class="heritage-card" id="heritage-story-st20"><p class="heritage-meta">企业报告与国际交流</p><h3>把F-53研究带到杜邦与3M的报告中</h3><p class="heritage-meta">人物：陈庆云、黄维垣、冯允恭</p><p>1979年赴美，陈先生在杜邦、3M等企业报告F-53相关研究，让具体工作成为国际交流的话题。</p><span class="heritage-tag">A04（F-53铬雾抑制剂）</span><span class="heritage-tag">A09（学科建设与人才培养）</span><p><a href="people/stories/index.html#stories-st20" aria-label="阅读故事：把F-53研究带到杜邦与3M的报告中">阅读全文 →</a></p></article><article class="heritage-card" id="heritage-story-st23"><p class="heritage-meta">国际同行的学术回应</p><h3>日本同行的论文册与祝贺邮件</h3><p class="heritage-meta">人物：陈庆云、大須賀篤弘、肖吉昌</p><p>一册收集装订的论文与一封祝贺邮件，留下日本卟啉同行对陈先生具体研究的关注与回应。</p><span class="heritage-tag">A08（交叉研究与晚年拓展）</span><span class="heritage-tag">A09（学科建设与人才培养）</span><p><a href="people/stories/index.html#stories-st23" aria-label="阅读故事：日本同行的论文册与祝贺邮件">阅读全文 →</a></p></article><article class="heritage-card" id="heritage-story-st07"><p class="heritage-meta">研究训练与学术传承</p><h3>选题、共学与论文指导</h3><p class="heritage-meta">人物：陈庆云与学生、合作者</p><p>从资料阅读、选题讨论到论文指导，了解陈先生与学生共同探索、培养研究判断的具体经历。</p><span class="heritage-tag">A09（学科建设与人才培养）</span><p><a href="people/stories/index.html#stories-st05" aria-label="阅读故事：选题、共学与论文指导">阅读育人经历 →</a></p></article></div><p class="heritage-more">更多经历：<a id="heritage-story-st05" href="people/stories/index.html#stories-st05">自主选题</a> · <a id="heritage-story-st14" href="people/stories/index.html#stories-st14">论文指导</a> · <a id="heritage-story-st08" href="achievements/index.html#heritage-story-st08">后续应用问题</a></p><p><a href="achievements/index.html#heritage-stories-all">查看全部人物故事 →</a></p></section>
@@ -275,7 +292,7 @@
 
 <style>.method{background:#f8f7f0}.method-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;border-top:1px solid var(--line)}.method-grid div{padding-top:25px}.method-grid b{font-family:var(--serif);font-size:20px}.method-grid p{margin-top:10px;color:var(--soft);font-size:14px}.closing-note{max-width:850px;margin-top:35px;border-left:3px solid var(--gold);padding:4px 0 4px 20px;color:var(--soft);font-size:14px}@media(max-width:720px){.method-grid{grid-template-columns:1fr;gap:0}}</style><section class="shell-section method" id="method"><div class="wrap"><div class="section-head"><div><h2>让证据与问题同行</h2></div><p>成果的意义不仅在于结论，也在于它由哪些观察、解释和后来的工作支撑。</p></div><div class="method-grid"><div><b>01 / 从问题出发</b><p>在每个专题中辨认研究对象、时代背景和作者实际解决的具体问题。</p></div><div><b>02 / 回到原始依据</b><p>把原作的实验观察、作者解释与实际测试条件联系起来，理解一项结论由怎样的依据支撑。</p></div><div><b>03 / 尊重后来工作</b><p>原始研究、引用、复核与后续采用各有作者和证据，不将先后出现自动连成因果。</p></div></div><p class="closing-note">历史研究与平台新增的AI辅助整理分别呈现；模型探索按其实际完成的范围介绍。</p></div></section>
 <style>.story-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.story-card{background:var(--white);border:1px solid var(--line);padding:25px;overflow-wrap:anywhere}.story-card h3{font-size:23px;margin:8px 0 14px}.story-card p{color:var(--soft);font-size:15px}.story-card small{color:var(--teal)}.story-card details p{margin:12px 0}.band{background:#e9eee6}.reading-list{max-width:900px}.reading-list article{padding:20px 0;border-top:1px solid var(--line)}.reading-list article h3{margin:0 0 8px;font-size:21px}.reading-list p{max-width:800px}.reading-list a,.story-card a{color:var(--teal)}@media(max-width:720px){.story-grid{grid-template-columns:1fr}}</style>
-<details class="shell-section"><summary class="wrap">研究历程：论文与合作节点</summary><section class="shell-section" id="timeline"><div class="wrap"><div class="section-head"><div><h2>研究历程</h2></div><p>沿论文、项目与合作节点，了解研究问题怎样逐步发展；申请、发表与工业应用的时间分别理解。</p></div><div class="reading-list"><article><h3>1958—1959 · 申请与证书</h3><p>第117491号说明书记载六氟双酚A制备方法，由克鲁扬茨、陈庆云、甘巴里扬共同署名；申请日为1958年7月19日。 <a href="#line-a01">A01（全氟酮化学：六氟丙酮与双酚AF）</a></p></article><article><h3>1960 · 六氟丙酮第一报</h3><p>克鲁扬茨、陈庆云、甘巴里扬系统介绍六氟丙酮的多类反应，并报告双酚AF制备。<a href="topics/early-fluoroketones/index.html#a01-first-report">阅读第一报 →</a></p></article><article><h3>1960 · 含氟衍生物的反应</h3><p>含氟共轭体系论文以陈庆云为第一作者，与同年噁唑酮论文分列。<a href="#line-a01">A01（全氟酮化学：六氟丙酮与双酚AF）</a></p></article><article><h3>1960／1963 · 团队与项目</h3><p>回国加入氟材料研究团队，1963年随课题组调入上海。 <a href="#line-a02">A02（含氟单体、氟橡胶与氟油）</a></p></article><article><h3>1960 · 早期共同署名</h3><p>Rokhlin、Gambaryan、陈庆云、Knuniants共同研究含氟噁唑酮的制备与衍生转化。</p></article><article><h3>1966 · PFtB 的结构与性质</h3><p>四作者的原始论文围绕结构、反应和电子效应展开。<a href="#case-pftb">进入专题说明 →</a></p></article><article><h3>1978 · 制冷剂路线</h3><p>致冷剂小组报道F-115的制法，为F-115与F-22组成的既有制冷剂F-502提供了组分。<a href="topics/refrigerants/index.html#a05-deep-reading">工质制备与组分 →</a></p></article><article><h3>1980 · 团队原始研究</h3><p>全氟叔丁基碘进入偏氟乙烯调聚，与 1966 年研究分列。<a href="#line-a02">A02（含氟单体、氟橡胶与氟油）</a></p></article><article><h3>1981 · 具名厂试</h3><p>图注记录上海光明电镀厂测试。<a href="#line-a04">A04（F-53铬雾抑制剂）</a></p></article><article><h3>1982 · 同期报道</h3><p>《人民日报》记录技术并载历史测算。<a href="#line-a04">A04（F-53铬雾抑制剂）</a></p></article><article><h3>1984—1986 · 溶剂效应与含氟成键</h3><p>陈亚雄参与溶剂效应研究，杨震宇参与铜体系的含氟烯烃合成。<a href="topics/single-electron-transfer/index.html#a07-contributions">单电子转移与方法发展 →</a></p></article><article><h3>1989 · 一项试剂用途</h3><p>Qing-Yun Chen 与 Sheng-Wen Wu 报道甲酯在铜体系中的三氟甲基化用途。<a href="#case-reagent">查看书目和边界 →</a></p></article><article><h3>1998 · 合著论文</h3><p>甲酯用于具体甾体衍生物三氟甲基化。<a href="#line-a06">A06（磺酸酯、二氟卡宾与三氟甲基化）</a></p></article><article><h3>2000—2003 · 二氟卡宾前体合作</h3><p>陈庆云小组与Dolbier团队发展硅酯TFDA，其制备及含氟三元环应用进入《Organic Syntheses》。<a href="topics/chen-reagent/index.html#a06-tfda-cooperation">用二氟卡宾构建含氟三元环</a></p></article><article><h3>2001 · 原作者回顾</h3><p>陈庆云回顾 F53 研制及相关研究脉络；它不是每项具体技术路径的原始档案。<a href="#case-f53">查看回顾来源 →</a></p></article>
+<details class="shell-section"><summary class="wrap">研究历程：论文与合作节点</summary><section class="shell-section" id="timeline"><div class="wrap"><div class="section-head"><div><h2>研究历程</h2></div><p>沿论文、项目与合作节点，了解研究问题怎样逐步发展；申请、发表与工业应用的时间分别理解。</p></div><div class="reading-list"><article><h3>1958—1959 · 申请与证书</h3><p>第117491号说明书记载六氟双酚A制备方法，由克鲁扬茨、陈庆云、甘巴里扬共同署名；申请日为1958年7月19日。 <a href="#line-a01">A01（全氟酮化学：六氟丙酮与双酚AF）</a></p></article><article><h3>1960 · 六氟丙酮第一报</h3><p>克鲁扬茨、陈庆云、甘巴里扬系统介绍六氟丙酮的多类反应，并报告双酚AF制备。<a href="topics/early-fluoroketones/index.html#a01-first-report">阅读第一报 →</a></p></article><article><h3>1960 · 含氟衍生物的反应</h3><p>含氟共轭体系论文以陈庆云为第一作者，与同年噁唑酮论文分列。<a href="#line-a01">A01（全氟酮化学：六氟丙酮与双酚AF）</a></p></article><article><h3>1960／1963 · 团队与项目</h3><p>回国加入氟材料研究团队，1963年随课题组调入上海。 <a href="#line-a02">A02（含氟单体、氟橡胶与氟油）</a></p></article><article><h3>1960 · 早期共同署名</h3><p>Rokhlin、Gambaryan、陈庆云、Knuniants共同研究含氟噁唑酮的制备与衍生转化。</p></article><article><h3>1966 · PFtB 的结构与性质</h3><p>四作者的原始论文围绕结构、反应和电子效应展开。<a href="pftb/index.html#a03-contributions">阅读全氟叔丁基专题 →</a></p></article><article><h3>1978 · 制冷剂路线</h3><p>致冷剂小组报道F-115的制法，为F-115与F-22组成的既有制冷剂F-502提供了组分。<a href="topics/refrigerants/index.html#a05-deep-reading">工质制备与组分 →</a></p></article><article><h3>1980 · 团队原始研究</h3><p>全氟叔丁基碘进入偏氟乙烯调聚，与 1966 年研究分列。<a href="#line-a02">A02（含氟单体、氟橡胶与氟油）</a></p></article><article><h3>1981 · 具名厂试</h3><p>图注记录上海光明电镀厂测试。<a href="#line-a04">A04（F-53铬雾抑制剂）</a></p></article><article><h3>1982 · 同期报道</h3><p>《人民日报》记录技术并载历史测算。<a href="#line-a04">A04（F-53铬雾抑制剂）</a></p></article><article><h3>1984—1986 · 溶剂效应与含氟成键</h3><p>陈亚雄参与溶剂效应研究，杨震宇参与铜体系的含氟烯烃合成。<a href="topics/single-electron-transfer/index.html#a07-contributions">单电子转移与方法发展 →</a></p></article><article><h3>1989 · 一项试剂用途</h3><p>Qing-Yun Chen 与 Sheng-Wen Wu 报道甲酯在铜体系中的三氟甲基化用途。<a href="topics/chen-reagent/index.html#a06-source-notes">资料来源与名称说明 →</a></p></article><article><h3>1998 · 合著论文</h3><p>甲酯用于具体甾体衍生物三氟甲基化。<a href="#line-a06">A06（磺酸酯、二氟卡宾与三氟甲基化）</a></p></article><article><h3>2000—2003 · 二氟卡宾前体合作</h3><p>陈庆云小组与Dolbier团队发展硅酯TFDA，其制备及含氟三元环应用进入《Organic Syntheses》。<a href="topics/chen-reagent/index.html#a06-tfda-cooperation">用二氟卡宾构建含氟三元环</a></p></article><article><h3>2001 · 原作者回顾</h3><p>陈庆云回顾 F53 研制及相关研究脉络；它不是每项具体技术路径的原始档案。<a href="topics/f53/index.html#ref-cq-r04">陈庆云2001年回顾 →</a></p></article>
 <article><h3>2003—2008 · 氟烷基卟啉研究链</h3><p>直接氟烷基化、按位三氟甲基化、2006年稠合大环和2007年20π非芳香大环互相接续，2008年又拓展到N-confused卟啉。<a href="topics/fluoroporphyrins/index.html#fluoroalkylporphyrins">合成—环化—性质研究进程 →</a></p></article>
 <article><h3>2010 · 具名方法核查</h3><p>甾体三氟甲基化方法进入 Organic Syntheses，核查限所载方法。<a href="#line-a06">A06（磺酸酯、二氟卡宾与三氟甲基化）</a></p></article><article><h3>2020—2021 · 持续的共同研究</h3><p>脱氧氟化、磺酰氟合成和表面性质等论文按各自对象与合作者分开记录。<a href="#d03">查看合著研究 →</a></p></article><article><h3>2022 · 合著论文</h3><p>另报含三键的 18π 共轭大环。<a href="#line-a08">A08（交叉研究与晚年拓展）</a></p></article></div></div></section></details>
 
@@ -284,7 +301,7 @@
 <!-- AI_RESEARCH_HOME:END -->
 <section class="shell-section" id="evidence"><div class="wrap"><div class="section-head"><div><h2>资料与依据</h2></div><p>完整文献书目汇于页末；各专题直接展开科学问题、研究过程与合作故事。</p></div><p><a href="#references">主要参考资料</a> · <a href="#source-index">查阅原始文献</a> · <a href="pftb/index.html#sources">全氟叔丁基（PFtB）原文与后续引用</a> · <a href="research/index.html">AI辅助资料整理与研究</a></p></div></section>
 <!-- HERITAGE_SOURCES_BEGIN -->
-<details class="cq-display-history"><summary>研究的接续与后续用途</summary><section class="cq-display-reading-paths"><h2 id="reading-index">从早期研究到后续用途</h2><section class="shell-section" id="d01"><div class="wrap"><div class="section-head"><div><h2>早期国际文献与署名</h2></div><p>同一研究者在不同出版记录中可能有不同转写；仍需以年代、机构和合作者确认，不能自动合并同名作者。</p></div><div class="story-grid"><article class="story-card"><small>1960 · 六氟丙酮第一报</small><h3>基本反应与含氟二酚</h3><p>I. L. Knunyants、陈庆云、N. P. Gambaryan共同署名第一报。<a href="topics/early-fluoroketones/index.html#a01-first-report">第一报原文与成果 →</a></p></article><article class="story-card"><small>1960 · 原始档案书目</small><h3>噁唑酮及其亲核反应</h3><p>俄文档案中的作者为 E. M. Rokhlin、N. P. Gambaryan、Chen Qing-yun、I. L. Knuniants。</p></article><article class="story-card"><small>1962 · 出版社摘要与书目</small><h3>六氟丙酮的若干反应</h3><p>论文作者署名包括 I. I. Knunyants、N. P. Gambaryan、Ch’en Ch’ing-yun、E. M. Rokhlin；摘要讨论六氟丙酮反应和亲电性。</p></article><article class="story-card"><small>1966 · 共同综述</small><h3>含氟酮羰基反应</h3><p>国际期刊共同综述的作者包括 N. P. Gambaryan 等及 Chen Ching-yun；其参考文献列出 1960 年学位论文。</p></article></div></div></section><section class="shell-section band" id="d02"><div class="wrap"><div class="section-head"><div><h2>从合作到复核、评价与采用</h2></div><p>发表、合作、复核、评价和采用是不同关系；每个案例只说明它实际支持的范围。</p></div><div id="d02-filters" hidden=""><div role="group" aria-label="筛选证据类型" class="filter-row"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="发表" aria-pressed="false">发表</button><button type="button" data-filter="合作" aria-pressed="false">合作</button><button type="button" data-filter="复核" aria-pressed="false">复核</button><button type="button" data-filter="评价" aria-pressed="false">评价</button><button type="button" data-filter="采用" aria-pressed="false">采用</button></div><p id="d02-status" role="status" aria-live="polite"></p></div><div class="reading-list" id="d02-list"><article data-types="发表 合作"><h3>共同发表与国际合作 · 2000</h3><p>F. Tian、W. R. Dolbier Jr与Q.-Y. Chen等共同报道TFDA作为二氟卡宾来源。TFDA是硅酯，与甲酯MFSDA分别理解。 <a href="https://pubmed.ncbi.nlm.nih.gov/10814377/" rel="noopener noreferrer" target="_blank">查看记录 ↗</a></p></article><article data-types="发表 合作 复核"><h3>具名复核 · 2003</h3><p>Dolbier、F. Tian、J.-X. Duan、Q.-Y. Chen提交的TFDA方法，由Victoria D. Bock、David P. Richardson、Steven Wolff独立核查。核查限于原文方法，不代表全面工业验证。 <a href="https://orgsyn.org/demo.aspx?prep=v80p0172" rel="noopener noreferrer" target="_blank">查看条目 ↗</a></p></article><article data-types="发表 评价"><h3>外部评述 · 2017</h3><p>Sarah L. Clarke和Gerard P. McGlacken专题评述MFSDA，使其合成用途继续成为后续讨论的对象；评述与独立实验采用分别理解。 <a href="https://research.ucc.ie/en/publications/methyl-fluorosulfonyldifluoroacetate-mfsda-an-underutilised-reage/" rel="noopener noreferrer" target="_blank">查看文献 →</a></p></article><article data-types="发表 合作 评价"><h3>国际合著评价 · 2021</h3><p>2021年国际合著方法总览介绍1989年工作。该综述包含中国合作者，其评述与完全独立团队的实验复核分别理解。 <a href="https://www.nature.com/articles/s43586-021-00042-1" rel="noopener noreferrer" target="_blank">查看文献 →</a></p></article><article data-types="发表 采用"><h3>实际后续采用 · 2025</h3><p>Jiyoon Song、Vikas R. Aswar、Dnyandev B. Jarhad、Lak Shin Jeong把陈试剂用于核苷糖环三氟甲基化。该新方法归后续作者，并不直接证明临床有效或商业化。 <a href="https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/" rel="noopener noreferrer" target="_blank">查看成果记录 ↗</a></p></article></div><p id="d02-empty" hidden="">此类别暂无条目；可选择“全部”恢复。</p></div></section><section class="shell-section" id="d03"><div class="wrap"><div class="section-head"><div><h2>晚年研究仍在展开</h2></div><p>以下为陈庆云参与的共同研究，分别连接含氟分子构建、反应性与性质问题。 </p></div><div class="story-grid"><article class="story-card"><small>2020</small><h3>含 OCF₂ 单元的脱氧氟化试剂</h3><p>Shiyu Zhao 等与 Yong Guo、Chengying Wu、Qing-Yun Chen 合著，研究由特定含氟醚羧酸衍生的试剂。副产物利用或原位生成不等于已证明绿色或无害。</p></article><article class="story-card"><small>2020</small><h3>芳基磺酰氟的一种合成</h3><p>Yongan Liu 等、Qing-Yun Chen 与 Chao Liu 共同报道一种具体构件方法；不据此将整个 SuFEx 领域或药物应用归为其发明。</p></article><article class="story-card"><small>2021</small><h3>多类含氧底物的脱氧氟化</h3><p>Shiyu Zhao、Yong Guo等与Qing-Yun Chen共同研究含CF₂O单元的全氟醚羧酸钾盐，拓展多类含氧底物的脱氧氟化；该体系不代表处理任意含氟废物的通用技术。 </p></article><article class="story-card"><small>2021</small><h3>含氟醚链氧化胺的表面性质</h3><p>Longhao Dai 等、Yong Guo 与 Qing-Yun Chen 的共同论文比较相关物质的表面性质。表面表现不能推导低毒或全生命周期安全。</p></article></div></div></section><section class="shell-section band" id="d04"><div class="wrap"><div class="section-head"><div><h2>试剂与后来的用途</h2></div><p>甲酯、酸型和硅酯分开；同一实体的新用途不自动证明引用关系或方法继承。</p></div><div class="reading-list"><article><h3>甲酯的早期用途 · 1989</h3><p>陈庆云与 S.-W. Wu 报道铜体系中的三氟甲基化用途。<a href="#case-reagent">查看文献 →</a></p></article><article><h3>后来方法 · 2016 和 2025</h3><p>2016年，Wei Yu、Xiu-Hua Xu、Feng-Ling Qing用甲酯MFSDA开展可见光自由基二氟烷基化；2025年首尔大学团队把该试剂用于核苷糖环研究。这些新方法属于相应后续作者。 <a href="https://pubs.acs.org/doi/10.1021/acs.orglett.6b02580" rel="noopener noreferrer" target="_blank">查看文献 →</a><a href="https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/" rel="noopener noreferrer" target="_blank">查看文献 →</a></p></article><article><h3>酸型试剂与工艺 · 2024</h3><p>Pablo J. Cabrera、Christophe Allais等的工艺研究使用酸型试剂，与甲酯MFSDA分别理解；其方法与放大结果归该论文作者。 <a href="https://pubs.acs.org/doi/10.1021/acs.oprd.3c00493" rel="noopener noreferrer" target="_blank">查看论文 ↗</a></p></article><article><h3>同名甲酯的电池研究 · 2026</h3><p>Xue Li、Yuxin Rao等研究以MFSDA名称介绍的电解液添加剂。用途归2026年作者；名称对应不能单独证明结构同一、直接方法传承、量产或普遍安全。 <a href="https://publikationen.bibliothek.kit.edu/1000197061" rel="noopener noreferrer" target="_blank">查看机构记录 ↗</a></p></article></div></div></section></section><!-- AI_RESEARCH_FUTURE:BEGIN -->
+<details class="cq-display-history"><summary>研究的接续与后续用途</summary><section class="cq-display-reading-paths"><h2 id="reading-index">从早期研究到后续用途</h2><section class="shell-section" id="d01"><div class="wrap"><div class="section-head"><div><h2>早期国际文献与署名</h2></div><p>同一研究者在不同出版记录中可能有不同转写；仍需以年代、机构和合作者确认，不能自动合并同名作者。</p></div><div class="story-grid"><article class="story-card"><small>1960 · 六氟丙酮第一报</small><h3>基本反应与含氟二酚</h3><p>I. L. Knunyants、陈庆云、N. P. Gambaryan共同署名第一报。<a href="topics/early-fluoroketones/index.html#a01-first-report">第一报原文与成果 →</a></p></article><article class="story-card"><small>1960 · 原始档案书目</small><h3>噁唑酮及其亲核反应</h3><p>俄文档案中的作者为 E. M. Rokhlin、N. P. Gambaryan、Chen Qing-yun、I. L. Knuniants。</p></article><article class="story-card"><small>1962 · 出版社摘要与书目</small><h3>六氟丙酮的若干反应</h3><p>论文作者署名包括 I. I. Knunyants、N. P. Gambaryan、Ch’en Ch’ing-yun、E. M. Rokhlin；摘要讨论六氟丙酮反应和亲电性。</p></article><article class="story-card"><small>1966 · 共同综述</small><h3>含氟酮羰基反应</h3><p>国际期刊共同综述的作者包括 N. P. Gambaryan 等及 Chen Ching-yun；其参考文献列出 1960 年学位论文。</p></article></div></div></section><section class="shell-section band" id="d02"><div class="wrap"><div class="section-head"><div><h2>从合作到复核、评价与采用</h2></div><p>发表、合作、复核、评价和采用是不同关系；每个案例只说明它实际支持的范围。</p></div><div id="d02-filters" hidden=""><div role="group" aria-label="筛选证据类型" class="filter-row"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="发表" aria-pressed="false">发表</button><button type="button" data-filter="合作" aria-pressed="false">合作</button><button type="button" data-filter="复核" aria-pressed="false">复核</button><button type="button" data-filter="评价" aria-pressed="false">评价</button><button type="button" data-filter="采用" aria-pressed="false">采用</button></div><p id="d02-status" role="status" aria-live="polite"></p></div><div class="reading-list" id="d02-list"><article data-types="发表 合作"><h3>共同发表与国际合作 · 2000</h3><p>F. Tian、W. R. Dolbier Jr与Q.-Y. Chen等共同报道TFDA作为二氟卡宾来源。TFDA是硅酯，与甲酯MFSDA分别理解。 <a href="https://pubmed.ncbi.nlm.nih.gov/10814377/" rel="noopener noreferrer" target="_blank">查看记录 ↗</a></p></article><article data-types="发表 合作 复核"><h3>具名复核 · 2003</h3><p>Dolbier、F. Tian、J.-X. Duan、Q.-Y. Chen提交的TFDA方法，由Victoria D. Bock、David P. Richardson、Steven Wolff独立核查。核查限于原文方法，不代表全面工业验证。 <a href="https://orgsyn.org/demo.aspx?prep=v80p0172" rel="noopener noreferrer" target="_blank">查看条目 ↗</a></p></article><article data-types="发表 评价"><h3>外部评述 · 2017</h3><p>Sarah L. Clarke和Gerard P. McGlacken专题评述MFSDA，使其合成用途继续成为后续讨论的对象；评述与独立实验采用分别理解。 <a href="https://research.ucc.ie/en/publications/methyl-fluorosulfonyldifluoroacetate-mfsda-an-underutilised-reage/" rel="noopener noreferrer" target="_blank">查看文献 →</a></p></article><article data-types="发表 合作 评价"><h3>国际合著评价 · 2021</h3><p>2021年国际合著方法总览介绍1989年工作。该综述包含中国合作者，其评述与完全独立团队的实验复核分别理解。 <a href="https://www.nature.com/articles/s43586-021-00042-1" rel="noopener noreferrer" target="_blank">查看文献 →</a></p></article><article data-types="发表 采用"><h3>实际后续采用 · 2025</h3><p>Jiyoon Song、Vikas R. Aswar、Dnyandev B. Jarhad、Lak Shin Jeong把陈试剂用于核苷糖环三氟甲基化。该新方法归后续作者，并不直接证明临床有效或商业化。 <a href="https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/" rel="noopener noreferrer" target="_blank">查看成果记录 ↗</a></p></article></div><p id="d02-empty" hidden="">此类别暂无条目；可选择“全部”恢复。</p></div></section><section class="shell-section" id="d03"><div class="wrap"><div class="section-head"><div><h2>晚年研究仍在展开</h2></div><p>以下为陈庆云参与的共同研究，分别连接含氟分子构建、反应性与性质问题。 </p></div><div class="story-grid"><article class="story-card"><small>2020</small><h3>含 OCF₂ 单元的脱氧氟化试剂</h3><p>Shiyu Zhao 等与 Yong Guo、Chengying Wu、Qing-Yun Chen 合著，研究由特定含氟醚羧酸衍生的试剂。副产物利用或原位生成不等于已证明绿色或无害。</p></article><article class="story-card"><small>2020</small><h3>芳基磺酰氟的一种合成</h3><p>Yongan Liu 等、Qing-Yun Chen 与 Chao Liu 共同报道一种具体构件方法；不据此将整个 SuFEx 领域或药物应用归为其发明。</p></article><article class="story-card"><small>2021</small><h3>多类含氧底物的脱氧氟化</h3><p>Shiyu Zhao、Yong Guo等与Qing-Yun Chen共同研究含CF₂O单元的全氟醚羧酸钾盐，拓展多类含氧底物的脱氧氟化；该体系不代表处理任意含氟废物的通用技术。 </p></article><article class="story-card"><small>2021</small><h3>含氟醚链氧化胺的表面性质</h3><p>Longhao Dai 等、Yong Guo 与 Qing-Yun Chen 的共同论文比较相关物质的表面性质。表面表现不能推导低毒或全生命周期安全。</p></article></div></div></section><section class="shell-section band" id="d04"><div class="wrap"><div class="section-head"><div><h2>试剂与后来的用途</h2></div><p>甲酯、酸型和硅酯分开；同一实体的新用途不自动证明引用关系或方法继承。</p></div><div class="reading-list"><article><h3>甲酯的早期用途 · 1989</h3><p>陈庆云与 S.-W. Wu 报道铜体系中的三氟甲基化用途。<a href="topics/chen-reagent/index.html#refs">陈试剂专题参考资料 →</a></p></article><article><h3>后来方法 · 2016 和 2025</h3><p>2016年，Wei Yu、Xiu-Hua Xu、Feng-Ling Qing用甲酯MFSDA开展可见光自由基二氟烷基化；2025年首尔大学团队把该试剂用于核苷糖环研究。这些新方法属于相应后续作者。 <a href="https://pubs.acs.org/doi/10.1021/acs.orglett.6b02580" rel="noopener noreferrer" target="_blank">查看文献 →</a><a href="https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/" rel="noopener noreferrer" target="_blank">查看文献 →</a></p></article><article><h3>酸型试剂与工艺 · 2024</h3><p>Pablo J. Cabrera、Christophe Allais等的工艺研究使用酸型试剂，与甲酯MFSDA分别理解；其方法与放大结果归该论文作者。 <a href="https://pubs.acs.org/doi/10.1021/acs.oprd.3c00493" rel="noopener noreferrer" target="_blank">查看论文 ↗</a></p></article><article><h3>同名甲酯的电池研究 · 2026</h3><p>Xue Li、Yuxin Rao等研究以MFSDA名称介绍的电解液添加剂。用途归2026年作者；名称对应不能单独证明结构同一、直接方法传承、量产或普遍安全。 <a href="https://publikationen.bibliothek.kit.edu/1000197061" rel="noopener noreferrer" target="_blank">查看机构记录 ↗</a></p></article></div></div></section></section><!-- AI_RESEARCH_FUTURE:BEGIN -->
 <section class="shell-section" id="d05"><div class="wrap"><div class="section-head"><div><h2>从已有研究提出后续问题</h2></div><p>先梳理已有专业研究，再核对原始材料与可检验的问题；候选设想须经过查新和方法论证。</p></div><p>陈试剂的既有机理研究与近期回顾均保留原作者和核查层级，具体对照与待核事项见<a href="research/index.html#ai-a06">A06（磺酸酯、二氟卡宾与三氟甲基化）研究资料</a>。</p></div></section></details>
 <!-- AI_RESEARCH_FUTURE:END -->
 <section class="shell-section band" id="about"><div class="wrap"><div class="section-head"><div><h2>关于平台</h2></div><p>本平台纪念陈庆云院士，介绍其生平、开拓性成就与科学精神，保存原始文献和合作记录。平台新增AI辅助整理与研究另设专区。</p></div><div class="reading-list"><article><h3>内容范围</h3><p>各专题保留原作者与参考资料；原始成果、后续用途和平台AI资料整理分别呈现。</p></article><article><h3>资料维护</h3><p>平台围绕陈庆云院士的生平、学术成果与传承整理资料，保存原始成果与合作记录。</p></article><article><h3>反馈与资料使用</h3><p>若发现错配，请保存对应页面与来源位置，通过实际维护渠道交给维护者核对。本网站不提供线上提交接口，也不复制未经授权的论文全文或人物材料。</p></article></div></div></section>

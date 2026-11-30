@@ -57,6 +57,7 @@ import a07_biography_followup_publication as a07_biography_followup
 import a07_biography_site_publication as a07_biography_site
 import home_major_achievements_publication as home_major_achievements
 import home_biography_publication as home_biography
+import home_research_lines_publication as home_research_lines
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -166,7 +167,8 @@ def _previous(root):
                  (a07_biography_followup, a07_biography_followup.V96_ADDITIONS),
                  (a07_biography_site, a07_biography_site.V97_ADDITIONS),
                  (home_major_achievements, home_major_achievements.V98_ADDITIONS),
-                 (home_biography, home_biography.V99_ADDITIONS))
+                 (home_biography, home_biography.V99_ADDITIONS),
+                 (home_research_lines, home_research_lines.V100_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
