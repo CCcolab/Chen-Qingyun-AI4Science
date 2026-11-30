@@ -83,8 +83,9 @@ AI帮助后人阅读和关联原始资料，并从具体科学问题出发，支
 
 ## 参考资料
 
-本平台实际参考的主要图书、机构网站、原文档案与文献数据库如下。具体论文、页码及核读范围见各条资料引用。
+本平台实际参考的主要图书、机构网站、原文档案与文献数据库如下。具体论文、页码及核读范围见各条资料引用。[各专题参考资料入口](https://cccolab.github.io/Chen-Qingyun-AI4Science/#references)
 
+- **国际报道与人物回顾**：[Ann M. Thayer，*Fabulous Fluorine*](https://pubsapp.acs.org/email/cen/html/060606071341.html)（美国化学会 C&EN，2006年） · [刘超、郭勇、肖吉昌，*The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry*](https://www.sciencedirect.com/science/article/pii/S2451929423005739)（*Chem*，2024年）。
 - **传记**：朱晶、刘超：《氟缘笃志：陈庆云传》。用于生平、研究历程、合作与育人故事；具体页码见各条引文。
 - **中国科学院网站**：[陈庆云人物专题](https://www.cas.cn/zt/rwzt/2024qm/202403/t20240328_5010119.shtml) · [“上海氟”，何以为？](https://www.cas.cn/zt/kjzt/kjzlzqzl/kjzlzq/202406/t20240621_5022275.shtml)。用于机构介绍、历史回顾与学术评价，注明报道来源和语境。
 - **中国科学院上海有机化学研究所**：[陈庆云院士纪念专题](https://sioc.cas.cn/dncqy/)。用于生平、图集、学术活动及机构回顾。
