@@ -1,0 +1,166 @@
+{
+  "schema_version": "106.0",
+  "presentation_id": "PLATFORM-INTERNATIONAL-COVERAGE-BIOGRAPHY-20261130-v106",
+  "publication_kind": "international_coverage_biography",
+  "previous_presentation_commit": "26376cc17124f5ab743ee2b12b2c3bc92191b588",
+  "changed_html_paths": [
+    "people/index.html",
+    "pftb/index.html",
+    "topics/chen-reagent/index.html",
+    "topics/f53/index.html",
+    "topics/fluoroporphyrins/index.html",
+    "topics/single-electron-transfer/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v105.json",
+    "sha256": "42273af04ed35533dad6e506889a8f8bc2d9c223a8110d14f6df826a91fc06c6",
+    "presentation_id": "PLATFORM-INTERNATIONAL-COVERAGE-20261130-v105"
+  },
+  "change_reason": "发布前逐条对照《氟缘笃志：陈庆云传》，补齐传记页码、2001年芳环论文与2009年异卟啉后续论文的引据。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "2b01e2122bdaba8bd8bddad868ff2e6ac7bc56153eb9708b9f784355f734313f",
+      "old_bytes": 14867,
+      "new_sha256": "9d96c968b5ea7b4e9bf97aca2a410bde407e255f12a109ed98150edad9b4f1fb",
+      "new_bytes": 15057,
+      "edits": [
+        {
+          "old_offset": 3726,
+          "replacement": 0
+        },
+        {
+          "old_offset": 10591,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "0666017746e8ea5e68366691b3c727042fb087bdea68392133ebfad6c004cb5f",
+      "old_bytes": 27773,
+      "new_sha256": "87a08b6eb903fd4d82469abceb69f5b26ffd27f1dcc64a5b2d99687aa10450b0",
+      "new_bytes": 27883,
+      "edits": [
+        {
+          "old_offset": 24689,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "site/pftb/index.html",
+      "old_sha256": "da0b8f6418cce55840563e7f62e70ec44fa18e4843f16d61939febb49f94540f",
+      "old_bytes": 134883,
+      "new_sha256": "eb3f8affd18e7da5a45c4d7730040a10b2e4571dacaa6be541d376ca793467b6",
+      "new_bytes": 134988,
+      "edits": [
+        {
+          "old_offset": 96211,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "feaf68ecb075ff815ab5c50ecf475850e2cc13bd63dcff97dc8a56fd2b86ffa3",
+      "old_bytes": 36778,
+      "new_sha256": "dfe6f2a636009e0c5b9d6ec8215d1c2dc320f9d4836f41d5d6d27afc67f4581a",
+      "new_bytes": 36836,
+      "edits": [
+        {
+          "old_offset": 27123,
+          "replacement": 4
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "f79488d23fab26ea9837a17c896e469d0b2da5557377341efe3ad7b4a3b4a240",
+      "old_bytes": 38446,
+      "new_sha256": "2d6a77f574de7e3a5b58d9ef7a93d948535eaca1c06fc5ead17c3d3b3acfec58",
+      "new_bytes": 38574,
+      "edits": [
+        {
+          "old_offset": 37536,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoroporphyrins/index.html",
+      "old_sha256": "78a5e54efaffa874010a63759a8565b32a81b0ede087119d87e7c4fcd936641b",
+      "old_bytes": 30787,
+      "new_sha256": "8da00f780ba3f1519472785e1b33694fdd78aa36fe5f2e5f6f2e77d00f76afc3",
+      "new_bytes": 31191,
+      "edits": [
+        {
+          "old_offset": 16381,
+          "replacement": 6
+        },
+        {
+          "old_offset": 28379,
+          "replacement": 7
+        }
+      ]
+    },
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "409c6057511d41a2f745d275be4ee376f631eb0064530b02d388a3afad6882ca",
+      "old_bytes": 38158,
+      "new_sha256": "e85d9c774366531d540c379ac3c278cf766d215ebfd1f0570f912a05f1a2ae43",
+      "new_bytes": 38232,
+      "edits": [
+        {
+          "old_offset": 28353,
+          "replacement": 8
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import international_coverage_biography_publication as international_coverage_biography\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (international_coverage_biography, international_coverage_biography.V105_ADDITIONS)"
+    },
+    {
+      "old": "",
+      "new": "第87页记八十华诞时的同行贺信，第119页年表记《有机化学》主编等学术服务经历。"
+    },
+    {
+      "old": "",
+      "new": "第42–45页记课题起点、研究和合作分工，附录二第124页第10条著录中文原论文。"
+    },
+    {
+      "old": "、甲酯用途与",
+      "new": "及甲酯用途。第67–69页具体记述陈庆云与吴生文的工作和"
+    },
+    {
+      "old": "页、第60–63页、第69页、第88页、第116页",
+      "new": "、60–63、69、88、116页。第60页梳理F-53中间体和三个研究组的后续工作，第88页记陈庆云回顾工业路线如何带出二氟卡宾和三氟甲基化研究"
+    },
+    {
+      "old": "在研究无中心金属的20π反芳香异卟啉时，在参考文献第3、4条引述了刘超、沈冬梅与陈庆云的2007年论文，以及陈庆云参与的2009年后续论文。两项工作所表征的分子不同，2007年的鞍形大环仍按原论文称为非芳香性。<a href=\"#ref-a08-sugimura2022\">2022年论文与参考文献",
+      "new": "研究无中心金属的20π反芳香异卟啉，并引用刘超、沈冬梅与陈庆云的2007年论文，以及陈晓光等的2009年后续论文。2022年的反芳香性结论对应该论文研究的新分子。陈庆云团队2007年分离的鞍形大环，经原作者表征为20π非芳香性。<a href=\"#ref-a08-sugimura2022\">2022年论文与参考文献</a> · <a href=\"#ref-a08-isophlorin2009\">2009年后续论文"
+    },
+    {
+      "old": "",
+      "new": "<li id=\"ref-a08-isophlorin2009\">Xiao-Guang Chen、Chao Liu、Dong-Mei Shen、Qing-Yun Chen。<a href=\"https://doi.org/10.1055/s-0029-1217012\">N-Substitution Reactions of 20-π-Electron β-Tetrakis(trifluoromethyl)-meso-tetraphenylporphyrin</a>。Synthesis，2009(22)：3860–3868。传记附录二第149页第239条。</li>\n"
+    },
+    {
+      "old": "，第141页论著目录第177项",
+      "new": "。附录二第139页第159条著录2001年芳环论文，第141页第177条著录2004年溶剂效应论文"
+    }
+  ]
+}
