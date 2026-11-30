@@ -1,0 +1,141 @@
+{
+  "schema_version": "104.0",
+  "presentation_id": "PLATFORM-HOME-EQUAL-RESEARCH-CARDS-20261130-v104",
+  "publication_kind": "home_equal_research_cards",
+  "previous_presentation_commit": "c4030f47b3c72023e7cd79f9cd8f4dff47d15c29",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v103.json",
+    "sha256": "b350bb4579855b213ba214f988f64e8f038bdfdd77249be430af761e416145d7",
+    "presentation_id": "PLATFORM-HOME-RESEARCH-LINES-NAVIGATION-20261130-v103"
+  },
+  "change_reason": "首页九条成果线使用同一组等宽卡片，统一生平板块与成果线板块的字体、字号和配色。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "5bb8912fa62fa003f5c33446e6b257384858aee306311d6182c54e40846ed8a4",
+      "old_bytes": 14887,
+      "new_sha256": "53e6fd80c712a38c826be701df0f16efe5c57473b91e2b70ee551bbd860aeb7b",
+      "new_bytes": 14864,
+      "edits": [
+        {
+          "old_offset": 3235,
+          "replacement": 0
+        },
+        {
+          "old_offset": 3733,
+          "replacement": 1
+        },
+        {
+          "old_offset": 5176,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "b0e6746aa4e5544e700f6570deb62a3b2621d36a9704a59e4d8902ba48735652",
+      "old_bytes": 14555,
+      "new_sha256": "3e0a12677322a52d82317b9ea1d45bdd7c4e430cdd69e2bb96562133ecbf9fb0",
+      "new_bytes": 14717,
+      "edits": [
+        {
+          "old_offset": 3584,
+          "replacement": 3
+        },
+        {
+          "old_offset": 10279,
+          "replacement": 4
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "81dc37d90c93fadfbe327931672933ebc949d3bad74902cb606929ae518555b7",
+      "old_bytes": 213775,
+      "new_sha256": "db72f2d72e0b8b34987d6ef82678c1c02b4e06f77a48f689c32a93f0edb24356",
+      "new_bytes": 213633,
+      "edits": [
+        {
+          "old_offset": 5717,
+          "replacement": 5
+        },
+        {
+          "old_offset": 6244,
+          "replacement": 6
+        },
+        {
+          "old_offset": 6669,
+          "replacement": 7
+        },
+        {
+          "old_offset": 6809,
+          "replacement": 8
+        },
+        {
+          "old_offset": 26498,
+          "replacement": 9
+        },
+        {
+          "old_offset": 34519,
+          "replacement": 10
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "    community = one((n for n in science.nodes() if n.attrs.get('id') == 'group-community'),\n                    'A09 heritage entry')\n",
+      "new": ""
+    },
+    {
+      "old": "container = community if number == 'A09' else grid\n        if card.parent is not container:\n            raise ValueError(number+' must appear in its research or heritage containe",
+      "new": "if card.parent is not grid:\n            raise ValueError(number+' must appear in the shared homepage grid')\n        if number == 'A09':\n            one((n for n in card.nodes() if n.attrs.get('id') == 'group-community'),\n                'A09 heritage compatibility ancho"
+    },
+    {
+      "old": "",
+      "new": "'group-community', "
+    },
+    {
+      "old": "",
+      "new": "import home_equal_research_cards_publication as home_equal_research_cards\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_equal_research_cards, home_equal_research_cards.V103_ADDITIONS)"
+    },
+    {
+      "old": ",.home-line-card h3",
+      "new": ""
+    },
+    {
+      "old": "{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}\n.home-biography",
+      "new": ",.home-line-card .home-line-category{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}\n.home-biography h3,.home-research-lines"
+    },
+    {
+      "old": "",
+      "new": ",.home-lines-nav"
+    },
+    {
+      "old": "research-lines :is(h2,h3){text-wrap:balance}\n.home-line-heritage{margin-top:12px;background:#e3efe9}\n.home-line-card .home-line-category{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}\n.home-lines-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin:1rem 0 0;font-size:.9rem",
+      "new": "line-card h3 a{color:inherit}\n@media(min-width:1080px){.home-lines-grid{grid-template-columns:repeat(3,minmax(0,1fr))}"
+    },
+    {
+      "old": " role=\"group\" aria-label=\"八条科研成果线\"",
+      "new": ""
+    },
+    {
+      "old": "</div>\n    <div id=\"group-community\">\n      <article class=\"case home-line-card home-line-heritage\" id=\"line-a09\"",
+      "new": "  <article class=\"case home-line-card\" id=\"line-a09\">\n        <span class=\"home-line-alias\" id=\"group-community\" aria-hidden=\"true\"></span"
+    }
+  ]
+}

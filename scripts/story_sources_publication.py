@@ -60,6 +60,7 @@ import home_biography_publication as home_biography
 import home_research_lines_publication as home_research_lines
 import home_research_lines_layout_publication as home_research_lines_layout
 import home_research_lines_navigation_publication as home_research_lines_navigation
+import home_equal_research_cards_publication as home_equal_research_cards
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -172,7 +173,8 @@ def _previous(root):
                  (home_biography, home_biography.V99_ADDITIONS),
                  (home_research_lines, home_research_lines.V100_ADDITIONS),
                  (home_research_lines_layout, home_research_lines_layout.V101_ADDITIONS),
-                 (home_research_lines_navigation, home_research_lines_navigation.V102_ADDITIONS))
+                 (home_research_lines_navigation, home_research_lines_navigation.V102_ADDITIONS),
+                 (home_equal_research_cards, home_equal_research_cards.V103_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

@@ -98,16 +98,16 @@ def inspect_home_line_cards(site, science, registry):
     """Validate the homepage cards that combine the directory and achievement summaries."""
     grid = one((n for n in science.nodes() if 'home-lines-grid' in n.attrs.get('class', '').split()),
                'Research line grid')
-    community = one((n for n in science.nodes() if n.attrs.get('id') == 'group-community'),
-                    'A09 heritage entry')
     cards = [n for n in science.nodes() if n.tag == 'article' and
              'home-line-card' in n.attrs.get('class', '').split()]
     if [n.attrs.get('id') for n in cards] != ['line-'+number.lower() for number in LINES]:
         raise ValueError('Consolidated cards must be ordered A01–A09')
     for number, card, line in zip(LINES, cards, registry):
-        container = community if number == 'A09' else grid
-        if card.parent is not container:
-            raise ValueError(number+' must appear in its research or heritage container')
+        if card.parent is not grid:
+            raise ValueError(number+' must appear in the shared homepage grid')
+        if number == 'A09':
+            one((n for n in card.nodes() if n.attrs.get('id') == 'group-community'),
+                'A09 heritage compatibility anchor')
         heading = one((n for n in card.nodes() if n.tag == 'h3'), number+' card heading')
         entry = one(links(heading), number+' card heading link')
         path, fragment = destination(site, 'index.html', entry)
@@ -126,7 +126,7 @@ def inspect_home_line_cards(site, science, registry):
     one((a for a in links(science) if destination(site, 'index.html', a) == (DIRECTORY, '')),
         'Complete topic-directory link')
     return {'achievement_preview_lines': LINES[:8], 'heritage_entry': 'A09',
-            'compatibility_anchors': ['topic-preview', 'overview', *LEGACY_ARCHIVES],
+            'compatibility_anchors': ['topic-preview', 'overview', 'group-community', *LEGACY_ARCHIVES],
             'directory_layout': 'consolidated-homepage-cards'}
 
 
