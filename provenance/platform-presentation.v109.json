@@ -1,0 +1,216 @@
+{
+  "schema_version": "109.0",
+  "presentation_id": "PLATFORM-INTERNATIONAL-COVERAGE-ACCESS-20261130-v109",
+  "publication_kind": "international_coverage_access",
+  "previous_presentation_commit": "2a697847462cb5ade784816dcd348eae070740c4",
+  "changed_html_paths": [
+    "topics/chen-reagent/index.html",
+    "topics/fluoroporphyrins/index.html",
+    "topics/single-electron-transfer/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v108.json",
+    "sha256": "ded2519766851bee82026082de78a46e29077030c3ff3231098601e1bfbbd03c",
+    "presentation_id": "PLATFORM-INTERNATIONAL-COVERAGE-LINK-REVIEW-20261130-v108"
+  },
+  "change_reason": "核对两篇三氟甲基化综述的全文访问权限与原文页码，补齐同一反应的公开出处，并明确图式16的大学机构库下载入口。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "d036987089a542433048ed040ab57ac31929cd8203699b544dc703979e96b1ef",
+      "old_bytes": 15449,
+      "new_sha256": "4e6125405ff49c9bbe77aca27b0a8671c2d796daeb95dbdbb9456943988840e1",
+      "new_bytes": 15627,
+      "edits": [
+        {
+          "old_offset": 3996,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "62177149e8c5d9d30fb9900351bd746d5bcf8451267b1b8d63027ef4b4790e63",
+      "old_bytes": 41325,
+      "new_sha256": "7840d61ebf899d4181a5302bfa2a3dadfd9f0aaa5f6014a0422d19161e7ad848",
+      "new_bytes": 42072,
+      "edits": [
+        {
+          "old_offset": 25106,
+          "replacement": 1
+        },
+        {
+          "old_offset": 25616,
+          "replacement": 2
+        },
+        {
+          "old_offset": 32472,
+          "replacement": 3
+        },
+        {
+          "old_offset": 32601,
+          "replacement": 4
+        },
+        {
+          "old_offset": 32757,
+          "replacement": 5
+        },
+        {
+          "old_offset": 37472,
+          "replacement": 6
+        },
+        {
+          "old_offset": 37570,
+          "replacement": 7
+        },
+        {
+          "old_offset": 37724,
+          "replacement": 8
+        },
+        {
+          "old_offset": 38210,
+          "replacement": 9
+        },
+        {
+          "old_offset": 38530,
+          "replacement": 10
+        },
+        {
+          "old_offset": 39500,
+          "replacement": 11
+        },
+        {
+          "old_offset": 39582,
+          "replacement": 12
+        },
+        {
+          "old_offset": 39640,
+          "replacement": 13
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoroporphyrins/index.html",
+      "old_sha256": "694172ee7ea2b9025c5612c8676b6c8650ced6107ab71db2f0eee614a03846e4",
+      "old_bytes": 33688,
+      "new_sha256": "1446b87748c707efda7e5d4d01fd2f3bae3e122cef61769b7931ffaddf9aac1b",
+      "new_bytes": 33817,
+      "edits": [
+        {
+          "old_offset": 26344,
+          "replacement": 14
+        },
+        {
+          "old_offset": 26494,
+          "replacement": 15
+        },
+        {
+          "old_offset": 26669,
+          "replacement": 16
+        }
+      ]
+    },
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "c02d3ed12072d557842f7eb3b8a2d8dc1e2b5e7dd9b388fb6f11cc19eabf52c4",
+      "old_bytes": 38626,
+      "new_sha256": "6e42ed2103b1abfac54cdf4abccdafd9d66ed3f4eab2f83da910a34174ffaa68",
+      "new_bytes": 38755,
+      "edits": [
+        {
+          "old_offset": 33702,
+          "replacement": 17
+        },
+        {
+          "old_offset": 34044,
+          "replacement": 18
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha\n\n\nMANIFEST = 'provenance/platform-presentation.v50.json'\nMANIFEST_SHA256 = '1d392c6af7f1ff6d2d226570fc363502559ff934d1ac14133515635a04e53f3f'\nPRESENTATION_ID = 'PLATFORM-STORY-SOURCES-20261119-v50'\nPREDECESSOR = '8a99ea44f5deb956041e9ff5720d29bfd10c4d94'\nSTORY = 'people/stories/index.html'\nCHANGED_FILES = {'site/'+STORY, 'scripts/a01_publication_contract.py', 'scripts/check_site.py'}\n_projections = {}\n\n\ndef _manifest(root, path=MANIFEST, digest=MANIFEST_SHA256, html_paths=(STORY,), files=CHANGED_FILES):\n    raw = _file(root, path).read_bytes()\n    if _sha(raw) != digest:\n        raise ValueError('Page revision manifest differs from the reviewed changes: '+path)\n    data = json.loads(raw)\n    if data['changed_html_paths'] != list(html_paths) or {row['path'] for row in data['reversible_text_files']} != files:\n        raise ValueError('Page revision exceeds the reviewed paths: '+path)\n    return data\n\n\ndef _v49_files(root):\n    preceding = navigation._manifest(root)\n    return {**navigation.PREVIOUS_FILES, **_revised_files(preceding),\n            navigation.MANIFEST: (navigation.MANIFEST_SHA256, 74962),\n            'scripts/story_navigation_publication.py':\n                ('3ba857bf5b4e5fca4ee685595dfa4231e87042bbfea0d378dd886e07337b4010', 6334)}\n\n\ndef _revised_files(data):\n    return {row['path']: (row['new_sha256'], row['new_bytes']) for row in data['reversible_text_files']}\n\n\ndef _project(root, data, identities):\n    \"\"\"Restore the complete predecessor tree and verify cached files on every use.\"\"\"\n    root = root.resolve()\n    edited = {row['path']: row for row in data['reversible_text_files']}\n    site = root/'site'\n    members = {p.relative_to(site).as_posix() for p in site.rglob('*') if p.is_file() or p.is_symlink()}\n    if members != {name[5:] for name in identities if name.startswith('site/')}:\n        raise ValueError('Story source update changed the website member set')\n    cache = _projections.get(root)\n    temporary = cache or TemporaryDirectory(prefix='ss50-', dir=root.parent)\n    target = Path(temporary.name)\n    for name, expected in identities.items():\n        value = _file(root, name).read_bytes()\n        if name in edited:\n            value = _reconstruct(value, edited[name], data['reverse_text_patch_pool'])\n        if _identity(value) != expected:\n            raise ValueError('Story source predecessor mismatch: '+name)\n        if cache:\n            if _file(target, name).read_bytes() != value:\n                raise ValueError('Cached story source predecessor changed: '+name)\n        else:\n            destination = target/name\n            destination.parent.mkdir(parents=True, exist_ok=True)\n            destination.write_bytes(value)\n    _projections[root] = temporary\n    return target\n\n\ndef _previous(root):\n    revisions = ((home, home.V50_ADDITIONS), (studies, studies.V51_ADDITIONS),\n                 (overviews, overviews.V52_ADDITIONS), (contributions, contributions.V53_ADDITIONS),\n                 (directory, directory.V54_ADDITIONS), (primary, primary.V55_ADDITIONS),\n                 (deepening, deepening.V56_ADDITIONS),\n                 (homepage_compaction, homepage_compaction.V57_ADDITIONS),\n                 (reader_cleanup, reader_cleanup.V58_ADDITIONS),\n                 (ci_compat, ci_compat.V59_ADDITIONS),\n                 (major_card, major_card.V60_ADDITIONS),\n                 (centenary, centenary.V61_ADDITIONS),\n                 (f53, f53.V62_ADDITIONS),\n                 (f53_followup, f53_followup.V63_ADDITIONS),\n                 (f53_card_navigation, f53_card_navigation.V64_ADDITIONS),\n                 (f53_chapter_navigation, f53_chapter_navigation.V65_ADDITIONS),\n                 (f53_original_reading, f53_original_reading.V66_ADDITIONS),\n                 (f53_product_identity, f53_product_identity.V67_ADDITIONS),\n                 (f53_evidence_links, f53_evidence_links.V68_ADDITIONS),\n                 (f53_scientific_boundaries, f53_scientific_boundaries.V69_ADDITIONS),\n                 (f53_reading_titles, f53_reading_titles.V70_ADDITIONS),\n                 (f53_reader_heading, f53_reader_heading.V71_ADDITIONS),\n                 (f53_visible_reading, f53_visible_reading.V72_ADDITIONS),\n                 (f53_reference_targets, f53_reference_targets.V73_ADDITIONS),\n                 (a04_link_review_followup, a04_link_review_followup.V74_ADDITIONS),\n                 (a04_browser_links, a04_browser_links.V75_ADDITIONS),\n                 (a04_awards_biography, a04_awards_biography.V76_ADDITIONS),\n                 (a04_award_alignment, a04_award_alignment.V77_ADDITIONS),\n                 (a06_reagent_contributions, a06_reagent_contributions.V78_ADDITIONS),\n                 (a08_porphyrin_contributions, a08_porphyrin_contributions.V79_ADDITIONS),\n                 (a07_set_contributions, a07_set_contributions.V80_ADDITIONS),\n                 (major_achievement_overviews, major_achievement_overviews.V81_ADDITIONS),\n                 (a06_overview_alignment, a06_overview_alignment.V82_ADDITIONS),\n                 (a08_porphyrin_editorial, a08_porphyrin_editorial.V83_ADDITIONS),\n                 (a07_set_editorial, a07_set_editorial.V84_ADDITIONS),\n                 (a06_reagent_editorial, a06_reagent_editorial.V85_ADDITIONS),\n                 (a08_porphyrin_achievement, a08_porphyrin_achievement.V86_ADDITIONS),\n                 (a08_porphyrin_context, a08_porphyrin_context.V87_ADDITIONS),\n                 (a07_set_context, a07_set_context.V88_ADDITIONS),\n                 (major_achievement_banners, major_achievement_banners.V89_ADDITIONS),\n                 (a06_reagent_depth, a06_reagent_depth.V90_ADDITIONS),\n                 (major_achievement_navigation, major_achievement_navigation.V91_ADDITIONS),\n                 (major_achievement_titles, major_achievement_titles.V92_ADDITIONS),\n                 (a06_reader_audit, a06_reader_audit.V93_ADDITIONS),\n                 (a06_a08_reader_links, a06_a08_reader_links.V94_ADDITIONS),\n                 (a07_reader_links, a07_reader_links.V95_ADDITIONS),\n                 (a07_biography_followup, a07_biography_followup.V96_ADDITIONS),\n                 (a07_biography_site, a07_biography_site.V97_ADDITIONS),\n                 (home_major_achievements, home_major_achievements.V98_ADDITIONS),\n                 (home_biography, home_biography.V99_ADDITIONS),\n                 (home_research_lines, home_research_lines.V100_ADDITIONS),\n                 (home_research_lines_layout, home_research_lines_layout.V101_ADDITIONS),\n                 (home_research_lines_navigation, home_research_lines_navigation.V102_ADDITIONS),\n                 (home_equal_research_cards, home_equal_research_cards.V103_ADDITIONS),\n                 (international_coverage, international_coverage.V104_ADDITIONS),\n                 (international_coverage_biography, international_coverage_biography.V105_ADDITIONS),\n                 (international_coverage_references, international_coverage_references.V106_ADDITIONS),\n                 (international_coverage_link_review, international_coverage_link_review.V107",
+      "new": "import international_coverage_access_publication as international_coverage_access\nfrom stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha\n\n\nMANIFEST = 'provenance/platform-presentation.v50.json'\nMANIFEST_SHA256 = '1d392c6af7f1ff6d2d226570fc363502559ff934d1ac14133515635a04e53f3f'\nPRESENTATION_ID = 'PLATFORM-STORY-SOURCES-20261119-v50'\nPREDECESSOR = '8a99ea44f5deb956041e9ff5720d29bfd10c4d94'\nSTORY = 'people/stories/index.html'\nCHANGED_FILES = {'site/'+STORY, 'scripts/a01_publication_contract.py', 'scripts/check_site.py'}\n_projections = {}\n\n\ndef _manifest(root, path=MANIFEST, digest=MANIFEST_SHA256, html_paths=(STORY,), files=CHANGED_FILES):\n    raw = _file(root, path).read_bytes()\n    if _sha(raw) != digest:\n        raise ValueError('Page revision manifest differs from the reviewed changes: '+path)\n    data = json.loads(raw)\n    if data['changed_html_paths'] != list(html_paths) or {row['path'] for row in data['reversible_text_files']} != files:\n        raise ValueError('Page revision exceeds the reviewed paths: '+path)\n    return data\n\n\ndef _v49_files(root):\n    preceding = navigation._manifest(root)\n    return {**navigation.PREVIOUS_FILES, **_revised_files(preceding),\n            navigation.MANIFEST: (navigation.MANIFEST_SHA256, 74962),\n            'scripts/story_navigation_publication.py':\n                ('3ba857bf5b4e5fca4ee685595dfa4231e87042bbfea0d378dd886e07337b4010', 6334)}\n\n\ndef _revised_files(data):\n    return {row['path']: (row['new_sha256'], row['new_bytes']) for row in data['reversible_text_files']}\n\n\ndef _project(root, data, identities):\n    \"\"\"Restore the complete predecessor tree and verify cached files on every use.\"\"\"\n    root = root.resolve()\n    edited = {row['path']: row for row in data['reversible_text_files']}\n    site = root/'site'\n    members = {p.relative_to(site).as_posix() for p in site.rglob('*') if p.is_file() or p.is_symlink()}\n    if members != {name[5:] for name in identities if name.startswith('site/')}:\n        raise ValueError('Story source update changed the website member set')\n    cache = _projections.get(root)\n    temporary = cache or TemporaryDirectory(prefix='ss50-', dir=root.parent)\n    target = Path(temporary.name)\n    for name, expected in identities.items():\n        value = _file(root, name).read_bytes()\n        if name in edited:\n            value = _reconstruct(value, edited[name], data['reverse_text_patch_pool'])\n        if _identity(value) != expected:\n            raise ValueError('Story source predecessor mismatch: '+name)\n        if cache:\n            if _file(target, name).read_bytes() != value:\n                raise ValueError('Cached story source predecessor changed: '+name)\n        else:\n            destination = target/name\n            destination.parent.mkdir(parents=True, exist_ok=True)\n            destination.write_bytes(value)\n    _projections[root] = temporary\n    return target\n\n\ndef _previous(root):\n    revisions = ((home, home.V50_ADDITIONS), (studies, studies.V51_ADDITIONS),\n                 (overviews, overviews.V52_ADDITIONS), (contributions, contributions.V53_ADDITIONS),\n                 (directory, directory.V54_ADDITIONS), (primary, primary.V55_ADDITIONS),\n                 (deepening, deepening.V56_ADDITIONS),\n                 (homepage_compaction, homepage_compaction.V57_ADDITIONS),\n                 (reader_cleanup, reader_cleanup.V58_ADDITIONS),\n                 (ci_compat, ci_compat.V59_ADDITIONS),\n                 (major_card, major_card.V60_ADDITIONS),\n                 (centenary, centenary.V61_ADDITIONS),\n                 (f53, f53.V62_ADDITIONS),\n                 (f53_followup, f53_followup.V63_ADDITIONS),\n                 (f53_card_navigation, f53_card_navigation.V64_ADDITIONS),\n                 (f53_chapter_navigation, f53_chapter_navigation.V65_ADDITIONS),\n                 (f53_original_reading, f53_original_reading.V66_ADDITIONS),\n                 (f53_product_identity, f53_product_identity.V67_ADDITIONS),\n                 (f53_evidence_links, f53_evidence_links.V68_ADDITIONS),\n                 (f53_scientific_boundaries, f53_scientific_boundaries.V69_ADDITIONS),\n                 (f53_reading_titles, f53_reading_titles.V70_ADDITIONS),\n                 (f53_reader_heading, f53_reader_heading.V71_ADDITIONS),\n                 (f53_visible_reading, f53_visible_reading.V72_ADDITIONS),\n                 (f53_reference_targets, f53_reference_targets.V73_ADDITIONS),\n                 (a04_link_review_followup, a04_link_review_followup.V74_ADDITIONS),\n                 (a04_browser_links, a04_browser_links.V75_ADDITIONS),\n                 (a04_awards_biography, a04_awards_biography.V76_ADDITIONS),\n                 (a04_award_alignment, a04_award_alignment.V77_ADDITIONS),\n                 (a06_reagent_contributions, a06_reagent_contributions.V78_ADDITIONS),\n                 (a08_porphyrin_contributions, a08_porphyrin_contributions.V79_ADDITIONS),\n                 (a07_set_contributions, a07_set_contributions.V80_ADDITIONS),\n                 (major_achievement_overviews, major_achievement_overviews.V81_ADDITIONS),\n                 (a06_overview_alignment, a06_overview_alignment.V82_ADDITIONS),\n                 (a08_porphyrin_editorial, a08_porphyrin_editorial.V83_ADDITIONS),\n                 (a07_set_editorial, a07_set_editorial.V84_ADDITIONS),\n                 (a06_reagent_editorial, a06_reagent_editorial.V85_ADDITIONS),\n                 (a08_porphyrin_achievement, a08_porphyrin_achievement.V86_ADDITIONS),\n                 (a08_porphyrin_context, a08_porphyrin_context.V87_ADDITIONS),\n                 (a07_set_context, a07_set_context.V88_ADDITIONS),\n                 (major_achievement_banners, major_achievement_banners.V89_ADDITIONS),\n                 (a06_reagent_depth, a06_reagent_depth.V90_ADDITIONS),\n                 (major_achievement_navigation, major_achievement_navigation.V91_ADDITIONS),\n                 (major_achievement_titles, major_achievement_titles.V92_ADDITIONS),\n                 (a06_reader_audit, a06_reader_audit.V93_ADDITIONS),\n                 (a06_a08_reader_links, a06_a08_reader_links.V94_ADDITIONS),\n                 (a07_reader_links, a07_reader_links.V95_ADDITIONS),\n                 (a07_biography_followup, a07_biography_followup.V96_ADDITIONS),\n                 (a07_biography_site, a07_biography_site.V97_ADDITIONS),\n                 (home_major_achievements, home_major_achievements.V98_ADDITIONS),\n                 (home_biography, home_biography.V99_ADDITIONS),\n                 (home_research_lines, home_research_lines.V100_ADDITIONS),\n                 (home_research_lines_layout, home_research_lines_layout.V101_ADDITIONS),\n                 (home_research_lines_navigation, home_research_lines_navigation.V102_ADDITIONS),\n                 (home_equal_research_cards, home_equal_research_cards.V103_ADDITIONS),\n                 (international_coverage, international_coverage.V104_ADDITIONS),\n                 (international_coverage_biography, international_coverage_biography.V105_ADDITIONS),\n                 (international_coverage_references, international_coverage_references.V106_ADDITIONS),\n                 (international_coverage_link_review, international_coverage_link_review.V107_ADDITIONS),\n                 (international_coverage_access, international_coverage_access.V108"
+    },
+    {
+      "old": "与讨论",
+      "new": "的出处"
+    },
+    {
+      "old": "",
+      "new": "的出处"
+    },
+    {
+      "old": "：",
+      "new": "。Methyl fluorosulfonyldifluoroacetate (MFSDA): An Underutilised Reagent for Trifluoromethylation。"
+    },
+    {
+      "old": "研究者对MFSDA用途的专题评述",
+      "new": "科克大学的题录与摘要"
+    },
+    {
+      "old": "期刊原文",
+      "new": "Wiley期刊入口（全文访问视权限而定）"
+    },
+    {
+      "old": "<a href=\"https://doi.org/10.1021/cr1004293\">Aromatic Trifluoromethylation with Metal Complexes",
+      "new": "Aromatic Trifluoromethylation with Metal Complexes。<em>Chemical Reviews</em>，2011，111(8)：4475–4521。第5节第4507页图式40引用陈庆云与吴生文的1989年论文（文献100）。<a href=\"https://pubs.acs.org/doi/abs/10.1021/cr1004293\">ACS期刊入口（全文需访问权限）"
+    },
+    {
+      "old": "。Chemical Reviews，2011，111：4475–4521。第4507页图式40见全文，期刊入口显示摘要。可公开查阅",
+      "new": " · <a href=\"https://pubmed.ncbi.nlm.nih.gov/21456523/\">PubMed题录</a>。同一反应可参看"
+    },
+    {
+      "old": "讨论同一反应的2018年综述",
+      "new": "2018年开放综述第161页"
+    },
+    {
+      "old": "",
+      "new": "<a href=\"https://www.beilstein-journals.org/bjoc/content/pdf/1860-5397-14-11.pdf#page=7\">讨论1989年反应的第161页（PDF第7页）</a>。"
+    },
+    {
+      "old": "图式2重列1989年对氯碘苯",
+      "new": "<a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf#page=3\">第204页图式2（PDF第3页）</a>重列1989年对氯碘苯等"
+    },
+    {
+      "old": "",
+      "new": "Trifluoromethylation of aryl and heteroaryl halides。<em>Tetrahedron</em>，2011，67(12)：2161–2195。第2163页第2.1节、图式1与表1第1–3项引用陈庆云与吴生文的1989年论文（文献7）。"
+    },
+    {
+      "old": "Trifluoromethylation of aryl and heteroaryl halides",
+      "new": "ScienceDirect（摘要与节选）"
+    },
+    {
+      "old": "Tetrahedron，2011，67(12)：2161–2195。第2163页第2.1节、图式1和表1见全文。期刊入口显示摘要。DOI 10.1016/j.tet.2011.01.002",
+      "new": "DOI 10.1016/j.tet.2011.01.002。同一反应可参看<a href=\"#ref-a06-xie2020\">谢奇强与胡金波公开综述第204页图式2</a>"
+    },
+    {
+      "old": "",
+      "new": "（Wiley期刊入口）"
+    },
+    {
+      "old": "pot.ulb.ac.be/dspace/bitstream/2013/342636/3/2022_Chem_Eur_J_Review_Perfluoroalkylation_Arenes.pdf#page=11\">开放作者稿图式16（PDF第11页",
+      "new": "fusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/342636/Holdings#objectFilesList1\">布鲁塞尔自由大学机构库（下载开放作者稿"
+    },
+    {
+      "old": "fusion.ulb.ac.be/vufind/Record/ULB-DIPOT%3Aoai%3Adipot.ulb.ac.be%3A2013/342636/Holdings\">布鲁塞尔自由大学机构库条目",
+      "new": "pot.ulb.ac.be/dspace/bitstream/2013/342636/3/2022_Chem_Eur_J_Review_Perfluoroalkylation_Arenes.pdf#page=11\">直达图式16（PDF第11页，约13 MB）</a> · <a href=\"https://pubmed.ncbi.nlm.nih.gov/35543273/\">PubMed摘要"
+    },
+    {
+      "old": "。Chemistry – A European Journal，2022，28：e202200975。DOI 10.1002/chem.202200975。图式16第1、2、3式分别对应文献21、22、23。<a href=\"https://dipot.ulb.ac.be/dspace/bitstream/2013/342636/3/2022_Chem_Eur_J_Review_Perfluoroalkylation_Arenes.pdf#page=11\">开放作者稿图式16（PDF第11页",
+      "new": "（Wiley期刊入口）。Chemistry – A European Journal，2022，28：e202200975。DOI 10.1002/chem.202200975。图式16第1、2、3式分别对应文献21、22、23。<a href=\"https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/342636/Holdings#objectFilesList1\">布鲁塞尔自由大学机构库（下载开放作者稿"
+    },
+    {
+      "old": "fusion.ulb.ac.be/vufind/Record/ULB-DIPOT%3Aoai%3Adipot.ulb.ac.be%3A2013/342636/Holdings\">布鲁塞尔自由大学机构库条目",
+      "new": "pot.ulb.ac.be/dspace/bitstream/2013/342636/3/2022_Chem_Eur_J_Review_Perfluoroalkylation_Arenes.pdf#page=11\">直达图式16（PDF第11页，约13 MB）</a> · <a href=\"https://pubmed.ncbi.nlm.nih.gov/35543273/\">PubMed摘要"
+    }
+  ]
+}
