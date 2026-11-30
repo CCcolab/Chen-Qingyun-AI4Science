@@ -1,7 +1,7 @@
 """Record the public references added after comparison with the biography."""
 
 MANIFEST = 'provenance/platform-presentation.v107.json'
-MANIFEST_SHA256 = '613bca67950533e77e5633b3b9a0c9ee6f01687fe54ecd356f2af23eeb2e88b5'
+MANIFEST_SHA256 = '9d947dd6a219c6b281baf4b61288d16fcdd7272b597368d0a3f24d08cc5dcad6'
 PREDECESSOR = '261490f2ed72a39e47705fd88cfb9309518f1d95'
 PRESENTATION_ID = 'PLATFORM-INTERNATIONAL-COVERAGE-REFERENCES-20261130-v107'
 HTML_PATHS = (
