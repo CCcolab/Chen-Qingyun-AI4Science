@@ -1,0 +1,84 @@
+{
+  "schema_version": "99.0",
+  "presentation_id": "PLATFORM-HOME-MAJOR-ACHIEVEMENTS-20261130-v99",
+  "publication_kind": "home_major_achievements",
+  "previous_presentation_commit": "5fccebb970bc95fd9c5f09e813dd52820746df80",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v98.json",
+    "sha256": "8328b2c6ee17ab7cc778e03c5d9f4f35f6f0a9ba94c57f8e39a09f44ec694730",
+    "presentation_id": "PLATFORM-A07-BIOGRAPHY-SITE-20261129-v98"
+  },
+  "change_reason": "对照四个成就专题更新首页导读、阅读入口和卡片版式。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "0b07e87102c79a6619c58bb66fe4a67d18b6d7fb71a2e3d11092d57f0587508f",
+      "old_bytes": 13799,
+      "new_sha256": "1b3ad2a2d1e516967c6a5da5603a9b05846e9281b17ea640b937ecf903e7feeb",
+      "new_bytes": 13952,
+      "edits": [
+        {
+          "old_offset": 3240,
+          "replacement": 0
+        },
+        {
+          "old_offset": 9523,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "f0d483b57afc76e97db68370ff222efccc4183d8366817d561e0cb6150844fc0",
+      "old_bytes": 221526,
+      "new_sha256": "afae98e4582ce3c4db45eeb0aa6af9c30fcd11961b0a5f58bed3d9fb6e3c5d0d",
+      "new_bytes": 221338,
+      "edits": [
+        {
+          "old_offset": 5173,
+          "replacement": 2
+        },
+        {
+          "old_offset": 7214,
+          "replacement": 3
+        },
+        {
+          "old_offset": 15961,
+          "replacement": 4
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import home_major_achievements_publication as home_major_achievements\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_major_achievements, home_major_achievements.V98_ADDITIONS)"
+    },
+    {
+      "old": "48px 0;background:#e8efea;scroll-margin-top:24px}\n.major-achievements .section-head{align-items:start;margin-bottom:18px}\n.major-achievements .section-head h2{font-size:clamp(32px,4.5vw,50px)}\n.major-achievement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}\n.major-achievement-card{display:flex;flex-direction:column;min-width:0;height:100%;padding:22px;background:var(--white,#fffefa);border:1px solid #b7cbbd;border-top:4px solid #176e62;scroll-margin-top:24px}\n.major-achievement-card h3{font-size:clamp(24px,2.6vw,31px);line-height:1.4;margin:0 0 10px}\n.major-achievement-card h3 a{color:#135c55;text-decoration-thickness:1px;text-underline-offset:5px}\n.major-achievement-card p{line-height:1.7}\n.major-formula{font-size:clamp(16px,1.7vw,21px);line-height:1.75;overflow-wrap:anywhere;background:#edf3ee;padding:10px 12px;margin-bottom:12px}\n.major-formula span{display:block}\n.major-formula small{font-size:.8em}\n.major-achievement-card .major-line{margin-top:auto;padding-top:10px;border-top:1px solid #d6ded6;font-size:.9rem",
+      "new": "24px 0;background:#f6f5ef;color:#172b29;font-family:system-ui,-apple-system,\"Microsoft YaHei\",sans-serif}\n.major-achievements-panel{padding:clamp(18px,4vw,38px);background:#fffefa;border:1px solid #d6e0d9;border-top:4px solid #176e62;border-radius:12px}\n.major-achievements h2,.major-achievements h3{font-family:inherit;line-height:1.35}\n.major-achievements h2{margin:0 0 .65em;font-size:clamp(1.45rem,3vw,2.05rem)}\n.major-achievement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.major-achievement-card{display:flex;flex-direction:column;min-width:0;margin:0;padding:12px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;overflow-wrap:anywhere}\n.major-achievement-card h3{margin:0 0 .35em;font-size:1.12rem}\n.major-achievement-card p{margin:0 0 .65rem}\n.major-achievement-card a{color:#155d55;text-underline-offset:.18em}\n.major-achievement-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:auto 0 0;padding:0;list-style:none;color:#506660;font-size:.88rem}\n@media(max-width:640px){.major-achievement-grid{grid-template-columns:minmax(0,1fr)}"
+    },
+    {
+      "old": "major-achievements{padding:36px 0}.major-achievement-grid{grid-template-columns:minmax(0,1fr);gap:14px}.major-achievement-card{padding:18px}.",
+      "new": ""
+    },
+    {
+      "old": "<div class=\"wrap\">\n<div class=\"section-head\"><h2 id=\"major-achievements-title\">四项主要学术成就</h2></div>\n<div class=\"major-achievement-grid\">\n<article class=\"major-achievement-card\" id=\"major-achievement-f53\"><h3><a href=\"topics/f53/index.html#a04-contributions\">F-53铬雾抑制剂</a></h3>\n<p class=\"major-formula\">CF₃CF₂(CF₂CF₂)₂OCF₂CF₂SO₃K<br><small>陈庆云2001年回顾所列结构</small></p>\n<p>陈庆云带领研究组研制含醚键的F-53铬雾抑制剂，与实验厂、电镀厂协作，将抑雾剂从分子设计和合成推进到工厂试制、扩大试验与现场应用。研究过程中得到的含氟中间体，还为后续基础化学提供了原料。1982年10月，F-53研制项目获国家发明奖三等奖和上海市重大科研成果奖一等奖。</p>\n<p class=\"major-line\"><a href=\"#line-a04\">A04（F-53铬雾抑制剂）研究线 →</a> · <a href=\"topics/f53/index.html#a04-awards\">获奖记录</a></p></article>\n<article class=\"major-achievement-card\" id=\"major-achievement-reagents\"><span id=\"chen-reagent-achievement\"></span><h3 id=\"chen-reagent-achievement-title\"><a href=\"topics/chen-reagent/index.html#a06-contributions\">陈试剂与二氟卡宾试剂</a></h3>\n<p class=\"major-formula\"><span>FSO₂CF₂COOMe → 引入–CF₃</span><span>FSO₂CF₂COOSiMe₃ → 提供 :CF₂</span></p>\n<p>陈庆云与合作者在1989年用甲酯MFSDA引入三氟甲基，后来这种甲酯被称为“陈试剂”。2000年的合作发展了硅酯TFDA，使二氟卡宾能在部分缺电子烯烃上构建偕二氟环丙烷。</p>\n<p class=\"major-line\"><a href=\"topics/chen-reagent/index.html#a06-representative-study\">发展“陈试剂”，引入三氟甲基</a> · <a href=\"topics/chen-reagent/index.html#a06-tfda-cooperation\">用二氟卡宾构建含氟三元环</a></p></article>\n<article class=\"major-achievement-card\" id=\"major-achievement-porphyrins\"><h3><a href=\"topics/fluoroporphyrins/index.html#fluoroalkylporphyrins\">氟烷基卟啉</a></h3>\n<p class=\"major-formula\">直接氟烷基化 · 20π非芳香大环</p>\n<p>陈庆云与合作者从已有卟啉出发，在环上直接引入氟烷基，又用偶联控制三氟甲基的取代位置和数量。由这类方法制得的含氟铜卟啉，为后来分离并表征20π非芳香大环提供了具体研究对象。</p>\n<p class=\"major-line\"><a href=\"topics/fluoroporphyrins/index.html#topic-fluoroporphyrins\">卟啉的直接氟烷基化与定点取代</a> · <a href=\"topics/fluoroporphyrins/index.html#a08-representative-study\">分离并表征20π非芳香大环</a> · <a href=\"#line-a08\">所属成果线 A08（交叉研究与晚年拓展）</a></p></article>\n<article class=\"major-achievement-card\" id=\"major-achievement-set\"><h3><a href=\"topics/single-electron-transfer/index.html#a07-contributions\">单电子转移反应</a></h3>\n<p class=\"major-formula\">R<sub>F</sub>–X → R<sub>F</sub>·</p>\n<p>陈庆云与合作者研究怎样让含氟卤代物参与成键。金属和氧化剂开辟了烯烃加成途径，亲核试剂和光照分别用于取代与吡啶环氟烷基化。团队后来把部分较难反应的含氟氯代物也用于合成。陈庆云主持的相关项目获1989年度国家自然科学奖二等奖。</p>\n<p class=\"major-subtopics\"><a href=\"topics/single-electron-transfer/index.html#a07-initiation-systems\">引发体系与氟烷基化</a> · <a href=\"topics/single-electron-transfer/index.html#a07-representative-study\">含氟氯代物的后续研究</a></p>\n<p class=\"major-line\"><a href=\"#line-a07\">A07（单电子转移与C–Cl活化）研究线 →</a></p></article>\n</div></div>",
+      "new": "\n  <div class=\"wrap major-achievements-panel\">\n    <h2 id=\"major-achievements-title\">四项主要学术成就</h2>\n    <div class=\"major-achievement-grid\">\n      <article class=\"major-achievement-card\" id=\"major-achievement-f53\">\n        <h3><a href=\"topics/f53/index.html#a04-contributions\">F-53铬雾抑制剂</a></h3>\n        <p>陈庆云带领研究组自主研制含醚键的铬雾抑制剂，与实验厂、电镀厂合作推进试制和应用。研制中的含氟中间体也带动了基础研究。1982年展览资料记载已有985个使用单位，同年10月，项目获国家发明奖三等奖和上海市重大科研成果奖一等奖。</p>\n        <ul class=\"major-achievement-links\">\n          <li><a href=\"topics/f53/index.html#a04-design\">分子设计</a></li>\n          <li><a href=\"topics/f53/index.html#a04-scale-up\">工厂试制</a></li>\n          <li><a href=\"topics/f53/index.html#a04-awards\">获奖记录</a></li>\n        </ul>\n      </article>\n      <article class=\"major-achievement-card\" id=\"major-achievement-reagents\">\n        <span id=\"chen-reagent-achievement\"></span>\n        <h3 id=\"chen-reagent-achievement-title\"><a href=\"topics/chen-reagent/index.html#a06-contributions\">陈试剂与二氟卡宾试剂</a></h3>\n        <p>陈庆云与合作者从含氟磺酸酯研究发展出两种合成试剂。1989年报道的甲酯 MFSDA 后来被称为“陈试剂”，用于引入三氟甲基。2000年报道的硅酯 TFDA 提供二氟卡宾，使部分缺电子烯烃也能生成含氟三元环。</p>\n        <ul class=\"major-achievement-links\">\n          <li><a href=\"topics/chen-reagent/index.html#a06-representative-study\">用陈试剂引入三氟甲基</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#a06-tfda-cooperation\">用二氟卡宾构建含氟三元环</a></li>\n        </ul>\n      </article>\n      <article class=\"major-achievement-card\" id=\"major-achievement-porphyrins\">\n        <h3><a href=\"topics/fluoroporphyrins/index.html#fluoroalkylporphyrins\">氟烷基卟啉</a></h3>\n        <p>陈庆云与合作者在已成环的卟啉上直接引入氟烷基，再用偶联控制三氟甲基的取代位置和数量。2007年，团队从含四个三氟甲基的铜卟啉出发，分离出无中心金属的20π非芳香二氢卟啉，并测定了它的单晶结构。</p>\n        <ul class=\"major-achievement-links\">\n          <li><a href=\"topics/fluoroporphyrins/index.html#topic-fluoroporphyrins\">直接氟烷基化与定点取代</a></li>\n          <li><a href=\"topics/fluoroporphyrins/index.html#a08-representative-study\">20π非芳香大环的分离与表征</a></li>\n        </ul>\n      </article>\n      <article class=\"major-achievement-card\" id=\"major-achievement-set\">\n        <h3><a href=\"topics/single-electron-transfer/index.html#a07-contributions\">单电子转移反应</a></h3>\n        <p>陈庆云与合作者从溶剂效应出发，用金属、亲核试剂、氧化剂和光照发展多种氟烷基化方法，后续拓展到部分较难反应的含氟氯代物。陈庆云主持的项目获1989年度国家自然科学奖二等奖。</p>\n        <ul class=\"major-achievement-links\">\n          <li><a href=\"topics/single-electron-transfer/index.html#a07-initiation-systems\">不同引发方式</a></li>\n          <li><a href=\"topics/single-electron-transfer/index.html#a07-solvent-followup\">溶剂与温度对照</a></li>\n          <li><a href=\"topics/single-electron-transfer/index.html#a07-awards\">获奖记录</a></li>\n        </ul>\n      </article>\n    </div>\n  </div>\n"
+    }
+  ]
+}
