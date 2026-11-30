@@ -1,0 +1,74 @@
+{
+  "schema_version": "103.0",
+  "presentation_id": "PLATFORM-HOME-RESEARCH-LINES-NAVIGATION-20261130-v103",
+  "publication_kind": "home_research_lines_navigation",
+  "previous_presentation_commit": "12c6f3fb3930375c454d0add54b57da14b517873",
+  "changed_html_paths": [],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v102.json",
+    "sha256": "dc06e273e204b5026aa365ec19aa2f8c06495e7ffc23ed0942c0a7ffe77db299",
+    "presentation_id": "PLATFORM-HOME-RESEARCH-LINES-LAYOUT-20261130-v102"
+  },
+  "change_reason": "针对首页合并导览检查编号、专题落点、学术传承入口和旧锚点。其他页面延用原导航检查。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "603f2c0200cfa8980a232cd5d279d3ec488c6b31a5636d5147a8492fd837a681",
+      "old_bytes": 12349,
+      "new_sha256": "5bb8912fa62fa003f5c33446e6b257384858aee306311d6182c54e40846ed8a4",
+      "new_bytes": 14887,
+      "edits": [
+        {
+          "old_offset": 2949,
+          "replacement": 0
+        },
+        {
+          "old_offset": 9025,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "9fe980a451a3ddbf8f74014ded48f69dde2495c25112a52d467b5dddd29402e2",
+      "old_bytes": 14373,
+      "new_sha256": "b0e6746aa4e5544e700f6570deb62a3b2621d36a9704a59e4d8902ba48735652",
+      "new_bytes": 14555,
+      "edits": [
+        {
+          "old_offset": 3500,
+          "replacement": 2
+        },
+        {
+          "old_offset": 10097,
+          "replacement": 3
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "\ndef inspect_home_line_cards(site, science, registry):\n    \"\"\"Validate the homepage cards that combine the directory and achievement summaries.\"\"\"\n    grid = one((n for n in science.nodes() if 'home-lines-grid' in n.attrs.get('class', '').split()),\n               'Research line grid')\n    community = one((n for n in science.nodes() if n.attrs.get('id') == 'group-community'),\n                    'A09 heritage entry')\n    cards = [n for n in science.nodes() if n.tag == 'article' and\n             'home-line-card' in n.attrs.get('class', '').split()]\n    if [n.attrs.get('id') for n in cards] != ['line-'+number.lower() for number in LINES]:\n        raise ValueError('Consolidated cards must be ordered A01–A09')\n    for number, card, line in zip(LINES, cards, registry):\n        container = community if number == 'A09' else grid\n        if card.parent is not container:\n            raise ValueError(number+' must appear in its research or heritage container')\n        heading = one((n for n in card.nodes() if n.tag == 'h3'), number+' card heading')\n        entry = one(links(heading), number+' card heading link')\n        path, fragment = destination(site, 'index.html', entry)\n        routes = {route['path'] for route in line['routes']} - {DIRECTORY}\n        if number == 'A09':\n            valid = path == 'people/index.html' and fragment == 'a09-discipline'\n        elif len(routes) > 1:\n            valid = path == 'achievements/index.html' and fragment == 'line-'+number.lower()\n        else:\n            valid = path in routes and fragment == number.lower()+'-contributions'\n        if not re.match(number+r'\\b', entry.text()) or not valid:\n            raise ValueError(number+' card heading must link to its own topic or achievement line')\n        for ident, owner in LEGACY_ARCHIVES.items():\n            if owner == number:\n                one((n for n in card.nodes() if n.attrs.get('id') == ident), ident+' compatibility anchor')\n    one((a for a in links(science) if destination(site, 'index.html', a) == (DIRECTORY, '')),\n        'Complete topic-directory link')\n    return {'achievement_preview_lines': LINES[:8], 'heritage_entry': 'A09',\n            'compatibility_anchors': ['topic-preview', 'overview', *LEGACY_ARCHIVES],\n            'directory_layout': 'consolidated-homepage-cards'}\n\n\n"
+    },
+    {
+      "old": "",
+      "new": "                if name == 'index.html' and 'home-research-lines' in science.attrs.get('class', '').split():\n                    result.update(inspect_home_line_cards(site, science, registry))\n                    return result\n"
+    },
+    {
+      "old": "",
+      "new": "import home_research_lines_navigation_publication as home_research_lines_navigation\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_research_lines_navigation, home_research_lines_navigation.V102_ADDITIONS)"
+    }
+  ]
+}

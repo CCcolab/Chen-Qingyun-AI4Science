@@ -93,6 +93,43 @@ def destination(site, source, link):
     return target, unquote(parsed.fragment)
 
 
+
+def inspect_home_line_cards(site, science, registry):
+    """Validate the homepage cards that combine the directory and achievement summaries."""
+    grid = one((n for n in science.nodes() if 'home-lines-grid' in n.attrs.get('class', '').split()),
+               'Research line grid')
+    community = one((n for n in science.nodes() if n.attrs.get('id') == 'group-community'),
+                    'A09 heritage entry')
+    cards = [n for n in science.nodes() if n.tag == 'article' and
+             'home-line-card' in n.attrs.get('class', '').split()]
+    if [n.attrs.get('id') for n in cards] != ['line-'+number.lower() for number in LINES]:
+        raise ValueError('Consolidated cards must be ordered A01–A09')
+    for number, card, line in zip(LINES, cards, registry):
+        container = community if number == 'A09' else grid
+        if card.parent is not container:
+            raise ValueError(number+' must appear in its research or heritage container')
+        heading = one((n for n in card.nodes() if n.tag == 'h3'), number+' card heading')
+        entry = one(links(heading), number+' card heading link')
+        path, fragment = destination(site, 'index.html', entry)
+        routes = {route['path'] for route in line['routes']} - {DIRECTORY}
+        if number == 'A09':
+            valid = path == 'people/index.html' and fragment == 'a09-discipline'
+        elif len(routes) > 1:
+            valid = path == 'achievements/index.html' and fragment == 'line-'+number.lower()
+        else:
+            valid = path in routes and fragment == number.lower()+'-contributions'
+        if not re.match(number+r'\b', entry.text()) or not valid:
+            raise ValueError(number+' card heading must link to its own topic or achievement line')
+        for ident, owner in LEGACY_ARCHIVES.items():
+            if owner == number:
+                one((n for n in card.nodes() if n.attrs.get('id') == ident), ident+' compatibility anchor')
+    one((a for a in links(science) if destination(site, 'index.html', a) == (DIRECTORY, '')),
+        'Complete topic-directory link')
+    return {'achievement_preview_lines': LINES[:8], 'heritage_entry': 'A09',
+            'compatibility_anchors': ['topic-preview', 'overview', *LEGACY_ARCHIVES],
+            'directory_layout': 'consolidated-homepage-cards'}
+
+
 def inspect_navigation(root: Path = ROOT) -> dict:
     report = {'status': 'failed', 'scope': 'Nine-line ownership, directory links and supplemental archive hierarchy only',
               'errors': [], 'page_checks': [], 'network_calls': 0, 'new_quantum_calls': 0,
@@ -181,6 +218,9 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                     anchor = one((n for n in overview.nodes() if n.attrs.get('id') == ident), ident+' compatibility anchor')
                     if science not in set(anchor.ancestors()):
                         raise ValueError(ident+' must remain inside the retained achievement-line preview')
+                if name == 'index.html' and 'home-research-lines' in science.attrs.get('class', '').split():
+                    result.update(inspect_home_line_cards(site, science, registry))
+                    return result
                 nav = one((n for n in science.nodes() if n.tag == 'nav' and n.attrs.get('aria-label') == '八条科研成果线主要贡献'), 'Eight-line achievement navigation')
                 anchors = links(nav)
                 if len(anchors) != 8 or any(not re.match(number+r'\b', a.text()) for number, a in zip(LINES[:8], anchors)):
