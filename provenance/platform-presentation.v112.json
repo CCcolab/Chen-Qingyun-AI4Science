@@ -1,0 +1,68 @@
+{
+  "schema_version": "112.0",
+  "presentation_id": "PLATFORM-HOME-HERO-COPY-20261201-v112",
+  "publication_kind": "home_hero_copy",
+  "previous_presentation_commit": "973210032b12b7efb437a44f9cce84fb7ca65a25",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v111.json",
+    "sha256": "caed44536326b63c447e633f204bcef7e3ec20dd51892262e6cde1ebafe45e6a",
+    "presentation_id": "PLATFORM-HOME-REFERENCES-20261201-v111"
+  },
+  "change_reason": "按用户提供的文字更新首页首屏导语。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "167b286587b1824a6e4ba9a18661f9e10ca258d5c8543d5dbeb672f801362524",
+      "old_bytes": 15951,
+      "new_sha256": "5cc218baf028ae7a7130d177b4d1918041e2d37a950ca7c6dd897228fafe6002",
+      "new_bytes": 16069,
+      "edits": [
+        {
+          "old_offset": 4226,
+          "replacement": 0
+        },
+        {
+          "old_offset": 11675,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "1c6cc9345019147d07be935cd64c7191d5c2966a15250e4b87bac258aa837af2",
+      "old_bytes": 219774,
+      "new_sha256": "7d556a5e1ed0f329ef2614624a5b5059f8b0e70d12c0462b7aa42cdba5b30d22",
+      "new_bytes": 219867,
+      "edits": [
+        {
+          "old_offset": 14380,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import home_hero_copy_publication as home_hero_copy\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_hero_copy, home_hero_copy.V111_ADDITIONS)"
+    },
+    {
+      "old": "纪念陈庆云院士，讲述其研究道路与开拓性成就，保存原始文献与合作记录，传承治学精神。从四项主要学术成就走近陈先生，再沿八条科研成果线和一条学术传承线了解他的研究与学风，让珍贵资料成为后人学习与继续探索的起点",
+      "new": "陈庆云先生是我国有机氟化学开拓者之一，一生热爱祖国、服务人民、追求真理、开拓创新，以国家重大需求为己任，秉承“求实是本、奉献为先”的科学精神，在科技报国的道路上取得累累硕果。他学风正派、淡泊名利、集智攻关、甘为人梯，为我国氟化学、氟工业的发展和人才培养做出了重要贡献"
+    }
+  ]
+}
