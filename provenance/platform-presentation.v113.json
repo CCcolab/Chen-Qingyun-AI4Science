@@ -1,0 +1,68 @@
+{
+  "schema_version": "113.0",
+  "presentation_id": "PLATFORM-HOME-HERO-SOURCE-20261201-v113",
+  "publication_kind": "home_hero_source",
+  "previous_presentation_commit": "aeacd778d64a1dd791131acbc8df9f4bc717600a",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v112.json",
+    "sha256": "ec6094e4f3556566689040b15cc788154a4b1f793e742d6b1911ea0bbead9f10",
+    "presentation_id": "PLATFORM-HOME-HERO-COPY-20261201-v112"
+  },
+  "change_reason": "将首页导语的上海有机所讣告出处登记在首页参考资料。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "5cc218baf028ae7a7130d177b4d1918041e2d37a950ca7c6dd897228fafe6002",
+      "old_bytes": 16069,
+      "new_sha256": "9e8dbfb24e42adbb52bf755e203671a67571e069536a1e0b9c8fd7803a3e78ee",
+      "new_bytes": 16195,
+      "edits": [
+        {
+          "old_offset": 4278,
+          "replacement": 0
+        },
+        {
+          "old_offset": 11793,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "7d556a5e1ed0f329ef2614624a5b5059f8b0e70d12c0462b7aa42cdba5b30d22",
+      "old_bytes": 219867,
+      "new_sha256": "6aae9053e56fe342cf7be90e19b6461c87867fbf43b0ef6d6424d40541f89916",
+      "new_bytes": 220068,
+      "edits": [
+        {
+          "old_offset": 65757,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import home_hero_source_publication as home_hero_source\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_hero_source, home_hero_source.V112_ADDITIONS)"
+    },
+    {
+      "old": "",
+      "new": "<li id=\"home-ref-sioc-obituary\">中国科学院上海有机化学研究所。<a href=\"https://sioc.cas.cn/dncqy/\">沉痛悼念陈庆云院士</a>（首页导语引自该专题首页的讣告）。</li>"
+    }
+  ]
+}
