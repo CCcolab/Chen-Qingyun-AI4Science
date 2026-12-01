@@ -1,0 +1,1909 @@
+{
+  "schema_version": "129.0",
+  "presentation_id": "PLATFORM-PUBLIC-EDITORIAL-CLEANUP-20261202-v129",
+  "publication_kind": "public_editorial_cleanup",
+  "previous_presentation_commit": "e28e9b880476d1159aae1440349400a112c4671a",
+  "changed_html_paths": [
+    "achievements/index.html",
+    "index.html",
+    "people/index.html",
+    "people/stories/index.html",
+    "pftb/index.html",
+    "research/index.html",
+    "topics/deoxyfluorination/index.html",
+    "topics/early-fluoroketones/index.html",
+    "topics/f53/index.html",
+    "topics/fluorinated-small-rings/index.html",
+    "topics/fluoromonomers/index.html",
+    "topics/index.html",
+    "topics/perfluorosulfonates/index.html",
+    "topics/refrigerants/index.html",
+    "topics/single-electron-transfer/index.html",
+    "topics/sulfonyl-fluoride/index.html"
+  ],
+  "changed_document_paths": [
+    "README.md"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v128.json",
+    "sha256": "728e1ac59ccc57131166f84331bacef34127dba1b035dce92cc508a62dbe72ff",
+    "presentation_id": "PLATFORM-AWARDS-SOURCE-ACCESS-20261201-v128"
+  },
+  "change_reason": "修正指向个人书目的论文错链和复制引文，合并重复书目、故事与跳转，校正IUPAC任期表述并保留原有锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "README.md",
+      "old_sha256": "892b3b223fb06751e5969bab87e1191c398b32328ae3de903c52b9926362509d",
+      "old_bytes": 15416,
+      "new_sha256": "d1f67fdf41c0312f6e209b855b32c721ba9a6b181900863200eed881430b4e10",
+      "new_bytes": 11205,
+      "edits": [
+        {
+          "old_offset": 816,
+          "replacement": 0
+        },
+        {
+          "old_offset": 2240,
+          "replacement": 1
+        },
+        {
+          "old_offset": 3909,
+          "replacement": 2
+        },
+        {
+          "old_offset": 4463,
+          "replacement": 3
+        },
+        {
+          "old_offset": 6678,
+          "replacement": 4
+        },
+        {
+          "old_offset": 7223,
+          "replacement": 5
+        },
+        {
+          "old_offset": 7549,
+          "replacement": 6
+        },
+        {
+          "old_offset": 7833,
+          "replacement": 7
+        },
+        {
+          "old_offset": 7871,
+          "replacement": 8
+        },
+        {
+          "old_offset": 10760,
+          "replacement": 9
+        },
+        {
+          "old_offset": 11169,
+          "replacement": 10
+        },
+        {
+          "old_offset": 13082,
+          "replacement": 11
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "271fb666827592c44bf02fa4192b0d74aeab88c12248de678dabcd55a859065c",
+      "old_bytes": 17904,
+      "new_sha256": "0fc26aca57d56e9f4dbc30c3aa5a1f4ad0c627a84c10329ed9c3f96bd0881779",
+      "new_bytes": 18062,
+      "edits": [
+        {
+          "old_offset": 5111,
+          "replacement": 12
+        },
+        {
+          "old_offset": 13628,
+          "replacement": 13
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "125d96205a5458f197d62dd02d9bd3b93f62e20a18cd5a0f673f542cce39bf6e",
+      "old_bytes": 85443,
+      "new_sha256": "4d57e65220f75364e8ec0d5b117ddab3d8d7d179d9f25250531e69fea9209f63",
+      "new_bytes": 62205,
+      "edits": [
+        {
+          "old_offset": 23801,
+          "replacement": 14
+        },
+        {
+          "old_offset": 25509,
+          "replacement": 15
+        },
+        {
+          "old_offset": 27143,
+          "replacement": 16
+        },
+        {
+          "old_offset": 28732,
+          "replacement": 17
+        },
+        {
+          "old_offset": 30600,
+          "replacement": 18
+        },
+        {
+          "old_offset": 32554,
+          "replacement": 19
+        },
+        {
+          "old_offset": 32747,
+          "replacement": 20
+        },
+        {
+          "old_offset": 37318,
+          "replacement": 21
+        },
+        {
+          "old_offset": 38932,
+          "replacement": 22
+        },
+        {
+          "old_offset": 38996,
+          "replacement": 23
+        },
+        {
+          "old_offset": 39329,
+          "replacement": 24
+        },
+        {
+          "old_offset": 39667,
+          "replacement": 25
+        },
+        {
+          "old_offset": 40130,
+          "replacement": 26
+        },
+        {
+          "old_offset": 40487,
+          "replacement": 27
+        },
+        {
+          "old_offset": 40491,
+          "replacement": 28
+        },
+        {
+          "old_offset": 40523,
+          "replacement": 29
+        },
+        {
+          "old_offset": 40526,
+          "replacement": 30
+        },
+        {
+          "old_offset": 40656,
+          "replacement": 31
+        },
+        {
+          "old_offset": 40790,
+          "replacement": 32
+        },
+        {
+          "old_offset": 40850,
+          "replacement": 33
+        },
+        {
+          "old_offset": 40910,
+          "replacement": 34
+        },
+        {
+          "old_offset": 40970,
+          "replacement": 35
+        },
+        {
+          "old_offset": 41033,
+          "replacement": 36
+        },
+        {
+          "old_offset": 41096,
+          "replacement": 37
+        },
+        {
+          "old_offset": 41164,
+          "replacement": 38
+        },
+        {
+          "old_offset": 41278,
+          "replacement": 39
+        },
+        {
+          "old_offset": 41356,
+          "replacement": 40
+        },
+        {
+          "old_offset": 41385,
+          "replacement": 41
+        },
+        {
+          "old_offset": 41868,
+          "replacement": 42
+        },
+        {
+          "old_offset": 42607,
+          "replacement": 43
+        },
+        {
+          "old_offset": 43981,
+          "replacement": 44
+        },
+        {
+          "old_offset": 45427,
+          "replacement": 45
+        },
+        {
+          "old_offset": 46445,
+          "replacement": 46
+        },
+        {
+          "old_offset": 48732,
+          "replacement": 47
+        },
+        {
+          "old_offset": 49509,
+          "replacement": 48
+        },
+        {
+          "old_offset": 50371,
+          "replacement": 49
+        },
+        {
+          "old_offset": 51057,
+          "replacement": 50
+        },
+        {
+          "old_offset": 51674,
+          "replacement": 51
+        },
+        {
+          "old_offset": 51944,
+          "replacement": 52
+        },
+        {
+          "old_offset": 52526,
+          "replacement": 53
+        },
+        {
+          "old_offset": 59155,
+          "replacement": 54
+        },
+        {
+          "old_offset": 59176,
+          "replacement": 55
+        },
+        {
+          "old_offset": 59229,
+          "replacement": 56
+        },
+        {
+          "old_offset": 59257,
+          "replacement": 57
+        },
+        {
+          "old_offset": 59606,
+          "replacement": 58
+        },
+        {
+          "old_offset": 59982,
+          "replacement": 59
+        },
+        {
+          "old_offset": 60365,
+          "replacement": 60
+        },
+        {
+          "old_offset": 60852,
+          "replacement": 61
+        },
+        {
+          "old_offset": 61306,
+          "replacement": 62
+        },
+        {
+          "old_offset": 61681,
+          "replacement": 63
+        },
+        {
+          "old_offset": 62186,
+          "replacement": 64
+        },
+        {
+          "old_offset": 62548,
+          "replacement": 65
+        },
+        {
+          "old_offset": 62933,
+          "replacement": 66
+        },
+        {
+          "old_offset": 63394,
+          "replacement": 67
+        },
+        {
+          "old_offset": 63816,
+          "replacement": 68
+        },
+        {
+          "old_offset": 64263,
+          "replacement": 69
+        },
+        {
+          "old_offset": 64669,
+          "replacement": 70
+        },
+        {
+          "old_offset": 65073,
+          "replacement": 71
+        },
+        {
+          "old_offset": 65532,
+          "replacement": 72
+        },
+        {
+          "old_offset": 65936,
+          "replacement": 73
+        },
+        {
+          "old_offset": 66355,
+          "replacement": 74
+        },
+        {
+          "old_offset": 66786,
+          "replacement": 75
+        },
+        {
+          "old_offset": 67216,
+          "replacement": 76
+        },
+        {
+          "old_offset": 67644,
+          "replacement": 77
+        },
+        {
+          "old_offset": 68067,
+          "replacement": 78
+        },
+        {
+          "old_offset": 68445,
+          "replacement": 79
+        },
+        {
+          "old_offset": 68941,
+          "replacement": 80
+        },
+        {
+          "old_offset": 69384,
+          "replacement": 81
+        },
+        {
+          "old_offset": 69873,
+          "replacement": 82
+        },
+        {
+          "old_offset": 70128,
+          "replacement": 83
+        },
+        {
+          "old_offset": 70336,
+          "replacement": 84
+        },
+        {
+          "old_offset": 70658,
+          "replacement": 85
+        },
+        {
+          "old_offset": 70856,
+          "replacement": 86
+        },
+        {
+          "old_offset": 71398,
+          "replacement": 87
+        },
+        {
+          "old_offset": 71758,
+          "replacement": 88
+        },
+        {
+          "old_offset": 71949,
+          "replacement": 89
+        },
+        {
+          "old_offset": 72189,
+          "replacement": 90
+        },
+        {
+          "old_offset": 72577,
+          "replacement": 91
+        },
+        {
+          "old_offset": 72980,
+          "replacement": 92
+        },
+        {
+          "old_offset": 73440,
+          "replacement": 93
+        },
+        {
+          "old_offset": 73945,
+          "replacement": 94
+        },
+        {
+          "old_offset": 74319,
+          "replacement": 95
+        },
+        {
+          "old_offset": 74798,
+          "replacement": 96
+        },
+        {
+          "old_offset": 75284,
+          "replacement": 97
+        },
+        {
+          "old_offset": 75780,
+          "replacement": 98
+        },
+        {
+          "old_offset": 76236,
+          "replacement": 99
+        },
+        {
+          "old_offset": 76652,
+          "replacement": 100
+        },
+        {
+          "old_offset": 77111,
+          "replacement": 101
+        },
+        {
+          "old_offset": 77589,
+          "replacement": 102
+        },
+        {
+          "old_offset": 77942,
+          "replacement": 103
+        },
+        {
+          "old_offset": 78391,
+          "replacement": 104
+        },
+        {
+          "old_offset": 78888,
+          "replacement": 105
+        },
+        {
+          "old_offset": 79315,
+          "replacement": 106
+        },
+        {
+          "old_offset": 79751,
+          "replacement": 107
+        },
+        {
+          "old_offset": 80177,
+          "replacement": 108
+        },
+        {
+          "old_offset": 80662,
+          "replacement": 109
+        },
+        {
+          "old_offset": 81069,
+          "replacement": 110
+        },
+        {
+          "old_offset": 81461,
+          "replacement": 111
+        },
+        {
+          "old_offset": 81745,
+          "replacement": 112
+        },
+        {
+          "old_offset": 81986,
+          "replacement": 113
+        },
+        {
+          "old_offset": 82263,
+          "replacement": 114
+        },
+        {
+          "old_offset": 82507,
+          "replacement": 115
+        },
+        {
+          "old_offset": 82749,
+          "replacement": 116
+        },
+        {
+          "old_offset": 83025,
+          "replacement": 117
+        },
+        {
+          "old_offset": 83271,
+          "replacement": 118
+        },
+        {
+          "old_offset": 83649,
+          "replacement": 119
+        },
+        {
+          "old_offset": 83939,
+          "replacement": 120
+        },
+        {
+          "old_offset": 85428,
+          "replacement": 121
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "36e50e81a96c2f4539f73cfbde6effc20e18799742cab647fb67bb61c3bdb3d7",
+      "old_bytes": 216034,
+      "new_sha256": "f981d7c407fbbe8eb96cc949ef0fe711df5daf64972f541679cbbfb140f26781",
+      "new_bytes": 215645,
+      "edits": [
+        {
+          "old_offset": 34848,
+          "replacement": 122
+        },
+        {
+          "old_offset": 37245,
+          "replacement": 123
+        },
+        {
+          "old_offset": 53767,
+          "replacement": 124
+        },
+        {
+          "old_offset": 53973,
+          "replacement": 125
+        },
+        {
+          "old_offset": 68907,
+          "replacement": 126
+        },
+        {
+          "old_offset": 204676,
+          "replacement": 127
+        }
+      ]
+    },
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "37cebd1a6df7db15fd568997ccb0616dfd9698a279c89398feaa03e9b414ef14",
+      "old_bytes": 34286,
+      "new_sha256": "77783fd89a8f95b97a4774b5aeb9793c098faa6436239f965f415562ac1307a4",
+      "new_bytes": 32889,
+      "edits": [
+        {
+          "old_offset": 12959,
+          "replacement": 128
+        },
+        {
+          "old_offset": 13218,
+          "replacement": 129
+        },
+        {
+          "old_offset": 14211,
+          "replacement": 130
+        },
+        {
+          "old_offset": 15203,
+          "replacement": 131
+        },
+        {
+          "old_offset": 15566,
+          "replacement": 132
+        },
+        {
+          "old_offset": 16415,
+          "replacement": 133
+        },
+        {
+          "old_offset": 17880,
+          "replacement": 134
+        },
+        {
+          "old_offset": 18196,
+          "replacement": 135
+        },
+        {
+          "old_offset": 18555,
+          "replacement": 136
+        },
+        {
+          "old_offset": 19260,
+          "replacement": 137
+        },
+        {
+          "old_offset": 19601,
+          "replacement": 138
+        },
+        {
+          "old_offset": 19754,
+          "replacement": 139
+        },
+        {
+          "old_offset": 19980,
+          "replacement": 140
+        },
+        {
+          "old_offset": 20002,
+          "replacement": 141
+        },
+        {
+          "old_offset": 21433,
+          "replacement": 142
+        },
+        {
+          "old_offset": 23614,
+          "replacement": 143
+        },
+        {
+          "old_offset": 23630,
+          "replacement": 144
+        },
+        {
+          "old_offset": 23717,
+          "replacement": 145
+        },
+        {
+          "old_offset": 23734,
+          "replacement": 146
+        },
+        {
+          "old_offset": 23932,
+          "replacement": 147
+        },
+        {
+          "old_offset": 27724,
+          "replacement": 148
+        },
+        {
+          "old_offset": 29654,
+          "replacement": 149
+        },
+        {
+          "old_offset": 33029,
+          "replacement": 150
+        }
+      ]
+    },
+    {
+      "path": "site/people/stories/index.html",
+      "old_sha256": "51b0bd9c953a817bbeb5db628ff88c13d2a1237d08b9c6f408b2bc46b647f45a",
+      "old_bytes": 28616,
+      "new_sha256": "eea20e711e8191cd928759376ba98e89c047afc1fe10fa70805dfa8698494898",
+      "new_bytes": 27468,
+      "edits": [
+        {
+          "old_offset": 17773,
+          "replacement": 151
+        },
+        {
+          "old_offset": 19213,
+          "replacement": 152
+        },
+        {
+          "old_offset": 19611,
+          "replacement": 153
+        },
+        {
+          "old_offset": 25359,
+          "replacement": 154
+        }
+      ]
+    },
+    {
+      "path": "site/pftb/index.html",
+      "old_sha256": "36b96799746006ae2371d12d9f7a2bd4ed62753074bc874cf657718bc71d895c",
+      "old_bytes": 134180,
+      "new_sha256": "fb3d36a84668acc2d8b9321a438315638e19db1f08585cbba574dedd3e3d0298",
+      "new_bytes": 132187,
+      "edits": [
+        {
+          "old_offset": 94787,
+          "replacement": 155
+        },
+        {
+          "old_offset": 95059,
+          "replacement": 156
+        },
+        {
+          "old_offset": 96163,
+          "replacement": 157
+        },
+        {
+          "old_offset": 96416,
+          "replacement": 158
+        },
+        {
+          "old_offset": 96446,
+          "replacement": 159
+        },
+        {
+          "old_offset": 96826,
+          "replacement": 160
+        },
+        {
+          "old_offset": 96891,
+          "replacement": 161
+        },
+        {
+          "old_offset": 97439,
+          "replacement": 162
+        },
+        {
+          "old_offset": 99373,
+          "replacement": 163
+        },
+        {
+          "old_offset": 99977,
+          "replacement": 164
+        },
+        {
+          "old_offset": 101436,
+          "replacement": 165
+        }
+      ]
+    },
+    {
+      "path": "site/research/index.html",
+      "old_sha256": "3a93fbe5e31af179a6402b65b39655222c8015208ee1137cb94f69e6ef46cf12",
+      "old_bytes": 84155,
+      "new_sha256": "be7ee8b5d7c76fae0e02504b56fa7caed5f18fca1566062b73409053e0246ae4",
+      "new_bytes": 80759,
+      "edits": [
+        {
+          "old_offset": 16626,
+          "replacement": 166
+        },
+        {
+          "old_offset": 22368,
+          "replacement": 167
+        },
+        {
+          "old_offset": 22591,
+          "replacement": 168
+        },
+        {
+          "old_offset": 23465,
+          "replacement": 169
+        },
+        {
+          "old_offset": 24040,
+          "replacement": 170
+        },
+        {
+          "old_offset": 24508,
+          "replacement": 171
+        },
+        {
+          "old_offset": 27852,
+          "replacement": 172
+        },
+        {
+          "old_offset": 32520,
+          "replacement": 173
+        },
+        {
+          "old_offset": 35044,
+          "replacement": 174
+        },
+        {
+          "old_offset": 35918,
+          "replacement": 175
+        },
+        {
+          "old_offset": 39134,
+          "replacement": 176
+        },
+        {
+          "old_offset": 41495,
+          "replacement": 177
+        },
+        {
+          "old_offset": 43835,
+          "replacement": 178
+        },
+        {
+          "old_offset": 44736,
+          "replacement": 179
+        },
+        {
+          "old_offset": 45900,
+          "replacement": 180
+        },
+        {
+          "old_offset": 46820,
+          "replacement": 181
+        },
+        {
+          "old_offset": 55627,
+          "replacement": 182
+        },
+        {
+          "old_offset": 61993,
+          "replacement": 183
+        },
+        {
+          "old_offset": 62247,
+          "replacement": 184
+        },
+        {
+          "old_offset": 70486,
+          "replacement": 185
+        },
+        {
+          "old_offset": 71889,
+          "replacement": 186
+        },
+        {
+          "old_offset": 81050,
+          "replacement": 187
+        },
+        {
+          "old_offset": 81762,
+          "replacement": 188
+        },
+        {
+          "old_offset": 82168,
+          "replacement": 189
+        }
+      ]
+    },
+    {
+      "path": "site/topics/deoxyfluorination/index.html",
+      "old_sha256": "e09a7ec07e43b9a2fa13d206bcd9dd834aecf6c46000b43b98e7ea378502d3ea",
+      "old_bytes": 17017,
+      "new_sha256": "1ad84abd2b50d7299e92bff19feaca2b52c084b5957215a657f842dfb9699a85",
+      "new_bytes": 16878,
+      "edits": [
+        {
+          "old_offset": 14931,
+          "replacement": 190
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/index.html",
+      "old_sha256": "141aa701ffbdfa41aa3eaf9ac31955342546a414d250c2c3dee3496e828b52dd",
+      "old_bytes": 255879,
+      "new_sha256": "608343aecf7c01f57221a9d5f77c7c5a648aa57b31bf31bbf23a3218f48c88b3",
+      "new_bytes": 255553,
+      "edits": [
+        {
+          "old_offset": 37803,
+          "replacement": 191
+        },
+        {
+          "old_offset": 77021,
+          "replacement": 192
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "dc19578b40913be33426c733ad1ee92fdbbe027220c4703582fe05ccd797bb83",
+      "old_bytes": 39122,
+      "new_sha256": "be955b1992ceab7dbe3ba4d622f0871e3809f65cebda7094d1ee76ab8fc14cee",
+      "new_bytes": 39007,
+      "edits": [
+        {
+          "old_offset": 34826,
+          "replacement": 193
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluorinated-small-rings/index.html",
+      "old_sha256": "4c25ec4e0602cc8572536106ae1196e0ab2146a0881d7b67c3333d7b9a63cfa1",
+      "old_bytes": 10374,
+      "new_sha256": "d0323a54ae4e89dc8951d83a30b9884d35d32cc803bf1ed604bdd0ce5587a3d4",
+      "new_bytes": 10136,
+      "edits": [
+        {
+          "old_offset": 7469,
+          "replacement": 194
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoromonomers/index.html",
+      "old_sha256": "5dcf2d353532ff58444dc66f1361cedea8ff1e163fe8da31549d4902ac31b313",
+      "old_bytes": 35891,
+      "new_sha256": "11caf24ff6ae6c81d57a8b5b83d8191adb5f577368237d25c5296b939a54763a",
+      "new_bytes": 35704,
+      "edits": [
+        {
+          "old_offset": 30356,
+          "replacement": 195
+        }
+      ]
+    },
+    {
+      "path": "site/topics/index.html",
+      "old_sha256": "67f07e53d8ecd9a3567fcadae2166a5318025ea26f771fc270c003f9f966d106",
+      "old_bytes": 9567,
+      "new_sha256": "d31752a6eeaba3c93648a965dfa1fbee2029e3661d7471544978dcc561ba98fa",
+      "new_bytes": 8969,
+      "edits": [
+        {
+          "old_offset": 2295,
+          "replacement": 196
+        },
+        {
+          "old_offset": 2448,
+          "replacement": 197
+        },
+        {
+          "old_offset": 2617,
+          "replacement": 198
+        },
+        {
+          "old_offset": 2781,
+          "replacement": 199
+        },
+        {
+          "old_offset": 2863,
+          "replacement": 200
+        },
+        {
+          "old_offset": 3051,
+          "replacement": 201
+        },
+        {
+          "old_offset": 3294,
+          "replacement": 202
+        },
+        {
+          "old_offset": 9357,
+          "replacement": 203
+        }
+      ]
+    },
+    {
+      "path": "site/topics/perfluorosulfonates/index.html",
+      "old_sha256": "dfdd327617b8c69b0898a46d5a23e8825606a0dc5d0372962a953f9d25fd8a50",
+      "old_bytes": 19272,
+      "new_sha256": "a07f6d16d0f098b0251068c58e0f911b4ce5e8f4dfe6b5869bd41242c1b201f1",
+      "new_bytes": 19151,
+      "edits": [
+        {
+          "old_offset": 16117,
+          "replacement": 204
+        }
+      ]
+    },
+    {
+      "path": "site/topics/refrigerants/index.html",
+      "old_sha256": "c767afbb520c38444126300f7f539d725fb8cf807954c217d3bfc5cb1af78527",
+      "old_bytes": 28133,
+      "new_sha256": "44e5f7088a067e8375180f55e8b197a6e21940ad94723dd891eb3ea90a878879",
+      "new_bytes": 28009,
+      "edits": [
+        {
+          "old_offset": 24882,
+          "replacement": 205
+        }
+      ]
+    },
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "252327f540ae0299aeed0d0092a5a940c311e87450e777bd8a26d40afa8bad94",
+      "old_bytes": 38764,
+      "new_sha256": "565466785d95202e47f3f5b41220f6465c2ff9b172257b55a7bd48495ed6b446",
+      "new_bytes": 38575,
+      "edits": [
+        {
+          "old_offset": 30234,
+          "replacement": 206
+        },
+        {
+          "old_offset": 30365,
+          "replacement": 207
+        },
+        {
+          "old_offset": 31057,
+          "replacement": 208
+        },
+        {
+          "old_offset": 31187,
+          "replacement": 209
+        },
+        {
+          "old_offset": 35919,
+          "replacement": 210
+        },
+        {
+          "old_offset": 36017,
+          "replacement": 211
+        }
+      ]
+    },
+    {
+      "path": "site/topics/sulfonyl-fluoride/index.html",
+      "old_sha256": "195d2656d328e078ba0515d2ab664b1eb801f45acedf363dcbe243aac64e3fe8",
+      "old_bytes": 12014,
+      "new_sha256": "bccf9a5f72b3b76536cf5e174ef80b6e2e6e1eedc7c99467e22aff1ab7f686bd",
+      "new_bytes": 11785,
+      "edits": [
+        {
+          "old_offset": 8579,
+          "replacement": 212
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "先从四项主要学术成就走近陈先生与合作者的代表工作，再沿A01（全氟酮化学：六氟丙酮与双酚AF）—A08（交叉研究与晚年拓展）八条科研成果线阅读完整研究脉络。四项分别是A04（F-53铬雾抑制剂）、A06（磺酸酯、二氟卡宾与三氟甲基化）、A07（单电子转移与C–Cl活化）、A08（交叉研究与晚年拓展）的标志性入口，不代替其他成果线或同线的其他分支；A09（学科建设与人才培养）另设学术传承入口",
+      "new": "<a name=\"代表性学术成果陈试剂\"></a>\n\n四项主要学术成就呈现陈庆云与合作者的代表工作"
+    },
+    {
+      "old": "achievements/index.html#major-achievement-reagents) | 1989年，陈庆云与吴生文用甲酯MFSDA“陈试剂”在选定的卤代物上引入三氟甲基。2000年，陈庆云小组与多比尔团队发展硅酯TFDA，将二氟卡宾环丙烷化扩展到丙烯酸酯等较难反应的缺电子烯烃。 | [A06（磺酸酯、二氟卡宾与三氟甲基化）原文与合作资料](docs/A06_ACADEMIC_ACHIEVEMENTS",
+      "new": "topics/chen-reagent/index.html#a06-contributions) | 1989年，陈庆云与吴生文用氟磺酰基二氟乙酸甲酯（MFSDA，“陈试剂”）在选定的芳基、烯基和烷基卤化物上引入三氟甲基。2000年，陈庆云小组与多比尔团队发展硅酯TFDA，将二氟卡宾环丙烷化扩展到丙烯酸酯等较难反应的缺电子烯烃。2018年后续论文的题名采用“Chen’s reagent”。 | [A06（磺酸酯、二氟卡宾与三氟甲基化）原文与合作资料](docs/A06_ACADEMIC_ACHIEVEMENTS_zh-CN.md) · [陈试剂的文献与命名](docs/CHEN_REAGENT_ACHIEVEMENT"
+    },
+    {
+      "old": "",
+      "new": "<a name=\"早期学术成果全氟酮化学\"></a>\n\n"
+    },
+    {
+      "old": "留苏合作者研究六氟丙酮的加成和衍生转化，制得双酚AF并提出单体用途，还通过含氟烯烃的加成方向和噁唑酮开环考察三氟甲基对反应性的影响。",
+      "new": "克鲁扬茨、甘巴里扬等研究六氟丙酮的加成和衍生转化。1960年第一报英译本记载双酚AF和相关二酚的制备与鉴定，第117491号发明文书记载另一项制备及单体用途提议。另两篇原刊利用加成方向、噁唑酮开环和衍生物比较来判断结构。[第一报原文、学术贡献与合作](docs/A01_FIRST_REPORT_zh-CN.md)"
+    },
+    {
+      "old": "",
+      "new": "[磺酸酯与二氟卡宾专题](https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/perfluorosulfonates/index.html)"
+    },
+    {
+      "old": "a08-contributio",
+      "new": "fluoroalkylporphyri"
+    },
+    {
+      "old": "[A09（学科建设与人才培养）](https://cccolab.github.io/Chen-Qingyun-AI4Science/#line-a09)汇集自主选题、论文修改、谱图讨论和学术共同体服务的记录。各条线的稳定编号用于导航，各项资料的取得和专业核校进度见对应专题。",
+      "new": "<a name=\"生平成果与学术传承\"></a>\n<a name=\"从人物与历史走近科学\"></a>"
+    },
+    {
+      "old": "## 代表性学术成果：陈试剂",
+      "new": "[A09（学科建设与人才培养）](https://cccolab.github.io/Chen-Qingyun-AI4Science/#line-a09)记录陈庆云怎样指导学生自主选题、讨论谱图、修改论文，以及他对学术期刊与交流的贡献。"
+    },
+    {
+      "old": "氟磺酰基二氟乙酸甲酯（MFSDA，FSO₂CF₂CO₂Me）被称为“陈试剂”。1989年，陈庆云与吴生文报道了用这一甲酯替换芳基、烯基和烷基卤化物上选定卤素的方法，在相应位置引入三氟甲基。2018年后续原论文题名直接使用“Chen’s reagent”，展示了这项成果的命名与研究接续；后续改进保留实际作者归属。\n\n陈试剂列入A06（磺酸酯、二氟卡宾与三氟甲基化）成果线。同线还介绍哪些结构有利于磺酸酯的硫—氧或碳—氧键断裂，以及研究者怎样发展二氟卡宾前体。[磺酸酯与二氟卡宾专题](https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/perfluorosulfonates/index.html)\n\n[认识陈试剂](https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/chen-reagent/index.html#chen-reagent-contribution) · [成果与证据说明](docs/CHEN_REAGENT_ACHIEVEMENT_zh-CN.md)\n\n## 早期学术成果：全氟酮化学\n\n陈庆云与克鲁扬茨、甘巴里扬等合作者围绕六氟丙酮开展实验化学研究。1960年《Fluorinated ketones》第一报的英译本全文记载了多类基本反应、六氟双酚A及相关二酚的制备与鉴定。第117491号发明文书保存另一项制备记录与单体用途提议。另两篇原刊展示了通过加成方向、化学转化和衍生物比较来判断结构的研究方法。\n\n[A01（全氟酮化学：六氟丙酮与双酚AF）主要贡献与研究分支](https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/early-fluoroketones/index.html#a01-contributions) · [第一报原文、学术贡献与合作](docs/A01_FIRST_REPORT_zh-CN.md)\n\n原论文、发明文书与传记按来源分别呈现，保留陈先生与合作者的署名和各项实验的具体范围。原文核读、数据复核及平台新增分析见[AI辅助资料整理与研究](https://cccolab.github.io/Chen-Qingyun-AI4Science/research/)。\n\n## 生平、成果与学术传承\n\n沿着陈先生的研究道路，四项主要学术成就提供阅读起点，八条科研成果线展开科学问题与具名合作，学术传承线记录育人故事。各项资料注明原始论文、机构回顾或访谈转引等出处和待核原件。\n\n[学术成果与资料](docs/ACADEMIC_ACHIEVEMENTS_zh-CN.md) · [合作与育人故事](https://cccolab.github.io/Chen-Qingyun-AI4Science/achievements/index.html#heritage-stories-all) · [科研成果与学术传承总览](https://cccolab.github.io/Chen-Qingyun-AI4Science/achievements/index.html#heritage-inventory)\n\n## 从人物与历史走近科学\n\n平台首先呈现陈先生的研究道路、重要工作、合作关系与育人学风。阅读专题时，可以从“当时面对什么问题、陈先生与合作者做了什么、证据记在哪里、后来怎样发展”进入，而后查阅原始论文和专业研究记录。",
+      "new": "[合作与育人故事](https://cccolab.github.io/Chen-Qingyun-AI4Science/achievements/index.html#heritage-stories-all) · [科研成果与学术传承总览](https://cccolab.github.io/Chen-Qingyun-AI4Science/achievements/index.html#heritage-inventory)"
+    },
+    {
+      "old": "AI帮助后人阅读和关联原始资料，并从具体科学问题出发，支持数据复核、现代模型研究与未来方向梳理。首页介绍这些方法与八条科研成果线的关系；[研究资料与结果页](https://cccolab.github.io/Chen-Qingyun-AI4Science/research/)分别说明已有工作、证据、待核事项与后续问题。历史成果依原始来源和原作者归属呈现",
+      "new": "[研究资料与结果](https://cccolab.github.io/Chen-Qingyun-AI4Science/research/)按成果线收录原文核读、数据复核、已有模型和后续问题。历史成果依原始来源与作者署名呈现，平台新增AI释读与分析保留 `review_required`、`release_eligible=false`。M0保持暂停"
+    },
+    {
+      "old": "| 科研成果线 | AI可辅助的工作 |\n|---|---|\n| A01（全氟酮化学：六氟丙酮与双酚AF） | 多语原文对齐、名称与结构消歧，分别复核制备计量、衍生物物性与现代模型问题。 |\n| A02（含氟单体、氟橡胶与氟油） | 关联单体、材料和调聚反应资料，梳理研究分工与结构证据。 |\n| A03（全氟叔丁基（PFtB）化学） | 对齐结构、光谱和原表数据，开展有明确来源的数值重放与比较。 |\n| A04（F-53铬雾抑制剂） | 核对产品身份、合作与厂试记录，整理历史应用的证据。 |\n| A05（制冷剂与配套技术） | 对齐组分、配方、工况与配套技术资料，梳理工程协作。 |\n| A06（磺酸酯、二氟卡宾与三氟甲基化） | 区分陈试剂等不同实体与反应条件，关联断键观察及既有机理研究。 |\n| A07（单电子转移与C–Cl活化） | 按底物、条件和对照组织证据，区分反应观察与机理解释。 |\n| A08（交叉研究与晚年拓展） | 按结构、合作者和实测性质建立跨专题索引，整理待研究问题。 |\n\n这些是辅助工作的适用方向，具体完成情况在下一层逐项登记。A09（学科建设与人才培养）作为学术传承线另列。平台新增AI释读与分析保留 `review_required`、`release_eligible=false`；数值重放、量化计算、实验验证和未来假设分别说明。M0保持暂停，既有记录保留。\n\n## 资料与研究说明\n\n[学术成果与资料](docs/ACADEMIC_ACHIEVEMENTS_zh-CN.md)汇集各成果线的出处、合作故事和待核事项。历史研究依原作者与原始证据呈现，平台AI辅助分析按其实际结果、适用范围和审阅状态单独登记。",
+      "new": "<a name=\"资料与研究说明\"></a>"
+    },
+    {
+      "old": "",
+      "new": "学术成果与资料](docs/ACADEMIC_ACHIEVEMENTS_zh-CN.md) · ["
+    },
+    {
+      "old": "",
+      "new": "import public_editorial_cleanup_publication as public_editorial_cleanup\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (public_editorial_cleanup, public_editorial_cleanup.V128_ADDITIONS)"
+    },
+    {
+      "old": "<a href=\"../topics/early-fluoroketones/index.html#a01-representative-study\">代表成果详读 →</a> · ",
+      "new": ""
+    },
+    {
+      "old": "</a> · <a href=\"../topics/fluoromonomers/index.html#a02-representative-study\">代表成果详读 →",
+      "new": ""
+    },
+    {
+      "old": "<a href=\"../pftb/index.html#a03-representative-study\">代表成果详读 →</a> · ",
+      "new": ""
+    },
+    {
+      "old": "<a href=\"../topics/f53/index.html#a04-scale-up\">从实验室样品到工厂试制 →</a> · <a href=\"../topics/f53/index.html#a04-design\">分子设计详读 →</a> · ",
+      "new": ""
+    },
+    {
+      "old": "</a> · <a href=\"../topics/refrigerants/index.html#a05-representative-study\">代表成果详读 →",
+      "new": ""
+    },
+    {
+      "old": "<a href=\"../topics/perfluorosulfonates/index.html#a06-deep-reading\">断键对照 →</a> · ",
+      "new": ""
+    },
+    {
+      "old": "</a> · <a href=\"../topics/chen-reagent/index.html#a06-representative-study\">发展“陈试剂”，引入三氟甲基",
+      "new": ""
+    },
+    {
+      "old": "<a href=\"../topics/fluoroporphyrins/index.html#a08-representative-study\">代表成果详读 →</a> · ",
+      "new": ""
+    },
+    {
+      "old": "代表成果",
+      "new": "选题、写作与共同带教"
+    },
+    {
+      "old": "原文图解",
+      "new": "学生的卟啉研究"
+    },
+    {
+      "old": "论著目录编列1–327号，包括不同文书和共同成果；编目数不等于独著数或论文总量。</p><p>1989年报道转述对1987年科技论文的索引调查：陈庆云收录9篇，与王文山、张其瑞同为9篇。该数字是年度收录数，不是被引次数、职业排名或全生涯总量。",
+      "new": "<a href=\"../people/index.html#a09-academic-archive\">查阅论著目录与1987年论文收录记录</a>"
+    },
+    {
+      "old": "<a href=\"../people/index.html#a09-academic-archive\">学术档案与统计范围 →</a> · ",
+      "new": ""
+    },
+    {
+      "old": " · <a href=\"../people/index.html#a09-representative-study\">代表成果详读：自主选题、写作与共同带教 →</a>",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "全部人物与合作故事",
+      "new": "人物与合作故事索引"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "从留苏师承到企业对话、日本同行回应与学生培养，阅读陈庆云和合作者共同经历的具体故事",
+      "new": "按主题进入故事全文。独立的专题短篇列在索引下方"
+    },
+    {
+      "old": "<nav class=\"heritage-story-index\" aria-label=\"按人物与交往主题阅读\"><a href=\"#heritage-story-st17\">丹娘与留苏训练",
+      "new": "\n<div class=\"heritage-grid\">\n  <div class=\"heritage-card\"><h3>师承与育人</h3><ul>\n    <li class=\"cq-display-anchor\" id=\"heritage-story-st17\"><a href=\"../people/stories/index.html#stories-st17\">在“小导师”丹娘与克鲁扬茨身边学习研究"
+    },
+    {
+      "old": " · <a href=\"#heritage-story-st19\">师生关怀与回馈",
+      "new": "</li>\n    <li class=\"cq-display-anchor\" id=\"heritage-story-st18\"><a href=\"../people/stories/index.html#stories-st18\">一次校样中的署名选择"
+    },
+    {
+      "old": " · <a href=\"#heritage-story-st20\">杜邦与企业交流",
+      "new": "</li>\n    <li class=\"cq-display-anchor\" id=\"heritage-story-st19\"><a href=\"../people/stories/index.html#stories-st19\">稿费相助与多年后的回馈"
+    },
+    {
+      "old": " · <a href=\"#heritage-story-st22\">伯顿与学生培养",
+      "new": "</li>\n    <li class=\"cq-display-anchor\" id=\"heritage-story-st05\"><span class=\"cq-display-anchor\" id=\"heritage-story-st07\"></span><span class=\"cq-display-anchor\" id=\"heritage-story-st14\"></span><a href=\"../people/stories/index.html#stories-st05\">选题、共学与论文指导"
+    },
+    {
+      "old": " · <a href=\"#heritage-story-st23\">大須賀篤弘的回应",
+      "new": "</li>\n    <li class=\"cq-display-anchor\" id=\"heritage-story-st22\"><a href=\"../people/stories/index.html#stories-st22\">伯顿来信中，学生带走的研究训练"
+    },
+    {
+      "old": " · <a href=\"#heritage-story-st24\">宇根山健治的贺信",
+      "new": "</li>\n  </ul></div>\n  <div class=\"heritage-card\"><h3>合作攻关</h3><ul>\n    <li class=\"cq-display-anchor\" id=\"heritage-story-st09\"><a href=\"../people/stories/index.html#stories-st09\">把少量六氟丙烯变成可用单体"
+    },
+    {
+      "old": " · <a href=\"#heritage-story-st25\">企业需求与团队接力",
+      "new": "</li>\n    <li class=\"cq-display-anchor\" id=\"heritage-story-st03\"><a href=\"../people/stories/index.html#stories-st03\">从实验室到实验厂：与顾子恺共同推进F-53"
+    },
+    {
+      "old": "nav><p><a href=\"../people/stories/index.html\">人物与合作故事详读：师承、攻关与国际交流 →",
+      "new": "li>\n    <li class=\"cq-display-anchor\" id=\"heritage-story-st10\"><a href=\"../people/stories/index.html#stories-st10\">把制冷剂、润滑油与冰箱接起来"
+    },
+    {
+      "old": " · <a href=\"../people/stories/index.html#references\">故事参考资料",
+      "new": "</li>\n    <li class=\"cq-display-anchor\" id=\"heritage-story-st25\"><a href=\"../people/stories/index.html#stories-st25\">从企业原料问题接续碳–氯键转化研究"
+    },
+    {
+      "old": "p>",
+      "new": "li>\n  </ul></div>\n  <div class=\"heritage-card\"><h3>国际交流</h3><ul>\n    <li class=\"cq-display-anchor\" id=\"heritage-story-st20\"><a href=\"../people/stories/index.html#stories-st20\">把F-53研究带到杜邦与3M的报告中</a></li>\n    <li class=\"cq-display-anchor\" id=\"heritage-story-st21\"><a href=\"../people/stories/index.html#stories-st21\">向杜邦工艺发明者请教之后</a></li>\n    <li class=\"cq-display-anchor\" id=\"heritage-story-st23\"><a href=\"../people/stories/index.html#stories-st23\">论文册与祝贺邮件：大須賀篤弘的回应</a></li>\n    <li class=\"cq-display-anchor\" id=\"heritage-story-st24\"><a href=\"../people/stories/index.html#stories-st24\">宇根山健治贺信里的研究线索</a></li>\n  </ul></div>\n</div>\n<h3>专题短篇</h3>\n"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "<article class=\"heritage-card\" id=\"heritage-story-st03\"><p class=\"heritage-meta\">科研与工程协作</p><h3>看见工程师和工厂的贡献</h3><p class=\"heritage-meta\">人物：陈庆云、顾子恺、研究组与工厂同事</p><p>F-53从电镀现场的需求走向实验厂扩大试验，这则经历展示研究组、顾子恺等工程人员与使用单位怎样接力。</p><span class=\"heritage-tag\">A04（F-53铬雾抑制剂）</span><p class=\"heritage-locator\">工厂应用效果限于相应产品与工况。</p><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st03\">阅读全文：从实验室到实验厂：与顾子恺共同推进F-53 →</a></p></article>",
+      "new": "\n"
+    },
+    {
+      "old": "<article class=\"heritage-card\" id=\"heritage-story-st05\"><p class=\"heritage-meta\">选题、共学与论文指导</p><h3>在具体研究中培养独立判断</h3><p class=\"heritage-meta\">人物：陈庆云、刘超、郭勇、郭灿城</p><p>刘超回忆陈先生鼓励读资料后选择方向；<span id=\"heritage-story-st07\">含氟卟啉研究结合郭灿城等人的经验，师生也在合作中共同学习。</span><span id=\"heritage-story-st14\">郭勇则记下春节期间一周改稿的细致指导。</span></p><span class=\"heritage-tag\">A09（学科建设与人才培养）</span><span class=\"heritage-tag\">A08（交叉研究与晚年拓展）</span><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st05\">阅读育人简述：选题、共学与论文指导 →</a></p></article>",
+      "new": "\n"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "<article class=\"heritage-card\" id=\"heritage-story-st09\"><p class=\"heritage-meta\">材料开拓与分工协作</p><h3>先补单体与分离环节，再推进材料</h3><p class=\"heritage-meta\">人物：陈庆云、蒋锡夔、胡亚东、氟橡胶课题组同事</p><p>团队已有氟橡胶1号前期成果，陈庆云加入后参与六氟丙烯制取与低温分离，为后续材料研究接续原料环节。</p><span class=\"heritage-tag\">A02（含氟单体、氟橡胶与氟油）</span><p class=\"heritage-locator\">氟橡胶1号是陈先生加入前的工作，与他后来参与的研究分别归属。</p><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st09\">阅读全文：把少量六氟丙烯变成可用单体 →</a></p></article><article class=\"heritage-card\" id=\"heritage-story-st10\"><p class=\"heritage-meta\">中试接力与跨单位合作</p><h3>制冷剂合成之后，还要让工艺和整机接得上</h3><p class=\"heritage-meta\">人物：陈庆云、林永达、杨映松、上海有机所实验厂、嘉兴冰箱厂、广州化学所</p><p>HFC-134a的研究经历合成、中试和配套应用，各环节由研究人员、实验厂及合作单位共同推进。</p><span class=\"heritage-tag\">A05（制冷剂与配套技术）</span><p class=\"heritage-locator\">连续中试规模不等同年产量；历史材料中的“HCFC-134a”写法，与具体物质HFC-134a分别辨认。</p><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st10\">阅读全文：把制冷剂、润滑油与冰箱接起来 →</a></p></article>",
+      "new": "\n"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "<article class=\"heritage-card\" id=\"heritage-story-st17\"><p class=\"heritage-meta\">留苏师承与实验训练</p><h3>在“小导师”丹娘与克鲁扬茨身边学习研究</h3><p class=\"heritage-meta\">人物：陈庆云、甘巴里扬（丹娘）、克鲁扬茨</p>",
+      "new": "\n</div>\n"
+    },
+    {
+      "old": "丹娘的日常指导、克鲁扬茨对样品的严格要求与实验室的平等讨论，共同构成陈先生早期的研究训练。</p><a class=\"heritage-tag\" href=\"../topics/early-fluoroketones/index.html#a01-story-links\">A01（全氟酮化学：六氟丙酮与双酚AF）</a><a class=\"heritage-tag\" href=\"../people/index.html#a09-story-links\">A09（学科建设与人才培养）</a><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st17\" aria-label=\"阅读全文：在“小导师”丹娘与克鲁扬茨身边学习研究\">阅读全文 →",
+      "new": "<a href=\"../people/stories/index.html#references\">人物故事参考资料"
+    },
+    {
+      "old": "</article><article class=\"heritage-card\" id=\"heritage-story-st18\"><p class=\"heritage-meta\">青年研究者与共同署名</p><h3>一次校样中的署名选择</h3><p class=\"heritage-meta\">人物：陈庆云、甘巴里扬（丹娘）、克鲁扬茨</p><p>共轭衍生物论文的校样，留下三人对首署、具体研究参与和长期指导作用的不同考虑。</p><a class=\"heritage-tag\" href=\"../topics/early-fluoroketones/index.html#a01-story-links\">A01（全氟酮化学：六氟丙酮与双酚AF）</a><a class=\"heritage-tag\" href=\"../people/index.html#a09-story-links\">A09（学科建设与人才培养）</a><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st18\" aria-label=\"阅读全文：一次校样中的署名选择\">阅读全文 →</a></p></article><article class=\"heritage-card\" id=\"heritage-story-st19\"><p class=\"heritage-meta\">师生情谊与彼此关怀</p><h3>稿费相助与多年后的回馈</h3><p class=\"heritage-meta\">人物：陈庆云、甘巴里扬（丹娘）及实验室同事；陈肖回忆</p><p>陈先生与女儿陈肖的回忆，留下丹娘等人帮助购药，以及后来他回馈老师的师生情谊。</p><a class=\"heritage-tag\" href=\"../topics/early-fluoroketones/index.html#a01-story-links\">A01（全氟酮化学：六氟丙酮与双酚AF）</a><a class=\"heritage-tag\" href=\"../people/index.html#a09-story-links\">A09（学科建设与人才培养）</a><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st19\" aria-label=\"阅读全文：稿费相助与多年后的回馈\">阅读全文 →</a></p></article><article class=\"heritage-card\" id=\"heritage-story-st20\"><p class=\"heritage-meta\">企业与大学之间的科学交流</p><h3>把F-53研究带到杜邦与3M的报告中</h3><p class=\"heritage-meta\">人物：陈庆云、黄维垣、冯允恭；杜邦、3M及大学同行</p><p>1979年赴美，陈先生在杜邦、3M等企业介绍F-53相关研究，让国内应用任务中形成的化学工作走向国际交流。</p><a class=\"heritage-tag\" href=\"../topics/f53/index.html#a04-story-links\">A04（F-53铬雾抑制剂）</a><a class=\"heritage-tag\" href=\"../people/index.html#a09-story-links\">A09（学科建设与人才培养）</a><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st20\" aria-label=\"阅读全文：把F-53研究带到杜邦与3M的报告中\">阅读全文 →</a></p></article><article class=\"heritage-card\" id=\"heritage-story-st21\"><p class=\"heritage-meta\">工艺应用中的基础问题</p><h3>向杜邦工艺发明者请教之后</h3><p class=\"heritage-meta\">人物：陈庆云、贡普雷希特（W. H. Gumprecht）、研究组同事</p><p>1991年访问杜邦时，陈先生向贡普雷希特请教液相工艺原理，并把尚未解答的问题带回团队继续探讨。</p><a class=\"heritage-tag\" href=\"../topics/refrigerants/index.html#a05-story-links\">A05（制冷剂与配套技术）</a><a class=\"heritage-tag\" href=\"../people/index.html#a09-story-links\">A09（学科建设与人才培养）</a><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st21\" aria-label=\"阅读全文：向杜邦工艺发明者请教之后\">阅读全文 →</a></p></article><article class=\"heritage-card\" id=\"heritage-story-st22\"><p class=\"heritage-meta\">跨实验室的学术传承</p><h3>伯顿来信中，学生带走的研究训练</h3><p class=\"heritage-meta\">人物：陈庆云、唐纳德·伯顿（Donald Burton）及赴其研究室的学生</p><p>伯顿的来信谈到几位陈先生学生的机理理解、谱图能力和研究热情，让长期培养有了具体的同行回馈。</p><span class=\"heritage-tag\">A09（学科建设与人才培养）</span><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st22\" aria-label=\"阅读全文：伯顿来信中，学生带走的研究训练\">阅读全文 →</a></p></article><article class=\"heritage-card\" id=\"heritage-story-st23\"><p class=\"heritage-meta\">日本同行对含氟卟啉的关注</p><h3>论文册与祝贺邮件：大須賀篤弘的回应</h3><p class=\"heritage-meta\">人物：陈庆云、大須賀篤弘（Atsuhiro Osuka）、肖吉昌、刘超</p><p>肖吉昌见到的论文册、刘超记下的祝贺邮件，展现日本卟啉研究者怎样阅读和回应具体成果。</p><a class=\"heritage-tag\" href=\"../topics/fluoroporphyrins/index.html#a08-cooperation\">A08（交叉研究与晚年拓展）</a><a class=\"heritage-tag\" href=\"../people/index.html#a09-story-links\">A09（学科建设与人才培养）</a><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st23\" aria-label=\"阅读全文：论文册与祝贺邮件：大須賀篤弘的回应\">阅读全文 →</a></p></article><article class=\"heritage-card\" id=\"heritage-story-st24\"><p class=\"heritage-meta\">围绕具体化学工作的同行对话</p><h3>宇根山健治贺信里的研究线索</h3><p class=\"heritage-meta\">人物：陈庆云、宇根山健治（Kenji Uneyama）</p><p>2009年的贺信从试剂、反应方法谈到含氟卟啉，留下宇根山对陈先生具体化学工作的关注。</p><a class=\"heritage-tag\" href=\"../topics/chen-reagent/index.html#a06-story-links\">A06（磺酸酯、二氟卡宾与三氟甲基化）</a><a class=\"heritage-tag\" href=\"../topics/fluoroporphyrins/index.html#a08-cooperation\">A08（交叉研究与晚年拓展）</a><a class=\"heritage-tag\" href=\"../people/index.html#a09-story-links\">A09（学科建设与人才培养）</a><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st24\" aria-label=\"阅读全文：宇根山健治贺信里的研究线索\">阅读全文 →</a></p></article><article class=\"heritage-card\" id=\"heritage-story-st25\"><p class=\"heritage-meta\">应用需求与团队接力</p><h3>从企业原料问题接续碳–氯键转化研究</h3><p class=\"heritage-meta\">人物：陈庆云、张成潘、中化蓝天合作人员；胡金波、肖吉昌的回忆</p><p>中化蓝天提出的原料转化需求，让团队已有反应方法进入新的应用对象，实验室开发与企业反馈相互接续。</p><span class=\"heritage-tag\">A07（单电子转移与C–Cl活化）</span><span class=\"heritage-tag\">A09（学科建设与人才培养）</span><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st25\" aria-label=\"阅读全文：从企业原料问题接续碳–氯键转化研究\">阅读全文 →</a></p></article></div>",
+      "new": "\n"
+    },
+    {
+      "old": "",
+      "new": "\n  "
+    },
+    {
+      "old": "<details class=\"cq-display-reference-index",
+      "new": "\n  <p>查阅完整书目、检索文献、复制引文。各专题也列有与正文对应的原文和出处。</p>\n  <p><a href=\"../index.html#public-references\">前往全站参考资料</a></p>\n  <details id=\"achievement-reference-links"
+    },
+    {
+      "old": "完整文献书目",
+      "new": "按原书目条目查找"
+    },
+    {
+      "old": "<div class=\"source-list\"><article id=\"source-pf01\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">PF01</span><h3><a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/Y1966/V32/I1/18\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "\n    <ul class=\"topic-directory-links\">\n      <li class=\"cq-display-anchor\" id=\"source-pf01\"><a href=\"../index.html#source-pf01"
+    },
+    {
+      "old": "h3><p>陈庆云、蒋锡夔、陈秉启、梁梦兰；1966；化学学报 32(1),18–25。</p></article><article id=\"source-cq-r01\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R01</span><h3><a href=\"https://geodesic.mathdoc.fr/item/DAN_1960_134_6_a25/\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r01\"><a href=\"../index.html#source-cq-r01"
+    },
+    {
+      "old": "h3><p>E. M. Rokhlin、N. P. Gambaryan、Chen Qing-yun、I. L. Knuniants；1960；Doklady Akademii Nauk 134(6),1367–1370。</p></article><article id=\"source-cq-r02\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R02</span><h3><a href=\"https://link.springer.com/article/10.1007/BF00904766\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r02\"><a href=\"../index.html#source-cq-r02"
+    },
+    {
+      "old": "h3><p>I. I. Knunyants、N. P. Gambaryan、Ch’en Ch’ing-yun、E. M. Rokhlin；1962；Bulletin of the Academy of Sciences of the USSR, Division of Chemical Science 11,633–640。 DOI：10.1007/BF00904766。</p></article><article id=\"source-cq-r03\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R03</span><h3><a href=\"https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.196609471\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r03\"><a href=\"../index.html#source-cq-r03"
+    },
+    {
+      "old": "h3><p>N. P. Gambaryan等，含Chen Ching-yun；1966；Angewandte Chemie International Edition in English 5,947–956。 DOI：10.1002/anie.196609471。</p></article><article id=\"source-cq-r04\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R04</span><h3><a href=\"https://sioc-journal.cn/Jwk_yjhx/CN/abstract/abstract325798.shtml\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r04\"><a href=\"../index.html#source-cq-r04"
+    },
+    {
+      "old": "h3><p>陈庆云；2001；有机化学 21(11),805–809。</p></article><article id=\"source-cq-r05\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R05</span><h3><a href=\"https://pubs.rsc.org/en/content/articlelanding/1989/c3/c39890000705\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r05\"><a href=\"../index.html#source-cq-r05"
+    },
+    {
+      "old": "h3><p>Qing-Yun Chen、Sheng-Wen Wu；1989；J. Chem. Soc., Chem. Commun.,705–706。 DOI：10.1039/C39890000705。</p></article><article id=\"source-cq-r06\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R06</span><h3><a href=\"https://pubs.acs.org/doi/abs/10.1021/jo9900937\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r06\"><a href=\"../index.html#source-cq-r06"
+    },
+    {
+      "old": "h3><p>Zheng-Yu Long、Qing-Yun Chen；1999；J. Org. Chem. 64(13),4775–4782。 DOI：10.1021/jo9900937。</p></article><article id=\"source-cq-r07\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R07</span><h3><a href=\"https://pubmed.ncbi.nlm.nih.gov/10814377/\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r07\"><a href=\"../index.html#source-cq-r07"
+    },
+    {
+      "old": "h3><p>F. Tian等，含W. R. Dolbier Jr与Q.-Y. Chen；2000；Organic Letters 2(4),563–564。 DOI：10.1021/ol0055622。</p></article><article id=\"source-cq-r08\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R08</span><h3><a href=\"https://orgsyn.org/demo.aspx?prep=v80p0172\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r08\"><a href=\"../index.html#source-cq-r08"
+    },
+    {
+      "old": "h3><p>W. R. Dolbier Jr、F. Tian、J.-X. Duan、Q.-Y. Chen；2003；Organic Syntheses 80,172–176。 DOI：10.15227/orgsyn.080.0172。</p></article><article id=\"source-cq-r09\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R09</span><h3><a href=\"https://doi.org/10.1055/s-2006-926266\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r09\"><a href=\"../index.html#source-cq-r09"
+    },
+    {
+      "old": "h3><p>Zhan-Ling Cheng、Qing-Yun Chen；2006；Synlett (3), 478–480。 DOI：10.1055/s-2006-926266。</p></article><article id=\"source-cq-r10\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R10</span><h3><a href=\"https://pubs.acs.org/doi/10.1021/ja070855c\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r10\"><a href=\"../index.html#source-cq-r10"
+    },
+    {
+      "old": "h3><p>Chao Liu、Dong-Mei Shen、Qing-Yun Chen；2007；J. Am. Chem. Soc. 129(18),5814–5815。 DOI：10.1021/ja070855c。</p></article><article id=\"source-cq-r11\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R11</span><h3><a href=\"https://pubs.rsc.org/en/content/articlelanding/2008/cc/b811831k\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r11\"><a href=\"../index.html#source-cq-r11"
+    },
+    {
+      "old": "h3><p>Hua-Wei Jiang、Qing-Yun Chen、Ji-Chang Xiao、Yu-Cheng Gu；2008；Chemical Communications, 5435–5437。 DOI：10.1039/B811831K。</p></article><article id=\"source-cq-r12\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R12</span><h3><a href=\"https://pubs.acs.org/doi/10.1021/es401525n\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r12\"><a href=\"../index.html#source-cq-r12"
+    },
+    {
+      "old": "h3><p>Siwen Wang等；2013；Environmental Science &amp; Technology 47(18),10163–10170。 DOI：10.1021/es401525n。</p></article><article id=\"source-cq-r13\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R13</span><h3><a href=\"https://pubs.acs.org/doi/10.1021/acs.orglett.6b02580\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r13\"><a href=\"../index.html#source-cq-r13"
+    },
+    {
+      "old": "h3><p>Wei Yu、Xiu-Hua Xu、Feng-Ling Qing；2016；Organic Letters 18(19),5130–5133。 DOI：10.1021/acs.orglett.6b02580。</p></article><article id=\"source-cq-r14\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R14</span><h3><a href=\"https://research.ucc.ie/en/publications/methyl-fluorosulfonyldifluoroacetate-mfsda-an-underutilised-reage/\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r14\"><a href=\"../index.html#source-cq-r14"
+    },
+    {
+      "old": "h3><p>Sarah L. Clarke、Gerard P. McGlacken；2017；Chemistry – A European Journal 23(6),1219–1230。 DOI：10.1002/chem.201602511。</p></article><article id=\"source-cq-r15\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R15</span><h3><a href=\"https://pubs.acs.org/doi/10.1021/acs.orglett.0c03238\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r15\"><a href=\"../index.html#source-cq-r15"
+    },
+    {
+      "old": "h3><p>Shiyu Zhao等，含Yong Guo、Chengying Wu与Qing-Yun Chen；2020；Organic Letters 22(21),8634–8637。 DOI：10.1021/acs.orglett.0c03238。</p></article><article id=\"source-cq-r16\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R16</span><h3><a href=\"https://pubs.acs.org/doi/10.1021/acs.orglett.0c00484\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r16\"><a href=\"../index.html#source-cq-r16"
+    },
+    {
+      "old": "h3><p>Yongan Liu等，含Qing-Yun Chen与Chao Liu；2020；Organic Letters 22(6),2281–2286。 DOI：10.1021/acs.orglett.0c00484。</p></article><article id=\"source-cq-r17\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R17</span><h3><a href=\"https://onlinelibrary.wiley.com/doi/abs/10.1002/cjoc.202000662\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r17\"><a href=\"../index.html#source-cq-r17"
+    },
+    {
+      "old": "h3><p>Shiyu Zhao、Yong Guo等，含Qing-Yun Chen；2021；Chinese Journal of Chemistry 39,1225–1232。 DOI：10.1002/cjoc.202000662。</p></article><article id=\"source-cq-r18\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R18</span><h3><a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0022113921000713\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r18\"><a href=\"../index.html#source-cq-r18"
+    },
+    {
+      "old": "h3><p>Longhao Dai等，含Yong Guo与Qing-Yun Chen；2021；Journal of Fluorine Chemistry 246,109793。 DOI：10.1016/j.jfluchem.2021.109793。</p></article><article id=\"source-cq-r19\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R19</span><h3><a href=\"https://www.nature.com/articles/s43586-021-00042-1\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r19\"><a href=\"../index.html#source-cq-r19"
+    },
+    {
+      "old": "h3><p>Robert Britton、Veronique Gouverneur、Jin-Hong Lin等；2021；Nature Reviews Methods Primers 1,47。 DOI：10.1038/s43586-021-00042-1。</p></article><article id=\"source-cq-r21\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R21</span><h3><a href=\"https://sioc-journal.cn/Jwk_hxxb/EN/10.6023/A23090434\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r21\"><a href=\"../index.html#source-cq-r21"
+    },
+    {
+      "old": "h3><p>黄广龙、薛小松；2024；化学学报 82(2),132–137。 DOI：10.6023/A23090434。</p></article><article id=\"source-cq-r22\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R22</span><h3><a href=\"https://pubs.acs.org/doi/10.1021/acs.oprd.3c00493\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r22\"><a href=\"../index.html#source-cq-r22"
+    },
+    {
+      "old": "h3><p>Pablo J. Cabrera、Christophe Allais等；2024；Organic Process Research &amp; Development 28(4),1119–1128。 DOI：10.1021/acs.oprd.3c00493。</p></article><article id=\"source-cq-r23\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R23</span><h3><a href=\"https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r23\"><a href=\"../index.html#source-cq-r23"
+    },
+    {
+      "old": "h3><p>Jiyoon Song、Vikas R. Aswar、Dnyandev B. Jarhad、Lak Shin Jeong；2025；Organic Letters 27(9),2215–2219。 DOI：10.1021/acs.orglett.5c00325。</p></article><article id=\"source-cq-r24\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R24</span><h3><a href=\"https://publikationen.bibliothek.kit.edu/1000197061\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r24\"><a href=\"../index.html#source-cq-r24"
+    },
+    {
+      "old": "h3><p>Xue Li、Yuxin Rao等，含Stefano Passerini与Shan Fang；2026；ACS Applied Materials &amp; Interfaces 18(35),47565–47577。 DOI：10.1021/acsami.6c07324。</p></article><article id=\"source-cq-r25\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R25</span><h3><a href=\"https://hxsje.cbpt.cnki.net/portal/journal/portal/client/paper/3dea1a2a47f994056edc5708988460b7\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-r25\"><a href=\"../index.html#source-cq-r25"
+    },
+    {
+      "old": "h3><p>苏雪、丁婧、曾广原、庞婉、刘超；2026；化学试剂 网络发表。 DOI：10.13822/j.cnki.hxsj.2026.0211。</p></article><article",
+      "new": "li>\n      <li class=\"cq-display-anchor\""
+    },
+    {
+      "old": "span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-R28</span><h3><a href=\"https://sioc.cas.cn/dncqy/sp/\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "a href=\"../index.html#source-cq-r28"
+    },
+    {
+      "old": "h3><p>中国科学院上海有机化学研究所；2023；机构生平资料。</p></article><article id=\"source-s1\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">S1</span><h3><a href=\"https://sioc.cas.cn/kxj/ml/cqy/jnc/\" target=\"_blank\" rel=\"noopener noreferrer\">陈庆云纪念册（机构资料）",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-s1\"><a href=\"../index.html#source-s1\">陈庆云纪念册"
+    },
+    {
+      "old": "h3><p>中国科学院上海有机化学研究所；机构研究范围。</p></article><article",
+      "new": "li>\n      <li class=\"cq-display-anchor\""
+    },
+    {
+      "old": "span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H01</span><h3>氟缘笃志：陈庆云传</h3><p>朱晶、刘超；2024；中国科学技术出版社，2024 年 6 月第 1 版；ISBN 978-7-5236-0741-1。</p></article><article id=\"source-cq-h02\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H02</span><h3><a href=\"https://poleznayamodel.ru/patent/11/117491.html\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "a href=\"../index.html#source-cq-h01\">《氟缘笃志：陈庆云传》</a></li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h02\"><a href=\"../index.html#source-cq-h02"
+    },
+    {
+      "old": "h3><p>克鲁扬茨、陈庆云、甘巴里扬；1958（申请）；申请号604379/23；申请日1958-07-19。</p></article><article id=\"source-cq-h03\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H03</span><h3><a href=\"https://cn.govopendata.com/renminribao/1982/04/08/3/\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h03\"><a href=\"../index.html#source-cq-h03"
+    },
+    {
+      "old": "h3><p>肖关根；1982；人民日报，1982-04-08，第 3 版。</p></article><article",
+      "new": "li>\n      <li class=\"cq-display-anchor\""
+    },
+    {
+      "old": "span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H04</span><h3><a href=\"https://www.cas.cn/zt/kjzt/kjzlzqzl/kjzlzq/202406/t20240621_5022275.shtml\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "a href=\"../index.html#source-cq-h04"
+    },
+    {
+      "old": "h3><p>中国科学院网站专题；2024；中国科学院 科技自立自强之路，2024-06-21。</p></article><article id=\"source-cq-h05\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H05</span><h3><a href=\"https://sioc.cas.cn/kxj/ml/hwy/xscj/202308/t20230823_6866952.html\" target=\"_blank\" rel=\"noopener noreferrer\">F-53 相关合作论文（三单位署名）",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h05\"><a href=\"../index.html#source-cq-h05\">全氟烷基醚磺酸盐的制备和应用"
+    },
+    {
+      "old": "h3><p>上海光明电镀厂、中国科学院上海有机化学研究所、江苏省泰州市电化厂；1977；化学学报 35, 209–220。</p></article><article id=\"source-cq-h06\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H06</span><h3><a href=\"https://cn.govopendata.com/renminribao/1989/02/11/3/\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h06\"><a href=\"../index.html#source-cq-h06"
+    },
+    {
+      "old": "h3><p>新华社；1989；人民日报，1989-02-11，第 3 版。</p></article><article id=\"source-cq-h07\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H07</span><h3><a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zylzml0174/art/2023/art_af6c81873fd1471a9f3c1957e73d4de9.html\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h07\"><a href=\"../index.html#source-cq-h07"
+    },
+    {
+      "old": "h3><p>陈庆云、朱蓉仙、李宗珍、王珊娣、黄维垣；1982；化学学报 40(4), 337–352。</p></article><article id=\"source-cq-h08\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H08</span><h3><a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zylzml0174/art/2023/art_c7b5650a0a91477594053980bbbb6dd5.html\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h08\"><a href=\"../index.html#source-cq-h08"
+    },
+    {
+      "old": "h3><p>陈庆云、朱士正；1982；化学学报 40(7), 670–673。</p></article><article id=\"source-cq-h09\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H09</span><h3><a href=\"https://doi.org/10.1021/jo0207269\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h09\"><a href=\"../index.html#source-cq-h09"
+    },
+    {
+      "old": "h3><p>Li-Mei Jin、Zhuo Zeng、Can-Cheng Guo、Qing-Yun Chen；2003；Journal of Organic Chemistry。 DOI：10.1021/jo0207269。</p></article><article id=\"source-cq-h10\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H10</span><h3><a href=\"https://doi.org/10.1002/anie.201709663\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h10\"><a href=\"../index.html#source-cq-h10"
+    },
+    {
+      "old": "h3><p>Yongan Liu 等，含 Qing-Yun Chen；全体作者见论文；2017；Angewandte Chemie International Edition。 DOI：10.1002/anie.201709663。</p></article><article id=\"source-cq-h11\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H11</span><h3><a href=\"https://doi.org/10.1021/acs.langmuir.3c01623\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h11\"><a href=\"../index.html#source-cq-h11"
+    },
+    {
+      "old": "h3><p>Shanwei Guo、Yong Guo、Meiwei Huang、Libo Qian、Zhaoben Su、Qing-Yun Chen、Chengying Wu、Chao Liu；2023；Langmuir。 DOI：10.1021/acs.langmuir.3c01623。</p></article><article id=\"source-cq-h12\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H12</span><h3><a href=\"https://www.mathnet.ru/php/person.phtml?option_lang=eng&amp;personid=108185\" target=\"_blank\" rel=\"noopener noreferrer\">双三氟甲基硝基乙烯及六氟异丙叉丙二酸酯中的键共轭",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h12\"><a href=\"https://www.mathnet.ru/rus/dan23922\">双三氟甲基硝基乙烯及六氟异丙叉丙二酸酯中的键共轭（论文及全文入口）"
+    },
+    {
+      "old": "h3><p>Chen Qing-yun、N. P. Gambaryan、I. L. Knuniants；1960；Dokl. Akad. Nauk SSSR 133(5), 1113–1116。</p></article><article id=\"source-cq-h13\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H13</span><h3><a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zylzml0174/art/2023/art_a4ee037c94d64df08c3671e611a43589.html\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h13\"><a href=\"../index.html#source-cq-h13"
+    },
+    {
+      "old": "h3><p>陈庆云、马振中、蒋锡夔、张元发、贾世茂；1980；化学学报 38(2), 175–184。</p></article><article id=\"source-cq-h14\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H14</span><h3><a href=\"https://www.sioc.ac.cn/kxj/ml/hwy/xscj/202308/t20230823_6866954.html\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h14\"><a href=\"../index.html#source-cq-h14"
+    },
+    {
+      "old": "h3><p>Perfluorosulfonic Acid Group, Shanghai Institute of Organic Chemistry, Academia Sinica；1978；Scientia Sinica 21, 773–782。</p></article><article id=\"source-cq-h15\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H15</span><h3><a href=\"https://www.sioc.ac.cn/kxj/ml/hwy/xscj/202308/t20230823_6866955.html\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h15\"><a href=\"../index.html#source-cq-h15"
+    },
+    {
+      "old": "h3><p>全氟磺酸组；1979；化学学报 37，315–324。</p></article><article id=\"source-cq-h16\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H16</span><h3><a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zylzml0174/art/2023/art_bf002a4c386d49cba0c7fa5c65ad231b.html\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h16\"><a href=\"../index.html#source-cq-h16"
+    },
+    {
+      "old": "h3><p>陈庆云、朱士正；1983；化学学报 41(11), 1044–1057。</p></article><article id=\"source-cq-h17\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H17</span><h3><a href=\"https://doi.org/10.1039/A706552C\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h17\"><a href=\"../index.html#source-cq-h17"
+    },
+    {
+      "old": "h3><p>Xiang-Shu Fei、Wei-Sheng Tian、Qing-Yun Chen；1998；Journal of the Chemical Society, Perkin Transactions 1, 1139–1142。 DOI：10.1039/A706552C。</p></article><article id=\"source-cq-h18\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H18</span><h3><a href=\"https://orgsyn.org/demo.aspx?prep=v87p0126\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h18\"><a href=\"../index.html#source-cq-h18"
+    },
+    {
+      "old": "h3><p>Xiang-Shu Fei、Wei-Sheng Tian、Kai Ding、Yun Wang、Qing-Yun Chen；2010；Organic Syntheses 87, 126。 DOI：10.15227/orgsyn.087.0126。</p></article><article id=\"source-cq-h19\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H19</span><h3><a href=\"https://doi.org/10.1002/ejoc.200500027\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h19\"><a href=\"../index.html#source-cq-h19"
+    },
+    {
+      "old": "h3><p>Chao Liu、Qing-Yun Chen；2005；European Journal of Organic Chemistry 2005(17), 3680–3686。 DOI：10.1002/ejoc.200500027。</p></article><article id=\"source-cq-h20\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H20</span><h3><a href=\"https://doi.org/10.1021/acs.orglett.2c00356\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h20\"><a href=\"../index.html#source-cq-h20"
+    },
+    {
+      "old": "h3><p>Fei Hao、Tian Zhang、Donghai Yu、Xiaodeng Yang、Hua-Wei Jiang、Ji-Chang Xiao、Qing-Yun Chen；2022；Organic Letters 24(8), 1716–1721。 DOI：10.1021/acs.orglett.2c00356。</p></article><article id=\"source-cq-h21\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H21</span><h3><a href=\"https://doi.org/10.1021/jo020431v\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h21\"><a href=\"../index.html#source-cq-h21"
+    },
+    {
+      "old": "h3><p>Wei Xu、Qing-Yun Chen；2002；Journal of Organic Chemistry 67(26), 9421–9427。 DOI：10.1021/jo020431v。</p></article><article id=\"source-cq-h22\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H22</span><h3><a href=\"https://doi.org/10.1002/ejic.201000171\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h22\"><a href=\"../index.html#source-cq-h22"
+    },
+    {
+      "old": "h3><p>Cheng-Pan Zhang、Zong-Ling Wang、Qing-Yun Chen、Chun-Tao Zhang、Yu-Cheng Gu、Ji-Chang Xiao；2010；European Journal of Inorganic Chemistry, 3419–3422。 DOI：10.1002/ejic.201000171。</p></article><article id=\"source-cq-h23\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H23</span><h3><a href=\"https://pubs.rsc.org/en/content/articlehtml/2016/ra/c6ra09011g\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h23\"><a href=\"../index.html#source-cq-h23"
+    },
+    {
+      "old": "h3><p>Gang Zhao、Hao Wu、Zhiwei Xiao、Qing-Yun Chen、Chao Liu；2016；RSC Advances 6, 50250–50254。 DOI：10.1039/C6RA09011G。</p></article><article id=\"source-cq-h24\"><span hidden aria-hidden=\"true\" class=\"cq-display-search-key\">CQ-H24</span><h3><a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0022113901004699\" target=\"_blank\" rel=\"noopener noreferrer",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"source-cq-h24\"><a href=\"../index.html#source-cq-h24"
+    },
+    {
+      "old": "h3><p>Kai Wu、Qing-Yun Chen；2002；Journal of Fluorine Chemistry 113, 79–83。 DOI：10.1016/S0022-1139(01)00469-9。</p></article></div><section class=\"cq-display-additional-references\"><article id=\"heritage-source-s03\"><h3><a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/bd0292/art/2023/art_e2d76717639749c0a6713c2b08a9971a.html",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"heritage-source-s03\"><a href=\"../index.html#heritage-source-s03"
+    },
+    {
+      "old": "h3><p>采集工程项目办公室／中国科协创新战略研究院，2021-10-29；中国科学家博物馆。</p></article><article id=\"heritage-source-s05\"><h3><a href=\"https://manu56.magtech.com.cn/progchem/CN/volumn/volumn_1306.shtml",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"heritage-source-s05\"><a href=\"../index.html#heritage-source-s05"
+    },
+    {
+      "old": "h3><p>林永达、陈庆云，1998；化学进展，10(2)：228起。</p></article><article id=\"heritage-source-s06\"><h3><a href=\"https://sioc.cas.cn/sourcedb/cn/zl/202306/t20230627_6789949.html",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"heritage-source-s06\"><a href=\"../index.html#heritage-source-s06"
+    },
+    {
+      "old": "h3><p>中国科学院上海有机化学研究所；专利登记。</p></article><article id=\"heritage-source-s07\"><h3><a href=\"https://pubmed.ncbi.nlm.nih.gov/11421787/",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"heritage-source-s07\"><a href=\"../index.html#heritage-source-s07"
+    },
+    {
+      "old": "h3><p>黄小庭、陈庆云，2001；J. Org. Chem.，66(13)：4651–4656。DOI：10.1021/jo010178j。</p></article><article id=\"heritage-source-s08\"><h3><a href=\"https://sioc.cas.cn/dncqy/sptj/",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"heritage-source-s08\"><a href=\"../index.html#heritage-source-s08"
+    },
+    {
+      "old": "h3><p>中国科学院上海有机化学研究所；机构历史图集。</p></article><article id=\"heritage-source-s09\"><h3><a href=\"https://sioc.cas.cn/cxwh/whhd/200902/t20090220_1747976.html",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"heritage-source-s09\"><a href=\"../index.html#heritage-source-s09"
+    },
+    {
+      "old": "h3><p>中国科学院上海有机化学研究所，2009-02-20；党政办公室。</p></article><article id=\"heritage-source-s10\"><h3><a href=\"https://www.sioc.ac.cn/news/zhxw/201901/t20190128_6769732.html",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"heritage-source-s10\"><a href=\"../index.html#heritage-source-s10"
+    },
+    {
+      "old": "h3><p>中国科学院上海有机化学研究所，2019-01-28；党政办。</p></article><article id=\"heritage-source-s11\"><h3><a href=\"https://sioc.cas.cn/fncm/overview/committee/",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"heritage-source-s11\"><a href=\"../index.html#heritage-source-s11"
+    },
+    {
+      "old": "h3><p>中国科学院上海有机化学研究所；机构历史名单。</p></article><article id=\"cq-display-ref-a01-first\"><h3><a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n100",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"cq-display-ref-a01-first\"><a href=\"../index.html#cq-display-ref-a01-first"
+    },
+    {
+      "old": "h3><p>I. L. Knunyants、Ch’en Ch’ing-yun（陈庆云）、N. P. Gambaryan，1960；9：647–653。DOI：10.1007/BF00910798。</p></article><article id=\"cq-display-ref-cas-person\"><h3><a href=\"https://www.cas.cn/zt/rwzt/2024qm/202403/t20240328_5010119.shtml",
+      "new": "li>\n      <li class=\"cq-display-anchor\" id=\"cq-display-ref-cas-person\"><a href=\"../index.html#cq-display-ref-cas-person"
+    },
+    {
+      "old": "h3><p>中国科学院，2024-03-28；中国科学院人物专题。</p></article",
+      "new": "li>\n    </ul>\n  </details>\n</div"
+    },
+    {
+      "old": "",
+      "new": "<script>\n(function () {\n  const index = document.getElementById('achievement-reference-links');\n  function openReference() {\n    let target;\n    try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch { return; }\n    if (!target || !index.contains(target) || target === index) return;\n    index.open = true;\n    target.scrollIntoView();\n  }\n  window.addEventListener('hashchange', openReference);\n  openReference();\n})();\n</script>\n"
+    },
+    {
+      "old": "<li><a href=\"topics/chen-reagent/index.html#a06-contributions\">陈试剂与二氟卡宾试剂</a></li>\n            ",
+      "new": ""
+    },
+    {
+      "old": "\n            <li><a href=\"topics/fluoroporphyrins/index.html#fluoroalkylporphyrins\">氟烷基卟啉</a></li>",
+      "new": ""
+    },
+    {
+      "old": "<a href=\"people/stories/index.html#story-index\">浏览故事目录与全文 →</a>\n      ",
+      "new": ""
+    },
+    {
+      "old": "更多故事摘要",
+      "new": "全部故事索引"
+    },
+    {
+      "old": "php/person.phtml?option_lang=eng&amp;personid=108185",
+      "new": "rus/dan23922"
+    },
+    {
+      "old": "php/person.phtml?option_lang=eng&personid=108185",
+      "new": "rus/dan23922"
+    },
+    {
+      "old": "学生的独立研究能力作为指导目标：起步时看实验和分析数据，帮助学生建立规范；随后通过讨论与抽查记录了解进展，再逐步让学生提出想法、寻找办法。学生遇到困难时，仍可共同",
+      "new": "培养独立研究能力作为指导目标。学生起步时，他看实验和分析数据，帮助他们建立规范，随后通过讨论和抽查记录了解进展，逐步让学生自己提出问题、寻找办法。遇到困难时，学生仍可找他"
+    },
+    {
+      "old": "刘超回忆，进组时陈先生先介绍研究情况、交给资料，请他学习后再来讨论，也听取他感兴趣的方向。刘超查阅含氟卟啉资料后选择这一方向。资料、阅读时间和讨论，为学生参与选题提供了空间。</p><p>陈庆云要求学生自己写文章，用写作检查研究是否清楚完整。完整谱图、结构解释与当面讨论也是训练的一部分：学生需要以数据组织论证。新生还由有经验的高年级同学带做实验，经验因此能在组内传递。</p><h3>学术传承的作用</h3><p>研究风格在选题、记录、写作与共同带教的日常工作中延续。导师指导、同伴帮助与学生逐步独立相互衔接，让研究经验成为后来者能够继续使用的能力",
+      "new": "了解他怎样指导学生<a href=\"#a09-independent\">自主选题</a>、<a href=\"#a09-writing\">写论文和讨论谱图</a>，以及<a href=\"#a09-team\">同学之间如何带教</a>"
+    },
+    {
+      "old": "学生自己写稿与导师认真修改共同构成训练，也留下了导师在学生遇到困难时承担指导责任的细节。",
+      "new": ""
+    },
+    {
+      "old": "成果图解",
+      "new": "学生的卟啉研究"
+    },
+    {
+      "old": "</a> · <a class=\"cq-journey-link\" href=\"#refs\">本专题参考资料",
+      "new": ""
+    },
+    {
+      "old": "<p>这个例子把育人经历落实到研究问题和共同作者，也让交叉研究中持续学习的过程变得具体。</p>",
+      "new": ""
+    },
+    {
+      "old": "从刘超选择含氟卟啉方向，到杨国英提出新想法时得到鼓励，学生逐步获得研究主动权。方向建议、资料阅读与具体讨论共同帮助他们形成自己的问题",
+      "new": "刘超回忆，刚进组时，陈先生先向他介绍研究组的工作，交给他资料阅读，再同他讨论感兴趣的方向。刘超读过资料后，选了含氟卟啉。杨国英也回忆，自己提出新想法时得到了陈先生的鼓励"
+    },
+    {
+      "old": "学生自己写稿、导师反复修改，写作与实验相互检查。完整谱图和结构解释进入讨论，让结论落实到证据。上海有机所生平图集也保存了1985年与研究生研究反应、讨论工作的场景",
+      "new": "陈庆云要求学生自己写论文，用写作检查实验和论证是否完整。讨论结构时，他让学生带着完整的谱图和自己的解释，当面说明判断的依据。<a href=\"#a09-source-heritage-s08\">上海有机所生平图集</a>保存了1985年他与研究生一起研究反应、讨论工作的照片和"
+    },
+    {
+      "old": "高年级带新生，使实验经验能够接续。郭彩云还回忆，出国学习前，陈先生既给予鼓励，也提醒她认真准备简历文字，进入新实验室后踏实工作。培养既包括眼前的实验，也关心学生走向新的研究环境",
+      "new": "新生刚进组，由有经验的高年级同学带着做实验。郭彩云回忆，出国学习前，陈先生给予鼓励，也提醒她认真准备简历，进入新实验室后踏实工作"
+    },
+    {
+      "old": "同行交流让不同经验与问题相遇，具体共同成果见相应科研专题。",
+      "new": ""
+    },
+    {
+      "old": "1984年获批为博士生导师，1985年参与国务院研究生教育考评，1993年担任《有机化学》主编，1997年担任 ",
+      "new": "参与研究生教育考评，担任过《有机化学》主编，并主持在上海举办的国际氟化学会议。各项工作见下文<a href=\"#a09-timeline\">学科服务与交流年表</a>。"
+    },
+    {
+      "old": "期刊编委，2005年担任上海第17届国际氟化学会议主席。<em>Molecules</em> 的历史名册将他列在顾问编委栏，署名单位为中国科学院上海有机化学研究所。",
+      "new": "的"
+    },
+    {
+      "old": "期刊历史",
+      "new": "编委"
+    },
+    {
+      "old": "</p><p>他曾担任国际纯粹与应用化学联合会（IUPAC）有机化学命名委员会中国国家代表。2002年有机氟化学重点实验室成立后，他被聘为学术委员会主任。<a href=\"#a09-iupac-records\">IUPAC 任职资料</a>",
+      "new": "将他列为顾问编委，单位为中国科学院上海有机化学研究所。"
+    },
+    {
+      "old": "传承在这里既是回顾研究经历，也是后来者继续交流新成果。",
+      "new": ""
+    },
+    {
+      "old": "–",
+      "new": "、"
+    },
+    {
+      "old": "博士生导师资格与研究生教育考评工作",
+      "new": "获批为博士生导师，次年参与国务院研究生教育考评"
+    },
+    {
+      "old": "1–1998",
+      "new": "0年代"
+    },
+    {
+      "old": "IUPAC有机化学命名委员会中国国家代表。",
+      "new": "担任国际纯粹与应用化学联合会（IUPAC）有机化学命名委员会中国国家代表。<a href=\"#a09-iupac-records\">任期记载</a>"
+    },
+    {
+      "old": "湖南大学特聘教授；年表所载有机氟重点实验室",
+      "new": "受聘为湖南大学特聘教授。2002年有机氟化学重点实验室成立后，受聘为"
+    },
+    {
+      "old": "与原作者已有计算归实际研究者。平台的文献整理与新增AI研究另列，保持 <code>review_required</code>、<code>release_eligible=false</code>；M0与Nemotron训练继续暂停",
+      "new": "和原有计算归原作者。平台的资料整理与新增分析单独展示，仍在核校中"
+    },
+    {
+      "old": "</a> · <a href=\"https://sioc.cas.cn/kxj/ml/jxk/xsff/202110/P020230825552803504101.pdf#page=1\">上海有机所存档的报道",
+      "new": ""
+    },
+    {
+      "old": "www.sioc.ac.cn/news/zhxw/201901/t20190128_6769732",
+      "new": "sioc.cas.cn/xwzx/zhxw/201901/t20190128_5236051"
+    },
+    {
+      "old": "这是一位接收过这些学生的大学同行，对青年研究者能力的具体回馈。陈先生在日常指导中，要求学生带着完整谱图和自己的解释，当面讨论结构判断是否有充分证据；学习方法也由学生带到后来的研究环境。</p><p>这样的交往把教师的培养、学生的成长和不同实验室的研究联系起来。伯顿信中关注的化学理解与谱图能力，使治学方式的传承有了可感的内容：学生继续学习、参与工作，导师长期投入的育人劳动也在同行往来中留下记录",
+      "new": "陈先生平时要求学生带着完整谱图和自己的解释，当面讨论结构判断的依据。伯顿的来信记录了这些学生怎样把所受训练带到另一个实验室"
+    },
+    {
+      "old": "同行对研究的关注，落实为一篇篇收集、装订留存的论文。",
+      "new": ""
+    },
+    {
+      "old": "</p><p>一本论文册与一封邮件，呈现了国际学术交往中阅读、理解与相互回应的日常一面。这些往来围绕实际发表的化学研究展开；论文的研究成果归其共同作者，同行的关注与评价则成为学术对话的另一部分。",
+      "new": ""
+    },
+    {
+      "old": "京都大学理学研究科：<a href=\"https://sci.kyoto-u.ac.jp/ja/news/detail_1162\">大須賀篤弘教授介绍</a>，2019年5月24日。用于姓名及卟啉研究背景。</li><li>日本科学技术振兴机构JST，J-GLOBAL：<a href=\"https://jglobal.jst.go.jp/detail?JGLOBAL_ID=200901039972853145\">宇根山健治（Uneyama Kenji）研究者索引</a>。用于姓名与机构信息。</li><li>",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": " data-source-card=\"PF01\"><span id=\"a03-study-source-pf01\" class=\"cq-display-anchor\" aria-hidden=\"true\"></span><span id=\"a03-deep-reading-source-pf01\" class=\"cq-display-anchor\" aria-hidden=\"true\"></span><span id=\"a03-biography-ref-PF01\" class=\"cq-display-anchor\" aria-hidden=\"true\"></span"
+    },
+    {
+      "old": "紫外光谱表见印刷第21页表1。",
+      "new": "第18–19页列作者、制备及结构证据。第19–20页式（3）、（3′）及页脚讨论反应路径。紫外光谱表见印刷第21页表1，基团顺序见式（10）。 <button type=\"button\" class=\"mini-btn js-only\" data-copy-source=\"PF01\">复制完整书目信息</button>"
+    },
+    {
+      "old": "",
+      "new": " data-source-card=\"PF29\""
+    },
+    {
+      "old": "",
+      "new": " <button type=\"button\" class=\"mini-btn js-only\" data-copy-source=\"PF29\">复制完整书目信息</button>"
+    },
+    {
+      "old": ">Wei等，",
+      "new": " data-source-card=\"PF08\">Zhiqiang Wei、Lixian Wen、Kaidi Zhu、Qian Wang、Yanchuan Zhao、Jinbo Hu。"
+    },
+    {
+      "old": "",
+      "new": " <button type=\"button\" class=\"mini-btn js-only\" data-copy-source=\"PF08\">复制完整书目信息</button>"
+    },
+    {
+      "old": "原始论文与学术回响文献",
+      "new": "其他引文与本页检索"
+    },
+    {
+      "old": "原始研究（1篇）</h3>\n      <article class=\"src-card\" data-source-card=\"PF01\"><span id=\"a03-study-source-pf01\" class=\"cq-display-anchor\" aria-hidden=\"true\"></span><span id=\"a03-deep-reading-source-pf01\" class=\"cq-display-anchor\" aria-hidden=\"true\"></span><span id=\"a03-biography-ref-PF01\" class=\"cq-display-anchor\" aria-hidden=\"true\"></span>\n        <span class=\"src-id\">1966</span>\n        <h4>全氟和多氟型有机化合物的化学特性——全氟叔丁基碘以及全氟烷基的诱导效应顺序</h4>\n        <p class=\"src-meta\">陈庆云、蒋锡夔、陈秉启、梁梦兰．化学学报，1966，32(1)：18–25。第18–19页列作者、制备及结构证据。第19–20页式（3）、（3′）及脚注讨论反应路径。第20–21页的表1与式（10）分别列三种碘代物的实测位移和作者提出的基团顺序。</p>\n        \n        \n        <div class=\"src-actions\">\n          <a class=\"src-link\" href=\"https://sioc-journal.cn/Jwk_hxxb/CN/Y1966/V32/I1/18\" target=\"_blank\" rel=\"noopener noreferrer\">原论文期刊入口（新标签页）</a>\n          <button type=\"button\" class=\"mini-btn js-only\" data-copy-source=\"PF01\">复制完整书目信息</button>\n        </div>\n      </article>\n    </div>\n\n    <div class=\"src-group\">\n      <h3>书目与传播记录（2条，不计科研引用）",
+      "new": "英文书目记录"
+    },
+    {
+      "old": "\n      <article class=\"src-card\" data-source-card=\"PF29\">\n        <span class=\"src-id\">1967</span>\n        <h4>IIT NMR Newsletter, No.105, June 1967：PFtB论文题录</h4>\n        <p class=\"src-meta\">IIT NMR Newsletter（编者）．IIT NMR Newsletter No.105，1967．</p>\n        \n        \n        <div class=\"src-actions\">\n          <a class=\"src-link\" href=\"#ref-a03-iit-1967\">通讯扫描件入口</a>\n          <button type=\"button\" class=\"mini-btn js-only\" data-copy-source=\"PF29\">复制完整书目信息</button>\n        </div>\n      </article>",
+      "new": ""
+    },
+    {
+      "old": "主线直接引文（3篇）",
+      "new": "其他直接引文"
+    },
+    {
+      "old": "复制完整书目信息</button>\n        </div>\n      </article>\n      <article class=\"src-card\" data-source-card=\"PF08\">\n        <span class=\"src-id\">2022</span>\n        <h4>Regioselective Aromatic Perfluoro-tert-butylation Using Perfluoro-tert-butyl Phenyl Sulfone and Arynes</h4>\n        <p class=\"src-meta\">Zhiqiang Wei, Lixian Wen, Kaidi Zhu, Qian Wang, Yanchuan Zhao, Jinbo Hu．Journal of the American Chemical Society，2022，144，22281–22288．DOI: 10.1021/jacs.2c10479</p>\n        \n        \n        <div class=\"src-actions\">\n          <a class=\"src-link\" href=\"https://pubs.acs.org/doi/10.1021/jacs.2c10479\" target=\"_blank\" rel=\"noopener noreferrer\">出版社入口（新标签页）</a>\n          <a class=\"src-link\" href=\"https://sioc.cas.cn/hjbktz/lwfb/202211/P020230915492286284730.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所存档原文（PDF）</a>\n          <button type=\"button\" class=\"mini-btn js-only\" data-copy-source=\"PF08\">",
+      "new": ""
+    },
+    {
+      "old": "<p class=\"links\"><a href=\"https://www.mathnet.ru/rus/dan23922\">1960原刊：133卷1113–1116页 →</a></p>",
+      "new": ""
+    },
+    {
+      "old": "<a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n105\">p.652：酸酯、双酚与分析数据 →</a>",
+      "new": ""
+    },
+    {
+      "old": "</a><a href=\"https://img.poleznayamodel.ru/img_pat/357/3573210.jpg\">说明书原图镜像 →",
+      "new": ""
+    },
+    {
+      "old": "<a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A01_FIRST_REPORT_zh-CN.md\">第一报全文核读范围与历史证据 →</a>",
+      "new": ""
+    },
+    {
+      "old": "<p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/bisphenol-af-yield/README.md\">计量假设、结果与未解残差 →</a></p>",
+      "new": ""
+    },
+    {
+      "old": "</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/molar-refraction/README.md\">物性重建与适用范围 →</a>",
+      "new": ""
+    },
+    {
+      "old": "1980年论文的中文摘要写「乙二胺」，正文实验、反应式和英文摘要对应二乙胺。平台逐处登记两种写法，也按结构核对了中英文记述中的化合物编号及",
+      "new": "核对1980年调聚论文的中英文摘要及正文，逐项对应反应试剂、化合物编号和"
+    },
+    {
+      "old": "https://sioc-journal.cn/Jwk_hxxb/CN/Y1980/V38/I2/175\">1980原刊：38卷175–184页",
+      "new": "#a02-literature-transcription\">同篇原刊与结构编号对照"
+    },
+    {
+      "old": "<a href=\"../topics/fluoromonomers/index.html#record-fluorinated-oils\">氟油档案 →</a>",
+      "new": ""
+    },
+    {
+      "old": "从原表10条波长记录中取9条可配对记录，换算得到三种碘代物在乙醇和乙醚中的六项位移。两种换算尺度保留相同的名义排序。峰位的真实测量不确定度仍缺直接资料",
+      "new": "以原表10条波长中的9条可配对记录，复核三种碘代物在乙醇和乙醚中的六项紫外吸收峰位移"
+    },
+    {
+      "old": "原论文与PDF入口（p.21表1",
+      "new": "年原论文与PDF（21页表1，24页实验方法"
+    },
+    {
+      "old": "</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/results/pftb1966-uv-replay.json\">已保存比较结果 →",
+      "new": ""
+    },
+    {
+      "old": "<p class=\"links\"><a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/Y1966/V32/I1/18\">1966原刊：32卷18–25页 →</a></p>",
+      "new": ""
+    },
+    {
+      "old": "<div class=\"record\"><h4>原表数值与实验条件</h4><p>1966年原表包含10个波长记录，其中9个配对记录形成6项位移；波长差、波数蓝移与有界扰动诊断属于同批原表数值重放。论文记载紫外仪器为Unicam SP-500；20°C注明于核磁共振测量，不能移作紫外温度。这些整理没有补出未知的实验条件或真实不确定度。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/results/REPLAY_REPORT_zh-CN.md\">PF1966-UV-T1数值重放报告 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/data/pftb1966_table1.csv\">原表转录数据 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/results/pftb1966-uv-replay.json\">既有重放结果 →</a><a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/Y1966/V32/I1/18\">1966原刊：表1见印刷21页，仪器见24页 →</a></p></div>",
+      "new": ""
+    },
+    {
+      "old": "真实峰位不确定度及对应表1的UV温度、浓度和光程不能由现有整理恢复；Unicam SP-500为紫外仪器，20°C属于NMR。显示舍入诊断不是实验误差",
+      "new": "温度、浓度、光程和真实测量不确定度的证据见<a href=\"#a03-literature-uv-method\">原刊测量条件核对</a>"
+    },
+    {
+      "old": "<a href=\"../pftb/index.html\">A03（全氟叔丁基（PFtB）化学）：历史成果与合作 →</a>",
+      "new": ""
+    },
+    {
+      "old": "<a href=\"https://patents.google.com/patent/CN1075708A/zh\">CN1075708A公开说明书 →</a><a href=\"https://patents.google.com/patent/CN1308043A/zh\">CN1308043A公开说明书 →</a>",
+      "new": ""
+    },
+    {
+      "old": "三篇原刊及三个代表断键实例呈现在下方专业记录中",
+      "new": "年三篇原刊及三个代表断键实例见上文"
+    },
+    {
+      "old": "<a href=\"../topics/perfluorosulfonates/index.html\">磺酸酯反应与合作专题 →</a>",
+      "new": ""
+    },
+    {
+      "old": "指定版本对照见下方专业记录，本轮没有新增实验或计算。</p><p class=\"links\"><a href=\"https://patents.google.com/patent/CN1752059A/zh\">CN1752059A公开文书 →</a><a href=\"https://patents.google.com/patent/CN1298686C/zh\">CN1298686C历史授权公告文书 →</a>",
+      "new": "版本对照见上文，本轮没有新增实验或计算。"
+    },
+    {
+      "old": "<a href=\"../topics/single-electron-transfer/index.html\">单电子转移与C–Cl活化的历史成果 →</a>",
+      "new": ""
+    },
+    {
+      "old": " SI／四份CIF对应和2022方法／模型覆盖保留在下方专业记录",
+      "new": "年SI和四份CIF的对应以及2022年的方法和模型范围见上文"
+    },
+    {
+      "old": "<p class=\"links\"><a href=\"https://doi.org/10.1021/acs.orglett.2c00356\">2022原论文及作者研究入口 →</a></p>",
+      "new": ""
+    },
+    {
+      "old": "</p><p class=\"links\"><a href=\"../topics/deoxyfluorination/index.html\">脱氧氟化历史专题 →</a><a href=\"../topics/sulfonyl-fluoride/index.html\">晚年方法与表面活性分子 →</a>",
+      "new": ""
+    },
+    {
+      "old": "历史成果与原作者已有计算归实际研究者。平台的文献整理与新增AI研究另列，保持 <code>review_required</code>、<code>release_eligible=false</code>；M0与Nemotron训练继续暂停",
+      "new": "本成果线的资料整理提供晚年含氟方法研究的文献索引"
+    },
+    {
+      "old": "历史成果属于陈庆云与合作者；平台的核译、文献关联和数值核校另列于AI研究资料。文献核校不称实验复现或机理验证，新增整理保持 <code>review_required</code>、<code>release_eligible=false</code>；M0与Nemotron训练继续暂停",
+      "new": "平台汇集了六氟丙酮相关文献的译注和数值对照。历史实验及其结论归陈庆云与合作者"
+    },
+    {
+      "old": "\n<div class=\"cq-display-ai-separation\"><p>以下专业研究附录独立保存平台新增AI研究的历史记录；M0与Nemotron训练继续暂停。</p></div>",
+      "new": ""
+    },
+    {
+      "old": "<a href=\"https://www.sioc.ac.cn/kxj/ml/hwy/\">上海有机所黄维垣人物档案（内有纪念册入口）</a>。",
+      "new": ""
+    },
+    {
+      "old": "历史成果归原研究者与合作团队。平台把论文、具体化学对象和合作角色相互对应；SI／CIF资料及原作者已有理论研究另在AI资料页说明。资料整理不是实验复现、结构重新认证或机理验证，保持review_required、release_eligible=false；M0继续暂停",
+      "new": "本成果线的资料整理提供含氟小环和大环研究的文献索引"
+    },
+    {
+      "old": "平台的文献对照与原文字样核校另列于AI资料页；历史实验与贡献归原作者。文献整理不作新实验或机理验证，新增释读保持 <code>review_required</code>、<code>release_eligible=false</code>；M0与Nemotron训练继续暂停",
+      "new": "本成果线的资料整理包括调聚论文的中英文对照和原文释读"
+    },
+    {
+      "old": " <span>· A04（F-53铬雾抑制剂）核心成果</span>",
+      "new": ""
+    },
+    {
+      "old": " <span>· A06（磺酸酯、二氟卡宾与三氟甲基化）核心成果</span>",
+      "new": ""
+    },
+    {
+      "old": " <span>· A08（交叉研究与晚年拓展）卟啉分支</span>",
+      "new": ""
+    },
+    {
+      "old": " <span>· A07（单电子转移与C–Cl活化）核心成果</span>",
+      "new": ""
+    },
+    {
+      "old": "<p>四项是标志性成果入口；A01（全氟酮化学：六氟丙酮与双酚AF）—A08（交叉研究与晚年拓展）仍按完整研究问题与各自分支组织。</p>",
+      "new": ""
+    },
+    {
+      "old": "<p class=\"topic-note\">专题按八条科研成果线与一条学术传承线分组。先读各线主要贡献，再进入具体研究分支；生平、合作与育人故事可从人物与传承入口继续阅读。</p>",
+      "new": ""
+    },
+    {
+      "old": "扩展索引与学术传承",
+      "new": "与一条学术传承线"
+    },
+    {
+      "old": "",
+      "new": "<a href=\"../people/index.html#a09-awards\">奖励与荣誉</a></li><li>"
+    },
+    {
+      "old": "历史成果与原作者已有计算归实际研究者。平台的文献整理与新增AI研究另列，保持 <code>review_required</code>、<code>release_eligible=false</code>；M0与Nemotron训练继续暂停",
+      "new": "本成果线的资料整理把断键研究和不同试剂所起的作用对应到原论文"
+    },
+    {
+      "old": "历史成果与原作者已有计算归实际研究者。平台的文献整理与新增AI研究另列，保持 <code>review_required</code>、<code>release_eligible=false</code>；M0与Nemotron训练继续暂停",
+      "new": "本成果线的资料整理包括制冷工艺说明书的组成、收率与署名对照"
+    },
+    {
+      "old": "doi.org/10.1039/P",
+      "new": "pubs.rsc.org/en/content/articlelanding/1988/p1/p"
+    },
+    {
+      "old": "<a href=\"https://search.crossref.org/?from_ui=yes&amp;q=10.1039/P19880000563\">Crossref 题录</a>。",
+      "new": ""
+    },
+    {
+      "old": "doi.org/10.1039/P",
+      "new": "pubs.rsc.org/en/content/articlelanding/1992/p1/p"
+    },
+    {
+      "old": "<a href=\"https://search.crossref.org/?from_ui=yes&amp;q=10.1039/P19920001443\">Crossref 题录</a>。",
+      "new": ""
+    },
+    {
+      "old": "doi.org/10.1039/C2SC01083F",
+      "new": "pubs.rsc.org/en/content/articlelanding/2012/sc/c2sc01083f"
+    },
+    {
+      "old": "<a href=\"https://api.crossref.org/works/10.1039/c2sc01083f\">Crossref 题录</a>。",
+      "new": ""
+    },
+    {
+      "old": "历史成果归原研究者与合作团队。平台把论文、具体化学对象和合作角色相互对应；SI／CIF资料及原作者已有理论研究另在AI资料页说明。资料整理不是实验复现、结构重新认证或机理验证，保持review_required、release_eligible=false；M0继续暂停",
+      "new": "本成果线的资料整理提供磺酰氟和表面活性分子研究的文献索引"
+    }
+  ]
+}
