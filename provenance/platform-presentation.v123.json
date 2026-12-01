@@ -1,0 +1,840 @@
+{
+  "schema_version": "123.0",
+  "presentation_id": "PLATFORM-RESEARCH-LINE-TOPIC-ENTRIES-20261201-v123",
+  "publication_kind": "research_line_topic_entries",
+  "previous_presentation_commit": "9e0c2c441e6f2b5f2f020f7d4931bdd6c5d311a7",
+  "changed_html_paths": [
+    "index.html",
+    "people/index.html",
+    "pftb/index.html",
+    "topics/early-fluoroketones/index.html",
+    "topics/fluoromonomers/index.html",
+    "topics/index.html",
+    "topics/refrigerants/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v122.json",
+    "sha256": "0b0054342b86207eb21d2d71118d483ee848d694e81051bfc9daa95f05d2fa8c",
+    "presentation_id": "PLATFORM-HOME-ACHIEVEMENT-LINES-20261201-v122"
+  },
+  "change_reason": "更新A03专题概览与阅读入口，统一若干成果线专题页首，并修正A06和A08汇总入口。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "53e6fd80c712a38c826be701df0f16efe5c57473b91e2b70ee551bbd860aeb7b",
+      "old_bytes": 14864,
+      "new_sha256": "67d3e703ce8d1a74bd3693151bf530a8846ac8550dd211231ef1cf487855a2aa",
+      "new_bytes": 15197,
+      "edits": [
+        {
+          "old_offset": 4185,
+          "replacement": 0
+        },
+        {
+          "old_offset": 4452,
+          "replacement": 1
+        },
+        {
+          "old_offset": 7213,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "d4b821d1aae901733973ccec49326100911116393f0f736d37c963c1e502ea87",
+      "old_bytes": 17370,
+      "new_sha256": "2e334be73910866ca8aae6419a7098cf9ac9aeb2b7e3d9327111849a4ceab2d5",
+      "new_bytes": 17498,
+      "edits": [
+        {
+          "old_offset": 4861,
+          "replacement": 3
+        },
+        {
+          "old_offset": 13094,
+          "replacement": 4
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "371580536dfe4c1d1d7dbadc3c85e2c52a1ff710567f3b013813b14207ed5d32",
+      "old_bytes": 215394,
+      "new_sha256": "3274b83aa934f65853a7a9311a91b4e95272bd7d566ce9a0b883bfaf9668080a",
+      "new_bytes": 215753,
+      "edits": [
+        {
+          "old_offset": 28553,
+          "replacement": 5
+        },
+        {
+          "old_offset": 29602,
+          "replacement": 6
+        },
+        {
+          "old_offset": 30822,
+          "replacement": 7
+        },
+        {
+          "old_offset": 31310,
+          "replacement": 8
+        },
+        {
+          "old_offset": 32953,
+          "replacement": 9
+        },
+        {
+          "old_offset": 34169,
+          "replacement": 10
+        },
+        {
+          "old_offset": 34885,
+          "replacement": 11
+        },
+        {
+          "old_offset": 36658,
+          "replacement": 12
+        },
+        {
+          "old_offset": 37373,
+          "replacement": 13
+        },
+        {
+          "old_offset": 37989,
+          "replacement": 14
+        }
+      ]
+    },
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "1a8cf8c60f2a44715da612020b95e0b1b51d742c202f2bbb9b05a1a7cc832465",
+      "old_bytes": 28869,
+      "new_sha256": "8eccdbcce537987f21cccb9fbd7a86a2a2d95c1ffc562a764037186d8166d607",
+      "new_bytes": 29579,
+      "edits": [
+        {
+          "old_offset": 871,
+          "replacement": 15
+        },
+        {
+          "old_offset": 5134,
+          "replacement": 16
+        },
+        {
+          "old_offset": 5174,
+          "replacement": 17
+        },
+        {
+          "old_offset": 5196,
+          "replacement": 18
+        },
+        {
+          "old_offset": 5466,
+          "replacement": 19
+        },
+        {
+          "old_offset": 5866,
+          "replacement": 20
+        },
+        {
+          "old_offset": 5969,
+          "replacement": 21
+        },
+        {
+          "old_offset": 6033,
+          "replacement": 22
+        },
+        {
+          "old_offset": 6049,
+          "replacement": 23
+        },
+        {
+          "old_offset": 6105,
+          "replacement": 24
+        },
+        {
+          "old_offset": 6121,
+          "replacement": 25
+        },
+        {
+          "old_offset": 6210,
+          "replacement": 26
+        },
+        {
+          "old_offset": 6274,
+          "replacement": 27
+        },
+        {
+          "old_offset": 6284,
+          "replacement": 28
+        },
+        {
+          "old_offset": 6335,
+          "replacement": 29
+        }
+      ]
+    },
+    {
+      "path": "site/pftb/index.html",
+      "old_sha256": "f949c999c298b88b7e3e10858205f29c1be28e3ab76cd89d34e6be98e5cd1bfb",
+      "old_bytes": 135862,
+      "new_sha256": "36b96799746006ae2371d12d9f7a2bd4ed62753074bc874cf657718bc71d895c",
+      "new_bytes": 134180,
+      "edits": [
+        {
+          "old_offset": 1074,
+          "replacement": 30
+        },
+        {
+          "old_offset": 24462,
+          "replacement": 31
+        },
+        {
+          "old_offset": 24477,
+          "replacement": 32
+        },
+        {
+          "old_offset": 24660,
+          "replacement": 33
+        },
+        {
+          "old_offset": 24730,
+          "replacement": 34
+        },
+        {
+          "old_offset": 25480,
+          "replacement": 35
+        },
+        {
+          "old_offset": 25726,
+          "replacement": 36
+        },
+        {
+          "old_offset": 26003,
+          "replacement": 37
+        },
+        {
+          "old_offset": 26071,
+          "replacement": 38
+        },
+        {
+          "old_offset": 26165,
+          "replacement": 39
+        },
+        {
+          "old_offset": 26353,
+          "replacement": 40
+        },
+        {
+          "old_offset": 26458,
+          "replacement": 41
+        },
+        {
+          "old_offset": 26562,
+          "replacement": 42
+        },
+        {
+          "old_offset": 26636,
+          "replacement": 43
+        },
+        {
+          "old_offset": 26834,
+          "replacement": 44
+        },
+        {
+          "old_offset": 29636,
+          "replacement": 45
+        },
+        {
+          "old_offset": 38773,
+          "replacement": 46
+        },
+        {
+          "old_offset": 42083,
+          "replacement": 47
+        },
+        {
+          "old_offset": 42141,
+          "replacement": 48
+        },
+        {
+          "old_offset": 94887,
+          "replacement": 49
+        },
+        {
+          "old_offset": 96060,
+          "replacement": 50
+        },
+        {
+          "old_offset": 134594,
+          "replacement": 51
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/index.html",
+      "old_sha256": "b93117f7408f1247937b6cd8ff37a42255d0db95f04b0e2d744257b7c9a3d2fc",
+      "old_bytes": 255251,
+      "new_sha256": "141aa701ffbdfa41aa3eaf9ac31955342546a414d250c2c3dee3496e828b52dd",
+      "new_bytes": 255879,
+      "edits": [
+        {
+          "old_offset": 4686,
+          "replacement": 52
+        },
+        {
+          "old_offset": 4747,
+          "replacement": 53
+        },
+        {
+          "old_offset": 4778,
+          "replacement": 54
+        },
+        {
+          "old_offset": 5158,
+          "replacement": 55
+        },
+        {
+          "old_offset": 5225,
+          "replacement": 56
+        },
+        {
+          "old_offset": 5331,
+          "replacement": 57
+        },
+        {
+          "old_offset": 5411,
+          "replacement": 58
+        },
+        {
+          "old_offset": 5470,
+          "replacement": 59
+        },
+        {
+          "old_offset": 5483,
+          "replacement": 60
+        },
+        {
+          "old_offset": 5572,
+          "replacement": 61
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoromonomers/index.html",
+      "old_sha256": "304ccb2aed3e8106f032b748d4745f065dd664edbdf52007bd769b91df6f119d",
+      "old_bytes": 35270,
+      "new_sha256": "5dcf2d353532ff58444dc66f1361cedea8ff1e163fe8da31549d4902ac31b313",
+      "new_bytes": 35891,
+      "edits": [
+        {
+          "old_offset": 4678,
+          "replacement": 62
+        },
+        {
+          "old_offset": 4739,
+          "replacement": 63
+        },
+        {
+          "old_offset": 4764,
+          "replacement": 64
+        },
+        {
+          "old_offset": 5128,
+          "replacement": 65
+        },
+        {
+          "old_offset": 5195,
+          "replacement": 66
+        },
+        {
+          "old_offset": 5301,
+          "replacement": 67
+        },
+        {
+          "old_offset": 5365,
+          "replacement": 68
+        },
+        {
+          "old_offset": 5381,
+          "replacement": 69
+        },
+        {
+          "old_offset": 5437,
+          "replacement": 70
+        },
+        {
+          "old_offset": 5453,
+          "replacement": 71
+        },
+        {
+          "old_offset": 5542,
+          "replacement": 72
+        }
+      ]
+    },
+    {
+      "path": "site/topics/index.html",
+      "old_sha256": "4a7491a8b1f542a7f6221be6375f792de567b0bed0fda237bdb35ec0ae1756db",
+      "old_bytes": 9322,
+      "new_sha256": "67f07e53d8ecd9a3567fcadae2166a5318025ea26f771fc270c003f9f966d106",
+      "new_bytes": 9567,
+      "edits": [
+        {
+          "old_offset": 6178,
+          "replacement": 73
+        },
+        {
+          "old_offset": 6262,
+          "replacement": 74
+        },
+        {
+          "old_offset": 6271,
+          "replacement": 75
+        },
+        {
+          "old_offset": 6337,
+          "replacement": 76
+        },
+        {
+          "old_offset": 7674,
+          "replacement": 77
+        },
+        {
+          "old_offset": 7743,
+          "replacement": 78
+        },
+        {
+          "old_offset": 7752,
+          "replacement": 79
+        },
+        {
+          "old_offset": 7935,
+          "replacement": 80
+        }
+      ]
+    },
+    {
+      "path": "site/topics/refrigerants/index.html",
+      "old_sha256": "6061d9ea64693be3de68126840c8632e7bd3a3c8375ef045816a13cc8a9b6fef",
+      "old_bytes": 27473,
+      "new_sha256": "c767afbb520c38444126300f7f539d725fb8cf807954c217d3bfc5cb1af78527",
+      "new_bytes": 28133,
+      "edits": [
+        {
+          "old_offset": 4669,
+          "replacement": 81
+        },
+        {
+          "old_offset": 4740,
+          "replacement": 82
+        },
+        {
+          "old_offset": 5024,
+          "replacement": 83
+        },
+        {
+          "old_offset": 5133,
+          "replacement": 84
+        },
+        {
+          "old_offset": 5239,
+          "replacement": 85
+        },
+        {
+          "old_offset": 5303,
+          "replacement": 86
+        },
+        {
+          "old_offset": 5319,
+          "replacement": 87
+        },
+        {
+          "old_offset": 5378,
+          "replacement": 88
+        },
+        {
+          "old_offset": 5391,
+          "replacement": 89
+        },
+        {
+          "old_offset": 5480,
+          "replacement": 90
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "== 'A09':\n            valid = path == 'people/index.html' and fragment == 'a09-discipline'\n        elif len(routes) > 1:\n            valid = path == 'achievements/index.html' and fragment == 'line-'+number.lower()",
+      "new": "in {'A06', 'A08'}:\n            valid = path == DIRECTORY and fragment == 'topic-line-'+number.lower()\n        elif number == 'A09':\n            valid = path == 'people/index.html' and not fragment\n        elif number in {'A04', 'A07'}:\n            valid = path in routes and fragment == number.lower()+'-contributions'"
+    },
+    {
+      "old": "fragment == number.lower()+'-contributions'",
+      "new": "not fragment"
+    },
+    {
+      "old": "link = one(links(heading), number+' heading link')\n                if not re.match(number+r'\\b', link.text()) or destination(site, DIRECTORY, link) != ('index.html', 'line-'+number.lower()):\n",
+      "new": "if number in {'A06', 'A08'}:\n                    if heading.text() != display_text(number) or links(heading):\n                        raise ValueError(number+' directory heading must identify the whole line')\n                else:\n                    link = one(links(heading), number+' heading link')\n                    if not re.match(number+r'\\b', link.text()) or destination(site, DIRECTORY, link) != ('index.html', 'line-'+number.lower()):\n    "
+    },
+    {
+      "old": "",
+      "new": "import research_line_topic_entries_publication as topic_entries\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (topic_entries, topic_entries.V122_ADDITIONS)"
+    },
+    {
+      "old": "#a01-contributions",
+      "new": ""
+    },
+    {
+      "old": "#a02-contributions",
+      "new": ""
+    },
+    {
+      "old": "#a03-contributions",
+      "new": ""
+    },
+    {
+      "old": "结构与反应",
+      "new": "的制备与结构</a></li>\n            <li><a href=\"pftb/index.html#a03-reaction-evidence\">反应产物的对照"
+    },
+    {
+      "old": "#a05-contributions",
+      "new": ""
+    },
+    {
+      "old": "achievements/index.html#",
+      "new": "topics/index.html#topic-"
+    },
+    {
+      "old": "chen-reagent/index.html#a06-historical-methods\">方法提交与核查",
+      "new": "perfluorosulfonates/index.html#a06-difluorocarbene\">多种二氟卡宾前体"
+    },
+    {
+      "old": "achievements/index.html#",
+      "new": "topics/index.html#topic-"
+    },
+    {
+      "old": "index.html#topic-line-a08\">含氟小环与晚年研究",
+      "new": "fluorinated-small-rings/index.html#record-small-rings\">含氟小环</a></li>\n            <li><a href=\"topics/deoxyfluorination/index.html#topic-deoxyfluorination\">脱氧氟化</a></li>\n            <li><a href=\"topics/sulfonyl-fluoride/index.html#record-late-functional-groups\">氟磺酰化</a></li>\n            <li><a href=\"topics/sulfonyl-fluoride/index.html#a08-surfactants\">表面活性分子"
+    },
+    {
+      "old": "#a09-discipline",
+      "new": ""
+    },
+    {
+      "old": "}header a{color:#c9e7d8}h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.3;margin:.4em 0}header p{max-width:80ch}.eyebrow{letter-spacing:.12em;font-size:.8rem;color:#bcd7c9}\narticle{background:#fff;border:1px solid var(--line);border-radius:12px;margin:24px 0;padding:clamp(22px,4vw,46px);scroll-margin-top:20px}h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.4;margin:.15em 0 .7em}h3{font-size:1.1rem;color:var(--accent)}p{max-width:82ch;margin:.65em 0}\n.status{display:inline-block;background:#e4f0e9;color:#155448;font-size:.82rem;padding:.22em .8em;border-radius:30px;font-weight:700}.index{padding:26px 0 0}.index ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px 30px;padding-left:24px}\n.meaning{border-left:3px solid #aa7545;padding:10px 16px;background:#f7f4eb}.locator{font-size:.86rem;color:var(--muted)}.table-scroll{overflow-x:auto;margin:20px 0;border:1px solid var(--line)}table{border-collapse:collapse;min-width:650px;width:100%;font-size:.92rem}caption{text-align:left;padding:14px;background:#edf3ee;color:var(--accent);font-weight:700}th,td{border-top:1px solid var(--line);padding:12px;text-align:left;vertical-align:top}\n.skip{position:absolute;left:12px;top:-80px;background:#fff;padding:8px}.skip:focus{top:8px}#refs{overflow-wrap:anywhere}footer{padding:25px 0 40px;color:var(--muted);font-size:.9rem}\n@media(max-width:600px){.wrap{padding:0 18px}header{padding:28",
+      "new": ";line-height:1.8}header a{color:#c9e7d8}header h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.22;margin:.3em 0}header p{max-width:760px;margin:.5em 0}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;color:#bcd7c9}\narticle{background:#fff;border:1px solid var(--line);border-radius:12px;margin:24px 0;padding:clamp(22px,4vw,46px);scroll-margin-top:20px}h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.4;margin:.15em 0 .7em}h3{font-size:1.1rem;color:var(--accent)}p{max-width:82ch;margin:.65em 0}\n.status{display:inline-block;background:#e4f0e9;color:#155448;font-size:.82rem;padding:.22em .8em;border-radius:30px;font-weight:700}.index{padding:26px 0 0}.index ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px 30px;padding-left:24px}\n.meaning{border-left:3px solid #aa7545;padding:10px 16px;background:#f7f4eb}.locator{font-size:.86rem;color:var(--muted)}.table-scroll{overflow-x:auto;margin:20px 0;border:1px solid var(--line)}table{border-collapse:collapse;min-width:650px;width:100%;font-size:.92rem}caption{text-align:left;padding:14px;background:#edf3ee;color:var(--accent);font-weight:700}th,td{border-top:1px solid var(--line);padding:12px;text-align:left;vertical-align:top}\n.skip{position:absolute;left:12px;top:-80px;background:#fff;padding:8px}.skip:focus{top:8px}#refs{overflow-wrap:anywhere}footer{padding:25px 0 40px;color:var(--muted);font-size:.9rem}\n@media(max-width:600px){.wrap{padding:0 18px}header{padding:30"
+    },
+    {
+      "old": "",
+      "new": " id=\"top\""
+    },
+    {
+      "old": "学术传承",
+      "new": "有机氟化学研究"
+    },
+    {
+      "old": "A09（学科建设与人才培养）",
+      "new": "学科建设与人才培养"
+    },
+    {
+      "old": "p>陈庆云的学术传承，既在开辟研究问题，也在培养能够独立研究的人、形成相互帮助的团队，并通过期刊与国际交流服务化学共同体。从自主选题、论文讨论到团队建设，具体经历呈现了这种传承怎样延续。</p><nav class=\"cq-journey-nav\" aria-label=\"平台主导航\">",
+      "new": "nav class=\"cq-reader-nav cq-journey-nav\" aria-label=\"本专题阅读导航\">\n  "
+    },
+    {
+      "old": " ·",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n "
+    },
+    {
+      "old": " ·",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a09-discipline\">学科建设</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n "
+    },
+    {
+      "old": "代表成果",
+      "new": "选题、写作与共同带教"
+    },
+    {
+      "old": " ·",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n "
+    },
+    {
+      "old": "原文图解",
+      "new": "学生的卟啉研究"
+    },
+    {
+      "old": " · <a class=\"cq-journey-link\" href=\"#a09-representative-study-story\">合作与育人",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a09-service\">期刊与国际学术交流"
+    },
+    {
+      "old": " ·",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#refs\">参考资料</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n "
+    },
+    {
+      "old": "",
+      "new": "资料"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "",
+      "new": "\n<p>陈庆云的学术传承，既在开辟研究问题，也在培养能够独立研究的人、形成相互帮助的团队，并通过期刊与国际交流服务化学共同体。从自主选题、论文讨论到团队建设，具体经历呈现了这种传承怎样延续。</p>"
+    },
+    {
+      "old": "/* 只用 scroll-margin 一套偏移，避免 scroll-padding 与 scroll-margin 叠加（R03 复测：300≈150+150） */\n#top,#main,section{scroll-margin-top:76px}\n@media (max-width:720px){\n  #top,#main,section{scroll-margin-top:150px}\n}\nbody{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.78;}\nh1,h2,h3,h4{font-family:var(--serif);font-weight:700;line-height:1.3;color:var(--ink)}\np{margin:0 0 1em}\na{color:var(--teal-dark);text-underline-offset:3px}\na:hover{color:var(--teal)}\nbutton{font-family:inherit}\n.wrap{max-width:1180px;margin:0 auto;padding:0 32px}\n.readcol{max-width:720px}\n.skip-link{position:absolute;left:-999px;top:0;background:var(--teal);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0}\n.skip-link:focus{left:0}\n:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:4px}\n\n/* ---------- 顶部导航 ---------- */\n.site-nav{position:sticky;top:0;z-index:40;background:rgba(246,243,235,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}\n.site-nav .wrap{display:flex;align-items:center;gap:20px;min-height:58px;flex-wrap:wrap}\n.brand{font-family:var(--serif);font-weight:700;font-size:15px;color:var(--ink);text-decoration:none;white-space:nowrap;padding:6px 0}\n.brand small{display:block;font-family:var(--sans);font-weight:400;font-size:11px;color:var(--muted-2);letter-spacing:.04em}\n.nav-links{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}\n.nav-links a{padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;font-size:15px;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent}\n.nav-links a:hover{color:var(--teal-dark)}\n.nav-links a[aria-current=\"true\"]{color:var(--teal-dark);border-bottom-color:var(--teal)}\n\n/* ---------- 首屏 ---------- */\n.hero{padding:64px 0 48px;border-bottom:1px solid var(--line)}\n.hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:center}\n.eyebrow{display:inline-block;font-size:14px;letter-spacing:.12em;color:var(--ochre);border:1px solid var(--ochre);border-radius:999px;padding:4px 14px;margin-bottom:20px}\n.hero h1{font-size:clamp(30px,4.6vw,52px);margin:0 0 14px;letter-spacing:.01em}\n.hero .subtitle{font-size:19px;color:var(--teal-dark);margin:0 0 22px;font-family:var(--serif)}\n.hero .lead-q{font-size:clamp(19px,2.2vw,23px);font-family:var(--serif);margin:0 0 14px}\n.hero .intro{color:var(--muted);max-width:600px}\n.hero .credit{font-size:15px;background:var(--paper-2);border:1px solid var(--line);border-left:4px solid var(--teal);padding:10px 14px;border-radius:8px;display:inline-block;margin:6px 0 22px}\n.cta-row{display:flex;gap:14px;flex-wrap:wrap}\n.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:10px;font-size:16px;text-decoration:none;border:1px solid var(--teal);cursor:pointer;background:var(--paper-2);color:var(--teal-dark)}\n.btn-primary{background:var(--teal);color:#fff}\n.btn-primary:hover{background:var(--teal-dark);color:#fff}\n.btn-ghost{background:transparent}\n.hero-status{margin-top:22px;font-size:14px;color:var(--muted);border-top:1px dashed var(--line);padding-top:14px;max-width:600px}\n.hero-figure{background:var(--paper-2);border:1px solid var(--line);border-radius:18px;padding:22px}\n.hero-figure svg{width:100%;height:auto;display:block}\n.fig-caption{font-size:13px;color:var(--muted-2);margin:10px 0 0;border-top:1px dashed var(--line);padding-top:10px}\n.entity-chips{display:grid;gap:10px;margin-top:14px}\n.entity{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--paper)}\n.entity .e-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}\n.entity .e-kind{font-size:12px;color:var(--ochre);border:1px solid var(--ochre);border-radius:6px;padding:1px 8px;white-space:nowrap}\n.entity .e-name{font-weight:700;font-size:15px}\n.formula{font-family:\"Times New Roman\",Georgia,serif;font-size:17px;letter-spacing:.01em;overflow-wrap:break-word}\n.formula sub{font-size:.72em}\n.formula sup{font-size:.72em}\n.entity .e-bound{font-size:13px;color:var(--muted);margin:4px 0 0}\n.plain-alt{display:block;font-family:var(--sans);font-size:12px;color:var(--muted-2);margin-top:2px}\n\n/* ---------- 通用区块 ---------- */\nsection{padding:56px 0;border-bottom:1px solid var(--line)}\n.sec-head{margin-bottom:28px}\n.sec-head h2{font-size:clamp(24px,3vw,32px);margin:0 0 8px;padding-left:14px;border-left:5px solid var(--teal)}\n.sec-head p{color:var(--muted);max-width:760px;margin:0}\n\n/* ---------- 原始贡献 ---------- */\n.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}\n.contrib-card{background:var(--paper-2);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}\n.contrib-card .c-no{font-family:var(--serif);color:var(--ochre);font-size:14px;letter-spacing:.1em}\n.contrib-card h3{font-size:20px;margin:6px 0 10px}\n.contrib-card p{font-size:15.5px;color:var(--muted);flex:1}\n.contrib-card .c-loc{font-size:13px;color:var(--muted-2);border-top:1px dashed var(--line);padding-top:10px;margin-bottom:12px}\n.card-actions{display:flex;gap:8px;flex-wrap:wrap}\n.mini-btn{min-height:44px;padding:8px 12px;font-size:14px;border-radius:8px;border:1px solid var(--teal);background:transparent;color:var(--teal-dark);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}\n.mini-btn:hover{background:var(--teal);color:#fff}\n\n/* ---------- 论证细读 ---------- */\n.arg-toolbar{display:flex;flex-direction:column;gap:12px;margin-bottom:22px}\n.tab-row{display:flex;gap:8px;flex-wrap:wrap}\n.tab-btn{min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--paper-2);color:var(--muted);cursor:pointer;font-size:15px}\n.tab-btn[aria-pressed=\"true\"]{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}\n.view-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}\n.view-row .vr-label{font-size:13px;color:var(--muted-2);margin-right:4px}\n.view-btn{min-height:44px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper-2);color:var(--muted);cursor:pointer;font-size:14px}\n.view-btn[aria-pressed=\"true\"]{background:var(--ink);border-color:var(--ink);color:#fff}\n.chapter-panel{background:var(--paper-2);border:1px solid var(--line);border-radius:16px;padding:28px;margin-bottom:18px;max-width:780px}\n.chapter-panel h3{font-size:23px;margin:0 0 6px}\n.map-table{margin:14px 0 6px;border:1px solid var(--line);border-radius:12px;overflow:hidden}\n.map-row{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}\n.map-row:first-child{border-top:0}\n.map-row.map-head{background:var(--paper);font-weight:700;font-size:13.5px;color:var(--teal-dark)}\n.map-cell{padding:12px 14px;font-size:14px;line-height:1.65}\n.map-cell:first-child{border-right:1px solid var(--line)}\n.map-cell .m-prop{font-weight:700;display:block;margin-bottom:3px}\n.map-cell .m-page{font-size:12.5px;color:var(--muted-2)}\n.map-cell .m-use{display:block;margin-bottom:3px}\n.map-cell .m-bound{font-size:12.5px;color:var(--danger)}\n@media (max-width:720px){\n  .map-row.map-head{display:none}\n  .map-row{grid-template-columns:1fr}\n  .map-cell:first-child{border-right:0;border-bottom:1px dashed var(--line);background:var(--paper)}\n}\n.ch-q{font-family:var(--serif);font-size:17px;color:var(--teal-dark);margin-bottom:6px}\n.ch-locator{font-size:13.5px;color:var(--muted-2);margin-bottom:16px}\n.field{border-top:1px dashed var(--line);padding:14px 0}\n.field h4{font-size:14px;letter-spacing:.08em;color:var(--ochre);margin:0 0 6px;font-family:var(--sans);font-weight:700}\n.field p{margin:0;font-size:16px}\n.field p + p{margin-top:8px}\n.order-box{margin:12px 0 4px;background:var(--paper);border:1px solid var(--teal);border-radius:12px;padding:16px 18px}\n.order-box .order{font-family:\"Times New Roman\",Georgia,serif;font-size:clamp(17px,2.4vw,21px);margin-bottom:6px}\n.order-box .order-cap{font-size:13.5px;color:var(--teal-dark);font-weight:700}\n.order-box .order-note{font-size:13.5px;color:var(--muted);margin:6px 0 0}\n.ctx-chips{display:flex;flex-direction:column;gap:8px}\n.ctx-chip{text-align:left;min-height:44px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--paper);cursor:pointer;font-size:14.5px;color:var(--ink)}\n.ctx-chip:hover{border-color:var(--teal)}\n.ctx-chip .cc-year{font-weight:700;color:var(--teal-dark);margin-right:6px}\n.ctx-chip .cc-loc{color:var(--muted-2);font-size:13px;display:block}\n.no-response{font-size:14px;color:var(--muted-2);font-style:normal;background:var(--paper);border:1px dashed var(--line);padding:8px 12px;border-radius:8px}\n.arg-note{font-size:13.5px;color:var(--muted-2);margin-top:6px}\n\n/* ---------- 时间线 ---------- */\n.timeline{list-style:none;margin:0;padding:0 0 0 8px}\n.tl-node{position:relative;padding:0 0 26px 34px}\n.tl-node::before{content:\"\";position:absolute;left:8px;top:26px;bottom:-2px;width:2px;background:var(--line)}\n.tl-node:last-child::before{display:none}\n.tl-dot{position:absolute;left:0;top:2px;width:18px;height:18px;border-radius:50%;background:var(--paper);border:3px solid var(--teal)}\n.tl-node.is-appendix .tl-dot{border-color:var(--ochre)}\n.tl-node.is-biblio .tl-dot{border-color:var(--muted-2)}\n.tl-card{background:var(--paper-2);border:1px solid var(--line);border-radius:14px;padding:18px 20px}\n.tl-year{font-family:var(--serif);font-size:22px;font-weight:700;margin-right:10px}\n.tl-type{display:inline-block;font-size:12.5px;padding:2px 10px;border-radius:999px;border:1px solid var(--teal);color:var(--teal-dark);margin-bottom:8px}\n.tl-type.t-biblio{border-color:var(--muted-2);color:var(--muted)}\n.tl-type.t-appendix{border-color:var(--ochre);color:var(--ochre)}\n.tl-card h3{font-size:18px;margin:2px 0 8px}\n.tl-card p{font-size:15px;color:var(--muted);margin-bottom:8px}\n.tl-meta{font-size:13px;color:var(--muted-2)}\n.ctx-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 12px}\n.ctx-tab{min-height:44px;padding:6px 12px;font-size:13.5px;border-radius:8px;border:1px solid var(--line);background:var(--paper);cursor:pointer}\n.ctx-tab[aria-pressed=\"true\"]{background:var(--teal);border-color:var(--teal);color:#fff}\n.ctx-card{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--paper);margin-bottom:10px}\n.ctx-card h4{margin:0 0 6px;font-size:16px;font-family:var(--serif)}\n.ctx-card dl{margin:0;font-size:14px}\n.ctx-card dt{font-weight:700;color:var(--ochre);font-size:13px;margin-top:8px}\n.ctx-card dd{margin:2px 0 0;color:var(--muted)}\n.ctx-card .cc-bound{background:var(--danger-bg);border-left:3px solid var(--danger);padding:8px 10px;border-radius:0 6px 6px 0;margin-top:10px;font-size:13.5px;color:var(--danger)}\n.tl-footnote{font-size:13.5px;color:var(--muted-2);background:var(--paper-2);border:1px dashed var(--line);border-radius:10px;padding:12px 16px;margin-top:8px}\n\n/* ---------- 研究问题 ---------- */\n.ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:30px}\n.ai-item{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:16px}\n.ai-item h3{font-size:16px;margin:0 0 6px}\n.ai-item p{font-size:13.5px;color:var(--muted);margin:0}\n.ai-item .ai-status{display:inline-block;margin-top:8px;font-size:12px;color:var(--ochre);border:1px solid var(--ochre);border-radius:6px;padding:1px 8px}\n.q-item{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}\n.q-item summary{cursor:pointer;min-height:44px;padding:14px 18px;display:flex;align-items:center;gap:12px;list-style:none;font-family:var(--serif);font-size:17px;font-weight:700}\n.q-item summary::-webkit-details-marker{display:none}\n.q-item summary::before{content:\"＋\";color:var(--teal);font-family:var(--sans);width:1.2em}\n.q-item[open] summary::before{content:\"－\"}\n.q-badge{margin-left:auto;font-size:12.5px;border-radius:6px;padding:2px 10px;font-family:var(--sans);font-weight:700;white-space:nowrap}\n.b-new{color:#7A5A10;border:1px solid #B98A2E;background:#FBF3E2}\n.b-check{color:var(--teal-dark);border:1px solid var(--teal);background:#EAF3F0}\n.b-fetch{color:var(--muted);border:1px solid var(--muted-2);background:var(--paper)}\n.q-body{padding:0 18px 16px;border-top:1px dashed var(--line)}\n.q-body dl{margin:12px 0 0}\n.q-body dt{font-size:13px;font-weight:700;color:var(--ochre);margin-top:10px}\n.q-body dd{margin:3px 0 0;font-size:14.5px;color:var(--muted)}\n.q-body dd.not-claim{color:var(--danger)}\n\n/* ---------- 来源与边界 ---------- */\n.policy-box{background:#EAF3F0;border:1px solid var(--teal);border-radius:12px;padding:16px 18px;margin-bottom:26px;font-size:15px}\n.policy-box strong{color:var(--teal-dark)}\n.search-box{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:26px}\n.search-box label{font-weight:700;font-size:15px;display:block;margin-bottom:6px}\n.search-box .scope{font-size:13px;color:var(--muted-2);margin-bottom:10px}\n.search-box input{width:100%;min-height:44px;padding:10px 14px;font-size:16px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}\n.search-results{list-style:none;margin:12px 0 0;padding:0}\n.search-results li{margin-bottom:8px}\n.sr-btn{width:100%;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer;font-size:14.5px}\n.sr-btn:hover{border-color:var(--teal)}\n.sr-kind{font-size:12px;color:var(--ochre);border:1px solid var(--ochre);border-radius:6px;padding:0 6px;margin-right:8px}\n.sr-none{font-size:14px;color:var(--muted);padding:8px 2px}\n.src-group h3{font-size:18px;margin:24px 0 12px}\n.src-card{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}\n.src-card .src-id{font-size:12px;color:var(--muted-2);letter-spacing:.08em}\n.src-card h4{font-size:16.5px;margin:4px 0 6px;font-family:var(--serif)}\n.src-card .src-meta{font-size:14px;color:var(--muted);margin-bottom:4px}\n.src-card .src-loc{font-size:13.5px;color:var(--teal-dark)}\n.src-card .src-v{display:inline-block;margin:8px 0 10px;font-size:12.5px;color:var(--teal-dark);background:#EAF3F0;border:1px solid var(--teal);border-radius:6px;padding:2px 10px}\n.src-card .src-v.is-wait{color:var(--ochre);background:#FBF3E2;border-color:#B98A2E}\n.src-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}\n.src-link{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--teal);color:var(--teal-dark);text-decoration:none;font-size:14px}\n.src-link:hover{background:var(--teal);color:#fff}\n.boundary-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}\n.boundary-col{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:18px 20px}\n.boundary-col h3{font-size:16.5px;margin:0 0 10px}\n.boundary-col ul{margin:0;padding-left:1.2em;font-size:14px;color:var(--muted)}\n.boundary-col li{margin-bottom:6px}\n.boundary-statements{margin-top:18px;font-size:14px;color:var(--muted)}\n.boundary-statements p{padding-left:14px;border-left:3px solid var(--ochre)}\n\n/* ---------- 页脚 ---------- */\n.site-footer{padding:36px 0 48px;font-size:13.5px;color:var(--muted-2)}\n.site-footer .ver{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:10px}\n.site-footer .ver span{border:1px solid var(--line);border-radius:6px;padding:2px 10px;background:var(--paper-2)}\n\n/* ---------- 模态弹窗 ---------- */\n.modal-backdrop{position:fixed;inset:0;background:rgba(24,39,37,.55);display:flex;align-items:center;justify-content:center;padding:20px;z-index:80}\n.modal-backdrop[hidden]{display:none}\n.modal{background:var(--paper);max-width:640px;width:100%;max-height:88vh;overflow:auto;border-radius:16px;padding:24px 26px;border:1px solid var(--line);box-shadow:0 18px 60px rgba(0,0,0,.28)}\n.modal h3{font-size:20px;margin:0 0 4px}\n.modal .m-kind{font-size:12.5px;color:var(--ochre);margin-bottom:12px}\n.modal dl{margin:0 0 8px}\n.modal dt{font-size:13px;font-weight:700;color:var(--ochre);margin-top:12px}\n.modal dd{margin:3px 0 0;font-size:14.5px}\n.modal dd.m-bound{background:var(--danger-bg);border-left:3px solid var(--danger);padding:8px 10px;border-radius:0 6px 6px 0;color:var(--danger)}\n.modal .m-summary-tag{font-size:12px;color:var(--muted-2);display:block;margin-top:4px}\n.modal-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}\n.modal-actions .btn,.modal-actions .src-link{min-height:44px}\n.copy-fallback{margin-top:12px}\n.copy-fallback textarea{width:100%;min-height:96px;font-family:var(--sans);font-size:13px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--paper-2)}\n.copy-fallback p{font-size:12.5px;color:var(--ochre);margin:6px 0 0}\n.copy-ok{font-size:13px;color:var(--teal-dark);align-self:center}\n\n/* ---------- JS / noJS 行为 ---------- */\nhtml:not(.js) .js-only{display:none!important}\nhtml.js .tab-btn{display:inline-flex;align-items:center}\nhtml.js .view-btn{display:inline-flex;align-items:center}\n\n/* ---------- 响应式 ---------- */\n@media (max-width:960px){\n  .hero-grid{grid-template-columns:1fr;gap:30px}\n  .cards3,.ai-grid{grid-template-columns:1fr}\n  .boundary-grid{grid-template-columns:1fr}\n}\n@media (max-width:720px){\n  body{font-size:16px}\n  .wrap{padding:0 20px}\n  .hero{padding:44px 0 36px}\n  section{padding:42px 0}\n  .nav-links{width:100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch}\n  .nav-links a{white-space:nowrap}\n  .chapter-panel{padding:20px}\n  .tl-node{padding-left:28px}\n}\n@media (max-width:360px){\n  .wrap{padding:0 16px}\n  .cta-row .btn{flex:1 1 100%}\n}\n@media (prefers-reduced-motion:reduce){\n  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}\n}\n/* ---------- 打印 ---------- */\n@media print{\n  @page{ margin:14mm 12mm; }\n  *{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }\n  html,body{background:#fff;font-size:11.5pt;line-height:1.6}\n  /* 不打印导航与纯交互控件；来源外链本身保留 */\n  .site-nav,.js-only,.search-box,.card-actions,.src-actions .mini-btn,.modal-backdrop,.cta-row,.skip-link,.copy-fallback,.copy-ok{display:none!important}\n  a{color:var(--ink);text-decoration:none}\n  /* 来源外链在纸面上显示完整URL，保证来源定位可追溯 */\n  .src-card a[href^=\"http\"]::after{content:\" (\" attr(href) \")\";font-size:9pt;color:#33403E;word-break:break-all}\n\n  /* 标题字号收敛，避免打印时过大 */\n  h1{font-size:24pt} h2{font-size:17pt} h3{font-size:13.5pt} h4{font-size:11pt}\n  .hero{padding:18px 0}\n  .hero-grid{grid-template-columns:1fr;gap:14px}\n  .hero-figure{padding:14px}\n  section{padding:14px 0;break-inside:auto}\n  .wrap{max-width:100%;padding:0}\n\n  /* 折叠内容完整展开：四章、被字段视图隐藏的字段、1992三处语境、研究问题正文 */\n  .chapter-panel,.ctx-card,.q-item .q-body{display:block!important}\n  .chapter-panel[hidden],.field[hidden],.ctx-card[hidden]{display:block!important}\n  details.q-item:not([open]) .q-body{display:block!important}\n  details.q-item > summary{list-style:none}\n  details.q-item summary::before{content:\"\"!important}\n  .chapter-panel{max-width:100%;padding:16px;margin-bottom:12px}\n  .map-row{grid-template-columns:1fr 1fr}\n  /* 打印时显式恢复对照表表头，避免屏幕窄屏断点将其隐藏 */\n  .map-row.map-head{display:grid!important;background:#eee}\n  /* 多列栅格在纸面上统一单列，避免不同浏览器对打印宽度解释不同而压窄内容 */\n  .cards3,.ai-grid,.boundary-grid,.hero",
+      "new": "#top,#main,section,#a03-reaction-evidence{scroll-margin-top:20px}\nbody{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.78;}\nh1,h2,h3,h4{font-family:var(--serif);font-weight:700;line-height:1.3;color:var(--ink)}\np{margin:0 0 1em}\na{color:var(--teal-dark);text-underline-offset:3px}\na:hover{color:var(--teal)}\nbutton{font-family:inherit}\n.wrap{max-width:1180px;margin:0 auto;padding:0 32px}\n.readcol{max-width:720px}\n.skip-link{position:absolute;left:-999px;top:0;background:var(--teal);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 8px 0}\n.skip-link:focus{left:0}\n:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:4px}\n\n/* ---------- 专题页首 ---------- */\nheader#top{background:#173b37;color:#f2f4eb;padding:42px 0;font:1rem/1.8 system-ui,-apple-system,\"Microsoft YaHei\",sans-serif}header#top a{color:#c9e7d8}header#top h1{font-family:inherit;color:inherit;font-size:clamp(2rem,5vw,3.3rem);line-height:1.22;margin:.3em 0}header#top p{max-width:760px;margin:.5em 0}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;color:#bcd7c9}\nheader#top .wrap{max-width:1120px;margin:auto;padding:0 28px}\nheader#top .eyebrow{font-family:inherit}\n@media(max-width:600px){header#top{padding:30px 0}header#top .wrap{padding:0 18px}}\n.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:10px;font-size:16px;text-decoration:none;border:1px solid var(--teal);cursor:pointer;background:var(--paper-2);color:var(--teal-dark)}\n.btn-primary{background:var(--teal);color:#fff}\n.btn-primary:hover{background:var(--teal-dark);color:#fff}\n.btn-ghost{background:transparent}\n.hero-figure{background:var(--paper-2);border:1px solid var(--line);border-radius:18px;padding:22px}\n.hero-figure svg{width:100%;height:auto;display:block}\n.fig-caption{font-size:13px;color:var(--muted-2);margin:10px 0 0;border-top:1px dashed var(--line);padding-top:10px}\n.entity-chips{display:grid;gap:10px;margin-top:14px}\n.entity{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--paper)}\n.entity .e-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}\n.entity .e-kind{font-size:12px;color:var(--ochre);border:1px solid var(--ochre);border-radius:6px;padding:1px 8px;white-space:nowrap}\n.entity .e-name{font-weight:700;font-size:15px}\n.formula{font-family:\"Times New Roman\",Georgia,serif;font-size:17px;letter-spacing:.01em;overflow-wrap:break-word}\n.formula sub{font-size:.72em}\n.formula sup{font-size:.72em}\n.entity .e-bound{font-size:13px;color:var(--muted);margin:4px 0 0}\n.plain-alt{display:block;font-family:var(--sans);font-size:12px;color:var(--muted-2);margin-top:2px}\n\n/* ---------- 通用区块 ---------- */\nsection{padding:56px 0;border-bottom:1px solid var(--line)}\n.sec-head{margin-bottom:28px}\n.sec-head h2{font-size:clamp(24px,3vw,32px);margin:0 0 8px;padding-left:14px;border-left:5px solid var(--teal)}\n.sec-head p{color:var(--muted);max-width:760px;margin:0}\n\n/* ---------- 原始贡献 ---------- */\n.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}\n.contrib-card{background:var(--paper-2);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}\n.contrib-card .c-no{font-family:var(--serif);color:var(--ochre);font-size:14px;letter-spacing:.1em}\n.contrib-card h3{font-size:20px;margin:6px 0 10px}\n.contrib-card p{font-size:15.5px;color:var(--muted);flex:1}\n.contrib-card .c-loc{font-size:13px;color:var(--muted-2);border-top:1px dashed var(--line);padding-top:10px;margin-bottom:12px}\n.card-actions{display:flex;gap:8px;flex-wrap:wrap}\n.mini-btn{min-height:44px;padding:8px 12px;font-size:14px;border-radius:8px;border:1px solid var(--teal);background:transparent;color:var(--teal-dark);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}\n.mini-btn:hover{background:var(--teal);color:#fff}\n\n/* ---------- 论证细读 ---------- */\n.arg-toolbar{display:flex;flex-direction:column;gap:12px;margin-bottom:22px}\n.tab-row{display:flex;gap:8px;flex-wrap:wrap}\n.tab-btn{min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--paper-2);color:var(--muted);cursor:pointer;font-size:15px}\n.tab-btn[aria-pressed=\"true\"]{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}\n.view-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}\n.view-row .vr-label{font-size:13px;color:var(--muted-2);margin-right:4px}\n.view-btn{min-height:44px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper-2);color:var(--muted);cursor:pointer;font-size:14px}\n.view-btn[aria-pressed=\"true\"]{background:var(--ink);border-color:var(--ink);color:#fff}\n.chapter-panel{background:var(--paper-2);border:1px solid var(--line);border-radius:16px;padding:28px;margin-bottom:18px;max-width:780px}\n.chapter-panel h3{font-size:23px;margin:0 0 6px}\n.map-table{margin:14px 0 6px;border:1px solid var(--line);border-radius:12px;overflow:hidden}\n.map-row{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}\n.map-row:first-child{border-top:0}\n.map-row.map-head{background:var(--paper);font-weight:700;font-size:13.5px;color:var(--teal-dark)}\n.map-cell{padding:12px 14px;font-size:14px;line-height:1.65}\n.map-cell:first-child{border-right:1px solid var(--line)}\n.map-cell .m-prop{font-weight:700;display:block;margin-bottom:3px}\n.map-cell .m-page{font-size:12.5px;color:var(--muted-2)}\n.map-cell .m-use{display:block;margin-bottom:3px}\n.map-cell .m-bound{font-size:12.5px;color:var(--danger)}\n@media (max-width:720px){\n  .map-row.map-head{display:none}\n  .map-row{grid-template-columns:1fr}\n  .map-cell:first-child{border-right:0;border-bottom:1px dashed var(--line);background:var(--paper)}\n}\n.ch-q{font-family:var(--serif);font-size:17px;color:var(--teal-dark);margin-bottom:6px}\n.ch-locator{font-size:13.5px;color:var(--muted-2);margin-bottom:16px}\n.field{border-top:1px dashed var(--line);padding:14px 0}\n.field h4{font-size:14px;letter-spacing:.08em;color:var(--ochre);margin:0 0 6px;font-family:var(--sans);font-weight:700}\n.field p{margin:0;font-size:16px}\n.field p + p{margin-top:8px}\n.order-box{margin:12px 0 4px;background:var(--paper);border:1px solid var(--teal);border-radius:12px;padding:16px 18px}\n.order-box .order{font-family:\"Times New Roman\",Georgia,serif;font-size:clamp(17px,2.4vw,21px);margin-bottom:6px}\n.order-box .order-cap{font-size:13.5px;color:var(--teal-dark);font-weight:700}\n.order-box .order-note{font-size:13.5px;color:var(--muted);margin:6px 0 0}\n.ctx-chips{display:flex;flex-direction:column;gap:8px}\n.ctx-chip{text-align:left;min-height:44px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--paper);cursor:pointer;font-size:14.5px;color:var(--ink)}\n.ctx-chip:hover{border-color:var(--teal)}\n.ctx-chip .cc-year{font-weight:700;color:var(--teal-dark);margin-right:6px}\n.ctx-chip .cc-loc{color:var(--muted-2);font-size:13px;display:block}\n.no-response{font-size:14px;color:var(--muted-2);font-style:normal;background:var(--paper);border:1px dashed var(--line);padding:8px 12px;border-radius:8px}\n.arg-note{font-size:13.5px;color:var(--muted-2);margin-top:6px}\n\n/* ---------- 时间线 ---------- */\n.timeline{list-style:none;margin:0;padding:0 0 0 8px}\n.tl-node{position:relative;padding:0 0 26px 34px}\n.tl-node::before{content:\"\";position:absolute;left:8px;top:26px;bottom:-2px;width:2px;background:var(--line)}\n.tl-node:last-child::before{display:none}\n.tl-dot{position:absolute;left:0;top:2px;width:18px;height:18px;border-radius:50%;background:var(--paper);border:3px solid var(--teal)}\n.tl-node.is-appendix .tl-dot{border-color:var(--ochre)}\n.tl-node.is-biblio .tl-dot{border-color:var(--muted-2)}\n.tl-card{background:var(--paper-2);border:1px solid var(--line);border-radius:14px;padding:18px 20px}\n.tl-year{font-family:var(--serif);font-size:22px;font-weight:700;margin-right:10px}\n.tl-type{display:inline-block;font-size:12.5px;padding:2px 10px;border-radius:999px;border:1px solid var(--teal);color:var(--teal-dark);margin-bottom:8px}\n.tl-type.t-biblio{border-color:var(--muted-2);color:var(--muted)}\n.tl-type.t-appendix{border-color:var(--ochre);color:var(--ochre)}\n.tl-card h3{font-size:18px;margin:2px 0 8px}\n.tl-card p{font-size:15px;color:var(--muted);margin-bottom:8px}\n.tl-meta{font-size:13px;color:var(--muted-2)}\n.ctx-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 12px}\n.ctx-tab{min-height:44px;padding:6px 12px;font-size:13.5px;border-radius:8px;border:1px solid var(--line);background:var(--paper);cursor:pointer}\n.ctx-tab[aria-pressed=\"true\"]{background:var(--teal);border-color:var(--teal);color:#fff}\n.ctx-card{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--paper);margin-bottom:10px}\n.ctx-card h4{margin:0 0 6px;font-size:16px;font-family:var(--serif)}\n.ctx-card dl{margin:0;font-size:14px}\n.ctx-card dt{font-weight:700;color:var(--ochre);font-size:13px;margin-top:8px}\n.ctx-card dd{margin:2px 0 0;color:var(--muted)}\n.ctx-card .cc-bound{background:var(--danger-bg);border-left:3px solid var(--danger);padding:8px 10px;border-radius:0 6px 6px 0;margin-top:10px;font-size:13.5px;color:var(--danger)}\n.tl-footnote{font-size:13.5px;color:var(--muted-2);background:var(--paper-2);border:1px dashed var(--line);border-radius:10px;padding:12px 16px;margin-top:8px}\n\n/* ---------- 研究问题 ---------- */\n.ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:30px}\n.ai-item{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:16px}\n.ai-item h3{font-size:16px;margin:0 0 6px}\n.ai-item p{font-size:13.5px;color:var(--muted);margin:0}\n.ai-item .ai-status{display:inline-block;margin-top:8px;font-size:12px;color:var(--ochre);border:1px solid var(--ochre);border-radius:6px;padding:1px 8px}\n.q-item{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}\n.q-item summary{cursor:pointer;min-height:44px;padding:14px 18px;display:flex;align-items:center;gap:12px;list-style:none;font-family:var(--serif);font-size:17px;font-weight:700}\n.q-item summary::-webkit-details-marker{display:none}\n.q-item summary::before{content:\"＋\";color:var(--teal);font-family:var(--sans);width:1.2em}\n.q-item[open] summary::before{content:\"－\"}\n.q-badge{margin-left:auto;font-size:12.5px;border-radius:6px;padding:2px 10px;font-family:var(--sans);font-weight:700;white-space:nowrap}\n.b-new{color:#7A5A10;border:1px solid #B98A2E;background:#FBF3E2}\n.b-check{color:var(--teal-dark);border:1px solid var(--teal);background:#EAF3F0}\n.b-fetch{color:var(--muted);border:1px solid var(--muted-2);background:var(--paper)}\n.q-body{padding:0 18px 16px;border-top:1px dashed var(--line)}\n.q-body dl{margin:12px 0 0}\n.q-body dt{font-size:13px;font-weight:700;color:var(--ochre);margin-top:10px}\n.q-body dd{margin:3px 0 0;font-size:14.5px;color:var(--muted)}\n.q-body dd.not-claim{color:var(--danger)}\n\n/* ---------- 来源与边界 ---------- */\n.policy-box{background:#EAF3F0;border:1px solid var(--teal);border-radius:12px;padding:16px 18px;margin-bottom:26px;font-size:15px}\n.policy-box strong{color:var(--teal-dark)}\n.search-box{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:26px}\n.search-box label{font-weight:700;font-size:15px;display:block;margin-bottom:6px}\n.search-box .scope{font-size:13px;color:var(--muted-2);margin-bottom:10px}\n.search-box input{width:100%;min-height:44px;padding:10px 14px;font-size:16px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}\n.search-results{list-style:none;margin:12px 0 0;padding:0}\n.search-results li{margin-bottom:8px}\n.sr-btn{width:100%;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer;font-size:14.5px}\n.sr-btn:hover{border-color:var(--teal)}\n.sr-kind{font-size:12px;color:var(--ochre);border:1px solid var(--ochre);border-radius:6px;padding:0 6px;margin-right:8px}\n.sr-none{font-size:14px;color:var(--muted);padding:8px 2px}\n.src-group h3{font-size:18px;margin:24px 0 12px}\n.src-card{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px}\n.src-card .src-id{font-size:12px;color:var(--muted-2);letter-spacing:.08em}\n.src-card h4{font-size:16.5px;margin:4px 0 6px;font-family:var(--serif)}\n.src-card .src-meta{font-size:14px;color:var(--muted);margin-bottom:4px}\n.src-card .src-loc{font-size:13.5px;color:var(--teal-dark)}\n.src-card .src-v{display:inline-block;margin:8px 0 10px;font-size:12.5px;color:var(--teal-dark);background:#EAF3F0;border:1px solid var(--teal);border-radius:6px;padding:2px 10px}\n.src-card .src-v.is-wait{color:var(--ochre);background:#FBF3E2;border-color:#B98A2E}\n.src-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}\n.src-link{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--teal);color:var(--teal-dark);text-decoration:none;font-size:14px}\n.src-link:hover{background:var(--teal);color:#fff}\n.boundary-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}\n.boundary-col{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:18px 20px}\n.boundary-col h3{font-size:16.5px;margin:0 0 10px}\n.boundary-col ul{margin:0;padding-left:1.2em;font-size:14px;color:var(--muted)}\n.boundary-col li{margin-bottom:6px}\n.boundary-statements{margin-top:18px;font-size:14px;color:var(--muted)}\n.boundary-statements p{padding-left:14px;border-left:3px solid var(--ochre)}\n\n/* ---------- 页脚 ---------- */\n.site-footer{padding:36px 0 48px;font-size:13.5px;color:var(--muted-2)}\n.site-footer .ver{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:10px}\n.site-footer .ver span{border:1px solid var(--line);border-radius:6px;padding:2px 10px;background:var(--paper-2)}\n\n/* ---------- 模态弹窗 ---------- */\n.modal-backdrop{position:fixed;inset:0;background:rgba(24,39,37,.55);display:flex;align-items:center;justify-content:center;padding:20px;z-index:80}\n.modal-backdrop[hidden]{display:none}\n.modal{background:var(--paper);max-width:640px;width:100%;max-height:88vh;overflow:auto;border-radius:16px;padding:24px 26px;border:1px solid var(--line);box-shadow:0 18px 60px rgba(0,0,0,.28)}\n.modal h3{font-size:20px;margin:0 0 4px}\n.modal .m-kind{font-size:12.5px;color:var(--ochre);margin-bottom:12px}\n.modal dl{margin:0 0 8px}\n.modal dt{font-size:13px;font-weight:700;color:var(--ochre);margin-top:12px}\n.modal dd{margin:3px 0 0;font-size:14.5px}\n.modal dd.m-bound{background:var(--danger-bg);border-left:3px solid var(--danger);padding:8px 10px;border-radius:0 6px 6px 0;color:var(--danger)}\n.modal .m-summary-tag{font-size:12px;color:var(--muted-2);display:block;margin-top:4px}\n.modal-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}\n.modal-actions .btn,.modal-actions .src-link{min-height:44px}\n.copy-fallback{margin-top:12px}\n.copy-fallback textarea{width:100%;min-height:96px;font-family:var(--sans);font-size:13px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--paper-2)}\n.copy-fallback p{font-size:12.5px;color:var(--ochre);margin:6px 0 0}\n.copy-ok{font-size:13px;color:var(--teal-dark);align-self:center}\n\n/* ---------- JS / noJS 行为 ---------- */\nhtml:not(.js) .js-only{display:none!important}\nhtml.js .tab-btn{display:inline-flex;align-items:center}\nhtml.js .view-btn{display:inline-flex;align-items:center}\n\n/* ---------- 响应式 ---------- */\n@media (max-width:960px){\n  .cards3,.ai-grid{grid-template-columns:1fr}\n  .boundary-grid{grid-template-columns:1fr}\n}\n@media (max-width:720px){\n  body{font-size:16px}\n  .wrap{padding:0 20px}\n  section{padding:42px 0}\n  .nav-links{width:100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch}\n  .nav-links a{white-space:nowrap}\n  .chapter-panel{padding:20px}\n  .tl-node{padding-left:28px}\n}\n@media (max-width:360px){\n  .wrap{padding:0 16px}\n  .cta-row .btn{flex:1 1 100%}\n}\n@media (prefers-reduced-motion:reduce){\n  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}\n}\n/* ---------- 打印 ---------- */\n@media print{\n  @page{ margin:14mm 12mm; }\n  *{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }\n  html,body{background:#fff;font-size:11.5pt;line-height:1.6}\n  /* 不打印导航与纯交互控件；来源外链本身保留 */\n  header#top nav,.js-only,.search-box,.card-actions,.src-actions .mini-btn,.modal-backdrop,.cta-row,.skip-link,.copy-fallback,.copy-ok{display:none!important}\n  a{color:var(--ink);text-decoration:none}\n  /* 来源外链在纸面上显示完整URL，保证来源定位可追溯 */\n  .src-card a[href^=\"http\"]::after{content:\" (\" attr(href) \")\";font-size:9pt;color:#33403E;word-break:break-all}\n\n  /* 标题字号收敛，避免打印时过大 */\n  h1{font-size:24pt} h2{font-size:17pt} h3{font-size:13.5pt} h4{font-size:11pt}\n  .hero-figure{padding:14px}\n  section{padding:14px 0;break-inside:auto}\n  .wrap{max-width:100%;padding:0}\n\n  /* 折叠内容完整展开：四章、被字段视图隐藏的字段、1992三处语境、研究问题正文 */\n  .chapter-panel,.ctx-card,.q-item .q-body{display:block!important}\n  .chapter-panel[hidden],.field[hidden],.ctx-card[hidden]{display:block!important}\n  details.q-item:not([open]) .q-body{display:block!important}\n  details.q-item > summary{list-style:none}\n  details.q-item summary::before{content:\"\"!important}\n  .chapter-panel{max-width:100%;padding:16px;margin-bottom:12px}\n  .map-row{grid-template-columns:1fr 1fr}\n  /* 打印时显式恢复对照表表头，避免屏幕窄屏断点将其隐藏 */\n  .map-row.map-head{display:grid!important;background:#eee}\n  /* 多列栅格在纸面上统一单列，避免不同浏览器对打印宽度解释不同而压窄内容 */\n  .cards3,.ai-grid,.boundary"
+    },
+    {
+      "old": "",
+      "new": "<style id=\"a03-overview-style\">\n.a03-overview-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0}\n.a03-overview-card{min-width:0;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;padding:12px 16px}\n.cq-study .a03-overview-card h3{font-size:1.12rem;margin:0 0 .35em}\n.cq-study .a03-overview-card p{margin:0}\n.hero-figure{max-width:44rem;margin:1.1rem 0}\n.hero-figure svg{max-width:19rem;margin:0 auto}\n@media(max-width:640px){.a03-overview-cards{grid-template-columns:1fr}}\n</style>\n"
+    },
+    {
+      "old": "<p style=\"margin:0;padding:10px 20px;background:#e4f0e9\"><a href=\"../index.html#topic-preview\">← 返回学术成就平台</a></p>\n",
+      "new": ""
+    },
+    {
+      "old": "\n<nav class=\"site-nav\" aria-label=\"页面导航\">\n  ",
+      "new": "<header id=\"top\">"
+    },
+    {
+      "old": "\n    <a class=\"brand\" href=\"#top\">陈庆云院士团队 · PFtB早期研究<small>八条科研成果线与一条学术传承线</small></a>\n    <div class=\"nav-links\"><nav class=\"cq-reader-nav cq-journey-nav\" aria-label=\"本专题阅读导航\"><a class=\"cq-journey-link\" href=\"../index.html\">平台首页</a> · <a class=\"cq-journey-link\" href=\"../achievements/index.html#heritage-inventory\">九条成果线</a> · <a class=\"cq-journey-link\" href=\"#a03-representative-study\">代表成果</a> · <a class=\"cq-journey-link\" href=\"#a03-deep-reading\">原文图解</a> · <a class=\"cq-journey-link\" href=\"#a03-representative-study-story\">合作与育人</a> · <a class=\"cq-journey-link\" href=\"../research/index.html#ai-a03\">AI辅助整理</a></nav>",
+      "new": "<div class=\"eyebrow\">有机氟化学研究"
+    },
+    {
+      "old": "\n  </div>\n</nav>\n\n<main id=\"main\" tabindex=\"-1\">\n\n<!-- ============ 首屏 ============ -->\n<header class=\"hero\" id=\"top\">\n  <div class=\"wrap hero-grid\">\n    <div>\n      <span class=\"eyebrow\">原始贡献、证据与学术回响</span>\n      ",
+      "new": ""
+    },
+    {
+      "old": "A03（全氟叔丁基（PFtB）化学）",
+      "new": "全氟叔丁基（PFtB）化学"
+    },
+    {
+      "old": "\n      <p class=\"subtitle\">原始贡献、证据与学术回响",
+      "new": "<nav class=\"cq-reader-nav cq-journey-nav\" aria-label=\"本专题阅读导航\">\n  <a class=\"cq-journey-link\" href=\"../index.html\">平台首页</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"../achievements/index.html#heritage-inventory\">九条成果线</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a03-contributions\">成就概览</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a03-representative-study\">从副产物研究全氟叔丁基卤化物</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a03-reaction-evidence\">从两条反应路线辨认产物</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a03-deep-reading\">用紫外光谱比较吸电子效应</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#reception\">学术回响（1966—2022）</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a03-representative-study-story\">合作与育人</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#questions\">AI辅助资料整理</a>\n</nav></div></header>\n<main id=\"main\" tabindex=\"-1\">\n<section class=\"cq-study\" id=\"a03-contributions\" aria-labelledby=\"a03-contributions-title\">\n<h2 id=\"a03-contributions-title\">从六氟丙烯副产物发现新的反应问题</h2>\n<p>六氟丙烯制取中的副产物全氟异丁烯，引出了全氟叔丁基卤化物研究。陈庆云和合作者把两种卤化物的制备、产物对照与光谱测量放到同一项研究中，追问取代反应从分子的哪一端开始、全氟烷基怎样影响电子分布。1966年，陈庆云、蒋锡夔、陈秉启与实习生梁梦兰共同发表这项成果。"
+    },
+    {
+      "old": "      <p class=\"lead-q\">陈庆云团队当年提出了什么，后续研究如何回应？",
+      "new": "<nav class=\"a03-overview-cards\" aria-label=\"全氟叔丁基化学的研究成果\">\n  <div class=\"a03-overview-card\"><h3><a href=\"#a03-representative-study\">从副产物研究全氟叔丁基卤化物</a></h3><p>陈庆云、陈秉启等沿用已有方法获得碘化物，再把方法拓展到溴化物，并用分析和化学转化辨认结构。"
+    },
+    {
+      "old": "\n      <p class=\"intro\">从1966年的原始论文出发，重建结构确认、特殊反应行为与电子效应的论证，逐处查看后续文献如何采用和评议这些命题",
+      "new": "</div>\n  <div class=\"a03-overview-card\"><h3><a href=\"#a03-reaction-evidence\">从两条反应路线辨认产物</a></h3><p>两条路线得到了相同的产物，原作者据此提出亲核试剂可能先作用于卤素"
+    },
+    {
+      "old": "\n      <p class=\"credit\">1966年原始论文作者：陈庆云、蒋锡夔、陈秉启、梁梦兰",
+      "new": "</div>\n  <div class=\"a03-overview-card\"><h3><a href=\"#a03-deep-reading\">用紫外光谱比较吸电子效应</a></h3><p>把三种完整碘代物放到相同的溶剂对照中，用紫外吸收峰的位移比较电子效应"
+    },
+    {
+      "old": "\n      <div class=\"cta-row\">\n        <a class=\"btn btn-primary\" href=\"#arguments\">进入原始论证",
+      "new": "</div>\n  <div class=\"a03-overview-card\"><h3><a href=\"#reception\">学术回响（1966—2022）"
+    },
+    {
+      "old": "\n        <a class=\"btn btn-ghost\" href=\"#reception\">追踪学术回响",
+      "new": "</h3><p>从1967年的海外文献通讯到后续综述和合成论文，追踪成果怎样被著录、讨论和引用。</p></div>\n</nav>\n<p><a href=\"#public-references\">参考资料"
+    },
+    {
+      "old": "\n      </div>\n      <p class=\"hero-status\">本专题围绕1966年原始论文的科学问题、实验论据及后续学术回响展开，历史成果归原作者；平台AI资料整理另列。",
+      "new": ""
+    },
+    {
+      "old": "    </div",
+      "new": "</section>\n<!-- REPRESENTATIVE_STUDY_A03:BEGIN -->\n<style id=\"a03-representative-study-style\">.cq-study{box-sizing:border-box;max-width:1120px;margin:28px auto;padding:clamp(22px,4vw,42px);border:1px solid #c8d8cd;border-top:4px solid #176e62;border-radius:10px;background:#fffefa;color:#182f2b;line-height:1.85;scroll-margin-top:24px}.cq-study *{box-sizing:border-box}.cq-study h2{font-size:clamp(25px,3.5vw,36px);line-height:1.45;margin:.3em 0 .7em}.cq-study h3{font-size:1.25rem;line-height:1.5;margin:1.6em 0 .7em;color:#155d55}.cq-study h4{font-size:1rem;line-height:1.6;margin:.8em 0 .3em}.cq-study p{max-width:84ch;margin:.65em 0}.cq-study a{color:#155d55;text-underline-offset:.2em}.cq-study a:focus-visible,.cq-study [tabindex]:focus-visible{outline:3px solid #aa7545;outline-offset:3px}.cq-study-label{font-size:.85rem;color:#155d55;font-weight:700}.cq-study-locator{font-size:.83rem;color:#51685e;overflow-wrap:anywhere}.cq-study-process{padding-left:1.5em}.cq-study-process>li{padding-left:.3em;margin:1.1em 0}.cq-study-table{overflow-x:auto;width:100%;margin:18px 0;border:1px solid #d6e0d9}.cq-study-table table{border-collapse:collapse;min-width:580px;width:100%;font-size:.91rem}.cq-study-table caption{text-align:left;font-weight:700;padding:12px;background:#edf3ee}.cq-study-table th,.cq-study-table td{padding:12px;border-top:1px solid #d6e0d9;text-align:left;vertical-align:top;overflow-wrap:anywhere}.cq-study-story{margin:24px 0;padding:18px 22px;background:#edf3ee;border-left:3px solid #aa7545}.cq-study-story h3{margin-top:0}.cq-study-meaning{padding:12px 18px;border-left:3px solid #176e62;background:#f5f3e9}.cq-study-references{padding-left:1.4em;font-size:.86rem;overflow-wrap:anywhere}.cq-study-references>li{margin:.9em 0;scroll-margin-top:24px}.cq-study-scope{font-size:.87rem;color:#51685e}.cq-study-nav{display:flex;flex-wrap:wrap;gap:10px 20px;border-top:1px solid #d6e0d9;padding-top:16px;margin-top:24px}@media(max-width:620px){.cq-study{margin:20px 0;padding:20px 16px;border-radius:6px}.cq-study-story{padding:14px 16px}.cq-study h2{font-size:25px}}</style>\n<section class=\"cq-study\" id=\"a03-representative-study\" aria-labelledby=\"a03-representative-study-title\">\n<h2 id=\"a03-representative-study-title\">从副产物研究全氟叔丁基卤化物</h2>\n<h3>科学问题</h3><p>在一种常见的取代反应中，试剂要从卤素对面靠近与它相连的碳。全氟叔丁基碘的这个碳周围挤着三个三氟甲基，卤素这一端却仍然可接近。蒋锡夔想知道，在这样一个分子里，反应会从哪一端开始？</p>\n<h3>研究过程</h3><ol class=\"cq-study-process\">\n<li><h4>把副产物变成可研究的化合物</h4><p>六氟丙烯制备中的少量全氟异丁烯，成为基础研究的起点。陈庆云、陈秉启等采用Krespan既有方法获得全氟叔丁基碘，进一步研究相应溴化物；团队结合元素分析、红外、氟核磁、物性与化学转化支持结构归属。</p></li>\n<li><h4 id=\"a03-reaction-evidence\">从两条反应路线辨认产物</h4><p>研究者把卤化物与二乙胺反应所得的产物，与全氟异丁烯直接反应的产物作比较，还考察了烯胺VII水解后得到的酰胺VIII。两条路线的产物关系，使作者提出一种解释：亲核试剂先作用于卤素，剩下的含氟部分再发生转化。论文也讨论了这些变化能否在一步中发生。</p></li>\n<li><h4>用可比较的光谱量追问电子效应</h4><p>作者测量三种全氟烷基碘代物在C₆H₁₄、乙醇和乙醚中的紫外峰位，用给体溶剂引起的蓝移比较其差别，并在Haszeldine经验关系继续成立的假设下讨论基团效应。这使化合物制备、反应比较与光谱证据形成同一项研究的论证链。</p></li>\n</ol><h3>关键结果</h3>\n<h4>碘原子和溴原子所处的位置</h4><p>同一个碳连着三个三氟甲基，同时还连着碘或溴。作者先用元素分析、红外和氟核磁数据支持这两种结构，再比较它们与二乙胺等试剂反应时的产物。这样就能在碳骨架相同的情况下，考察换掉卤素后是否仍表现出相似的反应行为。</p"
+    },
+    {
+      "old": "\n  </div>\n</header>\n<section class=\"cq-study\" id=\"a03-contributions\" aria-labelledby=\"a03-contributions-title\">\n<h2 id=\"a03-contributions-title\">全氟叔丁基卤化物的结构、反应位置与吸电子效应</h2>\n<p>制取六氟丙烯时出现的副产物全氟异丁烯，引出了两种卤化物的研究。陈庆云与陈秉启等采用并拓展Krespan的方法，制备和表征全氟叔丁基碘、全氟叔丁基溴。蒋锡夔想借此弄清楚，当试剂很难靠近中心碳时，取代反应会如何发生。实习生梁梦兰参与课题，四人共同发表了1966年的研究。</p>\n<p>这两种卤化物与亲核试剂反应时，所得产物与从全氟异丁烯出发的对照相符。作者据此提出，试剂可能先作用于卤素。另一组实验比较三种全氟烷基碘代物换用溶剂时的紫外吸收变化。结合其他化学证据，在经验关系适用的前提下，作者提出了全氟烷基的吸电子诱导效应顺序，将全氟叔丁基排在最强的一端。</p>\n<nav class=\"cq-study-nav cq-journey-nav\" aria-label=\"本成果线研究分支\"><a href=\"#a03-representative-study\">卤化物的结构与反应</a> · <a href=\"#a03-deep-reading\">紫外光谱与基团效应</a> · <a href=\"#arguments\">化学证据与原作者解释</a></nav></section>\n<!-- REPRESENTATIVE_STUDY_A03:BEGIN -->\n<style id=\"a03-representative-study-style\">.cq-study{box-sizing:border-box;max-width:1120px;margin:28px auto;padding:clamp(22px,4vw,42px);border:1px solid #c8d8cd;border-top:4px solid #176e62;border-radius:10px;background:#fffefa;color:#182f2b;line-height:1.85;scroll-margin-top:24px}.cq-study *{box-sizing:border-box}.cq-study h2{font-size:clamp(25px,3.5vw,36px);line-height:1.45;margin:.3em 0 .7em}.cq-study h3{font-size:1.25rem;line-height:1.5;margin:1.6em 0 .7em;color:#155d55}.cq-study h4{font-size:1rem;line-height:1.6;margin:.8em 0 .3em}.cq-study p{max-width:84ch;margin:.65em 0}.cq-study a{color:#155d55;text-underline-offset:.2em}.cq-study a:focus-visible,.cq-study [tabindex]:focus-visible{outline:3px solid #aa7545;outline-offset:3px}.cq-study-label{font-size:.85rem;color:#155d55;font-weight:700}.cq-study-locator{font-size:.83rem;color:#51685e;overflow-wrap:anywhere}.cq-study-process{padding-left:1.5em}.cq-study-process>li{padding-left:.3em;margin:1.1em 0}.cq-study-table{overflow-x:auto;width:100%;margin:18px 0;border:1px solid #d6e0d9}.cq-study-table table{border-collapse:collapse;min-width:580px;width:100%;font-size:.91rem}.cq-study-table caption{text-align:left;font-weight:700;padding:12px;background:#edf3ee}.cq-study-table th,.cq-study-table td{padding:12px;border-top:1px solid #d6e0d9;text-align:left;vertical-align:top;overflow-wrap:anywhere}.cq-study-story{margin:24px 0;padding:18px 22px;background:#edf3ee;border-left:3px solid #aa7545}.cq-study-story h3{margin-top:0}.cq-study-meaning{padding:12px 18px;border-left:3px solid #176e62;background:#f5f3e9}.cq-study-references{padding-left:1.4em;font-size:.86rem;overflow-wrap:anywhere}.cq-study-references>li{margin:.9em 0;scroll-margin-top:24px}.cq-study-scope{font-size:.87rem;color:#51685e}.cq-study-nav{display:flex;flex-wrap:wrap;gap:10px 20px;border-top:1px solid #d6e0d9;padding-top:16px;margin-top:24px}@media(max-width:620px){.cq-study{margin:20px 0;padding:20px 16px;border-radius:6px}.cq-study-story{padding:14px 16px}.cq-study h2{font-size:25px}}</style>\n<section class=\"cq-study\" id=\"a03-representative-study\" aria-labelledby=\"a03-representative-study-title\">\n<p class=\"cq-study-label\">A03（全氟叔丁基（PFtB）化学） · 代表性成果详读</p><h2 id=\"a03-representative-study-title\">从副产物到基础问题：全氟叔丁基的结构、反应与电子效应</h2>\n<h3>科学问题</h3><p>在一种常见的取代反应中，试剂要从卤素对面靠近与它相连的碳。全氟叔丁基碘的这个碳周围挤着三个三氟甲基，卤素这一端却仍然可接近。蒋锡夔想知道，在这样一个分子里，反应会从哪一端开始？</p>\n<h3>研究过程</h3><ol class=\"cq-study-process\">\n<li><h4>把副产物变成可研究的化合物</h4><p>六氟丙烯制备中的少量全氟异丁烯，成为基础研究的起点。陈庆云、陈秉启等采用Krespan既有方法获得全氟叔丁基碘，进一步研究相应溴化物；团队结合元素分析、红外、氟核磁、物性与化学转化支持结构归属。</p></li>\n<li><h4>从两条反应路线辨认产物</h4><p>研究者把卤化物与二乙胺反应所得的产物，与全氟异丁烯直接反应的产物作比较，还考察了烯胺VII水解后得到的酰胺VIII。两条路线的产物关系，使作者提出一种解释：亲核试剂先作用于卤素，剩下的含氟部分再发生转化。论文也讨论了这些变化能否在一步中发生。</p></li>\n<li><h4>用可比较的光谱量追问电子效应</h4><p>作者测量三种全氟烷基碘代物在C₆H₁₄、乙醇和乙醚中的紫外峰位，用给体溶剂引起的蓝移比较其差别，并在Haszeldine经验关系继续成立的假设下讨论基团效应。这使化合物制备、反应比较与光谱证据形成同一项研究的论证链。</p></li>\n</ol><h3>关键结果</h3>\n<h4>碘原子和溴原子所处的位置</h4><p>同一个碳连着三个三氟甲基，同时还连着碘或溴。作者先用元素分析、红外和氟核磁数据支持这两种结构，再比较它们与二乙胺等试剂反应时的产物。这样就能在碳骨架相同的情况下，考察换掉卤素后是否仍表现出相似的反应行为。</p>",
+      "new": ""
+    },
+    {
+      "old": "sources\">参考资料",
+      "new": "ref-a03-1966\">1966年原论文"
+    },
+    {
+      "old": "原文图解：先看完整分子，再读1966年表1",
+      "new": "用紫外光谱比较吸电子效应"
+    },
+    {
+      "old": "",
+      "new": "\n<p><a href=\"#ref-a03-1966\">1966年原论文第21页表1</a>记录了三种全氟烷基碘代物换用溶剂时的峰位和位移。</p>"
+    },
+    {
+      "old": "新增整理保持 <code>review_required</code>、<code>release_eligible=false</code>；M0与Nemotron训练继续暂停",
+      "new": "原论文的实验和解释归原作者，平台的资料整理另列"
+    },
+    {
+      "old": "",
+      "new": "<li id=\"ref-a03-1966\">陈庆云、蒋锡夔、陈秉启、梁梦兰。<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/Y1966/V32/I1/18\">全氟和多氟型有机化合物的化学特性——全氟叔丁基碘以及全氟烷基的诱导效应顺序</a>。《化学学报》1966，32(1)：18–25。紫外光谱表见印刷第21页表1。</li>"
+    },
+    {
+      "old": "导航当前区块高亮 ---------- */\n  if('IntersectionObserver' in window){\n    var map = {};\n    $all('.nav-links a').forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });\n    var io = new IntersectionObserver(function(entries){\n      entries.forEach(function(en){\n        if(en.isIntersecting && map[en.target.id]){\n          $all('.nav-links a').forEach(function(a){ a.removeAttribute('aria-current'); });\n          map[en.target.id].setAttribute('aria-current','true');\n        }\n      });\n    }, {rootMargin:'-40% 0px -55% 0px'});\n    ['contribution','arguments','reception','questions','sources'].forEach(function(id){ var el=document.getElementById(id); if(el) io.observe(el); });\n  }\n\n  /* ---------- ",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": " id=\"top\""
+    },
+    {
+      "old": " / 早期成果档案",
+      "new": ""
+    },
+    {
+      "old": "A01（全氟酮化学：六氟丙酮与双酚AF）",
+      "new": "全氟酮化学：六氟丙酮与双酚AF"
+    },
+    {
+      "old": "",
+      "new": "\n  "
+    },
+    {
+      "old": " ·",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n "
+    },
+    {
+      "old": " · <a class=\"cq-journey-link\" href=\"#a01-representative-study\">代表成果",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a01-contributions\">成就概览"
+    },
+    {
+      "old": " ·",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a01-first-report\">六氟丙酮的基本反应</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#record-inventor-certificate\">双酚AF与第117491号说明书</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a01-original-achievements\">含氟衍生物研究</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n "
+    },
+    {
+      "old": "文图解",
+      "new": "刊精读"
+    },
+    {
+      "old": " · <a class=\"cq-journey-link\" href=\"#a01-representative-study-story\">合作与育人",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"../../research/index.html#ai-a01\">AI辅助资料整理"
+    },
+    {
+      "old": " · <a class=\"cq-journey-link\" href=\"../../research/index.html#ai-a01\">AI辅助整理</a>",
+      "new": "\n"
+    },
+    {
+      "old": "",
+      "new": " id=\"top\""
+    },
+    {
+      "old": " / 学术成果",
+      "new": ""
+    },
+    {
+      "old": "A02（含氟单体、氟橡胶与氟油）",
+      "new": "含氟单体、氟橡胶与氟油"
+    },
+    {
+      "old": "",
+      "new": "\n  "
+    },
+    {
+      "old": " ·",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n "
+    },
+    {
+      "old": " ·",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a02-contributions\">成就概览</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n "
+    },
+    {
+      "old": "代表成果",
+      "new": "制取与分离六氟丙烯"
+    },
+    {
+      "old": " ·",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a02-materials\">氟橡胶2号与3号</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#record-fluorinated-oils\">调聚氟溴油</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n "
+    },
+    {
+      "old": "原文图解",
+      "new": "1980年调聚原刊精读"
+    },
+    {
+      "old": " · <a class=\"cq-journey-link\" href=\"#a02-representative-study-story\">合作与育人",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"../../research/index.html#ai-a02\">AI辅助资料整理"
+    },
+    {
+      "old": " · <a class=\"cq-journey-link\" href=\"../../research/index.html#ai-a02\">AI辅助整理</a>",
+      "new": "\n"
+    },
+    {
+      "old": "<a href=\"../index.html#line-a06\">",
+      "new": ""
+    },
+    {
+      "old": "</a>",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "<p class=\"topic-note\">从磺酸酯的断键研究出发，陈庆云与合作者分别发展三氟甲基化方法和二氟卡宾试剂。</p>"
+    },
+    {
+      "old": "贡献与研究分支",
+      "new": "成就：陈试剂与二氟卡宾试剂"
+    },
+    {
+      "old": "<a href=\"../index.html#line-a08\">",
+      "new": ""
+    },
+    {
+      "old": "</a>",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "<p class=\"topic-note\">这条成果线包括含氟小环、卟啉与新型大环，以及晚年的含氟试剂和表面活性分子研究。</p>"
+    },
+    {
+      "old": "完整研究分支",
+      "new": "卟啉专题中的相关研究索引"
+    },
+    {
+      "old": "",
+      "new": " id=\"top\""
+    },
+    {
+      "old": "A05（制冷剂与配套技术）",
+      "new": "制冷剂与配套技术"
+    },
+    {
+      "old": "journey-nav\" aria-label=\"平台主导航\">",
+      "new": "reader-nav cq-journey-nav\" aria-label=\"本专题阅读导航\">\n  "
+    },
+    {
+      "old": " ·",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n "
+    },
+    {
+      "old": " ·",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a05-contributions\">成就概览</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a05-chronology\">F-115制备与获奖</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n "
+    },
+    {
+      "old": "代表成果",
+      "new": "HFC-134a液相连续工艺"
+    },
+    {
+      "old": " ·",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a05-lubricants-and-equipment\">冷冻机油与整机试用</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n "
+    },
+    {
+      "old": "文图解",
+      "new": "刊精读"
+    },
+    {
+      "old": " · <a class=\"cq-journey-link\" href=\"#a05-representative-study-story\">合作与育人",
+      "new": "\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a05-ai-collation\">AI辅助资料整理"
+    },
+    {
+      "old": " · <a class=\"cq-journey-link\" href=\"#a05-ai-collation\">AI辅助整理</a>",
+      "new": "\n"
+    }
+  ]
+}

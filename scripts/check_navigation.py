@@ -112,12 +112,14 @@ def inspect_home_line_cards(site, science, registry):
         entry = one(links(heading), number+' card heading link')
         path, fragment = destination(site, 'index.html', entry)
         routes = {route['path'] for route in line['routes']} - {DIRECTORY}
-        if number == 'A09':
-            valid = path == 'people/index.html' and fragment == 'a09-discipline'
-        elif len(routes) > 1:
-            valid = path == 'achievements/index.html' and fragment == 'line-'+number.lower()
-        else:
+        if number in {'A06', 'A08'}:
+            valid = path == DIRECTORY and fragment == 'topic-line-'+number.lower()
+        elif number == 'A09':
+            valid = path == 'people/index.html' and not fragment
+        elif number in {'A04', 'A07'}:
             valid = path in routes and fragment == number.lower()+'-contributions'
+        else:
+            valid = path in routes and not fragment
         if not re.match(number+r'\b', entry.text()) or not valid:
             raise ValueError(number+' card heading must link to its own topic or achievement line')
         for ident, owner in LEGACY_ARCHIVES.items():
@@ -166,9 +168,13 @@ def inspect_navigation(root: Path = ROOT) -> dict:
             for line, group in zip(registry, groups):
                 number = line['id']
                 heading = one((n for n in group.nodes() if n.tag == 'h2'), number+' directory heading')
-                link = one(links(heading), number+' heading link')
-                if not re.match(number+r'\b', link.text()) or destination(site, DIRECTORY, link) != ('index.html', 'line-'+number.lower()):
-                    raise ValueError(number+' directory heading must link to its own homepage line')
+                if number in {'A06', 'A08'}:
+                    if heading.text() != display_text(number) or links(heading):
+                        raise ValueError(number+' directory heading must identify the whole line')
+                else:
+                    link = one(links(heading), number+' heading link')
+                    if not re.match(number+r'\b', link.text()) or destination(site, DIRECTORY, link) != ('index.html', 'line-'+number.lower()):
+                        raise ValueError(number+' directory heading must link to its own homepage line')
                 targets = {destination(site, DIRECTORY, a) for a in links(group)}
                 for route in line['routes']:
                     if route['path'] in owners or route['path'] == 'pftb/index.html':
