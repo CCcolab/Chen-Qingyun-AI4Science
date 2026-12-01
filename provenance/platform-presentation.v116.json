@@ -1,0 +1,534 @@
+{
+  "schema_version": "116.0",
+  "presentation_id": "PLATFORM-HOME-STORIES-20261201-v116",
+  "publication_kind": "home_story_reading",
+  "previous_presentation_commit": "3f344ed89a4c0ea25fc4482e92a3b2ff97d06660",
+  "changed_html_paths": [
+    "index.html",
+    "people/stories/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v115.json",
+    "sha256": "fdb381eff62c0c097456c2dbea1be5cff2691cdeb3e252931da29d6f50258e80",
+    "presentation_id": "PLATFORM-TITLE-TYPOGRAPHY-20261201-v115"
+  },
+  "change_reason": "删除首页证据方法说明，将人物与合作故事按师承与育人、合作攻关和国际交流组织，采用既有栏目排版，并核对摘要、全文、返回链接及传记书目。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "a323eb0aa0c68a586f9565ad3fcbe0a2bccb5fcc7090e96d3fbb74aff61806cd",
+      "old_bytes": 16447,
+      "new_sha256": "dcdbfdb84bce159afdcb6629d2f5bba166eba9d0c3af77a2b5186790f5eebfae",
+      "new_bytes": 16581,
+      "edits": [
+        {
+          "old_offset": 4446,
+          "replacement": 0
+        },
+        {
+          "old_offset": 12171,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "3b5d5f1666027e3df7224d29b988226eee8fc67e2fd5c714737698f317b0bb0b",
+      "old_bytes": 220298,
+      "new_sha256": "ed84c0b9e0046afe3b757355ef119ca9f6a9282092cbbf25c5a9aad5ea2d0834",
+      "new_bytes": 217635,
+      "edits": [
+        {
+          "old_offset": 7135,
+          "replacement": 2
+        },
+        {
+          "old_offset": 20013,
+          "replacement": 3
+        },
+        {
+          "old_offset": 45741,
+          "replacement": 4
+        },
+        {
+          "old_offset": 45797,
+          "replacement": 5
+        },
+        {
+          "old_offset": 45800,
+          "replacement": 6
+        },
+        {
+          "old_offset": 45939,
+          "replacement": 7
+        },
+        {
+          "old_offset": 45942,
+          "replacement": 8
+        },
+        {
+          "old_offset": 46019,
+          "replacement": 9
+        },
+        {
+          "old_offset": 46023,
+          "replacement": 10
+        },
+        {
+          "old_offset": 46162,
+          "replacement": 11
+        },
+        {
+          "old_offset": 46210,
+          "replacement": 12
+        },
+        {
+          "old_offset": 46308,
+          "replacement": 13
+        },
+        {
+          "old_offset": 46311,
+          "replacement": 14
+        },
+        {
+          "old_offset": 46411,
+          "replacement": 15
+        },
+        {
+          "old_offset": 46490,
+          "replacement": 16
+        },
+        {
+          "old_offset": 46627,
+          "replacement": 17
+        },
+        {
+          "old_offset": 47240,
+          "replacement": 18
+        },
+        {
+          "old_offset": 47894,
+          "replacement": 19
+        },
+        {
+          "old_offset": 48575,
+          "replacement": 20
+        },
+        {
+          "old_offset": 50471,
+          "replacement": 21
+        },
+        {
+          "old_offset": 51453,
+          "replacement": 22
+        }
+      ]
+    },
+    {
+      "path": "site/people/stories/index.html",
+      "old_sha256": "e5a188ded686de4eec574fd6080f23f5e1d5a883e1783e611c3c10f2334c43bd",
+      "old_bytes": 28362,
+      "new_sha256": "32ba864979f4309d098bd9d80462ee65f3165eda94ecc69ffa2211096593f941",
+      "new_bytes": 28604,
+      "edits": [
+        {
+          "old_offset": 507,
+          "replacement": 23
+        },
+        {
+          "old_offset": 2722,
+          "replacement": 24
+        },
+        {
+          "old_offset": 3334,
+          "replacement": 25
+        },
+        {
+          "old_offset": 3361,
+          "replacement": 26
+        },
+        {
+          "old_offset": 3387,
+          "replacement": 27
+        },
+        {
+          "old_offset": 3391,
+          "replacement": 28
+        },
+        {
+          "old_offset": 3423,
+          "replacement": 29
+        },
+        {
+          "old_offset": 3551,
+          "replacement": 30
+        },
+        {
+          "old_offset": 3609,
+          "replacement": 31
+        },
+        {
+          "old_offset": 3670,
+          "replacement": 32
+        },
+        {
+          "old_offset": 3676,
+          "replacement": 33
+        },
+        {
+          "old_offset": 3680,
+          "replacement": 34
+        },
+        {
+          "old_offset": 3706,
+          "replacement": 35
+        },
+        {
+          "old_offset": 3819,
+          "replacement": 36
+        },
+        {
+          "old_offset": 3902,
+          "replacement": 37
+        },
+        {
+          "old_offset": 3972,
+          "replacement": 38
+        },
+        {
+          "old_offset": 4030,
+          "replacement": 39
+        },
+        {
+          "old_offset": 4036,
+          "replacement": 40
+        },
+        {
+          "old_offset": 4046,
+          "replacement": 41
+        },
+        {
+          "old_offset": 4072,
+          "replacement": 42
+        },
+        {
+          "old_offset": 4200,
+          "replacement": 43
+        },
+        {
+          "old_offset": 4264,
+          "replacement": 44
+        },
+        {
+          "old_offset": 4416,
+          "replacement": 45
+        },
+        {
+          "old_offset": 4483,
+          "replacement": 46
+        },
+        {
+          "old_offset": 4568,
+          "replacement": 47
+        },
+        {
+          "old_offset": 6312,
+          "replacement": 48
+        },
+        {
+          "old_offset": 10055,
+          "replacement": 49
+        },
+        {
+          "old_offset": 11284,
+          "replacement": 50
+        },
+        {
+          "old_offset": 11355,
+          "replacement": 51
+        },
+        {
+          "old_offset": 12676,
+          "replacement": 52
+        },
+        {
+          "old_offset": 14265,
+          "replacement": 53
+        },
+        {
+          "old_offset": 15904,
+          "replacement": 54
+        },
+        {
+          "old_offset": 18506,
+          "replacement": 55
+        },
+        {
+          "old_offset": 20084,
+          "replacement": 56
+        },
+        {
+          "old_offset": 21826,
+          "replacement": 57
+        },
+        {
+          "old_offset": 23880,
+          "replacement": 58
+        },
+        {
+          "old_offset": 28160,
+          "replacement": 59
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import home_story_reading_publication as home_story_reading\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_story_reading, home_story_reading.V115_ADDITIONS)"
+    },
+    {
+      "old": "",
+      "new": ".home-story-group+.home-story-group{margin-top:1.25rem;padding-top:1rem;border-top:1px solid #d6e0d9}\n.home-story-group>h3{margin:0 0 .65rem}\n.home-story-group h4{font:700 var(--home-card-title-size)/1.35 var(--home-section-font);margin:0 0 .45em}\n.home-story-group h4 a{color:#155d55}\n"
+    },
+    {
+      "old": "\n    <style id=\"heritage-home-style\">\n/* Existing-page historical cards; no viewport-width layout. */\n.heritage-section{max-width:100%;min-width:0;margin:2rem auto;overflow-wrap:anywhere}\n.heritage-section>h2{font-size:clamp(28px,3.4vw,40px);margin:.3em 0 .6em}\n.heritage-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:100%;min-width:0}\n.heritage-card{min-width:0;max-width:100%;padding:1.1rem;border:1px solid #d9e2df;border-radius:14px;background:var(--card,#fff);overflow-wrap:anywhere}\n.heritage-card h3,.heritage-card h4{margin:.15rem 0 .65rem;line-height:1.45}\n.heritage-achievement-notes h5{font-size:1em;margin:.9rem 0 .3rem;line-height:1.5}\n.heritage-achievement-notes{border-top:1px solid #d9e2df;margin-top:1rem;padding-top:.6rem}\n.heritage-card p{margin:.5rem 0;line-height:1.8}\n.heritage-card ul{padding-left:1.3rem;margin:.55rem 0}\n.heritage-card li{margin:.4rem 0;line-height:1.7}\n.heritage-meta,.heritage-locator{font-size:.9em;color:#526560;line-height:1.75}\n.heritage-refs{font-size:.85em;white-space:normal;overflow-wrap:anywhere}\n.heritage-refs a{display:inline-block;margin-right:.25em}\n.heritage-tag{display:inline-block;border:1px solid #c4d6ce;border-radius:6px;padding:.08rem .4rem;margin:.1rem .25rem .1rem 0;font-size:.8em;color:#34574b}\n.heritage-section details{margin:.8rem 0;min-width:0;max-width:100%}\n.heritage-section summary{cursor:pointer;font-weight:600;line-height:1.7}\n.heritage-boundary{border-left:3px solid #6e8d7d;padding:.65rem .9rem;background:#f4f7f5;line-height:1.8}\n@media(max-width:720px){.heritage-grid{grid-template-columns:minmax(0,1fr)}.heritage-card{padding:.9rem}}\n\n</style>",
+      "new": ""
+    },
+    {
+      "old": "wrap heritage-section\"><h2",
+      "new": "home-research-lines\" aria-labelledby=\"home-stories-title\">\n  <div class=\"wrap home-research-lines-panel\">\n    <h2 id=\"home-stories-title\""
+    },
+    {
+      "old": "",
+      "new": "\n    <p class=\"home-biography-lede\">从莫斯科实验室的师生讨论，到电镀车间的协作试制，再到国际同行的论文交流，九则故事记录了陈庆云与师友、学生怎样共同研究。</p>\n\n    <section class=\"home-story-group\" aria-labelledby=\"home-stories-mentoring\">\n      <h3 id=\"home-stories-mentoring\">师承与育人</h3>\n      <div class=\"home-lines-grid\">\n        <article class=\"home-line-card\" id=\"heritage-story-st17\">\n          <h4><a href=\"people/stories/index.html#stories-st17\">在丹娘和克鲁扬茨身边学习</a></h4>\n          "
+    },
+    {
+      "old": "从材料研制与工程转化，到留苏训练和国际交流，沿具体人物与行动理解成果怎样形成、接续与传承",
+      "new": "留苏时，甘巴里扬博士「丹娘」带陈庆云做实验，克鲁扬茨定期到实验室问进展。陈庆云记得，一位年轻同事提出了更简洁的路线，克鲁扬茨听后采纳了他的建议"
+    },
+    {
+      "old": "",
+      "new": "\n        </article>\n        <article class=\"home-line-card\" id=\"heritage-story-st07\">\n          <span class=\"home-line-alias\" id=\"heritage-story-st05\" aria-hidden=\"true\"></span>\n          <span class=\"home-line-alias\" id=\"heritage-story-st14\" aria-hidden=\"true\"></span>\n          <h4><a href=\"people/stories/index.html#stories-st05\">让学生自己选题和写论文</a></h4>\n          "
+    },
+    {
+      "old": "<a href=\"people/stories/index.html\">深入阅读合作与育人故事 →",
+      "new": "陈庆云先给学生资料，再听他们对选题的想法。他要求学生自己起草论文，把写作中发现的问题带回实验。学生回忆，他曾在春节花一周帮忙改稿。</p>\n        </article>\n        <article class=\"home-line-card\" id=\"heritage-story-st22\">\n          <h4><a href=\"people/stories/index.html#stories-st22\">伯顿来信谈学生的研究训练"
+    },
+    {
+      "old": "",
+      "new": "</h4>\n          <p>几位陈庆云培养过的学生到美国衣阿华大学的伯顿实验室工作。伯顿在来信中特别肯定了他们理解反应机理和处理谱图的能力。"
+    },
+    {
+      "old": "<div class=\"heritage-grid\"><article class=\"heritage-card\" id=\"heritage-story-st09\"><p class=\"heritage-meta\">材料开拓与分工协作",
+      "new": "\n        </article>\n      </div>\n    </section>\n\n    <section class=\"home-story-group\" aria-labelledby=\"home-stories-cooperation\">\n      <h3 id=\"home-stories-cooperation\">合作攻关</h3>\n      <div class=\"home-lines-grid\">\n        <article class=\"home-line-card\" id=\"heritage-story-st09\">\n          <h4><a href=\"people/stories/index.html#stories-st09\">从裂解产物中分出氟橡胶单体</a></h4>\n          <p>陈庆云与蒋锡夔等在裂解产物中发现少量六氟丙烯。陈庆云参与低温分馏实验，同事协助解决冷冻介质供应，共同为后续氟橡胶研制准备单体。"
+    },
+    {
+      "old": "<h3>把少量六氟丙烯变成可用单体",
+      "new": "\n        </article>\n        <article class=\"home-line-card\" id=\"heritage-story-st03\">\n          <h4><a href=\"people/stories/index.html#stories-st03\">与顾子恺把 F-53 带进实验厂</a></h4>\n          <p>研究组制得抑雾剂样品，电镀厂参与试用，实验厂推进扩大试验。陈庆云回忆，实验厂总工程师顾子恺在解决原料输送和设备问题上发挥了重要作用。</p>\n        </article>\n        <article class=\"home-line-card\" id=\"heritage-story-st10\">\n          <h4><a href=\"people/stories/index.html#stories-st10\">把制冷剂和配套油用到冰箱上</a></h4>\n          <p>陈庆云与林永达研究配套冷冻机油，林永达、杨映松继续参加中试。1992年，团队与嘉兴冰箱厂合作，用新制冷剂和配套油开展50台冰箱试用。</p>\n        </article>\n      </div>\n    </section>\n\n    <section class=\"home-story-group\" aria-labelledby=\"home-stories-exchange\">\n      <h3 id=\"home-stories-exchange\">国际交流"
+    },
+    {
+      "old": "<p class=\"heritage-meta\">人物：陈庆云、蒋锡夔、胡亚东、氟橡胶课题组同事",
+      "new": "\n      <div class=\"home-lines-grid\">\n        <article class=\"home-line-card\" id=\"heritage-story-st20\">\n          <h4><a href=\"people/stories/index.html#stories-st20\">在杜邦与 3M 介绍 F-53 研究</a></h4>\n          <p>1979年，陈庆云随黄维垣、冯允恭赴美参加冬季氟化学会议。他在会议及杜邦、3M等单位介绍了研制 F-53 时开展的含氟醚磺酸研究。"
+    },
+    {
+      "old": "",
+      "new": "\n        </article>\n        <article class=\"home-line-card\" id=\"heritage-story-st23\">\n          <h4><a href=\"people/stories/index.html#stories-st23\">大須賀篤弘收藏的卟啉论文</a></h4>\n          "
+    },
+    {
+      "old": "六氟丙烯从裂解产物走向材料原料，需要制取、低温分离与同事的协作",
+      "new": "肖吉昌回忆，日本卟啉化学家大須賀篤弘把陈庆云的相关论文收集成册。2007年，陈庆云与合作者的20π大环论文发表后，大須賀还发来祝贺邮件"
+    },
+    {
+      "old": "<span class=\"heritage-tag\">A02（含氟单体、氟橡胶与氟油）</span>",
+      "new": "\n        </article>\n        <article class=\"home-line-card\" id=\"heritage-story-st24\">\n          <h4><a href=\"people/stories/index.html#stories-st24\">宇根山健治贺信里的研究线索</a></h4>\n          "
+    },
+    {
+      "old": "<a href=\"people/stories/index.html#stories-st09\" aria-label=\"阅读全文：把少量六氟丙烯变成可用单体\">阅读",
+      "new": "2009年，宇根山健治到上海有机所参加陈庆云八十华诞活动并作报告。他在贺信中谈到甲酯与硅酯试剂各自的用途，还提到了单电子转移和含氟卟啉研究。</p>\n        </article>\n      </div>\n    </section>\n\n    <nav class=\"home-lines-nav\" aria-label=\"人物故事延伸阅读\">\n      <a href=\"people/stories/index.html#story-index\">浏览故事目录与"
+    },
+    {
+      "old": "</p></article><article class=\"heritage-card\" id=\"heritage-story-st03\"><p class=\"heritage-meta\">科研与工程协作</p><h3>从实验室到实验厂：与顾子恺共同推进F-53</h3><p class=\"heritage-meta\">人物：陈庆云、顾子恺、研究组与工厂同事</p><p>F-53从实验室走向工厂，陈庆云与顾子恺、实验厂和电镀厂共同衔接化学研究与工程转化。</p><span class=\"heritage-tag\">A04（F-53铬雾抑制剂）</span><p><a href=\"people/stories/index.html#stories-st03\" aria-label=\"阅读全文：从实验室到实验厂：与顾子恺共同推进F-53\">阅读全文",
+      "new": "\n      <a href=\"people/index.html\">学术传承专题"
+    },
+    {
+      "old": "</p></article><article class=\"heritage-card\" id=\"heritage-story-st10\"><p class=\"heritage-meta\">中试接力与跨单位合作</p><h3>把制冷剂、润滑油与冰箱接起来</h3><p class=\"heritage-meta\">人物：陈庆云、林永达、杨映松、上海有机所实验厂、嘉兴冰箱厂、广州化学所</p><p>制冷剂的应用把合成、中试、配套冷冻机油和冰箱试用连在一起，也连接了不同人员与单位。</p><span class=\"heritage-tag\">A05（制冷剂与配套技术）</span><p><a href=\"people/stories/index.html#stories-st10\" aria-label=\"阅读全文：把制冷剂、润滑油与冰箱接起来\">阅读全文",
+      "new": "\n      <a href=\"achievements/index.html#heritage-stories-all\">更多故事摘要"
+    },
+    {
+      "old": "</p></article><article class=\"heritage-card\" id=\"heritage-story-st17\"><p class=\"heritage-meta\">早期科研训练</p><h3>在“小导师”丹娘身边学习研究</h3><p class=\"heritage-meta\">人物：陈庆云、甘巴里扬（丹娘）、克鲁扬茨</p><p>丹娘的日常指导与克鲁扬茨的严格要求，把样品操作、独立思考和平等讨论连成研究训练。</p><span class=\"heritage-tag\">A01（全氟酮化学：六氟丙酮与双酚AF）</span><span class=\"heritage-tag\">A09（学科建设与人才培养）</span><p><a href=\"people/stories/index.html#stories-st17\" aria-label=\"阅读故事：在“小导师”丹娘身边学习研究\">阅读全文 →",
+      "new": "\n      <a id=\"heritage-story-st08\" href=\"achievements/index.html#heritage-story-st08\">关于含氟表面活性剂的后续提问"
+    },
+    {
+      "old": "</p></article><article class=\"heritage-card\" id=\"heritage-story-st20\"><p class=\"heritage-meta\">企业报告与国际交流</p><h3>把F-53研究带到杜邦与3M的报告中</h3><p class=\"heritage-meta\">人物：陈庆云、黄维垣、冯允恭</p><p>1979年赴美，陈先生在杜邦、3M等企业报告F-53相关研究，让具体工作成为国际交流的话题。</p><span class=\"heritage-tag\">A04（F-53铬雾抑制剂）</span><span class=\"heritage-tag\">A09（学科建设与人才培养）</span><p><a href=\"people/stories/index.html#stories-st20\" aria-label=\"阅读故事：把F-53研究带到杜邦与3M的报告中\">阅读全文 →</a></p></article><article class=\"heritage-card\" id=\"heritage-story-st23\"><p class=\"heritage-meta\">国际同行的学术回应</p><h3>日本同行的论文册与祝贺邮件</h3><p class=\"heritage-meta\">人物：陈庆云、大須賀篤弘、肖吉昌</p><p>一册收集装订的论文与一封祝贺邮件，留下日本卟啉同行对陈先生具体研究的关注与回应。</p><span class=\"heritage-tag\">A08（交叉研究与晚年拓展）</span><span class=\"heritage-tag\">A09（学科建设与人才培养）</span><p><a href=\"people/stories/index.html#stories-st23\" aria-label=\"阅读故事：日本同行的论文册与祝贺邮件\">阅读全文 →</a></p></article><article class=\"heritage-card\" id=\"heritage-story-st07\"><p class=\"heritage-meta\">研究训练与学术传承</p><h3>选题、共学与论文指导</h3><p class=\"heritage-meta\">人物：陈庆云与学生、合作者</p><p>从资料阅读、选题讨论到论文指导，了解陈先生与学生共同探索、培养研究判断的具体经历。</p><span class=\"heritage-tag\">A09（学科建设与人才培养）</span><p><a href=\"people/stories/index.html#stories-st05\" aria-label=\"阅读故事：选题、共学与论文指导\">阅读育人经历 →</a></p></article>",
+      "new": "\n    </nav>\n  "
+    },
+    {
+      "old": "<p class=\"heritage-more\">更多经历：<a id=\"heritage-story-st05\" href=\"people/stories/index.html#stories-st05\">自主选题</a> · <a id=\"heritage-story-st14\" href=\"people/stories/index.html#stories-st14\">论文指导</a> · <a id=\"heritage-story-st08\" href=\"achievements/index.html#heritage-story-st08\">后续应用问题</a></p><p><a href=\"achievements/index.html#heritage-stories-all\">查看全部人物故事 →</a></p>",
+      "new": "\n"
+    },
+    {
+      "old": "<style>.method{background:#f8f7f0}.method-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;border-top:1px solid var(--line)}.method-grid div{padding-top:25px}.method-grid b{font-family:var(--serif);font-size:20px}.method-grid p{margin-top:10px;color:var(--soft);font-size:14px}.closing-note{max-width:850px;margin-top:35px;border-left:3px solid var(--gold);padding:4px 0 4px 20px;color:var(--soft);font-size:14px}@media(max-width:720px){.method-grid{grid-template-columns:1fr;gap:0}}</style><section class=\"shell-section method\" id=\"method\"><div class=\"wrap\"><div class=\"section-head\"><div><h2>让证据与问题同行</h2></div><p>成果的意义不仅在于结论，也在于它由哪些观察、解释和后来的工作支撑。</p></div><div class=\"method-grid\"><div><b>01 / 从问题出发</b><p>在每个专题中辨认研究对象、时代背景和作者实际解决的具体问题。</p></div><div><b>02 / 回到原始依据</b><p>把原作的实验观察、作者解释与实际测试条件联系起来，理解一项结论由怎样的依据支撑。</p></div><div><b>03 / 尊重后来工作</b><p>原始研究、引用、复核与后续采用各有作者和证据，不将先后出现自动连成因果。</p></div></div><p class=\"closing-note\">历史研究与平台新增的AI辅助整理分别呈现；模型探索按其实际完成的范围介绍。</p></div></section>\n",
+      "new": ""
+    },
+    {
+      "old": "83d39;--soft:#536761;--paper:#f7f6ee;--line:#d8e2db}\n*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.9 \"Microsoft YaHei\",\"PingFang SC\",sans-serif}a{color:#165d52;text-underline-offset:4px}a:hover{color:#0c3932}a:focus-visible{outline:3px solid #9e6d35;outline-offset:4px}.wrap{width:min(960px,calc(100% - 48px));margin:auto}header{background:#123b36;color:#f3f6ec;padding:44px 0 40px}header a{color:#dce9dc}.eyebrow{font-size:13px;letter-spacing:.12em;color:#b7cfc1}h1,h2{font-family:\"Songti SC\",\"SimSun\",serif;line-height:1.45}h1{font-size:clamp(30px,4.4vw,46px);margin:14px 0}header p{max-width:780px;color:#d3e2d7;margin:12px 0}.top-nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;margin-bottom:24px}main{padding:32px 0}.story-index{padding:20px 24px;border:1px solid var(--line);background:#fff}.story-index h2{font-size:23px;margin:0 0 12px}.story-index nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px}.story-index a{overflow-wrap:anywhere}.story-index h3{font-size:17px;margin:22px 0 10px;color:var(--soft)}.story{padding:38px 0;border-bottom:1px solid var(--line);scroll-margin-top:24px}.story-line{font-size:13px;letter-spacing:.02em;color:var(--soft);margin:0 0 6px}.story h2{font-size:clamp(25px,3vw,32px",
+      "new": "72b29;--soft:#506660;--paper:#f6f5ef;--line:#d6e0d9;--card:#fffefa;--accent:#176e62}\n*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.85 system-ui,-apple-system,\"Microsoft YaHei\",sans-serif}a{color:#165d52;text-underline-offset:4px}a:hover{color:#0c3932}a:focus-visible{outline:3px solid #9e6d35;outline-offset:4px}.wrap{width:min(960px,calc(100% - 48px));margin:auto}header{background:#123b36;color:#f3f6ec;padding:44px 0 40px}header a{color:#dce9dc}.eyebrow{font-size:13px;letter-spacing:.12em;color:#b7cfc1}h1,h2,h3{line-height:1.35}h1{font-size:clamp(1.45rem,3vw,2.05rem);margin:14px 0}header p{max-width:780px;color:#d3e2d7;margin:12px 0}.top-nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;margin-bottom:24px}main{padding:32px 0}.story-index{padding:20px 24px;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;background:var(--card);scroll-margin-top:24px}.story-index h2{font-size:clamp(1.45rem,3vw,2.05rem);margin:0 0 12px}.story-index nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px}.story-index a{overflow-wrap:anywhere}.story-index h3{font-size:1.12rem;margin:22px 0 10px;color:var(--soft)}.story{padding:38px 0;border-bottom:1px solid var(--line);scroll-margin-top:24px}.story-line{font-size:13px;letter-spacing:.02em;color:var(--soft);margin:0 0 6px}.story h2{font-size:clamp(1.3rem,2.6vw,1.8rem"
+    },
+    {
+      "old": "../../achievements/index.html#heritage-stories-all\">全部人物故事",
+      "new": "#story-index\">故事目录"
+    },
+    {
+      "old": "",
+      "new": "\n  "
+    },
+    {
+      "old": "从这里开始阅读",
+      "new": "故事目录"
+    },
+    {
+      "old": "",
+      "new": "\n  "
+    },
+    {
+      "old": "留苏师承与师生情谊",
+      "new": "师承与育人"
+    },
+    {
+      "old": "<nav aria-label=\"留苏师生三则故事\">",
+      "new": "\n  <nav aria-label=\"师承与育人\">\n    "
+    },
+    {
+      "old": "",
+      "new": "\n    "
+    },
+    {
+      "old": "",
+      "new": "\n    "
+    },
+    {
+      "old": "",
+      "new": "\n    <a href=\"#stories-st05\">选题、共学与论文指导</a>\n    <a href=\"#stories-st22\">伯顿来信中，学生带走的研究训练</a>\n  "
+    },
+    {
+      "old": "",
+      "new": "\n  "
+    },
+    {
+      "old": "共同攻关与育人",
+      "new": "合作攻关"
+    },
+    {
+      "old": "<nav aria-label=\"四则合作与育人故事\">",
+      "new": "\n  <nav aria-label=\"合作攻关\">\n    "
+    },
+    {
+      "old": "",
+      "new": "\n    "
+    },
+    {
+      "old": "",
+      "new": "\n    "
+    },
+    {
+      "old": "<a href=\"#stories-st05\">选题、共学与论文指导",
+      "new": "\n    <a href=\"#stories-st25\">从企业原料问题接续碳–氯键转化研究"
+    },
+    {
+      "old": "",
+      "new": "\n  "
+    },
+    {
+      "old": "",
+      "new": "\n  "
+    },
+    {
+      "old": "同行与产业协作",
+      "new": "交流"
+    },
+    {
+      "old": "<nav aria-label=\"国际交流与产业协作六则故事\">",
+      "new": "\n  <nav aria-label=\"国际交流\">\n    "
+    },
+    {
+      "old": "",
+      "new": "\n    "
+    },
+    {
+      "old": "<a href=\"#stories-st22\">伯顿来信中，学生带走的研究训练</a>",
+      "new": "\n    "
+    },
+    {
+      "old": "",
+      "new": "\n    "
+    },
+    {
+      "old": "<a href=\"#stories-st25\">从企业原料问题接续碳–氯键转化研究</a>",
+      "new": "\n  "
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "achievements/index.html#heritage-story-st17\">返回",
+      "new": "index.html#heritage-story-st17\">返回首页"
+    },
+    {
+      "old": "achievements/index.html#heritage-story-st09\">返回",
+      "new": "index.html#heritage-story-st09\">返回首页"
+    },
+    {
+      "old": "design\">阅读A04（F-53铬雾抑制剂）成果",
+      "new": "cooperation\">阅读A04（F-53铬雾抑制剂）工厂试制与合作"
+    },
+    {
+      "old": "achievements/index.html#heritage-story-st03\">返回",
+      "new": "index.html#heritage-story-st03\">返回首页"
+    },
+    {
+      "old": "achievements/index.html#heritage-story-st10\">返回",
+      "new": "index.html#heritage-story-st10\">返回首页"
+    },
+    {
+      "old": "achievements/index.html#heritage-story-st05\">返回",
+      "new": "index.html#heritage-story-st07\">返回首页"
+    },
+    {
+      "old": "achievements/index.html#heritage-story-st20\">返回",
+      "new": "index.html#heritage-story-st20\">返回首页"
+    },
+    {
+      "old": "achievements/index.html#heritage-story-st22\">返回",
+      "new": "index.html#heritage-story-st22\">返回首页"
+    },
+    {
+      "old": "achievements/index.html#heritage-story-st23\">返回",
+      "new": "index.html#heritage-story-st23\">返回首页"
+    },
+    {
+      "old": "achievements/index.html#heritage-story-st24\">返回",
+      "new": "index.html#heritage-story-st24\">返回首页"
+    },
+    {
+      "old": "",
+      "new": "留苏师承见第25–29页，六氟丙烯与工厂协作见第35–38、52–53、57–59页，日本同行回忆和贺信见第77、82、87页，选题、论文指导及伯顿来信见第90–93、111页。"
+    },
+    {
+      "old": "查看全部人物故事",
+      "new": "更多故事摘要"
+    }
+  ]
+}

@@ -34,6 +34,10 @@
 .home-biography-nav,.home-lines-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin:1rem 0 0;font-size:.9rem}
 .home-line-alias{display:block;scroll-margin-top:24px}
 .home-line-card h3 a{color:inherit}
+.home-story-group+.home-story-group{margin-top:1.25rem;padding-top:1rem;border-top:1px solid #d6e0d9}
+.home-story-group>h3{margin:0 0 .65rem}
+.home-story-group h4{font:700 var(--home-card-title-size)/1.35 var(--home-section-font);margin:0 0 .45em}
+.home-story-group h4 a{color:#155d55}
 @media(min-width:1080px){.home-lines-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -107,28 +111,6 @@
     <h2 id="home-biography-title">走近陈先生：生平与学术传承</h2>
     <p class="home-biography-lede">陈庆云是我国有机氟化学的开拓者之一。他从六氟丙酮反应起步，参与含氟材料研制，又从生产和实验中提出新的化学问题。这种从观察出发、用实验追问的研究方法，也贯穿于他对学生的指导。</p>
     <!-- HERITAGE_LIFE_BEGIN -->
-    <style id="heritage-home-style">
-/* Existing-page historical cards; no viewport-width layout. */
-.heritage-section{max-width:100%;min-width:0;margin:2rem auto;overflow-wrap:anywhere}
-.heritage-section>h2{font-size:clamp(28px,3.4vw,40px);margin:.3em 0 .6em}
-.heritage-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:100%;min-width:0}
-.heritage-card{min-width:0;max-width:100%;padding:1.1rem;border:1px solid #d9e2df;border-radius:14px;background:var(--card,#fff);overflow-wrap:anywhere}
-.heritage-card h3,.heritage-card h4{margin:.15rem 0 .65rem;line-height:1.45}
-.heritage-achievement-notes h5{font-size:1em;margin:.9rem 0 .3rem;line-height:1.5}
-.heritage-achievement-notes{border-top:1px solid #d9e2df;margin-top:1rem;padding-top:.6rem}
-.heritage-card p{margin:.5rem 0;line-height:1.8}
-.heritage-card ul{padding-left:1.3rem;margin:.55rem 0}
-.heritage-card li{margin:.4rem 0;line-height:1.7}
-.heritage-meta,.heritage-locator{font-size:.9em;color:#526560;line-height:1.75}
-.heritage-refs{font-size:.85em;white-space:normal;overflow-wrap:anywhere}
-.heritage-refs a{display:inline-block;margin-right:.25em}
-.heritage-tag{display:inline-block;border:1px solid #c4d6ce;border-radius:6px;padding:.08rem .4rem;margin:.1rem .25rem .1rem 0;font-size:.8em;color:#34574b}
-.heritage-section details{margin:.8rem 0;min-width:0;max-width:100%}
-.heritage-section summary{cursor:pointer;font-weight:600;line-height:1.7}
-.heritage-boundary{border-left:3px solid #6e8d7d;padding:.65rem .9rem;background:#f4f7f5;line-height:1.8}
-@media(max-width:720px){.heritage-grid{grid-template-columns:minmax(0,1fr)}.heritage-card{padding:.9rem}}
-
-</style>
     <section id="biography" aria-label="生平与学术历程">
       <ol class="home-biography-grid" role="list">
         <li class="home-biography-phase">
@@ -445,13 +427,80 @@
   </div>
 </section>
 <!-- HERITAGE_STORIES_BEGIN -->
-<section id="heritage-stories" class="wrap heritage-section"><h2>人物与合作的故事</h2><p>从材料研制与工程转化，到留苏训练和国际交流，沿具体人物与行动理解成果怎样形成、接续与传承。</p><p><a href="people/stories/index.html">深入阅读合作与育人故事 →</a></p><div class="heritage-grid"><article class="heritage-card" id="heritage-story-st09"><p class="heritage-meta">材料开拓与分工协作</p><h3>把少量六氟丙烯变成可用单体</h3><p class="heritage-meta">人物：陈庆云、蒋锡夔、胡亚东、氟橡胶课题组同事</p><p>六氟丙烯从裂解产物走向材料原料，需要制取、低温分离与同事的协作。</p><span class="heritage-tag">A02（含氟单体、氟橡胶与氟油）</span><p><a href="people/stories/index.html#stories-st09" aria-label="阅读全文：把少量六氟丙烯变成可用单体">阅读全文 →</a></p></article><article class="heritage-card" id="heritage-story-st03"><p class="heritage-meta">科研与工程协作</p><h3>从实验室到实验厂：与顾子恺共同推进F-53</h3><p class="heritage-meta">人物：陈庆云、顾子恺、研究组与工厂同事</p><p>F-53从实验室走向工厂，陈庆云与顾子恺、实验厂和电镀厂共同衔接化学研究与工程转化。</p><span class="heritage-tag">A04（F-53铬雾抑制剂）</span><p><a href="people/stories/index.html#stories-st03" aria-label="阅读全文：从实验室到实验厂：与顾子恺共同推进F-53">阅读全文 →</a></p></article><article class="heritage-card" id="heritage-story-st10"><p class="heritage-meta">中试接力与跨单位合作</p><h3>把制冷剂、润滑油与冰箱接起来</h3><p class="heritage-meta">人物：陈庆云、林永达、杨映松、上海有机所实验厂、嘉兴冰箱厂、广州化学所</p><p>制冷剂的应用把合成、中试、配套冷冻机油和冰箱试用连在一起，也连接了不同人员与单位。</p><span class="heritage-tag">A05（制冷剂与配套技术）</span><p><a href="people/stories/index.html#stories-st10" aria-label="阅读全文：把制冷剂、润滑油与冰箱接起来">阅读全文 →</a></p></article><article class="heritage-card" id="heritage-story-st17"><p class="heritage-meta">早期科研训练</p><h3>在“小导师”丹娘身边学习研究</h3><p class="heritage-meta">人物：陈庆云、甘巴里扬（丹娘）、克鲁扬茨</p><p>丹娘的日常指导与克鲁扬茨的严格要求，把样品操作、独立思考和平等讨论连成研究训练。</p><span class="heritage-tag">A01（全氟酮化学：六氟丙酮与双酚AF）</span><span class="heritage-tag">A09（学科建设与人才培养）</span><p><a href="people/stories/index.html#stories-st17" aria-label="阅读故事：在“小导师”丹娘身边学习研究">阅读全文 →</a></p></article><article class="heritage-card" id="heritage-story-st20"><p class="heritage-meta">企业报告与国际交流</p><h3>把F-53研究带到杜邦与3M的报告中</h3><p class="heritage-meta">人物：陈庆云、黄维垣、冯允恭</p><p>1979年赴美，陈先生在杜邦、3M等企业报告F-53相关研究，让具体工作成为国际交流的话题。</p><span class="heritage-tag">A04（F-53铬雾抑制剂）</span><span class="heritage-tag">A09（学科建设与人才培养）</span><p><a href="people/stories/index.html#stories-st20" aria-label="阅读故事：把F-53研究带到杜邦与3M的报告中">阅读全文 →</a></p></article><article class="heritage-card" id="heritage-story-st23"><p class="heritage-meta">国际同行的学术回应</p><h3>日本同行的论文册与祝贺邮件</h3><p class="heritage-meta">人物：陈庆云、大須賀篤弘、肖吉昌</p><p>一册收集装订的论文与一封祝贺邮件，留下日本卟啉同行对陈先生具体研究的关注与回应。</p><span class="heritage-tag">A08（交叉研究与晚年拓展）</span><span class="heritage-tag">A09（学科建设与人才培养）</span><p><a href="people/stories/index.html#stories-st23" aria-label="阅读故事：日本同行的论文册与祝贺邮件">阅读全文 →</a></p></article><article class="heritage-card" id="heritage-story-st07"><p class="heritage-meta">研究训练与学术传承</p><h3>选题、共学与论文指导</h3><p class="heritage-meta">人物：陈庆云与学生、合作者</p><p>从资料阅读、选题讨论到论文指导，了解陈先生与学生共同探索、培养研究判断的具体经历。</p><span class="heritage-tag">A09（学科建设与人才培养）</span><p><a href="people/stories/index.html#stories-st05" aria-label="阅读故事：选题、共学与论文指导">阅读育人经历 →</a></p></article></div><p class="heritage-more">更多经历：<a id="heritage-story-st05" href="people/stories/index.html#stories-st05">自主选题</a> · <a id="heritage-story-st14" href="people/stories/index.html#stories-st14">论文指导</a> · <a id="heritage-story-st08" href="achievements/index.html#heritage-story-st08">后续应用问题</a></p><p><a href="achievements/index.html#heritage-stories-all">查看全部人物故事 →</a></p></section>
+<section id="heritage-stories" class="home-research-lines" aria-labelledby="home-stories-title">
+  <div class="wrap home-research-lines-panel">
+    <h2 id="home-stories-title">人物与合作的故事</h2>
+    <p class="home-biography-lede">从莫斯科实验室的师生讨论，到电镀车间的协作试制，再到国际同行的论文交流，九则故事记录了陈庆云与师友、学生怎样共同研究。</p>
+
+    <section class="home-story-group" aria-labelledby="home-stories-mentoring">
+      <h3 id="home-stories-mentoring">师承与育人</h3>
+      <div class="home-lines-grid">
+        <article class="home-line-card" id="heritage-story-st17">
+          <h4><a href="people/stories/index.html#stories-st17">在丹娘和克鲁扬茨身边学习</a></h4>
+          <p>留苏时，甘巴里扬博士「丹娘」带陈庆云做实验，克鲁扬茨定期到实验室问进展。陈庆云记得，一位年轻同事提出了更简洁的路线，克鲁扬茨听后采纳了他的建议。</p>
+        </article>
+        <article class="home-line-card" id="heritage-story-st07">
+          <span class="home-line-alias" id="heritage-story-st05" aria-hidden="true"></span>
+          <span class="home-line-alias" id="heritage-story-st14" aria-hidden="true"></span>
+          <h4><a href="people/stories/index.html#stories-st05">让学生自己选题和写论文</a></h4>
+          <p>陈庆云先给学生资料，再听他们对选题的想法。他要求学生自己起草论文，把写作中发现的问题带回实验。学生回忆，他曾在春节花一周帮忙改稿。</p>
+        </article>
+        <article class="home-line-card" id="heritage-story-st22">
+          <h4><a href="people/stories/index.html#stories-st22">伯顿来信谈学生的研究训练</a></h4>
+          <p>几位陈庆云培养过的学生到美国衣阿华大学的伯顿实验室工作。伯顿在来信中特别肯定了他们理解反应机理和处理谱图的能力。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-story-group" aria-labelledby="home-stories-cooperation">
+      <h3 id="home-stories-cooperation">合作攻关</h3>
+      <div class="home-lines-grid">
+        <article class="home-line-card" id="heritage-story-st09">
+          <h4><a href="people/stories/index.html#stories-st09">从裂解产物中分出氟橡胶单体</a></h4>
+          <p>陈庆云与蒋锡夔等在裂解产物中发现少量六氟丙烯。陈庆云参与低温分馏实验，同事协助解决冷冻介质供应，共同为后续氟橡胶研制准备单体。</p>
+        </article>
+        <article class="home-line-card" id="heritage-story-st03">
+          <h4><a href="people/stories/index.html#stories-st03">与顾子恺把 F-53 带进实验厂</a></h4>
+          <p>研究组制得抑雾剂样品，电镀厂参与试用，实验厂推进扩大试验。陈庆云回忆，实验厂总工程师顾子恺在解决原料输送和设备问题上发挥了重要作用。</p>
+        </article>
+        <article class="home-line-card" id="heritage-story-st10">
+          <h4><a href="people/stories/index.html#stories-st10">把制冷剂和配套油用到冰箱上</a></h4>
+          <p>陈庆云与林永达研究配套冷冻机油，林永达、杨映松继续参加中试。1992年，团队与嘉兴冰箱厂合作，用新制冷剂和配套油开展50台冰箱试用。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-story-group" aria-labelledby="home-stories-exchange">
+      <h3 id="home-stories-exchange">国际交流</h3>
+      <div class="home-lines-grid">
+        <article class="home-line-card" id="heritage-story-st20">
+          <h4><a href="people/stories/index.html#stories-st20">在杜邦与 3M 介绍 F-53 研究</a></h4>
+          <p>1979年，陈庆云随黄维垣、冯允恭赴美参加冬季氟化学会议。他在会议及杜邦、3M等单位介绍了研制 F-53 时开展的含氟醚磺酸研究。</p>
+        </article>
+        <article class="home-line-card" id="heritage-story-st23">
+          <h4><a href="people/stories/index.html#stories-st23">大須賀篤弘收藏的卟啉论文</a></h4>
+          <p>肖吉昌回忆，日本卟啉化学家大須賀篤弘把陈庆云的相关论文收集成册。2007年，陈庆云与合作者的20π大环论文发表后，大須賀还发来祝贺邮件。</p>
+        </article>
+        <article class="home-line-card" id="heritage-story-st24">
+          <h4><a href="people/stories/index.html#stories-st24">宇根山健治贺信里的研究线索</a></h4>
+          <p>2009年，宇根山健治到上海有机所参加陈庆云八十华诞活动并作报告。他在贺信中谈到甲酯与硅酯试剂各自的用途，还提到了单电子转移和含氟卟啉研究。</p>
+        </article>
+      </div>
+    </section>
+
+    <nav class="home-lines-nav" aria-label="人物故事延伸阅读">
+      <a href="people/stories/index.html#story-index">浏览故事目录与全文 →</a>
+      <a href="people/index.html">学术传承专题 →</a>
+      <a href="achievements/index.html#heritage-stories-all">更多故事摘要 →</a>
+      <a id="heritage-story-st08" href="achievements/index.html#heritage-story-st08">关于含氟表面活性剂的后续提问</a>
+    </nav>
+  </div>
+</section>
 <!-- HERITAGE_STORIES_END -->
 <style>
 .details-zone{background:#e9eee6}.source-link{color:var(--teal)}.flag{display:inline-block;font-size:12px;padding:4px 9px;background:#edf3eb;color:#3d6754;margin-bottom:14px}.case-action{margin:12px 0 20px}.source-title{font-weight:bold}@media print{.site-header,.hero-actions,.topic-link{display:none}.hero{background:white;color:black}.hero-desc,.hero-sub{color:black}.hero-visual{display:none}details>*{display:block}a:after{content:' (' attr(href) ')';font-size:10px;overflow-wrap:anywhere}}
 </style>
 
-<style>.method{background:#f8f7f0}.method-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;border-top:1px solid var(--line)}.method-grid div{padding-top:25px}.method-grid b{font-family:var(--serif);font-size:20px}.method-grid p{margin-top:10px;color:var(--soft);font-size:14px}.closing-note{max-width:850px;margin-top:35px;border-left:3px solid var(--gold);padding:4px 0 4px 20px;color:var(--soft);font-size:14px}@media(max-width:720px){.method-grid{grid-template-columns:1fr;gap:0}}</style><section class="shell-section method" id="method"><div class="wrap"><div class="section-head"><div><h2>让证据与问题同行</h2></div><p>成果的意义不仅在于结论，也在于它由哪些观察、解释和后来的工作支撑。</p></div><div class="method-grid"><div><b>01 / 从问题出发</b><p>在每个专题中辨认研究对象、时代背景和作者实际解决的具体问题。</p></div><div><b>02 / 回到原始依据</b><p>把原作的实验观察、作者解释与实际测试条件联系起来，理解一项结论由怎样的依据支撑。</p></div><div><b>03 / 尊重后来工作</b><p>原始研究、引用、复核与后续采用各有作者和证据，不将先后出现自动连成因果。</p></div></div><p class="closing-note">历史研究与平台新增的AI辅助整理分别呈现；模型探索按其实际完成的范围介绍。</p></div></section>
 <style>.story-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.story-card{background:var(--white);border:1px solid var(--line);padding:25px;overflow-wrap:anywhere}.story-card h3{font-size:23px;margin:8px 0 14px}.story-card p{color:var(--soft);font-size:15px}.story-card small{color:var(--teal)}.story-card details p{margin:12px 0}.band{background:#e9eee6}.reading-list{max-width:900px}.reading-list article{padding:20px 0;border-top:1px solid var(--line)}.reading-list article h3{margin:0 0 8px;font-size:21px}.reading-list p{max-width:800px}.reading-list a,.story-card a{color:var(--teal)}@media(max-width:720px){.story-grid{grid-template-columns:1fr}}</style>
 
 <!-- AI_RESEARCH_HOME:BEGIN -->
