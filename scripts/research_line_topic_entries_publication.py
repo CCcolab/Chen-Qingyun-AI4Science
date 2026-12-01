@@ -1,7 +1,7 @@
 """Record the corrected topic entrances and shared research line banners."""
 
 MANIFEST = 'provenance/platform-presentation.v123.json'
-MANIFEST_SHA256 = 'f161ca7e413bff490d806f05477782ca1cd51249a5fd9d257aaa5ab4584f236b'
+MANIFEST_SHA256 = '6a7457f138662944764015bc93a2df20a8780eab5a4f39d12370a8bd338396a3'
 PREDECESSOR = '9e0c2c441e6f2b5f2f020f7d4931bdd6c5d311a7'
 PRESENTATION_ID = 'PLATFORM-RESEARCH-LINE-TOPIC-ENTRIES-20261201-v123'
 HTML_PATHS = (

@@ -94,7 +94,7 @@ def destination(site, source, link):
 
 
 
-def inspect_home_line_cards(site, science, registry):
+def inspect_home_line_cards(site, science, registry, use_topic_groups):
     """Validate the homepage cards that combine the directory and achievement summaries."""
     grid = one((n for n in science.nodes() if 'home-lines-grid' in n.attrs.get('class', '').split()),
                'Research line grid')
@@ -112,11 +112,13 @@ def inspect_home_line_cards(site, science, registry):
         entry = one(links(heading), number+' card heading link')
         path, fragment = destination(site, 'index.html', entry)
         routes = {route['path'] for route in line['routes']} - {DIRECTORY}
-        if number in {'A06', 'A08'}:
+        if number in {'A06', 'A08'} and use_topic_groups:
             valid = path == DIRECTORY and fragment == 'topic-line-'+number.lower()
+        elif number in {'A06', 'A08'}:
+            valid = path == 'achievements/index.html' and fragment == 'line-'+number.lower()
         elif number == 'A09':
-            valid = path == 'people/index.html' and not fragment
-        elif number in {'A04', 'A07'}:
+            valid = path == 'people/index.html' and fragment == ('' if use_topic_groups else 'a09-discipline')
+        elif not use_topic_groups or number in {'A04', 'A07'}:
             valid = path in routes and fragment == number.lower()+'-contributions'
         else:
             valid = path in routes and not fragment
@@ -160,6 +162,9 @@ def inspect_navigation(root: Path = ROOT) -> dict:
         if len(owners) != 11:
             raise ValueError('The source registry must identify the eleven detailed topics')
 
+        # Historical reader-journey checks also inspect the earlier, linked group headings.
+        use_topic_groups = (root/'provenance/platform-presentation.v123.json').is_file()
+
         def directory_check():
             directory = page(DIRECTORY)
             groups = [n for n in directory.nodes() if n.attrs.get('id', '').startswith('topic-line-')]
@@ -168,7 +173,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
             for line, group in zip(registry, groups):
                 number = line['id']
                 heading = one((n for n in group.nodes() if n.tag == 'h2'), number+' directory heading')
-                if number in {'A06', 'A08'}:
+                if number in {'A06', 'A08'} and use_topic_groups:
                     if heading.text() != display_text(number) or links(heading):
                         raise ValueError(number+' directory heading must identify the whole line')
                 else:
@@ -225,7 +230,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                     if science not in set(anchor.ancestors()):
                         raise ValueError(ident+' must remain inside the retained achievement-line preview')
                 if name == 'index.html' and 'home-research-lines' in science.attrs.get('class', '').split():
-                    result.update(inspect_home_line_cards(site, science, registry))
+                    result.update(inspect_home_line_cards(site, science, registry, use_topic_groups))
                     return result
                 nav = one((n for n in science.nodes() if n.tag == 'nav' and n.attrs.get('aria-label') == '八条科研成果线主要贡献'), 'Eight-line achievement navigation')
                 anchors = links(nav)
