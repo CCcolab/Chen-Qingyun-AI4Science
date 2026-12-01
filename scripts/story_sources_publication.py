@@ -74,6 +74,7 @@ import home_hero_memorial_publication as home_hero_memorial
 import platform_title_publication as platform_title
 import home_story_reading_publication as home_story_reading
 import ai_reading_publication as ai_reading
+import platform_heritage_title_publication as platform_heritage_title
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -200,7 +201,8 @@ def _previous(root):
                  (home_hero_memorial, home_hero_memorial.V113_ADDITIONS),
                  (platform_title, platform_title.V114_ADDITIONS),
                  (home_story_reading, home_story_reading.V115_ADDITIONS),
-                 (ai_reading, ai_reading.V116_ADDITIONS))
+                 (ai_reading, ai_reading.V116_ADDITIONS),
+                 (platform_heritage_title, platform_heritage_title.V117_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
