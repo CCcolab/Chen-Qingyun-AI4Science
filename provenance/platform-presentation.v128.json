@@ -1,0 +1,83 @@
+{
+  "schema_version": "128.0",
+  "presentation_id": "PLATFORM-AWARDS-SOURCE-ACCESS-20261201-v128",
+  "publication_kind": "awards_source_access",
+  "previous_presentation_commit": "08971e8070ff129c3540647af176093f853f66d6",
+  "changed_html_paths": [
+    "people/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v127.json",
+    "sha256": "1e6cbc5f2bcbfc2fe80cf8bb4a38a69cd381098bd1ee3d5451c2bf04f5d7fd20",
+    "presentation_id": "PLATFORM-AWARDS-AND-HONORS-20261201-v127"
+  },
+  "change_reason": "更新上海有机所生平和何梁何利基金获奖名录的公开阅读入口及PDF页码。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "52254c671727ff3eb38338dbbad2ca0eaa2de468c99dd171fa80482de619425a",
+      "old_bytes": 17762,
+      "new_sha256": "271fb666827592c44bf02fa4192b0d74aeab88c12248de678dabcd55a859065c",
+      "new_bytes": 17904,
+      "edits": [
+        {
+          "old_offset": 5047,
+          "replacement": 0
+        },
+        {
+          "old_offset": 13486,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "34af9fa94c96c240ae920da7ad36e66bc19d55b2a7354949752d1d0e6604d72f",
+      "old_bytes": 34226,
+      "new_sha256": "37cebd1a6df7db15fd568997ccb0616dfd9698a279c89398feaa03e9b414ef14",
+      "new_bytes": 34286,
+      "edits": [
+        {
+          "old_offset": 29237,
+          "replacement": 2
+        },
+        {
+          "old_offset": 29918,
+          "replacement": 3
+        },
+        {
+          "old_offset": 30060,
+          "replacement": 4
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import awards_source_access_publication as awards_source_access\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (awards_source_access, awards_source_access.V127_ADDITIONS)"
+    },
+    {
+      "old": "www.",
+      "new": ""
+    },
+    {
+      "old": "kjt.gxzf.gov.cn/xxgk/zfxxgk/zfxxgkml/tzgg_84687/bbmwj/P020220303637884278265.pdf#page=44",
+      "new": "xxgk.nwnu.edu.cn/_upload/article/files/2b/0e/5cabc16e420bac37193c730296b0/d7368689-b8ea-468b-a966-8651ff5041db.pdf#page=43"
+    },
+    {
+      "old": "PDF第44",
+      "new": "西北师范大学公开存档PDF第43"
+    }
+  ]
+}
