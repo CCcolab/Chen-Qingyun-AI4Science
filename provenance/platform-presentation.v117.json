@@ -1,0 +1,1286 @@
+{
+  "schema_version": "117.0",
+  "presentation_id": "PLATFORM-AI-READING-20261201-v117",
+  "publication_kind": "ai_reading",
+  "previous_presentation_commit": "cf91021964b7db8bfa61472bfc1acce603fb4fa8",
+  "changed_html_paths": [
+    "index.html",
+    "research/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v116.json",
+    "sha256": "158cfccf3bc49cb4974d134d5c37d7b3d95e657c8d39c37a286e3b8b6caa43ef",
+    "presentation_id": "PLATFORM-HOME-STORIES-20261201-v116"
+  },
+  "change_reason": "统一首页AI栏目和研究页的阅读排版，按八条线优先呈现已有文献对照及数值复核，并分别标明历史原文、证据范围和未开展设想。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "dcdbfdb84bce159afdcb6629d2f5bba166eba9d0c3af77a2b5186790f5eebfae",
+      "old_bytes": 16581,
+      "new_sha256": "372e03265ce42e4d3ed18afec89599d953ad206749f15b9a379b0f2533dd4135",
+      "new_bytes": 16683,
+      "edits": [
+        {
+          "old_offset": 4506,
+          "replacement": 0
+        },
+        {
+          "old_offset": 12305,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "ed84c0b9e0046afe3b757355ef119ca9f6a9282092cbbf25c5a9aad5ea2d0834",
+      "old_bytes": 217635,
+      "new_sha256": "163dab233467e3c91538e5ab6b30449967e78be1c11ac7389953cb2a607899bf",
+      "new_bytes": 217125,
+      "edits": [
+        {
+          "old_offset": 50921,
+          "replacement": 2
+        },
+        {
+          "old_offset": 51631,
+          "replacement": 3
+        },
+        {
+          "old_offset": 51637,
+          "replacement": 4
+        },
+        {
+          "old_offset": 51757,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "site/research/index.html",
+      "old_sha256": "2d87463cfe5f855e85d3e12f5faff31e448b2dbb5531822563ddfb0f5e6f38c2",
+      "old_bytes": 84321,
+      "new_sha256": "ecb7ad6f188bac4ad5d2d163394e5cfed40974075af4f624128446d4a0ceeb92",
+      "new_bytes": 84149,
+      "edits": [
+        {
+          "old_offset": 16,
+          "replacement": 6
+        },
+        {
+          "old_offset": 62,
+          "replacement": 7
+        },
+        {
+          "old_offset": 493,
+          "replacement": 8
+        },
+        {
+          "old_offset": 4881,
+          "replacement": 9
+        },
+        {
+          "old_offset": 5000,
+          "replacement": 10
+        },
+        {
+          "old_offset": 5355,
+          "replacement": 11
+        },
+        {
+          "old_offset": 5541,
+          "replacement": 12
+        },
+        {
+          "old_offset": 5720,
+          "replacement": 13
+        },
+        {
+          "old_offset": 5835,
+          "replacement": 14
+        },
+        {
+          "old_offset": 5908,
+          "replacement": 15
+        },
+        {
+          "old_offset": 5979,
+          "replacement": 16
+        },
+        {
+          "old_offset": 6038,
+          "replacement": 17
+        },
+        {
+          "old_offset": 6102,
+          "replacement": 18
+        },
+        {
+          "old_offset": 6184,
+          "replacement": 19
+        },
+        {
+          "old_offset": 6254,
+          "replacement": 20
+        },
+        {
+          "old_offset": 6321,
+          "replacement": 21
+        },
+        {
+          "old_offset": 6361,
+          "replacement": 22
+        },
+        {
+          "old_offset": 6518,
+          "replacement": 23
+        },
+        {
+          "old_offset": 6841,
+          "replacement": 24
+        },
+        {
+          "old_offset": 7143,
+          "replacement": 25
+        },
+        {
+          "old_offset": 7264,
+          "replacement": 26
+        },
+        {
+          "old_offset": 7455,
+          "replacement": 27
+        },
+        {
+          "old_offset": 7567,
+          "replacement": 28
+        },
+        {
+          "old_offset": 7887,
+          "replacement": 29
+        },
+        {
+          "old_offset": 7897,
+          "replacement": 30
+        },
+        {
+          "old_offset": 7927,
+          "replacement": 31
+        },
+        {
+          "old_offset": 7943,
+          "replacement": 32
+        },
+        {
+          "old_offset": 7972,
+          "replacement": 33
+        },
+        {
+          "old_offset": 7994,
+          "replacement": 34
+        },
+        {
+          "old_offset": 8020,
+          "replacement": 35
+        },
+        {
+          "old_offset": 8067,
+          "replacement": 36
+        },
+        {
+          "old_offset": 8680,
+          "replacement": 37
+        },
+        {
+          "old_offset": 15077,
+          "replacement": 38
+        },
+        {
+          "old_offset": 17146,
+          "replacement": 39
+        },
+        {
+          "old_offset": 17625,
+          "replacement": 40
+        },
+        {
+          "old_offset": 18593,
+          "replacement": 41
+        },
+        {
+          "old_offset": 20830,
+          "replacement": 42
+        },
+        {
+          "old_offset": 25328,
+          "replacement": 43
+        },
+        {
+          "old_offset": 26612,
+          "replacement": 44
+        },
+        {
+          "old_offset": 26618,
+          "replacement": 45
+        },
+        {
+          "old_offset": 26644,
+          "replacement": 46
+        },
+        {
+          "old_offset": 26823,
+          "replacement": 47
+        },
+        {
+          "old_offset": 27117,
+          "replacement": 48
+        },
+        {
+          "old_offset": 27156,
+          "replacement": 49
+        },
+        {
+          "old_offset": 27175,
+          "replacement": 50
+        },
+        {
+          "old_offset": 27358,
+          "replacement": 51
+        },
+        {
+          "old_offset": 27494,
+          "replacement": 52
+        },
+        {
+          "old_offset": 27517,
+          "replacement": 53
+        },
+        {
+          "old_offset": 27757,
+          "replacement": 54
+        },
+        {
+          "old_offset": 31418,
+          "replacement": 55
+        },
+        {
+          "old_offset": 33108,
+          "replacement": 56
+        },
+        {
+          "old_offset": 33699,
+          "replacement": 57
+        },
+        {
+          "old_offset": 35163,
+          "replacement": 58
+        },
+        {
+          "old_offset": 35169,
+          "replacement": 59
+        },
+        {
+          "old_offset": 35195,
+          "replacement": 60
+        },
+        {
+          "old_offset": 35611,
+          "replacement": 61
+        },
+        {
+          "old_offset": 35650,
+          "replacement": 62
+        },
+        {
+          "old_offset": 35669,
+          "replacement": 63
+        },
+        {
+          "old_offset": 35850,
+          "replacement": 64
+        },
+        {
+          "old_offset": 36013,
+          "replacement": 65
+        },
+        {
+          "old_offset": 36435,
+          "replacement": 66
+        },
+        {
+          "old_offset": 36445,
+          "replacement": 67
+        },
+        {
+          "old_offset": 36475,
+          "replacement": 68
+        },
+        {
+          "old_offset": 36506,
+          "replacement": 69
+        },
+        {
+          "old_offset": 36535,
+          "replacement": 70
+        },
+        {
+          "old_offset": 36557,
+          "replacement": 71
+        },
+        {
+          "old_offset": 36592,
+          "replacement": 72
+        },
+        {
+          "old_offset": 36627,
+          "replacement": 73
+        },
+        {
+          "old_offset": 37478,
+          "replacement": 74
+        },
+        {
+          "old_offset": 40349,
+          "replacement": 75
+        },
+        {
+          "old_offset": 40799,
+          "replacement": 76
+        },
+        {
+          "old_offset": 42459,
+          "replacement": 77
+        },
+        {
+          "old_offset": 45948,
+          "replacement": 78
+        },
+        {
+          "old_offset": 47432,
+          "replacement": 79
+        },
+        {
+          "old_offset": 47438,
+          "replacement": 80
+        },
+        {
+          "old_offset": 47464,
+          "replacement": 81
+        },
+        {
+          "old_offset": 47899,
+          "replacement": 82
+        },
+        {
+          "old_offset": 47938,
+          "replacement": 83
+        },
+        {
+          "old_offset": 47957,
+          "replacement": 84
+        },
+        {
+          "old_offset": 48126,
+          "replacement": 85
+        },
+        {
+          "old_offset": 48260,
+          "replacement": 86
+        },
+        {
+          "old_offset": 48283,
+          "replacement": 87
+        },
+        {
+          "old_offset": 48286,
+          "replacement": 88
+        },
+        {
+          "old_offset": 48580,
+          "replacement": 89
+        },
+        {
+          "old_offset": 49077,
+          "replacement": 90
+        },
+        {
+          "old_offset": 50173,
+          "replacement": 91
+        },
+        {
+          "old_offset": 50177,
+          "replacement": 92
+        },
+        {
+          "old_offset": 50911,
+          "replacement": 93
+        },
+        {
+          "old_offset": 50914,
+          "replacement": 94
+        },
+        {
+          "old_offset": 51115,
+          "replacement": 95
+        },
+        {
+          "old_offset": 51354,
+          "replacement": 96
+        },
+        {
+          "old_offset": 51688,
+          "replacement": 97
+        },
+        {
+          "old_offset": 51727,
+          "replacement": 98
+        },
+        {
+          "old_offset": 51746,
+          "replacement": 99
+        },
+        {
+          "old_offset": 51920,
+          "replacement": 100
+        },
+        {
+          "old_offset": 52047,
+          "replacement": 101
+        },
+        {
+          "old_offset": 52070,
+          "replacement": 102
+        },
+        {
+          "old_offset": 52233,
+          "replacement": 103
+        },
+        {
+          "old_offset": 55912,
+          "replacement": 104
+        },
+        {
+          "old_offset": 57552,
+          "replacement": 105
+        },
+        {
+          "old_offset": 57558,
+          "replacement": 106
+        },
+        {
+          "old_offset": 57584,
+          "replacement": 107
+        },
+        {
+          "old_offset": 58009,
+          "replacement": 108
+        },
+        {
+          "old_offset": 58048,
+          "replacement": 109
+        },
+        {
+          "old_offset": 58067,
+          "replacement": 110
+        },
+        {
+          "old_offset": 58259,
+          "replacement": 111
+        },
+        {
+          "old_offset": 58413,
+          "replacement": 112
+        },
+        {
+          "old_offset": 58436,
+          "replacement": 113
+        },
+        {
+          "old_offset": 58439,
+          "replacement": 114
+        },
+        {
+          "old_offset": 58651,
+          "replacement": 115
+        },
+        {
+          "old_offset": 61640,
+          "replacement": 116
+        },
+        {
+          "old_offset": 61644,
+          "replacement": 117
+        },
+        {
+          "old_offset": 62003,
+          "replacement": 118
+        },
+        {
+          "old_offset": 62006,
+          "replacement": 119
+        },
+        {
+          "old_offset": 62221,
+          "replacement": 120
+        },
+        {
+          "old_offset": 64452,
+          "replacement": 121
+        },
+        {
+          "old_offset": 65390,
+          "replacement": 122
+        },
+        {
+          "old_offset": 65956,
+          "replacement": 123
+        },
+        {
+          "old_offset": 65995,
+          "replacement": 124
+        },
+        {
+          "old_offset": 66014,
+          "replacement": 125
+        },
+        {
+          "old_offset": 66194,
+          "replacement": 126
+        },
+        {
+          "old_offset": 66321,
+          "replacement": 127
+        },
+        {
+          "old_offset": 66344,
+          "replacement": 128
+        },
+        {
+          "old_offset": 66546,
+          "replacement": 129
+        },
+        {
+          "old_offset": 69915,
+          "replacement": 130
+        },
+        {
+          "old_offset": 71791,
+          "replacement": 131
+        },
+        {
+          "old_offset": 71797,
+          "replacement": 132
+        },
+        {
+          "old_offset": 71823,
+          "replacement": 133
+        },
+        {
+          "old_offset": 72545,
+          "replacement": 134
+        },
+        {
+          "old_offset": 72584,
+          "replacement": 135
+        },
+        {
+          "old_offset": 72603,
+          "replacement": 136
+        },
+        {
+          "old_offset": 72780,
+          "replacement": 137
+        },
+        {
+          "old_offset": 72910,
+          "replacement": 138
+        },
+        {
+          "old_offset": 72933,
+          "replacement": 139
+        },
+        {
+          "old_offset": 73135,
+          "replacement": 140
+        },
+        {
+          "old_offset": 77364,
+          "replacement": 141
+        },
+        {
+          "old_offset": 79233,
+          "replacement": 142
+        },
+        {
+          "old_offset": 80382,
+          "replacement": 143
+        },
+        {
+          "old_offset": 82780,
+          "replacement": 144
+        },
+        {
+          "old_offset": 83008,
+          "replacement": 145
+        },
+        {
+          "old_offset": 83112,
+          "replacement": 146
+        },
+        {
+          "old_offset": 83126,
+          "replacement": 147
+        },
+        {
+          "old_offset": 83132,
+          "replacement": 148
+        },
+        {
+          "old_offset": 83158,
+          "replacement": 149
+        },
+        {
+          "old_offset": 83890,
+          "replacement": 150
+        },
+        {
+          "old_offset": 83929,
+          "replacement": 151
+        },
+        {
+          "old_offset": 83975,
+          "replacement": 152
+        },
+        {
+          "old_offset": 84140,
+          "replacement": 153
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import ai_reading_publication as ai_reading\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (ai_reading, ai_reading.V116_ADDITIONS)"
+    },
+    {
+      "old": "shell-section band\" id=\"research\"><style>#research .ai-line-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#research .ai-line-card{padding:22px 24px;background:var(--white);border:1px solid var(--line);min-width:0}#research .ai-line-card h3{font-size:21px;line-height:1.5;margin:0 0 10px}#research .ai-line-card p{font-size:14px;color:var(--soft);margin:0 0 12px}#research .ai-line-card a{font-size:14px;color:var(--teal);font-weight:650}#research .ai-reading-note{font-size:14px;color:var(--soft);margin:22px 0 0}@media(max-width:640px){#research .ai-line-grid{grid-template-columns:1fr}}</style><div class=\"wrap\"><div class=\"section-head\"><div><h2",
+      "new": "home-research-lines\" id=\"research\" aria-labelledby=\"home-ai-research-title\">\n  <div class=\"wrap home-research-lines-panel\">\n    <h2 id=\"home-ai-research-title\""
+    },
+    {
+      "old": "",
+      "new": "\n    <p class=\"home-biography-lede\">沿八条科研成果线，用AI辅助对应原始文献、数据和支持信息。各线研究页展示已保存的文献对照与数值复核，标注原作者及出处。</p>\n    <div class=\"home-lines-grid\">\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a01\">A01（全氟酮化学：六氟丙酮与双酚AF）</a></h3>\n        <p>对照六氟丙酮第一报和双酚AF说明书，按原报用量复核收率，整理衍生物的摩尔折射数据。</p>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a02\">A02（含氟单体、氟橡胶与氟油）</a></h3>\n        <p>关联单体、氟橡胶和氟油的历史记录，核对调聚论文中的试剂名、产物结构与编号。</p>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a03\">A03（全氟叔丁基（PFtB）化学）</a></h3>\n        <p>按1966年论文表1复核紫外吸收峰和溶剂位移，说明换算结果适用于哪些分子和溶剂。</p>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a04\">A04（F-53铬雾抑制剂）</a></h3>\n        <p>对照原刊、同期报道和回顾文章，区分原报物性、工厂测算与合作署名。</p>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a05\">A05（制冷剂与配套技术）</a></h3>\n        <p>对照制冷剂论文、工艺说明书和整机试用记载，区分组分、配套油及不同数据的含义。</p>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a06\">A06（磺酸酯、二氟卡宾与三氟甲基化）</a></h3>\n        <p>核对磺酸酯断键实例和试剂身份，分别整理甲酯陈试剂与硅酯TFDA的文献。</p>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a07\">A07（单电子转移与C–Cl活化）</a></h3>\n        <p>按论文区分反应观察与作者的机理解释，对照支持信息和工艺专利的不同版本。</p>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a08\">A08（交叉研究与晚年拓展）</a></h3>\n        <p>对照卟啉研究的论文、支持信息和晶体数据，区分大环结构证据与原作者已有理论计算。</p>\n      </article>\n    "
+    },
+    {
+      "old": "<p>从原始文献、化学对象与具体数据出发，说明AI方法怎样服务于八条科研成果线。</p>",
+      "new": "\n    <nav class=\"home-lines-nav\" aria-label=\"AI辅助研究阅读入口\">\n      <a href=\"research/index.html#research-index\">查看研究目录与核对结果 →</a>\n    </nav>\n  "
+    },
+    {
+      "old": "<div class=\"ai-line-grid\"><article class=\"ai-line-card\"><h3>A01（全氟酮化学：六氟丙酮与双酚AF）</h3><p>以多语原文对齐、结构消歧和计量复核，梳理全氟酮反应中的具体问题。</p><a href=\"research/index.html#ai-a01\">研究资料与问题 →</a></article><article class=\"ai-line-card\"><h3>A02（含氟单体、氟橡胶与氟油）</h3><p>关联单体、牌号与调聚文献，辨明材料对象和团队贡献。</p><a href=\"research/index.html#ai-a02\">研究资料与问题 →</a></article><article class=\"ai-line-card\"><h3>A03（全氟叔丁基（PFtB）化学）</h3><p>辅助原表提取与单位核对，用可复核程序检查效应比较的适用范围。</p><a href=\"research/index.html#ai-a03\">研究资料与问题 →</a></article><article class=\"ai-line-card\"><h3>A04（F-53铬雾抑制剂）</h3><p>关联论文与厂试史料，核对产品身份、应用条件和数字口径。</p><a href=\"research/index.html#ai-a04\">研究资料与问题 →</a></article><article class=\"ai-line-card\"><h3>A05（制冷剂与配套技术）</h3><p>消歧制冷剂与配套材料，梳理制备、中试和整机研究的证据。</p><a href=\"research/index.html#ai-a05\">研究资料与问题 →</a></article><article class=\"ai-line-card\"><h3>A06（磺酸酯、二氟卡宾与三氟甲基化）</h3><p>对照结构、条件与断键观察，区分试剂身份并追踪已有机理研究。</p><a href=\"research/index.html#ai-a06\">研究资料与问题 →</a></article><article class=\"ai-line-card\"><h3>A07（单电子转移与C–Cl活化）</h3><p>按底物、溶剂和引发条件组织证据，梳理不同活化体系的研究问题。</p><a href=\"research/index.html#ai-a07\">研究资料与问题 →</a></article><article class=\"ai-line-card\"><h3>A08（交叉研究与晚年拓展）</h3><p>关联具体骨架、表征与实测性质，为跨专题阅读和后续提问建立索引。</p><a href=\"research/index.html#ai-a08\">研究资料与问题 →</a></article></div><p class=\"ai-reading-note\">已开展的资料核读、数值重放与模型探索按实际记录列示；可用方法与拟议问题分别说明。具体结果、适用范围和待核证据见各线研究页，未来工作先查新并论证方法，再决定是否开展。</p><p class=\"ai-reading-note\">A09（学科建设与人才培养）作为独立的学术传承线，另见<a href=\"#line-a09\">人物与传承</a>。</p><p class=\"ai-reading-note\"><a href=\"research/index.html\">进入AI辅助研究资料页 →</a></p></div>",
+      "new": "\n"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"description\" content=\"沿八条科研成果线了解AI辅助原文整理、数据核对与后续问题研究的作用、现有记录和科学边界。\"",
+      "new": "/><meta content=\"width=device-width, initial-scale=1\" name=\"viewport\"/><meta content=\"沿八条科研成果线了解AI辅助原文整理、数据核对与后续问题研究的作用、现有记录和科学边界。\" name=\"description\"/"
+    },
+    {
+      "old": "serif:Georgia,'Songti SC','STSong',serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,'Microsoft YaHei',sans-serif;line-height:1.8}a{color:#155d55;text-underline-offset:.18em;overflow-wrap:anywhere}a:focus-visible{outline:3px solid #c97932;outline-offset:3px}.wrap{max-width:1120px;margin:auto;padding:0 28px}header{background:#173b37;color:#f2f4eb;padding:42px 0}header a{color:#c9e7d8}header h1{text-wrap:balance;font-family:var(--serif);font-size:clamp(2rem,5vw,3.3rem);line-height:1.22;margin:.3em 0}header p{max-width:800px;margin:.5em 0}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;color:#bcd7c9}.skip{position:absolute;left:-9999px;top:0;background:#fff;z-index:10;padding:12px}.skip:focus{left:12px}.index{padding:28px 0 22px}.index h2{font:700 1.5rem/1.4 var(--serif)}.index ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px;padding-left:24px}.index a{font-weight:600}.intro-note{border-left:3px solid #aa7545;padding:8px 20px;color:var(--muted);max-width:88ch}.research-line{background:#fffefa;border:1px solid var(--line);border-radius:12px;margin:22px 0;padding:clamp(22px,4vw,48px);scroll-margin-top:20px;min-width:0}.research-line h2{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.4;margin:.15em 0 .6em}.research-line h3{font-size:1rem;color:var(--accent);margin:1.5em 0 .3em}.research-line p{max-width:82ch;margin:.55em 0}.research-line ul{padding-left:1.2em}.status{display:inline-block;background:#e4f0e9;color:#155448;font-size:.82rem;padding:.22em .8em;border-radius:30px;font-weight:700}.record-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}.record{background:#f3f5ef;border:1px solid var(--line);padding:18px;min-width:0}.record h4{font-size:1rem;line-height:1.6;margin:0 0 8px}.record p{font-size:.93rem}.links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.92rem}.prior-work{border-top:1px solid var(--line);margin-top:18px;padding-top:12px}.prior-work h4{font-size:1rem;margin:8px 0}.prior-work .citation{font-size:.9rem;color:var(--muted)}.evidence{border-top:1px solid var(--line);margin-top:22px;padding-top:4px;color:var(--muted)}.top{font-size:.9rem}footer{padding:30px 0 45px;color:var(--muted);font-size:.9rem}@media(max-width:640px){.wrap{padding:0 18px}header{padding:30px 0}.index ol,.record-grid{grid-template-columns:1fr}.research-line{border-radius:8px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}.result-nav{font-size:.9rem;display:flex;flex-wrap:wrap;gap:8px}.result-evidence{border-top:1px solid var(--line);margin:30px 0;padding-top:22px}.result-identity{color:var(--accent);font-size:.82rem;font-weight:700;letter-spacing:.03em}.result-evidence>h4{font:700 clamp(1.15rem,2.3vw,1.5rem)/1.6 var(--serif);margin:.4em 0}.result-table{overflow-x:auto;max-width:100%;margin:18px 0 12px;border:1px solid var(--line);background:#fff}.result-table:focus-visible{outline:3px solid #aa7545;outline-offset:2px}.result-table table{border-collapse:collapse;width:100%;min-width:660px;font-size:.88rem;line-height:1.7}.result-table caption{text-align:left;padding:14px 16px;color:var(--accent);font-weight:700;background:#edf2ec}.result-table th,.result-table td{text-align:left;vertical-align:top;padding:12px 14px;border-top:1px solid var(--line);overflow-wrap:anywhere}.result-table thead th{background:#f5f5ef}.result-table tbody th{font-weight:600;min-width:110px}.result-table td{min-width:100px}.research-line .table-note{color:var(--muted);font-size:.86rem;max-width:none}.scientific-meaning{border-left:3px solid #aa7545;padding:8px 18px;background:#f7f4eb}.result-limits{font-size:.9rem;color:var(--muted)}.result-sources{font-size:.9rem}.record-archive{border:1px solid var(--line);padding:16px;margin:26px 0}.record-archive summary{cursor:pointer;color:var(--accent);font-weight:600}.pending-work,.future-work{padding:14px 20px;margin:20px 0;background:#f5f1e8;border-left:3px solid #aa7545;scroll-margin-top:20px}.future-work{background:#edf3ef;border-color:var(--accent)}@media(max-width:640px){.research-line{padding:20px 18px}.result-table table{font-size:.83rem}.result-nav{font-size:.85rem}}",
+      "new": "heading-size:clamp(1.45rem,3vw,2.05rem);--card-heading-size:1.12rem;--card:#edf4ee;--panel:#fffefa}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,'Microsoft YaHei',sans-serif;line-height:1.8}a{color:#155d55;text-underline-offset:.18em;overflow-wrap:anywhere}a:focus-visible{outline:3px solid #c97932;outline-offset:3px}.wrap{max-width:1120px;margin:auto;padding:0 28px}header{background:#102f30;color:#f2f4eb;padding:42px 0}header a{color:#c9e7d8}header h1{text-wrap:balance;font-size:var(--heading-size);line-height:1.35;margin:.3em 0}header p{max-width:800px;margin:.5em 0}.skip{position:absolute;left:-9999px;top:0;background:#fff;z-index:10;padding:12px}.skip:focus{left:12px}.index{margin:24px 0;padding:clamp(18px,4vw,38px);background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;scroll-margin-top:24px}.index h2{font-size:var(--heading-size);line-height:1.35;margin:0 0 .65em}.index ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}.index li{padding:12px 16px;border:1px solid #d6e3d8;border-left:3px solid var(--accent);border-radius:8px;background:var(--card);min-width:0}.index a{font-size:var(--card-heading-size);font-weight:700}.index li p{margin:.25em 0 0;color:var(--muted);font-size:.9rem}.intro-note{border-left:3px solid #aa7545;padding:8px 20px;color:var(--muted);max-width:88ch}.research-line{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;margin:22px 0;padding:clamp(22px,4vw,48px);scroll-margin-top:20px;min-width:0}.research-line h2{font-size:var(--heading-size);line-height:1.35;margin:.15em 0 .6em}.research-line h3{font-size:var(--card-heading-size);line-height:1.35;color:var(--accent);margin:1.5em 0 .3em}.research-line p{max-width:82ch;margin:.55em 0}.research-line ul{padding-left:1.2em}.record-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}.record{background:var(--card);border:1px solid #d6e3d8;border-left:3px solid var(--accent);border-radius:8px;padding:16px;min-width:0}.record h4{font-size:1rem;line-height:1.6;margin:0 0 8px}.record p{font-size:.93rem}.links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.92rem}.prior-work{border-top:1px solid var(--line);margin-top:18px;padding-top:12px}.prior-work h4{font-size:1rem;margin:8px 0}.prior-work .citation{font-size:.9rem;color:var(--muted)}.evidence{border-top:1px solid var(--line);margin-top:22px;padding-top:4px;color:var(--muted)}.top{font-size:.9rem}footer{padding:30px 0 45px;color:var(--muted);font-size:.9rem}@media(max-width:640px){.wrap{padding:0 18px}header{padding:30px 0}.index ol,.record-grid{grid-template-columns:1fr}.research-line{border-radius:8px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}.result-nav{font-size:.9rem;display:flex;flex-wrap:wrap;gap:.35rem 1rem;margin:1rem 0 1.5rem}.result-evidence{border-top:1px solid var(--line);margin:30px 0;padding-top:22px}.result-identity{color:var(--accent);font-size:.82rem;font-weight:700;letter-spacing:.03em}.result-evidence>h4{font-size:var(--card-heading-size);line-height:1.35;margin:.4em 0}.result-table{overflow-x:auto;max-width:100%;margin:18px 0 12px;border:1px solid var(--line);background:#fff}.result-table:focus-visible{outline:3px solid #aa7545;outline-offset:2px}.result-table table{border-collapse:collapse;width:100%;min-width:660px;font-size:.88rem;line-height:1.7}.result-table caption{text-align:left;padding:14px 16px;color:var(--accent);font-weight:700;background:#edf2ec}.result-table th,.result-table td{text-align:left;vertical-align:top;padding:12px 14px;border-top:1px solid var(--line);overflow-wrap:anywhere}.result-table thead th{background:#f5f5ef}.result-table tbody th{font-weight:600;min-width:110px}.result-table td{min-width:100px}.research-line .table-note{color:var(--muted);font-size:.86rem;max-width:none}.scientific-meaning{border-left:3px solid #aa7545;padding:8px 18px;background:#f7f4eb}.result-limits{font-size:.9rem;color:var(--muted)}.result-sources{font-size:.9rem}.record-archive{border:1px solid var(--line);padding:16px;margin:26px 0}.record-archive summary{cursor:pointer;color:var(--accent);font-weight:600}.pending-work,.future-work{padding:14px 20px;margin:20px 0;background:#f5f1e8;border-left:3px solid #aa7545;scroll-margin-top:20px}.future-work{background:#edf3ef;border-color:var(--accent)}@media(max-width:640px){.research-line{padding:20px 18px}.result-table table{font-size:.83rem}.result-nav{font-size:.85rem}}\n.line-question{color:var(--muted)}.research-line .result-summary{padding:12px 16px;border-left:3px solid var(--accent);background:var(--card);border-radius:0 8px 8px 0;margin:.65rem 0 1rem}.history-records{margin:2rem 0;border-top:1px solid var(--line)}.research-line [id]{scroll-margin-top:22px}.pending-work h3,.future-work h3{margin:.3em 0 .45em}\n"
+    },
+    {
+      "old": "<div class=\"eyebrow\">有机氟化学研究 / AI FOR ARCHIVES AND INQUIRY</div>",
+      "new": ""
+    },
+    {
+      "old": "AI帮助读者回到原始文献、理解化学对象和数据，并从具体科学问题提出可检验的研究方向。这里沿八条科研成果线呈现资料整理方法、现有结果与科学边界；历史学术贡献继续按原作者与原始来源",
+      "new": "按成果线查阅AI辅助整理的文献对照与数值复核。每条记录提供原文入口、核对结果和它所能回答的问题。历史实验与已有理论计算按论文署名"
+    },
+    {
+      "old": "",
+      "new": "AI栏目"
+    },
+    {
+      "old": "id=\"main\" data-review-status=\"review_required\" data-release-eligible=\"false\" data-m0-status=\"paused\"><nav class=\"index\" id=\"research-index\" aria-label=\"八条科研成果线",
+      "new": "data-m0-status=\"paused\" data-release-eligible=\"false\" data-review-status=\"review_required\" id=\"main\"><nav aria-label=\"八条科研成果线\" class=\"index\" id=\"research-index"
+    },
+    {
+      "old": "沿八条科研成果线阅读",
+      "new": "八条科研成果线的核对结果"
+    },
+    {
+      "old": "",
+      "new": "<p>双酚AF收率与摩尔折射</p>"
+    },
+    {
+      "old": "",
+      "new": "<p>调聚论文的中英文对照</p>"
+    },
+    {
+      "old": "",
+      "new": "<p>六项紫外溶剂位移复核</p>"
+    },
+    {
+      "old": "",
+      "new": "<p>原刊数据与同期报道对照</p>"
+    },
+    {
+      "old": "",
+      "new": "<p>工艺说明书的组成、收率与署名</p>"
+    },
+    {
+      "old": "",
+      "new": "<p>三项断键实例与两类试剂</p>"
+    },
+    {
+      "old": "",
+      "new": "<p>公开版与授权公告版的对照</p>"
+    },
+    {
+      "old": "",
+      "new": "<p>20π晶体数据与18π大环的既有计算</p>"
+    },
+    {
+      "old": "<p>现有记录包括原文核读、数值重放和暂停的现代模型档案；各项分别说明对象、证据与局限。</p>",
+      "new": ""
+    },
+    {
+      "old": "历史实验与理论研究归原作者。以下呈现平台完成的原文、表格和附件对照，保持 <code>review_required</code>、<code>release_eligible=false</code>；文献核校不授予实验、结构或机理验证资格。这一状态不作为陈庆云院士及合作者历史成果成立的前提",
+      "new": "文献对照和数值复核依据已发表材料与保存的数据，相关解读仍待专业审阅。各线另列证据范围、待核事项与尚未开展的设想"
+    },
+    {
+      "old": "现代噁唑酮模型M0保持暂停，既有阶段记录保留。未来问题先查新、补原始材料并明确方法与可检验量，再决定是否开展计算或实验；候选问题不表示相应工作已经启动。</p><p>",
+      "new": "学术传承另见"
+    },
+    {
+      "old": "：学科建设与人才培养作为独立的学术传承线阅读，不并入八条科研成果线",
+      "new": ""
+    },
+    {
+      "old": "class=\"research-line\" id=\"ai-a01\" aria-labelledby=\"ai-a01-title\"><span class=\"status\">研究资料与问题</span>",
+      "new": "aria-labelledby=\"ai-a01-title\" class=\"research-line\" id=\"ai-a01\">\n"
+    },
+    {
+      "old": "<h3>科学问题</h3><p",
+      "new": "\n<p class=\"line-question\""
+    },
+    {
+      "old": "<h3>AI怎样辅助</h3><p>多语种原文对齐、结构与名称消歧、反应—证据关联；在有来源数据上分别复核计量与物性，并梳理现代模型问题。</p><nav class=\"result-nav\" aria-label=\"A01（全氟酮化学：六氟丙酮与双酚AF）研究状态",
+      "new": "\n<nav aria-label=\"A01（全氟酮化学：六氟丙酮与双酚AF）页内导航\" class=\"result-nav"
+    },
+    {
+      "old": "工作",
+      "new": ""
+    },
+    {
+      "old": " · ",
+      "new": "<a href=\"#ai-a01-history\">历史原文与作者</a>"
+    },
+    {
+      "old": "科学边界",
+      "new": "证据范围与待核事项"
+    },
+    {
+      "old": " · ",
+      "new": ""
+    },
+    {
+      "old": "未来",
+      "new": "后续"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "现有结果：原文释读与数据",
+      "new": "已完成的原文核读与数值"
+    },
+    {
+      "old": "<ul><li>将1960年第一报的反应讨论、结构式和实验鉴定关联，形成中文科学释读；下列历史成果归原作者。</li><li>已完成说明书质量—收率账本和指定衍生物摩尔折射的条件性数值重建，分别保留假设与未解释残差。完成计算不等于通过专业科学签认。</li><li>已核明化合物III的MR行未列N，而结构图与元素分析式含N；原文字样并列保存，重建输入约定明确。</li></ul><article class=\"result-evidence\" id=\"a01-first-report-results\"><p class=\"result-identity\">历史论文记录 · 平台原文核读",
+      "new": "\n<p class=\"result-summary\">说明书原报收率为98%。按印出用量和纯度为1的假设，表观收率重建为99.57%。这两项数值分别保留。另一项复核对照了衍生物的摩尔折射，区分现代计算约定和原刊残差。"
+    },
+    {
+      "old": "<h4>第一报揭示了哪些六氟丙酮反应？</h4><p>Knunyants、Ch’en Ch’ing-yun（陈庆云）、Gambaryan在1960年第一报中，把六氟丙酮反应组织为可继续转化和鉴定的产物体系。三位作者同属苏联科学院元素有机化合物研究所；原文未列个人分工，不按署名顺序推定贡献比例。</p><p class=\"table-note\">宽表可横向滑动，查看完整列。</p><div class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a01-first-report-results-table-1\"><table><caption id=\"a01-first-report-results-table-1\">反应、鉴定证据与原文位置</caption><thead><tr><th scope=\"col\">研究内容</th><th scope=\"col\">原文观察与证据</th><th scope=\"col\">英译本位置</th></tr></thead><tbody><tr><th scope=\"row\">醇加成产物与缩酮的不同稳定性</th><td>六氟丙酮与醇形成半缩酮，受热可分解回原反应物；转为对称或不对称缩酮后，原文记录其在所述酸、碱与苯胺处理中的不同稳定性。</td><td>p647讨论与结构式；p650实验段</td></tr><tr><th scope=\"row\">炔基有机镁加成与二醇构建</th><td>炔基有机镁试剂加成得到炔醇；使用双镁衍生物及后续偶联、与丙酮反应，分别构建对称或不对称含氟二醇。</td><td>p647–648结构式I–IV；p651相关实验</td></tr><tr><th scope=\"row\">羟基酮VII的C–C裂解与产物鉴定</th><td>羟基酮VII热分解得到六氟丙酮与苯乙酮；实验段分别以六氟丙酮氨基脲腙及苯乙酮二硝基苯腙与已知样品混熔无降点支持鉴定。</td><td>p648讨论、VII结构及裂解图；p651末段的两项混熔记录</td></tr><tr><th scope=\"row\">β-羟基酸、酯及衍生转化</th><td>Reformatskii型反应得到β-羟基酯VIII，再经水解等转化与已知酸IX、酰胺相关联；文中另列丙二酸及丙二酸酯相关产物。</td><td>p649讨论及VIII–X结构式；p652 VIII、IX、X实验段</td></tr></tbody></table></div><p class=\"scientific-meaning\"><b>科学意义：</b>原作者以产物转化、衍生物鉴定和未成功反应共同刻画含氟羰基化学；平台的贡献是把讨论、结构与实验记录对应起来，让后人能逐项追读这些开拓性工作。</p><ul class=\"result-limits\"><li>上述是历史实验记录的释读，不是平台新实验。混熔鉴定支持产物身份，不能单独证明唯一微观路径；原文稳定性和未反应结论各限于所试对象与条件。</li></ul><div class=\"result-sources\"><b>原文与结果</b><p class=\"links\"><a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n100\">第一报英译本 p.647（全文起页） →</a><a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n103\">p.650：醇衍生物及单体用途提议 →</a><a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n104\">p.651：二醇及裂解鉴定 →</a><a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n105\">p.652：酸酯、双酚与分析数据 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A01_FIRST_REPORT_zh-CN.md\">原文定位与中文释读 →</a></p></div></article><article class=\"result-evidence\" id=\"a01-bpaf-original\"><p class=\"result-identity\">两份独立历史记录</p><h4>双酚AF：论文与发明说明书分别记载了什么？</h4><p>第一报把六氟丙酮反应延伸至二酚的制备与鉴定。第117491号文书为发明人证书说明书；其网页镜像、书中收录的授予证书书影和独立证书原件是不同材料。</p><p class=\"table-note\">宽表可横向滑动，查看完整列。</p><div class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a01-bpaf-original-table-1\"><table><caption id=\"a01-bpaf-original-table-1\">原值照录，保持各自实验身份</caption><thead><tr><th scope=\"col\">材料与对象</th><th scope=\"col\">产物质量</th><th scope=\"col\">原文收率</th><th scope=\"col\">原文熔点</th><th scope=\"col\">原文记录</th></tr></thead><tbody><tr><th scope=\"row\">第一报：双酚AF（XI）</th><td>29 g</td><td>90.5%</td><td>161–162°C</td><td>p.652；结构见p.649</td></tr><tr><th scope=\"row\">第117491号说明书：双酚AF</th><td>21.7 g</td><td>98%</td><td>161–162°C</td><td>单例说明书原图</td></tr><tr><th scope=\"row\">第一报：邻甲酚对应二酚（XII）</th><td>10.9 g</td><td>91%</td><td>134–135°C</td><td>p.652；结构见p.650</td></tr></tbody></table></div><p class=\"table-note\">XI原文元素分析Found：C 53.68%、H 2.98%、F 34.13%；Calculated：C 53.57%、H 2.97%、F 33.92%（p.652）。这两行原值不由平台现代原子量回算值替换。</p><p class=\"scientific-meaning\"><b>科学意义：</b>这些记录直接显示原团队从全氟酮反应走向含氟二酚制备，并用熔点与元素分析等支持产物鉴定；它们比单一历史评价更具体地呈现学术贡献。</p><ul class=\"result-limits\"><li>29 g／90.5%与21.7 g／98%不能合并成同一次实验，也不能仅据收率数字比较工艺优劣。XII是另一种甲基取代产物。</li><li>原作者提出XI、XII可作聚酯、聚氨酯等的潜在单体（p.650）；该提议不能写成该文已经测得聚合材料性能或实现产业采用。</li></ul><div class=\"result-sources\"><b>原文与结果</b><p class=\"links\"><a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n105\">p.652：酸酯、双酚与分析数据 →</a><a href=\"https://poleznayamodel.ru/patent/11/117491.html\">第117491号说明书镜像 →</a><a href=\"https://img.poleznayamodel.ru/img_pat/357/3573210.jpg\">说明书原图镜像 →</a><a href=\"../topics/early-fluoroketones/index.html#record-inventor-certificate\">证书书影与文书身份说明 →</a></p></div></article>",
+      "new": "\n"
+    },
+    {
+      "old": "class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a01-yield-results-table-1",
+      "new": "aria-labelledby=\"a01-yield-results-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a01-mr-results-table-1",
+      "new": "aria-labelledby=\"a01-mr-results-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0"
+    },
+    {
+      "old": "class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a01-mr-results-table-2",
+      "new": "aria-labelledby=\"a01-mr-results-table-2\" class=\"result-table\" role=\"region\" tabindex=\"0"
+    },
+    {
+      "old": "<details class=\"record-archive\"><summary>专业记录与完整数据</summary><div class=\"record-grid\"><div class=\"record\"><h4>历史原文与材料</h4><p>第一报英译本、两篇Doklady原页与第117491号说明书共同呈现原报数据、具体化学贡献和共同署名。关键结构转录、收率基准与独立证书细节仍不能由现有材料完全说明；这是对既有历史成果的资料展开，不作为平台新的科学发现。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/README.md\">早期原文与分支研究说明 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A01_FIRST_REPORT_zh-CN.md\">第一报全文核读范围与历史证据 →</a><a href=\"../topics/early-fluoroketones/index.html#a01-primary-records\">双酚AF两份制备记录与共同署名 →</a></p></div><div class=\"record\"><h4>计量重建：双酚AF制备记录</h4><p>在明确原料身份、原子量和净计量假设下重建第117491号说明书质量—收率账本；原98%收率基准仍未解释。论文实例与说明书分别登记，不修正原文质量或认定样品纯度。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/bisphenol-af-yield/README.md\">计量假设、结果与未解残差 →</a></p></div><div class=\"record\"><h4>物性复核：指定衍生物折射性质</h4><p>已根据1960年133卷原文的折射率、相对密度及质量约定重建指定衍生物的摩尔折射，保留残差、温度条件与原文异文；这项工作不验证双酚AF结构、收率或性能。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/molar-refraction/README.md\">物性重建与适用范围 →</a></p></div><div class=\"record\"><h4>现代噁唑酮模型：M0保持暂停</h4><p>已有受限模型与CF₃底物五点精度诊断阶段档案；完整曲率资格尚未闭合，尚不能解释原文CF₃／CH₃与苯胺的定性反应性差异，没有合格势垒排序或机制结论。M0保持暂停。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/oxazolone-model/README.md\">模型范围与阶段状态 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/oxazolone-model/cf3-tight-gradient-diagnosis-20261113-v1/results-v1/RESULTS_zh-CN.md\">既有五点诊断阶段报告 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/public-progress.current.json\">阶段进展登记入口 →</a></p></div></div></details><div class=\"pending-work\" id=\"ai-a01-pending\"><h3>科学边界与未解问题</h3><ul><li>第一报的吡啶／哌啶、氯／溴代乙酸酯和X投料列项三处异文仍需在专业核译中保留并解释。</li><li>第117491号说明书的收率基准、原料与样品纯度未明；书中证书书影不与独立原件混称。</li><li>I、V原刊“计算MR”的常数和真实测量不确定度未说明，V残差原因尚不确定；不静默更改原值。</li><li>M0噁唑酮模型仍为暂停的阶段档案，完整曲率资格未闭合，不能承担合格势垒、机理或原文定性反应性解释。</li></ul></div><div class=\"future-work\" id=\"ai-a01-future\"><h3>未来设想（尚未开展）</h3><ul><li>先追查同一成果的其他原始记录，厘清收率和物性基准，并完成专业译校与结构签认。</li><li>未来若考虑现代模型或实验，须另行明确具体对象、可检验量和先行研究；这里不把候选解释写成已完成发现，也不恢复M0计算。</li></ul></div><div class=\"prior-work\" aria-label=\"平台AI辅助文献核校\"><h3>平台AI辅助文献核校</h3><article class=\"result-evidence\" id=\"a01-literature-nitrogen\" data-review-status=\"review_required\" data-release-eligible=\"false",
+      "new": "\n<article class=\"result-evidence\" data-release-eligible=\"false\" data-review-status=\"review_required\" id=\"a01-literature-nitrogen"
+    },
+    {
+      "old": "class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a01-literature-nitrogen-table-1",
+      "new": "aria-labelledby=\"a01-literature-nitrogen-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0"
+    },
+    {
+      "old": "",
+      "new": "\n<div class=\"history-records\"><h3 id=\"ai-a01-history\">历史原文与作者</h3><article class=\"result-evidence\" id=\"a01-first-report-results\"><p class=\"result-identity\">历史论文记录 · 平台原文核读</p><h4>第一报揭示了哪些六氟丙酮反应？</h4><p>Knunyants、Ch’en Ch’ing-yun（陈庆云）、Gambaryan在1960年第一报中，把六氟丙酮反应组织为可继续转化和鉴定的产物体系。三位作者同属苏联科学院元素有机化合物研究所；原文未列个人分工，不按署名顺序推定贡献比例。</p><p class=\"table-note\">宽表可横向滑动，查看完整列。</p><div aria-labelledby=\"a01-first-report-results-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0\"><table><caption id=\"a01-first-report-results-table-1\">反应、鉴定证据与原文位置</caption><thead><tr><th scope=\"col\">研究内容</th><th scope=\"col\">原文观察与证据</th><th scope=\"col\">英译本位置</th></tr></thead><tbody><tr><th scope=\"row\">醇加成产物与缩酮的不同稳定性</th><td>六氟丙酮与醇形成半缩酮，受热可分解回原反应物；转为对称或不对称缩酮后，原文记录其在所述酸、碱与苯胺处理中的不同稳定性。</td><td>p647讨论与结构式；p650实验段</td></tr><tr><th scope=\"row\">炔基有机镁加成与二醇构建</th><td>炔基有机镁试剂加成得到炔醇；使用双镁衍生物及后续偶联、与丙酮反应，分别构建对称或不对称含氟二醇。</td><td>p647–648结构式I–IV；p651相关实验</td></tr><tr><th scope=\"row\">羟基酮VII的C–C裂解与产物鉴定</th><td>羟基酮VII热分解得到六氟丙酮与苯乙酮；实验段分别以六氟丙酮氨基脲腙及苯乙酮二硝基苯腙与已知样品混熔无降点支持鉴定。</td><td>p648讨论、VII结构及裂解图；p651末段的两项混熔记录</td></tr><tr><th scope=\"row\">β-羟基酸、酯及衍生转化</th><td>Reformatskii型反应得到β-羟基酯VIII，再经水解等转化与已知酸IX、酰胺相关联；文中另列丙二酸及丙二酸酯相关产物。</td><td>p649讨论及VIII–X结构式；p652 VIII、IX、X实验段</td></tr></tbody></table>"
+    },
+    {
+      "old": "",
+      "new": "<p class=\"scientific-meaning\"><b>科学意义：</b>原作者以产物转化、衍生物鉴定和未成功反应共同刻画含氟羰基化学；平台的贡献是把讨论、结构与实验记录对应起来，让后人能逐项追读这些开拓性工作。</p><ul class=\"result-limits\"><li>上述是历史实验记录的释读，不是平台新实验。混熔鉴定支持产物身份，不能单独证明唯一微观路径；原文稳定性和未反应结论各限于所试对象与条件。</li></ul><div class=\"result-sources\"><b>原文与结果</b><p class=\"links\"><a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n100\">第一报英译本 p.647（全文起页） →</a><a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n103\">p.650：醇衍生物及单体用途提议 →</a><a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n104\">p.651：二醇及裂解鉴定 →</a><a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n105\">p.652：酸酯、双酚与分析数据 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A01_FIRST_REPORT_zh-CN.md\">原文定位与中文释读 →</a></p></div></article><article class=\"result-evidence\" id=\"a01-bpaf-original\"><p class=\"result-identity\">两份独立历史记录</p><h4>双酚AF：论文与发明说明书分别记载了什么？</h4><p>第一报把六氟丙酮反应延伸至二酚的制备与鉴定。第117491号文书为发明人证书说明书；其网页镜像、书中收录的授予证书书影和独立证书原件是不同材料。</p><p class=\"table-note\">宽表可横向滑动，查看完整列。</p><div aria-labelledby=\"a01-bpaf-original-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0\"><table><caption id=\"a01-bpaf-original-table-1\">原值照录，保持各自实验身份</caption><thead><tr><th scope=\"col\">材料与对象</th><th scope=\"col\">产物质量</th><th scope=\"col\">原文收率</th><th scope=\"col\">原文熔点</th><th scope=\"col\">原文记录</th></tr></thead><tbody><tr><th scope=\"row\">第一报：双酚AF（XI）</th><td>29 g</td><td>90.5%</td><td>161–162°C</td><td>p.652；结构见p.649</td></tr><tr><th scope=\"row\">第117491号说明书：双酚AF</th><td>21.7 g</td><td>98%</td><td>161–162°C</td><td>单例说明书原图</td></tr><tr><th scope=\"row\">第一报：邻甲酚对应二酚（XII）</th><td>10.9 g</td><td>91%</td><td>134–135°C</td><td>p.652；结构见p.650</td></tr></tbody></table></div><p class=\"table-note\">XI原文元素分析Found：C 53.68%、H 2.98%、F 34.13%；Calculated：C 53.57%、H 2.97%、F 33.92%（p.652）。这两行原值不由平台现代原子量回算值替换。</p><p class=\"scientific-meaning\"><b>科学意义：</b>这些记录直接显示原团队从全氟酮反应走向含氟二酚制备，并用熔点与元素分析等支持产物鉴定；它们比单一历史评价更具体地呈现学术贡献。</p><ul class=\"result-limits\"><li>29 g／90.5%与21.7 g／98%不能合并成同一次实验，也不能仅据收率数字比较工艺优劣。XII是另一种甲基取代产物。</li><li>原作者提出XI、XII可作聚酯、聚氨酯等的潜在单体（p.650）；该提议不能写成该文已经测得聚合材料性能或实现产业采用。</li></ul><div class=\"result-sources\"><b>原文与结果</b><p class=\"links\"><a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n105\">p.652：酸酯、双酚与分析数据 →</a><a href=\"https://poleznayamodel.ru/patent/11/117491.html\">第117491号说明书镜像 →</a><a href=\"https://img.poleznayamodel.ru/img_pat/357/3573210.jpg\">说明书原图镜像 →</a><a href=\"../topics/early-fluoroketones/index.html#record-inventor-certificate\">证书书影与文书身份说明 →</a></p></div></article><details class=\"record-archive\"><summary>查阅其他文献、保存的数据与阶段档案</summary><div class=\"record-grid\"><div class=\"record\"><h4>历史原文与材料</h4><p>第一报英译本、两篇Doklady原页与第117491号说明书共同呈现原报数据、具体化学贡献和共同署名。关键结构转录、收率基准与独立证书细节仍不能由现有材料完全说明；这是对既有历史成果的资料展开，不作为平台新的科学发现。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/README.md\">早期原文与分支研究说明 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A01_FIRST_REPORT_zh-CN.md\">第一报全文核读范围与历史证据 →</a><a href=\"../topics/early-fluoroketones/index.html#a01-primary-records\">双酚AF两份制备记录与共同署名 →</a></p></div><div class=\"record\"><h4>计量重建：双酚AF制备记录</h4><p>在明确原料身份、原子量和净计量假设下重建第117491号说明书质量—收率账本；原98%收率基准仍未解释。论文实例与说明书分别登记，不修正原文质量或认定样品纯度。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/bisphenol-af-yield/README.md\">计量假设、结果与未解残差 →</a></p></div><div class=\"record\"><h4>物性复核：指定衍生物折射性质</h4><p>已根据1960年133卷原文的折射率、相对密度及质量约定重建指定衍生物的摩尔折射，保留残差、温度条件与原文异文；这项工作不验证双酚AF结构、收率或性能。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/molar-refraction/README.md\">物性重建与适用范围 →</a></p></div><div class=\"record\"><h4>现代噁唑酮模型的阶段记录</h4><p>已有受限模型与CF₃底物五点精度诊断阶段档案；完整曲率资格尚未闭合，尚不能解释原文CF₃／CH₃与苯胺的定性反应性差异，没有合格势垒排序或机制结论。该模型工作仍暂停。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/oxazolone-model/README.md\">模型范围与阶段状态 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/oxazolone-model/cf3-tight-gradient-diagnosis-20261113-v1/results-v1/RESULTS_zh-CN.md\">既有五点诊断阶段报告 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/research/a01/public-progress.current.json\">阶段进展登记入口 →</a></p></div></div></details></div>\n<div class=\"pending-work\" id=\"ai-a01-pending\"><h3>证据范围与待核事项</h3><ul><li>第一报的吡啶／哌啶、氯／溴代乙酸酯和X投料列项三处异文仍需在专业核译中保留并解释。</li><li>第117491号说明书的收率基准、原料与样品纯度未明；书中证书书影不与独立原件混称。</li><li>I、V原刊“计算MR”的常数和真实测量不确定度未说明，V残差原因尚不确定；不静默更改原值。</li><li>现代噁唑酮模型保留已完成的阶段档案，完整曲率资格未闭合，不能承担合格势垒、机理或原文定性反应性解释。</li></ul></div>\n<div class=\"future-work\" id=\"ai-a01-future\"><h3>后续设想（尚未开展）</h3><ul><li>先追查同一成果的其他原始记录，厘清收率和物性基准，并完成专业译校与结构签认。</li><li>未来若考虑现代模型或实验，须另行明确具体对象、可检验量和先行研究；这里不把候选解释写成已完成发现，相关计算仍暂停。</li></ul></div>\n"
+    },
+    {
+      "old": "史料与成果入口",
+      "new": "历史专题与文献"
+    },
+    {
+      "old": "",
+      "new": "</a><a href=\"#a01-bpaf-original\">六氟丙酮和双酚AF的原报用量"
+    },
+    {
+      "old": "八条成果线",
+      "new": "研究"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "class=\"research-line\" id=\"ai-a02\" aria-labelledby=\"ai-a02-title\"><span class=\"status\">研究资料与问题</span>",
+      "new": "aria-labelledby=\"ai-a02-title\" class=\"research-line\" id=\"ai-a02\">\n"
+    },
+    {
+      "old": "<h3>科学问题</h3><p",
+      "new": "\n<p class=\"line-question\""
+    },
+    {
+      "old": "<h3>AI怎样辅助",
+      "new": "\n<nav aria-label=\"A02（含氟单体、氟橡胶与氟油）页内导航\" class=\"result-nav\"><a href=\"#ai-a02-completed\">已完成</a><a href=\"#ai-a02-history\">历史原文与作者</a><a href=\"#ai-a02-pending\">证据范围与待核事项</a><a href=\"#ai-a02-future\">后续设想</a></nav>\n<h3 id=\"ai-a02-completed\">已完成的资料整理"
+    },
+    {
+      "old": "<p>围绕A02（含氟单体、氟橡胶与氟油）成果线关联人物、化学对象、原文与用途；整理已有原刊中的具体转化，核对平台新增引用的转录和解释。历史成果与平台AI整理分别呈现",
+      "new": "\n<p class=\"result-summary\">1980年论文的中文摘要写「乙二胺」，正文实验、反应式和英文摘要对应二乙胺。平台逐处登记两种写法，也按结构核对了中英文记述中的化合物编号及产物"
+    },
+    {
+      "old": "<h3>已有资料与结果</h3><div class=\"record-grid\"><div class=\"record\"><h4>成果主线：单体、氟橡胶与氟油</h4><p>六氟丙烯来源与低温分离、氟橡胶2号和3号研制，以及调聚氟溴陀螺油从研究室到实验厂生产的接续，共同构成这条成果线；陈庆云与合作者的分工分别呈现。</p><p class=\"links\"><a href=\"../topics/fluoromonomers/index.html#a02-monomers\">单体与低温分离 →</a><a href=\"../topics/fluoromonomers/index.html#a02-materials\">氟橡胶研究接续 →</a><a href=\"../topics/fluoromonomers/index.html#record-fluorinated-oils\">调聚氟溴油与合作 →</a></p></div><div class=\"record\"><h4>原作者的后续调聚研究</h4><p>1980年《化学学报》原刊记录了两类调聚产物、主要加成方向、光谱与化学转化关联。具体研究及原报数据归陈庆云、马振中、蒋锡夔、张元发、贾世茂；与早期航天氟溴油分别介绍。</p><p class=\"links\"><a href=\"../topics/fluoromonomers/index.html#a02-vdf-1980\">原刊观察与转化 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A02_ACADEMIC_ACHIEVEMENTS_zh-CN.md\">学术贡献与参考资料 →</a></p></div><div class=\"record\"><h4>平台AI整理的性质</h4><p>平台整理人物—对象—原文—用途的对应，并保存指定原文字样和结构编号的文献对照。这是对既有历史成果的资料展开，不属于超过原作者工作的新科学发现，也不作为历史成果成立的前置认证。</p><p class=\"links\"><a href=\"../topics/fluoromonomers/index.html#a02-team-records\">合作分工 →</a><a href=\"../topics/fluoromonomers/index.html#a02-ai-materials\">AI整理与历史成果的关系 →</a></p></div></div><h3>科学边界</h3><ul><li>历史研究沿成果线与机构资料呈现，原作者成果归原作者；1号前期工作、陈先生加入后的单体任务及2号／3号材料工作分别介绍。</li><li>早期调聚氟溴油、其他团队全氟烃油、后来的氟氯液体和1980年具体调聚产物分别评价；不自行补配历史牌号的现代商品对应、组成比例或性能指标。</li><li>平台文献整理不作新增实验、结构或机理验证；原文观察和原作者解释分开，新增释读保持review_required、release_eligible=false，M0继续暂停。</li></ul><p><b>下一步先补的证据：</b>围绕代表成果完善人物—化学对象—原文—用途的资料关联；新增引用按原文范围说明，不以重复核验取代学术内容。</p><p><b>候选后续问题：</b>若后续拟开展现代模型或实验，应先限定具体材料与可检验问题，并与原作者工作比较；当前没有启动新计算或实验。</p><div class=\"prior-work\" aria-label=\"平台AI辅助文献核校\"><h3>平台AI辅助文献核校</h3><article class=\"result-evidence\" id=\"a02-literature-transcription\" data-review-status=\"review_required\" data-release-eligible=\"false",
+      "new": "\n<article class=\"result-evidence\" data-release-eligible=\"false\" data-review-status=\"review_required\" id=\"a02-literature-transcription"
+    },
+    {
+      "old": "class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a02-literature-transcription-table-1",
+      "new": "aria-labelledby=\"a02-literature-transcription-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0"
+    },
+    {
+      "old": "<article class=\"result-evidence\" id=\"a02-literature-products\" data-review-status=\"review_required\" data-release-eligible=\"false",
+      "new": "\n<article class=\"result-evidence\" data-release-eligible=\"false\" data-review-status=\"review_required\" id=\"a02-literature-products"
+    },
+    {
+      "old": "class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a02-literature-products-table-1",
+      "new": "aria-labelledby=\"a02-literature-products-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0"
+    },
+    {
+      "old": "",
+      "new": "\n<div class=\"history-records\"><h3 id=\"ai-a02-history\">历史原文与作者</h3><div class=\"record-grid\"><div class=\"record\"><h4>成果主线：单体、氟橡胶与氟油</h4><p>六氟丙烯来源与低温分离、氟橡胶2号和3号研制，以及调聚氟溴陀螺油从研究室到实验厂生产的接续，共同构成这条成果线；陈庆云与合作者的分工分别呈现。</p><p class=\"links\"><a href=\"../topics/fluoromonomers/index.html#a02-monomers\">单体与低温分离 →</a><a href=\"../topics/fluoromonomers/index.html#a02-materials\">氟橡胶研究接续 →</a><a href=\"../topics/fluoromonomers/index.html#record-fluorinated-oils\">调聚氟溴油与合作 →</a></p>"
+    },
+    {
+      "old": "",
+      "new": "<div class=\"record\"><h4>原作者的后续调聚研究</h4><p>1980年《化学学报》原刊记录了两类调聚产物、主要加成方向、光谱与化学转化关联。具体研究及原报数据归陈庆云、马振中、蒋锡夔、张元发、贾世茂；与早期航天氟溴油分别介绍。</p><p class=\"links\"><a href=\"../topics/fluoromonomers/index.html#a02-vdf-1980\">原刊观察与转化 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A02_ACADEMIC_ACHIEVEMENTS_zh-CN.md\">学术贡献与参考资料 →</a></p></div></div></div>\n<div class=\"pending-work\" id=\"ai-a02-pending\"><h3>证据范围与待核事项</h3><ul><li>历史研究沿成果线与机构资料呈现，原作者成果归原作者；1号前期工作、陈先生加入后的单体任务及2号／3号材料工作分别介绍。</li><li>早期调聚氟溴油、其他团队全氟烃油、后来的氟氯液体和1980年具体调聚产物分别评价；不自行补配历史牌号的现代商品对应、组成比例或性能指标。</li><li>平台文献整理不作新增实验、结构或机理验证；原文观察和原作者解释分开，平台新增释读仍待专业审阅。</li></ul></div>\n<div class=\"future-work\" id=\"ai-a02-future\"><h3>后续设想（尚未开展）</h3><p>如进一步研究早期单体分离或材料物性，可先取得对应的试制、装置和样品记录。</p></div>\n"
+    },
+    {
+      "old": "史料与成果入口",
+      "new": "历史专题与文献"
+    },
+    {
+      "old": "八条成果线",
+      "new": "研究"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "class=\"research-line\" id=\"ai-a03\" aria-labelledby=\"ai-a03-title\"><span class=\"status\">研究资料与问题</span>",
+      "new": "aria-labelledby=\"ai-a03-title\" class=\"research-line\" id=\"ai-a03\">\n"
+    },
+    {
+      "old": "<h3>科学问题</h3><p",
+      "new": "\n<p class=\"line-question\""
+    },
+    {
+      "old": "<h3>AI怎样辅助</h3><p>围绕A03（全氟叔丁基（PFtB）化学）成果线关联人物、化合物、原论文和学术贡献；对平台新增引用核对原文与转录。已保存的数值工作限于原表波长差、波数蓝移与假定扰动诊断，历史成果归原作者。</p><nav class=\"result-nav\" aria-label=\"A03（全氟叔丁基（PFtB）化学）研究状态",
+      "new": "\n<nav aria-label=\"A03（全氟叔丁基（PFtB）化学）页内导航\" class=\"result-nav"
+    },
+    {
+      "old": "工作",
+      "new": ""
+    },
+    {
+      "old": " · ",
+      "new": "<a href=\"#ai-a03-history\">历史原文与作者</a>"
+    },
+    {
+      "old": "适用范围与科学边界",
+      "new": "证据范围与待核事项"
+    },
+    {
+      "old": " · ",
+      "new": ""
+    },
+    {
+      "old": "未来",
+      "new": "后续"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "工作：原文与数据",
+      "new": "的原文核读与数值"
+    },
+    {
+      "old": "<ul><li>已转录1966年论文表1的10个波长记录；9个配对记录形成下列6项位移，另一条CCl₄记录不属于此配对任务。</li><li>已用固定公式保存波长差、波数蓝移及假定有界扰动诊断。单位换算与敏感性分析属于平台数值重放，不是独立光谱实验。</li></ul>",
+      "new": "\n<p class=\"result-summary\">从原表10条波长记录中取9条可配对记录，换算得到三种碘代物在乙醇和乙醚中的六项位移。两种换算尺度保留相同的名义排序。峰位的真实测量不确定度仍缺直接资料。</p>\n"
+    },
+    {
+      "old": "class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a03-shift-results-table-1",
+      "new": "aria-labelledby=\"a03-shift-results-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a03-sensitivity-results-table-1",
+      "new": "aria-labelledby=\"a03-sensitivity-results-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0"
+    },
+    {
+      "old": "<details class=\"record-archive\"><summary>专业记录与完整数据</summary><div class=\"record-grid\"><div class=\"record\"><h4>历史成果与合作脉络</h4><p>结合历史研究与1966年原论文，介绍全氟叔丁基卤化物的制备和结构研究、亲核试剂作用下的反应行为、光谱与诱导效应讨论，并分别说明陈庆云、蒋锡夔、陈秉启、梁梦兰的合作。采用Krespan方法与团队随后开展的研究分开归属；这些是原作者的成果，平台新增的是资料整理。</p><p class=\"links\"><a href=\"../pftb/index.html\">A03（全氟叔丁基（PFtB）化学）：成果、合作与参考资料 →</a></p></div><div class=\"record\"><h4>原表数值与实验条件</h4><p>1966年原表包含10个波长记录，其中9个配对记录形成6项位移；波长差、波数蓝移与有界扰动诊断属于同批原表数值重放。论文记载紫外仪器为Unicam SP-500；20°C注明于核磁共振测量，不能移作紫外温度。这些整理没有补出未知的实验条件或真实不确定度。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/results/REPLAY_REPORT_zh-CN.md\">PF1966-UV-T1数值重放报告 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/data/pftb1966_table1.csv\">原表转录数据 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/results/pftb1966-uv-replay.json\">既有重放结果 →</a><a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/Y1966/V32/I1/18\">1966原刊：表1见印刷21页，仪器见24页 →</a></p></div></div></details><div class=\"pending-work\" id=\"ai-a03-pending\"><h3>适用范围与科学边界</h3><ul><li>平台保存的是原表转录及数值重放；未重新测量光谱、重建完整谱线或进行峰拟合。</li><li>真实峰位不确定度及对应表1的UV温度、浓度和光程不能由现有整理恢复；Unicam SP-500为紫外仪器，20°C属于NMR。显示舍入诊断不是实验误差。</li><li>完整碘代物的位移不能直接搬作普适基团常数；不补造CF₃I、C₂F₅I数据，不用六项换算认证反应机理。</li></ul></div><div class=\"future-work\" id=\"ai-a03-future\"><h3>未来设想（尚未开展）</h3><ul><li>若未来开展独立光谱或现代模型研究，应先限定化合物、溶剂和可区分的科学问题，比较已有工作并另定协议；目前仅为设想。</li><li>当前聚焦既有学术成果的呈现与资料整理；M0继续暂停，未启动新的计算或实验。</li></ul></div><div class=\"prior-work\" aria-label=\"平台AI辅助文献核校\"><h3>平台AI辅助文献核校</h3><article class=\"result-evidence\" id=\"a03-literature-uv-method\" data-review-status=\"review_required\" data-release-eligible=\"false",
+      "new": "\n<article class=\"result-evidence\" data-release-eligible=\"false\" data-review-status=\"review_required\" id=\"a03-literature-uv-method"
+    },
+    {
+      "old": "class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a03-literature-uv-method-table-1",
+      "new": "aria-labelledby=\"a03-literature-uv-method-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0"
+    },
+    {
+      "old": "",
+      "new": "\n<div class=\"history-records\"><h3 id=\"ai-a03-history\">历史原文与作者</h3><details class=\"record-archive\"><summary>查阅其他文献、保存的数据与阶段档案</summary><div class=\"record-grid\"><div class=\"record\"><h4>历史成果与合作脉络</h4><p>结合历史研究与1966年原论文，介绍全氟叔丁基卤化物的制备和结构研究、亲核试剂作用下的反应行为、光谱与诱导效应讨论，并分别说明陈庆云、蒋锡夔、陈秉启、梁梦兰的合作。采用Krespan方法与团队随后开展的研究分开归属；这些是原作者的成果，平台新增的是资料整理。</p><p class=\"links\"><a href=\"../pftb/index.html\">A03（全氟叔丁基（PFtB）化学）：成果、合作与参考资料 →</a></p>"
+    },
+    {
+      "old": "",
+      "new": "<div class=\"record\"><h4>原表数值与实验条件</h4><p>1966年原表包含10个波长记录，其中9个配对记录形成6项位移；波长差、波数蓝移与有界扰动诊断属于同批原表数值重放。论文记载紫外仪器为Unicam SP-500；20°C注明于核磁共振测量，不能移作紫外温度。这些整理没有补出未知的实验条件或真实不确定度。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/results/REPLAY_REPORT_zh-CN.md\">PF1966-UV-T1数值重放报告 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/data/pftb1966_table1.csv\">原表转录数据 →</a><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/results/pftb1966-uv-replay.json\">既有重放结果 →</a><a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/Y1966/V32/I1/18\">1966原刊：表1见印刷21页，仪器见24页 →</a></p></div></div></details></div>\n<div class=\"pending-work\" id=\"ai-a03-pending\"><h3>证据范围与待核事项</h3><ul><li>平台保存的是原表转录及数值重放；未重新测量光谱、重建完整谱线或进行峰拟合。</li><li>真实峰位不确定度及对应表1的UV温度、浓度和光程不能由现有整理恢复；Unicam SP-500为紫外仪器，20°C属于NMR。显示舍入诊断不是实验误差。</li><li>完整碘代物的位移不能直接搬作普适基团常数；不补造CF₃I、C₂F₅I数据，不用六项换算认证反应机理。</li></ul></div>\n<div class=\"future-work\" id=\"ai-a03-future\"><h3>后续设想（尚未开展）</h3><ul><li>若未来开展独立光谱或现代模型研究，应先限定化合物、溶剂和可区分的科学问题，比较已有工作并另定协议；目前仅为设想。</li><li>当前聚焦既有学术成果的呈现与资料整理；未启动新的计算或实验。</li></ul></div>\n"
+    },
+    {
+      "old": "史料与成果入口",
+      "new": "历史专题与文献"
+    },
+    {
+      "old": "八条成果线",
+      "new": "研究"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "class=\"research-line\" id=\"ai-a04\" aria-labelledby=\"ai-a04-title\"><span class=\"status\">研究资料与问题</span>",
+      "new": "aria-labelledby=\"ai-a04-title\" class=\"research-line\" id=\"ai-a04\">\n"
+    },
+    {
+      "old": "<h3>科学问题</h3><p",
+      "new": "\n<p class=\"line-question\""
+    },
+    {
+      "old": "<h3>AI怎样辅助",
+      "new": "\n<nav aria-label=\"A04（F-53铬雾抑制剂）页内导航\" class=\"result-nav\"><a href=\"#ai-a04-completed\">已完成</a><a href=\"#ai-a04-history\">历史原文与作者</a><a href=\"#ai-a04-pending\">证据范围与待核事项</a><a href=\"#ai-a04-future\">后续设想</a></nav>\n<h3 id=\"ai-a04-completed\">已完成的资料整理"
+    },
+    {
+      "old": "",
+      "new": "\n<p class=\"result-summary\">1979年原刊表4分列全氟端与末端含氯的两种盐。1982年报道中的节能和费用数字按每吨抑雾剂的测算口径保存。原刊物性和工业报道因此可以各自回查。</p>\n<div class=\"record-grid\"><div class=\"record\" id=\"a04-period-report\"><h4>1982年剪报的数字与使用口径</h4>"
+    },
+    {
+      "old": "围绕A04（F-53铬雾抑制剂）成果线关联研制、工程协作、工业应用和原论文；对平台新增引用检查人物、单位、年份与数字转录。剪报测算、原刊合成研究和原作者回顾分别标明，历史贡献不以平台重复核验为成立前提",
+      "new": "已按已有剪报核读铬雾逸出量“降低一千倍”、节约铬酸20%以上，以及每用一吨F53节电1,800万度、电费和铬酸费合计344万元的报道测算。没有把这些数字改为年效益、具体工厂的复测结果或当前安全性结论；资料整理没有重做厂试"
+    },
+    {
+      "old": "h3>已有资料与结果",
+      "new": "p class=\"links\"><a href=\"../topics/f53/index.html#a04-1982-reported-figures\">1982年同期报道中的数据与测算 →</a></p></div><div class=\"record\" id=\"a04-paper-credits\"><h4>原刊、集体署名与分析协作</h4><p>已有1979年原刊315–324页核读登记，324为同篇英文摘要，署名“全氟磺酸组”；323页致谢所内质谱组及上海医药工业研究院核磁组的分析协作。将其与2001年陈庆云的回顾摘要关联，展示产品研制与基础研究的联系。合成、表征与分析协作不替代工业效果试验，也不由集体署名分派个人发明份额。</p><p class=\"links\"><a href=\"../topics/f53/index.html#a04-science\">合成新方法带动基础研究 →</a></p></div></div>\n<div class=\"history-records\"><h3 id=\"ai-a04-history\">历史原文与作者"
+    },
+    {
+      "old": "<div class=\"record\"><h4>1982年剪报的数字与使用口径</h4><p>已按已有剪报核读铬雾逸出量“降低一千倍”、节约铬酸20%以上，以及每用一吨F53节电1,800万度、电费和铬酸费合计344万元的报道测算。没有把这些数字改为年效益、具体工厂的复测结果或当前安全性结论；资料整理没有重做厂试。</p><p class=\"links\"><a href=\"../topics/f53/index.html#a04-1982-reported-figures\">1982年同期报道中的数据与测算 →</a></p></div><div class=\"record\"><h4>原刊、集体署名与分析协作</h4><p>已有1979年原刊315–324页核读登记，324为同篇英文摘要，署名“全氟磺酸组”；323页致谢所内质谱组及上海医药工业研究院核磁组的分析协作。将其与2001年陈庆云的回顾摘要关联，展示产品研制与基础研究的联系。合成、表征与分析协作不替代工业效果试验，也不由集体署名分派个人发明份额。</p><p class=\"links\"><a href=\"../topics/f53/index.html#a04-science\">合成新方法带动基础研究 →</a></p>",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "\n<div class=\"pending-work\" id=\"ai-a04-pending\">"
+    },
+    {
+      "old": "资料整理的适用范围",
+      "new": "证据范围与待核事项"
+    },
+    {
+      "old": "",
+      "new": "</div>\n<div class=\"future-work\" id=\"ai-a04-future\"><h3>后续设想（尚未开展）</h3>"
+    },
+    {
+      "old": "<b>资料整理的下一步：</b>围绕已有具体成果和合作故事完善解释与原文关联，只核对平台新增引用；专业核查记录留在本地，不作为公开研究主线",
+      "new": "如比较历史产品批次与后续环境研究对象，应先取得生产配方、批次记录及可比的测量资料"
+    },
+    {
+      "old": "p><b>候选后续问题：</b>若未来开展独立研究，须先明确具体化合物、工况、已有工作与可检验问题，另行论证方法；当前没有启动新实验或计算，M0继续暂停。</p>",
+      "new": "/div>\n"
+    },
+    {
+      "old": "史料与成果入口",
+      "new": "历史专题与文献"
+    },
+    {
+      "old": "八条成果线",
+      "new": "研究"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "class=\"research-line\" id=\"ai-a05\" aria-labelledby=\"ai-a05-title\"><span class=\"status\">研究资料与问题</span>",
+      "new": "aria-labelledby=\"ai-a05-title\" class=\"research-line\" id=\"ai-a05\">\n"
+    },
+    {
+      "old": "<h3>科学问题</h3><p",
+      "new": "\n<p class=\"line-question\""
+    },
+    {
+      "old": "<h3>AI怎样辅助",
+      "new": "\n<nav aria-label=\"A05（制冷剂与配套技术）页内导航\" class=\"result-nav\"><a href=\"#ai-a05-completed\">已完成</a><a href=\"#ai-a05-history\">历史原文与作者</a><a href=\"#ai-a05-pending\">证据范围与待核事项</a><a href=\"#ai-a05-future\">后续设想</a></nav>\n<h3 id=\"ai-a05-completed\">已完成的资料整理"
+    },
+    {
+      "old": "<p>关联A05（制冷剂与配套技术）成果线、原刊和工艺文书，整理化学对象、合成与应用环节、合作署名及原报数量口径",
+      "new": "\n<p class=\"result-summary\">核对了两份公开工艺说明书的实例、发明人和原报字段。组成含量与产率或收率分列，说明书中图式、表头与正文的写法差异保留在对照中"
+    },
+    {
+      "old": "<h3>已有资料与结果</h3><div class=\"record-grid\"><div class=\"record\"><h4>成果主线：合成、连续中试与配套应用</h4><p>F-115两条制备路线与F-502试配、HFC-134a液相连续中试、配套冷冻机油和整机协作共同构成这条成果线。30吨级沿用中试表述；1992年12月50台冰箱、四种类型30多个润滑油分别保留原记录的对象和数量。研究与工程合作按书中明确角色介绍。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A05_ACADEMIC_ACHIEVEMENTS_zh-CN.md\">具体学术贡献与合作分工 →</a></p></div><div class=\"record\"><h4>原刊与专利：各按文书保存贡献归属</h4><p>1978年《五氟氯乙烷合成简法》原刊集体署“致冷剂小组”，提供F-115制备研究记录。两份工艺说明书分别列林永达／梁与达、吴永明／林永达为发明人；陈先生的项目贡献与这些文书署名分别呈现。实例和文字对照保留在下方专业记录中。</p><p class=\"links\"><a href=\"https://sioc-journal.cn/Jwk_hxxb/EN/abstract/abstract342568.shtml\">1978年原刊官方题录 →</a><a href=\"https://patents.google.com/patent/CN1075708A/zh\">CN1075708A公开说明书 →</a><a href=\"https://patents.google.com/patent/CN1308043A/zh\">CN1308043A公开说明书 →</a></p></div><div class=\"record\"><h4>环境关切与资料整理的范围</h4><p>新增介绍沿用1998年林永达、陈庆云合著综述的官方目录与摘要，说明替代物研究与臭氧层保护的联系。平台将成果线与新增引用关联，区分署名与解释范围；历史技术成效归原团队，未新增实验、中试、量化计算或机理验证。</p><p class=\"links\"><a href=\"https://manu56.magtech.com.cn/progchem/CN/volumn/volumn_1306.shtml\">1998年综述官方目录与摘要 →</a></p></div></div><h3>资料整理的适用范围</h3><ul><li>F-115组分、F-502混合工质、HFC-134a及配套润滑油分别介绍；原团队的制备、中试与装机记录，和平台本轮资料整理分别呈现。</li><li>30吨级不改写为年产能力，50台冰箱及润滑油种类不外推长期性能或市场规模；工艺文书核读不授予介质相态或完整机理资格。</li></ul><p><b>资料整理的下一步：</b>沿A05（制冷剂与配套技术）成果线继续解释合成路线、连续工艺、配套材料和应用合作之间的学术联系；新增引用按其实际支持范围整理，专业记录保留原报数据。</p><p><b>候选后续问题：</b>未来如开展AI辅助工艺或配套性能研究，应另行限定材料、工况和可比较指标，并制定独立研究协议；目前仅作设想。</p><div class=\"prior-work\" aria-label=\"平台AI辅助文献核校\"><h3>平台AI辅助文献核校</h3><article class=\"result-evidence\" id=\"a05-literature-technical-text\" data-review-status=\"review_required\" data-release-eligible=\"false",
+      "new": "\n<article class=\"result-evidence\" data-release-eligible=\"false\" data-review-status=\"review_required\" id=\"a05-literature-technical-text"
+    },
+    {
+      "old": "class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a05-literature-technical-text-table-1",
+      "new": "aria-labelledby=\"a05-literature-technical-text-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0"
+    },
+    {
+      "old": "",
+      "new": "\n<div class=\"history-records\"><h3 id=\"ai-a05-history\">历史原文与作者</h3><div class=\"record-grid\"><div class=\"record\"><h4>成果主线：合成、连续中试与配套应用</h4><p>F-115两条制备路线与F-502试配、HFC-134a液相连续中试、配套冷冻机油和整机协作共同构成这条成果线。30吨级沿用中试表述；1992年12月50台冰箱、四种类型30多个润滑油分别保留原记录的对象和数量。研究与工程合作按书中明确角色介绍。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A05_ACADEMIC_ACHIEVEMENTS_zh-CN.md\">具体学术贡献与合作分工 →</a></p>"
+    },
+    {
+      "old": "",
+      "new": "<div class=\"record\"><h4>原刊与专利：各按文书保存贡献归属</h4><p>1978年《五氟氯乙烷合成简法》原刊集体署“致冷剂小组”，提供F-115制备研究记录。两份工艺说明书分别列林永达／梁与达、吴永明／林永达为发明人；陈先生的项目贡献与这些文书署名分别呈现。实例和文字对照保留在下方专业记录中。</p><p class=\"links\"><a href=\"https://sioc-journal.cn/Jwk_hxxb/EN/abstract/abstract342568.shtml\">1978年原刊官方题录 →</a><a href=\"https://patents.google.com/patent/CN1075708A/zh\">CN1075708A公开说明书 →</a><a href=\"https://patents.google.com/patent/CN1308043A/zh\">CN1308043A公开说明书 →</a></p></div><div class=\"record\"><h4>环境关切与资料整理的范围</h4><p>新增介绍沿用1998年林永达、陈庆云合著综述的官方目录与摘要，说明替代物研究与臭氧层保护的联系。平台将成果线与新增引用关联，区分署名与解释范围；历史技术成效归原团队，未新增实验、中试、量化计算或机理验证。</p><p class=\"links\"><a href=\"https://manu56.magtech.com.cn/progchem/CN/volumn/volumn_1306.shtml\">1998年综述官方目录与摘要 →</a></p></div></div></div>\n<div class=\"pending-work\" id=\"ai-a05-pending\"><h3>证据范围与待核事项</h3><ul><li>F-115组分、F-502混合工质、HFC-134a及配套润滑油分别介绍；原团队的制备、中试与装机记录，和平台本轮资料整理分别呈现。</li><li>30吨级不改写为年产能力，50台冰箱及润滑油种类不外推长期性能或市场规模；工艺文书核读不授予介质相态或完整机理资格。</li></ul></div>\n<div class=\"future-work\" id=\"ai-a05-future\"><h3>后续设想（尚未开展）</h3><p>若做工艺或配套性能比较，可先核对同一工况下的组成、设备运行与冷冻机油数据。</p></div>\n"
+    },
+    {
+      "old": "史料与成果入口",
+      "new": "历史专题与文献"
+    },
+    {
+      "old": "八条成果线",
+      "new": "研究"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "class=\"research-line\" id=\"ai-a06\" aria-labelledby=\"ai-a06-title\"><span class=\"status\">研究资料与问题</span>",
+      "new": "aria-labelledby=\"ai-a06-title\" class=\"research-line\" id=\"ai-a06\">\n"
+    },
+    {
+      "old": "<h3>科学问题</h3><p",
+      "new": "\n<p class=\"line-question\""
+    },
+    {
+      "old": "<h3>AI怎样辅助",
+      "new": "\n<nav aria-label=\"A06（磺酸酯、二氟卡宾与三氟甲基化）页内导航\" class=\"result-nav\"><a href=\"#ai-a06-completed\">已完成</a><a href=\"#ai-a06-history\">历史原文与作者</a><a href=\"#ai-a06-pending\">证据范围与待核事项</a><a href=\"#ai-a06-future\">后续设想</a></nav>\n<h3 id=\"ai-a06-completed\">已完成的资料整理"
+    },
+    {
+      "old": "",
+      "new": "\n<p class=\"result-summary\">已把三项断键实例的结构、条件及原报产物按篇对应。MFSDA甲酯与TFDA硅酯的用途、方法出处和核查署名分别列示，已有机理研究另列作者和出处。</p>\n<article class=\"result-evidence\" data-release-eligible=\"false\" data-review-status=\"review_required\" id=\"a06-literature-bond-cleavage\"><h4>原刊中三项具体断键记录</h4>"
+    },
+    {
+      "old": "围绕A06（磺酸酯、二氟卡宾与三氟甲基化）成果线关联具体反应、试剂结构与合作角色；核对新增引用，保留原刊数据、原作者解释及已有方法核查的范围",
+      "new": "<b>历史原文：</b>1982系列IV署陈庆云、朱蓉仙、李宗珍、王珊娣、黄维垣；1982通讯与1983系列X各署陈庆云、朱士正。原作者比较不同磺酸酯与亲核试剂反应中的C–O／S–O断裂"
+    },
+    {
+      "old": "h3>已有资料与结果",
+      "new": "p><b>平台AI核校：</b>已为三个代表实例建立本篇结构定义、介质、原报条件与产物的对应。二乙二醇与DG（二乙二醇二甲醚）分别记录，各篇编号不混用。</p><div aria-labelledby=\"a06-literature-bond-cleavage-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0\"><table><caption id=\"a06-literature-bond-cleavage-table-1\">原刊中三项具体断键记录：原文对照</caption><thead><tr><th scope=\"col\">原刊与本篇实例</th><th scope=\"col\">与比较有关的原报对象/条件</th><th scope=\"col\">原报结果与解释层级</th><th scope=\"col\">原页定位</th></tr></thead><tbody><tr><th scope=\"row\">CQ-H07，1982系列IV，1a</th><td>KI／二乙二醇；70°C、12.5 h</td><td>2a=HCF2CF2CH2I，原报97%；原作者归为C–O断裂。</td><td>337–338定义；348实验（PDF1–2、12）</td></tr><tr><th scope=\"row\">CQ-H08，1982通讯，2a</th><td>催化量卤离子；文中KF／DG=二乙二醇二甲醚，−50°C实例</td><td>原报磺酰氟与酰氟，正文称可定量分解；归为S–O断裂，不补造所选行未列的独立收率。</td><td>670式(2)、671反应表及解释（PDF1–2）</td></tr><tr><th scope=\"row\">CQ-H16，1983系列X，1b</th><td>少量KF／DG；先−70°C、2 h未反应，随后−60±5°C、3.5 h作用完全（均原报GC观察）</td><td>3b酰氟90%、2b磺酰氟93%，归为S–O断裂；本篇产品2/3不等同通讯3/4编号。</td><td>1044定义、1054实验（PDF1、11）</td></tr></tbody></table></div><p class=\"scientific-meaning\"><b>证据的意义：</b>原文的可对照贡献是：具体酯基结构和反应条件与不同断键产物关联。原作者提出的α-F／β-醚键“屏蔽”及进攻硫解释可按原作者观点介绍，但不能替代独立机理证据。</p><ul class=\"result-limits\"><li>这是有原页定位的历史实验报告核读；所列收率属于原作者，本平台未重复制备、重新鉴定全套谱图或开展DFT。三例不构成全部多氟/全氟酯的普适断键规律；1054页温度计未校正，不新增温度不确定度资格。2003硅酯／二氟卡宾与2010甲酯／甾体三氟甲基化仍分开，旧方法核读登记不写成本轮新增签认。</li></ul><p class=\"table-note\">来源ID：CQ-H07、CQ-H08、CQ-H16</p><p class=\"links\"><a href=\"../topics/perfluorosulfonates/index.html\">磺酸酯历史专题与原刊题录 →</a></p></article>\n<div class=\"history-records\"><h3 id=\"ai-a06-history\">历史原文与作者"
+    },
+    {
+      "old": "",
+      "new": "</div>\n<div class=\"pending-work\" id=\"ai-a06-pending\">"
+    },
+    {
+      "old": "资料整理的适用范围",
+      "new": "证据范围与待核事项"
+    },
+    {
+      "old": "",
+      "new": "</div>\n<div class=\"future-work\" id=\"ai-a06-future\"><h3>后续设想（尚未开展）</h3>"
+    },
+    {
+      "old": "<b>资料整理的下一步：</b>继续解释具体结构、反应问题和合作研究之间的学术联系；新增引用按原文能够支持的范围呈现，原报实例与已有先行研究分别保留",
+      "new": "如进一步比较机理解释，可先明确试剂和底物，并与已发表的机理研究逐项对照"
+    },
+    {
+      "old": "<p><b>候选后续问题：</b>未来如提出AI辅助研究，应先限定具体实体、反应条件与可检验问题，并与已有理论工作比较；当前仅为设想，M0保持暂停。</p><div class=\"prior-work\" aria-label=\"平台AI辅助文献核校\"><h3>平台AI辅助文献核校</h3><article class=\"result-evidence\" id=\"a06-literature-bond-cleavage\" data-review-status=\"review_required\" data-release-eligible=\"false\"><h4>原刊中三项具体断键记录</h4><p><b>历史原文：</b>1982系列IV署陈庆云、朱蓉仙、李宗珍、王珊娣、黄维垣；1982通讯与1983系列X各署陈庆云、朱士正。原作者比较不同磺酸酯与亲核试剂反应中的C–O／S–O断裂。</p><p><b>平台AI核校：</b>已为三个代表实例建立本篇结构定义、介质、原报条件与产物的对应。二乙二醇与DG（二乙二醇二甲醚）分别记录，各篇编号不混用。</p><div class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a06-literature-bond-cleavage-table-1\"><table><caption id=\"a06-literature-bond-cleavage-table-1\">原刊中三项具体断键记录：原文对照</caption><thead><tr><th scope=\"col\">原刊与本篇实例</th><th scope=\"col\">与比较有关的原报对象/条件</th><th scope=\"col\">原报结果与解释层级</th><th scope=\"col\">原页定位</th></tr></thead><tbody><tr><th scope=\"row\">CQ-H07，1982系列IV，1a</th><td>KI／二乙二醇；70°C、12.5 h</td><td>2a=HCF2CF2CH2I，原报97%；原作者归为C–O断裂。</td><td>337–338定义；348实验（PDF1–2、12）</td></tr><tr><th scope=\"row\">CQ-H08，1982通讯，2a</th><td>催化量卤离子；文中KF／DG=二乙二醇二甲醚，−50°C实例</td><td>原报磺酰氟与酰氟，正文称可定量分解；归为S–O断裂，不补造所选行未列的独立收率。</td><td>670式(2)、671反应表及解释（PDF1–2）</td></tr><tr><th scope=\"row\">CQ-H16，1983系列X，1b</th><td>少量KF／DG；先−70°C、2 h未反应，随后−60±5°C、3.5 h作用完全（均原报GC观察）</td><td>3b酰氟90%、2b磺酰氟93%，归为S–O断裂；本篇产品2/3不等同通讯3/4编号。</td><td>1044定义、1054实验（PDF1、11）</td></tr></tbody></table>",
+      "new": ""
+    },
+    {
+      "old": "<p class=\"scientific-meaning\"><b>证据的意义：</b>原文的可对照贡献是：具体酯基结构和反应条件与不同断键产物关联。原作者提出的α-F／β-醚键“屏蔽”及进攻硫解释可按原作者观点介绍，但不能替代独立机理证据。</p><ul class=\"result-limits\"><li>这是有原页定位的历史实验报告核读；所列收率属于原作者，本平台未重复制备、重新鉴定全套谱图或开展DFT。三例不构成全部多氟/全氟酯的普适断键规律；1054页温度计未校正，不新增温度不确定度资格。2003硅酯／二氟卡宾与2010甲酯／甾体三氟甲基化仍分开，旧方法核读登记不写成本轮新增签认。</li></ul><p class=\"table-note\">来源ID：CQ-H07、CQ-H08、CQ-H16</p><p class=\"links\"><a href=\"../topics/perfluorosulfonates/index.html\">磺酸酯历史专题与原刊题录 →</a></p></article></div>",
+      "new": "\n"
+    },
+    {
+      "old": "史料与成果入口",
+      "new": "历史专题与文献"
+    },
+    {
+      "old": "八条成果线",
+      "new": "研究"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "class=\"research-line\" id=\"ai-a07\" aria-labelledby=\"ai-a07-title\"><span class=\"status\">研究资料与问题</span>",
+      "new": "aria-labelledby=\"ai-a07-title\" class=\"research-line\" id=\"ai-a07\">\n"
+    },
+    {
+      "old": "<h3>科学问题</h3><p",
+      "new": "\n<p class=\"line-question\""
+    },
+    {
+      "old": "<h3>AI怎样辅助",
+      "new": "\n<nav aria-label=\"A07（单电子转移与C–Cl活化）页内导航\" class=\"result-nav\"><a href=\"#ai-a07-completed\">已完成</a><a href=\"#ai-a07-history\">历史原文与作者</a><a href=\"#ai-a07-pending\">证据范围与待核事项</a><a href=\"#ai-a07-future\">后续设想</a></nav>\n<h3 id=\"ai-a07-completed\">已完成的资料整理"
+    },
+    {
+      "old": "<p>围绕A07（单电子转移与C–Cl活化）成果线关联研究问题、发现过程和合作分工；按具体论文区分底物、引发条件、观察与作者解释，核对新增引用",
+      "new": "\n<p class=\"result-summary\">对照了陈庆云、曹海萍同一申请的公开版和授权公告版。两版各载五个实施例，所报产物和产率一致。权利要求由13项调整为10项，合并与编号变化可以逐项回查"
+    },
+    {
+      "old": "<h3>已有资料与结果</h3><div class=\"record-grid\"><div class=\"record\"><h4>研究脉络与合作故事</h4><p>全氟烷基碘的溶剂效应、多种引发方向和含氟氯代物活化共同构成A07（单电子转移与C–Cl活化）成果脉络；陈亚雄的发现过程、龙正宇与黄小庭等的接续研究分别具名呈现。原脱卤亚磺化发现归黄维垣小组，陈先生团队的方法拓展另行说明。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A07_ACADEMIC_ACHIEVEMENTS_zh-CN.md\">A07（单电子转移与C–Cl活化）的具体学术贡献与合作 →</a></p></div><div class=\"record\"><h4>新增原作引用：从溶剂到具体反应</h4><p>新增关联1984年碘苯氟烷基化溶剂研究题录、1986年铜体系摘要，以及1999／2001两种C–Cl方法的原摘要。合成结果、抑制实验及未捕获到氟烷基铜的结果、原作者提出的可能SET解释分别呈现；1999摘要的方法贡献不被改写为完整机理证明。</p><p class=\"links\"><a href=\"../topics/single-electron-transfer/index.html\">单电子转移与C–Cl活化历史专题 →</a></p></div><div class=\"record\"><h4>附件与技术文书</h4><p>1999／2001两份SI提供反应条件与谱图等补充材料；正文与SI分层使用。同一申请的CN1752059A和CN1298686C两份完整说明书及权利要求对应核读登记保留；陈庆云、曹海萍为共同发明人。指定版本对照见下方专业记录，本轮没有新增实验或计算。</p><p class=\"links\"><a href=\"https://patents.google.com/patent/CN1752059A/zh\">CN1752059A公开文书 →</a><a href=\"https://patents.google.com/patent/CN1298686C/zh\">CN1298686C历史授权公告文书 →</a></p></div></div><h3>资料整理的适用范围</h3><ul><li>历史方法、原报观察与合作贡献归原作者；平台本轮完成资料关联与新增引用核对，保持review_required。</li><li>SET解释按具体对象和原作者证据范围介绍；C–Cl活化不等于普遍C–F断裂或PFAS降解，专利文字不证明工业采用或当前法律状态。</li></ul><p><b>资料整理的下一步：</b>继续解释溶剂、引发方式与底物范围之间的学术联系；将新增引用与发现过程对应，保留原作者提出解释的层级及已完成的技术文书对照。</p><p><b>候选后续问题：</b>未来如开展AI辅助研究，应先限定具体反应、条件和可检验量，再比较竞争解释与既有研究；目前仅为设想，M0继续暂停。</p><div class=\"prior-work\" aria-label=\"平台AI辅助文献核校\"><h3>平台AI辅助文献核校</h3><article class=\"result-evidence\" id=\"a07-literature-patent-versions\" data-review-status=\"review_required\" data-release-eligible=\"false",
+      "new": "\n<article class=\"result-evidence\" data-release-eligible=\"false\" data-review-status=\"review_required\" id=\"a07-literature-patent-versions"
+    },
+    {
+      "old": "class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a07-literature-patent-versions-table-1",
+      "new": "aria-labelledby=\"a07-literature-patent-versions-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0"
+    },
+    {
+      "old": "",
+      "new": "\n<div class=\"history-records\"><h3 id=\"ai-a07-history\">历史原文与作者</h3><div class=\"record-grid\"><div class=\"record\"><h4>研究脉络与合作故事</h4><p>全氟烷基碘的溶剂效应、多种引发方向和含氟氯代物活化共同构成A07（单电子转移与C–Cl活化）成果脉络；陈亚雄的发现过程、龙正宇与黄小庭等的接续研究分别具名呈现。原脱卤亚磺化发现归黄维垣小组，陈先生团队的方法拓展另行说明。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A07_ACADEMIC_ACHIEVEMENTS_zh-CN.md\">A07（单电子转移与C–Cl活化）的具体学术贡献与合作 →</a></p>"
+    },
+    {
+      "old": "",
+      "new": "<div class=\"record\"><h4>新增原作引用：从溶剂到具体反应</h4><p>新增关联1984年碘苯氟烷基化溶剂研究题录、1986年铜体系摘要，以及1999／2001两种C–Cl方法的原摘要。合成结果、抑制实验及未捕获到氟烷基铜的结果、原作者提出的可能SET解释分别呈现；1999摘要的方法贡献不被改写为完整机理证明。</p><p class=\"links\"><a href=\"../topics/single-electron-transfer/index.html\">单电子转移与C–Cl活化历史专题 →</a></p></div><div class=\"record\"><h4>附件与技术文书</h4><p>1999／2001两份SI提供反应条件与谱图等补充材料；正文与SI分层使用。同一申请的CN1752059A和CN1298686C两份完整说明书及权利要求对应核读登记保留；陈庆云、曹海萍为共同发明人。指定版本对照见下方专业记录，本轮没有新增实验或计算。</p><p class=\"links\"><a href=\"https://patents.google.com/patent/CN1752059A/zh\">CN1752059A公开文书 →</a><a href=\"https://patents.google.com/patent/CN1298686C/zh\">CN1298686C历史授权公告文书 →</a></p></div></div></div>\n<div class=\"pending-work\" id=\"ai-a07-pending\"><h3>证据范围与待核事项</h3><ul><li>历史方法、原报观察与合作贡献归原作者；平台本轮完成资料关联与新增引用核对，相关解读仍待专业审阅。</li><li>SET解释按具体对象和原作者证据范围介绍；C–Cl活化不等于普遍C–F断裂或PFAS降解，专利文字不证明工业采用或当前法律状态。</li></ul></div>\n<div class=\"future-work\" id=\"ai-a07-future\"><h3>后续设想（尚未开展）</h3><p>如研究溶剂效应或比较不同反应解释，可先限定同一底物和可比较的实验读数。</p></div>\n"
+    },
+    {
+      "old": "史料与成果入口",
+      "new": "历史专题与文献"
+    },
+    {
+      "old": "八条成果线",
+      "new": "研究"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "class=\"research-line\" id=\"ai-a08\" aria-labelledby=\"ai-a08-title\"><span class=\"status\">研究资料与问题</span>",
+      "new": "aria-labelledby=\"ai-a08-title\" class=\"research-line\" id=\"ai-a08\">\n"
+    },
+    {
+      "old": "<h3>科学问题</h3><p",
+      "new": "\n<p class=\"line-question\""
+    },
+    {
+      "old": "<h3>AI怎样辅助",
+      "new": "\n<nav aria-label=\"A08（交叉研究与晚年拓展）页内导航\" class=\"result-nav\"><a href=\"#ai-a08-completed\">已完成</a><a href=\"#ai-a08-history\">历史原文与作者</a><a href=\"#ai-a08-pending\">证据范围与待核事项</a><a href=\"#ai-a08-future\">后续设想</a></nav>\n<h3 id=\"ai-a08-completed\">已完成的资料整理"
+    },
+    {
+      "old": "<p>围绕A08（交叉研究与晚年拓展）成果线关联分子骨架、具体成果和合作角色；核对新增引用，分别整理历史实验、原作者理论研究及平台资料对应",
+      "new": "\n<p class=\"result-summary\">将2007年支持信息中的晶体表与四份晶体数据逐一对应。又核对了2022年18π大环论文及附件，区分用于性质比较的全分子和用于反应路径的简化模型。计算归原作者"
+    },
+    {
+      "old": "<h3>已有资料与结果</h3><div class=\"record-grid\"><div class=\"record\"><h4>历史主线与合作故事</h4><p>小环后续转化、湖南大学卟啉合作与共同学习、20π大环的发现故事及晚年研究动机共同构成A08（交叉研究与晚年拓展）成果脉络；晚期论文按具体原作补入对象和共同作者。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A08_ACADEMIC_ACHIEVEMENTS_zh-CN.md\">A08（交叉研究与晚年拓展）的具体学术贡献与合作 →</a></p></div><div class=\"record\"><h4>小环与不同大环分别关联</h4><p>2002含碘环丙烯、2006两类含氟产物、2003卟啉修饰、2007 20π isophlorin与2022含三键18π大环分别介绍。2007 SI／四份CIF对应和2022方法／模型覆盖保留在下方专业记录，不把不同分子或电子数合成统一性质结论。</p><p class=\"links\"><a href=\"../topics/fluorinated-small-rings/index.html\">含氟小环的合成与转化 →</a><a href=\"../topics/fluoroporphyrins/index.html\">卟啉与大环历史专题 →</a></p></div><div class=\"record\"><h4>已有理论与附件核读的范围</h4><p>2003两卷SI、2007 SI与CIF、2022 SI及晚年三篇附件的已有取得与核读状态保留。2022原作者已有DFT／TD-DFT及路径模型归其实际作者，平台只整理对象、方法和覆盖范围，不据合著认定陈先生本人执行计算，也不作首次理论研究宣称。</p><p class=\"links\"><a href=\"https://doi.org/10.1021/acs.orglett.2c00356\">2022原论文及作者研究入口 →</a></p></div><div class=\"record\"><h4>晚年方法与表面性质分层</h4><p>2020／2021脱氧氟化体系、2017烯烃双官能化、2020芳基磺酰氟方法和2023两种短链含醚磺酸盐分别按实际对象与作者介绍；表面性质与环境评价分开，未新增实验或计算。</p><p class=\"links\"><a href=\"../topics/deoxyfluorination/index.html\">脱氧氟化历史专题 →</a><a href=\"../topics/sulfonyl-fluoride/index.html\">晚年方法与表面活性分子 →</a></p></div></div><h3>资料整理的适用范围</h3><ul><li>历史实验与已有理论计算归原作者；平台关联历史研究和新增引用，SI/CIF资料对应不授予平台结构、实验或机理验证资格。</li><li>20π与18π对应不同具体大环；全分子性质计算与简化路径模型各有范围。表面活性或短链结构不证明低毒、可降解、工业替代或商业应用。</li></ul><p><b>资料整理的下一步：</b>继续解释合成方法、分子结构和合作研究之间的学术联系；新增引用按原文范围整理，已有晶体模型和原作者计算覆盖记录分别保留。</p><p><b>候选后续问题：</b>未来AI研究应先限定具体分子和可比较量，并与原作者已有实验、DFT／TD-DFT方法及简化模型比较；目前仅为设想，M0保持暂停。</p><div class=\"prior-work\" aria-label=\"平台AI辅助文献核校\"><h3>平台AI辅助文献核校</h3><article class=\"result-evidence\" id=\"a08-literature-crystal-models\" data-review-status=\"review_required\" data-release-eligible=\"false",
+      "new": "\n<article class=\"result-evidence\" data-release-eligible=\"false\" data-review-status=\"review_required\" id=\"a08-literature-crystal-models"
+    },
+    {
+      "old": "class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a08-literature-crystal-models-table-1",
+      "new": "aria-labelledby=\"a08-literature-crystal-models-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0"
+    },
+    {
+      "old": "<article class=\"result-evidence\" id=\"a08-literature-existing-theory\" data-review-status=\"review_required\" data-release-eligible=\"false",
+      "new": "\n<article class=\"result-evidence\" data-release-eligible=\"false\" data-review-status=\"review_required\" id=\"a08-literature-existing-theory"
+    },
+    {
+      "old": "class=\"result-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a08-literature-existing-theory-table-1",
+      "new": "aria-labelledby=\"a08-literature-existing-theory-table-1\" class=\"result-table\" role=\"region\" tabindex=\"0"
+    },
+    {
+      "old": "SI不能替代论文正文；M0继续暂停，原作者工作不作平台实验或机理验证",
+      "new": "论文正文与支持信息分别提供论证和计算细节。平台核对这些文献的对象与范围"
+    },
+    {
+      "old": "论文",
+      "new": "出版社论文记录"
+    },
+    {
+      "old": "",
+      "new": "<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2022/202407/P020240725607972054645.pdf#page=1\">上海有机所公开正文（1716–1721页） →</a>"
+    },
+    {
+      "old": "",
+      "new": "\n<div class=\"history-records\"><h3 id=\"ai-a08-history\">历史原文与作者</h3><div class=\"record-grid\"><div class=\"record\"><h4>历史主线与合作故事</h4><p>小环后续转化、湖南大学卟啉合作与共同学习、20π大环的发现故事及晚年研究动机共同构成A08（交叉研究与晚年拓展）成果脉络；晚期论文按具体原作补入对象和共同作者。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A08_ACADEMIC_ACHIEVEMENTS_zh-CN.md\">A08（交叉研究与晚年拓展）的具体学术贡献与合作 →</a></p>"
+    },
+    {
+      "old": "",
+      "new": "<div class=\"record\"><h4>小环与不同大环分别关联</h4><p>2002含碘环丙烯、2006两类含氟产物、2003卟啉修饰、2007 20π isophlorin与2022含三键18π大环分别介绍。2007 SI／四份CIF对应和2022方法／模型覆盖保留在下方专业记录，不把不同分子或电子数合成统一性质结论。</p><p class=\"links\"><a href=\"../topics/fluorinated-small-rings/index.html\">含氟小环的合成与转化 →</a><a href=\"../topics/fluoroporphyrins/index.html\">卟啉与大环历史专题 →</a></p></div><div class=\"record\"><h4>已有理论与附件核读的范围</h4><p>2003两卷SI、2007 SI与CIF、2022 SI及晚年三篇附件的已有取得与核读状态保留。2022原作者已有DFT／TD-DFT及路径模型归其实际作者，平台只整理对象、方法和覆盖范围，不据合著认定陈先生本人执行计算，也不作首次理论研究宣称。</p><p class=\"links\"><a href=\"https://doi.org/10.1021/acs.orglett.2c00356\">2022原论文及作者研究入口 →</a></p></div><div class=\"record\"><h4>晚年方法与表面性质分层</h4><p>2020／2021脱氧氟化体系、2017烯烃双官能化、2020芳基磺酰氟方法和2023两种短链含醚磺酸盐分别按实际对象与作者介绍；表面性质与环境评价分开，未新增实验或计算。</p><p class=\"links\"><a href=\"../topics/deoxyfluorination/index.html\">脱氧氟化历史专题 →</a><a href=\"../topics/sulfonyl-fluoride/index.html\">晚年方法与表面活性分子 →</a></p></div></div></div>\n<div class=\"pending-work\" id=\"ai-a08-pending\"><h3>证据范围与待核事项</h3><ul><li>历史实验与已有理论计算归原作者；平台关联历史研究和新增引用，SI/CIF资料对应不授予平台结构、实验或机理验证资格。</li><li>20π与18π对应不同具体大环；全分子性质计算与简化路径模型各有范围。表面活性或短链结构不证明低毒、可降解、工业替代或商业应用。</li></ul></div>\n<div class=\"future-work\" id=\"ai-a08-future\"><h3>后续设想（尚未开展）</h3><p>如提出新的大环计算，可先对照原作者采用的分子模型，再确定所要比较的量。</p></div>\n"
+    },
+    {
+      "old": "史料与成果入口",
+      "new": "历史专题与文献"
+    },
+    {
+      "old": "八条成果线",
+      "new": "研究"
+    },
+    {
+      "old": "",
+      "new": "\n"
+    },
+    {
+      "old": "历史工作归陈庆云院士及原作者、合作者；后续研究与平台整理分别说明来源。资料状态截至2026-11-16",
+      "new": "研究记录与原作者成果按各线出处回查"
+    },
+    {
+      "old": "\">返回平台首页",
+      "new": "#research\">返回首页AI栏目"
+    }
+  ]
+}
