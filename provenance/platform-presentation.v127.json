@@ -1,0 +1,163 @@
+{
+  "schema_version": "127.0",
+  "presentation_id": "PLATFORM-AWARDS-AND-HONORS-20261201-v127",
+  "publication_kind": "awards_and_honors",
+  "previous_presentation_commit": "f3ce6d1d910976b98ddc7c49bd48a754c67f4ea3",
+  "changed_html_paths": [
+    "achievements/index.html",
+    "index.html",
+    "people/index.html"
+  ],
+  "changed_document_paths": [
+    "README.md"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v126.json",
+    "sha256": "3dbe46280b17d139beee0d65f9e15a1a783d9f89452846923e6187939dafec0d",
+    "presentation_id": "PLATFORM-HOME-TOPIC-LINKS-CLEANUP-20261201-v126"
+  },
+  "change_reason": "依据中国科学院学部、上海有机所、传记及获奖名录补充奖励与荣誉，并在首页、成果汇总和 GitHub 首页增加直达入口。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "README.md",
+      "old_sha256": "124a2cab6b4e11d13fb52579e574509622fc8216fbe9de1c05fdd292d5adc060",
+      "old_bytes": 15315,
+      "new_sha256": "892b3b223fb06751e5969bab87e1191c398b32328ae3de903c52b9926362509d",
+      "new_bytes": 15416,
+      "edits": [
+        {
+          "old_offset": 608,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "327506be123aa037790f18d08156c3ab497e3a898dc1d366eada3f25a5d3c137",
+      "old_bytes": 17632,
+      "new_sha256": "52254c671727ff3eb38338dbbad2ca0eaa2de468c99dd171fa80482de619425a",
+      "new_bytes": 17762,
+      "edits": [
+        {
+          "old_offset": 4989,
+          "replacement": 1
+        },
+        {
+          "old_offset": 13356,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "51d63507e48ea1b2863ca5763a892c063df0563a1b01980b6bd14286f26700fd",
+      "old_bytes": 85382,
+      "new_sha256": "125d96205a5458f197d62dd02d9bd3b93f62e20a18cd5a0f673f542cce39bf6e",
+      "new_bytes": 85443,
+      "edits": [
+        {
+          "old_offset": 39089,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "2f29369a99b9c53e0125eb95fb8a9965d0b1eefec979aa582418fa839011e165",
+      "old_bytes": 215793,
+      "new_sha256": "36e50e81a96c2f4539f73cfbde6effc20e18799742cab647fb67bb61c3bdb3d7",
+      "new_bytes": 216034,
+      "edits": [
+        {
+          "old_offset": 26165,
+          "replacement": 4
+        },
+        {
+          "old_offset": 60483,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "8eccdbcce537987f21cccb9fbd7a86a2a2d95c1ffc562a764037186d8166d607",
+      "old_bytes": 29579,
+      "new_sha256": "34af9fa94c96c240ae920da7ad36e66bc19d55b2a7354949752d1d0e6604d72f",
+      "new_bytes": 34226,
+      "edits": [
+        {
+          "old_offset": 6438,
+          "replacement": 6
+        },
+        {
+          "old_offset": 24132,
+          "replacement": 7
+        },
+        {
+          "old_offset": 25315,
+          "replacement": 8
+        },
+        {
+          "old_offset": 25847,
+          "replacement": 9
+        },
+        {
+          "old_offset": 25852,
+          "replacement": 10
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "奖励与荣誉](https://cccolab.github.io/Chen-Qingyun-AI4Science/people/index.html#a09-awards) · ["
+    },
+    {
+      "old": "",
+      "new": "import awards_and_honors_publication as awards_and_honors\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (awards_and_honors, awards_and_honors.V126_ADDITIONS)"
+    },
+    {
+      "old": "",
+      "new": "</a><a href=\"../people/index.html#a09-awards\">奖励与荣誉"
+    },
+    {
+      "old": "",
+      "new": "</a>\n      <a href=\"people/index.html#a09-awards\">奖励与荣誉"
+    },
+    {
+      "old": "",
+      "new": "\n          <p><a id=\"home-ref-casad-profile\" href=\"https://casad.cas.cn/zt2022/mhys/2023/202303/t20230303_4877581.html\">中国科学院学部「陈庆云院士」介绍</a></p>"
+    },
+    {
+      "old": "",
+      "new": "</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a09-awards\">奖励与荣誉"
+    },
+    {
+      "old": "",
+      "new": "\n<article id=\"a09-awards\" class=\"cq-display-section\" aria-labelledby=\"a09-awards-title\">\n<h2 id=\"a09-awards-title\">奖励与荣誉</h2>\n<p>陈庆云参与的合作成果获得了国家和上海市科技奖励。他也因长期的有机氟化学研究和人才培养受到表彰。<a href=\"#a09-awards-casad\">中国科学院学部介绍</a> · <a href=\"#a09-awards-sioc\">上海有机所生平</a></p>\n<h3>科技奖励</h3>\n<ul>\n  <li><strong>1980年2月 · 上海市重大科研成果奖三等奖。</strong> F-115制冷剂的研制。<a href=\"../topics/refrigerants/index.html#a05-chronology\">项目与获奖记录</a></li>\n  <li><strong>1982年 · 国家自然科学奖三等奖。</strong> 蒋锡夔主持、陈庆云参与的「有机氟化学和自由基化学的研究」。<a href=\"#a09-awards-1982\">授奖公告与传记证书书影</a></li>\n  <li><strong>1982年10月 · 国家发明奖三等奖、上海市重大科研成果奖一等奖。</strong> F-53铬雾抑制剂的研制。国家发明奖证书发明者栏署上海有机所黄维垣等。<a href=\"../topics/f53/index.html#a04-awards\">两项奖励与合作署名</a></li>\n  <li><strong>1986年12月 · 中国科学院科技进步奖三等奖。</strong> 陈庆云主持的「全氟和多氟烷基磺酸」。<a href=\"#a09-awards-biography\">传记第63页图6-1、第117页年表</a> · <a href=\"../topics/perfluorosulfonates/index.html#record-sulfonate-cleavage\">相关研究</a></li>\n  <li><strong>1988年度 · 中国科学院科学技术进步奖二等奖。</strong> 「氟化学中单电子转移反应的研究」。<a href=\"../topics/single-electron-transfer/index.html#ref-a07-cas-award1988\">院级奖项目名录</a></li>\n  <li><strong>1989年度 · 国家自然科学奖二等奖。</strong> 陈庆云主持的「氟化学中单电子转移反应的研究」。上海有机所院士简历列陈庆云为第一完成人，传记年表在1990年8月条目中记载了这项获奖。<a href=\"../topics/single-electron-transfer/index.html#a07-awards\">项目与获奖记录</a></li>\n  <li><strong>2004年度 · 何梁何利基金科学与技术进步奖（化学奖）。</strong> <a href=\"#a09-awards-hlhl\">基金获奖名录</a></li>\n  <li><strong>2012年 · 首届中国化学会黄维垣氟化学奖。</strong> 在第十二届全国氟化学会议开幕式上颁发。<a href=\"#a09-awards-huang\">同期颁奖报道</a></li>\n</ul>\n<h3>荣誉称号</h3>\n<ul>\n  <li><strong>1991年</strong>，上海市优秀共产党员。<a href=\"#a09-awards-biography\">传记第119页年表</a></li>\n  <li><strong>1994年5月</strong>，上海市劳动模范。<a href=\"#a09-awards-biography\">传记第119页年表</a></li>\n  <li>中国科学院先进工作者、中国科学院优秀研究生导师。<a href=\"#a09-awards-sioc\">上海有机所生平</a></li>\n</ul>\n</article>\n"
+    },
+    {
+      "old": "",
+      "new": " id=\"a09-awards-biography\""
+    },
+    {
+      "old": "",
+      "new": "科技奖励和荣誉见第46、53、55、63、73页图证及第116–121页年表。"
+    },
+    {
+      "old": "",
+      "new": "\n<li id=\"a09-awards-casad\">中国科学院学部「缅怀院士」。<a href=\"https://casad.cas.cn/zt2022/mhys/2023/202303/t20230303_4877581.html\">陈庆云院士</a>。载个人科技奖励与上海市荣誉。</li>\n<li id=\"a09-awards-sioc\">中国科学院上海有机化学研究所。<a href=\"https://www.sioc.cas.cn/dncqy/sp/\">陈庆云院士生平</a>。载国家、院级、市级奖励及先进工作者、优秀研究生导师等荣誉。</li>\n<li id=\"a09-awards-1982\">国家科委自然科学奖励委员会第一号公告。《人民日报》1982年11月2日第4版，三等奖「有机氟化学和自由基化学的研究」条。<a href=\"https://cn.govopendata.com/renminribao/1982/11/02/4/\">公告的公开转录</a> · <a href=\"https://sioc.cas.cn/kxj/ml/jxk/xsff/202110/P020230825552803504101.pdf#page=1\">上海有机所存档的报道</a>。传记第46页图4-4及第116页年表也载该项获奖。</li>\n<li id=\"a09-awards-hlhl\">何梁何利基金。<a href=\"https://kjt.gxzf.gov.cn/xxgk/zfxxgk/zfxxgkml/tzgg_84687/bbmwj/P020220303637884278265.pdf#page=44\">2004年度获奖人员名单</a>，印刷第32页（PDF第44页），化学奖陈庆云条。另见<a href=\"#a09-source-heritage-s09\">上海有机所八十华诞报道</a>及传记第120页年表。</li>\n<li id=\"a09-awards-huang\">中国科学院上海有机化学研究所。<a href=\"https://sioc.cas.cn/xwzx/tpxw/201210/t20121018_3660697.html\">陈庆云院士获首届“中国化学会黄维垣氟化学奖”</a>，2012年10月18日。传记第73页图6-6与第121页年表亦载。</li>\n"
+    }
+  ]
+}

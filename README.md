@@ -2,7 +2,7 @@
 
 本平台以纪念陈庆云院士、介绍其生平与开拓性学术成就、传承其治学精神为宗旨。我们沿着研究历程、原始文献与合作记录，呈现陈先生和合作者在有机氟化学领域的探索，也让这些科学问题成为公众阅读、青年学习与后续研究的起点。
 
-[访问学术成就网站](https://cccolab.github.io/Chen-Qingyun-AI4Science/) · [研究历程](https://cccolab.github.io/Chen-Qingyun-AI4Science/#timeline) · [人物与传承](https://cccolab.github.io/Chen-Qingyun-AI4Science/#people) · [参考资料](https://cccolab.github.io/Chen-Qingyun-AI4Science/#references)
+[访问学术成就网站](https://cccolab.github.io/Chen-Qingyun-AI4Science/) · [研究历程](https://cccolab.github.io/Chen-Qingyun-AI4Science/#timeline) · [人物与传承](https://cccolab.github.io/Chen-Qingyun-AI4Science/#people) · [奖励与荣誉](https://cccolab.github.io/Chen-Qingyun-AI4Science/people/index.html#a09-awards) · [参考资料](https://cccolab.github.io/Chen-Qingyun-AI4Science/#references)
 
 ## 四项主要学术成就
 
