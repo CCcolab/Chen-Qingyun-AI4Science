@@ -1,0 +1,68 @@
+{
+  "schema_version": "114.0",
+  "presentation_id": "PLATFORM-HOME-HERO-MEMORIAL-20261201-v114",
+  "publication_kind": "home_hero_memorial",
+  "previous_presentation_commit": "1e450f80ad2a48c69e63166e34408161ad1965d6",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v113.json",
+    "sha256": "63b1c820c257f1a3378de0a5af5f9756c006e1c00be4c0b9685c69b647a12ed2",
+    "presentation_id": "PLATFORM-HOME-HERO-SOURCE-20261201-v113"
+  },
+  "change_reason": "在首页导语出处旁链接既有的上海有机所纪念册书目。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "9e8dbfb24e42adbb52bf755e203671a67571e069536a1e0b9c8fd7803a3e78ee",
+      "old_bytes": 16195,
+      "new_sha256": "6072ac717b3d527984d7b5117fd540b66adda982b763bfbf950f123e827bbe4e",
+      "new_bytes": 16329,
+      "edits": [
+        {
+          "old_offset": 4334,
+          "replacement": 0
+        },
+        {
+          "old_offset": 11919,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "6aae9053e56fe342cf7be90e19b6461c87867fbf43b0ef6d6424d40541f89916",
+      "old_bytes": 220068,
+      "new_sha256": "82cdab67ea6c73f4d067203c439a2943526ff8ea7b65284d63bc71a02ab4e3fc",
+      "new_bytes": 220129,
+      "edits": [
+        {
+          "old_offset": 65953,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import home_hero_memorial_publication as home_hero_memorial\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_hero_memorial, home_hero_memorial.V113_ADDITIONS)"
+    },
+    {
+      "old": "",
+      "new": "另见同所的<a href=\"#source-s1\">陈庆云纪念册</a>。"
+    }
+  ]
+}
