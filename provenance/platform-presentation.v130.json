@@ -1,0 +1,75 @@
+{
+  "schema_version": "130.0",
+  "presentation_id": "PLATFORM-CITATION-COPY-ROUTING-20261202-v130",
+  "publication_kind": "citation_copy_routing",
+  "previous_presentation_commit": "07c94290f7d89b2a7b413954b4a5a85160fed93d",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v129.json",
+    "sha256": "1d9078df46b487f3892058e352bec20e38f88e966b4a73b4d3ad63ca9817e531",
+    "presentation_id": "PLATFORM-PUBLIC-EDITORIAL-CLEANUP-20261202-v129"
+  },
+  "change_reason": "在书目展示层修正CQ-H12复制网址，保留归档书目载荷。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "0fc26aca57d56e9f4dbc30c3aa5a1f4ad0c627a84c10329ed9c3f96bd0881779",
+      "old_bytes": 18062,
+      "new_sha256": "d7c54a8391bc49daf1f0deafcc986f087350cecf31e45ef92f11b94ecba98451",
+      "new_bytes": 18208,
+      "edits": [
+        {
+          "old_offset": 5183,
+          "replacement": 0
+        },
+        {
+          "old_offset": 13786,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "f981d7c407fbbe8eb96cc949ef0fe711df5daf64972f541679cbbfb140f26781",
+      "old_bytes": 215645,
+      "new_sha256": "6ae1a3a7b2b8cc97a0a4dc5d2b333bef06eaa7075f48ee28aacb48613890dd14",
+      "new_bytes": 215736,
+      "edits": [
+        {
+          "old_offset": 204323,
+          "replacement": 2
+        },
+        {
+          "old_offset": 213190,
+          "replacement": 3
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import citation_copy_routing_publication as citation_copy_routing\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (citation_copy_routing, citation_copy_routing.V129_ADDITIONS)"
+    },
+    {
+      "old": "rus/dan23922",
+      "new": "php/person.phtml?option_lang=eng&personid=108185"
+    },
+    {
+      "old": "",
+      "new": "2\":{\"url\":\"https://www.mathnet.ru/rus/dan23922\"},\"CQ-H1"
+    }
+  ]
+}
