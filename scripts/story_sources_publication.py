@@ -81,6 +81,7 @@ import home_reading_paths_publication as home_reading_paths
 import home_achievement_lines_publication as home_achievement_lines
 import research_line_topic_entries_publication as topic_entries
 import research_line_landing_publication as line_landing
+import home_major_links_publication as home_major_links
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -225,7 +226,8 @@ def _previous(root):
                  (home_reading_paths, home_reading_paths.V120_ADDITIONS),
                  (home_achievement_lines, home_achievement_lines.V121_ADDITIONS),
                  (topic_entries, topic_entries.V122_ADDITIONS),
-                 (line_landing, line_landing.V123_ADDITIONS))
+                 (line_landing, line_landing.V123_ADDITIONS),
+                 (home_major_links, home_major_links.V124_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

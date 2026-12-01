@@ -15,6 +15,10 @@ from public_line_labels import display_text
 ROOT = Path(__file__).resolve().parents[1]
 DIRECTORY = 'topics/index.html'
 LINE_LANDINGS = {'A06': 'topics/a06/index.html', 'A08': 'topics/a08/index.html'}
+HOMEPAGE_MAJOR_ENTRIES = {
+    'A06': ('topics/chen-reagent/index.html', 'a06-contributions'),
+    'A08': ('topics/fluoroporphyrins/index.html', 'fluoroalkylporphyrins'),
+}
 LINES = ['A'+str(n).zfill(2) for n in range(1, 10)]
 LEGACY_ARCHIVES = {'case-pftb': 'A03', 'case-f53': 'A04',
     'case-refrigerant': 'A05', 'case-reagent': 'A06',
@@ -95,7 +99,7 @@ def destination(site, source, link):
 
 
 
-def inspect_home_line_cards(site, science, registry, use_topic_groups, dedicated):
+def inspect_home_line_cards(site, science, registry, use_topic_groups, topic_entries):
     """Validate the homepage cards that combine the directory and achievement summaries."""
     grid = one((n for n in science.nodes() if 'home-lines-grid' in n.attrs.get('class', '').split()),
                'Research line grid')
@@ -113,8 +117,8 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, dedicated
         entry = one(links(heading), number+' card heading link')
         path, fragment = destination(site, 'index.html', entry)
         routes = {route['path'] for route in line['routes']} - {DIRECTORY}
-        if number in dedicated:
-            valid = (path, fragment) == (dedicated[number], '')
+        if number in topic_entries:
+            valid = (path, fragment) == topic_entries[number]
         elif number in {'A06', 'A08'} and use_topic_groups:
             valid = path == DIRECTORY and fragment == 'topic-line-'+number.lower()
         elif number in {'A06', 'A08'}:
@@ -168,6 +172,9 @@ def inspect_navigation(root: Path = ROOT) -> dict:
         # Historical reader-journey checks also inspect the earlier, linked group headings.
         use_topic_groups = (root/'provenance/platform-presentation.v123.json').is_file()
         dedicated = LINE_LANDINGS if (root/'provenance/platform-presentation.v124.json').is_file() else {}
+        topic_entries = {number: (route, '') for number, route in dedicated.items()}
+        if (root/'provenance/platform-presentation.v125.json').is_file():
+            topic_entries.update(HOMEPAGE_MAJOR_ENTRIES)
 
         def directory_check():
             directory = page(DIRECTORY)
@@ -239,7 +246,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                     if science not in set(anchor.ancestors()):
                         raise ValueError(ident+' must remain inside the retained achievement-line preview')
                 if name == 'index.html' and 'home-research-lines' in science.attrs.get('class', '').split():
-                    result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, dedicated))
+                    result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, topic_entries))
                     return result
                 nav = one((n for n in science.nodes() if n.tag == 'nav' and n.attrs.get('aria-label') == '八条科研成果线主要贡献'), 'Eight-line achievement navigation')
                 anchors = links(nav)
