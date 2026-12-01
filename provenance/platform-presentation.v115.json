@@ -1,0 +1,627 @@
+{
+  "schema_version": "115.0",
+  "presentation_id": "PLATFORM-TITLE-TYPOGRAPHY-20261201-v115",
+  "publication_kind": "platform_title_typography",
+  "previous_presentation_commit": "fe18ff9deb13e5ac8952e1bc280904b8d1291147",
+  "changed_html_paths": [
+    "achievements/index.html",
+    "index.html",
+    "people/index.html",
+    "people/stories/index.html",
+    "pftb/index.html",
+    "research/index.html",
+    "topics/chen-reagent/index.html",
+    "topics/deoxyfluorination/index.html",
+    "topics/early-fluoroketones/index.html",
+    "topics/f53/index.html",
+    "topics/fluorinated-small-rings/index.html",
+    "topics/fluoromonomers/index.html",
+    "topics/fluoroporphyrins/index.html",
+    "topics/index.html",
+    "topics/perfluorosulfonates/index.html",
+    "topics/refrigerants/index.html",
+    "topics/single-electron-transfer/index.html",
+    "topics/sulfonyl-fluoride/index.html"
+  ],
+  "changed_document_paths": [
+    "README.md",
+    "docs/ACHIEVEMENT_DISPLAY_zh-CN.md"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v114.json",
+    "sha256": "0d0acfbd074fa2e7e9e68174c21c8add59de4c65c9cccee2a0da01f6c43c985c",
+    "presentation_id": "PLATFORM-HOME-HERO-MEMORIAL-20261201-v114"
+  },
+  "change_reason": "统一公开平台名称，明确首页副标题与学术传承栏目用语，并让首页主副标题沿用原有栏目和卡片标题的字体与字号。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "README.md",
+      "old_sha256": "9def5e765ea692a736942623fa3128ee482111b2bdcc24e203a3720392d8390c",
+      "old_bytes": 15312,
+      "new_sha256": "7f9f8b55f2d58485fc22bef91d3503bbb95275eb51129171758bf472cae95180",
+      "new_bytes": 15309,
+      "edits": [
+        {
+          "old_offset": 17,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "docs/ACHIEVEMENT_DISPLAY_zh-CN.md",
+      "old_sha256": "354b6b99a56e42a25cc4d5a5ae0aaa31d9e0aa5d246fd9059f0d9bea0b4f4dfa",
+      "old_bytes": 2692,
+      "new_sha256": "47bc072c494f8c79b943439665e9db3ece4879944dee84c360b509b5e796a57c",
+      "new_bytes": 2695,
+      "edits": [
+        {
+          "old_offset": 17,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "6072ac717b3d527984d7b5117fd540b66adda982b763bfbf950f123e827bbe4e",
+      "old_bytes": 16329,
+      "new_sha256": "a323eb0aa0c68a586f9565ad3fcbe0a2bccb5fcc7090e96d3fbb74aff61806cd",
+      "new_bytes": 16447,
+      "edits": [
+        {
+          "old_offset": 4394,
+          "replacement": 2
+        },
+        {
+          "old_offset": 12053,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "78560c63f718d903067fcb342f7cdb8957b901e8a84be9aa15a4d3bdb3ff7efc",
+      "old_bytes": 85360,
+      "new_sha256": "a38057f7e94f3c0bbb4abb0e0c671f8ebac970f1e7ca27f861984df7ad0375ff",
+      "new_bytes": 85387,
+      "edits": [
+        {
+          "old_offset": 349,
+          "replacement": 4
+        },
+        {
+          "old_offset": 11549,
+          "replacement": 5
+        },
+        {
+          "old_offset": 84438,
+          "replacement": 6
+        },
+        {
+          "old_offset": 84471,
+          "replacement": 7
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "82cdab67ea6c73f4d067203c439a2943526ff8ea7b65284d63bc71a02ab4e3fc",
+      "old_bytes": 220129,
+      "new_sha256": "3b5d5f1666027e3df7224d29b988226eee8fc67e2fd5c714737698f317b0bb0b",
+      "new_bytes": 220298,
+      "edits": [
+        {
+          "old_offset": 349,
+          "replacement": 8
+        },
+        {
+          "old_offset": 4599,
+          "replacement": 9
+        },
+        {
+          "old_offset": 11895,
+          "replacement": 10
+        },
+        {
+          "old_offset": 12731,
+          "replacement": 11
+        },
+        {
+          "old_offset": 14275,
+          "replacement": 12
+        },
+        {
+          "old_offset": 14325,
+          "replacement": 13
+        },
+        {
+          "old_offset": 19526,
+          "replacement": 14
+        },
+        {
+          "old_offset": 169173,
+          "replacement": 15
+        },
+        {
+          "old_offset": 169206,
+          "replacement": 16
+        }
+      ]
+    },
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "c311be7f60ff2018b69cc4e99dae5f20d2c5ddcce0091e8a244f9d97f4bc9f27",
+      "old_bytes": 28878,
+      "new_sha256": "8da7df1e35b87226b513c30eb6b803694a25a469d8c56b731b73cb7ccf17908e",
+      "new_bytes": 28863,
+      "edits": [
+        {
+          "old_offset": 322,
+          "replacement": 17
+        },
+        {
+          "old_offset": 5165,
+          "replacement": 18
+        }
+      ]
+    },
+    {
+      "path": "site/people/stories/index.html",
+      "old_sha256": "3c92db41d9df5b22e52393e025b8c5b8db1a8862c8b59a014aca822b564da010",
+      "old_bytes": 28356,
+      "new_sha256": "e5a188ded686de4eec574fd6080f23f5e1d5a883e1783e611c3c10f2334c43bd",
+      "new_bytes": 28362,
+      "edits": [
+        {
+          "old_offset": 433,
+          "replacement": 19
+        },
+        {
+          "old_offset": 28300,
+          "replacement": 20
+        }
+      ]
+    },
+    {
+      "path": "site/pftb/index.html",
+      "old_sha256": "0f115304ebef3aab1a1ad667ebd20540ac0b55b1de09ffe9d117f8c62c86b593",
+      "old_bytes": 135853,
+      "new_sha256": "6c148dd64409857f14e03679a8074b9ee71b86bef95f8257eaf83f3f56498087",
+      "new_bytes": 135856,
+      "edits": [
+        {
+          "old_offset": 201,
+          "replacement": 21
+        }
+      ]
+    },
+    {
+      "path": "site/research/index.html",
+      "old_sha256": "ddb12fc946e92646327b3f857d176b341779de41b106b9b46ca922c5ed0cfd54",
+      "old_bytes": 84327,
+      "new_sha256": "2d87463cfe5f855e85d3e12f5faff31e448b2dbb5531822563ddfb0f5e6f38c2",
+      "new_bytes": 84321,
+      "edits": [
+        {
+          "old_offset": 349,
+          "replacement": 22
+        },
+        {
+          "old_offset": 4920,
+          "replacement": 23
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "7840d61ebf899d4181a5302bfa2a3dadfd9f0aaa5f6014a0422d19161e7ad848",
+      "old_bytes": 42072,
+      "new_sha256": "7ae08f8cd1b54c2b61e74cbfd8e72d0c9760aa43a45d4d97ebe082f7aaa1595a",
+      "new_bytes": 42066,
+      "edits": [
+        {
+          "old_offset": 240,
+          "replacement": 24
+        },
+        {
+          "old_offset": 7881,
+          "replacement": 25
+        }
+      ]
+    },
+    {
+      "path": "site/topics/deoxyfluorination/index.html",
+      "old_sha256": "27a8973e3209365e8548b88083c43981f6eb06c630ff55aef7b19dede8a789ea",
+      "old_bytes": 17025,
+      "new_sha256": "22a401b0e2f63271890cfddd1993d635c02e30100cc19637fcd3132e693eed04",
+      "new_bytes": 17019,
+      "edits": [
+        {
+          "old_offset": 213,
+          "replacement": 26
+        },
+        {
+          "old_offset": 4745,
+          "replacement": 27
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/index.html",
+      "old_sha256": "a1296f1898879b8efcf46c2eec4174fac15d2eaa4a78e0ae7a683649b629691c",
+      "old_bytes": 255251,
+      "new_sha256": "1391a8fd99f36ad2633c536bb0a7be8979f01b4b91b406cbb3e9578385be7850",
+      "new_bytes": 255245,
+      "edits": [
+        {
+          "old_offset": 206,
+          "replacement": 28
+        },
+        {
+          "old_offset": 4738,
+          "replacement": 29
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "7b204ee605deb2dbd4abce10de06362921be818e19f5f728cffe1a0b8a9fb5f3",
+      "old_bytes": 39122,
+      "new_sha256": "88b3eeef34dbd82720c1b3d327f41ca1c2a062a725e26fb892cc632cb23ecdad",
+      "new_bytes": 39116,
+      "edits": [
+        {
+          "old_offset": 184,
+          "replacement": 30
+        },
+        {
+          "old_offset": 4430,
+          "replacement": 31
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluorinated-small-rings/index.html",
+      "old_sha256": "1b141d5d5e4466f1f3be3690c3afca71a7951de0dc8cbf36b0acb2dfc7794a94",
+      "old_bytes": 10382,
+      "new_sha256": "4e965e5daab39f73bcfae6985765a99be42fbd84d4554356c89bc62467fcb5d6",
+      "new_bytes": 10376,
+      "edits": [
+        {
+          "old_offset": 207,
+          "replacement": 32
+        },
+        {
+          "old_offset": 2120,
+          "replacement": 33
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoromonomers/index.html",
+      "old_sha256": "7c636fb4fd58b4871ae3dee7bff4704538496857f0f2dd0abd127fdcd86de2dd",
+      "old_bytes": 35270,
+      "new_sha256": "451b19504e879331e4fa3c61630e45c2b72cb54f6166261b23dc0d64ec69123d",
+      "new_bytes": 35264,
+      "edits": [
+        {
+          "old_offset": 198,
+          "replacement": 34
+        },
+        {
+          "old_offset": 4730,
+          "replacement": 35
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoroporphyrins/index.html",
+      "old_sha256": "1446b87748c707efda7e5d4d01fd2f3bae3e122cef61769b7931ffaddf9aac1b",
+      "old_bytes": 33817,
+      "new_sha256": "d8a01a4daeed3b10e49a1fcd545d9e301589b02e4350d18a3cb989abfb35f708",
+      "new_bytes": 33814,
+      "edits": [
+        {
+          "old_offset": 179,
+          "replacement": 36
+        },
+        {
+          "old_offset": 6091,
+          "replacement": 37
+        },
+        {
+          "old_offset": 33768,
+          "replacement": 38
+        }
+      ]
+    },
+    {
+      "path": "site/topics/index.html",
+      "old_sha256": "1659ed3864031e6dfba9241866a14ca1e345ddcc54edc5a0c523ba39c4c0577e",
+      "old_bytes": 9321,
+      "new_sha256": "8aa05ea437a8d6d388c25162fca4ee9c6ebc2e5ed425d66c30584b85f5917998",
+      "new_bytes": 9324,
+      "edits": [
+        {
+          "old_offset": 167,
+          "replacement": 39
+        }
+      ]
+    },
+    {
+      "path": "site/topics/perfluorosulfonates/index.html",
+      "old_sha256": "980c38253f9d9516d3cd2105a61b737788b5ac2808052da3da9b0c3f478077e9",
+      "old_bytes": 19280,
+      "new_sha256": "ccb17dc5358d66460cf786aa114bcedb767a8da668b43516116ef615678882a6",
+      "new_bytes": 19274,
+      "edits": [
+        {
+          "old_offset": 231,
+          "replacement": 40
+        },
+        {
+          "old_offset": 4763,
+          "replacement": 41
+        }
+      ]
+    },
+    {
+      "path": "site/topics/refrigerants/index.html",
+      "old_sha256": "8f789741478c6f8a9891b82ec127d4e953c0f1df9d7a35fc842fc71cf5a22f51",
+      "old_bytes": 27473,
+      "new_sha256": "4614905caa5d83ff0465d46f39cefd6a0555c0ef75ff21bf9dd7dda21bb8342d",
+      "new_bytes": 27467,
+      "edits": [
+        {
+          "old_offset": 189,
+          "replacement": 42
+        },
+        {
+          "old_offset": 4721,
+          "replacement": 43
+        }
+      ]
+    },
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "6e42ed2103b1abfac54cdf4abccdafd9d66ed3f4eab2f83da910a34174ffaa68",
+      "old_bytes": 38755,
+      "new_sha256": "46f7836c79495cf0111a84113ccc3d3165c37abe84242fadbc76782a71c91724",
+      "new_bytes": 38752,
+      "edits": [
+        {
+          "old_offset": 248,
+          "replacement": 44
+        },
+        {
+          "old_offset": 6159,
+          "replacement": 45
+        },
+        {
+          "old_offset": 38707,
+          "replacement": 46
+        }
+      ]
+    },
+    {
+      "path": "site/topics/sulfonyl-fluoride/index.html",
+      "old_sha256": "ab71c5f82b1ec0156bfb11ae1295fefddc0517aa17c8bb5edf327c16b380ca20",
+      "old_bytes": 11466,
+      "new_sha256": "727bce77b1316957afd947688937479580358221d8c5bad1868bb7ceef9f4534",
+      "new_bytes": 11460,
+      "edits": [
+        {
+          "old_offset": 216,
+          "replacement": 47
+        },
+        {
+          "old_offset": 2129,
+          "replacement": 48
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "学术成就与传承平台",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "",
+      "new": "import platform_title_publication as platform_title\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (platform_title, platform_title.V114_ADDITIONS)"
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "传承",
+      "new": "影响"
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "有机氟化学研究与传承",
+      "new": "一位中国有机氟化学开拓者的科研历程"
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "is(.major-achievements,.home-biography,.home-research-lines){padding:24px 0;background:#f6f5ef;color:#172b29;font-family:system-ui,-apple-system,\"Microsoft YaHei\",sans-serif}\n:is(.major-achievements-panel,.home-biography-panel,.home-research-lines-panel){padding:clamp(18px,4vw,38px);background:#fffefa;border:1px solid #d6e0d9;border-top:4px solid #176e62;border-radius:12px}\n:is(.major-achievements,.home-biography,.home-research-lines) :is(h2,h3){font-family:inherit;line-height:1.35}\n:is(.major-achievements,.home-biography,.home-research-lines) h2{margin:0 0 .65em;font-size:clamp(1.45rem,3vw,2.05rem)}\n.major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.major-achievement-card,.home-biography-phase,.home-line-card{min-width:0;padding:12px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;overflow-wrap:anywhere}\n.major-achievement-card,.home-line-card,.home-line-body{display:flex;flex-direction:column;margin:0}\n.home-line-body{flex:1}\n.home-timeline-grid{margin:0;padding:0;list-style:none}\n.major-achievement-card h3{margin:0 0 .35em;font-size:1.12rem}\n.major-achievement-card p,.home-line-card p{margin:0 0 .65rem}\n.major-achievement-card a,.home-research-lines a{color:#155d55;text-underline-offset:.18em}\n.major-achievement-links,.home-line-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:auto 0 0;padding:0;list-style:none;color:#506660;font-size:.88rem}\n.home-biography-lede{max-width:66em;margin:0 0 1.2rem}\n.home-biography-grid{margin:0;padding:0;list-style:none}\n.home-biography-phase .home-biography-period,.home-line-card .home-line-category{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}\n.home-biography h3,.home-research-lines h3{margin:0 0 .45em;font-size:1.12rem}\n.home-biography-phase p,.home-heritage-grid p{margin:0}\n.home-heritage-grid{gap:12px 22px;margin:1.25rem 0 0;padding-top:1rem;border-top:1px solid #d6e0d9}\n.home-heritage-grid a,.home-biography-nav a{color:#155d55;text-underline-offset:.18em}\n.home-heritage-grid p+p{margin-top:.6rem}\n.home-biography-nav,.home-lines-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin:1rem 0 0;font-size:.9rem}\n.home-line-alias{display:block;scroll-margin-top:24px}\n.home-line-card h3 a{color:inherit}\n@media(min-width:1080px){.home-lines-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}\n@media(max-width:640px){.major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{grid-template-columns:minmax(0,1fr)}}\n</style>\n<style id=\"platform-presentation-css\">@media(max-width:720px){#top.hero h1{font-size:clamp(32px,8.5vw,44px)}}",
+      "new": "root{--home-section-font:system-ui,-apple-system,\"Microsoft YaHei\",sans-serif;--home-section-title-size:clamp(1.45rem,3vw,2.05rem);--home-card-title-size:1.12rem}\n:is(.major-achievements,.home-biography,.home-research-lines){padding:24px 0;background:#f6f5ef;color:#172b29;font-family:var(--home-section-font)}\n:is(.major-achievements-panel,.home-biography-panel,.home-research-lines-panel){padding:clamp(18px,4vw,38px);background:#fffefa;border:1px solid #d6e0d9;border-top:4px solid #176e62;border-radius:12px}\n:is(.major-achievements,.home-biography,.home-research-lines) :is(h2,h3){font-family:inherit;line-height:1.35}\n:is(.major-achievements,.home-biography,.home-research-lines) h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}\n.major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.major-achievement-card,.home-biography-phase,.home-line-card{min-width:0;padding:12px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;overflow-wrap:anywhere}\n.major-achievement-card,.home-line-card,.home-line-body{display:flex;flex-direction:column;margin:0}\n.home-line-body{flex:1}\n.home-timeline-grid{margin:0;padding:0;list-style:none}\n.major-achievement-card h3{margin:0 0 .35em;font-size:var(--home-card-title-size)}\n.major-achievement-card p,.home-line-card p{margin:0 0 .65rem}\n.major-achievement-card a,.home-research-lines a{color:#155d55;text-underline-offset:.18em}\n.major-achievement-links,.home-line-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:auto 0 0;padding:0;list-style:none;color:#506660;font-size:.88rem}\n.home-biography-lede{max-width:66em;margin:0 0 1.2rem}\n.home-biography-grid{margin:0;padding:0;list-style:none}\n.home-biography-phase .home-biography-period,.home-line-card .home-line-category{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}\n.home-biography h3,.home-research-lines h3{margin:0 0 .45em;font-size:var(--home-card-title-size)}\n.home-biography-phase p,.home-heritage-grid p{margin:0}\n.home-heritage-grid{gap:12px 22px;margin:1.25rem 0 0;padding-top:1rem;border-top:1px solid #d6e0d9}\n.home-heritage-grid a,.home-biography-nav a{color:#155d55;text-underline-offset:.18em}\n.home-heritage-grid p+p{margin-top:.6rem}\n.home-biography-nav,.home-lines-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin:1rem 0 0;font-size:.9rem}\n.home-line-alias{display:block;scroll-margin-top:24px}\n.home-line-card h3 a{color:inherit}\n@media(min-width:1080px){.home-lines-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}\n@media(max-width:640px){.major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{grid-template-columns:minmax(0,1fr)}}\n"
+    },
+    {
+      "old": "传承",
+      "new": "影响"
+    },
+    {
+      "old": "{font-size:clamp(42px,5.3vw,72px);margin:20px 0 15px;letter-spacing:.02em}.hero-sub{color:#bad0c0;font:clamp(18px,2vw,24px) var(--serif);letter-spacing:.09em",
+      "new": ",.hero-sub{font-family:var(--home-section-font);font-weight:700;line-height:1.35}.hero h1{font-size:var(--home-section-title-size);margin:20px 0 12px}.hero-sub{color:#bad0c0;font-size:var(--home-card-title-size)"
+    },
+    {
+      "old": "<br>学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "有机氟化学研究与传承",
+      "new": "一位中国有机氟化学开拓者的科研历程"
+    },
+    {
+      "old": "",
+      "new": "学术"
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "有机氟化学研究与传承",
+      "new": "一位中国有机氟化学开拓者的科研历程"
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "有机氟化学研究与",
+      "new": "学术"
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "与传承",
+      "new": ""
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "与传承",
+      "new": ""
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "与传承",
+      "new": ""
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "与传承",
+      "new": ""
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "与传承",
+      "new": ""
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "与传承",
+      "new": ""
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "与传承",
+      "new": ""
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "与传承",
+      "new": ""
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "与传承",
+      "new": ""
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "与传承",
+      "new": ""
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "与传承",
+      "new": ""
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "学术成就与传承",
+      "new": "的学术成就与影响"
+    },
+    {
+      "old": "与传承",
+      "new": ""
+    }
+  ]
+}
