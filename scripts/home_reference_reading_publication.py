@@ -1,7 +1,7 @@
 """Record the consolidated homepage references and bibliography search."""
 
 MANIFEST = 'provenance/platform-presentation.v119.json'
-MANIFEST_SHA256 = 'a80418c387c8f82c14ac649c9affdb2fb15b5d8fdc91321ec10313d0b0e9a857'
+MANIFEST_SHA256 = '379843fe8992a5b15374a2eeb41301ce8438ba870f057373bbc0abddca5c81e3'
 PREDECESSOR = 'ae3c0f62976822a74318b90d76f6f2e42074978b'
 PRESENTATION_ID = 'PLATFORM-HOME-REFERENCE-READING-20261201-v119'
 HTML_PATHS = (
