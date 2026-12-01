@@ -14,6 +14,7 @@ from public_line_labels import display_text
 
 ROOT = Path(__file__).resolve().parents[1]
 DIRECTORY = 'topics/index.html'
+LINE_LANDINGS = {'A06': 'topics/a06/index.html', 'A08': 'topics/a08/index.html'}
 LINES = ['A'+str(n).zfill(2) for n in range(1, 10)]
 LEGACY_ARCHIVES = {'case-pftb': 'A03', 'case-f53': 'A04',
     'case-refrigerant': 'A05', 'case-reagent': 'A06',
@@ -94,7 +95,7 @@ def destination(site, source, link):
 
 
 
-def inspect_home_line_cards(site, science, registry, use_topic_groups):
+def inspect_home_line_cards(site, science, registry, use_topic_groups, dedicated):
     """Validate the homepage cards that combine the directory and achievement summaries."""
     grid = one((n for n in science.nodes() if 'home-lines-grid' in n.attrs.get('class', '').split()),
                'Research line grid')
@@ -112,7 +113,9 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups):
         entry = one(links(heading), number+' card heading link')
         path, fragment = destination(site, 'index.html', entry)
         routes = {route['path'] for route in line['routes']} - {DIRECTORY}
-        if number in {'A06', 'A08'} and use_topic_groups:
+        if number in dedicated:
+            valid = (path, fragment) == (dedicated[number], '')
+        elif number in {'A06', 'A08'} and use_topic_groups:
             valid = path == DIRECTORY and fragment == 'topic-line-'+number.lower()
         elif number in {'A06', 'A08'}:
             valid = path == 'achievements/index.html' and fragment == 'line-'+number.lower()
@@ -164,6 +167,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
 
         # Historical reader-journey checks also inspect the earlier, linked group headings.
         use_topic_groups = (root/'provenance/platform-presentation.v123.json').is_file()
+        dedicated = LINE_LANDINGS if (root/'provenance/platform-presentation.v124.json').is_file() else {}
 
         def directory_check():
             directory = page(DIRECTORY)
@@ -173,7 +177,11 @@ def inspect_navigation(root: Path = ROOT) -> dict:
             for line, group in zip(registry, groups):
                 number = line['id']
                 heading = one((n for n in group.nodes() if n.tag == 'h2'), number+' directory heading')
-                if number in {'A06', 'A08'} and use_topic_groups:
+                if number in dedicated:
+                    link = one(links(heading), number+' overview link')
+                    if link.text() != display_text(number) or destination(site, DIRECTORY, link) != (dedicated[number], ''):
+                        raise ValueError(number+' directory must link to its dedicated topic')
+                elif number in {'A06', 'A08'} and use_topic_groups:
                     if heading.text() != display_text(number) or links(heading):
                         raise ValueError(number+' directory heading must identify the whole line')
                 else:
@@ -191,7 +199,8 @@ def inspect_navigation(root: Path = ROOT) -> dict:
             return {'line_groups': LINES, 'PFtB_in_A03': True, 'A09_material_entry': True}
 
         check(DIRECTORY, directory_check)
-        for name, owner in owners.items():
+        line_owners = {**owners, **{route: number for number, route in dedicated.items()}}
+        for name, owner in line_owners.items():
             def topic_check(name=name, owner=owner):
                 anchors = links(page(name))
                 belonging = one((a for a in anchors if '所属成果线' in a.text()), 'Topic ownership link')
@@ -230,7 +239,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                     if science not in set(anchor.ancestors()):
                         raise ValueError(ident+' must remain inside the retained achievement-line preview')
                 if name == 'index.html' and 'home-research-lines' in science.attrs.get('class', '').split():
-                    result.update(inspect_home_line_cards(site, science, registry, use_topic_groups))
+                    result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, dedicated))
                     return result
                 nav = one((n for n in science.nodes() if n.tag == 'nav' and n.attrs.get('aria-label') == '八条科研成果线主要贡献'), 'Eight-line achievement navigation')
                 anchors = links(nav)

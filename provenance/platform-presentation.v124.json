@@ -1,0 +1,290 @@
+{
+  "schema_version": "124.0",
+  "presentation_id": "PLATFORM-RESEARCH-LINE-LANDING-20261201-v124",
+  "publication_kind": "research_line_landing",
+  "previous_presentation_commit": "cd41f629e1e2ad36337f6b951f3ec1bbb066ccbc",
+  "changed_html_paths": [
+    "achievements/index.html",
+    "index.html",
+    "topics/index.html"
+  ],
+  "added_html_entries": {
+    "topics/a06/index.html": {
+      "sha256": "7a0a517df6e20673888045a846aad68eef9273f86f8c23c4455fe9877979cdde",
+      "bytes": 7690
+    },
+    "topics/a08/index.html": {
+      "sha256": "a091df2d9a62c51a1d23d2423a7d9dac16361184d59db2abf6508ace69fdf670",
+      "bytes": 7936
+    }
+  },
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v123.json",
+    "sha256": "6a7457f138662944764015bc93a2df20a8780eab5a4f39d12370a8bd338396a3",
+    "presentation_id": "PLATFORM-RESEARCH-LINE-TOPIC-ENTRIES-20261201-v123"
+  },
+  "change_reason": "为 A06 与 A08 各增设独立专题概览，供首页主标题、成果汇总与专题索引直接进入。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "0de18e09e01071d3d3d5d8933f0a3b3788e0df07e2805612aff45d32de629fe4",
+      "old_bytes": 15659,
+      "new_sha256": "da689b8c7a9851d71ced9e16244719b3609c3dc300f91c085a3ff15268e2f9fa",
+      "new_bytes": 16397,
+      "edits": [
+        {
+          "old_offset": 464,
+          "replacement": 0
+        },
+        {
+          "old_offset": 3019,
+          "replacement": 1
+        },
+        {
+          "old_offset": 4206,
+          "replacement": 2
+        },
+        {
+          "old_offset": 7128,
+          "replacement": 3
+        },
+        {
+          "old_offset": 7723,
+          "replacement": 4
+        },
+        {
+          "old_offset": 9143,
+          "replacement": 5
+        },
+        {
+          "old_offset": 12298,
+          "replacement": 6
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "2e334be73910866ca8aae6419a7098cf9ac9aeb2b7e3d9327111849a4ceab2d5",
+      "old_bytes": 17498,
+      "new_sha256": "261680983244b29593e21cdd3617e718c5eef360030a61264239e5fabbee8763",
+      "new_bytes": 18853,
+      "edits": [
+        {
+          "old_offset": 4925,
+          "replacement": 7
+        },
+        {
+          "old_offset": 5529,
+          "replacement": 8
+        },
+        {
+          "old_offset": 5918,
+          "replacement": 9
+        },
+        {
+          "old_offset": 6320,
+          "replacement": 10
+        },
+        {
+          "old_offset": 6778,
+          "replacement": 11
+        },
+        {
+          "old_offset": 6934,
+          "replacement": 12
+        },
+        {
+          "old_offset": 13222,
+          "replacement": 13
+        },
+        {
+          "old_offset": 13855,
+          "replacement": 14
+        },
+        {
+          "old_offset": 15118,
+          "replacement": 15
+        },
+        {
+          "old_offset": 16188,
+          "replacement": 16
+        },
+        {
+          "old_offset": 17439,
+          "replacement": 17
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "51d63507e48ea1b2863ca5763a892c063df0563a1b01980b6bd14286f26700fd",
+      "old_bytes": 85382,
+      "new_sha256": "7bd61d686c766b2e68ee4e709ca78f43edce69928cac72827c8e2c64779fc3f7",
+      "new_bytes": 85296,
+      "edits": [
+        {
+          "old_offset": 31987,
+          "replacement": 18
+        },
+        {
+          "old_offset": 36077,
+          "replacement": 19
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "3274b83aa934f65853a7a9311a91b4e95272bd7d566ce9a0b883bfaf9668080a",
+      "old_bytes": 215753,
+      "new_sha256": "ecd5967bb73273fba77e3c49fff87f49545eafec870302781c277cae98376d34",
+      "new_bytes": 215731,
+      "edits": [
+        {
+          "old_offset": 34202,
+          "replacement": 20
+        },
+        {
+          "old_offset": 36698,
+          "replacement": 21
+        }
+      ]
+    },
+    {
+      "path": "site/topics/index.html",
+      "old_sha256": "67f07e53d8ecd9a3567fcadae2166a5318025ea26f771fc270c003f9f966d106",
+      "old_bytes": 9567,
+      "new_sha256": "2281baded0afc222c67e8914b2bef6bf832ac2375a2caa3efad3cde435dbba91",
+      "new_bytes": 9625,
+      "edits": [
+        {
+          "old_offset": 6178,
+          "replacement": 22
+        },
+        {
+          "old_offset": 6229,
+          "replacement": 23
+        },
+        {
+          "old_offset": 7795,
+          "replacement": 24
+        },
+        {
+          "old_offset": 7831,
+          "replacement": 25
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "LINE_LANDINGS = {'A06': 'topics/a06/index.html', 'A08': 'topics/a08/index.html'}\n"
+    },
+    {
+      "old": "",
+      "new": ", dedicated"
+    },
+    {
+      "old": "",
+      "new": "dedicated:\n            valid = (path, fragment) == (dedicated[number], '')\n        elif number in "
+    },
+    {
+      "old": "",
+      "new": "        dedicated = LINE_LANDINGS if (root/'provenance/platform-presentation.v124.json').is_file() else {}\n"
+    },
+    {
+      "old": "",
+      "new": "dedicated:\n                    link = one(links(heading), number+' overview link')\n                    if link.text() != display_text(number) or destination(site, DIRECTORY, link) != (dedicated[number], ''):\n                        raise ValueError(number+' directory must link to its dedicated topic')\n                elif number in "
+    },
+    {
+      "old": "for name, owner in ",
+      "new": "line_owners = {**owners, **{route: number for number, route in dedicated.items()}}\n        for name, owner in line_"
+    },
+    {
+      "old": "",
+      "new": ", dedicated"
+    },
+    {
+      "old": "",
+      "new": "import research_line_landing_publication as line_landing\n"
+    },
+    {
+      "old": "",
+      "new": ",\n              added_paths=()"
+    },
+    {
+      "old": "",
+      "new": "    if list(data.get('added_html_entries', {})) != list(added_paths):\n        raise ValueError('New pages differ from the reviewed additions: '+path)\n"
+    },
+    {
+      "old": "return {row['path']: (row['new_sha256'], row['new_bytes']) for row in data['reversible_text_files']}",
+      "new": "files = {row['path']: (row['new_sha256'], row['new_bytes']) for row in data['reversible_text_files']}\n    files.update({'site/'+route: (row['sha256'], row['bytes'])\n                  for route, row in data.get('added_html_entries', {}).items()})\n    return files"
+    },
+    {
+      "old": "if members != {name[5:] for name in identities if name.startswith('site/')}",
+      "new": "added = data.get('added_html_entries', {})\n    previous_members = {name[5:] for name in identities if name.startswith('site/')}\n    if previous_members & added.keys() or members != previous_members | added.keys()"
+    },
+    {
+      "old": "",
+      "new": "    for route, entry in added.items():\n        if _identity(_file(root, 'site/'+route).read_bytes()) != (entry['sha256'], entry['bytes']):\n            raise ValueError('New public page differs from its reviewed bytes: '+route)\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (line_landing, line_landing.V123_ADDITIONS)"
+    },
+    {
+      "old": "",
+      "new": ",\n                             getattr(revision, 'ADDED_HTML_PATHS', ())"
+    },
+    {
+      "old": "",
+      "new": "    for route, row in data.get('added_html_entries', {}).items():\n        if route in revised:\n            raise ValueError('New public page would replace an existing member: '+route)\n        revised[route] = {**row, 'path': route, 'presentation_id': data['presentation_id']}\n"
+    },
+    {
+      "old": " added_paths=[]",
+      "new": "\n                   added_paths=list(data.get('added_html_entries', {}))"
+    },
+    {
+      "old": "return [deepcopy(entries[row['path']]) for row in members",
+      "new": "added = [route for _, _, data in layers for route in data.get('added_html_entries', {})]\n    return [deepcopy(entries[route]) for route in [*(row['path'] for row in members), *added]"
+    },
+    {
+      "old": "chen-reagent/index.html#a06-contributions",
+      "new": "a06/index.html"
+    },
+    {
+      "old": "fluoroporphyrins/index.html#a08-other-branches\">A08（交叉研究与晚年拓展）其他",
+      "new": "a08/index.html\">主要贡献与"
+    },
+    {
+      "old": "index.html#topic-line-a06",
+      "new": "a06/index.html"
+    },
+    {
+      "old": "index.html#topic-line-a08",
+      "new": "a08/index.html"
+    },
+    {
+      "old": "",
+      "new": "<a href=\"a06/index.html\">"
+    },
+    {
+      "old": "",
+      "new": "</a>"
+    },
+    {
+      "old": "",
+      "new": "<a href=\"a08/index.html\">"
+    },
+    {
+      "old": "",
+      "new": "</a>"
+    }
+  ]
+}
