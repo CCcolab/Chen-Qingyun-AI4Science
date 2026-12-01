@@ -1,0 +1,183 @@
+{
+  "schema_version": "121.0",
+  "presentation_id": "PLATFORM-READING-PATHS-20261201-v121",
+  "publication_kind": "home_reading_paths",
+  "previous_presentation_commit": "da92b6157ea06f864a98b71efe139f74f923cfa1",
+  "changed_html_paths": [
+    "index.html",
+    "topics/chen-reagent/index.html",
+    "topics/sulfonyl-fluoride/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v120.json",
+    "sha256": "9c31dac3641353af1900e6ae3729aaaab2d14648d8b683369aaf171a031c9012",
+    "presentation_id": "PLATFORM-HOME-ABOUT-20261201-v120"
+  },
+  "change_reason": "归并首页重复选读内容，将论文、试剂后续用途和晚年研究放回对应专题，保留旧锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "e9bd12f9396870d850747a89a9f7d197b106af3ea146e65598d1845ffafcdf2c",
+      "old_bytes": 17086,
+      "new_sha256": "0ec26d4a5b396a076575bef11c2fa183250a5f76c3e2c6024219137683315d81",
+      "new_bytes": 17220,
+      "edits": [
+        {
+          "old_offset": 4733,
+          "replacement": 0
+        },
+        {
+          "old_offset": 12810,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "08706724b79eed51d8fc090089db6aa2b623a3435a2b15b81e93bd21502a1d88",
+      "old_bytes": 223029,
+      "new_sha256": "f86ef2662b8fb242fe6cf3b306d3d60fe6c6c2c3e48695f5db5a379c07c0800e",
+      "new_bytes": 214164,
+      "edits": [
+        {
+          "old_offset": 27944,
+          "replacement": 2
+        },
+        {
+          "old_offset": 28993,
+          "replacement": 3
+        },
+        {
+          "old_offset": 33879,
+          "replacement": 4
+        },
+        {
+          "old_offset": 35755,
+          "replacement": 5
+        },
+        {
+          "old_offset": 55407,
+          "replacement": 6
+        },
+        {
+          "old_offset": 56221,
+          "replacement": 7
+        },
+        {
+          "old_offset": 171862,
+          "replacement": 8
+        },
+        {
+          "old_offset": 172561,
+          "replacement": 9
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "c62b20aabc8e5cfed8dd3b18415c148bbf02d9fd3a1485608e1ddfd35cbd07bb",
+      "old_bytes": 42072,
+      "new_sha256": "22230f24fb90da574360a3a87fd2843d484452b9e7686dbf0a4893e760e36515",
+      "new_bytes": 43012,
+      "edits": [
+        {
+          "old_offset": 19432,
+          "replacement": 10
+        },
+        {
+          "old_offset": 26003,
+          "replacement": 11
+        },
+        {
+          "old_offset": 41606,
+          "replacement": 12
+        }
+      ]
+    },
+    {
+      "path": "site/topics/sulfonyl-fluoride/index.html",
+      "old_sha256": "40d8c7d1fe6950ead417fb53d216dadf6104bfad7eeb166271629c3e0cb4964b",
+      "old_bytes": 11458,
+      "new_sha256": "195d2656d328e078ba0515d2ab664b1eb801f45acedf363dcbe243aac64e3fe8",
+      "new_bytes": 12014,
+      "edits": [
+        {
+          "old_offset": 5982,
+          "replacement": 13
+        },
+        {
+          "old_offset": 9831,
+          "replacement": 14
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import home_reading_paths_publication as home_reading_paths\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_reading_paths, home_reading_paths.V120_ADDITIONS)"
+    },
+    {
+      "old": "",
+      "new": "<span class=\"home-line-alias\" id=\"reading-index\" aria-hidden=\"true\"></span>\n    "
+    },
+    {
+      "old": "",
+      "new": "</a></li>\n            <li id=\"d01\"><a href=\"topics/early-fluoroketones/index.html#public-references\">早期论文及作者署名"
+    },
+    {
+      "old": "",
+      "new": "\n            <li id=\"d02\"><a href=\"topics/chen-reagent/index.html#a06-historical-methods\">方法提交与核查</a></li>\n            <li id=\"d04\"><a href=\"topics/chen-reagent/index.html#a06-steroid-application\">试剂的后续用途</a></li>"
+    },
+    {
+      "old": "><a href=\"topics/fluoroporphyrins/index.html#a08-other-branches\">",
+      "new": " id=\"d03\"><a href=\"topics/index.html#topic-line-a08\">含氟"
+    },
+    {
+      "old": "",
+      "new": "\n        <ul class=\"home-line-links\"><li id=\"d05\"><a href=\"research/index.html#ai-a06-future\">机理研究设想（尚未开展）</a></li></ul>"
+    },
+    {
+      "old": "\n<!-- HERITAGE_SOURCES_BEGIN -->\n<details class=\"cq-display-history\"><summary>研究的接续与后续用途</summary><section class=\"cq-display-reading-paths\"><h2 id=\"reading-index\">从早期研究到后续用途</h2><section class=\"shell-section\" id=\"d01\"><div class=\"wrap\"><div class=\"section-head\"><div><h2>早期国际文献与署名</h2></div><p>同一研究者在不同出版记录中可能有不同转写；仍需以年代、机构和合作者确认，不能自动合并同名作者。</p></div><div class=\"story-grid\"><article class=\"story-card\"><small>1960 · 六氟丙酮第一报</small><h3>基本反应与含氟二酚</h3><p>I. L. Knunyants、陈庆云、N. P. Gambaryan共同署名第一报。<a href=\"topics/early-fluoroketones/index.html#a01-first-report\">第一报原文与成果 →</a></p></article><article class=\"story-card\"><small>1960 · 原始档案书目</small><h3>噁唑酮及其亲核反应</h3><p>俄文档案中的作者为 E. M. Rokhlin、N. P. Gambaryan、Chen Qing-yun、I. L. Knuniants。</p></article><article class=\"story-card\"><small>1962 · 出版社摘要与书目</small><h3>六氟丙酮的若干反应</h3><p>论文作者署名包括 I. I. Knunyants、N. P. Gambaryan、Ch’en Ch’ing-yun、E. M. Rokhlin；摘要讨论六氟丙酮反应和亲电性。</p></article><article class=\"story-card\"><small>1966 · 共同综述</small><h3>含氟酮羰基反应</h3><p>国际期刊共同综述的作者包括 N. P. Gambaryan 等及 Chen Ching-yun；其参考文献列出 1960 年学位论文。</p></article></div></div></section><section class=\"shell-section band\" id=\"d02\"><div class=\"wrap\"><div class=\"section-head\"><div><h2>从合作到复核、评价与采用</h2></div><p>发表、合作、复核、评价和采用是不同关系；每个案例只说明它实际支持的范围。</p></div><div id=\"d02-filters\" hidden=\"\"><div role=\"group\" aria-label=\"筛选证据类型\" class=\"filter-row\"><button type=\"button\" data-filter=\"all\" aria-pressed=\"true\">全部</button><button type=\"button\" data-filter=\"发表\" aria-pressed=\"false\">发表</button><button type=\"button\" data-filter=\"合作\" aria-pressed=\"false\">合作</button><button type=\"button\" data-filter=\"复核\" aria-pressed=\"false\">复核</button><button type=\"button\" data-filter=\"评价\" aria-pressed=\"false\">评价</button><button type=\"button\" data-filter=\"采用\" aria-pressed=\"false\">采用</button></div><p id=\"d02-status\" role=\"status\" aria-live=\"polite\"></p></div><div class=\"reading-list\" id=\"d02-list\"><article data-types=\"发表 合作\"><h3>共同发表与国际合作 · 2000</h3><p>F. Tian、W. R. Dolbier Jr与Q.-Y. Chen等共同报道TFDA作为二氟卡宾来源。TFDA是硅酯，与甲酯MFSDA分别理解。 <a href=\"https://pubmed.ncbi.nlm.nih.gov/10814377/\" rel=\"noopener noreferrer\" target=\"_blank\">查看记录 ↗</a></p></article><article data-types=\"发表 合作 复核\"><h3>具名复核 · 2003</h3><p>Dolbier、F. Tian、J.-X. Duan、Q.-Y. Chen提交的TFDA方法，由Victoria D. Bock、David P. Richardson、Steven Wolff独立核查。核查限于原文方法，不代表全面工业验证。 <a href=\"https://orgsyn.org/demo.aspx?prep=v80p0172\" rel=\"noopener noreferrer\" target=\"_blank\">查看条目 ↗</a></p></article><article data-types=\"发表 评价\"><h3>外部评述 · 2017</h3><p>Sarah L. Clarke和Gerard P. McGlacken专题评述MFSDA，使其合成用途继续成为后续讨论的对象；评述与独立实验采用分别理解。 <a href=\"https://research.ucc.ie/en/publications/methyl-fluorosulfonyldifluoroacetate-mfsda-an-underutilised-reage/\" rel=\"noopener noreferrer\" target=\"_blank\">查看文献 →</a></p></article><article data-types=\"发表 合作 评价\"><h3>国际合著评价 · 2021</h3><p>2021年国际合著方法总览介绍1989年工作。该综述包含中国合作者，其评述与完全独立团队的实验复核分别理解。 <a href=\"https://www.nature.com/articles/s43586-021-00042-1\" rel=\"noopener noreferrer\" target=\"_blank\">查看文献 →</a></p></article><article data-types=\"发表 采用\"><h3>实际后续采用 · 2025</h3><p>Jiyoon Song、Vikas R. Aswar、Dnyandev B. Jarhad、Lak Shin Jeong把陈试剂用于核苷糖环三氟甲基化。该新方法归后续作者，并不直接证明临床有效或商业化。 <a href=\"https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/\" rel=\"noopener noreferrer\" target=\"_blank\">查看成果记录 ↗</a></p></article></div><p id=\"d02-empty\" hidden=\"\">此类别暂无条目；可选择“全部”恢复。</p></div></section><section class=\"shell-section\" id=\"d03\"><div class=\"wrap\"><div class=\"section-head\"><div><h2>晚年研究仍在展开</h2></div><p>以下为陈庆云参与的共同研究，分别连接含氟分子构建、反应性与性质问题。 </p></div><div class=\"story-grid\"><article class=\"story-card\"><small>2020</small><h3>含 OCF₂ 单元的脱氧氟化试剂</h3><p>Shiyu Zhao 等与 Yong Guo、Chengying Wu、Qing-Yun Chen 合著，研究由特定含氟醚羧酸衍生的试剂。副产物利用或原位生成不等于已证明绿色或无害。</p></article><article class=\"story-card\"><small>2020</small><h3>芳基磺酰氟的一种合成</h3><p>Yongan Liu 等、Qing-Yun Chen 与 Chao Liu 共同报道一种具体构件方法；不据此将整个 SuFEx 领域或药物应用归为其发明。</p></article><article class=\"story-card\"><small>2021</small><h3>多类含氧底物的脱氧氟化</h3><p>Shiyu Zhao、Yong Guo等与Qing-Yun Chen共同研究含CF₂O单元的全氟醚羧酸钾盐，拓展多类含氧底物的脱氧氟化；该体系不代表处理任意含氟废物的通用技术。 </p></article><article class=\"story-card\"><small>2021</small><h3>含氟醚链氧化胺的表面性质</h3><p>Longhao Dai 等、Yong Guo 与 Qing-Yun Chen 的共同论文比较相关物质的表面性质。表面表现不能推导低毒或全生命周期安全。</p></article></div></div></section><section class=\"shell-section band\" id=\"d04\"><div class=\"wrap\"><div class=\"section-head\"><div><h2>试剂与后来的用途</h2></div><p>甲酯、酸型和硅酯分开；同一实体的新用途不自动证明引用关系或方法继承。</p></div><div class=\"reading-list\"><article><h3>甲酯的早期用途 · 1989</h3><p>陈庆云与 S.-W. Wu 报道铜体系中的三氟甲基化用途。<a href=\"topics/chen-reagent/index.html#refs\">陈试剂专题参考资料 →</a></p></article><article><h3>后来方法 · 2016 和 2025</h3><p>2016年，Wei Yu、Xiu-Hua Xu、Feng-Ling Qing用甲酯MFSDA开展可见光自由基二氟烷基化；2025年首尔大学团队把该试剂用于核苷糖环研究。这些新方法属于相应后续作者。 <a href=\"https://pubs.acs.org/doi/10.1021/acs.orglett.6b02580\" rel=\"noopener noreferrer\" target=\"_blank\">查看文献 →</a><a href=\"https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/\" rel=\"noopener noreferrer\" target=\"_blank\">查看文献 →</a></p></article><article><h3>酸型试剂与工艺 · 2024</h3><p>Pablo J. Cabrera、Christophe Allais等的工艺研究使用酸型试剂，与甲酯MFSDA分别理解；其方法与放大结果归该论文作者。 <a href=\"https://pubs.acs.org/doi/10.1021/acs.oprd.3c00493\" rel=\"noopener noreferrer\" target=\"_blank\">查看论文 ↗</a></p></article><article><h3>同名甲酯的电池研究 · 2026</h3><p>Xue Li、Yuxin Rao等研究以MFSDA名称介绍的电解液添加剂。用途归2026年作者；名称对应不能单独证明结构同一、直接方法传承、量产或普遍安全。 <a href=\"https://publikationen.bibliothek.kit.edu/1000197061\" rel=\"noopener noreferrer\" target=\"_blank\">查看机构记录 ↗</a></p></article></div></div></section></section><!-- AI_RESEARCH_FUTURE:BEGIN -->\n<section class=\"shell-section\" id=\"d05\"><div class=\"wrap\"><div class=\"section-head\"><div><h2>从已有研究提出后续问题</h2></div><p>先梳理已有专业研究，再核对原始材料与可检验的问题；候选设想须经过查新和方法论证。</p></div><p>陈试剂的既有机理研究与近期回顾均保留原作者和核查层级，具体对照与待核事项见<a href=\"research/index.html#ai-a06\">A06（磺酸酯、二氟卡宾与三氟甲基化）研究资料</a>。</p></div></section></details>\n<!-- AI_RESEARCH_FUTURE:END -->",
+      "new": ""
+    },
+    {
+      "old": "filter-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}.filter-row button,.copy-button{cursor:pointer;border:1px solid var(--teal);background:var(--white);color:var(--teal);padding:9px 14px;min-height:44px}.filter-row button[aria-pressed=\"true\"]{background:var(--teal);color:white}.copy-control{display:inline-block;margin:8px 8px 8px 0;max-width:100%;vertical-align:middle}.copy-control textarea{width:min(100%,700px);height:130px;display:block;margin-top:8px;resize:vertical}.copy-status{display:block;font-size:13px;color:var(--teal)}[hidden]{display:none!important}@media print{#d02-filters,.copy-control{display:none!important}#d02-list article[hidden]{display:block",
+      "new": "copy-button{cursor:pointer;border:1px solid var(--teal);background:var(--white);color:var(--teal);padding:9px 14px;min-height:44px}.copy-control{display:inline-block;margin:8px 8px 8px 0;max-width:100%;vertical-align:middle}.copy-control textarea{width:min(100%,700px);height:130px;display:block;margin-top:8px;resize:vertical}.copy-status{display:block;font-size:13px;color:var(--teal)}[hidden]{display:none!important}@media print{.copy-control{display:none"
+    },
+    {
+      "old": "\n<script>(function(){const box=document.getElementById('d02-filters'),list=document.getElementById('d02-list'),status=document.getElementById('d02-status'),empty=document.getElementById('d02-empty');if(!box||!list)return;const cards=Array.from(list.querySelectorAll('article[data-types]')),buttons=Array.from(box.querySelectorAll('button'));function filter(value){let n=0;cards.forEach(card=>{const show=value==='all'||card.dataset.types.split(/\\s+/).includes(value);card.hidden=!show;if(show)n++});buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===value)));status.textContent='当前类别：'+(value==='all'?'全部':value)+'；可见 '+n+' 条';empty.hidden=n!==0}buttons.forEach(b=>b.addEventListener('click',()=>filter(b.dataset.filter)));box.hidden=false;filter('all')})();</script>",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "<h3>同一甲酯用于电池研究</h3>\n  <p>2026年，Li等把同一甲酯用作锂金属电池的电解液添加剂，文中简称MDFSA。他们研究的是锂离子的溶剂化和电极界面成膜，属于该分子在电化学中的新用途。<a href=\"#ref-cq-r24\">原作者的电池研究</a></p>\n  <p><a href=\"#a06-evolution\">继续阅读甲酯的光反应与其他后续合成方法 →</a></p>\n  "
+    },
+    {
+      "old": "6年，Li等把同一甲酯用作锂金属电池的电解液添加剂，文中简称MDFSA。他们研究的是锂离子的溶剂化和电极界面成膜，属于该分子在电化学中的新用途。<a href=\"#ref-cq-r24\">原作者的电池研究",
+      "new": "1年，Britton等在有机氟合成方法总览中介绍陈试剂，并在图1a的学科时间线上标出甲酯试剂于1989年用于三氟甲基化的工作。<a href=\"#ref-cq-r19\">综述图1a</a> · <a href=\"#ref-cq-r05\">1989年原论文"
+    },
+    {
+      "old": "",
+      "new": "\n    <li id=\"ref-cq-r19\">Robert Britton、Véronique Gouverneur、Jin-Hong Lin等。Contemporary synthetic strategies in organofluorine chemistry。<em>Nature Reviews Methods Primers</em>，2021，1：47。DOI 10.1038/s43586-021-00042-1。<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2021/202406/P020240910348276605891.pdf#page=2\">上海有机所公开版图1a（PDF第2页）</a>。该综述文献[84]的 DOI 指向另一篇论文，陈庆云与吴生文原论文的 DOI 以<a href=\"#ref-cq-r05\">原刊书目</a>为准。</li>"
+    },
+    {
+      "old": "3年发表的合著论文研究两种含醚键短链含氟磺酸盐的合成、表面活性和起泡性。它把链长和醚键结构与界面性质联系起来，提供了具体分子及性能研究记录；论文署名和贡献按实际作者共同归属。",
+      "new": "1年，Longhao Dai、Yong Guo、陈庆云等共同发表论文，研究含氟醚链氧化胺的表面性质。<a href=\"#ref-cq-r18\">2021年氧化胺论文</a></p>\n<p>2023年发表的合著论文研究两种含醚键短链含氟磺酸盐的合成、表面活性和起泡性。两篇研究分别记录了不同分子的界面性质。<a href=\"#ref-cq-h11\">2023年磺酸盐论文</a>"
+    },
+    {
+      "old": "",
+      "new": "<li id=\"ref-cq-r18\"><b>CQ-R18</b> · Dai L. H.、Guo Y.、Su Z. B.、Huang M. W.、Chen Q. Y.、Zhao Z. G.、Wu C. Y.、Su Q.、Shen Q.。<a href=\"https://doi.org/10.1016/j.jfluchem.2021.109793\">The surface properties of amine oxides with a fluoroether chain</a>。<em>Journal of Fluorine Chemistry</em>，2021，246：109793。<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xscj/202308/t20230823_6866367.html\">上海有机所著录</a></li>\n"
+    }
+  ]
+}
