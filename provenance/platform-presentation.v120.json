@@ -1,0 +1,133 @@
+{
+  "schema_version": "120.0",
+  "presentation_id": "PLATFORM-HOME-ABOUT-20261201-v120",
+  "publication_kind": "home_platform",
+  "previous_presentation_commit": "9a28ebe8b4ea7cae606bd49aee8fd096fc6b7c26",
+  "changed_html_paths": [
+    "achievements/index.html",
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v119.json",
+    "sha256": "379843fe8992a5b15374a2eeb41301ce8438ba870f057373bbc0abddca5c81e3",
+    "presentation_id": "PLATFORM-HOME-REFERENCE-READING-20261201-v119"
+  },
+  "change_reason": "完善首页学术平台的内容与阅读入口，采用页面底色并统一字体字号。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "c7732106e4e4505c4c37ce4e3a2489f0bb9de3641f7632476b3dc086ebadc94f",
+      "old_bytes": 16972,
+      "new_sha256": "e9bd12f9396870d850747a89a9f7d197b106af3ea146e65598d1845ffafcdf2c",
+      "new_bytes": 17086,
+      "edits": [
+        {
+          "old_offset": 4683,
+          "replacement": 0
+        },
+        {
+          "old_offset": 12696,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "3dcdd601c291a607b5166f1bfa06ffc7341b2fd139fcd6d53da089066a012189",
+      "old_bytes": 85382,
+      "new_sha256": "51d63507e48ea1b2863ca5763a892c063df0563a1b01980b6bd14286f26700fd",
+      "new_bytes": 85382,
+      "edits": [
+        {
+          "old_offset": 11966,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "d98ac6ff6b4c7250fd0b03355f7f898027cb381f874d715a7a051d80d9175204",
+      "old_bytes": 221806,
+      "new_sha256": "08706724b79eed51d8fc090089db6aa2b623a3435a2b15b81e93bd21502a1d88",
+      "new_bytes": 223029,
+      "edits": [
+        {
+          "old_offset": 5181,
+          "replacement": 3
+        },
+        {
+          "old_offset": 14242,
+          "replacement": 4
+        },
+        {
+          "old_offset": 169078,
+          "replacement": 5
+        },
+        {
+          "old_offset": 169127,
+          "replacement": 6
+        },
+        {
+          "old_offset": 169179,
+          "replacement": 7
+        },
+        {
+          "old_offset": 169185,
+          "replacement": 8
+        },
+        {
+          "old_offset": 169368,
+          "replacement": 9
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import home_platform_publication as home_platform\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_platform, home_platform.V119_ADDITIONS)"
+    },
+    {
+      "old": "关于",
+      "new": "学术"
+    },
+    {
+      "old": ") :is(h2,h3){font-family:inherit;line-height:1.35}\n:is(.major-achievements,.home-biography,.home-research-lines) h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}\n.major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.major-achievement-card,.home-biography-phase,.home-line-card{min-width:0;padding:12px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;overflow-wrap:anywhere}\n.major-achievement-card,.home-line-card,.home-line-body{display:flex;flex-direction:column;margin:0}\n.home-line-body{flex:1}\n.home-timeline-grid{margin:0;padding:0;list-style:none}\n.major-achievement-card h3{margin:0 0 .35em;font-size:var(--home-card-title-size)}\n.major-achievement-card p,.home-line-card p{margin:0 0 .65rem}\n.major-achievement-card a,.home-research-lines a{color:#155d55;text-underline-offset:.18em}\n.major-achievement-links,.home-line-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:auto 0 0;padding:0;list-style:none;color:#506660;font-size:.88rem}\n.home-biography-lede{max-width:66em;margin:0 0 1.2rem}\n.home-biography-grid{margin:0;padding:0;list-style:none}\n.home-biography-phase .home-biography-period,.home-line-card .home-line-category{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}\n.home-biography h3,.home-research-lines h3{margin:0 0 .45em;font-size:var(--home-card-title-size)}\n.home-biography-phase p,.home-heritage-grid p{margin:0}\n.home-heritage-grid{gap:12px 22px;margin:1.25rem 0 0;padding-top:1rem;border-top:1px solid #d6e0d9}\n.home-heritage-grid a,.home-biography-nav a{color:#155d55;text-underline-offset:.18em}\n.home-heritage-grid p+p{margin-top:.6rem}\n.home-biography-nav,.home-lines-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin:1rem 0 0;font-size:.9rem}\n.home-line-alias{display:block;scroll-margin-top:24px}\n.home-line-card h3 a{color:inherit}\n.home-story-group+.home-story-group{margin-top:1.25rem;padding-top:1rem;border-top:1px solid #d6e0d9}\n.home-story-group>h3{margin:0 0 .65rem}\n.home-story-group h4{font:700 var(--home-card-title-size)/1.35 var(--home-section-font);margin:0 0 .45em}\n.home-story-group h4 a{color:#155d55}\n@media(min-width:1080px){.home-lines-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}\n@media(max-width:640px){.major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{grid-template-columns:minmax(0,1fr)}}\n\n.home-reference-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}\n.home-references .home-reference-book{padding:clamp(16px,2.5vw,24px)}\n.home-references .home-reference-book h3{font-size:clamp(1.24rem,2.1vw,1.58rem);margin:.12rem 0 .4rem}\n.home-reference-book .home-lines-nav{margin:.35rem 0 0}\n.home-reference-topics,.home-reference-catalog{border-top:1px solid #d6e0d9;margin-top:1.25rem;padding-top:1rem}\n.home-reference-topics ul,.home-reference-catalog ul{padding:0;list-style:none;margin:.45rem 0}\n.home-reference-catalog form{display:flex;align-items:end;flex-wrap:wrap;gap:.55rem;margin:.55rem 0 .7rem}\n.home-reference-catalog [hidden]{display:none}\n.home-reference-catalog label{display:block;width:100%;font-weight:600}\n.home-reference-catalog input{flex:1 1 13rem;min-width:0;max-width:26rem;min-height:46px;padding:.55rem .7rem;border:1px solid var(--teal);background:var(--white);color:var(--ink);font:inherit}\n.home-reference-catalog input:focus-visible{outline:3px solid #cc8b4a;outline-offset:2px}\n.home-reference-catalog button{cursor:pointer}\n.home-reference-catalog details{margin:.5rem 0 0;padding:.65rem 0 0}\n.home-reference-catalog .source-list article{padding:.85rem 0 .7rem;border-bottom:1px solid #d6e0d9;overflow-wrap:anywhere}\n.home-reference-catalog .source-list article:last-child{border-bottom:0}\n.home-reference-catalog .source-list+.source-list{border-top:1px solid #d6e0d9}\n.home-reference-catalog .source-list p{margin:0 0 .35rem}\n@media(max-width:800px){.home-reference",
+      "new": ",.home-platform) :is(h2,h3){font-family:inherit;line-height:1.35}\n:is(.major-achievements,.home-biography,.home-research-lines,.home-platform) h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}\n.major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.major-achievement-card,.home-biography-phase,.home-line-card{min-width:0;padding:12px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;overflow-wrap:anywhere}\n.major-achievement-card,.home-line-card,.home-line-body{display:flex;flex-direction:column;margin:0}\n.home-line-body{flex:1}\n.home-timeline-grid{margin:0;padding:0;list-style:none}\n.major-achievement-card h3{margin:0 0 .35em;font-size:var(--home-card-title-size)}\n.major-achievement-card p,.home-line-card p{margin:0 0 .65rem}\n.major-achievement-card a,.home-research-lines a{color:#155d55;text-underline-offset:.18em}\n.major-achievement-links,.home-line-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:auto 0 0;padding:0;list-style:none;color:#506660;font-size:.88rem}\n.home-biography-lede{max-width:66em;margin:0 0 1.2rem}\n.home-biography-grid{margin:0;padding:0;list-style:none}\n.home-biography-phase .home-biography-period,.home-line-card .home-line-category{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}\n.home-biography h3,.home-research-lines h3{margin:0 0 .45em;font-size:var(--home-card-title-size)}\n.home-biography-phase p,.home-heritage-grid p{margin:0}\n.home-heritage-grid{gap:12px 22px;margin:1.25rem 0 0;padding-top:1rem;border-top:1px solid #d6e0d9}\n.home-heritage-grid a,.home-biography-nav a{color:#155d55;text-underline-offset:.18em}\n.home-heritage-grid p+p{margin-top:.6rem}\n.home-biography-nav,.home-lines-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin:1rem 0 0;font-size:.9rem}\n.home-line-alias{display:block;scroll-margin-top:24px}\n.home-line-card h3 a{color:inherit}\n.home-story-group+.home-story-group{margin-top:1.25rem;padding-top:1rem;border-top:1px solid #d6e0d9}\n.home-story-group>h3{margin:0 0 .65rem}\n.home-story-group h4{font:700 var(--home-card-title-size)/1.35 var(--home-section-font);margin:0 0 .45em}\n.home-story-group h4 a{color:#155d55}\n@media(min-width:1080px){.home-lines-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}\n@media(max-width:640px){.major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{grid-template-columns:minmax(0,1fr)}}\n\n.home-reference-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}\n.home-references .home-reference-book{padding:clamp(16px,2.5vw,24px)}\n.home-references .home-reference-book h3{font-size:clamp(1.24rem,2.1vw,1.58rem);margin:.12rem 0 .4rem}\n.home-reference-book .home-lines-nav{margin:.35rem 0 0}\n.home-reference-topics,.home-reference-catalog{border-top:1px solid #d6e0d9;margin-top:1.25rem;padding-top:1rem}\n.home-reference-topics ul,.home-reference-catalog ul{padding:0;list-style:none;margin:.45rem 0}\n.home-reference-catalog form{display:flex;align-items:end;flex-wrap:wrap;gap:.55rem;margin:.55rem 0 .7rem}\n.home-reference-catalog [hidden]{display:none}\n.home-reference-catalog label{display:block;width:100%;font-weight:600}\n.home-reference-catalog input{flex:1 1 13rem;min-width:0;max-width:26rem;min-height:46px;padding:.55rem .7rem;border:1px solid var(--teal);background:var(--white);color:var(--ink);font:inherit}\n.home-reference-catalog input:focus-visible{outline:3px solid #cc8b4a;outline-offset:2px}\n.home-reference-catalog button{cursor:pointer}\n.home-reference-catalog details{margin:.5rem 0 0;padding:.65rem 0 0}\n.home-reference-catalog .source-list article{padding:.85rem 0 .7rem;border-bottom:1px solid #d6e0d9;overflow-wrap:anywhere}\n.home-reference-catalog .source-list article:last-child{border-bottom:0}\n.home-reference-catalog .source-list+.source-list{border-top:1px solid #d6e0d9}\n.home-reference-catalog .source-list p{margin:0 0 .35rem}\n@media(max-width:800px){.home-reference-grid{grid-template-columns:minmax(0,1fr)}}\n\n.home-platform{padding:clamp(28px,5vw,56px) 0;color:var(--ink);font-family:var(--home-section-font)}\n.home-platform>.wrap{padding-inline:clamp(18px,4vw,38px)}\n.home-platform-intro{max-width:52em;margin:0 0 1.2rem}\n.home-platform-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem clamp(1rem,3.2vw,2.6rem);border-top:1px solid var(--line);padding-top:1.05rem}\n.home-platform-grid article{display:flex;flex-direction:column}\n.home-platform h3{font-size:var(--home-card-title-size);margin:0 0 .45em}\n.home-platform a{color:var(--teal);text-underline-offset:.18em}\n.home-platform-grid p{margin:0 0 .65rem}\n.home-platform-grid a{align-self:start;margin-top:auto}\n@media(max-width:760px){.home-platform"
+    },
+    {
+      "old": "关于",
+      "new": "学术"
+    },
+    {
+      "old": "shell-section band\" id=\"about\">",
+      "new": "home-platform\" id=\"about\" aria-labelledby=\"home-platform-title\">\n  "
+    },
+    {
+      "old": "<div class=\"section-head\"><div><h2>关于",
+      "new": "\n    <h2 id=\"home-platform-title\">学术"
+    },
+    {
+      "old": "",
+      "new": "\n    <p class=\"home-platform-intro\">本平台为纪念陈庆云院士而建，以<a href=\"#source-cq-h01\">《氟缘笃志：陈庆云传》</a>、原始论文和机构公开资料为依据，介绍他与合作者在有机氟化学领域的开拓工作，以及他怎样培养青年研究者。</p>\n    <div class=\"home-platform-grid\">\n      <article>\n        <h3>科研成就</h3>\n        <p>从四项代表性成就入手，沿八条科研成果线了解当时的科学问题、研究发现和合作分工。</p>\n        <a href=\"#major-achievements\">阅读科研成果 →</a>\n      </article>\n      <article>\n        <h3>学术传承</h3>\n        <p>从选题、讨论谱图、修改论文和团队带教的故事，了解陈先生怎样帮助学生形成独立的科学判断。</p>\n        <a href=\"people/index.html\">阅读学术传承 →</a>\n      </article>\n      <article>\n        <h3>AI辅助资料整理与研究</h3>\n        <p>历史成果和已有理论计算按原文署名呈现。平台另列文献对照、原报数值复核和后续研究设想。</p>\n        <a href=\"research/index.html#research-index\">查阅AI辅助整理 →</a>\n      </article>\n    "
+    },
+    {
+      "old": "<p>本平台纪念陈庆云院士，介绍其生平、开拓性成就与科学精神，保存原始文献和合作记录。平台新增AI辅助整理与研究另设专区。</p>",
+      "new": "\n  "
+    },
+    {
+      "old": "<div class=\"reading-list\"><article><h3>内容范围</h3><p>各专题保留原作者与参考资料；原始成果、后续用途和平台AI资料整理分别呈现。</p></article><article><h3>资料维护</h3><p>平台围绕陈庆云院士的生平、学术成果与传承整理资料，保存原始成果与合作记录。</p></article><article><h3>反馈与资料使用</h3><p>若发现错配，请保存对应页面与来源位置，通过实际维护渠道交给维护者核对。本网站不提供线上提交接口，也不复制未经授权的论文全文或人物材料。</p></article></div></div>",
+      "new": "\n"
+    }
+  ]
+}
