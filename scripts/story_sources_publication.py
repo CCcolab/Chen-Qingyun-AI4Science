@@ -66,6 +66,7 @@ import international_coverage_biography_publication as international_coverage_bi
 import international_coverage_references_publication as international_coverage_references
 import international_coverage_link_review_publication as international_coverage_link_review
 import international_coverage_access_publication as international_coverage_access
+import home_research_timeline_publication as home_research_timeline
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -184,7 +185,8 @@ def _previous(root):
                  (international_coverage_biography, international_coverage_biography.V105_ADDITIONS),
                  (international_coverage_references, international_coverage_references.V106_ADDITIONS),
                  (international_coverage_link_review, international_coverage_link_review.V107_ADDITIONS),
-                 (international_coverage_access, international_coverage_access.V108_ADDITIONS))
+                 (international_coverage_access, international_coverage_access.V108_ADDITIONS),
+                 (home_research_timeline, home_research_timeline.V109_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
