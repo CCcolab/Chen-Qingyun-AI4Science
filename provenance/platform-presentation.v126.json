@@ -1,0 +1,124 @@
+{
+  "schema_version": "126.0",
+  "presentation_id": "PLATFORM-HOME-TOPIC-LINKS-CLEANUP-20261201-v126",
+  "publication_kind": "home_topic_links_cleanup",
+  "previous_presentation_commit": "cd41f629e1e2ad36337f6b951f3ec1bbb066ccbc",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v123.json",
+    "sha256": "6a7457f138662944764015bc93a2df20a8780eab5a4f39d12370a8bd338396a3",
+    "presentation_id": "PLATFORM-RESEARCH-LINE-TOPIC-ENTRIES-20261201-v123"
+  },
+  "change_reason": "移除临时 A06、A08 概览页，并从增设概览页之前的版本保留原专题和指定的首页主标题链接。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "0de18e09e01071d3d3d5d8933f0a3b3788e0df07e2805612aff45d32de629fe4",
+      "old_bytes": 15659,
+      "new_sha256": "26a0cd4f1269f42e96a956e25360f92cbde1a5e9c6a2502477fbb273951e495e",
+      "new_bytes": 16109,
+      "edits": [
+        {
+          "old_offset": 464,
+          "replacement": 0
+        },
+        {
+          "old_offset": 3019,
+          "replacement": 1
+        },
+        {
+          "old_offset": 4206,
+          "replacement": 2
+        },
+        {
+          "old_offset": 7128,
+          "replacement": 3
+        },
+        {
+          "old_offset": 12298,
+          "replacement": 4
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "2e334be73910866ca8aae6419a7098cf9ac9aeb2b7e3d9327111849a4ceab2d5",
+      "old_bytes": 17498,
+      "new_sha256": "327506be123aa037790f18d08156c3ab497e3a898dc1d366eada3f25a5d3c137",
+      "new_bytes": 17632,
+      "edits": [
+        {
+          "old_offset": 4925,
+          "replacement": 5
+        },
+        {
+          "old_offset": 13222,
+          "replacement": 6
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "3274b83aa934f65853a7a9311a91b4e95272bd7d566ce9a0b883bfaf9668080a",
+      "old_bytes": 215753,
+      "new_sha256": "2f29369a99b9c53e0125eb95fb8a9965d0b1eefec979aa582418fa839011e165",
+      "new_bytes": 215793,
+      "edits": [
+        {
+          "old_offset": 34202,
+          "replacement": 7
+        },
+        {
+          "old_offset": 36698,
+          "replacement": 8
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "HOMEPAGE_MAJOR_ENTRIES = {\n    'A06': ('topics/chen-reagent/index.html', 'a06-contributions'),\n    'A08': ('topics/fluoroporphyrins/index.html', 'fluoroalkylporphyrins'),\n}\n"
+    },
+    {
+      "old": "",
+      "new": ", major_entries"
+    },
+    {
+      "old": "",
+      "new": "major_entries:\n            valid = (path, fragment) == major_entries[number]\n        elif number in "
+    },
+    {
+      "old": "",
+      "new": "        major_entries = (HOMEPAGE_MAJOR_ENTRIES\n                         if (root/'provenance/platform-presentation.v126.json').is_file() else {})\n"
+    },
+    {
+      "old": "",
+      "new": ", major_entries"
+    },
+    {
+      "old": "",
+      "new": "import home_topic_links_cleanup_publication as home_topic_links\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_topic_links, home_topic_links.V123_ADDITIONS)"
+    },
+    {
+      "old": "index.html#topic-line-a06",
+      "new": "chen-reagent/index.html#a06-contributions"
+    },
+    {
+      "old": "index.html#topic-line-a08",
+      "new": "fluoroporphyrins/index.html#fluoroalkylporphyrins"
+    }
+  ]
+}
