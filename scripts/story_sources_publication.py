@@ -78,6 +78,7 @@ import platform_heritage_title_publication as platform_heritage_title
 import home_reference_reading_publication as reference_reading
 import home_platform_publication as home_platform
 import home_reading_paths_publication as home_reading_paths
+import home_achievement_lines_publication as home_achievement_lines
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -208,7 +209,8 @@ def _previous(root):
                  (platform_heritage_title, platform_heritage_title.V117_ADDITIONS),
                  (reference_reading, reference_reading.V118_ADDITIONS),
                  (home_platform, home_platform.V119_ADDITIONS),
-                 (home_reading_paths, home_reading_paths.V120_ADDITIONS))
+                 (home_reading_paths, home_reading_paths.V120_ADDITIONS),
+                 (home_achievement_lines, home_achievement_lines.V121_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
