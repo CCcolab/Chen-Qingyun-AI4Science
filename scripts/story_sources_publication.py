@@ -89,6 +89,7 @@ import citation_copy_routing_publication as citation_copy_routing
 import home_achievement_echo_publication as home_achievement_echo
 import home_achievement_echo_sources_publication as home_achievement_echo_sources
 import honors_impact_overview_publication as honors_impact_overview
+import honors_citation_archive_publication as honors_citation_archive
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -101,13 +102,16 @@ CHANGED_FILES = {'site/'+STORY, 'scripts/a01_publication_contract.py', 'scripts/
 _projections = {}
 
 
-def _manifest(root, path=MANIFEST, digest=MANIFEST_SHA256, html_paths=(STORY,), files=CHANGED_FILES):
+def _manifest(root, path=MANIFEST, digest=MANIFEST_SHA256, html_paths=(STORY,),
+              files=CHANGED_FILES, added_paths=()):
     raw = _file(root, path).read_bytes()
     if _sha(raw) != digest:
         raise ValueError('Page revision manifest differs from the reviewed changes: '+path)
     data = json.loads(raw)
     if data['changed_html_paths'] != list(html_paths) or {row['path'] for row in data['reversible_text_files']} != files:
         raise ValueError('Page revision exceeds the reviewed paths: '+path)
+    if tuple(row['path'] for row in data.get('added_site_entries', ())) != added_paths:
+        raise ValueError('Page revision adds unreviewed website paths: '+path)
     return data
 
 
@@ -129,8 +133,12 @@ def _project(root, data, identities):
     edited = {row['path']: row for row in data['reversible_text_files']}
     site = root/'site'
     members = {p.relative_to(site).as_posix() for p in site.rglob('*') if p.is_file() or p.is_symlink()}
-    if members != {name[5:] for name in identities if name.startswith('site/')}:
+    added = data.get('added_site_entries', ())
+    if members != {name[5:] for name in identities if name.startswith('site/')} | {row['path'] for row in added}:
         raise ValueError('Story source update changed the website member set')
+    for row in added:
+        if _identity(_file(site, row['path']).read_bytes()) != (row['sha256'], row['bytes']):
+            raise ValueError('New website member differs from the reviewed copy: '+row['path'])
     cache = _projections.get(root)
     temporary = cache or TemporaryDirectory(prefix='ss50-', dir=root.parent)
     target = Path(temporary.name)
@@ -230,7 +238,8 @@ def _previous(root):
                  (recent_topic_citations, recent_topic_citations.V130_ADDITIONS),
                  (home_achievement_echo, home_achievement_echo.V131_ADDITIONS),
                  (home_achievement_echo_sources, home_achievement_echo_sources.V132_ADDITIONS),
-                 (honors_impact_overview, honors_impact_overview.V133_ADDITIONS))
+                 (honors_impact_overview, honors_impact_overview.V133_ADDITIONS),
+                 (honors_citation_archive, honors_citation_archive.V134_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
@@ -240,9 +249,12 @@ def _previous(root):
     if latest is not None:
         for revision, additions in revisions:
             identities.update(_revised_files(data))
+            identities.update({'site/'+row['path']: (row['sha256'], row['bytes'])
+                               for row in data.get('added_site_entries', ())})
             identities.update(additions)
             path, digest = revision.MANIFEST, revision.MANIFEST_SHA256
-            data = _manifest(root, path, digest, revision.HTML_PATHS, revision.CHANGED_FILES)
+            data = _manifest(root, path, digest, revision.HTML_PATHS, revision.CHANGED_FILES,
+                             getattr(revision, 'ADDED_SITE_PATHS', ()))
             if revision is latest:
                 break
     return _project(root, data, identities), (path, digest, data)
@@ -279,6 +291,10 @@ def _updated(entries, data):
             raise ValueError('Page entry differs from the preceding publication: '+route)
         revised[route] = {**old, 'sha256': row['new_sha256'], 'bytes': row['new_bytes'],
                           'presentation_id': data['presentation_id']}
+    for row in data.get('added_site_entries', ()):
+        if row['path'] in revised:
+            raise ValueError('New website member already exists: '+row['path'])
+        revised[row['path']] = {**row, 'presentation_id': data['presentation_id']}
     return revised
 
 
@@ -301,7 +317,8 @@ def _append_report(report, path, digest, data):
         'scientific_data_unchanged', 'historical_achievement_independent_of_AI_review',
         'M0_resumed', 'Nemotron_training_resumed')}
     changed = data['changed_html_paths']
-    summary.update(path=path, sha256=digest, changed_paths=changed, added_paths=[])
+    summary.update(path=path, sha256=digest, changed_paths=changed,
+                   added_paths=[row['path'] for row in data.get('added_site_entries', ())])
     if 'changed_document_paths' in data:
         summary['changed_document_paths'] = data['changed_document_paths']
     history = report['presentation']['presentation_chain']
@@ -323,4 +340,5 @@ def publication_members(root, entries, prior_entries, prior_members):
     if (len(members) != len(PUBLICATION_PATHS) or {row['path'] for row in members} != set(PUBLICATION_PATHS)
             or any(row != old[row['path']] for row in members)):
         raise ValueError('Story source update must preserve the preceding publication allowlist')
-    return [deepcopy(entries[row['path']]) for row in members]
+    added = [row['path'] for _, _, data in layers for row in data.get('added_site_entries', ())]
+    return [deepcopy(entries[path]) for path in [*(row['path'] for row in members), *added]]
