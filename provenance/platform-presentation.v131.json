@@ -1,0 +1,101 @@
+{
+  "schema_version": "131.0",
+  "presentation_id": "PLATFORM-RECENT-TOPIC-CITATIONS-20261202-v131",
+  "publication_kind": "recent_topic_citations",
+  "previous_presentation_commit": "cf9205d58f3879cf59852fbffcc3d8e708f9fa74",
+  "changed_html_paths": [
+    "topics/single-electron-transfer/index.html",
+    "topics/fluoroporphyrins/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v130.json",
+    "sha256": "ddf8549aef882e854fe17b9ccecd631997694d931a1ac5f3de0558e576d2637d",
+    "presentation_id": "PLATFORM-CITATION-COPY-ROUTING-20261202-v130"
+  },
+  "change_reason": "补充A07原刊可核的2026年引述，并在A08登记2026年论文参考文献第31条与2007年论文的关系。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "565466785d95202e47f3f5b41220f6465c2ff9b172257b55a7bd48495ed6b446",
+      "old_bytes": 38575,
+      "new_sha256": "d38960c1caae10cfb59b5a503d9134bf6463174ea861f18ecf2c4b83522c0f8b",
+      "new_bytes": 39806,
+      "edits": [
+        {
+          "old_offset": 27440,
+          "replacement": 0
+        },
+        {
+          "old_offset": 31155,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoroporphyrins/index.html",
+      "old_sha256": "ffb24118ea018dfb010922e3efe7a22b61188d15540f9fe0a2c1648754cd8542",
+      "old_bytes": 33826,
+      "new_sha256": "9d2d95080b393a6a33eb512545424a342635ffd0e0993af3b3b0444a26836b9c",
+      "new_bytes": 34700,
+      "edits": [
+        {
+          "old_offset": 16927,
+          "replacement": 2
+        },
+        {
+          "old_offset": 31714,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "d7c54a8391bc49daf1f0deafcc986f087350cecf31e45ef92f11b94ecba98451",
+      "old_bytes": 18208,
+      "new_sha256": "df0c9500b49d0584590c745dd754231448198ba734fc64e7c321431d71310eab",
+      "new_bytes": 18358,
+      "edits": [
+        {
+          "old_offset": 5183,
+          "replacement": 4
+        },
+        {
+          "old_offset": 13932,
+          "replacement": 5
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "<section class=\"a07-chapter\" id=\"a07-recent-citations\" aria-labelledby=\"a07-recent-citations-title\">\n  <h2 id=\"a07-recent-citations-title\">历史贡献与今天的认识</h2>\n  <p>2026年，Sarker、Hardin与Rosokha在研究卤键复合物的光化学时，回顾了较早的光致电子转移实验。他们在引言中引用陈庆云与黎占亭1992年的论文，以及陈庆云、黎占亭与C.-M. Zhou 1993年的论文，说明早期研究已报道全氟烷基碘与含氮化合物的光致电子转移。<a href=\"#ref-a07-sarker2026\">2026年论文引言与参考文献17、18</a></p>\n  <p class=\"a07-return\"><a href=\"#a07-contributions\"><span aria-hidden=\"true\">↑ </span>返回本页概览</a></p>\n</section>\n\n"
+    },
+    {
+      "old": "",
+      "new": "<li id=\"ref-a07-sarker2026\">Md Mahiuddin Sarker、Maison Hardin、Sergiy V. Rosokha。<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC13280914/\">Photochemistry of Halogen-Bonded Complexes: Light-Initiated Electron Transfer from Halide Anions to Bromo-Substituted Electrophiles</a>。ACS Omega，2026，11(23)：34017–34024。DOI 10.1021/acsomega.6c01044。引言第34018页与参考文献第17、18条（第34023页）。<a href=\"https://pubs.acs.org/doi/10.1021/acsomega.6c01044\">ACS期刊入口</a>。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "<h3 id=\"a08-recent-citations\">后来论文中的引述</h3>\n  <p>Peng等2026年发表的论文，将刘超、沈冬梅、陈庆云2007年关于20π非芳香大环的论文列为参考文献第31条。<a href=\"#ref-a08-peng2026\">查看2026年论文书目</a></p>\n  "
+    },
+    {
+      "old": "",
+      "new": "<li id=\"ref-a08-peng2026\">Xi Peng、Caihong Sun、Yiqun Huang等。<a href=\"https://onlinelibrary.wiley.com/doi/10.1002/anie.5985645\">Porphyrin Integration Enhances Bipolar Redox Accessibility for High-Rate Sodium-Based Dual-Ion Storage</a>。Angewandte Chemie International Edition，2026，e5985645。DOI 10.1002/anie.5985645。第31条引用<a href=\"#ref-cq-r10\">刘超、沈冬梅、陈庆云的2007年论文</a>。出版商公开页可查参考文献，正文引用语境待核。<a href=\"https://api.crossref.org/works/10.1002/anie.5985645\">出版商提交的参考文献数据（Crossref）</a>。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "import recent_topic_citations_publication as recent_topic_citations\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (recent_topic_citations, recent_topic_citations.V130_ADDITIONS)"
+    }
+  ]
+}
