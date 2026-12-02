@@ -86,6 +86,7 @@ import awards_source_access_publication as awards_source_access
 import public_editorial_cleanup_publication as public_editorial_cleanup
 import recent_topic_citations_publication as recent_topic_citations
 import citation_copy_routing_publication as citation_copy_routing
+import home_achievement_echo_publication as home_achievement_echo
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -224,7 +225,8 @@ def _previous(root):
                  (awards_source_access, awards_source_access.V127_ADDITIONS),
                  (public_editorial_cleanup, public_editorial_cleanup.V128_ADDITIONS),
                  (citation_copy_routing, citation_copy_routing.V129_ADDITIONS),
-                 (recent_topic_citations, recent_topic_citations.V130_ADDITIONS))
+                 (recent_topic_citations, recent_topic_citations.V130_ADDITIONS),
+                 (home_achievement_echo, home_achievement_echo.V131_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

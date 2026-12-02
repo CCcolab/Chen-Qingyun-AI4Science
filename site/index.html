@@ -11,7 +11,7 @@
 
 :root{--home-section-font:system-ui,-apple-system,"Microsoft YaHei",sans-serif;--home-section-title-size:clamp(1.45rem,3vw,2.05rem);--home-card-title-size:1.12rem}
 :is(.major-achievements,.home-biography,.home-research-lines){padding:24px 0;background:#f6f5ef;color:#172b29;font-family:var(--home-section-font)}
-:is(.major-achievements-panel,.home-biography-panel,.home-research-lines-panel){padding:clamp(18px,4vw,38px);background:#fffefa;border:1px solid #d6e0d9;border-top:4px solid #176e62;border-radius:12px}
+:is(.major-achievements-panel,.home-biography-panel,.home-research-lines-panel,.home-achievement-echo-panel){padding:clamp(18px,4vw,38px);background:#fffefa;border:1px solid #d6e0d9;border-top:4px solid #176e62;border-radius:12px}
 :is(.major-achievements,.home-biography,.home-research-lines,.home-platform) :is(h2,h3){font-family:inherit;line-height:1.35}
 :is(.major-achievements,.home-biography,.home-research-lines,.home-platform) h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}
 .major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -40,6 +40,19 @@
 .home-story-group h4 a{color:#155d55}
 @media(min-width:1080px){.home-lines-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{grid-template-columns:minmax(0,1fr)}}
+
+.home-achievement-echo{padding:24px 0;background:#f6f5ef;font-family:var(--home-section-font)}
+.home-achievement-echo h2,.home-achievement-echo h3{font-family:inherit;line-height:1.35}
+.home-achievement-echo h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}
+.home-achievement-echo-intro{max-width:68em;margin:0 0 1.05rem}
+.home-achievement-echo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.home-achievement-echo-card{min-width:0;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px}
+.home-achievement-echo-card h3{margin:0 0 .55rem;font-size:var(--home-card-title-size)}
+.home-achievement-echo-card ul{padding-inline-start:1.15em;margin:0;font-size:.9375rem}
+.home-achievement-echo-card li+li{margin-top:.45rem}
+.home-achievement-echo-card a{color:#155d55;text-underline-offset:.18em}
+.home-achievement-echo-more{margin:.75rem 0 0;font-size:.9rem}
+@media(max-width:860px){.home-achievement-echo-grid{grid-template-columns:minmax(0,1fr)}}
 
 .home-reference-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
 .home-references .home-reference-book{padding:clamp(16px,2.5vw,24px)}
@@ -90,9 +103,9 @@
 <main id="main" tabindex="-1">
 
 <style>
-.hero{background:var(--dark);color:#f5f7ef;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;min-height:550px;gap:80px;align-items:center;padding:80px 0}.hero .kicker{color:#a5c2b3}.centenary-badge{display:inline-block;margin-bottom:12px;padding:5px 10px;border:1px solid #8fb0a0;color:#dce9df;font-size:14px;letter-spacing:.08em}.hero h1,.hero-sub{font-family:var(--home-section-font);font-weight:700;line-height:1.35}.hero h1{font-size:var(--home-section-title-size);margin:20px 0 12px}.hero-sub{color:#bad0c0;font-size:var(--home-card-title-size)}.hero-desc{font-size:17px;color:#c9d9d0;max-width:520px;margin-top:34px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-actions .button{border-color:#c7d8c9;color:#fff}.hero-actions .primary{background:#edf2e8;border-color:#edf2e8;color:#173f3a}.hero-visual{height:370px;position:relative;border-top:1px solid #6d8e80;border-bottom:1px solid #6d8e80;display:flex;align-items:center;justify-content:center}.orb{width:min(300px,75%);aspect-ratio:1;border:1px solid #729689;border-radius:50%;position:relative;display:grid;place-items:center}.orb:before,.orb:after{content:'';position:absolute;border:1px solid #4c766a;border-radius:50%;inset:18%}.orb:after{inset:36%;background:#d6e2d0}.orbit-label{position:absolute;font-size:12px;letter-spacing:.12em;color:#c8d9ce}.ol1{left:0;top:20px}.ol2{right:0;bottom:22px}.hero-note{position:absolute;bottom:-35px;right:0;font-size:11px;color:#a4bcaf;letter-spacing:.1em}@media(max-width:720px){.hero-grid{display:block;padding:58px 0 68px}.hero-visual{height:240px;margin-top:55px}.orb{height:195px;width:195px}.centenary-badge{font-size:12px;letter-spacing:.04em}}
+.hero{background:var(--dark);color:#f5f7ef;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;min-height:550px;gap:80px;align-items:center;padding:80px 0}.hero .kicker{color:#a5c2b3}.hero-kicker{margin:0}.hero-kicker+.hero-actions{margin-top:16px}.centenary-badge{display:inline-block;margin-bottom:12px;padding:5px 10px;border:1px solid #8fb0a0;color:#dce9df;font-size:14px;letter-spacing:.08em}.hero h1,.hero-sub{font-family:var(--home-section-font);font-weight:700;line-height:1.35}.hero h1{font-size:var(--home-section-title-size);margin:20px 0 12px}.hero-sub{color:#bad0c0;font-size:var(--home-card-title-size)}.hero-desc{font-size:17px;color:#c9d9d0;max-width:520px;margin-top:34px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-actions .button{border-color:#c7d8c9;color:#fff}.hero-actions .primary{background:#edf2e8;border-color:#edf2e8;color:#173f3a}.hero-visual{height:370px;position:relative;border-top:1px solid #6d8e80;border-bottom:1px solid #6d8e80;display:flex;align-items:center;justify-content:center}.orb{width:min(300px,75%);aspect-ratio:1;border:1px solid #729689;border-radius:50%;position:relative;display:grid;place-items:center}.orb:before,.orb:after{content:'';position:absolute;border:1px solid #4c766a;border-radius:50%;inset:18%}.orb:after{inset:36%;background:#d6e2d0}.orbit-label{position:absolute;font-size:12px;letter-spacing:.12em;color:#c8d9ce}.ol1{left:0;top:20px}.ol2{right:0;bottom:22px}.hero-note{position:absolute;bottom:-35px;right:0;font-size:11px;color:#a4bcaf;letter-spacing:.1em}@media(max-width:720px){.hero-grid{display:block;padding:58px 0 68px}.hero-visual{height:240px;margin-top:55px}.orb{height:195px;width:195px}.centenary-badge{font-size:12px;letter-spacing:.04em}}
 </style>
-<section class="hero" id="top"><div class="wrap hero-grid"><div><span class="centenary-badge">迎接陈庆云院士诞辰一百周年（1929—2029）</span><br><span class="kicker">生平 · 开拓成就 · 科学精神</span><h1>陈庆云院士的科研成就与学术传承</h1><p class="hero-sub">中国有机氟化学开拓者之一</p><p class="hero-desc">陈庆云先生是我国有机氟化学开拓者之一，一生热爱祖国、服务人民、追求真理、开拓创新，以国家重大需求为己任，秉承“求实是本、奉献为先”的科学精神，在科技报国的道路上取得累累硕果。他学风正派、淡泊名利、集智攻关、甘为人梯，为我国氟化学、氟工业的发展和人才培养做出了重要贡献。</p><div class="hero-actions"><a class="button primary" href="#people">走近陈先生 →</a><a class="button" href="#major-achievements">四项主要学术成就 →</a><a class="button" href="#chen-reagent-achievement">认识陈试剂 →</a></div></div><figure class="hero-portrait" id="home-portrait" aria-labelledby="home-portrait-caption"><div class="hero-portrait-image"><img src="assets/chen-qingyun-sioc.jpg" width="861" height="1135" alt="陈庆云院士肖像" fetchpriority="high" decoding="async"></div><figcaption id="home-portrait-caption">陈庆云院士<small class="portrait-lifespan" aria-label="生卒日期：1929年1月25日至2023年3月2日">（<time datetime="1929-01-25">1929.1.25</time>—<time datetime="2023-03-02">2023.3.2</time>）</small><small><a href="https://sioc.cas.cn/kxj/ml/cqy/">图片来源：上海有机所</a></small></figcaption></figure></div></section>
+<section class="hero" id="top"><div class="wrap hero-grid"><div><span class="centenary-badge">迎接陈庆云院士诞辰一百周年（1929—2029）</span><h1>陈庆云院士的科研成就与学术传承</h1><p class="hero-sub">中国有机氟化学开拓者之一</p><p class="hero-desc">陈庆云先生是我国有机氟化学开拓者之一，一生热爱祖国、服务人民、追求真理、开拓创新，以国家重大需求为己任，秉承“求实是本、奉献为先”的科学精神，在科技报国的道路上取得累累硕果。他学风正派、淡泊名利、集智攻关、甘为人梯，为我国氟化学、氟工业的发展和人才培养做出了重要贡献。</p><p class="kicker hero-kicker">生平 · 开拓成就 · 科学精神</p><div class="hero-actions"><a class="button primary" href="#people">走近陈先生 →</a><a class="button" href="#major-achievements">四项主要学术成就 →</a><a class="button" href="#chen-reagent-achievement">认识陈试剂 →</a></div></div><figure class="hero-portrait" id="home-portrait" aria-labelledby="home-portrait-caption"><div class="hero-portrait-image"><img src="assets/chen-qingyun-sioc.jpg" width="861" height="1135" alt="陈庆云院士肖像" fetchpriority="high" decoding="async"></div><figcaption id="home-portrait-caption">陈庆云院士<small class="portrait-lifespan" aria-label="生卒日期：1929年1月25日至2023年3月2日">（<time datetime="1929-01-25">1929.1.25</time>—<time datetime="2023-03-02">2023.3.2</time>）</small><small><a href="https://sioc.cas.cn/kxj/ml/cqy/">图片来源：上海有机所</a></small></figcaption></figure></div></section>
 <section class="major-achievements" id="major-achievements" aria-labelledby="major-achievements-title">
   <div class="wrap major-achievements-panel">
     <h2 id="major-achievements-title">四项主要学术成就</h2>
@@ -130,6 +143,43 @@
           <li><a href="topics/single-electron-transfer/index.html#a07-initiation-systems">不同引发方式</a></li>
           <li><a href="topics/single-electron-transfer/index.html#a07-solvent-followup">溶剂与温度对照</a></li>
           <li><a href="topics/single-electron-transfer/index.html#a07-awards">获奖记录</a></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="home-achievement-echo" id="achievement-echo" aria-labelledby="achievement-echo-title">
+  <div class="wrap home-achievement-echo-panel">
+    <h2 id="achievement-echo-title">成就荣誉与学术回响</h2>
+    <p class="home-achievement-echo-intro">从国家科技奖励、国际同行评述到当代引证与方法延伸，见证陈庆云院士有机氟化学工作的持久生命力。</p>
+    <div class="home-achievement-echo-grid">
+      <article class="home-achievement-echo-card">
+        <h3>科技奖励与荣誉</h3>
+        <ul>
+          <li>单电子转移项目获1989年度<a href="topics/single-electron-transfer/index.html#a07-awards">国家自然科学奖二等奖</a>。</li>
+          <li>F-53研制项目于1982年获<a href="topics/f53/index.html#a04-awards">国家发明奖三等奖</a>。</li>
+          <li>2004年度<a href="people/index.html#a09-awards-hlhl">何梁何利基金科学与技术进步奖（化学奖）</a>。</li>
+          <li>2012年<a href="people/index.html#a09-awards-huang">首届中国化学会黄维垣氟化学奖</a>。</li>
+        </ul>
+        <p class="home-achievement-echo-more"><a href="people/index.html#a09-awards">查看完整奖励与荣誉记录 →</a></p>
+      </article>
+      <article class="home-achievement-echo-card">
+        <h3>国际评述与方法复核</h3>
+        <ul>
+          <li>2006年 <em>C&amp;EN</em> 封面专题介绍了陈庆云团队的三氟甲基化试剂。<a href="#home-ref-cen-2006">封面报道</a></li>
+          <li>2024年刘超、郭勇与肖吉昌回顾了从F-53研制到有机氟反应与试剂研究的历程。<a href="#home-ref-chem-2024"><em>Chem</em> 学术回顾</a></li>
+          <li><em>Organic Syntheses</em> 独立复核了硅酯的二氟卡宾环加成和甲酯的甾体三氟甲基化。<a href="topics/chen-reagent/index.html#a06-methods-caption">两篇制备记录</a></li>
+          <li><em>Chemical Reviews</em> 综述讨论了陈庆云与吴生文的铜催化三氟甲基化。<a href="topics/chen-reagent/index.html#ref-a06-tomashenko2011">综述图式40</a></li>
+        </ul>
+      </article>
+      <article class="home-achievement-echo-card">
+        <h3>当代引证与跨界拓展</h3>
+        <ul>
+          <li>辉瑞团队将相关游离酸用于二氟甲氧基脯氨酸衍生物的制药工艺。<a href="topics/chen-reagent/index.html#ref-cq-r22">2024年工艺放大</a></li>
+          <li>大阪大学团队在研究另一类20π大环时，引述了陈庆云与合作者的早期研究。<a href="topics/fluoroporphyrins/index.html#ref-a08-sugimura2022">2022年新型大环对比</a></li>
+          <li>从光致电子转移到可见光给体–受体（EDA）研究，相关工作仍受关注。Sarker等在卤键光化学研究中引用了团队的早期实验。<a href="topics/single-electron-transfer/index.html#a07-recent-citations">2026年原文引证</a></li>
+          <li>能源材料研究中，Li等将同一甲酯用作电解液添加剂，Peng等引用了20π大环论文。<a href="topics/chen-reagent/index.html#ref-cq-r24">锂金属电池</a> · <a href="topics/fluoroporphyrins/index.html#a08-recent-citations">卟啉储能引文</a></li>
         </ul>
       </article>
     </div>
@@ -178,7 +228,6 @@
         <p><a href="people/index.html#a09-service">阅读学科服务与交流</a></p>
       </article>
     </div>
-    <p>2006年，美国化学会新闻周刊 <em>C&amp;EN</em> 在封面专题中介绍了陈庆云团队的三氟甲基化试剂研究。2024年，刘超、郭勇、肖吉昌在 <em>Chem</em> 回顾了他怎样从电镀抑雾剂的研制走向新的有机氟反应和试剂。<a href="#home-ref-cen-2006">封面报道</a> · <a href="#home-ref-chem-2024">英文人物回顾</a></p>
     <nav class="home-biography-nav" aria-label="生平与传承延伸阅读">
       <a href="#timeline">研究历程</a>
       <a href="people/index.html#a09-awards">奖励与荣誉</a>
