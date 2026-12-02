@@ -1,0 +1,141 @@
+{
+  "schema_version": "134.0",
+  "presentation_id": "PLATFORM-HONORS-IMPACT-OVERVIEW-20261202-v134",
+  "publication_kind": "honors_impact_overview",
+  "previous_presentation_commit": "ad3d459c82e10130eca680801960a1f510a8fa7d",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v133.json",
+    "sha256": "eadbeae0e6e23d98d028feaae2a3a69aa162f74c8ac4a24fdad1c7ccf3e32404",
+    "presentation_id": "PLATFORM-HOME-ACHIEVEMENT-ECHO-SOURCES-20261202-v133"
+  },
+  "change_reason": "补充奖项、任职、同行回忆与论文引证，两页同步并校正导航和原文链接。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "502d45fee3561c74a1973a29d0db65ac7b667194cc572fb1cc94d064be330a3c",
+      "old_bytes": 220968,
+      "new_sha256": "98a028ec7cd1b2570111fa1fef0f37839a221e531b367c3e4b9a43209f71cfe6",
+      "new_bytes": 225202,
+      "edits": [
+        {
+          "old_offset": 7758,
+          "replacement": 0
+        },
+        {
+          "old_offset": 8562,
+          "replacement": 1
+        },
+        {
+          "old_offset": 16053,
+          "replacement": 2
+        },
+        {
+          "old_offset": 24040,
+          "replacement": 3
+        },
+        {
+          "old_offset": 25110,
+          "replacement": 4
+        },
+        {
+          "old_offset": 26264,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "4d57e65220f75364e8ec0d5b117ddab3d8d7d179d9f25250531e69fea9209f63",
+      "old_bytes": 62205,
+      "new_sha256": "09e2794b4a19aaf203ef8c509653d140f3ac41361fd5d708be9f9602bfed2c6a",
+      "new_bytes": 72426,
+      "edits": [
+        {
+          "old_offset": 7868,
+          "replacement": 6
+        },
+        {
+          "old_offset": 11740,
+          "replacement": 7
+        },
+        {
+          "old_offset": 16937,
+          "replacement": 8
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "4ac741bd65ec25de890976910ea87767c27b50a3c58bf7bff38900c1bf0fc5cc",
+      "old_bytes": 18682,
+      "new_sha256": "eeb42f3f3c2fe13a05fb448bd782a5baad14e02b974aa1fc6c4e4379112d7569",
+      "new_bytes": 18832,
+      "edits": [
+        {
+          "old_offset": 5465,
+          "replacement": 9
+        },
+        {
+          "old_offset": 14406,
+          "replacement": 10
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "@media(min-width:721px) and (max-width:1100px){.site-header .header-inner{flex-wrap:wrap;gap:8px 24px;padding:14px 0}.site-header .nav{flex-wrap:wrap;gap:8px 16px}}\n"
+    },
+    {
+      "old": "4",
+      "new": "6"
+    },
+    {
+      "old": "",
+      "new": "s-honors-impact\">荣誉与回响</a><a href=\"#achievement"
+    },
+    {
+      "old": "陈庆云主持的单电子转移研究获1989年度<a href=\"topics/single-electron-transfer/index.html#a07-awards\">国家自然科学奖二等奖</a>。</li>\n          <li>F-53研制项目于1982年10月获<a href=\"topics/f53/index.html#a04-awards\">国家发明奖三等奖、上海市重大科研成果奖一等奖</a>。</li>\n          <li>陈庆云参与蒋锡夔主持的有机氟化学和自由基化学研究，项目获1982年<a href=\"people/index.html#a09-awards-1982\">国家自然科学奖三等奖</a>。</li>\n          <li>个人学术奖励包括<a href=\"people/index.html#a09-awards-hlhl\">2004年度何梁何利基金科学与技术进步奖（化学奖）</a>和<a href=\"people/index.html#a09-awards-huang\">2012年首届中国化学会黄维垣氟化学奖</a>。",
+      "new": "<strong>1989年度国家自然科学奖二等奖。</strong> 陈庆云主持「氟化学中单电子转移反应的研究」，为第一完成人。同一项目先获1988年度中国科学院科学技术进步奖二等奖。 <a href=\"topics/single-electron-transfer/index.html#a07-awards\">单电子转移获奖记录</a></li>\n          <li><strong>1982年10月国家发明奖三等奖、上海市重大科研成果奖一等奖。</strong> F-53由研究组和协作单位共同研制。1982年展览资料记载全国已有985个使用单位，国家发明奖证书署上海有机所黄维垣等。 <a href=\"topics/f53/index.html#a04-awards\">F-53推广与获奖</a></li>\n          <li><strong>1982年国家自然科学奖三等奖。</strong> 陈庆云参与蒋锡夔主持的有机氟化学和自由基化学研究。其主持的F-115制冷剂研制获1980年上海市重大科研成果奖三等奖，全氟和多氟烷基磺酸研究获1986年中国科学院科技进步奖三等奖。 <a href=\"topics/refrigerants/index.html#a05-chronology\">F-115项目记录</a></li>\n          <li><strong>个人荣誉与学术任职。</strong> 1993年当选中国科学院院士。先后获2004年度何梁何利基金科学与技术进步奖（化学奖）、2012年首届中国化学会黄维垣氟化学奖。1994年获上海市劳动模范，曾获中国科学院优秀研究生导师称号。曾任《有机化学》主编、IUPAC有机化学命名委员会中国国家代表，并担任2005年第17届国际氟化学会议主席。 <a href=\"https://xxgk.nwnu.edu.cn/_upload/article/files/2b/0e/5cabc16e420bac37193c730296b0/d7368689-b8ea-468b-a966-8651ff5041db.pdf#page=43\" target=\"_blank\" rel=\"noopener noreferrer\">2004年获奖名录&nbsp;↗</a> · <a href=\"https://sioc.cas.cn/xwzx/tpxw/201210/t20121018_3660697.html\" target=\"_blank\" rel=\"noopener noreferrer\">2012年颁奖报道&nbsp;↗</a> · <a href=\"people/index.html#a09-service\">学科服务与交流</a>"
+    },
+    {
+      "old": "em>Organic Syntheses</em> 独立复核了陈庆云与合作者提交的两项方法。<a href=\"https://orgsyn.org/demo.aspx?prep=v80p0172\">2003年硅酯环加成 ↗</a> · <a href=\"https://orgsyn.org/demo.aspx?prep=v87p0126\">2010年甲酯甾体三氟甲基化 ↗</a></li>\n          <li>美国化学会新闻周刊 <em>C&amp;EN</em> 于2006年介绍了陈庆云团队开发的三氟甲基化试剂。<a href=\"https://pubsapp.acs.org/email/cen/html/060606071341.html\">封面报道 ↗</a></li>\n          <li>刘超、郭勇与肖吉昌于2024年回顾了从F-53研制到有机氟反应与试剂研究的历程。<a href=\"https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html\"><em>Chem</em> 回顾摘要 ↗</a></li>\n          <li>伊利诺伊理工学院1967年的核磁共振通讯著录了陈庆云与蒋锡夔等人的全氟叔丁基研究。<a href=\"https://ismar.org/wp-content/uploads/TAMU/1967/TAMU-NMR-Newsletter-105-June-1967.pdf#page=43\">通讯扫描件第43页 ↗",
+      "new": "strong><em>Organic Syntheses</em> 的两项独立复核。</strong> 2003年，Bock、Richardson与Wolff复核了陈庆云和Dolbier等合著的TFDA环加成方法。2010年，Takayuki Yamakawa与福山透复核了费向树、田伟生、陈庆云等提交的MFSDA甾体三氟甲基化方法。 <a href=\"https://orgsyn.org/demo.aspx?prep=v80p0172\" target=\"_blank\" rel=\"noopener noreferrer\">2003年原文&nbsp;↗</a> · <a href=\"https://orgsyn.org/demo.aspx?prep=v87p0126\" target=\"_blank\" rel=\"noopener noreferrer\">2010年原文&nbsp;↗</a></li>\n          <li><strong>2006年 <em>C&amp;EN</em> 封面报道。</strong> 美国化学会新闻周刊《Fabulous Fluorine》介绍了上海有机所陈庆云团队的三氟甲基化试剂。 <a href=\"https://pubsapp.acs.org/email/cen/html/060606071341.html\" target=\"_blank\" rel=\"noopener noreferrer\">封面报道全文&nbsp;↗</a></li>\n          <li><strong>2024年 Cell Press 旗下 <em>Chem</em> 学术回顾。</strong> 刘超、郭勇与肖吉昌回顾了F-53研制及其怎样带出有机氟反应和试剂研究。 <a href=\"https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所收录摘要&nbsp;↗</a></li>\n          <li><strong>早期海外著录与同行来信。</strong> 1967年伊利诺伊理工学院核磁共振通讯著录了全氟叔丁基研究。2009年《中国化学》刊出肖吉昌为八十华诞撰写的人物序言，宇根山健治赴沪报告并致贺。大須賀篤弘收集含氟卟啉论文成册，并就2007年大环论文来信祝贺。 <a href=\"https://ismar.org/wp-content/uploads/TAMU/1967/TAMU-NMR-Newsletter-105-June-1967.pdf#page=43\" target=\"_blank\" rel=\"noopener noreferrer\">通讯第43页&nbsp;↗</a> · <a href=\"people/stories/index.html#stories-st24\">宇根山健治的贺信</a> · <a href=\"people/stories/index.html#stories-st23\">大須賀篤弘的论文册"
+    },
+    {
+      "old": "陈庆云与吴生文的三氟甲基化方法见于后续国际综述。2024年，其他作者用理论计算研究了铜催化途径。<a href=\"https://www.beilstein-journals.org/bjoc/articles/14/11\">开放综述 ↗</a> · <a href=\"topics/chen-reagent/index.html#a06-evolution\">后续机理研究 →</a></li>\n          <li>辉瑞团队用相关游离酸开发药物片段工艺，首尔大学团队用陈试剂修饰核苷糖环。<a href=\"https://hero.epa.gov/reference/13080941/\">辉瑞工艺摘要 ↗</a> · <a href=\"https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/\">核苷研究摘要 ↗</a></li>\n          <li>后续研究以早期成果为参照，分别讨论新型20π大环和卤键复合物的光致电子转移。<a href=\"topics/fluoroporphyrins/index.html#a08-representative-study\">2022年大环对比 →</a> · <a href=\"topics/single-electron-transfer/index.html#a07-recent-citations\">2026年光化学引文 →</a></li>\n          <li>Li等在锂金属电池中使用同一甲酯作为电解液添加剂。Peng等的卟啉储能论文著录了2007年20π大环研究。<a href=\"https://publikationen.bibliothek.kit.edu/1000197061\">电解液研究摘要 ↗</a> · <a href=\"topics/fluoroporphyrins/index.html#a08-recent-citations\">卟啉储能引文 →",
+      "new": "<strong>国际综述与机理研究。</strong> 陈庆云、吴生文的1989年论文见于2011年 <em>Chemical Reviews</em>、2017年 <em>Chemistry – A European Journal</em> 专题综述、2018年 <em>Beilstein Journal of Organic Chemistry</em>、2020年《中国化学》「化学基石」首篇专论及2021年 <em>Nature Reviews Methods Primers</em>。2024年，黄广龙与薛小松用理论计算研究铜催化途径。 <a href=\"https://www.beilstein-journals.org/bjoc/articles/14/11\" target=\"_blank\" rel=\"noopener noreferrer\">开放综述&nbsp;↗</a> · <a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">陈试剂专论&nbsp;↗</a> · <a href=\"topics/chen-reagent/index.html#a06-evolution\">后续机理研究</a></li>\n          <li><strong>企业专利与药物合成。</strong> 旭硝子的英国专利GB2339781A于2000年公开，在背景技术中引述1989年方法。2024年辉瑞团队在 <em>Organic Process Research &amp; Development</em> 报告相关游离酸的药物片段工艺。2025年首尔大学团队在 <em>Organic Letters</em> 报道用陈试剂修饰核苷糖环。 <a href=\"https://patents.google.com/patent/GB2339781A/en#description\" target=\"_blank\" rel=\"noopener noreferrer\">旭硝子专利&nbsp;↗</a> · <a href=\"https://hero.epa.gov/reference/13080941/\" target=\"_blank\" rel=\"noopener noreferrer\">辉瑞工艺摘要&nbsp;↗</a> · <a href=\"https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/\" target=\"_blank\" rel=\"noopener noreferrer\">核苷论文摘要&nbsp;↗</a></li>\n          <li><strong>大环、全氟叔丁基与光致电子转移。</strong> 2022年布鲁塞尔自由大学团队在 <em>Chem. Eur. J.</em> 用图式16并列讨论碳氯键活化与卟啉环化。大阪大学团队同年在 <em>Eur. J. Org. Chem.</em> 以早期异卟啉论文为参照，报道20π反芳香异卟啉。魏志强、胡金波等在 <em>JACS</em> 回引1966年全氟叔丁基研究。2026年Sarker等在 <em>ACS Omega</em> 引述了1992、1993年光致电子转移实验。 <a href=\"https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/342636/Holdings#objectFilesList1\" target=\"_blank\" rel=\"noopener noreferrer\">欧洲综述开放稿&nbsp;↗</a> · <a href=\"topics/fluoroporphyrins/index.html#a08-representative-study\">大环对比</a> · <a href=\"https://sioc.cas.cn/hjbktz/lwfb/202211/P020230915492286284730.pdf#page=7\" target=\"_blank\" rel=\"noopener noreferrer\">JACS原文第7页&nbsp;↗</a> · <a href=\"topics/single-electron-transfer/index.html#a07-recent-citations\">2026年光化学引文</a></li>\n          <li><strong>2026年电池与储能材料。</strong> Li、Passerini、Fang等在 <em>ACS Applied Materials &amp; Interfaces</em> 报道同一甲酯作为锂金属电池电解液添加剂的新用途。Peng等的 <em>Angewandte Chemie</em> 卟啉储能论文将2007年20π大环研究列为参考文献第31条。 <a href=\"https://publikationen.bibliothek.kit.edu/1000197061\" target=\"_blank\" rel=\"noopener noreferrer\">KIT机构库摘要&nbsp;↗</a> · <a href=\"topics/fluoroporphyrins/index.html#a08-recent-citations\">卟啉储能引文"
+    },
+    {
+      "old": "",
+      "new": "<style id=\"honors-impact-style\">\n.home-achievement-echo{--home-section-font:system-ui,-apple-system,\"Microsoft YaHei\",sans-serif;--home-section-title-size:clamp(1.45rem,3vw,2.05rem);--home-card-title-size:1.12rem}\n.home-achievement-echo-panel{padding:clamp(18px,4vw,38px);background:#fffefa;border:1px solid #d6e0d9;border-top:4px solid #176e62;border-radius:12px}\n@media(min-width:721px) and (max-width:1100px){.site-header .header-inner{flex-wrap:wrap;gap:8px 24px;padding:14px 0}.site-header .nav{flex-wrap:wrap;gap:8px 16px}}\n.home-achievement-echo{padding:24px 0;background:#f6f5ef;font-family:var(--home-section-font)}\n.home-achievement-echo h2,.home-achievement-echo h3{font-family:inherit;line-height:1.35}\n.home-achievement-echo h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}\n.home-achievement-echo-intro{max-width:68em;margin:0 0 1.05rem}\n.home-achievement-echo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}\n.home-achievement-echo-card{min-width:0;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px}\n.home-achievement-echo-card h3{margin:0 0 .55rem;font-size:var(--home-card-title-size)}\n.home-achievement-echo-card ul{padding-inline-start:1.15em;margin:0;font-size:.9375rem}\n.home-achievement-echo-card li+li{margin-top:.65rem}\n.home-achievement-echo-card a{color:#155d55;text-underline-offset:.18em}\n.home-achievement-echo-more{margin:.75rem 0 0;font-size:.9rem}\n.home-achievement-echo-note{margin:.85rem 0 0;color:var(--soft);font-size:.9rem}\n@media(max-width:860px){.home-achievement-echo-grid{grid-template-columns:minmax(0,1fr)}}\n\n</style>\n"
+    },
+    {
+      "old": "../index.html#timeline\">研究历程</a><a href=\"../index.html#topic-preview\">专题资料</a><a href=\"../index.html#research\">AI辅助整理</a><a href=\"../index.html#references\">参考资料</a><a href=\"../index.html#about\">学术平台</a></nav></div></header>\n<main id=\"main\" tabindex=\"-1\"><section class=\"shell-section\"><div class=\"wrap\"><h1>主要学术成就与研究传承</h1><p><a href=\"#major-achievements\">四项主要学术成就",
+      "new": "#achievements-honors-impact\">荣誉与回响</a><a href=\"../index.html#timeline\">研究历程</a><a href=\"../index.html#topic-preview\">专题资料</a><a href=\"../index.html#research\">AI辅助整理</a><a href=\"../index.html#references\">参考资料</a><a href=\"../index.html#about\">学术平台</a></nav></div></header>\n<main id=\"main\" tabindex=\"-1\"><section class=\"shell-section\"><div class=\"wrap\"><h1>主要学术成就与研究传承</h1><p><a href=\"#major-achievements\">四项主要学术成就</a> · <a href=\"#achievements-honors-impact\">荣誉与回响"
+    },
+    {
+      "old": "",
+      "new": "\n<section class=\"home-achievement-echo\" id=\"achievements-honors-impact\" aria-labelledby=\"achievement-echo-title\">\n  <span id=\"achievement-echo\" aria-hidden=\"true\"></span>\n  <div class=\"wrap home-achievement-echo-panel\">\n    <h2 id=\"achievement-echo-title\">成就荣誉与学术回响</h2>\n    <p class=\"home-achievement-echo-intro\">从国家科技奖励、国际同行评述到独立实验复核与近年引证，见证陈庆云院士有机氟化学研究的持久影响。</p>\n    <div class=\"home-achievement-echo-grid\">\n      <article class=\"home-achievement-echo-card\">\n        <h3>科技奖励与荣誉</h3>\n        <ul>\n          <li><strong>1989年度国家自然科学奖二等奖。</strong> 陈庆云主持「氟化学中单电子转移反应的研究」，为第一完成人。同一项目先获1988年度中国科学院科学技术进步奖二等奖。 <a href=\"../topics/single-electron-transfer/index.html#a07-awards\">单电子转移获奖记录</a></li>\n          <li><strong>1982年10月国家发明奖三等奖、上海市重大科研成果奖一等奖。</strong> F-53由研究组和协作单位共同研制。1982年展览资料记载全国已有985个使用单位，国家发明奖证书署上海有机所黄维垣等。 <a href=\"../topics/f53/index.html#a04-awards\">F-53推广与获奖</a></li>\n          <li><strong>1982年国家自然科学奖三等奖。</strong> 陈庆云参与蒋锡夔主持的有机氟化学和自由基化学研究。其主持的F-115制冷剂研制获1980年上海市重大科研成果奖三等奖，全氟和多氟烷基磺酸研究获1986年中国科学院科技进步奖三等奖。 <a href=\"../topics/refrigerants/index.html#a05-chronology\">F-115项目记录</a></li>\n          <li><strong>个人荣誉与学术任职。</strong> 1993年当选中国科学院院士。先后获2004年度何梁何利基金科学与技术进步奖（化学奖）、2012年首届中国化学会黄维垣氟化学奖。1994年获上海市劳动模范，曾获中国科学院优秀研究生导师称号。曾任《有机化学》主编、IUPAC有机化学命名委员会中国国家代表，并担任2005年第17届国际氟化学会议主席。 <a href=\"https://xxgk.nwnu.edu.cn/_upload/article/files/2b/0e/5cabc16e420bac37193c730296b0/d7368689-b8ea-468b-a966-8651ff5041db.pdf#page=43\" target=\"_blank\" rel=\"noopener noreferrer\">2004年获奖名录&nbsp;↗</a> · <a href=\"https://sioc.cas.cn/xwzx/tpxw/201210/t20121018_3660697.html\" target=\"_blank\" rel=\"noopener noreferrer\">2012年颁奖报道&nbsp;↗</a> · <a href=\"../people/index.html#a09-service\">学科服务与交流</a></li>\n        </ul>\n        <p class=\"home-achievement-echo-more\"><a href=\"../people/index.html#a09-awards\">查看完整奖励与荣誉记录 →</a></p>\n      </article>\n      <article class=\"home-achievement-echo-card\">\n        <h3>国际评述与方法复核</h3>\n        <ul>\n          <li><strong><em>Organic Syntheses</em> 的两项独立复核。</strong> 2003年，Bock、Richardson与Wolff复核了陈庆云和Dolbier等合著的TFDA环加成方法。2010年，Takayuki Yamakawa与福山透复核了费向树、田伟生、陈庆云等提交的MFSDA甾体三氟甲基化方法。 <a href=\"https://orgsyn.org/demo.aspx?prep=v80p0172\" target=\"_blank\" rel=\"noopener noreferrer\">2003年原文&nbsp;↗</a> · <a href=\"https://orgsyn.org/demo.aspx?prep=v87p0126\" target=\"_blank\" rel=\"noopener noreferrer\">2010年原文&nbsp;↗</a></li>\n          <li><strong>2006年 <em>C&amp;EN</em> 封面报道。</strong> 美国化学会新闻周刊《Fabulous Fluorine》介绍了上海有机所陈庆云团队的三氟甲基化试剂。 <a href=\"https://pubsapp.acs.org/email/cen/html/060606071341.html\" target=\"_blank\" rel=\"noopener noreferrer\">封面报道全文&nbsp;↗</a></li>\n          <li><strong>2024年 Cell Press 旗下 <em>Chem</em> 学术回顾。</strong> 刘超、郭勇与肖吉昌回顾了F-53研制及其怎样带出有机氟反应和试剂研究。 <a href=\"https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所收录摘要&nbsp;↗</a></li>\n          <li><strong>早期海外著录与同行来信。</strong> 1967年伊利诺伊理工学院核磁共振通讯著录了全氟叔丁基研究。2009年《中国化学》刊出肖吉昌为八十华诞撰写的人物序言，宇根山健治赴沪报告并致贺。大須賀篤弘收集含氟卟啉论文成册，并就2007年大环论文来信祝贺。 <a href=\"https://ismar.org/wp-content/uploads/TAMU/1967/TAMU-NMR-Newsletter-105-June-1967.pdf#page=43\" target=\"_blank\" rel=\"noopener noreferrer\">通讯第43页&nbsp;↗</a> · <a href=\"../people/stories/index.html#stories-st24\">宇根山健治的贺信</a> · <a href=\"../people/stories/index.html#stories-st23\">大須賀篤弘的论文册</a></li>\n        </ul>\n      </article>\n      <article class=\"home-achievement-echo-card\">\n        <h3>当代引证与跨界拓展</h3>\n        <ul>\n          <li><strong>国际综述与机理研究。</strong> 陈庆云、吴生文的1989年论文见于2011年 <em>Chemical Reviews</em>、2017年 <em>Chemistry – A European Journal</em> 专题综述、2018年 <em>Beilstein Journal of Organic Chemistry</em>、2020年《中国化学》「化学基石」首篇专论及2021年 <em>Nature Reviews Methods Primers</em>。2024年，黄广龙与薛小松用理论计算研究铜催化途径。 <a href=\"https://www.beilstein-journals.org/bjoc/articles/14/11\" target=\"_blank\" rel=\"noopener noreferrer\">开放综述&nbsp;↗</a> · <a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">陈试剂专论&nbsp;↗</a> · <a href=\"../topics/chen-reagent/index.html#a06-evolution\">后续机理研究</a></li>\n          <li><strong>企业专利与药物合成。</strong> 旭硝子的英国专利GB2339781A于2000年公开，在背景技术中引述1989年方法。2024年辉瑞团队在 <em>Organic Process Research &amp; Development</em> 报告相关游离酸的药物片段工艺。2025年首尔大学团队在 <em>Organic Letters</em> 报道用陈试剂修饰核苷糖环。 <a href=\"https://patents.google.com/patent/GB2339781A/en#description\" target=\"_blank\" rel=\"noopener noreferrer\">旭硝子专利&nbsp;↗</a> · <a href=\"https://hero.epa.gov/reference/13080941/\" target=\"_blank\" rel=\"noopener noreferrer\">辉瑞工艺摘要&nbsp;↗</a> · <a href=\"https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/\" target=\"_blank\" rel=\"noopener noreferrer\">核苷论文摘要&nbsp;↗</a></li>\n          <li><strong>大环、全氟叔丁基与光致电子转移。</strong> 2022年布鲁塞尔自由大学团队在 <em>Chem. Eur. J.</em> 用图式16并列讨论碳氯键活化与卟啉环化。大阪大学团队同年在 <em>Eur. J. Org. Chem.</em> 以早期异卟啉论文为参照，报道20π反芳香异卟啉。魏志强、胡金波等在 <em>JACS</em> 回引1966年全氟叔丁基研究。2026年Sarker等在 <em>ACS Omega</em> 引述了1992、1993年光致电子转移实验。 <a href=\"https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/342636/Holdings#objectFilesList1\" target=\"_blank\" rel=\"noopener noreferrer\">欧洲综述开放稿&nbsp;↗</a> · <a href=\"../topics/fluoroporphyrins/index.html#a08-representative-study\">大环对比</a> · <a href=\"https://sioc.cas.cn/hjbktz/lwfb/202211/P020230915492286284730.pdf#page=7\" target=\"_blank\" rel=\"noopener noreferrer\">JACS原文第7页&nbsp;↗</a> · <a href=\"../topics/single-electron-transfer/index.html#a07-recent-citations\">2026年光化学引文</a></li>\n          <li><strong>2026年电池与储能材料。</strong> Li、Passerini、Fang等在 <em>ACS Applied Materials &amp; Interfaces</em> 报道同一甲酯作为锂金属电池电解液添加剂的新用途。Peng等的 <em>Angewandte Chemie</em> 卟啉储能论文将2007年20π大环研究列为参考文献第31条。 <a href=\"https://publikationen.bibliothek.kit.edu/1000197061\" target=\"_blank\" rel=\"noopener noreferrer\">KIT机构库摘要&nbsp;↗</a> · <a href=\"../topics/fluoroporphyrins/index.html#a08-recent-citations\">卟啉储能引文</a></li>\n        </ul>\n      </article>\n    </div>\n    <p class=\"home-achievement-echo-note\">合作成果保留原始署名，后续论文与新用途归各自研究团队。</p>\n  </div>\n</section>\n"
+    },
+    {
+      "old": "",
+      "new": "import honors_impact_overview_publication as honors_impact_overview\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (honors_impact_overview, honors_impact_overview.V133_ADDITIONS)"
+    }
+  ]
+}
