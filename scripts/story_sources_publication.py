@@ -90,6 +90,7 @@ import home_achievement_echo_publication as home_achievement_echo
 import home_achievement_echo_sources_publication as home_achievement_echo_sources
 import honors_impact_overview_publication as honors_impact_overview
 import honors_citation_archive_publication as honors_citation_archive
+import honors_chapters_publication as honors_chapters
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -239,7 +240,8 @@ def _previous(root):
                  (home_achievement_echo, home_achievement_echo.V131_ADDITIONS),
                  (home_achievement_echo_sources, home_achievement_echo_sources.V132_ADDITIONS),
                  (honors_impact_overview, honors_impact_overview.V133_ADDITIONS),
-                 (honors_citation_archive, honors_citation_archive.V134_ADDITIONS))
+                 (honors_citation_archive, honors_citation_archive.V134_ADDITIONS),
+                 (honors_chapters, honors_chapters.V135_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

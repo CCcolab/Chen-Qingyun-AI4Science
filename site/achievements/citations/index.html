@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>国际引证精选与施引档案｜陈庆云院士</title>
+  <title>成就荣誉与学术回响｜陈庆云院士</title>
   <style>
 :root {
   color-scheme: light;
@@ -42,34 +42,7 @@ p { margin: 0 0 .85rem; }
   border-radius: .65rem;
   padding: clamp(1rem, 3vw, 2.1rem);
 }
-.muted, .metric-strip dd, .archive-links { color: var(--muted); }
-.metric-strip {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: .5rem 1rem;
-  border-block: 1px solid var(--line);
-  margin: 1.2rem 0;
-  padding: .8rem 0;
-}
-.metric-strip dt { color: var(--green); font-size: 1.3rem; font-weight: 720; line-height: 1.3; }
-.metric-strip dd { font-size: .87rem; margin: .2rem 0 0; }
-.honors-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
-.honors-card {
-  display: flex;
-  flex-direction: column;
-  gap: .6rem;
-  min-width: 0;
-  padding: .95rem 1rem;
-  background: var(--wash);
-  border: 1px solid var(--line);
-  border-inline-start: .18rem solid var(--green);
-  border-radius: .55rem;
-}
-.honors-card h2 { font-size: 1.13rem; margin: 0; }
-.honors-card ul { margin: 0; padding-inline-start: 1.1rem; }
-.honors-card li + li { margin-block-start: .5rem; }
-.honors-card .more { margin: auto 0 0; padding-block-start: .65rem; border-block-start: 1px solid var(--line); }
-.scope-note { font-size: .86rem; margin: .75rem 0 0; }
+.muted, .archive-links { color: var(--muted); }
 .archive-links { display: flex; flex-wrap: wrap; gap: .35rem 1.25rem; margin-block: .75rem 1.25rem; }
 .archive-section { border-block-start: 1px solid var(--line); margin-block-start: 1.4rem; padding-block-start: 1.3rem; }
 .table-scroll { max-width: 100%; overflow: auto; border: 1px solid var(--line); border-radius: .45rem; }
@@ -89,9 +62,32 @@ select, input, button { font: inherit; color: var(--ink); }
 select, input { min-width: 0; border: 1px solid #9ab1a6; border-radius: .3rem; padding: .35rem .55rem; background: var(--surface); }
 button { cursor: pointer; background: var(--wash); border: 1px solid var(--green); border-radius: .3rem; padding: .35rem .65rem; }
 
-@media (max-width: 48rem) {
-  .metric-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .honors-grid { grid-template-columns: 1fr; }
+
+.chapter-nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .65rem;
+  margin: 1.1rem 0 1.35rem;
+}
+.chapter-nav a {
+  display: block;
+  background: var(--wash);
+  border: 1px solid var(--line);
+  border-inline-start: .2rem solid var(--green);
+  border-radius: .45rem;
+  padding: .65rem .75rem;
+  font-weight: 700;
+}
+.chapter-nav a:hover { background: #e1eee6; }
+.chapter-subsection { border-block-start: 1px solid var(--line); margin-block-start: 1.3rem; padding-block-start: 1.15rem; }
+.chapter-shortcut { margin-block-end: .95rem; }
+.award-section h3 { margin-block: 1.15rem .5rem; }
+.award-section .table-scroll { margin-block-end: 1.05rem; }
+.award-references { padding-inline-start: 1.4rem; overflow-wrap: anywhere; }
+.award-references li + li { margin-block-start: .45rem; }
+
+@media (max-width: 42rem) {
+  .chapter-nav { grid-template-columns: minmax(0, 1fr); }
 }
 
 .citation-journal-counts { display: flex; flex-wrap: wrap; gap: .3rem .9rem; padding: 0; list-style: none; }
@@ -103,14 +99,72 @@ button { cursor: pointer; background: var(--wash); border: 1px solid var(--green
 <body>
 <main>
   <article class="panel" aria-labelledby="citations-title">
-    <nav class="archive-links" aria-label="档案导航"><a href="../../index.html#achievements-honors-impact">返回首页荣誉与回响</a><a href="../index.html#achievements-honors-impact">成果汇总</a><a href="../../people/index.html#a09-awards">获奖与荣誉</a></nav>
-    <h1 id="citations-title">国际引证精选与施引档案</h1>
-    <p>从研究者怎样讨论早期工作出发，读懂引证、独立复核和后来团队的应用。</p>
-    <nav class="archive-links" aria-label="本页导航">
-      <a href="#international">国际评述与方法复核</a>
-      <a href="#extensions">当代引证与方法拓展</a>
-      <a href="#archive">筛选施引记录</a>
+    <nav class="archive-links" aria-label="站点导航">
+      <a href="../../index.html#achievements-honors-impact">返回首页荣誉与回响</a>
+      <a href="../index.html#achievements-honors-impact">成果汇总</a>
+      <a href="../../people/index.html">人物与学术传承</a>
     </nav>
+    <h1 id="citations-title">成就荣誉与学术回响</h1>
+    <p>从科研项目获奖、同行评述与独立复核，到当代引证与方法拓展。</p>
+    <nav class="chapter-nav" aria-label="本页目录">
+      <a href="#awards">科技奖励与荣誉</a>
+      <a href="#international">国际评述与方法复核</a>
+      <a href="#extensions">当代引证与跨界拓展</a>
+    </nav>
+    <section id="awards" class="archive-section award-section" aria-labelledby="awards-title">
+      <h2 id="awards-title">科技奖励与荣誉</h2>
+      <p>上海有机所院士简历记载，陈庆云获省部级以上奖励<strong>8次，含3项国家级奖励</strong>。现有资料可具名核对5项科研成果的7次授奖，其中F-53和单电子转移研究各获两项奖励。其余一次的项目和年份待档案对应。<a href="#a09-awards-sioc-profile">上海有机所院士简历</a></p>
+      <h3 id="a09-project-awards">科研项目获奖</h3>
+      <div class="table-scroll" role="region" aria-labelledby="a09-project-awards" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">时间</th><th scope="col">项目和奖项</th><th scope="col">陈庆云的贡献及署名</th><th scope="col">记录出处</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1980年2月</th><td>新型制冷剂F-502组分之一F-115的研制<br>上海市重大科研成果奖三等奖</td><td>陈庆云主持。</td><td><a href="#a09-awards-biography">传记第55页图5-5、第116页年表</a> · <a href="../../topics/refrigerants/index.html#a05-chronology">项目专题</a></td></tr>
+          <tr><th scope="row">1982年</th><td>有机氟化学和自由基化学的研究<br><strong>国家自然科学奖三等奖</strong></td><td>蒋锡夔主持，陈庆云排名第二。授奖公告依次列蒋锡夔、陈庆云等。</td><td><a href="#a09-awards-1982">授奖公告与传记第46页证书书影</a></td></tr>
+          <tr><th scope="row">1982年10月</th><td>抑铬雾剂F-53及其制备<br><strong>国家发明奖三等奖</strong><br>上海市重大科研成果奖一等奖</td><td>陈庆云所在研究组与工厂协作研制。国家发明奖证书发明者栏署上海有机所黄维垣等。上海有机所院士简历记陈庆云排名第二。</td><td><a href="#a09-awards-sioc-profile">上海有机所院士简历</a> · <a href="../../topics/f53/index.html#a04-awards">两项奖励与合作署名</a></td></tr>
+          <tr><th scope="row">1986年12月</th><td>全氟和多氟烷基磺酸<br>中国科学院科技进步奖三等奖</td><td>陈庆云主持。</td><td><a href="#a09-awards-biography">传记第63页图6-1、第117页年表</a> · <a href="../../topics/perfluorosulfonates/index.html#record-sulfonate-cleavage">相关研究</a></td></tr>
+          <tr><th scope="row">1988年度</th><td>氟化学中单电子转移反应的研究<br>中国科学院科学技术进步奖二等奖</td><td>陈庆云主持。院级名录列完成单位为上海有机所。</td><td><a href="../../topics/single-electron-transfer/index.html#ref-a07-cas-award1988">院级奖项目名录</a> · <a href="#a09-awards-biography">传记第118页年表</a></td></tr>
+          <tr><th scope="row">1989年度</th><td>氟化学中单电子转移反应的研究<br><strong>国家自然科学奖二等奖</strong></td><td>陈庆云主持，排名第一。传记年表在1990年8月条目记载这项1989年度奖。</td><td><a href="../../topics/single-electron-transfer/index.html#a07-awards">项目与获奖记录</a> · <a href="#a09-awards-sioc-profile">上海有机所院士简历</a></td></tr>
+        </tbody>
+      </table>
+      </div>
+      <h3 id="a09-personal-awards">个人学术奖励</h3>
+      <div class="table-scroll" role="region" aria-labelledby="a09-personal-awards" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">时间</th><th scope="col">奖项</th><th scope="col">记录出处</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">2004年度</th><td>何梁何利基金科学与技术进步奖（化学奖）</td><td><a href="#a09-awards-hlhl">基金获奖名录</a></td></tr>
+          <tr><th scope="row">2012年10月</th><td>首届中国化学会黄维垣氟化学奖</td><td>第十二届全国氟化学会议开幕式颁发。<a href="#a09-awards-huang">上海有机所颁奖报道</a></td></tr>
+        </tbody>
+      </table>
+      </div>
+      <h3 id="a09-distinction-awards">荣誉称号与院士当选</h3>
+      <div class="table-scroll" role="region" aria-labelledby="a09-distinction-awards" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">时间</th><th scope="col">荣誉</th><th scope="col">记录出处</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1991年</th><td>上海市优秀共产党员</td><td><a href="#a09-awards-biography">传记第119页年表</a></td></tr>
+          <tr><th scope="row">1993年11月</th><td>当选中国科学院院士（学部委员）</td><td><a href="#a09-awards-biography">传记第119页年表</a> · <a href="#a09-awards-casad">中国科学院学部介绍</a></td></tr>
+          <tr><th scope="row">1994年5月</th><td>上海市劳动模范</td><td><a href="#a09-awards-biography">传记第119页年表</a></td></tr>
+          <tr><th scope="row">年份未载</th><td>中国科学院先进工作者、中国科学院优秀研究生导师</td><td><a href="#a09-awards-sioc">上海有机所生平</a></td></tr>
+        </tbody>
+      </table>
+      </div>
+      <h3 id="a09-awards-records">资料说明</h3>
+      <p>三项国家级奖励及个人排名按上海有机所院士简历列示。<a href="#a09-awards-hnu">湖南大学2008年报道</a>记国家自然科学奖三等奖三次，并将国家发明奖三等奖的个人排名列为第一。两份材料的记载有差异。<a href="#a09-awards-1982">1982年国家自然科学奖授奖公告</a>另列有参与者姓名及顺序。表中传记页码为书内印刷页码。</p>
+      <h3 id="award-sources-title">获奖资料来源</h3>
+      <ol class="award-references" aria-labelledby="award-sources-title">
+        <li id="a09-awards-sioc-profile">中国科学院上海有机化学研究所。<a href="https://sioc.cas.cn/sourcedb/cn/team/ys/200906/t20090621_6770739.html">陈庆云院士简历</a>。「获奖及荣誉」列省部级以上奖励总数和三项国家级奖励的个人排名。</li>
+        <li id="a09-awards-biography">朱晶、刘超：《氟缘笃志：陈庆云传》。中国科学技术出版社，2024年6月第1版。ISBN 978-7-5236-0741-1。科技奖励和荣誉见第46、53、55、63、73页图证及第116–121页年表。</li>
+        <li id="a09-awards-1982">国家科委自然科学奖励委员会第一号公告。《人民日报》1982年11月2日第4版，三等奖「有机氟化学和自由基化学的研究」条。<a href="https://cn.govopendata.com/renminribao/1982/11/02/4/">公告的公开转录</a>。传记第46页图4-4及第116页年表也载该项获奖。</li>
+        <li id="a09-awards-hlhl">何梁何利基金。<a href="https://xxgk.nwnu.edu.cn/_upload/article/files/2b/0e/5cabc16e420bac37193c730296b0/d7368689-b8ea-468b-a966-8651ff5041db.pdf#page=43">2004年度获奖人员名单</a>，印刷第32页（西北师范大学公开存档PDF第43页），化学奖陈庆云条。另见<a href="../../people/index.html#a09-source-heritage-s09">上海有机所八十华诞报道</a>及传记第120页年表。</li>
+        <li id="a09-awards-huang">中国科学院上海有机化学研究所。<a href="https://sioc.cas.cn/xwzx/tpxw/201210/t20121018_3660697.html">陈庆云院士获首届“中国化学会黄维垣氟化学奖”</a>，2012年10月18日。传记第73页图6-6与第121页年表亦载。</li>
+        <li id="a09-awards-casad">中国科学院学部「缅怀院士」。<a href="https://casad.cas.cn/zt2022/mhys/2023/202303/t20230303_4877581.html">陈庆云院士</a>。载个人科技奖励与上海市荣誉。</li>
+        <li id="a09-awards-sioc">中国科学院上海有机化学研究所。<a href="https://sioc.cas.cn/dncqy/sp/">陈庆云院士生平</a>。载国家、院级、市级奖励及先进工作者、优秀研究生导师等荣誉。</li>
+        <li id="a09-awards-hnu">湖南大学化学化工学院。<a href="https://cc.hnu.edu.cn/info/1312/19003.htm">我院举行庆祝陈庆云院士八十华诞学术报告会</a>，2008年11月13日。学院报道所载国家自然科学奖三等奖次数和国家发明奖三等奖个人排名与上海有机所院士简历有差异。</li>
+      </ol>
+      <p class="citation-back"><a href="#citations-title">↑ 返回本页目录</a></p>
+    </section>
     <section id="international" class="archive-section" aria-labelledby="international-title">
       <h2 id="international-title">国际评述与方法复核</h2>
       <ul id="international-records" class="citation-list">
@@ -124,9 +178,21 @@ button { cursor: pointer; background: var(--wash); border: 1px solid var(--green
         <li><strong>2010 · Organic Syntheses · 甲酯 MFSDA 用于甾体</strong><p>Fei、Tian、Ding、Wang 与 Chen 投稿。Takayuki Yamakawa 与福山透独立复核所报告的实例。</p><p class="muted">原刊载复核者 · <a href="https://orgsyn.org/demo.aspx?prep=v87p0126" target="_blank" rel="noopener noreferrer">原刊及复核署名 ↗</a></p></li>
         <li><strong>2022 · Baguia 与 Evano · Chemistry – A European Journal</strong><p>同一图式分别评述黄小庭、龙正宇、陈庆云的全氟烷基氯化物反应，以及陈庆云团队的卟啉氟烷基化环化。</p><p class="muted">作者稿图式 16 · <a href="https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/342636/Holdings#objectFilesList1" target="_blank" rel="noopener noreferrer">布鲁塞尔自由大学作者稿入口 ↗</a> · <a href="../../topics/single-electron-transfer/index.html#a07-contributions">单电子转移专题</a> · <a href="../../topics/fluoroporphyrins/index.html#fluoroalkylporphyrins">氟烷基卟啉专题</a></p></li>
       </ul>
+      <section class="chapter-subsection" aria-labelledby="history-title">
+        <h3 id="history-title">报道、学术回顾与早期传播</h3>
+        <ul id="history-records" class="citation-list">
+          <li><strong>1967 · 伊利诺伊理工学院《核磁共振通讯》</strong><p>第 105 期著录陈庆云与蒋锡夔等的全氟叔丁基研究。这里记录的是早期国际传播。</p><p class="muted">海外书目著录 · <a href="https://ismar.org/wp-content/uploads/TAMU/1967/TAMU-NMR-Newsletter-105-June-1967.pdf#page=43" target="_blank" rel="noopener noreferrer">国际磁共振学会保存的通讯 ↗</a></p></li>
+          <li><strong>2006 · Ann M. Thayer · C&amp;EN 封面专题</strong><p>《Fabulous Fluorine》介绍研究者怎样在药物和农化分子中引入氟，并报道陈庆云团队的三氟甲基化试剂。</p><p class="muted">学会新闻报道 · <a href="https://pubsapp.acs.org/email/cen/html/060606071341.html" target="_blank" rel="noopener noreferrer">美国化学会 C&amp;EN 原报道 ↗</a></p></li>
+          <li><strong>2024 · 刘超、郭勇、肖吉昌 · Chem 学术回顾</strong><p>文章讲述 F-53 研制所得中间体与副产物怎样推动二氟卡宾、三氟甲基化等基础研究。</p><p class="muted">合作者学术回顾 · <a href="https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html" target="_blank" rel="noopener noreferrer">上海有机所图书馆介绍 ↗</a> · <a href="https://doi.org/10.1016/j.chempr.2023.12.002" target="_blank" rel="noopener noreferrer">出版商入口 ↗</a></p></li>
+          <li><strong>2012 · 陈庆云参与的 Chemical Society Reviews 综述</strong><p>与合作者梳理亚磺化脱卤引发的氟烷基化研究。</p><p class="muted">本人参与署名 · <a href="https://doi.org/10.1039/c2cs15352a" target="_blank" rel="noopener noreferrer">英国皇家化学会题录 ↗</a></p></li>
+          <li><strong>2014 · 陈庆云参与的 Coordination Chemistry Reviews 综述</strong><p>与合作者梳理源自四氟乙烷磺内酯的二氟甲基化与三氟甲基化试剂。文章在 2013 年在线发表，编入 2014 年卷期。</p><p class="muted">本人参与署名 · <a href="https://doi.org/10.1016/j.ccr.2013.11.010" target="_blank" rel="noopener noreferrer">出版商题录 ↗</a></p></li>
+        </ul>
+      </section>
+      <p class="citation-back"><a href="#citations-title">↑ 返回本页目录</a></p>
     </section>
     <section id="extensions" class="archive-section" aria-labelledby="extensions-title">
-      <h2 id="extensions-title">当代引证与方法拓展</h2>
+      <h2 id="extensions-title">当代引证与跨界拓展</h2>
+      <p class="chapter-shortcut"><a href="#archive">筛选施引记录与下载 CSV ↓</a></p>
       <ul id="extension-records" class="citation-list">
         <li><strong>2026 · Sarker 等 · 光致电子转移</strong><p>引言回顾卤键复合物的光致电子转移，文献 17、18 引用 1992 年和 1993 年的原作。</p><p class="muted">正文与文献表已核 · <a href="../../topics/single-electron-transfer/index.html#a07-recent-citations">单电子转移专题的引据与出处</a> · <a href="https://pubs.acs.org/doi/pdf/10.1021/acsomega.6c01044#page=2" target="_blank" rel="noopener noreferrer">正文第 2 页 ↗</a> · <a href="https://pubs.acs.org/doi/pdf/10.1021/acsomega.6c01044#page=7" target="_blank" rel="noopener noreferrer">参考文献第 7 页 ↗</a></p></li>
         <li><strong>2026 · Peng 等 · 卟啉结构与钠基双离子储能</strong><p>文献 31 著录刘超、沈冬梅、陈庆云 2007 年的研究。正文引用语境仍待取得。</p><p class="muted">参考文献关系已核 · <a href="../../topics/fluoroporphyrins/index.html#a08-recent-citations">氟烷基卟啉专题的引证说明</a> · <a href="https://doi.org/10.1002/anie.5985645" target="_blank" rel="noopener noreferrer">出版商题录 ↗</a></p></li>
@@ -135,44 +201,34 @@ button { cursor: pointer; background: var(--wash); border: 1px solid var(--green
         <li><strong>2024 · Cabrera 等 · 含氟脯氨酸衍生物工艺</strong><p>辉瑞团队在一条二氟甲氧基衍生物路线中使用氟磺酰二氟乙酸。摘要报告了该研究的多公斤级工艺放大。</p><p class="muted">公开摘要核对，相关游离酸 · <a href="https://hero.epa.gov/reference/13080941/" target="_blank" rel="noopener noreferrer">美国 EPA 文献库所载摘要 ↗</a></p></li>
         <li><strong>2022 · Sugimura 等 · 20π 大环对照</strong><p>大阪大学团队在研究氰基化 20π 反芳香异卟啉时，将陈庆云团队 2007、2009 年的工作作为大环变形与芳香性关系的参照。</p><p class="muted">作者稿正文与参考文献 · <a href="https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/62abd3d5eb1f0cc5588bbe49/original/20-antiaromatic-isophlorins-without-metallation-or-core-modification.pdf#page=1" target="_blank" rel="noopener noreferrer">ChemRxiv 作者公开稿 ↗</a></p></li>
       </ul>
-    </section>
-    <section class="archive-section" aria-labelledby="history-title">
-      <h2 id="history-title">报道、学术回顾与早期传播</h2>
-      <ul id="history-records" class="citation-list">
-        <li><strong>1967 · 伊利诺伊理工学院《核磁共振通讯》</strong><p>第 105 期著录陈庆云与蒋锡夔等的全氟叔丁基研究。这里记录的是早期国际传播。</p><p class="muted">海外书目著录 · <a href="https://ismar.org/wp-content/uploads/TAMU/1967/TAMU-NMR-Newsletter-105-June-1967.pdf#page=43" target="_blank" rel="noopener noreferrer">国际磁共振学会保存的通讯 ↗</a></p></li>
-        <li><strong>2006 · Ann M. Thayer · C&amp;EN 封面专题</strong><p>《Fabulous Fluorine》介绍研究者怎样在药物和农化分子中引入氟，并报道陈庆云团队的三氟甲基化试剂。</p><p class="muted">学会新闻报道 · <a href="https://pubsapp.acs.org/email/cen/html/060606071341.html" target="_blank" rel="noopener noreferrer">美国化学会 C&amp;EN 原报道 ↗</a></p></li>
-        <li><strong>2024 · 刘超、郭勇、肖吉昌 · Chem 学术回顾</strong><p>文章讲述 F-53 研制所得中间体与副产物怎样推动二氟卡宾、三氟甲基化等基础研究。</p><p class="muted">合作者学术回顾 · <a href="https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html" target="_blank" rel="noopener noreferrer">上海有机所图书馆介绍 ↗</a> · <a href="https://doi.org/10.1016/j.chempr.2023.12.002" target="_blank" rel="noopener noreferrer">出版商入口 ↗</a></p></li>
-        <li><strong>2012 · 陈庆云参与的 Chemical Society Reviews 综述</strong><p>与合作者梳理亚磺化脱卤引发的氟烷基化研究。</p><p class="muted">本人参与署名 · <a href="https://doi.org/10.1039/c2cs15352a" target="_blank" rel="noopener noreferrer">英国皇家化学会题录 ↗</a></p></li>
-        <li><strong>2014 · 陈庆云参与的 Coordination Chemistry Reviews 综述</strong><p>与合作者梳理源自四氟乙烷磺内酯的二氟甲基化与三氟甲基化试剂。文章在 2013 年在线发表，编入 2014 年卷期。</p><p class="muted">本人参与署名 · <a href="https://doi.org/10.1016/j.ccr.2013.11.010" target="_blank" rel="noopener noreferrer">出版商题录 ↗</a></p></li>
-      </ul>
-    </section>
-    <section id="archive" class="archive-section" aria-labelledby="archive-title">
-      <h2 id="archive-title">OpenAlex 施引记录</h2>
-      <p>以全氟酮化学、含氟试剂、单电子转移和氟烷基卟啉四个方向的 12 篇原作为起点。截至 2026 年 12 月 2 日，原始索引有 740 条记录。按 DOI 后缀、年份与被引原作核对，合并 45 对《德国应用化学》德英版本，得到 695 条。出版社和机构稿等并行记录可能仍在样本中。</p>
-      <p class="muted">索引页显示收录的引文关系。上方精选另外标明核对到的证据范围。近年复核、工艺和跨界用途归各项研究原作者。</p>
-      <ul class="citation-journal-counts" aria-label="本样本选列刊物记录数">
-        <li><em>Science</em> <strong>2</strong> 条</li>
-        <li><em>Nature 系列</em> <strong>7</strong> 条</li>
-        <li><em>Chemical Reviews</em> <strong>11</strong> 条</li>
-        <li><em>Journal of the American Chemical Society</em> <strong>30</strong> 条</li>
-        <li><em>Angewandte Chemie International Edition</em> <strong>46</strong> 条</li>
-        <li><em>Organic Process Research &amp; Development</em> <strong>13</strong> 条</li>
-        <li><em>Journal of Medicinal Chemistry</em> <strong>12</strong> 条</li>
-      </ul>
-      <p class="muted">下列刊物按可识别的 DOI 匹配。<em>Nature</em> 系列的 7 条限本样本涉及的期刊。《Nature Reviews Methods Primers》的配套 <em>PrimeView</em> 保留在 695 条总档案中。样本另有 39 条图书章节、1 条图书记录、27 条学位论文。</p>
-      <p><a class="citation-download" href="citing-works.csv" download="citing-works.csv">下载原始 OpenAlex 记录（CSV，740 条）</a></p>
-      <div class="filters">
-        <label>成果线 <select id="line-filter"><option value="">全部成果线</option></select></label>
-        <label>出版年 <select id="year-filter"><option value="">全部年份</option></select></label>
-        <label>期刊 <select id="journal-filter"><option value="">全部期刊</option></select></label>
-        <label>文献类型 <select id="type-filter"><option value="">全部类型</option></select></label>
-        <label>题名或 DOI <input id="query-filter" type="search" placeholder="例如 isophlorin 或 10.1039"></label>
-      </div>
-      <p id="filter-results" class="muted" role="status" aria-live="polite"></p>
-      <ol id="archive-records" class="citation-list"></ol>
-      <button id="show-more" type="button" hidden>显示更多记录</button>
-      <noscript><p>筛选需要 JavaScript。原始 CSV 可直接下载。</p></noscript>
-      <p class="citation-back"><a href="#citations-title">↑ 返回本页目录</a></p>
+      <section id="archive" class="chapter-subsection" aria-labelledby="archive-title">
+        <h3 id="archive-title">OpenAlex 施引记录</h3>
+        <p>以全氟酮化学、含氟试剂、单电子转移和氟烷基卟啉四个方向的 12 篇原作为起点。截至 2026 年 12 月 2 日，原始索引有 740 条记录。按 DOI 后缀、年份与被引原作核对，合并 45 对《德国应用化学》德英版本，得到 695 条。出版社和机构稿等并行记录可能仍在样本中。</p>
+        <p class="muted">索引页显示收录的引文关系。上方精选另外标明核对到的证据范围。近年复核、工艺和跨界用途归各项研究原作者。</p>
+        <ul class="citation-journal-counts" aria-label="本样本选列刊物记录数">
+          <li><em>Science</em> <strong>2</strong> 条</li>
+          <li><em>Nature 系列</em> <strong>7</strong> 条</li>
+          <li><em>Chemical Reviews</em> <strong>11</strong> 条</li>
+          <li><em>Journal of the American Chemical Society</em> <strong>30</strong> 条</li>
+          <li><em>Angewandte Chemie International Edition</em> <strong>46</strong> 条</li>
+          <li><em>Organic Process Research &amp; Development</em> <strong>13</strong> 条</li>
+          <li><em>Journal of Medicinal Chemistry</em> <strong>12</strong> 条</li>
+        </ul>
+        <p class="muted">下列刊物按可识别的 DOI 匹配。<em>Nature</em> 系列的 7 条限本样本涉及的期刊。《Nature Reviews Methods Primers》的配套 <em>PrimeView</em> 保留在 695 条总档案中。样本另有 39 条图书章节、1 条图书记录、27 条学位论文。</p>
+        <p><a class="citation-download" href="citing-works.csv" download="citing-works.csv">下载原始 OpenAlex 记录（CSV，740 条）</a></p>
+        <div class="filters">
+          <label>成果线 <select id="line-filter"><option value="">全部成果线</option></select></label>
+          <label>出版年 <select id="year-filter"><option value="">全部年份</option></select></label>
+          <label>期刊 <select id="journal-filter"><option value="">全部期刊</option></select></label>
+          <label>文献类型 <select id="type-filter"><option value="">全部类型</option></select></label>
+          <label>题名或 DOI <input id="query-filter" type="search" placeholder="例如 isophlorin 或 10.1039"></label>
+        </div>
+        <p id="filter-results" class="muted" role="status" aria-live="polite"></p>
+        <ol id="archive-records" class="citation-list"></ol>
+        <button id="show-more" type="button" hidden>显示更多记录</button>
+        <noscript><p>筛选需要 JavaScript。原始 CSV 可直接下载。</p></noscript>
+        <p class="citation-back"><a href="#citations-title">↑ 返回本页目录</a></p>
+      </section>
     </section>
   </article>
 </main>
