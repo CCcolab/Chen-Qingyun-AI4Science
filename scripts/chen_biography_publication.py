@@ -1,7 +1,7 @@
 """Register the 2025 Chen Qingyun biography and its publication records."""
 
 MANIFEST = 'provenance/platform-presentation.v140.json'
-MANIFEST_SHA256 = 'b7950f1b21d326991705dcc668654864be8c69cc3363f95768e6659095fd18a8'
+MANIFEST_SHA256 = '6d7b2d9baa09f790e5941e990a9ec6d757fde9ec4a5919cc32cc1c6c99daddb5'
 PREDECESSOR = '9389285b4d53e6cb74a282c4b4c8bbebc07fe54e'
 PRESENTATION_ID = 'PLATFORM-CHEN-BIOGRAPHY-20261203-v140'
 HTML_PATHS = ('index.html', 'achievements/index.html', 'achievements/citations/index.html', 'people/index.html')
