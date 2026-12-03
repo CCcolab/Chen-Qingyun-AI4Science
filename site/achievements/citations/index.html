@@ -90,8 +90,6 @@ button { cursor: pointer; background: var(--wash); border: 1px solid var(--green
   .chapter-nav { grid-template-columns: minmax(0, 1fr); }
 }
 
-.citation-journal-counts { display: flex; flex-wrap: wrap; gap: .3rem .9rem; padding: 0; list-style: none; }
-.citation-journal-counts strong { color: var(--green); }
 .citation-download { display: inline-block; font-weight: 700; }
 .citation-back { margin-top: 1.4rem; }
   </style>
@@ -202,20 +200,11 @@ button { cursor: pointer; background: var(--wash); border: 1px solid var(--green
         <li><strong>2022 · Sugimura 等 · 20π 大环对照</strong><p>大阪大学团队在研究氰基化 20π 反芳香异卟啉时，将陈庆云团队 2007、2009 年的工作作为大环变形与芳香性关系的参照。</p><p class="muted">作者稿正文与参考文献 · <a href="https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/62abd3d5eb1f0cc5588bbe49/original/20-antiaromatic-isophlorins-without-metallation-or-core-modification.pdf#page=1" target="_blank" rel="noopener noreferrer">ChemRxiv 作者公开稿 ↗</a></p></li>
       </ul>
       <section id="archive" class="chapter-subsection" aria-labelledby="archive-title">
-        <h3 id="archive-title">OpenAlex 施引记录</h3>
-        <p>以全氟酮化学、含氟试剂、单电子转移和氟烷基卟啉四个方向的 12 篇原作为起点。截至 2026 年 12 月 2 日，原始索引有 740 条记录。按 DOI 后缀、年份与被引原作核对，合并 45 对《德国应用化学》德英版本，得到 695 条。出版社和机构稿等并行记录可能仍在样本中。</p>
+        <h3 id="archive-title">OpenAlex 施引样本索引</h3>
+        <p>以下为所选 12 篇代表性原作在 OpenAlex 中的部分施引样本索引，仅作文献线索检索与 CSV 复核之用，不作为陈庆云院士全生涯论文的总被引统计。</p>
         <p class="muted">索引页显示收录的引文关系。上方精选另外标明核对到的证据范围。近年复核、工艺和跨界用途归各项研究原作者。</p>
-        <ul class="citation-journal-counts" aria-label="本样本选列刊物记录数">
-          <li><em>Science</em> <strong>2</strong> 条</li>
-          <li><em>Nature 系列</em> <strong>7</strong> 条</li>
-          <li><em>Chemical Reviews</em> <strong>11</strong> 条</li>
-          <li><em>Journal of the American Chemical Society</em> <strong>30</strong> 条</li>
-          <li><em>Angewandte Chemie International Edition</em> <strong>46</strong> 条</li>
-          <li><em>Organic Process Research &amp; Development</em> <strong>13</strong> 条</li>
-          <li><em>Journal of Medicinal Chemistry</em> <strong>12</strong> 条</li>
-        </ul>
-        <p class="muted">下列刊物按可识别的 DOI 匹配。<em>Nature</em> 系列的 7 条限本样本涉及的期刊。《Nature Reviews Methods Primers》的配套 <em>PrimeView</em> 保留在 695 条总档案中。样本另有 39 条图书章节、1 条图书记录、27 条学位论文。</p>
-        <p><a class="citation-download" href="citing-works.csv" download="citing-works.csv">下载原始 OpenAlex 记录（CSV，740 条）</a></p>
+        <p class="muted">索引整理于 2026 年 12 月 2 日。按 DOI 后缀、年份和被引原作合并《德国应用化学》的对应德英版本，机构稿与期刊版可能分别收录。期刊筛选依据可识别的 DOI。</p>
+        <p><a class="citation-download" href="citing-works.csv" download="citing-works.csv">下载原始 OpenAlex 样本（CSV）</a></p>
         <div class="filters">
           <label>成果线 <select id="line-filter"><option value="">全部成果线</option></select></label>
           <label>出版年 <select id="year-filter"><option value="">全部年份</option></select></label>
@@ -267,6 +256,7 @@ const journalFilter = document.querySelector("#journal-filter");
 const venueNames = new Map(data.metadata.verified_venue_groups.map(({id, name}) => [id, name]));
 const typeFilter = document.querySelector("#type-filter");
 const queryFilter = document.querySelector("#query-filter");
+const selectFilters = [lineFilter, yearFilter, journalFilter, typeFilter];
 const archiveList = document.querySelector("#archive-records");
 const resultStatus = document.querySelector("#filter-results");
 const showMore = document.querySelector("#show-more");
@@ -304,9 +294,14 @@ function showNextPage() {
   }
   shownCount = archiveList.children.length;
   showMore.hidden = shownCount >= matchedRecords.length;
-  resultStatus.textContent = matchedRecords.length
-    ? `符合条件 ${matchedRecords.length} 条，已显示 ${shownCount} 条。`
-    : "没有符合条件的记录。";
+  if (!matchedRecords.length) {
+    resultStatus.textContent = "没有符合条件的样本记录。";
+    return;
+  }
+  const filtersApplied = selectFilters.some(filter => filter.value) || queryFilter.value.trim();
+  resultStatus.textContent = filtersApplied
+    ? `样本内符合条件 ${matchedRecords.length} 条，已显示 ${shownCount} 条。`
+    : `已显示 ${shownCount} 条样本记录。`;
 }
 
 function applyFilters() {
@@ -324,7 +319,7 @@ function applyFilters() {
   showNextPage();
 }
 
-for (const filter of [lineFilter, yearFilter, journalFilter, typeFilter]) filter.addEventListener("change", applyFilters);
+for (const filter of selectFilters) filter.addEventListener("change", applyFilters);
 queryFilter.addEventListener("input", applyFilters);
 showMore.addEventListener("click", showNextPage);
 applyFilters();

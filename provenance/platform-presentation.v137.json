@@ -1,0 +1,207 @@
+{
+  "schema_version": "136.0",
+  "presentation_id": "PLATFORM-HONORS-CITATION-SAMPLE-SCOPE-20261203-v137",
+  "publication_kind": "honors_sample_scope",
+  "previous_presentation_commit": "32e10707c12e588b72ac46331f1c3046a87e4eb6",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html",
+    "achievements/citations/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v136.json",
+    "sha256": "d7ac86e0002495258148574a2cb53485370283bf079da04bde4c28b19329f1aa",
+    "presentation_id": "PLATFORM-HONORS-CHAPTERS-20261203-v136"
+  },
+  "change_reason": "移除首页与成果汇总页合计数栏及二级页期刊合计展示，说明施引样本的检索范围。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "3e01023fd63e0bd53e032658c38c89fadfe2fd296573bc5ca6b7921b2ec48577",
+      "old_bytes": 222236,
+      "new_sha256": "d45f4c786556c31ed19a1867cc1ed1fe59e08e21d84098a386fb1123d23e85b7",
+      "new_bytes": 221112,
+      "edits": [
+        {
+          "old_offset": 8342,
+          "replacement": 0
+        },
+        {
+          "old_offset": 9257,
+          "replacement": 1
+        },
+        {
+          "old_offset": 9708,
+          "replacement": 2
+        },
+        {
+          "old_offset": 24907,
+          "replacement": 3
+        },
+        {
+          "old_offset": 28612,
+          "replacement": 4
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "51e1e222fa08c89a72e9e76e0676f0d723d73231a7a209792cc058dbac06a6ca",
+      "old_bytes": 69325,
+      "new_sha256": "014c2e974e5b6896d2c95651fe4107e8a11995651b41003aba8e99e14044f9f4",
+      "new_bytes": 68214,
+      "edits": [
+        {
+          "old_offset": 8817,
+          "replacement": 5
+        },
+        {
+          "old_offset": 9732,
+          "replacement": 6
+        },
+        {
+          "old_offset": 10183,
+          "replacement": 7
+        },
+        {
+          "old_offset": 19998,
+          "replacement": 8
+        },
+        {
+          "old_offset": 23627,
+          "replacement": 9
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/index.html",
+      "old_sha256": "328143cd31bcf99444bfd5b9b3e027366139edaa5781e3bded7a285c9bd1aed9",
+      "old_bytes": 418708,
+      "new_sha256": "180cbe52ea4f4c551b89d74e2be4084e314c22aae9f989f23a4b4486441eb73e",
+      "new_bytes": 417925,
+      "edits": [
+        {
+          "old_offset": 3666,
+          "replacement": 10
+        },
+        {
+          "old_offset": 24110,
+          "replacement": 11
+        },
+        {
+          "old_offset": 24715,
+          "replacement": 12
+        },
+        {
+          "old_offset": 415708,
+          "replacement": 13
+        },
+        {
+          "old_offset": 417605,
+          "replacement": 14
+        },
+        {
+          "old_offset": 418440,
+          "replacement": 15
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "7a41b7c780ce323e830f8f6356dd14a7c8c38640873d639001f579071b59643f",
+      "old_bytes": 20282,
+      "new_sha256": "5e1df10d5b2bfd585de22a7fdc9c9b608e624345d533cd7c08b14eb3b40bcca9",
+      "new_bytes": 20420,
+      "edits": [
+        {
+          "old_offset": 5657,
+          "replacement": 16
+        },
+        {
+          "old_offset": 15255,
+          "replacement": 17
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": ".home-achievement-echo-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 16px;margin:0 0 1rem;padding:.7rem 0;border-block:1px solid #d6e3d8}\n.home-achievement-echo-metrics dt{color:#155d55;font-size:1.3rem;font-weight:750;line-height:1.35}\n.home-achievement-echo-metrics dd{margin:.15rem 0 0;color:var(--soft,#46625f);font-size:.82rem;line-height:1.55}\n",
+      "new": ""
+    },
+    {
+      "old": ".home-achievement-echo-card a,.home-achievement-echo-note a{color:#155d55;text-underline-offset:.18em}\n",
+      "new": ".home-achievement-echo-card a{color:#155d55;text-underline-offset:.18em}\n"
+    },
+    {
+      "old": "@media(max-width:860px){.home-achievement-echo-grid{grid-template-columns:minmax(0,1fr)}.home-achievement-echo-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}\n",
+      "new": "@media(max-width:860px){.home-achievement-echo-grid{grid-template-columns:minmax(0,1fr)}}\n"
+    },
+    {
+      "old": "    <dl class=\"home-achievement-echo-metrics\" aria-label=\"奖励和施引概览\">\n      <div><dt>8 次</dt><dd>省部级以上奖励，含 3 项国家级奖励</dd></div>\n      <div><dt>695 条</dt><dd>12 篇原作的 OpenAlex 施引记录，合并德英版本后</dd></div>\n      <div><dt>2 · 7 · 11</dt><dd><em>Science</em> · <em>Nature</em> 系列 · <em>Chemical Reviews</em> 记录数</dd></div>\n      <div><dt>122 条</dt><dd>2021—2026 年施引记录，其中 2026 年 24 条</dd></div>\n    </dl>\n",
+      "new": ""
+    },
+    {
+      "old": "    <p class=\"home-achievement-echo-note\">统计范围为所选 12 篇原作，覆盖 1989—2026 年。原始 740 条合并 45 对德英版本后为 695 条。<a href=\"achievements/citations/index.html#archive\">查看统计口径</a>。合作署名及后续研究成果按各自原文著录。</p>\n",
+      "new": "    <p class=\"home-achievement-echo-note\">以上摘录代表性获奖、国际评述与近年引证实例。合作署名及后续研究成果按各自原文著录。</p>\n"
+    },
+    {
+      "old": ".home-achievement-echo-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 16px;margin:0 0 1rem;padding:.7rem 0;border-block:1px solid #d6e3d8}\n.home-achievement-echo-metrics dt{color:#155d55;font-size:1.3rem;font-weight:750;line-height:1.35}\n.home-achievement-echo-metrics dd{margin:.15rem 0 0;color:var(--soft,#46625f);font-size:.82rem;line-height:1.55}\n",
+      "new": ""
+    },
+    {
+      "old": ".home-achievement-echo-card a,.home-achievement-echo-note a{color:#155d55;text-underline-offset:.18em}\n",
+      "new": ".home-achievement-echo-card a{color:#155d55;text-underline-offset:.18em}\n"
+    },
+    {
+      "old": "@media(max-width:860px){.home-achievement-echo-grid{grid-template-columns:minmax(0,1fr)}.home-achievement-echo-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}\n",
+      "new": "@media(max-width:860px){.home-achievement-echo-grid{grid-template-columns:minmax(0,1fr)}}\n"
+    },
+    {
+      "old": "    <dl class=\"home-achievement-echo-metrics\" aria-label=\"奖励和施引概览\">\n      <div><dt>8 次</dt><dd>省部级以上奖励，含 3 项国家级奖励</dd></div>\n      <div><dt>695 条</dt><dd>12 篇原作的 OpenAlex 施引记录，合并德英版本后</dd></div>\n      <div><dt>2 · 7 · 11</dt><dd><em>Science</em> · <em>Nature</em> 系列 · <em>Chemical Reviews</em> 记录数</dd></div>\n      <div><dt>122 条</dt><dd>2021—2026 年施引记录，其中 2026 年 24 条</dd></div>\n    </dl>\n",
+      "new": ""
+    },
+    {
+      "old": "    <p class=\"home-achievement-echo-note\">统计范围为所选 12 篇原作，覆盖 1989—2026 年。原始 740 条合并 45 对德英版本后为 695 条。<a href=\"citations/index.html#archive\">查看统计口径</a>。合作署名及后续研究成果按各自原文著录。</p>\n",
+      "new": "    <p class=\"home-achievement-echo-note\">以上摘录代表性获奖、国际评述与近年引证实例。合作署名及后续研究成果按各自原文著录。</p>\n"
+    },
+    {
+      "old": ".citation-journal-counts { display: flex; flex-wrap: wrap; gap: .3rem .9rem; padding: 0; list-style: none; }\n.citation-journal-counts strong { color: var(--green); }\n",
+      "new": ""
+    },
+    {
+      "old": "        <h3 id=\"archive-title\">OpenAlex 施引记录</h3>\n        <p>以全氟酮化学、含氟试剂、单电子转移和氟烷基卟啉四个方向的 12 篇原作为起点。截至 2026 年 12 月 2 日，原始索引有 740 条记录。按 DOI 后缀、年份与被引原作核对，合并 45 对《德国应用化学》德英版本，得到 695 条。出版社和机构稿等并行记录可能仍在样本中。</p>\n",
+      "new": "        <h3 id=\"archive-title\">OpenAlex 施引样本索引</h3>\n        <p>以下为所选 12 篇代表性原作在 OpenAlex 中的部分施引样本索引，仅作文献线索检索与 CSV 复核之用，不作为陈庆云院士全生涯论文的总被引统计。</p>\n"
+    },
+    {
+      "old": "        <ul class=\"citation-journal-counts\" aria-label=\"本样本选列刊物记录数\">\n          <li><em>Science</em> <strong>2</strong> 条</li>\n          <li><em>Nature 系列</em> <strong>7</strong> 条</li>\n          <li><em>Chemical Reviews</em> <strong>11</strong> 条</li>\n          <li><em>Journal of the American Chemical Society</em> <strong>30</strong> 条</li>\n          <li><em>Angewandte Chemie International Edition</em> <strong>46</strong> 条</li>\n          <li><em>Organic Process Research &amp; Development</em> <strong>13</strong> 条</li>\n          <li><em>Journal of Medicinal Chemistry</em> <strong>12</strong> 条</li>\n        </ul>\n        <p class=\"muted\">下列刊物按可识别的 DOI 匹配。<em>Nature</em> 系列的 7 条限本样本涉及的期刊。《Nature Reviews Methods Primers》的配套 <em>PrimeView</em> 保留在 695 条总档案中。样本另有 39 条图书章节、1 条图书记录、27 条学位论文。</p>\n        <p><a class=\"citation-download\" href=\"citing-works.csv\" download=\"citing-works.csv\">下载原始 OpenAlex 记录（CSV，740 条）</a></p>\n",
+      "new": "        <p class=\"muted\">索引整理于 2026 年 12 月 2 日。按 DOI 后缀、年份和被引原作合并《德国应用化学》的对应德英版本，机构稿与期刊版可能分别收录。期刊筛选依据可识别的 DOI。</p>\n        <p><a class=\"citation-download\" href=\"citing-works.csv\" download=\"citing-works.csv\">下载原始 OpenAlex 样本（CSV）</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "const selectFilters = [lineFilter, yearFilter, journalFilter, typeFilter];\n"
+    },
+    {
+      "old": "  resultStatus.textContent = matchedRecords.length\n    ? `符合条件 ${matchedRecords.length} 条，已显示 ${shownCount} 条。`\n    : \"没有符合条件的记录。\";\n",
+      "new": "  if (!matchedRecords.length) {\n    resultStatus.textContent = \"没有符合条件的样本记录。\";\n    return;\n  }\n  const filtersApplied = selectFilters.some(filter => filter.value) || queryFilter.value.trim();\n  resultStatus.textContent = filtersApplied\n    ? `样本内符合条件 ${matchedRecords.length} 条，已显示 ${shownCount} 条。`\n    : `已显示 ${shownCount} 条样本记录。`;\n"
+    },
+    {
+      "old": "for (const filter of [lineFilter, yearFilter, journalFilter, typeFilter]) filter.addEventListener(\"change\", applyFilters);\n",
+      "new": "for (const filter of selectFilters) filter.addEventListener(\"change\", applyFilters);\n"
+    },
+    {
+      "old": "",
+      "new": "import honors_sample_scope_publication as honors_sample_scope\n"
+    },
+    {
+      "old": "                 (honors_chapters, honors_chapters.V135_ADDITIONS))\n",
+      "new": "                 (honors_chapters, honors_chapters.V135_ADDITIONS),\n                 (honors_sample_scope, honors_sample_scope.V136_ADDITIONS))\n"
+    }
+  ]
+}

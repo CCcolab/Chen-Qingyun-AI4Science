@@ -59,20 +59,17 @@
 .home-achievement-echo h2,.home-achievement-echo h3{font-family:inherit;line-height:1.35}
 .home-achievement-echo h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}
 .home-achievement-echo-intro{max-width:68em;margin:0 0 1rem}
-.home-achievement-echo-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 16px;margin:0 0 1rem;padding:.7rem 0;border-block:1px solid #d6e3d8}
-.home-achievement-echo-metrics dt{color:#155d55;font-size:1.3rem;font-weight:750;line-height:1.35}
-.home-achievement-echo-metrics dd{margin:.15rem 0 0;color:var(--soft,#46625f);font-size:.82rem;line-height:1.55}
 .home-achievement-echo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .home-achievement-echo-card{display:flex;flex-direction:column;min-width:0;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px}
 .home-achievement-echo-card h3{margin:0 0 .5rem;font-size:var(--home-card-title-size)}
 .home-achievement-echo-card ul{padding-inline-start:1.15em;margin:0 0 .65rem;font-size:.9375rem;line-height:1.6}
 .home-achievement-echo-card li+li{margin-top:.45rem}
-.home-achievement-echo-card a,.home-achievement-echo-note a{color:#155d55;text-underline-offset:.18em}
+.home-achievement-echo-card a{color:#155d55;text-underline-offset:.18em}
 .home-achievement-echo-more{margin:auto 0 0;padding-top:.55rem;border-top:1px solid #d6e3d8;font-size:.9rem}
 .home-achievement-echo-note{margin:.7rem 0 0;color:var(--soft,#46625f);font-size:.85rem}
 .home-achievement-echo-all{margin:.55rem 0 0;font-size:.9rem;font-weight:700}
 .home-achievement-echo-all a{color:#155d55;text-underline-offset:.18em}
-@media(max-width:860px){.home-achievement-echo-grid{grid-template-columns:minmax(0,1fr)}.home-achievement-echo-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.home-achievement-echo-grid{grid-template-columns:minmax(0,1fr)}}
 
 </style>
 <!-- READER_JOURNEY_STYLE:BEGIN -->
@@ -120,12 +117,6 @@
   <div class="wrap home-achievement-echo-panel">
     <h2 id="achievement-echo-title">成就荣誉与学术回响</h2>
     <p class="home-achievement-echo-intro">从科研项目获奖、国际同行评述与独立复核，读到后来研究怎样引用和拓展这些工作。</p>
-    <dl class="home-achievement-echo-metrics" aria-label="奖励和施引概览">
-      <div><dt>8 次</dt><dd>省部级以上奖励，含 3 项国家级奖励</dd></div>
-      <div><dt>695 条</dt><dd>12 篇原作的 OpenAlex 施引记录，合并德英版本后</dd></div>
-      <div><dt>2 · 7 · 11</dt><dd><em>Science</em> · <em>Nature</em> 系列 · <em>Chemical Reviews</em> 记录数</dd></div>
-      <div><dt>122 条</dt><dd>2021—2026 年施引记录，其中 2026 年 24 条</dd></div>
-    </dl>
     <div class="home-achievement-echo-grid">
       <article class="home-achievement-echo-card">
         <h3>科技奖励与荣誉</h3>
@@ -155,7 +146,7 @@
         <p class="home-achievement-echo-more"><a href="citations/index.html#extensions">查看当代引证与跨界拓展 →</a></p>
       </article>
     </div>
-    <p class="home-achievement-echo-note">统计范围为所选 12 篇原作，覆盖 1989—2026 年。原始 740 条合并 45 对德英版本后为 695 条。<a href="citations/index.html#archive">查看统计口径</a>。合作署名及后续研究成果按各自原文著录。</p>
+    <p class="home-achievement-echo-note">以上摘录代表性获奖、国际评述与近年引证实例。合作署名及后续研究成果按各自原文著录。</p>
     <p class="home-achievement-echo-all"><a href="citations/index.html">查看成就荣誉与学术回响全页 →</a></p>
   </div>
 </section>
