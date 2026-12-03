@@ -37,6 +37,12 @@
 .home-biography :is(#biography,#timeline){scroll-margin-top:24px}
 .home-biography-heritage{margin-top:1.25rem;padding-top:1rem;border-top:1px solid #d6e0d9}
 .home-biography-heritage>h3{font-size:1.28rem;margin-bottom:.7rem}
+.home-book-feature{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.85fr);gap:.5rem 1.1rem;align-items:start;margin-top:1.25rem;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;scroll-margin-top:24px}
+.home-book-feature p{margin:0}
+.home-book-feature .home-book-label{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}
+.home-book-feature .home-book-meta{font-size:.88rem;color:#344e48}
+.home-book-feature .home-biography-nav{margin-top:.4rem}
+@media(max-width:640px){.home-book-feature{grid-template-columns:minmax(0,1fr)}}
 .home-heritage-grid{gap:12px 22px}
 .home-heritage-grid h4{margin:0 0 .45em;font:700 var(--home-card-title-size)/1.35 var(--home-section-font)}
 .home-biography a{color:#155d55;text-underline-offset:.18em}
@@ -57,6 +63,7 @@
 .home-achievement-echo-card h3{margin:0 0 .5rem;font-size:var(--home-card-title-size)}
 .home-achievement-echo-card ul{padding-inline-start:1.15em;margin:0 0 .65rem;font-size:.9375rem;line-height:1.6}
 .home-achievement-echo-card li+li{margin-top:.45rem}
+.home-achievement-book{display:block;margin-top:.35rem}
 .home-achievement-echo-card a{color:#155d55;text-underline-offset:.18em}
 .home-achievement-echo-more{margin:auto 0 0;padding-top:.55rem;border-top:1px solid #d6e3d8;font-size:.9rem}
 .home-achievement-echo-note{margin:.7rem 0 0;color:var(--soft,#46625f);font-size:.85rem}
@@ -109,7 +116,7 @@
 <style>
 .site-header{background:var(--white);border-bottom:1px solid var(--line)}.header-inner{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;text-decoration:none}.brand-name{font:700 16px var(--serif);white-space:nowrap}.brand-name small{display:block;color:var(--soft);font:11px var(--sans);margin-top:4px}.nav{display:flex;align-items:center;gap:25px}.nav a{font-size:14px;text-decoration:none;color:var(--soft)}.nav a:hover{color:var(--teal)}.nav-label{font-size:12px;color:#66736e;border-left:1px solid var(--line);padding-left:22px}@media(max-width:720px){.header-inner{display:block;padding:15px 0}.nav{gap:20px;overflow-x:auto;padding-top:15px}.nav a{white-space:nowrap}.nav-label{margin-left:auto;white-space:nowrap}}
 </style>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="#top" aria-label="回到首页"><span class="brand-name">陈庆云纪念专题<small>科研成就与学术传承</small></span></a><nav class="nav" aria-label="主导航"><a href="#people">生平、研究与传承</a><a href="#major-achievements">主要学术成就</a><a href="#achievements-honors-impact">荣誉与回响</a><a href="#achievement-lines-preview">完整科研脉络</a><a href="#research">AI辅助整理</a><a href="#references">参考资料</a><a href="#about">学术平台</a></nav></div></header>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="#top" aria-label="回到首页"><span class="brand-name">陈庆云纪念专题<small>科研成就与学术传承</small></span></a><nav class="nav" aria-label="主导航"><a href="#major-achievements">主要学术成就</a><a href="#achievements-honors-impact">荣誉与回响</a><a href="#people">生平、研究与传承</a><a href="#achievement-lines-preview">完整科研脉络</a><a href="#research">AI辅助整理</a><a href="#references">参考资料</a><a href="#about">学术平台</a></nav></div></header>
 <main id="main" tabindex="-1">
 
 <style>
@@ -170,7 +177,7 @@
         <ul>
           <li>陈庆云主持的<a href="topics/single-electron-transfer/index.html#a07-awards">单电子转移研究</a>获 1989 年度国家自然科学奖二等奖，排名第一。1982 年，他参与的有机氟化学和自由基化学研究获国家自然科学奖三等奖。</li>
           <li><a href="topics/f53/index.html#a04-awards">F-53 合作项目</a>于 1982 年 10 月获国家发明奖三等奖和上海市重大科研成果奖一等奖。上海有机所简历记载，陈庆云在 1982 年两项国家级奖励中均排名第二。</li>
-          <li>1993 年当选中国科学院院士。获何梁何利基金科学与技术进步奖（化学奖）和首届中国化学会黄维垣氟化学奖。<a href="people/index.html#a09-service">学科服务</a></li>
+          <li>1993 年当选中国科学院院士。获何梁何利基金科学与技术进步奖（化学奖）和首届中国化学会黄维垣氟化学奖。<a href="people/index.html#a09-service">学科服务</a><span class="home-achievement-book">主题出版 · <a href="achievements/citations/index.html#book-chen-qingyun-2025">《陈庆云传》</a>列入「中国因他们而改变」科学家系列丛书第一辑。</span></li>
         </ul>
         <p class="home-achievement-echo-more"><a href="achievements/citations/index.html#awards">查看完整获奖与荣誉 →</a></p>
       </article>
@@ -267,6 +274,20 @@
         <a href="#references">参考资料</a>
       </nav>
     </section>
+    <aside class="home-book-feature" id="reading-chen-qingyun" aria-labelledby="home-book-title">
+      <div>
+        <p class="home-book-label">主题出版推荐</p>
+        <h3 id="home-book-title">《陈庆云传》</h3>
+        <p class="home-book-meta">朱晶著 · 中国科学技术出版社 · 2025年</p>
+      </div>
+      <div>
+        <p>「中国因他们而改变」科学家系列丛书第一辑。从沅江求学、留苏研究写到参与含氟材料研制与培养后辈，带读者走近陈庆云的科研人生。</p>
+        <nav class="home-biography-nav" aria-label="传记推荐与史料">
+          <a href="achievements/citations/index.html#book-chen-qingyun-2025">查看书目及出版背景 →</a>
+          <a href="#source-cq-h01">查看学术参考书《氟缘笃志：陈庆云传》</a>
+        </nav>
+      </div>
+    </aside>
   </div>
 </section>
 
