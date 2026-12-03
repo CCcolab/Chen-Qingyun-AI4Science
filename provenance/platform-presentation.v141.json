@@ -1,0 +1,109 @@
+{
+  "schema_version": "141.0",
+  "presentation_id": "PLATFORM-HOMEPAGE-TRIM-20261203-v141",
+  "publication_kind": "homepage_trim",
+  "previous_presentation_commit": "c70bb24f085ff1fc17ce1cd08813eca3c9c311a7",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v140.json",
+    "sha256": "89fa1ea5620149bde9af3563c3ea7ca5c18a014a359c9cb6f2f420d5cf0d6143",
+    "presentation_id": "PLATFORM-CHEN-BIOGRAPHY-20261203-v140"
+  },
+  "change_reason": "将主题出版书讯改为独立列表项，撤下首页AI辅助资料的八张重复卡片，保留栏目和研究目录入口。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "300301b87d0209584fcb6cfb2e2edb2870d86c248869aea84d70376bc9890008",
+      "old_bytes": 215171,
+      "new_sha256": "571fd8399bd0818f06214d3e84ab47e356e031ac824dc228629f7ab777feef1e",
+      "new_bytes": 212737,
+      "edits": [
+        {
+          "old_offset": 9988,
+          "replacement": 0
+        },
+        {
+          "old_offset": 26211,
+          "replacement": 1
+        },
+        {
+          "old_offset": 54973,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "5b5b1e143affbd64c416bd81ab14fad9807118723df15398d8fdd3c1db03e556",
+      "old_bytes": 67974,
+      "new_sha256": "8ef32ee9cae75f57f0c1658e8d3bf2bb2a399164c94a5130f96468336c7a65fa",
+      "new_bytes": 67895,
+      "edits": [
+        {
+          "old_offset": 9353,
+          "replacement": 3
+        },
+        {
+          "old_offset": 20278,
+          "replacement": 4
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "8cfe226e3146e0db00768bbf06a74a29b7400f3f91365219741e0a212b7d815c",
+      "old_bytes": 20806,
+      "new_sha256": "33fadc822648cef4573b23e30f3998c9a0c4de8573b4b735f453cfc98acfe75d",
+      "new_bytes": 20920,
+      "edits": [
+        {
+          "old_offset": 5891,
+          "replacement": 5
+        },
+        {
+          "old_offset": 15781,
+          "replacement": 6
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": ".home-achievement-book{display:block;margin-top:.35rem}\n",
+      "new": ""
+    },
+    {
+      "old": "          <li>1993 年当选中国科学院院士。获何梁何利基金科学与技术进步奖（化学奖）和首届中国化学会黄维垣氟化学奖。<a href=\"people/index.html#a09-service\">学科服务</a><span class=\"home-achievement-book\">主题出版 · <a href=\"achievements/citations/index.html#book-chen-qingyun-2025\">《陈庆云传》</a>列入「中国因他们而改变」科学家系列丛书第一辑。</span></li>\n",
+      "new": "          <li>1993 年当选中国科学院院士。获何梁何利基金科学与技术进步奖（化学奖）和首届中国化学会黄维垣氟化学奖。<a href=\"people/index.html#a09-service\">学科服务</a></li>\n          <li>主题出版 · <a href=\"achievements/citations/index.html#book-chen-qingyun-2025\">《陈庆云传》</a>列入「中国因他们而改变」科学家系列丛书第一辑。</li>\n"
+    },
+    {
+      "old": "    <div class=\"home-lines-grid\">\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a01\">A01（全氟酮化学：六氟丙酮与双酚AF）</a></h3>\n        <p>对照六氟丙酮第一报和双酚AF说明书，按原报用量复核收率，整理衍生物的摩尔折射数据。</p>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a02\">A02（含氟单体、氟橡胶与氟油）</a></h3>\n        <p>关联单体、氟橡胶和氟油的历史记录，核对调聚论文中的试剂名、产物结构与编号。</p>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a03\">A03（全氟叔丁基（PFtB）化学）</a></h3>\n        <p>按1966年论文表1复核紫外吸收峰和溶剂位移，说明换算结果适用于哪些分子和溶剂。</p>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a04\">A04（F-53铬雾抑制剂）</a></h3>\n        <p>对照原刊、同期报道和回顾文章，区分原报物性、工厂测算与合作署名。</p>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a05\">A05（制冷剂与配套技术）</a></h3>\n        <p>对照制冷剂论文、工艺说明书和整机试用记载，区分组分、配套油及不同数据的含义。</p>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a06\">A06（磺酸酯、二氟卡宾与三氟甲基化）</a></h3>\n        <p>核对磺酸酯断键实例和试剂身份，分别整理甲酯陈试剂与硅酯TFDA的文献。</p>\n        <ul class=\"home-line-links\"><li id=\"d05\"><a href=\"research/index.html#ai-a06-future\">机理研究设想（尚未开展）</a></li></ul>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a07\">A07（单电子转移与C–Cl活化）</a></h3>\n        <p>按论文区分反应观察与作者的机理解释，对照支持信息和工艺专利的不同版本。</p>\n      </article>\n      <article class=\"home-line-card\">\n        <h3><a href=\"research/index.html#ai-a08\">A08（交叉研究与晚年拓展）</a></h3>\n        <p>对照卟啉研究的论文、支持信息和晶体数据，区分大环结构证据与原作者已有理论计算。</p>\n      </article>\n    </div>\n",
+      "new": "    <span class=\"home-line-alias\" id=\"d05\" aria-hidden=\"true\"></span>\n"
+    },
+    {
+      "old": ".home-achievement-book{display:block;margin-top:.35rem}\n",
+      "new": ""
+    },
+    {
+      "old": "          <li>1993 年当选中国科学院院士。获何梁何利基金科学与技术进步奖（化学奖）和首届中国化学会黄维垣氟化学奖。<a href=\"../people/index.html#a09-service\">学科服务</a><span class=\"home-achievement-book\">主题出版 · <a href=\"../achievements/citations/index.html#book-chen-qingyun-2025\">《陈庆云传》</a>列入「中国因他们而改变」科学家系列丛书第一辑。</span></li>\n",
+      "new": "          <li>1993 年当选中国科学院院士。获何梁何利基金科学与技术进步奖（化学奖）和首届中国化学会黄维垣氟化学奖。<a href=\"../people/index.html#a09-service\">学科服务</a></li>\n          <li>主题出版 · <a href=\"../achievements/citations/index.html#book-chen-qingyun-2025\">《陈庆云传》</a>列入「中国因他们而改变」科学家系列丛书第一辑。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "import homepage_trim_publication as homepage_trim\n"
+    },
+    {
+      "old": "                 (chen_biography, chen_biography.V139_ADDITIONS))\n",
+      "new": "                 (chen_biography, chen_biography.V139_ADDITIONS),\n                 (homepage_trim, homepage_trim.V140_ADDITIONS))\n"
+    }
+  ]
+}

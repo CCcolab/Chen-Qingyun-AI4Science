@@ -95,6 +95,7 @@ import honors_sample_scope_publication as honors_sample_scope
 import home_people_timeline_publication as home_people_timeline
 import home_story_links_publication as home_story_links
 import chen_biography_publication as chen_biography
+import homepage_trim_publication as homepage_trim
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -249,7 +250,8 @@ def _previous(root):
                  (honors_sample_scope, honors_sample_scope.V136_ADDITIONS),
                  (home_people_timeline, home_people_timeline.V137_ADDITIONS),
                  (home_story_links, home_story_links.V138_ADDITIONS),
-                 (chen_biography, chen_biography.V139_ADDITIONS))
+                 (chen_biography, chen_biography.V139_ADDITIONS),
+                 (homepage_trim, homepage_trim.V140_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
