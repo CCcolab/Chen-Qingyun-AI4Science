@@ -1,0 +1,287 @@
+{
+  "schema_version": "139.0",
+  "presentation_id": "PLATFORM-HOME-STORY-LINKS-20261203-v139",
+  "publication_kind": "home_story_links",
+  "previous_presentation_commit": "37ee7e7763f822b822df44118820e73842f5ad35",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html",
+    "people/stories/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v138.json",
+    "sha256": "8b05ae9c428b41b4c6651560e061bef7658f0e6b4ec173c5cf474c9c1694a2e5",
+    "presentation_id": "PLATFORM-HOME-PEOPLE-TIMELINE-20261203-v138"
+  },
+  "change_reason": "首页十则故事归入生平、学术传承及成果线相关子项；表面活性剂故事全文纳入故事页，保留首页及成果汇总中的旧锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "91247f5703e383309dc21e6aeddb8802c9751b2093c8cfd841e5d06dd94dcba4",
+      "old_bytes": 215915,
+      "new_sha256": "fc9e99cc34262c038ebdf20a1e69236f110cda439046cc99045acd4baf4dfabe",
+      "new_bytes": 213273,
+      "edits": [
+        {
+          "old_offset": 6958,
+          "replacement": 0
+        },
+        {
+          "old_offset": 7676,
+          "replacement": 1
+        },
+        {
+          "old_offset": 16654,
+          "replacement": 2
+        },
+        {
+          "old_offset": 30661,
+          "replacement": 3
+        },
+        {
+          "old_offset": 34881,
+          "replacement": 4
+        },
+        {
+          "old_offset": 35341,
+          "replacement": 5
+        },
+        {
+          "old_offset": 35549,
+          "replacement": 6
+        },
+        {
+          "old_offset": 38885,
+          "replacement": 7
+        },
+        {
+          "old_offset": 40015,
+          "replacement": 8
+        },
+        {
+          "old_offset": 42210,
+          "replacement": 9
+        },
+        {
+          "old_offset": 43361,
+          "replacement": 10
+        },
+        {
+          "old_offset": 44617,
+          "replacement": 11
+        },
+        {
+          "old_offset": 47210,
+          "replacement": 12
+        },
+        {
+          "old_offset": 47375,
+          "replacement": 13
+        },
+        {
+          "old_offset": 48470,
+          "replacement": 14
+        },
+        {
+          "old_offset": 48770,
+          "replacement": 15
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "014c2e974e5b6896d2c95651fe4107e8a11995651b41003aba8e99e14044f9f4",
+      "old_bytes": 68214,
+      "new_sha256": "887b2b8501feb0072dfa433a344b2f188afd40aee4927f51296f6f68bab0a7ac",
+      "new_bytes": 67698,
+      "edits": [
+        {
+          "old_offset": 50411,
+          "replacement": 16
+        }
+      ]
+    },
+    {
+      "path": "site/people/stories/index.html",
+      "old_sha256": "eea20e711e8191cd928759376ba98e89c047afc1fe10fa70805dfa8698494898",
+      "old_bytes": 27468,
+      "new_sha256": "44ef11e71d80488739766c3e34703e2b73554926967527d79e3d3af4ba6b2bd4",
+      "new_bytes": 28770,
+      "edits": [
+        {
+          "old_offset": 2706,
+          "replacement": 17
+        },
+        {
+          "old_offset": 4280,
+          "replacement": 18
+        },
+        {
+          "old_offset": 4667,
+          "replacement": 19
+        },
+        {
+          "old_offset": 8992,
+          "replacement": 20
+        },
+        {
+          "old_offset": 14477,
+          "replacement": 21
+        },
+        {
+          "old_offset": 17310,
+          "replacement": 22
+        },
+        {
+          "old_offset": 22972,
+          "replacement": 23
+        },
+        {
+          "old_offset": 23042,
+          "replacement": 24
+        },
+        {
+          "old_offset": 27018,
+          "replacement": 25
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "34c67cb53dc54892df0c7f97144318b0fb9221b7310065d8f9f5456fc77020c9",
+      "old_bytes": 20562,
+      "new_sha256": "efd8d24493dccde1a27d58898cc03b381805e00b4a6c2d0ddd11fab34b8732df",
+      "new_bytes": 20688,
+      "edits": [
+        {
+          "old_offset": 5783,
+          "replacement": 26
+        },
+        {
+          "old_offset": 15525,
+          "replacement": 27
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": ".home-biography-phase .home-biography-story{margin-top:.6rem;font-size:.88rem}\n",
+      "new": ".home-story-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:.16rem .65rem;padding-top:.5rem;border-top:1px solid #d6e0d9;color:#506660;font-size:.86rem;line-height:1.55}\n:is(.home-biography-phase,.home-heritage-grid,.home-line-body) .home-story-links{margin:.65rem 0 0}\n.home-story-label{font-weight:600;margin-inline-end:.15rem}\n.home-story-links a,.home-story-inline a,#heritage-stories{scroll-margin-top:24px}\n"
+    },
+    {
+      "old": ".home-line-card:not(.major-achievement-card) h3 a{color:inherit}\n.home-story-group+.home-story-group{margin-top:1.25rem;padding-top:1rem;border-top:1px solid #d6e0d9}\n.home-story-group>h3{margin:0 0 .65rem}\n.home-story-group h4{font:700 var(--home-card-title-size)/1.35 var(--home-section-font);margin:0 0 .45em}\n.home-story-group h4 a{color:#155d55}\n",
+      "new": ""
+    },
+    {
+      "old": "<header class=\"site-header\"><div class=\"wrap header-inner\"><a class=\"brand\" href=\"#top\" aria-label=\"回到首页\"><span class=\"brand-name\">陈庆云纪念专题<small>科研成就与学术传承</small></span></a><nav class=\"nav\" aria-label=\"主导航\"><a href=\"#people\">生平、研究与传承</a><a href=\"#heritage-stories\">合作与育人故事</a><a href=\"#major-achievements\">主要学术成就</a><a href=\"#achievements-honors-impact\">荣誉与回响</a><a href=\"#achievement-lines-preview\">完整科研脉络</a><a href=\"#research\">AI辅助整理</a><a href=\"#references\">参考资料</a><a href=\"#about\">学术平台</a></nav></div></header>\n",
+      "new": "<header class=\"site-header\"><div class=\"wrap header-inner\"><a class=\"brand\" href=\"#top\" aria-label=\"回到首页\"><span class=\"brand-name\">陈庆云纪念专题<small>科研成就与学术传承</small></span></a><nav class=\"nav\" aria-label=\"主导航\"><a href=\"#people\">生平、研究与传承</a><a href=\"#major-achievements\">主要学术成就</a><a href=\"#achievements-honors-impact\">荣誉与回响</a><a href=\"#achievement-lines-preview\">完整科研脉络</a><a href=\"#research\">AI辅助整理</a><a href=\"#references\">参考资料</a><a href=\"#about\">学术平台</a></nav></div></header>\n"
+    },
+    {
+      "old": "          <p class=\"home-biography-story\"><a href=\"people/stories/index.html#stories-st17\">在丹娘和克鲁扬茨身边学习 →</a></p>\n",
+      "new": "          <p class=\"home-story-links\"><span class=\"home-story-label\">延伸故事</span> <a id=\"heritage-story-st17\" href=\"people/stories/index.html#stories-st17\">在丹娘和克鲁扬茨身边学习</a></p>\n"
+    },
+    {
+      "old": "          <p><a href=\"people/stories/index.html#stories-st05\">阅读选题、共学与论文指导</a> · <a href=\"people/index.html#a09-representative-study\">了解学生培养</a></p>\n",
+      "new": "          <p><a href=\"people/index.html#a09-representative-study\">了解学生培养</a></p>\n          <p class=\"home-story-links\"><span class=\"home-story-label\">延伸故事</span> <a id=\"heritage-story-st05\" href=\"people/stories/index.html#stories-st05\">让学生自己选题</a> <a id=\"heritage-story-st07\" href=\"people/stories/index.html#stories-st07\">师生一起读文献、做研究</a> <a id=\"heritage-story-st14\" href=\"people/stories/index.html#stories-st14\">让学生写稿并指导修改</a> <a id=\"heritage-story-st22\" href=\"people/stories/index.html#stories-st22\">伯顿来信谈学生的研究训练</a></p>\n"
+    },
+    {
+      "old": "          <p><a href=\"people/stories/index.html#stories-st24\">阅读宇根山健治的贺信</a> · <a href=\"people/index.html#a09-service\">了解学科服务与交流</a></p>\n",
+      "new": "          <p><a href=\"people/index.html#a09-service\">了解学科服务与交流</a></p>\n          <p class=\"home-story-links\"><span class=\"home-story-label\">延伸故事</span> <a href=\"people/stories/index.html#stories-st20\">在杜邦与 3M 介绍 F-53 研究</a> <a id=\"heritage-story-st24\" href=\"people/stories/index.html#stories-st24\">宇根山健治贺信里的研究线索</a></p>\n"
+    },
+    {
+      "old": "      <nav class=\"home-biography-nav\" aria-label=\"学术传承延伸阅读\">\n",
+      "new": "      <nav class=\"home-biography-nav\" id=\"heritage-stories\" aria-label=\"学术传承延伸阅读\">\n"
+    },
+    {
+      "old": "",
+      "new": "          <p class=\"home-story-links\"><span class=\"home-story-label\">延伸故事</span> <a href=\"people/stories/index.html#stories-st17\">在丹娘和克鲁扬茨身边学习</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "          <p class=\"home-story-links\"><span class=\"home-story-label\">延伸故事</span> <a id=\"heritage-story-st09\" href=\"people/stories/index.html#stories-st09\">从裂解产物中分出氟橡胶单体</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "          <p class=\"home-story-links\"><span class=\"home-story-label\">延伸故事</span> <a id=\"heritage-story-st03\" href=\"people/stories/index.html#stories-st03\">与顾子恺把 F-53 带进实验厂</a> <a id=\"heritage-story-st20\" href=\"people/stories/index.html#stories-st20\">在杜邦与 3M 介绍 F-53 研究</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "          <p class=\"home-story-links\"><span class=\"home-story-label\">延伸故事</span> <a id=\"heritage-story-st10\" href=\"people/stories/index.html#stories-st10\">把制冷剂和配套油用到冰箱上</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "          <p class=\"home-story-links\"><span class=\"home-story-label\">延伸故事</span> <a href=\"people/stories/index.html#stories-st24\">宇根山健治贺信里的研究线索</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "            <li class=\"home-story-inline\"><span class=\"home-story-label\">延伸故事</span> <a id=\"heritage-story-st08\" href=\"people/stories/index.html#stories-st08\">关于含氟表面活性剂的后续提问</a></li>\n"
+    },
+    {
+      "old": "",
+      "new": "          <p class=\"home-story-links\"><span class=\"home-story-label\">延伸故事</span> <a id=\"heritage-story-st23\" href=\"people/stories/index.html#stories-st23\">大須賀篤弘收藏的卟啉论文</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "          <p class=\"home-story-links\"><span class=\"home-story-label\">延伸故事</span> <a href=\"people/stories/index.html#stories-st05\">让学生自己选题</a> <a href=\"people/stories/index.html#stories-st07\">师生一起读文献、做研究</a> <a href=\"people/stories/index.html#stories-st14\">让学生写稿并指导修改</a> <a href=\"people/stories/index.html#stories-st22\">伯顿来信谈学生的研究训练</a></p>\n"
+    },
+    {
+      "old": "<!-- HERITAGE_STORIES_BEGIN -->\n<section id=\"heritage-stories\" class=\"home-research-lines\" aria-labelledby=\"home-stories-title\">\n  <div class=\"wrap home-research-lines-panel\">\n    <h2 id=\"home-stories-title\">人物与合作的故事</h2>\n    <p class=\"home-biography-lede\">从莫斯科实验室的师生讨论，到电镀车间的协作试制，再到国际同行的论文交流，九则故事记录了陈庆云与师友、学生怎样共同研究。</p>\n\n    <section class=\"home-story-group\" aria-labelledby=\"home-stories-mentoring\">\n      <h3 id=\"home-stories-mentoring\">师承与育人</h3>\n      <div class=\"home-lines-grid\">\n        <article class=\"home-line-card\" id=\"heritage-story-st17\">\n          <h4><a href=\"people/stories/index.html#stories-st17\">在丹娘和克鲁扬茨身边学习</a></h4>\n          <p>留苏时，甘巴里扬博士「丹娘」带陈庆云做实验，克鲁扬茨定期到实验室问进展。陈庆云记得，一位年轻同事提出了更简洁的路线，克鲁扬茨听后采纳了他的建议。</p>\n        </article>\n        <article class=\"home-line-card\" id=\"heritage-story-st07\">\n          <span class=\"home-line-alias\" id=\"heritage-story-st05\" aria-hidden=\"true\"></span>\n          <span class=\"home-line-alias\" id=\"heritage-story-st14\" aria-hidden=\"true\"></span>\n          <h4><a href=\"people/stories/index.html#stories-st05\">让学生自己选题和写论文</a></h4>\n          <p>陈庆云先给学生资料，再听他们对选题的想法。他要求学生自己起草论文，把写作中发现的问题带回实验。学生回忆，他曾在春节花一周帮忙改稿。</p>\n        </article>\n        <article class=\"home-line-card\" id=\"heritage-story-st22\">\n          <h4><a href=\"people/stories/index.html#stories-st22\">伯顿来信谈学生的研究训练</a></h4>\n          <p>几位陈庆云培养过的学生到美国衣阿华大学的伯顿实验室工作。伯顿在来信中特别肯定了他们理解反应机理和处理谱图的能力。</p>\n        </article>\n      </div>\n    </section>\n\n    <section class=\"home-story-group\" aria-labelledby=\"home-stories-cooperation\">\n      <h3 id=\"home-stories-cooperation\">合作攻关</h3>\n      <div class=\"home-lines-grid\">\n        <article class=\"home-line-card\" id=\"heritage-story-st09\">\n          <h4><a href=\"people/stories/index.html#stories-st09\">从裂解产物中分出氟橡胶单体</a></h4>\n          <p>陈庆云与蒋锡夔等在裂解产物中发现少量六氟丙烯。陈庆云参与低温分馏实验，同事协助解决冷冻介质供应，共同为后续氟橡胶研制准备单体。</p>\n        </article>\n        <article class=\"home-line-card\" id=\"heritage-story-st03\">\n          <h4><a href=\"people/stories/index.html#stories-st03\">与顾子恺把 F-53 带进实验厂</a></h4>\n          <p>研究组制得抑雾剂样品，电镀厂参与试用，实验厂推进扩大试验。陈庆云回忆，实验厂总工程师顾子恺在解决原料输送和设备问题上发挥了重要作用。</p>\n        </article>\n        <article class=\"home-line-card\" id=\"heritage-story-st10\">\n          <h4><a href=\"people/stories/index.html#stories-st10\">把制冷剂和配套油用到冰箱上</a></h4>\n          <p>陈庆云与林永达研究配套冷冻机油，林永达、杨映松继续参加中试。1992年，团队与嘉兴冰箱厂合作，用新制冷剂和配套油开展50台冰箱试用。</p>\n        </article>\n      </div>\n    </section>\n\n    <section class=\"home-story-group\" aria-labelledby=\"home-stories-exchange\">\n      <h3 id=\"home-stories-exchange\">国际交流</h3>\n      <div class=\"home-lines-grid\">\n        <article class=\"home-line-card\" id=\"heritage-story-st20\">\n          <h4><a href=\"people/stories/index.html#stories-st20\">在杜邦与 3M 介绍 F-53 研究</a></h4>\n          <p>1979年，陈庆云随黄维垣、冯允恭赴美参加冬季氟化学会议。他在会议及杜邦、3M等单位介绍了研制 F-53 时开展的含氟醚磺酸研究。</p>\n        </article>\n        <article class=\"home-line-card\" id=\"heritage-story-st23\">\n          <h4><a href=\"people/stories/index.html#stories-st23\">大須賀篤弘收藏的卟啉论文</a></h4>\n          <p>肖吉昌回忆，日本卟啉化学家大須賀篤弘把陈庆云的相关论文收集成册。2007年，陈庆云与合作者的20π大环论文发表后，大須賀还发来祝贺邮件。</p>\n        </article>\n        <article class=\"home-line-card\" id=\"heritage-story-st24\">\n          <h4><a href=\"people/stories/index.html#stories-st24\">宇根山健治贺信里的研究线索</a></h4>\n          <p>2009年，宇根山健治到上海有机所参加陈庆云八十华诞活动并作报告。他在贺信中谈到甲酯与硅酯试剂各自的用途，还提到了单电子转移和含氟卟啉研究。</p>\n        </article>\n      </div>\n    </section>\n\n    <nav class=\"home-lines-nav\" aria-label=\"人物故事延伸阅读\">\n      <a href=\"people/index.html\">学术传承专题 →</a>\n      <a href=\"achievements/index.html#heritage-stories-all\">全部故事索引 →</a>\n      <a id=\"heritage-story-st08\" href=\"achievements/index.html#heritage-story-st08\">关于含氟表面活性剂的后续提问</a>\n    </nav>\n  </div>\n</section>\n<!-- HERITAGE_STORIES_END -->\n",
+      "new": ""
+    },
+    {
+      "old": "<article class=\"heritage-card\" id=\"heritage-story-st08\"><p class=\"heritage-meta\">应用责任与后续方向</p><h3>对已有产品继续提出新问题</h3><p class=\"heritage-meta\">人物：陈庆云、郭勇</p><p>陈庆云晚年继续关注长链含氟表面活性剂的持久性问题，并提及郭勇的替代化学研究。应用产生的新问题，仍需后人以具体分子和实验研究继续追问。</p><span class=\"heritage-tag\">A04（F-53铬雾抑制剂）</span><span class=\"heritage-tag\">A08（交叉研究与晚年拓展）</span><p class=\"heritage-locator\">历史研制故事与具体结构、性能及环境评价分开，不由此宣称某替代品安全或已完成替代。</p><p class=\"heritage-deep-entry\"><a href=\"../topics/f53/index.html#a04-application\">A04（F-53铬雾抑制剂）：历史工业应用 →</a> · <a href=\"../topics/sulfonyl-fluoride/index.html#record-late-functional-groups\">A08（交叉研究与晚年拓展）：晚年方法与表面活性分子 →</a></p></article>\n",
+      "new": "<article class=\"heritage-card\" id=\"heritage-story-st08\"><p class=\"heritage-meta\">应用责任与后续方向</p><h3>关于含氟表面活性剂的后续提问</h3><p>陈庆云晚年关注长链含氟表面活性剂的持久性，也提及郭勇的替代化学研究。</p><p class=\"heritage-deep-entry\"><a href=\"../people/stories/index.html#stories-st08\">阅读故事全文 →</a> · <a href=\"../topics/sulfonyl-fluoride/index.html#a08-surfactants\">阅读表面活性分子研究 →</a></p></article>\n"
+    },
+    {
+      "old": "<header><div class=\"wrap\"><nav class=\"top-nav\" aria-label=\"平台导航\"><a href=\"../../index.html#heritage-stories\">首页人物故事</a><a href=\"#story-index\">故事目录</a><a href=\"../../achievements/index.html#achievement-lines-preview\">九条成果线</a></nav><p class=\"eyebrow\">留苏师承 · 合作攻关 · 国际交往</p><h1>人物与合作的故事</h1><p>从丹娘的日常指导、杜邦的工艺对话，到日本同行的论文阅读与来信，再回到合作攻关与学生培养。沿具体人物和事件，理解陈先生怎样学习、研究并与同行共同前行。</p></div></header>\n",
+      "new": "<header><div class=\"wrap\"><nav class=\"top-nav\" aria-label=\"平台导航\"><a href=\"../../index.html#heritage-stories\">首页故事入口</a><a href=\"#story-index\">故事目录</a><a href=\"../../achievements/index.html#achievement-lines-preview\">九条成果线</a></nav><p class=\"eyebrow\">留苏师承 · 合作攻关 · 国际交往</p><h1>人物与合作的故事</h1><p>从丹娘的日常指导、杜邦的工艺对话，到日本同行的论文阅读与来信，再回到合作攻关与学生培养。沿具体人物和事件，理解陈先生怎样学习、研究并与同行共同前行。</p></div></header>\n"
+    },
+    {
+      "old": "",
+      "new": "    <a href=\"#stories-st08\">关于含氟表面活性剂的后续提问</a>\n"
+    },
+    {
+      "old": "<article class=\"story\" id=\"stories-st17\"><p class=\"story-line\">A01（全氟酮化学：六氟丙酮与双酚AF） · A09（学科建设与人才培养）</p><h2>在“小导师”丹娘与克鲁扬茨身边学习研究</h2><p>1956年，陈庆云进入苏联科学院元素有机化合物研究所，跟随克鲁扬茨研究六氟丙酮。日常带他做研究的是甘巴里扬博士，组里称她为“丹娘”。同实验室的尤里·切布尔科夫（Yuri Cheburkov）后来写纪念文章，也记得这位同事指导过陈庆云的学位研究。</p><p>陈庆云在《难忘的莫斯科岁月》中写到，克鲁扬茨每周二、周四上午来实验室，逐个询问大家做出了什么。导师要求他完成指定的实验，也鼓励他试自己的想法。一次实验中，陈庆云把盛有六氟丙酮水合物的玻璃瓶放在实验台中间，受到导师批评。这样一瓶样品来之不易，实验做完，保管样品同样要紧。</p><p>还有一次，克鲁扬茨和丹娘已经商量好了下一步实验。一名年轻同事听完，提出另一条更简洁的合成路线。克鲁扬茨采纳了建议，半年后得到了预期的结果。陈庆云在回忆中把这件事与自己的成长联系起来：在这里，年轻人既要经得起追问，也可以对导师刚定下的方案提出异议。</p><nav class=\"story-actions\" aria-label=\"在“小导师”丹娘与克鲁扬茨身边学习研究后续阅读\"><a href=\"../../topics/early-fluoroketones/index.html#a01-representative-study\">阅读A01（全氟酮化学：六氟丙酮与双酚AF）成果</a> · <a href=\"../../people/index.html#a09-representative-study\">阅读A09（学科建设与人才培养）成果</a> · <a href=\"../../index.html#heritage-story-st17\">返回首页本则摘要</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n",
+      "new": "<article class=\"story\" id=\"stories-st17\"><p class=\"story-line\">A01（全氟酮化学：六氟丙酮与双酚AF） · A09（学科建设与人才培养）</p><h2>在“小导师”丹娘与克鲁扬茨身边学习研究</h2><p>1956年，陈庆云进入苏联科学院元素有机化合物研究所，跟随克鲁扬茨研究六氟丙酮。日常带他做研究的是甘巴里扬博士，组里称她为“丹娘”。同实验室的尤里·切布尔科夫（Yuri Cheburkov）后来写纪念文章，也记得这位同事指导过陈庆云的学位研究。</p><p>陈庆云在《难忘的莫斯科岁月》中写到，克鲁扬茨每周二、周四上午来实验室，逐个询问大家做出了什么。导师要求他完成指定的实验，也鼓励他试自己的想法。一次实验中，陈庆云把盛有六氟丙酮水合物的玻璃瓶放在实验台中间，受到导师批评。这样一瓶样品来之不易，实验做完，保管样品同样要紧。</p><p>还有一次，克鲁扬茨和丹娘已经商量好了下一步实验。一名年轻同事听完，提出另一条更简洁的合成路线。克鲁扬茨采纳了建议，半年后得到了预期的结果。陈庆云在回忆中把这件事与自己的成长联系起来：在这里，年轻人既要经得起追问，也可以对导师刚定下的方案提出异议。</p><nav class=\"story-actions\" aria-label=\"在“小导师”丹娘与克鲁扬茨身边学习研究后续阅读\"><a href=\"../../topics/early-fluoroketones/index.html#a01-representative-study\">阅读A01（全氟酮化学：六氟丙酮与双酚AF）成果</a> · <a href=\"../../people/index.html#a09-representative-study\">阅读A09（学科建设与人才培养）成果</a> · <a href=\"../../index.html#heritage-story-st17\">返回首页本则入口</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n"
+    },
+    {
+      "old": "<article class=\"story\" id=\"stories-st09\"><p class=\"story-line\">A02（含氟单体、氟橡胶与氟油）</p><h2>把少量六氟丙烯变成可用单体</h2><p>1960年陈庆云加入蒋锡夔的氟橡胶团队时，蒋锡夔、胡亚东等已有氟橡胶1号的前期成果，单体供应却仍是瓶颈。陈庆云与蒋锡夔等从裂解产物中注意到少量六氟丙烯，进而探索制取条件；混合物的低温分离也必须一同解决。高温炉、低温分馏和检测仪器需要自己制作，产物还要经过冷凝、升温和分段收集。陈庆云等人承担分馏实验，同事保障冷冻介质等物资，留苏时积累的操作经验也在新任务中发挥作用。</p><p>两年多探索取得六氟丙烯制取条件，为后续氟橡胶2号、3号研制创造了原料基础。这项成果把反应判断、分离本领和不同岗位的协作连在了一起。</p><nav class=\"story-actions\" aria-label=\"把少量六氟丙烯变成可用单体后续阅读\"><a href=\"../../topics/fluoromonomers/index.html#a02-representative-study\">阅读A02（含氟单体、氟橡胶与氟油）成果</a> · <a href=\"../../index.html#heritage-story-st09\">返回首页本则摘要</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n<article class=\"story\" id=\"stories-st03\"><p class=\"story-line\">A04（F-53铬雾抑制剂）</p><h2>从实验室到实验厂：与顾子恺共同推进F-53</h2><p>电镀厂提出的铬雾问题，把陈庆云的研究带到了生产现场。实验室需要找到有抑雾作用、原料和路线又可行的含氟化合物；样品做出来后，还要过工厂试用与放大的关。陈庆云带领研究组比较五条技术路线，形成含醚结构的F-53。样品先在上海光明电镀厂、上海电镀厂试用，再到上海有机所实验厂试制。</p><p>陈先生从实验室跟随到实验厂，并在回忆中专门肯定总工程师顾子恺的作用。气体原料的输送和设备放大，是化学路线之外仍需解决的工程问题。1979年扩大试验表明整条路线具有工业可行性。分子与路线研究、工程转化和使用单位相互接续，使一项应用成果由不同专业共同完成。</p><nav class=\"story-actions\" aria-label=\"从实验室到实验厂：与顾子恺共同推进F-53后续阅读\"><a href=\"../../topics/f53/index.html#a04-cooperation\">阅读A04（F-53铬雾抑制剂）工厂试制与合作</a> · <a href=\"../../index.html#heritage-story-st03\">返回首页本则摘要</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n<article class=\"story\" id=\"stories-st10\"><p class=\"story-line\">A05（制冷剂与配套技术）</p><h2>把制冷剂、润滑油与冰箱接起来</h2><p>HFC-134a从合成走向整机应用，需要同时解决连续工艺和润滑油配套问题。陈庆云团队把这些环节作为相互衔接的研究任务。林永达、杨映松在实验室工作结束后，继续参加实验厂的扩大生产和中试，使实验室连续工艺走向更大的生产规模。</p><p>应用中又出现具体难题：以它替代原有制冷剂时，与传统矿物油的相容性问题也必须解决。陈庆云与林永达由此研究配套冷冻机油，并与嘉兴冰箱厂、广州化学所等单位协作。1992年12月，单机试验之后，团队与嘉兴冰箱厂协作灌装了50台冰箱。分子合成、连续工艺、润滑油和整机应用由不同人员与单位接力推进，让一项化学研究逐步成为能够使用的技术。</p><nav class=\"story-actions\" aria-label=\"把制冷剂、润滑油与冰箱接起来后续阅读\"><a href=\"../../topics/refrigerants/index.html#a05-representative-study\">阅读A05（制冷剂与配套技术）成果</a> · <a href=\"../../index.html#heritage-story-st10\">返回首页本则摘要</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n<article class=\"story\" id=\"stories-st05\"><p class=\"story-line\">A09（学科建设与人才培养） · A08（交叉研究与晚年拓展）</p><h2>选题、共学与论文指导</h2><h3>选题</h3><p>刘超回忆，陈庆云先介绍课题组研究情况，给他资料阅读，再听取他的兴趣与选择；刘超了解含氟卟啉后，确定了自己的研究方向。</p><h3 id=\"stories-st07\">共学</h3><p>含氟卟啉研究结合陈先生的氟化学积累与郭灿城等人的卟啉研究基础。刘超还记得，老师系统阅读资料，与学生讨论。2003年，金利美、曾卓、郭灿城、陈庆云共同发表β-氟烷基四芳基卟啉合成与反应论文。</p><h3 id=\"stories-st14\">论文指导</h3><p>陈先生要求学生自己写稿，借写作发现表达和实验中的问题。郭勇回忆，自己学生时期的第二篇文章恰逢春节，老师花了一周修改。尊重选择、共同学习与细致改稿，体现了培养独立判断的具体方式。</p><nav class=\"story-actions\" aria-label=\"选题、共学与论文指导后续阅读\"><a href=\"../../people/index.html#a09-representative-study\">阅读A09（学科建设与人才培养）成果</a> · <a href=\"../../topics/fluoroporphyrins/index.html#a08-representative-study\">阅读A08（交叉研究与晚年拓展）成果</a> · <a href=\"../../people/index.html#a09-writing\">阅读A09（学科建设与人才培养）论文指导</a> · <a href=\"../../index.html#heritage-story-st07\">返回首页本则摘要</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n",
+      "new": "<article class=\"story\" id=\"stories-st09\"><p class=\"story-line\">A02（含氟单体、氟橡胶与氟油）</p><h2>把少量六氟丙烯变成可用单体</h2><p>1960年陈庆云加入蒋锡夔的氟橡胶团队时，蒋锡夔、胡亚东等已有氟橡胶1号的前期成果，单体供应却仍是瓶颈。陈庆云与蒋锡夔等从裂解产物中注意到少量六氟丙烯，进而探索制取条件；混合物的低温分离也必须一同解决。高温炉、低温分馏和检测仪器需要自己制作，产物还要经过冷凝、升温和分段收集。陈庆云等人承担分馏实验，同事保障冷冻介质等物资，留苏时积累的操作经验也在新任务中发挥作用。</p><p>两年多探索取得六氟丙烯制取条件，为后续氟橡胶2号、3号研制创造了原料基础。这项成果把反应判断、分离本领和不同岗位的协作连在了一起。</p><nav class=\"story-actions\" aria-label=\"把少量六氟丙烯变成可用单体后续阅读\"><a href=\"../../topics/fluoromonomers/index.html#a02-representative-study\">阅读A02（含氟单体、氟橡胶与氟油）成果</a> · <a href=\"../../index.html#heritage-story-st09\">返回首页本则入口</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n<article class=\"story\" id=\"stories-st03\"><p class=\"story-line\">A04（F-53铬雾抑制剂）</p><h2>从实验室到实验厂：与顾子恺共同推进F-53</h2><p>电镀厂提出的铬雾问题，把陈庆云的研究带到了生产现场。实验室需要找到有抑雾作用、原料和路线又可行的含氟化合物；样品做出来后，还要过工厂试用与放大的关。陈庆云带领研究组比较五条技术路线，形成含醚结构的F-53。样品先在上海光明电镀厂、上海电镀厂试用，再到上海有机所实验厂试制。</p><p>陈先生从实验室跟随到实验厂，并在回忆中专门肯定总工程师顾子恺的作用。气体原料的输送和设备放大，是化学路线之外仍需解决的工程问题。1979年扩大试验表明整条路线具有工业可行性。分子与路线研究、工程转化和使用单位相互接续，使一项应用成果由不同专业共同完成。</p><nav class=\"story-actions\" aria-label=\"从实验室到实验厂：与顾子恺共同推进F-53后续阅读\"><a href=\"../../topics/f53/index.html#a04-cooperation\">阅读A04（F-53铬雾抑制剂）工厂试制与合作</a> · <a href=\"../../index.html#heritage-story-st03\">返回首页本则入口</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n<article class=\"story\" id=\"stories-st10\"><p class=\"story-line\">A05（制冷剂与配套技术）</p><h2>把制冷剂、润滑油与冰箱接起来</h2><p>HFC-134a从合成走向整机应用，需要同时解决连续工艺和润滑油配套问题。陈庆云团队把这些环节作为相互衔接的研究任务。林永达、杨映松在实验室工作结束后，继续参加实验厂的扩大生产和中试，使实验室连续工艺走向更大的生产规模。</p><p>应用中又出现具体难题：以它替代原有制冷剂时，与传统矿物油的相容性问题也必须解决。陈庆云与林永达由此研究配套冷冻机油，并与嘉兴冰箱厂、广州化学所等单位协作。1992年12月，单机试验之后，团队与嘉兴冰箱厂协作灌装了50台冰箱。分子合成、连续工艺、润滑油和整机应用由不同人员与单位接力推进，让一项化学研究逐步成为能够使用的技术。</p><nav class=\"story-actions\" aria-label=\"把制冷剂、润滑油与冰箱接起来后续阅读\"><a href=\"../../topics/refrigerants/index.html#a05-representative-study\">阅读A05（制冷剂与配套技术）成果</a> · <a href=\"../../index.html#heritage-story-st10\">返回首页本则入口</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n<article class=\"story\" id=\"stories-st05\"><p class=\"story-line\">A09（学科建设与人才培养） · A08（交叉研究与晚年拓展）</p><h2>选题、共学与论文指导</h2><h3>选题</h3><p>刘超回忆，陈庆云先介绍课题组研究情况，给他资料阅读，再听取他的兴趣与选择；刘超了解含氟卟啉后，确定了自己的研究方向。</p><h3 id=\"stories-st07\">共学</h3><p>含氟卟啉研究结合陈先生的氟化学积累与郭灿城等人的卟啉研究基础。刘超还记得，老师系统阅读资料，与学生讨论。2003年，金利美、曾卓、郭灿城、陈庆云共同发表β-氟烷基四芳基卟啉合成与反应论文。</p><h3 id=\"stories-st14\">论文指导</h3><p>陈先生要求学生自己写稿，借写作发现表达和实验中的问题。郭勇回忆，自己学生时期的第二篇文章恰逢春节，老师花了一周修改。尊重选择、共同学习与细致改稿，体现了培养独立判断的具体方式。</p><nav class=\"story-actions\" aria-label=\"选题、共学与论文指导后续阅读\"><a href=\"../../people/index.html#a09-representative-study\">阅读A09（学科建设与人才培养）成果</a> · <a href=\"../../topics/fluoroporphyrins/index.html#a08-representative-study\">阅读A08（交叉研究与晚年拓展）成果</a> · <a href=\"../../people/index.html#a09-writing\">阅读A09（学科建设与人才培养）论文指导</a> · <a href=\"../../index.html#heritage-story-st07\">返回首页本则入口</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n"
+    },
+    {
+      "old": "<article class=\"story\" id=\"stories-st20\"><p class=\"story-line\">A04（F-53铬雾抑制剂） · A09（学科建设与人才培养）</p><h2>把F-53研究带到杜邦与3M的报告中</h2><p>1979年1月，黄维垣、冯允恭和陈庆云赴美国佛罗里达参加第四次冬季氟化学会议。陈庆云在《自然杂志》的会议介绍中写道，应大会主席D. D. DesMarteau邀请，黄维垣带队参会。他们把在国内研制F-53时开展的相关研究带到了美国，先后在五个单位介绍这项工作。他在文中把论文题目记作《多氟烷基醚磺酸的制备》。</p><p>多年后，陈庆云在为黄维垣写的回忆中记下了这一个多月的行程。一行人访问了杜邦、3M等企业和包括哈佛在内的四所大学。陈庆云在这篇回忆里把自己沿途作的报告写作《全氟醚基磺酸的合成和应用》。</p><p>陈庆云还记得回程中的一件事。抵达北京，才得知要向院里交书面报告，他和冯允恭估计还得多留一周。黄维垣却在飞机上就写好了初稿。三人稍作修改便交了上去，第二天就回到了上海。</p><nav class=\"story-actions\" aria-label=\"把F-53研究带到杜邦与3M的报告中后续阅读\"><a href=\"../../topics/f53/index.html#a04-international-exchange\">阅读A04（F-53铬雾抑制剂）专题中的1979年赴美报告</a> · <a href=\"../../people/index.html#a09-representative-study\">阅读A09（学科建设与人才培养）成果</a> · <a href=\"../../index.html#heritage-story-st20\">返回首页本则摘要</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\r\n",
+      "new": "<article class=\"story\" id=\"stories-st20\"><p class=\"story-line\">A04（F-53铬雾抑制剂） · A09（学科建设与人才培养）</p><h2>把F-53研究带到杜邦与3M的报告中</h2><p>1979年1月，黄维垣、冯允恭和陈庆云赴美国佛罗里达参加第四次冬季氟化学会议。陈庆云在《自然杂志》的会议介绍中写道，应大会主席D. D. DesMarteau邀请，黄维垣带队参会。他们把在国内研制F-53时开展的相关研究带到了美国，先后在五个单位介绍这项工作。他在文中把论文题目记作《多氟烷基醚磺酸的制备》。</p><p>多年后，陈庆云在为黄维垣写的回忆中记下了这一个多月的行程。一行人访问了杜邦、3M等企业和包括哈佛在内的四所大学。陈庆云在这篇回忆里把自己沿途作的报告写作《全氟醚基磺酸的合成和应用》。</p><p>陈庆云还记得回程中的一件事。抵达北京，才得知要向院里交书面报告，他和冯允恭估计还得多留一周。黄维垣却在飞机上就写好了初稿。三人稍作修改便交了上去，第二天就回到了上海。</p><nav class=\"story-actions\" aria-label=\"把F-53研究带到杜邦与3M的报告中后续阅读\"><a href=\"../../topics/f53/index.html#a04-international-exchange\">阅读A04（F-53铬雾抑制剂）专题中的1979年赴美报告</a> · <a href=\"../../people/index.html#a09-representative-study\">阅读A09（学科建设与人才培养）成果</a> · <a href=\"../../index.html#heritage-story-st20\">返回首页本则入口</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\r\n"
+    },
+    {
+      "old": "<article class=\"story\" id=\"stories-st22\"><p class=\"story-line\">A09（学科建设与人才培养）</p><h2>伯顿来信中，学生带走的研究训练</h2><p>国际交往也随着学生进入新的实验室而延续。唐纳德·伯顿教授曾在来信中谈到几位陈庆云过去的学生到他的实验室工作。伯顿提到，他们在机理理解和谱图工作方面受过良好训练，对化学保持热情，并为研究项目作出贡献。</p><p>陈先生平时要求学生带着完整谱图和自己的解释，当面讨论结构判断的依据。伯顿的来信记录了这些学生怎样把所受训练带到另一个实验室。</p><nav class=\"story-actions\" aria-label=\"伯顿来信中，学生带走的研究训练后续阅读\"><a href=\"../../people/index.html#a09-writing\">阅读A09（学科建设与人才培养）成果</a> · <a href=\"../../index.html#heritage-story-st22\">返回首页本则摘要</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n<article class=\"story\" id=\"stories-st23\"><p class=\"story-line\">A08（交叉研究与晚年拓展） · A09（学科建设与人才培养）</p><h2>论文册与祝贺邮件：大須賀篤弘的回应</h2><p>肖吉昌回忆，一次赴日本京都大学参加学术会议时，他顺访了卟啉化学家大須賀篤弘（Atsuhiro Osuka）的课题组。谈起陈庆云，大須賀称他是含氟卟啉领域的开拓者，还拿出一本册子：陈先生相关的含氟卟啉论文被收集并装订在一起。</p><p>刘超还回忆，2007年，陈庆云与刘超等关于独特电子结构含氟烷基卟啉的论文发表于《美国化学会会志》后，大須賀特意发来祝贺邮件，希望有更多交流。师生围绕大环结构和电子性质展开的探索，得到了这位日本卟啉研究者的具体回应。</p><nav class=\"story-actions\" aria-label=\"论文册与祝贺邮件：大須賀篤弘的回应后续阅读\"><a href=\"../../topics/fluoroporphyrins/index.html#a08-representative-study\">阅读A08（交叉研究与晚年拓展）成果</a> · <a href=\"../../index.html#heritage-story-st23\">返回首页本则摘要</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n<article class=\"story\" id=\"stories-st24\"><p class=\"story-line\">A06（磺酸酯、二氟卡宾与三氟甲基化） · A07（单电子转移与C–Cl活化） · A08（交叉研究与晚年拓展） · A09（学科建设与人才培养）</p><h2>宇根山健治贺信里的研究线索</h2><p>上海有机所保存的一张1996年照片里，陈庆云与宇根山健治在露台上合影。十三年后，两人在上海的一场学术聚会上再度相见。</p><p>2009年2月19日，日本冈山大学的宇根山健治与夫人来到上海，参加陈庆云的八十寿辰庆贺会。上海有机所次日的报道记载，庆贺会后，林国强主持学术报告会，宇根山健治与美国3M公司的裘再明、上海有机所的黎占亭分别作了报告。</p><p>宇根山在贺信中谈到，两种名称相近的试剂在合成中各有用途：甲酯试剂用于三氟甲基化，硅酯试剂用于二氟环丙烷化。宇根山还谈及单电子转移反应与含氟烷基卟啉。读者从这封信的记述中，可以看到一位同领域的研究者具体关注陈庆云的哪些工作。</p><nav class=\"story-actions\" aria-label=\"宇根山健治贺信里的研究线索后续阅读\"><a href=\"../../topics/single-electron-transfer/index.html#a07-initiation-systems\">A07（单电子转移与C–Cl活化）引发方法</a> · <a href=\"../../topics/chen-reagent/index.html#a06-contributions\">阅读A06（磺酸酯、二氟卡宾与三氟甲基化）成果</a> · <a href=\"../../topics/fluoroporphyrins/index.html#fluoroalkylporphyrins\">氟烷基卟啉与20π大环</a> · <a href=\"../../index.html#heritage-story-st24\">返回首页本则摘要</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n",
+      "new": "<article class=\"story\" id=\"stories-st22\"><p class=\"story-line\">A09（学科建设与人才培养）</p><h2>伯顿来信中，学生带走的研究训练</h2><p>国际交往也随着学生进入新的实验室而延续。唐纳德·伯顿教授曾在来信中谈到几位陈庆云过去的学生到他的实验室工作。伯顿提到，他们在机理理解和谱图工作方面受过良好训练，对化学保持热情，并为研究项目作出贡献。</p><p>陈先生平时要求学生带着完整谱图和自己的解释，当面讨论结构判断的依据。伯顿的来信记录了这些学生怎样把所受训练带到另一个实验室。</p><nav class=\"story-actions\" aria-label=\"伯顿来信中，学生带走的研究训练后续阅读\"><a href=\"../../people/index.html#a09-writing\">阅读A09（学科建设与人才培养）成果</a> · <a href=\"../../index.html#heritage-story-st22\">返回首页本则入口</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n<article class=\"story\" id=\"stories-st23\"><p class=\"story-line\">A08（交叉研究与晚年拓展） · A09（学科建设与人才培养）</p><h2>论文册与祝贺邮件：大須賀篤弘的回应</h2><p>肖吉昌回忆，一次赴日本京都大学参加学术会议时，他顺访了卟啉化学家大須賀篤弘（Atsuhiro Osuka）的课题组。谈起陈庆云，大須賀称他是含氟卟啉领域的开拓者，还拿出一本册子：陈先生相关的含氟卟啉论文被收集并装订在一起。</p><p>刘超还回忆，2007年，陈庆云与刘超等关于独特电子结构含氟烷基卟啉的论文发表于《美国化学会会志》后，大須賀特意发来祝贺邮件，希望有更多交流。师生围绕大环结构和电子性质展开的探索，得到了这位日本卟啉研究者的具体回应。</p><nav class=\"story-actions\" aria-label=\"论文册与祝贺邮件：大須賀篤弘的回应后续阅读\"><a href=\"../../topics/fluoroporphyrins/index.html#a08-representative-study\">阅读A08（交叉研究与晚年拓展）成果</a> · <a href=\"../../index.html#heritage-story-st23\">返回首页本则入口</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n<article class=\"story\" id=\"stories-st24\"><p class=\"story-line\">A06（磺酸酯、二氟卡宾与三氟甲基化） · A07（单电子转移与C–Cl活化） · A08（交叉研究与晚年拓展） · A09（学科建设与人才培养）</p><h2>宇根山健治贺信里的研究线索</h2><p>上海有机所保存的一张1996年照片里，陈庆云与宇根山健治在露台上合影。十三年后，两人在上海的一场学术聚会上再度相见。</p><p>2009年2月19日，日本冈山大学的宇根山健治与夫人来到上海，参加陈庆云的八十寿辰庆贺会。上海有机所次日的报道记载，庆贺会后，林国强主持学术报告会，宇根山健治与美国3M公司的裘再明、上海有机所的黎占亭分别作了报告。</p><p>宇根山在贺信中谈到，两种名称相近的试剂在合成中各有用途：甲酯试剂用于三氟甲基化，硅酯试剂用于二氟环丙烷化。宇根山还谈及单电子转移反应与含氟烷基卟啉。读者从这封信的记述中，可以看到一位同领域的研究者具体关注陈庆云的哪些工作。</p><nav class=\"story-actions\" aria-label=\"宇根山健治贺信里的研究线索后续阅读\"><a href=\"../../topics/single-electron-transfer/index.html#a07-initiation-systems\">A07（单电子转移与C–Cl活化）引发方法</a> · <a href=\"../../topics/chen-reagent/index.html#a06-contributions\">阅读A06（磺酸酯、二氟卡宾与三氟甲基化）成果</a> · <a href=\"../../topics/fluoroporphyrins/index.html#fluoroalkylporphyrins\">氟烷基卟啉与20π大环</a> · <a href=\"../../index.html#heritage-story-st24\">返回首页本则入口</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n"
+    },
+    {
+      "old": "",
+      "new": "<article class=\"story\" id=\"stories-st08\"><p class=\"story-line\">A04（F-53铬雾抑制剂） · A08（交叉研究与晚年拓展）</p><h2>关于含氟表面活性剂的后续提问</h2><p>在2018年2月9日的访谈中，陈庆云谈到长链含氟表面活性剂的持久性问题。<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》第86页</a>记下这次访谈，也记述了郭勇承担的替代化学研究。</p><p>早年的使用经验由此引出新的研究问题。后续合作发表的论文分别考察了含氟醚链氧化胺和含醚键短链含氟磺酸盐的表面性质。这些实验记录了具体分子的界面表现，为进一步研究提供了依据。</p><nav class=\"story-actions\" aria-label=\"表面活性剂故事后续阅读\"><a href=\"../../topics/f53/index.html#a04-application\">阅读 F-53 的历史工业应用</a> · <a href=\"../../topics/sulfonyl-fluoride/index.html#a08-surfactants\">阅读表面活性分子研究与原论文</a> · <a href=\"../../index.html#heritage-story-st08\">返回首页本则入口</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n"
+    },
+    {
+      "old": "<li>朱晶、刘超：《氟缘笃志：陈庆云传》。中国科学技术出版社，2024年6月第1版。ISBN 978-7-5236-0741-1。留苏师承见第25–29页，六氟丙烯与工厂协作见第35–38、52–53、57–59页，日本同行回忆和贺信见第77、82、87页，选题、论文指导及伯顿来信见第90–93、111页。</li>\n",
+      "new": "<li id=\"story-ref-biography\">朱晶、刘超：《氟缘笃志：陈庆云传》。中国科学技术出版社，2024年6月第1版。ISBN 978-7-5236-0741-1。留苏师承见第25–29页，六氟丙烯与工厂协作见第35–38、52–53、57–59页，日本同行回忆和贺信见第77、82、87页，选题、论文指导及伯顿来信见第90–93、111页。第86页注①载2018年2月9日访谈，同页记述替代化学研究。</li>\n"
+    },
+    {
+      "old": "<footer><div class=\"wrap\"><nav aria-label=\"返回与继续阅读\"><a href=\"#story-index\">返回故事目录 ↑</a><a href=\"../../index.html#heritage-stories\">返回首页人物故事</a><a href=\"../../achievements/index.html#heritage-stories-all\">更多故事摘要</a><a href=\"../../achievements/index.html#achievement-lines-preview\">浏览九条成果线</a></nav><p>陈庆云院士的科研成就与学术传承</p></div></footer>\n",
+      "new": "<footer><div class=\"wrap\"><nav aria-label=\"返回与继续阅读\"><a href=\"#story-index\">返回故事目录 ↑</a><a href=\"../../index.html#heritage-stories\">返回首页故事入口</a><a href=\"../../achievements/index.html#heritage-stories-all\">更多故事摘要</a><a href=\"../../achievements/index.html#achievement-lines-preview\">浏览九条成果线</a></nav><p>陈庆云院士的科研成就与学术传承</p></div></footer>\n"
+    },
+    {
+      "old": "",
+      "new": "import home_story_links_publication as home_story_links\n"
+    },
+    {
+      "old": "                 (home_people_timeline, home_people_timeline.V137_ADDITIONS))\n",
+      "new": "                 (home_people_timeline, home_people_timeline.V137_ADDITIONS),\n                 (home_story_links, home_story_links.V138_ADDITIONS))\n"
+    }
+  ]
+}
