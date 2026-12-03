@@ -97,6 +97,7 @@ import home_story_links_publication as home_story_links
 import chen_biography_publication as chen_biography
 import homepage_trim_publication as homepage_trim
 import home_platform_removal_publication as home_platform_removal
+import echo_chronology_publication as echo_chronology
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -253,7 +254,8 @@ def _previous(root):
                  (home_story_links, home_story_links.V138_ADDITIONS),
                  (chen_biography, chen_biography.V139_ADDITIONS),
                  (homepage_trim, homepage_trim.V140_ADDITIONS),
-                 (home_platform_removal, home_platform_removal.V141_ADDITIONS))
+                 (home_platform_removal, home_platform_removal.V141_ADDITIONS),
+                 (echo_chronology, echo_chronology.V142_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
