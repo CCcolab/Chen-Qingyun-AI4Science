@@ -1,0 +1,117 @@
+{
+  "schema_version": "142.0",
+  "presentation_id": "PLATFORM-HOME-PLATFORM-REMOVAL-20261203-v142",
+  "publication_kind": "home_platform_removal",
+  "previous_presentation_commit": "269648458533e5c97166b4a8f0e27969bcb5f8e8",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v141.json",
+    "sha256": "bfd610753b330cce0f4d0aad28ffcfb86ce18c3762344173fdd4d80a92d236ca",
+    "presentation_id": "PLATFORM-HOMEPAGE-TRIM-20261203-v141"
+  },
+  "change_reason": "删除首页最后的学术平台区块和两个导航入口，旧书签定位到参考资料。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "571fd8399bd0818f06214d3e84ab47e356e031ac824dc228629f7ab777feef1e",
+      "old_bytes": 212737,
+      "new_sha256": "6972c7b1d9e266662144f0fe330e1fbc05c889d918f6eddfed07a16c873dcdc0",
+      "new_bytes": 210629,
+      "edits": [
+        {
+          "old_offset": 5150,
+          "replacement": 0
+        },
+        {
+          "old_offset": 12088,
+          "replacement": 1
+        },
+        {
+          "old_offset": 17260,
+          "replacement": 2
+        },
+        {
+          "old_offset": 55483,
+          "replacement": 3
+        },
+        {
+          "old_offset": 160542,
+          "replacement": 4
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "8ef32ee9cae75f57f0c1658e8d3bf2bb2a399164c94a5130f96468336c7a65fa",
+      "old_bytes": 67895,
+      "new_sha256": "907efa38b16aff2a075e9ac3284529f17aa6a48f4678d056052e9772e9e03dca",
+      "new_bytes": 67849,
+      "edits": [
+        {
+          "old_offset": 13369,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "33fadc822648cef4573b23e30f3998c9a0c4de8573b4b735f453cfc98acfe75d",
+      "old_bytes": 20920,
+      "new_sha256": "7599bb24995c312dd6da89c7ccb9d37c734c138d5813aeaf805b2c3958994857",
+      "new_bytes": 21066,
+      "edits": [
+        {
+          "old_offset": 5941,
+          "replacement": 6
+        },
+        {
+          "old_offset": 15897,
+          "replacement": 7
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": ":is(.major-achievements,.home-biography,.home-research-lines,.home-platform) :is(h2,h3){font-family:inherit;line-height:1.35}\n:is(.major-achievements,.home-biography,.home-research-lines,.home-platform) h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}\n",
+      "new": ":is(.major-achievements,.home-biography,.home-research-lines) :is(h2,h3){font-family:inherit;line-height:1.35}\n:is(.major-achievements,.home-biography,.home-research-lines) h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}\n"
+    },
+    {
+      "old": "\n.home-platform{padding:clamp(28px,5vw,56px) 0;color:var(--ink);font-family:var(--home-section-font)}\n.home-platform>.wrap{padding-inline:clamp(18px,4vw,38px)}\n.home-platform-intro{max-width:52em;margin:0 0 1.2rem}\n.home-platform-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem clamp(1rem,3.2vw,2.6rem);border-top:1px solid var(--line);padding-top:1.05rem}\n.home-platform-grid article{display:flex;flex-direction:column}\n.home-platform h3{font-size:var(--home-card-title-size);margin:0 0 .45em}\n.home-platform a{color:var(--teal);text-underline-offset:.18em}\n.home-platform-grid p{margin:0 0 .65rem}\n.home-platform-grid a{align-self:start;margin-top:auto}\n@media(max-width:760px){.home-platform-grid{grid-template-columns:minmax(0,1fr)}}\n",
+      "new": ""
+    },
+    {
+      "old": "<header class=\"site-header\"><div class=\"wrap header-inner\"><a class=\"brand\" href=\"#top\" aria-label=\"回到首页\"><span class=\"brand-name\">陈庆云纪念专题<small>科研成就与学术传承</small></span></a><nav class=\"nav\" aria-label=\"主导航\"><a href=\"#major-achievements\">主要学术成就</a><a href=\"#achievements-honors-impact\">荣誉与回响</a><a href=\"#people\">生平、研究与传承</a><a href=\"#achievement-lines-preview\">完整科研脉络</a><a href=\"#research\">AI辅助整理</a><a href=\"#references\">参考资料</a><a href=\"#about\">学术平台</a></nav></div></header>\n",
+      "new": "<header class=\"site-header\"><div class=\"wrap header-inner\"><a class=\"brand\" href=\"#top\" aria-label=\"回到首页\"><span class=\"brand-name\">陈庆云纪念专题<small>科研成就与学术传承</small></span></a><nav class=\"nav\" aria-label=\"主导航\"><a href=\"#major-achievements\">主要学术成就</a><a href=\"#achievements-honors-impact\">荣誉与回响</a><a href=\"#people\">生平、研究与传承</a><a href=\"#achievement-lines-preview\">完整科研脉络</a><a href=\"#research\">AI辅助整理</a><a href=\"#references\">参考资料</a></nav></div></header>\n"
+    },
+    {
+      "old": "",
+      "new": "    <span id=\"about\" class=\"home-line-alias\" aria-hidden=\"true\"></span>\n"
+    },
+    {
+      "old": "<section class=\"home-platform\" id=\"about\" aria-labelledby=\"home-platform-title\">\n  <div class=\"wrap\">\n    <h2 id=\"home-platform-title\">学术平台</h2>\n    <p class=\"home-platform-intro\">本平台为纪念陈庆云院士而建，以<a href=\"#source-cq-h01\">《氟缘笃志：陈庆云传》</a>、原始论文和机构公开资料为依据，介绍他与合作者在有机氟化学领域的开拓工作，以及他怎样培养青年研究者。</p>\n    <div class=\"home-platform-grid\">\n      <article>\n        <h3>科研成就</h3>\n        <p>从四项代表性成就入手，沿八条科研成果线了解当时的科学问题、研究发现和合作分工。</p>\n        <a href=\"#major-achievements\">阅读科研成果 →</a>\n      </article>\n      <article>\n        <h3>学术传承</h3>\n        <p>从选题、讨论谱图、修改论文和团队带教的故事，了解陈先生怎样帮助学生形成独立的科学判断。</p>\n        <a href=\"people/index.html\">阅读学术传承 →</a>\n      </article>\n      <article>\n        <h3>AI辅助资料整理与研究</h3>\n        <p>历史成果和已有理论计算按原文署名呈现。平台另列文献对照、原报数值复核和后续研究设想。</p>\n        <a href=\"research/index.html#research-index\">查阅AI辅助整理 →</a>\n      </article>\n    </div>\n  </div>\n</section>\n",
+      "new": ""
+    },
+    {
+      "old": "<header class=\"site-header\"><div class=\"wrap header-inner\"><a class=\"brand\" href=\"../index.html#top\" aria-label=\"回到首页\"><span class=\"brand-name\">陈庆云纪念专题<small>科研成就与学术传承</small></span></a><nav class=\"nav\" aria-label=\"主导航\"><a href=\"../index.html#people\">生平与传承</a><a href=\"#major-achievements\">主要学术成就</a><a href=\"#achievements-honors-impact\">荣誉与回响</a><a href=\"../index.html#timeline\">研究历程</a><a href=\"../index.html#topic-preview\">专题资料</a><a href=\"../index.html#research\">AI辅助整理</a><a href=\"../index.html#references\">参考资料</a><a href=\"../index.html#about\">学术平台</a></nav></div></header>\n",
+      "new": "<header class=\"site-header\"><div class=\"wrap header-inner\"><a class=\"brand\" href=\"../index.html#top\" aria-label=\"回到首页\"><span class=\"brand-name\">陈庆云纪念专题<small>科研成就与学术传承</small></span></a><nav class=\"nav\" aria-label=\"主导航\"><a href=\"../index.html#people\">生平与传承</a><a href=\"#major-achievements\">主要学术成就</a><a href=\"#achievements-honors-impact\">荣誉与回响</a><a href=\"../index.html#timeline\">研究历程</a><a href=\"../index.html#topic-preview\">专题资料</a><a href=\"../index.html#research\">AI辅助整理</a><a href=\"../index.html#references\">参考资料</a></nav></div></header>\n"
+    },
+    {
+      "old": "",
+      "new": "import home_platform_removal_publication as home_platform_removal\n"
+    },
+    {
+      "old": "                 (homepage_trim, homepage_trim.V140_ADDITIONS))\n",
+      "new": "                 (homepage_trim, homepage_trim.V140_ADDITIONS),\n                 (home_platform_removal, home_platform_removal.V141_ADDITIONS))\n"
+    }
+  ]
+}
