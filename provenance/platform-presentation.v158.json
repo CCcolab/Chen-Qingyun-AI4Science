@@ -1,0 +1,123 @@
+{
+  "schema_version": "158.0",
+  "presentation_id": "PLATFORM-HOME-HERITAGE-SUMMARY-20261204-v158",
+  "publication_kind": "home_heritage_summary",
+  "previous_presentation_commit": "76d8132f82ddfe98dd280d94fad66c88d0466992",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v157.json",
+    "sha256": "54abb84f5a78c2914b4027f329186781d9f3dda436f44ba94187f507132902e3",
+    "presentation_id": "PLATFORM-HOME-RESEARCH-LINES-ROUTES-20261204-v157"
+  },
+  "change_reason": "梳理首页人才培养与国际学科服务，集中三处阅读入口并保留故事兼容锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "daaae1f2dda74417201e3f885db77f214fba9de540540a95eaa249074f7b23a5",
+      "old_bytes": 219157,
+      "new_sha256": "adce5fd659da5c14cf64c6d52e9ac4bdde537152bbc92890b64d200bf24ff31c",
+      "new_bytes": 218189,
+      "edits": [
+        {
+          "old_offset": 7755,
+          "replacement": 0
+        },
+        {
+          "old_offset": 9272,
+          "replacement": 1
+        },
+        {
+          "old_offset": 41902,
+          "replacement": 2
+        },
+        {
+          "old_offset": 43155,
+          "replacement": 3
+        },
+        {
+          "old_offset": 44000,
+          "replacement": 4
+        },
+        {
+          "old_offset": 55758,
+          "replacement": 5
+        },
+        {
+          "old_offset": 59281,
+          "replacement": 6
+        },
+        {
+          "old_offset": 60237,
+          "replacement": 7
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "4292495973bc9b26b743bedaea882c0d6efecccf9f4460c657b74825e9d2ddeb",
+      "old_bytes": 23296,
+      "new_sha256": "0a7831491a133f6854d2b111e66ae34ec32173196ee1f58488e04393888e867a",
+      "new_bytes": 23442,
+      "edits": [
+        {
+          "old_offset": 7017,
+          "replacement": 8
+        },
+        {
+          "old_offset": 18247,
+          "replacement": 9
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": ":is(.home-biography-phase,.home-heritage-grid,.home-line-body) .home-story-links{margin:.65rem 0 0}\n",
+      "new": ":is(.home-biography-phase,.home-line-body) .home-story-links{margin:.65rem 0 0}\n"
+    },
+    {
+      "old": ".home-heritage-card{display:flex;flex-direction:column;padding-block:14px}\n.home-heritage-card .home-story-links{margin-bottom:.65rem}\n.home-heritage-card .home-heritage-action{margin-top:auto}\n",
+      "new": ".home-heritage-card{display:flex;flex-direction:column;height:100%;padding-block:14px}\n.home-heritage-card .home-heritage-action{margin-top:auto;padding-top:.65rem}\n"
+    },
+    {
+      "old": "          <h4>从实验训练到独立研究</h4>\n          <p>1984年获批为博士生导师，曾获中国科学院优秀研究生导师称号。他鼓励学生自主选题，带着谱图和自己的解释参加讨论，并独立起草论文，再由师生共同修改。</p>\n          <p class=\"home-story-links\">\n            <span class=\"home-story-label\">延伸故事</span>\n            <a id=\"heritage-story-st05\" href=\"people/stories/index.html#stories-st05\">自主选题</a>\n            <span class=\"home-heritage-story\"><span aria-hidden=\"true\">·</span> <a id=\"heritage-story-st07\" href=\"people/stories/index.html#stories-st07\">文献与实验讨论</a></span>\n            <span class=\"home-heritage-story\"><span aria-hidden=\"true\">·</span> <a id=\"heritage-story-st14\" href=\"people/stories/index.html#stories-st14\">春节改稿</a></span>\n            <span class=\"home-heritage-story\"><span aria-hidden=\"true\">·</span> <a id=\"heritage-story-st22\" href=\"people/stories/index.html#stories-st22\">伯顿谈研究训练</a></span>\n          </p>\n          <p class=\"home-heritage-action\"><a href=\"people/index.html#a09-representative-study\">了解育人与传承专题 →</a></p>\n",
+      "new": "          <h4>人才培养与学术传承</h4>\n          <p>1984年1月获批为博士生导师，曾获中国科学院优秀研究生导师称号。他鼓励学生自主选题、讨论谱图、独立撰稿，亲自改稿，并请高年级同学带教。伯顿来信肯定了几位学生的机理理解和谱图分析训练。</p>\n          <p class=\"home-heritage-action\"><a href=\"people/index.html#a09-representative-study\">进入育人与学术传承专题 →</a></p>\n"
+    },
+    {
+      "old": "          <h4>以期刊与国际会议服务学科</h4>\n          <p>1993年起担任《有机化学》主编，曾任国际纯粹与应用化学联合会（IUPAC）有机化学命名委员会中国国家代表。2005年担任在上海举行的第17届国际氟化学会议主席。</p>\n          <p class=\"home-story-links\">\n            <span class=\"home-story-label\">延伸故事</span>\n            <a href=\"people/stories/index.html#stories-st20\">在杜邦与 3M 介绍 F-53</a>\n            <span class=\"home-heritage-story\"><span aria-hidden=\"true\">·</span> <a id=\"heritage-story-st24\" href=\"people/stories/index.html#stories-st24\">宇根山健治致贺来信</a></span>\n          </p>\n          <p class=\"home-heritage-action\"><a href=\"people/index.html#a09-service\">了解学科服务与交流 →</a></p>\n",
+      "new": "          <h4>学科建设与国际交流</h4>\n          <p>1993年起任《有机化学》主编，曾任 IUPAC 有机化学命名委员会中国国家代表。1979年与黄维垣、冯允恭赴美介绍 F-53 相关研究，2005年担任上海第17届国际氟化学会议主席之一。</p>\n          <p class=\"home-heritage-action\"><a href=\"people/index.html#a09-service\">进入学科服务与国际交流 →</a></p>\n"
+    },
+    {
+      "old": "      <nav class=\"home-biography-nav\" id=\"heritage-stories\" aria-label=\"学术传承延伸阅读\">\n        <a href=\"people/stories/index.html\"><strong>阅读全部人物与合作故事 →</strong></a>\n",
+      "new": "      <nav class=\"home-biography-nav\" aria-label=\"学术传承延伸阅读\">\n        <a id=\"heritage-stories\" href=\"people/stories/index.html\"><strong>阅读全部人物与合作故事 →</strong></a>\n"
+    },
+    {
+      "old": "            <a href=\"people/stories/index.html#stories-st24\">宇根山健治贺信里的研究线索</a>\n",
+      "new": "            <a id=\"heritage-story-st24\" href=\"people/stories/index.html#stories-st24\">宇根山健治贺信里的研究线索</a>\n"
+    },
+    {
+      "old": "",
+      "new": "        <span class=\"home-line-alias\" id=\"heritage-story-st07\" aria-hidden=\"true\"></span>\n"
+    },
+    {
+      "old": "            <a href=\"people/stories/index.html#stories-st05\">自主选题</a>\n            <span class=\"home-heritage-story\"><span aria-hidden=\"true\">·</span> <a href=\"people/stories/index.html#stories-st14\">春节改稿</a></span>\n            <span class=\"home-heritage-story\"><span aria-hidden=\"true\">·</span> <a href=\"people/stories/index.html#stories-st22\">伯顿来信</a></span>\n",
+      "new": "            <a id=\"heritage-story-st05\" href=\"people/stories/index.html#stories-st05\">自主选题</a>\n            <span class=\"home-heritage-story\"><span aria-hidden=\"true\">·</span> <a id=\"heritage-story-st14\" href=\"people/stories/index.html#stories-st14\">春节改稿</a></span>\n            <span class=\"home-heritage-story\"><span aria-hidden=\"true\">·</span> <a id=\"heritage-story-st22\" href=\"people/stories/index.html#stories-st22\">伯顿来信</a></span>\n"
+    },
+    {
+      "old": "",
+      "new": "import home_heritage_summary_publication as home_heritage_summary\n"
+    },
+    {
+      "old": "                 (home_research_lines_routes, home_research_lines_routes.V156_ADDITIONS))\n",
+      "new": "                 (home_research_lines_routes, home_research_lines_routes.V156_ADDITIONS),\n                 (home_heritage_summary, home_heritage_summary.V157_ADDITIONS))\n"
+    }
+  ]
+}

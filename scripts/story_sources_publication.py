@@ -112,6 +112,7 @@ import major_card_refinement_publication as major_card_refinement
 import home_research_lines_refinement_publication as home_research_lines_refinement
 import home_research_lines_validation_publication as home_research_lines_validation
 import home_research_lines_routes_publication as home_research_lines_routes
+import home_heritage_summary_publication as home_heritage_summary
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -283,7 +284,8 @@ def _previous(root):
                  (major_card_refinement, major_card_refinement.V153_ADDITIONS),
                  (home_research_lines_refinement, home_research_lines_refinement.V154_ADDITIONS),
                  (home_research_lines_validation, home_research_lines_validation.V155_ADDITIONS),
-                 (home_research_lines_routes, home_research_lines_routes.V156_ADDITIONS))
+                 (home_research_lines_routes, home_research_lines_routes.V156_ADDITIONS),
+                 (home_heritage_summary, home_heritage_summary.V157_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

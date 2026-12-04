@@ -37,7 +37,7 @@
 .home-biography-source{margin:.8rem 0 0;color:#506660;font-size:.84rem;line-height:1.65}
 @media(max-width:420px){.home-biography-milestones>li{gap:.35rem}}
 .home-story-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:.16rem .65rem;padding-top:.5rem;border-top:1px solid #d6e0d9;color:#506660;font-size:.86rem;line-height:1.55}
-:is(.home-biography-phase,.home-heritage-grid,.home-line-body) .home-story-links{margin:.65rem 0 0}
+:is(.home-biography-phase,.home-line-body) .home-story-links{margin:.65rem 0 0}
 .home-story-label{font-weight:600;margin-inline-end:.15rem}
 .home-story-links a,#heritage-stories{scroll-margin-top:24px}
 .home-biography :is(#biography,#timeline){scroll-margin-top:24px}
@@ -54,9 +54,8 @@
 .home-book-feature .home-biography-nav{margin-top:.65rem}
 @media(max-width:480px){.home-book-feature{column-gap:.75rem}.home-book-content{display:contents}.home-book-heading{align-self:center}.home-book-copy{grid-column:1/-1}}
 .home-heritage-grid{align-items:stretch}
-.home-heritage-card{display:flex;flex-direction:column;padding-block:14px}
-.home-heritage-card .home-story-links{margin-bottom:.65rem}
-.home-heritage-card .home-heritage-action{margin-top:auto}
+.home-heritage-card{display:flex;flex-direction:column;height:100%;padding-block:14px}
+.home-heritage-card .home-heritage-action{margin-top:auto;padding-top:.65rem}
 .home-heritage-story{display:inline-flex;gap:.4rem;white-space:nowrap}
 .home-heritage-grid h4{margin:0 0 .45em;font:700 var(--home-card-title-size)/1.35 var(--home-section-font)}
 .home-biography a{color:#155d55;text-underline-offset:.18em}
@@ -287,30 +286,18 @@
       <h3 id="home-biography-heritage-title">学术传承与学科服务</h3>
       <div class="home-heritage-grid">
         <article class="home-heritage-card">
-          <h4>从实验训练到独立研究</h4>
-          <p>1984年获批为博士生导师，曾获中国科学院优秀研究生导师称号。他鼓励学生自主选题，带着谱图和自己的解释参加讨论，并独立起草论文，再由师生共同修改。</p>
-          <p class="home-story-links">
-            <span class="home-story-label">延伸故事</span>
-            <a id="heritage-story-st05" href="people/stories/index.html#stories-st05">自主选题</a>
-            <span class="home-heritage-story"><span aria-hidden="true">·</span> <a id="heritage-story-st07" href="people/stories/index.html#stories-st07">文献与实验讨论</a></span>
-            <span class="home-heritage-story"><span aria-hidden="true">·</span> <a id="heritage-story-st14" href="people/stories/index.html#stories-st14">春节改稿</a></span>
-            <span class="home-heritage-story"><span aria-hidden="true">·</span> <a id="heritage-story-st22" href="people/stories/index.html#stories-st22">伯顿谈研究训练</a></span>
-          </p>
-          <p class="home-heritage-action"><a href="people/index.html#a09-representative-study">了解育人与传承专题 →</a></p>
+          <h4>人才培养与学术传承</h4>
+          <p>1984年1月获批为博士生导师，曾获中国科学院优秀研究生导师称号。他鼓励学生自主选题、讨论谱图、独立撰稿，亲自改稿，并请高年级同学带教。伯顿来信肯定了几位学生的机理理解和谱图分析训练。</p>
+          <p class="home-heritage-action"><a href="people/index.html#a09-representative-study">进入育人与学术传承专题 →</a></p>
         </article>
         <article class="home-heritage-card">
-          <h4>以期刊与国际会议服务学科</h4>
-          <p>1993年起担任《有机化学》主编，曾任国际纯粹与应用化学联合会（IUPAC）有机化学命名委员会中国国家代表。2005年担任在上海举行的第17届国际氟化学会议主席。</p>
-          <p class="home-story-links">
-            <span class="home-story-label">延伸故事</span>
-            <a href="people/stories/index.html#stories-st20">在杜邦与 3M 介绍 F-53</a>
-            <span class="home-heritage-story"><span aria-hidden="true">·</span> <a id="heritage-story-st24" href="people/stories/index.html#stories-st24">宇根山健治致贺来信</a></span>
-          </p>
-          <p class="home-heritage-action"><a href="people/index.html#a09-service">了解学科服务与交流 →</a></p>
+          <h4>学科建设与国际交流</h4>
+          <p>1993年起任《有机化学》主编，曾任 IUPAC 有机化学命名委员会中国国家代表。1979年与黄维垣、冯允恭赴美介绍 F-53 相关研究，2005年担任上海第17届国际氟化学会议主席之一。</p>
+          <p class="home-heritage-action"><a href="people/index.html#a09-service">进入学科服务与国际交流 →</a></p>
         </article>
       </div>
-      <nav class="home-biography-nav" id="heritage-stories" aria-label="学术传承延伸阅读">
-        <a href="people/stories/index.html"><strong>阅读全部人物与合作故事 →</strong></a>
+      <nav class="home-biography-nav" aria-label="学术传承延伸阅读">
+        <a id="heritage-stories" href="people/stories/index.html"><strong>阅读全部人物与合作故事 →</strong></a>
       </nav>
     </section>
     <aside class="home-book-feature" id="reading-chen-qingyun" aria-labelledby="home-book-title">
@@ -452,7 +439,7 @@
           </ul>
           <p class="home-story-links home-line-footer">
             <span class="home-story-label">延伸故事</span>
-            <a href="people/stories/index.html#stories-st24">宇根山健治贺信里的研究线索</a>
+            <a id="heritage-story-st24" href="people/stories/index.html#stories-st24">宇根山健治贺信里的研究线索</a>
           </p>
         </div>
       </article>
@@ -496,6 +483,7 @@
       </article>
       <article class="case home-line-card major-achievement-card" id="line-a09">
         <span class="home-line-alias" id="group-community" aria-hidden="true"></span>
+        <span class="home-line-alias" id="heritage-story-st07" aria-hidden="true"></span>
         <p class="case-side home-line-category">A09 · 学术传承线</p>
         <div class="case-main home-line-body">
           <h3 id="heritage-line-feature-title"><a href="people/index.html">学科建设与人才培养</a></h3>
@@ -507,9 +495,9 @@
           </ul>
           <p class="home-story-links home-line-footer">
             <span class="home-story-label">延伸故事</span>
-            <a href="people/stories/index.html#stories-st05">自主选题</a>
-            <span class="home-heritage-story"><span aria-hidden="true">·</span> <a href="people/stories/index.html#stories-st14">春节改稿</a></span>
-            <span class="home-heritage-story"><span aria-hidden="true">·</span> <a href="people/stories/index.html#stories-st22">伯顿来信</a></span>
+            <a id="heritage-story-st05" href="people/stories/index.html#stories-st05">自主选题</a>
+            <span class="home-heritage-story"><span aria-hidden="true">·</span> <a id="heritage-story-st14" href="people/stories/index.html#stories-st14">春节改稿</a></span>
+            <span class="home-heritage-story"><span aria-hidden="true">·</span> <a id="heritage-story-st22" href="people/stories/index.html#stories-st22">伯顿来信</a></span>
           </p>
         </div>
       </article>
