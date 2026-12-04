@@ -116,7 +116,8 @@ class Projector(HTMLParser):
             # Table IDs and card eyebrows have their descriptive name next to them.
             if tag == 'td' and value.strip() in LABELS:
                 return
-            if 'home-line-category' in classes and re.fullmatch(r'A0[1-9] · \S.*', value.strip()):
+            if {'home-line-category', 'reference-line-label'}.intersection(classes) and re.fullmatch(
+                    r'A0[1-9] · \S.*', value.strip()):
                 return
         new = display_text(value)
         if new != value:

@@ -91,17 +91,24 @@
 .home-references .home-reference-book h3{font-size:clamp(1.24rem,2.1vw,1.58rem);margin:.12rem 0 .4rem}
 .home-reference-book .home-lines-nav{margin:.35rem 0 0}
 .home-reference-topics,.home-reference-catalog{border-top:1px solid #d6e0d9;margin-top:1.25rem;padding-top:1rem}
-.home-reference-topics ul,.home-reference-catalog ul{padding:0;list-style:none;margin:.45rem 0}
+.home-reference-topics ul{padding:0;list-style:none;margin:.55rem 0;gap:.5rem}
+.home-reference-topics a,.source-quick-filters button{display:inline-block;padding:.3rem .65rem;border:1px solid #cbdcd2;border-radius:1.1rem;background:#edf4ee;color:var(--teal);font:inherit;line-height:1.5}
+.home-reference-topics a{text-decoration:none}
+.home-reference-topics a:hover,.source-quick-filters button:hover{background:#dfece3}
+.source-quick-filters{display:flex;flex-wrap:wrap;gap:.4rem;margin:.15rem 0 .7rem;font-size:.88rem}
+.source-quick-filters button[aria-pressed="true"]{background:var(--teal);color:white;border-color:var(--teal)}
+.home-reference-grid .copy-control{align-self:flex-start;margin:auto 0 0;padding-top:.55rem}
+.source-scope{margin:.25rem 0 .65rem;color:var(--soft);font-size:.92rem}
+.source-kind{display:inline-block;margin:0 0 .35rem;padding:.04rem .5rem;border-radius:1rem;background:#edf4ee;color:var(--teal);font-size:.8rem}
 .home-reference-catalog form{display:flex;align-items:end;flex-wrap:wrap;gap:.55rem;margin:.55rem 0 .7rem}
 .home-reference-catalog [hidden]{display:none}
 .home-reference-catalog label{display:block;width:100%;font-weight:600}
-.home-reference-catalog input{flex:1 1 13rem;min-width:0;max-width:26rem;min-height:46px;padding:.55rem .7rem;border:1px solid var(--teal);background:var(--white);color:var(--ink);font:inherit}
+.home-reference-catalog input{flex:1 1 13rem;min-width:0;max-width:32rem;min-height:46px;padding:.55rem .7rem;border:1px solid var(--teal);background:var(--white);color:var(--ink);font:inherit}
 .home-reference-catalog input:focus-visible{outline:3px solid #cc8b4a;outline-offset:2px}
 .home-reference-catalog button{cursor:pointer}
 .home-reference-catalog details{margin:.5rem 0 0;padding:.65rem 0 0}
 .home-reference-catalog .source-list article{padding:.85rem 0 .7rem;border-bottom:1px solid #d6e0d9;overflow-wrap:anywhere}
 .home-reference-catalog .source-list article:last-child{border-bottom:0}
-.home-reference-catalog .source-list+.source-list{border-top:1px solid #d6e0d9}
 .home-reference-catalog .source-list p{margin:0 0 .35rem}
 @media(max-width:800px){.home-reference-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -537,7 +544,7 @@
     <span id="evidence" class="home-line-alias" aria-hidden="true"></span>
     <h2 id="home-references-title">参考资料</h2>
     <div class="home-reference-featured">
-      <article class="home-line-card home-reference-book" id="source-cq-h01" data-reference-featured>
+      <article class="home-line-card home-reference-book" id="source-cq-h01">
         <span id="heritage-source-s01" class="home-line-alias" aria-hidden="true"></span>
         <span hidden aria-hidden="true" class="cq-display-search-key">CQ-H01 9787523607411</span>
         <p class="home-line-category">主要参考书</p>
@@ -545,28 +552,28 @@
         <p class="home-line-category">朱晶、刘超著 · 中国科学技术出版社，2024年6月第1版 · ISBN 978-7-5236-0741-1</p>
         <p>全书从求学与留苏研究写到回国研制含氟材料，再到有机氟化学基础研究和指导后辈。书末年表和主要论著目录便于查找人物、年份和论文。</p>
         <nav class="home-lines-nav" aria-label="传记相关内容">
-          <a href="#people">读陈先生的生平</a>
+          <a href="#people">读生平与研究历程</a>
           <a href="people/index.html">读学术传承专题</a>
-          <a href="#timeline">查阅研究历程</a>
+          <a href="#source-chen-biography-2025">查阅2025年《陈庆云传》书目</a>
         </nav>
       </article>
       <div class="home-reference-grid">
-        <article class="home-line-card" id="source-s1" data-reference-featured>
+        <article class="home-line-card" id="source-s1">
           <span hidden aria-hidden="true" class="cq-display-search-key">S1</span>
           <p class="home-line-category">机构纪念资料</p>
-          <h3><a href="https://sioc.cas.cn/kxj/ml/cqy/jnc/">陈庆云纪念册</a></h3>
-          <p>中国科学院上海有机化学研究所。可在线阅读生平与科研回顾。首页导语取自该所<a id="home-ref-sioc-obituary" href="https://sioc.cas.cn/dncqy/">纪念专题的讣告</a>。</p>
-          <p><a id="home-ref-casad-profile" href="https://casad.cas.cn/zt2022/mhys/2023/202303/t20230303_4877581.html">中国科学院学部「陈庆云院士」介绍</a></p>
+          <h3><a href="https://sioc.cas.cn/kxj/ml/cqy/jnc/" target="_blank" rel="noopener noreferrer">陈庆云纪念册</a></h3>
+          <p>中国科学院上海有机化学研究所。可在线阅读生平与科研回顾。首页导语取自该所<a id="home-ref-sioc-obituary" href="https://sioc.cas.cn/dncqy/" target="_blank" rel="noopener noreferrer">纪念专题的讣告</a>。</p>
+          <p><a id="home-ref-casad-profile" href="https://casad.cas.cn/zt2022/mhys/2023/202303/t20230303_4877581.html" target="_blank" rel="noopener noreferrer">中国科学院学部「陈庆云院士」介绍</a></p>
         </article>
-        <article class="home-line-card" id="home-ref-chem-2024" data-reference-featured>
+        <article class="home-line-card" id="home-ref-chem-2024">
           <p class="home-line-category">学术回顾</p>
           <h3>The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry</h3>
           <p>刘超、郭勇、肖吉昌。《Chem》，2024，10(1)：7–18。DOI：10.1016/j.chempr.2023.12.002。</p>
-          <p class="home-line-links"><a href="https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html#:~:text=The%20legacy%20of%20Prof.">上海有机所图书馆摘要</a><a href="https://doi.org/10.1016/j.chempr.2023.12.002">出版商入口</a></p>
+          <p class="home-line-links"><a href="https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html#:~:text=The%20legacy%20of%20Prof." target="_blank" rel="noopener noreferrer">上海有机所图书馆摘要</a><a href="https://doi.org/10.1016/j.chempr.2023.12.002" target="_blank" rel="noopener noreferrer">出版商入口</a></p>
         </article>
-        <article class="home-line-card" id="home-ref-cen-2006" data-reference-featured>
+        <article class="home-line-card" id="home-ref-cen-2006">
           <p class="home-line-category">学科报道</p>
-          <h3><a href="https://pubsapp.acs.org/email/cen/html/060606071341.html">Fabulous Fluorine</a></h3>
+          <h3><a href="https://pubsapp.acs.org/email/cen/html/060606071341.html" target="_blank" rel="noopener noreferrer">Fabulous Fluorine</a></h3>
           <p>Ann M. Thayer。《Chemical &amp; Engineering News》，2006年6月5日，84(23)：15–24。</p>
           <p>报道药物和农用化学分子中的含氟研究，并介绍陈庆云团队开发的三氟甲基化试剂。</p>
         </article>
@@ -575,92 +582,107 @@
     <nav class="home-reference-topics" aria-labelledby="home-reference-topics-title">
       <h3 id="home-reference-topics-title">按成果线查阅参考资料</h3>
       <ul class="home-lines-nav">
-        <li><a href="topics/early-fluoroketones/index.html#public-references">A01（全氟酮化学：六氟丙酮与双酚AF）</a></li>
-        <li><a href="topics/fluoromonomers/index.html#public-references">A02（含氟单体、氟橡胶与氟油）</a></li>
-        <li><a href="pftb/index.html#sources">A03（全氟叔丁基（PFtB）化学）</a></li>
-        <li><a href="topics/f53/index.html#public-references">A04（F-53铬雾抑制剂）</a></li>
-        <li><a href="topics/refrigerants/index.html#public-references">A05（制冷剂与配套技术）</a></li>
-        <li><a href="topics/chen-reagent/index.html#public-references">A06（磺酸酯、二氟卡宾与三氟甲基化）</a></li>
-        <li><a href="topics/single-electron-transfer/index.html#public-references">A07（单电子转移与C–Cl活化）</a></li>
-        <li><a href="topics/fluoroporphyrins/index.html#public-references">A08（交叉研究与晚年拓展）· 氟烷基卟啉</a></li>
-        <li><a href="people/index.html#public-references">A09（学科建设与人才培养）</a></li>
+        <li><a class="reference-line-label" href="topics/early-fluoroketones/index.html#public-references">A01 · 全氟酮化学：六氟丙酮与双酚AF</a></li>
+        <li><a class="reference-line-label" href="topics/fluoromonomers/index.html#public-references">A02 · 含氟单体、氟橡胶与氟油</a></li>
+        <li><a class="reference-line-label" href="pftb/index.html#sources">A03 · 全氟叔丁基（PFtB）化学</a></li>
+        <li><a class="reference-line-label" href="topics/f53/index.html#public-references">A04 · F-53铬雾抑制剂</a></li>
+        <li><a class="reference-line-label" href="topics/refrigerants/index.html#public-references">A05 · 制冷剂与配套技术</a></li>
+        <li><a class="reference-line-label" href="topics/chen-reagent/index.html#public-references">A06 · 磺酸酯、二氟卡宾与三氟甲基化</a></li>
+        <li><a class="reference-line-label" href="topics/single-electron-transfer/index.html#public-references">A07 · 单电子转移与 C–Cl 键活化</a></li>
+        <li><a class="reference-line-label" href="topics/fluoroporphyrins/index.html#public-references">A08 · 氟烷基卟啉与晚年拓展</a></li>
+        <li><a class="reference-line-label" href="people/index.html#public-references">A09 · 学科建设与人才培养</a></li>
       </ul>
     </nav>
     <section class="home-reference-catalog" id="source-index" aria-labelledby="source-index-title">
       <h3 id="source-index-title">检索书目</h3>
+      <p class="source-scope">这里收录本站精选的 64 条参考资料。查找后续引用文献，可前往<a href="achievements/citations/index.html#archive">检索 OpenAlex 施引样本 →</a>。</p>
       <form class="source-search" id="source-search" role="search" aria-labelledby="source-index-title" hidden>
-        <label for="source-query">按作者、题名、关键词或文献编号查找</label>
-        <input type="search" id="source-query" autocomplete="off" placeholder="例如 陈试剂、F-53 或 CQ-R08">
+        <label for="source-query">按作者、题名、年份、关键词或 DOI 查找，多个词用空格分隔</label>
+        <input type="search" id="source-query" autocomplete="off" placeholder="例如：陈试剂、F-53、TFDA、异卟啉、1989 或作者名">
         <button class="button primary" type="submit">查找</button>
         <button class="button" type="button" id="source-clear">清除</button>
       </form>
+      <div class="source-quick-filters" id="source-quick-filters" role="group" aria-label="书目快捷筛选" hidden>
+        <button type="button" data-source-group="original" aria-pressed="false">原始论文与专利</button>
+        <button type="button" data-source-group="history" aria-pressed="false">传记与报道</button>
+        <button type="button" data-source-keyword="陈试剂" aria-pressed="false">陈试剂</button>
+        <button type="button" data-source-keyword="F-53" aria-pressed="false">F-53</button>
+        <button type="button" data-source-keyword="TFDA" aria-pressed="false">TFDA</button>
+        <button type="button" data-source-keyword="单电子转移" aria-pressed="false">单电子转移</button>
+        <button type="button" data-source-keyword="异卟啉" aria-pressed="false">异卟啉</button>
+      </div>
       <p id="source-count" role="status" aria-live="polite" hidden></p>
-      <p id="source-empty" hidden>未找到符合条件的书目。</p>
-      <ul class="home-lines-nav" id="source-featured-matches" aria-label="匹配的主要参考资料" hidden></ul>
+      <p id="source-empty" hidden>未找到符合条件的书目。可减少关键词或清除筛选。</p>
+      <span class="home-line-alias" id="source-featured-matches" aria-hidden="true"></span>
       <details id="reference-reading">
-        <summary>浏览完整书目</summary>
+        <summary>浏览完整书目（共 64 条，按年份倒序）</summary>
+        <p class="source-scope">未标明年份的资料列于末尾。</p>
+        <span class="home-line-alias" id="heritage-sources" aria-hidden="true"></span>
         <div class="source-list" id="source-list">
-<article id="source-cq-h02"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H02</span><h3><a href="https://poleznayamodel.ru/patent/11/117491.html" target="_blank" rel="noopener noreferrer">第117491号发明人证书所附说明书：双（对羟基苯基）六氟丙烷的制备方法</a></h3><p>克鲁扬茨、陈庆云、甘巴里扬；1958（申请）；申请号604379/23；申请日1958-07-19。</p></article>
-<article id="source-cq-h03"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H03</span><h3><a href="https://cn.govopendata.com/renminribao/1982/04/08/3/" target="_blank" rel="noopener noreferrer">上海科技新花</a></h3><p>肖关根；1982；人民日报，1982-04-08，第3版（第三方转录）。</p></article>
-<article id="source-cq-h04"><span id="heritage-source-s04" class="cq-display-anchor" aria-hidden="true"></span><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H04</span><h3><a href="https://www.cas.cn/zt/kjzt/kjzlzqzl/kjzlzq/202406/t20240621_5022275.shtml" target="_blank" rel="noopener noreferrer">“上海氟”，何以为？</a></h3><p>中国科学院网站专题；2024；中国科学院 科技自立自强之路，2024-06-21。</p></article>
-<article id="source-cq-h05"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H05 F-53</span><h3><a href="https://sioc.cas.cn/kxj/ml/hwy/xscj/202308/t20230823_6866952.html" target="_blank" rel="noopener noreferrer">全氟烷基醚磺酸盐的制备和应用</a></h3><p>上海有机所著录列上海光明电镀厂、中国科学院上海有机化学研究所、江苏省泰州市电化厂。《化学学报》，1977，35：209–220。<a href="topics/f53/index.html#a04-authorship">署名记录</a></p></article>
-<article id="source-cq-h06"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H06</span><h3><a href="https://cn.govopendata.com/renminribao/1989/02/11/3/" target="_blank" rel="noopener noreferrer">国内科技论文谁家最多</a></h3><p>新华社；1989；人民日报，1989-02-11，第3版（第三方转录）。</p></article>
-<article id="source-cq-h07"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H07</span><h3><a href="https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zylzml0174/art/2023/art_af6c81873fd1471a9f3c1957e73d4de9.html" target="_blank" rel="noopener noreferrer">全氟和多氟烷基磺酸的研究 IV. 3-氧杂多氟烷烃磺酸酯的合成及其硫-氧和碳-氧键的断裂</a></h3><p>陈庆云、朱蓉仙、李宗珍、王珊娣、黄维垣；1982；化学学报 40(4), 337–352。</p></article>
-<article id="source-cq-h08"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H08</span><h3><a href="https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zylzml0174/art/2023/art_c7b5650a0a91477594053980bbbb6dd5.html" target="_blank" rel="noopener noreferrer">全氟和多氟烷基磺酸的研究. 全氟3-氧杂烷烃磺酸酯与亲核试剂反应中的单一的硫-氧键断裂</a></h3><p>陈庆云、朱士正；1982；化学学报 40(7), 670–673。</p></article>
-<article id="source-cq-h09"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H09</span><h3><a href="https://doi.org/10.1021/jo0207269" target="_blank" rel="noopener noreferrer">Fluoroalkylation of Porphyrins: Synthesis and Reactions of β-Fluoroalkyltetraarylporphyrins</a></h3><p>Li-Mei Jin、Zhuo Zeng、Can-Cheng Guo、Qing-Yun Chen；2003；Journal of Organic Chemistry。 DOI：10.1021/jo0207269。</p></article>
-<article id="source-cq-h10"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H10</span><h3><a href="https://doi.org/10.1002/anie.201709663" target="_blank" rel="noopener noreferrer">Trifluoromethylfluorosulfonylation of Unactivated Alkenes Using Readily Available Ag(O₂CCF₂SO₂F) and N-Fluorobenzenesulfonimide</a></h3><p>Yongan Liu 等，含 Qing-Yun Chen；全体作者见论文；2017；Angewandte Chemie International Edition。 DOI：10.1002/anie.201709663。</p></article>
-<article id="source-cq-h11"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H11</span><h3><a href="https://doi.org/10.1021/acs.langmuir.3c01623" target="_blank" rel="noopener noreferrer">Synthesis, Surface Activity, and Foamability of Two Short-Chain Fluorinated Sulfonate Surfactants with Ether Bonds</a></h3><p>Shanwei Guo、Yong Guo、Meiwei Huang、Libo Qian、Zhaoben Su、Qing-Yun Chen、Chengying Wu、Chao Liu；2023；Langmuir。 DOI：10.1021/acs.langmuir.3c01623。</p></article>
-<article id="source-cq-h12"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H12</span><h3><a href="https://www.mathnet.ru/rus/dan23922" target="_blank" rel="noopener noreferrer">双三氟甲基硝基乙烯及六氟异丙叉丙二酸酯中的键共轭</a></h3><p>Chen Qing-yun、N. P. Gambaryan、I. L. Knuniants；1960；Dokl. Akad. Nauk SSSR 133(5), 1113–1116。</p></article>
-<article id="source-cq-h13"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H13</span><h3><a href="https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zylzml0174/art/2023/art_a4ee037c94d64df08c3671e611a43589.html" target="_blank" rel="noopener noreferrer">偏氟乙烯与全卤代烷烃的调聚反应及其产物的研究</a></h3><p>陈庆云、马振中、蒋锡夔、张元发、贾世茂；1980；化学学报 38(2), 175–184。</p></article>
-<article id="source-cq-h14"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H14</span><h3><a href="https://sioc.cas.cn/kxj/ml/hwy/xscj/202308/t20230823_6866954.html" target="_blank" rel="noopener noreferrer">Synthesis and Application of Oxa-Perfluoroalkane Sulfonic Acids</a></h3><p>Perfluorosulfonic Acid Group, Shanghai Institute of Organic Chemistry, Academia Sinica；1978；Scientia Sinica 21, 773–782。</p></article>
-<article id="source-cq-h15"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H15</span><h3><a href="https://sioc.cas.cn/kxj/ml/hwy/xscj/202308/t20230823_6866955.html" target="_blank" rel="noopener noreferrer">全氟和多氟烷基磺酸的研究 II. 一些多氟烷基醚磺酸的合成</a></h3><p>全氟磺酸组；1979；化学学报 37，315–324。</p></article>
-<article id="source-cq-h16"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H16</span><h3><a href="https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zylzml0174/art/2023/art_bf002a4c386d49cba0c7fa5c65ad231b.html" target="_blank" rel="noopener noreferrer">全氟和多氟烷基磺酸酯的研究 X. 在亲核取代反应中全氟烷基3-氧杂全氟烷烃磺酸酯的唯一的硫-氧键断裂</a></h3><p>陈庆云、朱士正；1983；化学学报 41(11), 1044–1057。</p></article>
-<article id="source-cq-h17"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H17</span><h3><a href="https://doi.org/10.1039/A706552C" target="_blank" rel="noopener noreferrer">New, convenient route for trifluoromethylation of steroidal molecules</a></h3><p>Xiang-Shu Fei、Wei-Sheng Tian、Qing-Yun Chen；1998；Journal of the Chemical Society, Perkin Transactions 1, 1139–1142。 DOI：10.1039/A706552C。</p></article>
-<article id="source-cq-h18"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H18</span><h3><a href="https://orgsyn.org/demo.aspx?prep=v87p0126" target="_blank" rel="noopener noreferrer">New, convenient route for trifluoromethylation of steroidal molecules</a></h3><p>Xiang-Shu Fei、Wei-Sheng Tian、Kai Ding、Yun Wang、Qing-Yun Chen；2010；Organic Syntheses 87, 126–136。 DOI：10.15227/orgsyn.087.0126。</p></article>
-<article id="source-cq-h19"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H19</span><h3><a href="https://doi.org/10.1002/ejoc.200500027" target="_blank" rel="noopener noreferrer">Fluoroalkylation of Porphyrins: A Facile Synthesis of Trifluoromethylated Porphyrins by a Palladium-Catalyzed Cross-Coupling Reaction</a></h3><p>Chao Liu、Qing-Yun Chen；2005；European Journal of Organic Chemistry 2005(17), 3680–3686。 DOI：10.1002/ejoc.200500027。</p></article>
-<article id="source-cq-h20"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H20</span><h3><a href="https://doi.org/10.1021/acs.orglett.2c00356" target="_blank" rel="noopener noreferrer">Porphyriynes: 18-π-Conjugated Macrocycles Incorporating a Triple Bond</a></h3><p>Fei Hao、Tian Zhang、Donghai Yu、Xiaodeng Yang、Hua-Wei Jiang、Ji-Chang Xiao、Qing-Yun Chen；2022；Organic Letters 24(8), 1716–1721。 DOI：10.1021/acs.orglett.2c00356。</p></article>
-<article id="source-cq-h21"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H21</span><h3><a href="https://doi.org/10.1021/jo020431v" target="_blank" rel="noopener noreferrer">偕二氟碘代环丙烯及其反应</a></h3><p>Wei Xu、Qing-Yun Chen；2002；Journal of Organic Chemistry 67(26), 9421–9427。 DOI：10.1021/jo020431v。</p></article>
-<article id="source-cq-h22"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H22</span><h3><a href="https://doi.org/10.1002/ejic.201000171" target="_blank" rel="noopener noreferrer">Synthesis and Physicochemical Properties of Bis(fluoroalkanesulfon)amide-Based Ionic Liquids</a></h3><p>Cheng-Pan Zhang、Zong-Ling Wang、Qing-Yun Chen、Chun-Tao Zhang、Yu-Cheng Gu、Ji-Chang Xiao；2010；European Journal of Inorganic Chemistry, 3419–3422。 DOI：10.1002/ejic.201000171。</p></article>
-<article id="source-cq-h23"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H23</span><h3><a href="https://pubs.rsc.org/en/content/articlehtml/2016/ra/c6ra09011g" target="_blank" rel="noopener noreferrer">含氟铜盐用于卤代芳烃三氟甲基化</a></h3><p>Gang Zhao、Hao Wu、Zhiwei Xiao、Qing-Yun Chen、Chao Liu；2016；RSC Advances 6, 50250–50254。 DOI：10.1039/C6RA09011G。</p></article>
-<article id="source-cq-h24"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-H24</span><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0022113901004699" target="_blank" rel="noopener noreferrer">三氟乙基醚研究</a></h3><p>Kai Wu、Qing-Yun Chen；2002；Journal of Fluorine Chemistry 113, 79–83。 DOI：10.1016/S0022-1139(01)00469-9。</p></article>
-<article id="source-pf01"><span hidden aria-hidden="true" class="cq-display-search-key">PF01</span><h3><a href="https://sioc-journal.cn/Jwk_hxxb/CN/Y1966/V32/I1/18" target="_blank" rel="noopener noreferrer">全氟和多氟型有机化合物的化学特性——全氟叔丁基碘以及全氟烷基的诱导效应顺序</a></h3><p>陈庆云、蒋锡夔、陈秉启、梁梦兰；1966；化学学报 32(1),18–25。</p></article>
-<article id="source-cq-r01"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R01</span><h3><a href="https://geodesic.mathdoc.fr/item/DAN_1960_134_6_a25/" target="_blank" rel="noopener noreferrer">早期俄文论文中的六氟异丙叉噁唑酮研究</a></h3><p>E. M. Rokhlin、N. P. Gambaryan、Chen Qing-yun、I. L. Knuniants；1960；Doklady Akademii Nauk 134(6),1367–1370。</p></article>
-<article id="source-cq-r02"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R02</span><h3><a href="https://link.springer.com/article/10.1007/BF00904766" target="_blank" rel="noopener noreferrer">六氟丙酮的若干反应</a></h3><p>I. I. Knunyants、N. P. Gambaryan、Ch’en Ch’ing-yun、E. M. Rokhlin；1962；Bulletin of the Academy of Sciences of the USSR, Division of Chemical Science 11,633–640。 DOI：10.1007/BF00904766。</p></article>
-<article id="source-cq-r03"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R03</span><h3><a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.196609471" target="_blank" rel="noopener noreferrer">含氟酮羰基反应的共同综述</a></h3><p>N. P. Gambaryan等，含Chen Ching-yun；1966；Angewandte Chemie International Edition in English 5,947–956。 DOI：10.1002/anie.196609471。</p></article>
-<article id="source-cq-r04"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R04</span><h3><a href="https://sioc-journal.cn/Jwk_yjhx/CN/abstract/abstract325798.shtml" target="_blank" rel="noopener noreferrer">抑铬雾剂F-53的研制带动了有机氟化学的发展</a></h3><p>陈庆云；2001；有机化学 21(11),805–809。</p></article>
-<article id="source-cq-r05"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R05</span><h3><a href="https://pubs.rsc.org/en/content/articlelanding/1989/c3/c39890000705" target="_blank" rel="noopener noreferrer">Methyl fluorosulphonyldifluoroacetate; a new trifluoromethylating agent</a></h3><p>Qing-Yun Chen、Sheng-Wen Wu；1989；J. Chem. Soc., Chem. Commun.,705–706。 DOI：10.1039/C39890000705。</p></article>
-<article id="source-cq-r06"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R06</span><h3><a href="https://pubs.acs.org/doi/abs/10.1021/jo9900937" target="_blank" rel="noopener noreferrer">The Activation of Carbon−Chlorine Bonds in Per- and Polyfluoroalkyl Chlorides: DMSO-Induced Hydroperfluoroalkylation of Alkenes and Alkynes with Sodium Dithionite</a></h3><p>Zheng-Yu Long、Qing-Yun Chen；1999；J. Org. Chem. 64(13),4775–4782。 DOI：10.1021/jo9900937。</p></article>
-<article id="source-cq-r07"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R07</span><h3><a href="https://pubmed.ncbi.nlm.nih.gov/10814377/" target="_blank" rel="noopener noreferrer">TFDA用于偕二氟环丙烷合成</a></h3><p>F. Tian等，含W. R. Dolbier Jr与Q.-Y. Chen；2000；Organic Letters 2(4),563–564。 DOI：10.1021/ol0055622。</p></article>
-<article id="source-cq-r08"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R08</span><h3><a href="https://orgsyn.org/demo.aspx?prep=v80p0172" target="_blank" rel="noopener noreferrer">TFDA制备与应用进入Organic Syntheses</a></h3><p>W. R. Dolbier Jr、F. Tian、J.-X. Duan、Q.-Y. Chen；2003；Organic Syntheses 80,172–176。 DOI：10.15227/orgsyn.080.0172。</p></article>
-<article id="source-cq-r10"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R10</span><h3><a href="https://pubs.acs.org/doi/10.1021/ja070855c" target="_blank" rel="noopener noreferrer">Synthesis and Reactions of 20 π-Electron β-Tetrakis(trifluoromethyl)-meso-tetraphenylporphyrins</a></h3><p>Chao Liu、Dong-Mei Shen、Qing-Yun Chen；2007；J. Am. Chem. Soc. 129(18),5814–5815。 DOI：10.1021/ja070855c。</p></article>
-<article id="source-cq-r12"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R12</span><h3><a href="https://pubs.acs.org/doi/10.1021/es401525n" target="_blank" rel="noopener noreferrer">F53B的环境出现 持久性与毒性研究</a></h3><p>Siwen Wang等；2013；Environmental Science &amp; Technology 47(18),10163–10170。 DOI：10.1021/es401525n。</p></article>
-<article id="source-cq-r13"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R13</span><h3><a href="https://pubs.acs.org/doi/10.1021/acs.orglett.6b02580" target="_blank" rel="noopener noreferrer">陈试剂的可见光自由基二氟烷基化新用途</a></h3><p>Wei Yu、Xiu-Hua Xu、Feng-Ling Qing；2016；Organic Letters 18(19),5130–5133。 DOI：10.1021/acs.orglett.6b02580。</p></article>
-<article id="source-cq-r14"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R14</span><h3><a href="https://research.ucc.ie/en/publications/methyl-fluorosulfonyldifluoroacetate-mfsda-an-underutilised-reage/" target="_blank" rel="noopener noreferrer">爱尔兰研究者对MFSDA用途的专题评述</a></h3><p>Sarah L. Clarke、Gerard P. McGlacken；2017；Chemistry – A European Journal 23(6),1219–1230。 DOI：10.1002/chem.201602511。</p></article>
-<article id="source-cq-r15"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R15</span><h3><a href="https://pubs.acs.org/doi/10.1021/acs.orglett.0c03238" target="_blank" rel="noopener noreferrer">带OCF2单元的脱氧氟化试剂</a></h3><p>Shiyu Zhao等，含Yong Guo、Chengying Wu与Qing-Yun Chen；2020；Organic Letters 22(21),8634–8637。 DOI：10.1021/acs.orglett.0c03238。</p></article>
-<article id="source-cq-r16"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R16</span><h3><a href="https://pubs.acs.org/doi/10.1021/acs.orglett.0c00484" target="_blank" rel="noopener noreferrer">芳基重氮盐的铜催化氟磺酰化</a></h3><p>Yongan Liu等，含Qing-Yun Chen与Chao Liu；2020；Organic Letters 22(6),2281–2286。 DOI：10.1021/acs.orglett.0c00484。</p></article>
-<article id="source-cq-r17"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R17</span><h3><a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/cjoc.202000662" target="_blank" rel="noopener noreferrer">含氟醚羧酸盐用于多类含氧底物的脱氧氟化</a></h3><p>Shiyu Zhao、Yong Guo等，含Qing-Yun Chen；2021；Chinese Journal of Chemistry 39,1225–1232。 DOI：10.1002/cjoc.202000662。</p></article>
-<article id="source-cq-r18"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R18</span><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0022113921000713" target="_blank" rel="noopener noreferrer">含氟醚链氧化胺的表面性质比较</a></h3><p>Longhao Dai等，含Yong Guo与Qing-Yun Chen；2021；Journal of Fluorine Chemistry 246,109793。 DOI：10.1016/j.jfluchem.2021.109793。</p></article>
-<article id="source-cq-r19"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R19</span><h3><a href="https://www.nature.com/articles/s43586-021-00042-1" target="_blank" rel="noopener noreferrer">国际合著方法总览中的1989年原始论文注释</a></h3><p>Robert Britton、Veronique Gouverneur、Jin-Hong Lin等；2021；Nature Reviews Methods Primers 1,47。 DOI：10.1038/s43586-021-00042-1。</p></article>
-<article id="source-cq-r21"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R21</span><h3><a href="https://sioc-journal.cn/Jwk_hxxb/CN/10.6023/A23090434" target="_blank" rel="noopener noreferrer">陈试剂形成三氟甲基源的机理计算</a></h3><p>黄广龙、薛小松；2024；化学学报 82(2),132–137。 DOI：10.6023/A23090434。</p></article>
-<article id="source-cq-r22"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R22</span><h3><a href="https://pubs.acs.org/doi/10.1021/acs.oprd.3c00493" target="_blank" rel="noopener noreferrer">辉瑞研究者对含氟脯氨酸片段的工艺开发</a></h3><p>Pablo J. Cabrera、Christophe Allais等；2024；Organic Process Research &amp; Development 28(4),1119–1128。 DOI：10.1021/acs.oprd.3c00493。</p></article>
-<article id="source-cq-r23"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R23</span><h3><a href="https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/" target="_blank" rel="noopener noreferrer">韩国团队在核苷糖环合成中使用陈试剂</a></h3><p>Jiyoon Song、Vikas R. Aswar、Dnyandev B. Jarhad、Lak Shin Jeong；2025；Organic Letters 27(9),2215–2219。 DOI：10.1021/acs.orglett.5c00325。</p></article>
-<article id="source-cq-r24"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R24</span><h3><a href="https://publikationen.bibliothek.kit.edu/1000197061" target="_blank" rel="noopener noreferrer">同名化学实体用于锂金属电池电解液添加剂</a></h3><p>Xue Li、Yuxin Rao等，含Stefano Passerini与Shan Fang；2026；ACS Applied Materials &amp; Interfaces 18(35),47565–47577。 DOI：10.1021/acsami.6c07324。</p></article>
-<article id="source-cq-r25"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R25</span><h3><a href="https://hxsje.cbpt.cnki.net/portal/journal/portal/client/paper/3dea1a2a47f994056edc5708988460b7" target="_blank" rel="noopener noreferrer">陈试剂及衍生物截至近期的研究回顾</a></h3><p>苏雪、丁婧、曾广原、庞婉、刘超；2026；化学试剂 网络发表。 DOI：10.13822/j.cnki.hxsj.2026.0211。</p></article>
-<article id="source-cq-r28"><span id="heritage-source-s02" class="cq-display-anchor" aria-hidden="true"></span><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R28</span><h3><a href="https://sioc.cas.cn/dncqy/sp/" target="_blank" rel="noopener noreferrer">上海有机所陈庆云院士生平资料</a></h3><p>中国科学院上海有机化学研究所；2023；机构生平资料。</p></article>
-<article id="source-cq-r09"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R09</span><h3><a href="https://doi.org/10.1055/s-2006-926266" target="_blank" rel="noopener noreferrer">Difluorocarbene Chemistry: Synthesis of gem-Difluorocyclopropenyl Ketones and gem-Difluorinated Dihydrofurans</a></h3><p>Zhan-Ling Cheng、Qing-Yun Chen；2006；Synlett (3), 478–480。 DOI：10.1055/s-2006-926266。</p></article>
-<article id="source-cq-r11"><span hidden aria-hidden="true" class="cq-display-search-key">CQ-R11</span><h3><a href="https://pubs.rsc.org/en/content/articlelanding/2008/cc/b811831k" target="_blank" rel="noopener noreferrer">Synthesis and reactions of the first fluoroalkylated Ni(II) N-confused porphyrins</a></h3><p>Hua-Wei Jiang、Qing-Yun Chen、Ji-Chang Xiao、Yu-Cheng Gu；2008；Chemical Communications, 5435–5437。 DOI：10.1039/B811831K。</p></article>
-        </div>
-        <div class="source-list" id="heritage-sources">
-<article id="heritage-source-s03"><h3><a href="https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/bd0292/art/2023/art_e2d76717639749c0a6713c2b08a9971a.html">陈庆云：六十余年研究一种化学元素</a></h3><p>采集工程项目办公室／中国科协创新战略研究院，2021-10-29；中国科学家博物馆。</p></article>
-<article id="heritage-source-s05"><h3><a href="https://manu56.magtech.com.cn/progchem/CN/volumn/volumn_1306.shtml">大气臭氧层破坏和CFCs替代物</a></h3><p>林永达、陈庆云，1998；化学进展，10(2)：228起。</p></article>
-<article id="heritage-source-s06"><h3><a href="https://sioc.cas.cn/sourcedb/cn/zl/202306/t20230627_6789949.html">从全氟烷基氯制备全氟烷基碘</a></h3><p>中国科学院上海有机化学研究所；专利登记。</p></article>
-<article id="heritage-source-s07"><h3><a href="https://pubmed.ncbi.nlm.nih.gov/11421787/">Nickel(0)-catalyzed fluoroalkylation of alkenes, alkynes, and aromatics with perfluoroalkyl chlorides</a></h3><p>黄小庭、陈庆云，2001；J. Org. Chem.，66(13)：4651–4656。DOI：10.1021/jo010178j。</p></article>
-<article id="heritage-source-s08"><h3><a href="https://sioc.cas.cn/dncqy/sptj/">陈庆云院士纪念专题：生平图集</a></h3><p>中国科学院上海有机化学研究所；机构历史图集。</p></article>
-<article id="heritage-source-s09"><h3><a href="https://sioc.cas.cn/cxwh/whhd/200902/t20090220_1747976.html">有机所庆贺陈庆云院士八十华诞</a></h3><p>中国科学院上海有机化学研究所，2009-02-20；党政办公室。</p></article>
-<article id="heritage-source-s10"><h3><a href="https://sioc.cas.cn/xwzx/zhxw/201901/t20190128_5236051.html">上海有机所举办陈庆云院士九十华诞学术报告会</a></h3><p>中国科学院上海有机化学研究所，2019-01-28；党政办。</p></article>
-<article id="heritage-source-s11"><h3><a href="https://sioc.cas.cn/fncm/overview/committee/">有机氟化学重点实验室历届学术委员会名单</a></h3><p>中国科学院上海有机化学研究所；机构历史名单。</p></article>
-<article id="cq-display-ref-a01-first"><h3><a href="https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n100">Fluorinated ketones—Communication 1. Perfluoroacetone and its reactions with alcohols, organometallic compounds, and compounds containing mobile hydrogen</a></h3><p>I. L. Knunyants、Ch’en Ch’ing-yun（陈庆云）、N. P. Gambaryan，1960；9：647–653。DOI：10.1007/BF00910798。</p></article>
-<article id="cq-display-ref-cas-person"><h3><a href="https://www.cas.cn/zt/rwzt/2024qm/202403/t20240328_5010119.shtml">陈庆云人物专题</a></h3><p>中国科学院，2024-03-28；中国科学院人物专题。</p></article>
+<article id="source-cq-r24" data-source-group="research" data-source-year="2026"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-R24 陈试剂 MFSDA MDFSA 锂金属电池 电解液 lithium metal batteries electrolyte</code><span class="source-kind reference-line-label">A06 · 后续研究</span><h3><a href="https://publikationen.bibliothek.kit.edu/1000197061" target="_blank" rel="noopener noreferrer">同名化学实体用于锂金属电池电解液添加剂</a></h3><p>Xue Li、Yuxin Rao等，含Stefano Passerini与Shan Fang；2026；ACS Applied Materials &amp; Interfaces 18(35),47565–47577。 DOI：10.1021/acsami.6c07324。</p></article>
+<article id="source-cq-r25" data-source-group="research" data-source-year="2026"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-R25 陈试剂 MFSDA 三氟甲基化 氟烷基化 Chen reagent trifluoromethylation</code><span class="source-kind reference-line-label">A06 · 学术综述</span><h3><a href="https://hxsj.cbpt.cnki.net/portal/journal/portal/client/paper/ba7ce37c9c853e6aa9553a6d0d353b4e" target="_blank" rel="noopener noreferrer">陈试剂的研究进展：从亲核三氟甲基化试剂到多功能氟烷基化试剂</a></h3><p>苏雪、丁婧、曾广原、庞婉、刘超；2026；化学试剂 48(10), 10–24。 DOI：10.13822/j.cnki.hxsj.2026.0211。</p></article>
+<article id="source-cq-r23" data-source-group="research" data-source-year="2025"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-R23 陈试剂 MFSDA 三氟甲基化 核苷 nucleoside trifluoromethylation</code><span class="source-kind reference-line-label">A06 · 后续研究</span><h3><a href="https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/" target="_blank" rel="noopener noreferrer">韩国团队在核苷糖环合成中使用陈试剂</a></h3><p>Jiyoon Song、Vikas R. Aswar、Dnyandev B. Jarhad、Lak Shin Jeong；2025；Organic Letters 27(9),2215–2219。 DOI：10.1021/acs.orglett.5c00325。</p></article>
+<article id="source-chen-biography-2025" data-source-group="history" data-source-year="2025"><code class="cq-display-search-key" hidden aria-hidden="true">A09 陈庆云 9787523613672 朱晶 Zhu Jing Qing-Yun Chen biography</code><span class="source-kind reference-line-label">A09 · 传记</span><h3><a href="https://goodbook.nlc.cn/searchResultDetail?id=1233496585100861469&amp;source=home&amp;type=D" target="_blank" rel="noopener noreferrer">《陈庆云传》</a></h3><p>朱晶著。中国科学技术出版社，2025年。ISBN 978-7-5236-1367-2。「中国因他们而改变」科学家系列丛书第一辑。</p><p><a href="achievements/citations/index.html#book-chen-qingyun-2025">查看出版背景与书目出处</a></p></article>
+<article id="source-cq-h04" data-source-group="history" data-source-year="2024"><code class="cq-display-search-key" hidden aria-hidden="true">A04 CQ-H04 上海氟 F-53 chrome mist suppressant</code><span class="source-kind reference-line-label">A04 · 机构报道</span><span id="heritage-source-s04" class="cq-display-anchor" aria-hidden="true"></span><h3><a href="https://www.cas.cn/zt/kjzt/kjzlzqzl/kjzlzq/202406/t20240621_5022275.shtml" target="_blank" rel="noopener noreferrer">“上海氟”，何以为？</a></h3><p>中国科学院网站专题；2024；中国科学院 科技自立自强之路，2024-06-21。</p></article>
+<article id="source-cq-r21" data-source-group="research" data-source-year="2024"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-R21 陈试剂 MFSDA 铜催化 三氟甲基化 机理计算 computational mechanism</code><span class="source-kind reference-line-label">A06 · 后续研究</span><h3><a href="https://sioc-journal.cn/Jwk_hxxb/CN/10.6023/A23090434" target="_blank" rel="noopener noreferrer">陈试剂形成三氟甲基源的机理计算</a></h3><p>黄广龙、薛小松；2024；化学学报 82(2),132–137。 DOI：10.6023/A23090434。</p></article>
+<article id="source-cq-r22" data-source-group="research" data-source-year="2024"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-R22 氟磺酰二氟乙酸 含氟脯氨酸 辉瑞 工艺放大 proline Pfizer scale-up</code><span class="source-kind reference-line-label">A06 · 后续研究</span><h3><a href="https://pubs.acs.org/doi/10.1021/acs.oprd.3c00493" target="_blank" rel="noopener noreferrer">辉瑞研究者对含氟脯氨酸片段的工艺开发</a></h3><p>Pablo J. Cabrera、Christophe Allais等；2024；Organic Process Research &amp; Development 28(4),1119–1128。 DOI：10.1021/acs.oprd.3c00493。</p></article>
+<article id="cq-display-ref-cas-person" data-source-group="history" data-source-year="2024"><code class="cq-display-search-key" hidden aria-hidden="true">A09 陈庆云 院士传记 biography</code><span class="source-kind reference-line-label">A09 · 机构报道</span><h3><a href="https://www.cas.cn/zt/rwzt/2024qm/202403/t20240328_5010119.shtml" target="_blank" rel="noopener noreferrer">陈庆云人物专题</a></h3><p>中国科学院，2024-03-28；中国科学院人物专题。</p></article>
+<article id="catalog-fluorine-biography-2024" data-source-group="history" data-source-year="2024"><code class="cq-display-search-key" hidden aria-hidden="true">A09 CQ-H01 陈庆云 9787523607411 Qing-Yun Chen biography</code><span class="source-kind reference-line-label">A09 · 传记</span><h3><a href="#source-cq-h01">《氟缘笃志：陈庆云传》</a></h3><p>朱晶、刘超著。中国科学技术出版社，2024年6月第1版。ISBN 978-7-5236-0741-1。</p></article>
+<article id="catalog-chen-chem-2024" data-source-group="research" data-source-year="2024"><code class="cq-display-search-key" hidden aria-hidden="true">A09 陈庆云 Chao Liu Yong Guo Ji-Chang Xiao F-53 陈试剂 organofluorine biography</code><span class="source-kind reference-line-label">A09 · 学术回顾</span><h3><a href="#home-ref-chem-2024">The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry</a></h3><p>刘超、郭勇、肖吉昌。Chem，2024，10(1)：7–18。DOI：10.1016/j.chempr.2023.12.002。</p></article>
+<article id="source-cq-h11" data-source-group="original" data-source-year="2023"><code class="cq-display-search-key" hidden aria-hidden="true">A08 CQ-H11 含氟表面活性剂 含氟磺酸盐 fluorinated surfactant 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A08 · 原始论文</span><h3><a href="https://doi.org/10.1021/acs.langmuir.3c01623" target="_blank" rel="noopener noreferrer">Synthesis, Surface Activity, and Foamability of Two Short-Chain Fluorinated Sulfonate Surfactants with Ether Bonds</a></h3><p>Shanwei Guo、Yong Guo、Meiwei Huang、Libo Qian、Zhaoben Su、Qing-Yun Chen、Chengying Wu、Chao Liu；2023；Langmuir。 DOI：10.1021/acs.langmuir.3c01623。</p></article>
+<article id="source-cq-r28" data-source-group="history" data-source-year="2023"><code class="cq-display-search-key" hidden aria-hidden="true">A09 CQ-R28 陈庆云 院士传记 中国科学院 上海有机所 biography</code><span class="source-kind reference-line-label">A09 · 机构生平</span><span id="heritage-source-s02" class="cq-display-anchor" aria-hidden="true"></span><h3><a href="https://sioc.cas.cn/dncqy/sp/" target="_blank" rel="noopener noreferrer">上海有机所陈庆云院士生平资料</a></h3><p>中国科学院上海有机化学研究所；2023；机构生平资料。</p></article>
+<article id="source-cq-h20" data-source-group="original" data-source-year="2022"><code class="cq-display-search-key" hidden aria-hidden="true">A08 CQ-H20 肖吉昌 含三键大环 18π 18 pi porphyriynes 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A08 · 原始论文</span><h3><a href="https://doi.org/10.1021/acs.orglett.2c00356" target="_blank" rel="noopener noreferrer">Porphyriynes: 18-π-Conjugated Macrocycles Incorporating a Triple Bond</a></h3><p>Fei Hao、Tian Zhang、Donghai Yu、Xiaodeng Yang、Hua-Wei Jiang、Ji-Chang Xiao、Qing-Yun Chen；2022；Organic Letters 24(8), 1716–1721。 DOI：10.1021/acs.orglett.2c00356。</p></article>
+<article id="source-cq-r17" data-source-group="original" data-source-year="2021"><code class="cq-display-search-key" hidden aria-hidden="true">A08 CQ-R17 郭勇 脱氧氟化 deoxyfluorination 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A08 · 原始论文</span><h3><a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/cjoc.202000662" target="_blank" rel="noopener noreferrer">含氟醚羧酸盐用于多类含氧底物的脱氧氟化</a></h3><p>Shiyu Zhao、Yong Guo等，含Qing-Yun Chen；2021；Chinese Journal of Chemistry 39,1225–1232。 DOI：10.1002/cjoc.202000662。</p></article>
+<article id="source-cq-r18" data-source-group="original" data-source-year="2021"><code class="cq-display-search-key" hidden aria-hidden="true">A08 CQ-R18 郭勇 含氟表面活性剂 氧化胺 fluorinated surfactant 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A08 · 原始论文</span><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0022113921000713" target="_blank" rel="noopener noreferrer">含氟醚链氧化胺的表面性质比较</a></h3><p>Longhao Dai等，含Yong Guo与Qing-Yun Chen；2021；Journal of Fluorine Chemistry 246,109793。 DOI：10.1016/j.jfluchem.2021.109793。</p></article>
+<article id="source-cq-r19" data-source-group="research" data-source-year="2021"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-R19 陈试剂 MFSDA 氟化学方法 Chen&#x27;s reagent Nature Reviews Methods Primers</code><span class="source-kind reference-line-label">A06 · 学术综述</span><h3><a href="https://www.nature.com/articles/s43586-021-00042-1" target="_blank" rel="noopener noreferrer">国际合著方法总览中的1989年原始论文注释</a></h3><p>Robert Britton、Veronique Gouverneur、Jin-Hong Lin等；2021；Nature Reviews Methods Primers 1,47。 DOI：10.1038/s43586-021-00042-1。</p></article>
+<article id="heritage-source-s03" data-source-group="history" data-source-year="2021"><code class="cq-display-search-key" hidden aria-hidden="true">A09 采集工程 博物馆 biography</code><span class="source-kind reference-line-label">A09 · 人物报道</span><h3><a href="https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/bd0292/art/2023/art_e2d76717639749c0a6713c2b08a9971a.html" target="_blank" rel="noopener noreferrer">陈庆云：六十余年研究一种化学元素</a></h3><p>采集工程项目办公室／中国科协创新战略研究院，2021-10-29；中国科学家博物馆。</p></article>
+<article id="source-cq-r15" data-source-group="original" data-source-year="2020"><code class="cq-display-search-key" hidden aria-hidden="true">A08 CQ-R15 郭勇 脱氧氟化 deoxyfluorination 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A08 · 原始论文</span><h3><a href="https://pubs.acs.org/doi/10.1021/acs.orglett.0c03238" target="_blank" rel="noopener noreferrer">带OCF2单元的脱氧氟化试剂</a></h3><p>Shiyu Zhao等，含Yong Guo、Chengying Wu与Qing-Yun Chen；2020；Organic Letters 22(21),8634–8637。 DOI：10.1021/acs.orglett.0c03238。</p></article>
+<article id="source-cq-r16" data-source-group="original" data-source-year="2020"><code class="cq-display-search-key" hidden aria-hidden="true">A08 CQ-R16 刘超 氟磺酰化 fluorosulfonylation 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A08 · 原始论文</span><h3><a href="https://pubs.acs.org/doi/10.1021/acs.orglett.0c00484" target="_blank" rel="noopener noreferrer">芳基重氮盐的铜催化氟磺酰化</a></h3><p>Yongan Liu等，含Qing-Yun Chen与Chao Liu；2020；Organic Letters 22(6),2281–2286。 DOI：10.1021/acs.orglett.0c00484。</p></article>
+<article id="heritage-source-s10" data-source-group="history" data-source-year="2019"><code class="cq-display-search-key" hidden aria-hidden="true">A09 陈庆云 九十华诞 90 birthday academic conference</code><span class="source-kind reference-line-label">A09 · 机构报道</span><h3><a href="https://sioc.cas.cn/xwzx/zhxw/201901/t20190128_5236051.html" target="_blank" rel="noopener noreferrer">上海有机所举办陈庆云院士九十华诞学术报告会</a></h3><p>中国科学院上海有机化学研究所，2019-01-28；党政办。</p></article>
+<article id="source-cq-h10" data-source-group="original" data-source-year="2017"><code class="cq-display-search-key" hidden aria-hidden="true">A08 CQ-H10 氟磺酰化 三氟甲基化 A06 trifluoromethylfluorosulfonylation 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A08 · 原始论文</span><h3><a href="https://doi.org/10.1002/anie.201709663" target="_blank" rel="noopener noreferrer">Trifluoromethylfluorosulfonylation of Unactivated Alkenes Using Readily Available Ag(O₂CCF₂SO₂F) and N-Fluorobenzenesulfonimide</a></h3><p>Yongan Liu 等，含 Qing-Yun Chen；全体作者见论文；2017；Angewandte Chemie International Edition。 DOI：10.1002/anie.201709663。</p></article>
+<article id="source-cq-r14" data-source-group="research" data-source-year="2017"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-R14 陈试剂 MFSDA 三氟甲基化 Chen&#x27;s reagent trifluoromethylation</code><span class="source-kind reference-line-label">A06 · 学术综述</span><h3><a href="https://research.ucc.ie/en/publications/methyl-fluorosulfonyldifluoroacetate-mfsda-an-underutilised-reage/" target="_blank" rel="noopener noreferrer">爱尔兰研究者对MFSDA用途的专题评述</a></h3><p>Sarah L. Clarke、Gerard P. McGlacken；2017；Chemistry – A European Journal 23(6),1219–1230。 DOI：10.1002/chem.201602511。</p></article>
+<article id="source-cq-h23" data-source-group="original" data-source-year="2016"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-H23 刘超 铜盐 三氟甲基化 copper salt trifluoromethylation haloarenes 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A06 · 原始论文</span><h3><a href="https://pubs.rsc.org/en/content/articlehtml/2016/ra/c6ra09011g" target="_blank" rel="noopener noreferrer">含氟铜盐用于卤代芳烃三氟甲基化</a></h3><p>Gang Zhao、Hao Wu、Zhiwei Xiao、Qing-Yun Chen、Chao Liu；2016；RSC Advances 6, 50250–50254。 DOI：10.1039/C6RA09011G。</p></article>
+<article id="source-cq-r13" data-source-group="research" data-source-year="2016"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-R13 陈试剂 MFSDA 卿凤翎 可见光 photoredox</code><span class="source-kind reference-line-label">A06 · 后续研究</span><h3><a href="https://pubs.acs.org/doi/10.1021/acs.orglett.6b02580" target="_blank" rel="noopener noreferrer">陈试剂的可见光自由基二氟烷基化新用途</a></h3><p>Wei Yu、Xiu-Hua Xu、Feng-Ling Qing；2016；Organic Letters 18(19),5130–5133。 DOI：10.1021/acs.orglett.6b02580。</p></article>
+<article id="source-cq-r12" data-source-group="research" data-source-year="2013"><code class="cq-display-search-key" hidden aria-hidden="true">A04 CQ-R12 F-53B F53B 环境 持久性 Cl-PFAES</code><span class="source-kind reference-line-label">A04 · 后续研究</span><h3><a href="https://pubs.acs.org/doi/10.1021/es401525n" target="_blank" rel="noopener noreferrer">F53B的环境出现 持久性与毒性研究</a></h3><p>Siwen Wang等；2013；Environmental Science &amp; Technology 47(18),10163–10170。 DOI：10.1021/es401525n。</p></article>
+<article id="source-cq-h18" data-source-group="research" data-source-year="2010"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-H18 费向树 田伟生 陈试剂 MFSDA 甾体 三氟甲基化 trifluoromethylation steroid OrgSyn 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A06 · 独立复核</span><h3><a href="https://orgsyn.org/demo.aspx?prep=v87p0126" target="_blank" rel="noopener noreferrer">New, convenient route for trifluoromethylation of steroidal molecules</a></h3><p>Xiang-Shu Fei、Wei-Sheng Tian、Kai Ding、Yun Wang、Qing-Yun Chen；2010；Organic Syntheses 87, 126–136。 DOI：10.15227/orgsyn.087.0126。</p></article>
+<article id="source-cq-h22" data-source-group="original" data-source-year="2010"><code class="cq-display-search-key" hidden aria-hidden="true">A08 CQ-H22 含氟离子液体 ionic liquids 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A08 · 原始论文</span><h3><a href="https://doi.org/10.1002/ejic.201000171" target="_blank" rel="noopener noreferrer">Synthesis and Physicochemical Properties of Bis(fluoroalkanesulfon)amide-Based Ionic Liquids</a></h3><p>Cheng-Pan Zhang、Zong-Ling Wang、Qing-Yun Chen、Chun-Tao Zhang、Yu-Cheng Gu、Ji-Chang Xiao；2010；European Journal of Inorganic Chemistry, 3419–3422。 DOI：10.1002/ejic.201000171。</p></article>
+<article id="heritage-source-s09" data-source-group="history" data-source-year="2009"><code class="cq-display-search-key" hidden aria-hidden="true">A09 陈庆云 八十华诞 80 birthday</code><span class="source-kind reference-line-label">A09 · 机构报道</span><h3><a href="https://sioc.cas.cn/cxwh/whhd/200902/t20090220_1747976.html" target="_blank" rel="noopener noreferrer">有机所庆贺陈庆云院士八十华诞</a></h3><p>中国科学院上海有机化学研究所，2009-02-20；党政办公室。</p></article>
+<article id="source-cq-r11" data-source-group="original" data-source-year="2008"><code class="cq-display-search-key" hidden aria-hidden="true">A08 CQ-R11 肖吉昌 氟烷基卟啉 氮错位卟啉 N-confused porphyrins 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A08 · 原始论文</span><h3><a href="https://pubs.rsc.org/en/content/articlelanding/2008/cc/b811831k" target="_blank" rel="noopener noreferrer">Synthesis and reactions of the first fluoroalkylated Ni(II) N-confused porphyrins</a></h3><p>Hua-Wei Jiang、Qing-Yun Chen、Ji-Chang Xiao、Yu-Cheng Gu；2008；Chemical Communications, 5435–5437。 DOI：10.1039/B811831K。</p></article>
+<article id="source-cq-r10" data-source-group="original" data-source-year="2007"><code class="cq-display-search-key" hidden aria-hidden="true">A08 CQ-R10 刘超 沈冬梅 20π 20 pi 异卟啉 非芳香异卟啉 无金属 卟啉 isophlorin nonaromatic porphyrin crystal structure 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A08 · 原始论文</span><h3><a href="https://pubs.acs.org/doi/10.1021/ja070855c" target="_blank" rel="noopener noreferrer">Synthesis and Reactions of 20 π-Electron β-Tetrakis(trifluoromethyl)-meso-tetraphenylporphyrins</a></h3><p>Chao Liu、Dong-Mei Shen、Qing-Yun Chen；2007；J. Am. Chem. Soc. 129(18),5814–5815。 DOI：10.1021/ja070855c。</p></article>
+<article id="source-cq-r09" data-source-group="original" data-source-year="2006"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-R09 二氟卡宾 二氟环丙烯酮 二氢呋喃 difluorocarbene 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A06 · 原始论文</span><h3><a href="https://doi.org/10.1055/s-2006-926266" target="_blank" rel="noopener noreferrer">Difluorocarbene Chemistry: Synthesis of gem-Difluorocyclopropenyl Ketones and gem-Difluorinated Dihydrofurans</a></h3><p>Zhan-Ling Cheng、Qing-Yun Chen；2006；Synlett (3), 478–480。 DOI：10.1055/s-2006-926266。</p></article>
+<article id="catalog-fabulous-fluorine-2006" data-source-group="history" data-source-year="2006"><code class="cq-display-search-key" hidden aria-hidden="true">A06 C&amp;EN CEN 陈庆云 陈试剂 MFSDA trifluoromethylation</code><span class="source-kind reference-line-label">A06 · 学科报道</span><h3><a href="#home-ref-cen-2006">Fabulous Fluorine</a></h3><p>Ann M. Thayer。Chemical &amp; Engineering News，2006年6月5日，84(23)：15–24。DOI：10.1021/cen-v084n023.p015。</p></article>
+<article id="source-cq-h19" data-source-group="original" data-source-year="2005"><code class="cq-display-search-key" hidden aria-hidden="true">A08 CQ-H19 刘超 氟烷基卟啉 定点三氟甲基化 fluoroalkylporphyrins palladium coupling 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A08 · 原始论文</span><h3><a href="https://doi.org/10.1002/ejoc.200500027" target="_blank" rel="noopener noreferrer">Fluoroalkylation of Porphyrins: A Facile Synthesis of Trifluoromethylated Porphyrins by a Palladium-Catalyzed Cross-Coupling Reaction</a></h3><p>Chao Liu、Qing-Yun Chen；2005；European Journal of Organic Chemistry 2005(17), 3680–3686。 DOI：10.1002/ejoc.200500027。</p></article>
+<article id="source-cq-h09" data-source-group="original" data-source-year="2003"><code class="cq-display-search-key" hidden aria-hidden="true">A08 CQ-H09 金利美 曾卓 郭灿城 氟烷基卟啉 direct fluoroalkylation porphyrins 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A08 · 原始论文</span><h3><a href="https://doi.org/10.1021/jo0207269" target="_blank" rel="noopener noreferrer">Fluoroalkylation of Porphyrins: Synthesis and Reactions of β-Fluoroalkyltetraarylporphyrins</a></h3><p>Li-Mei Jin、Zhuo Zeng、Can-Cheng Guo、Qing-Yun Chen；2003；Journal of Organic Chemistry。 DOI：10.1021/jo0207269。</p></article>
+<article id="source-cq-r08" data-source-group="research" data-source-year="2003"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-R08 多比尔 硅酯 TFDA 二氟卡宾 偕二氟环丙烷 difluorocarbene OrgSyn 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A06 · 独立复核</span><h3><a href="https://orgsyn.org/demo.aspx?prep=v80p0172" target="_blank" rel="noopener noreferrer">TFDA制备与应用进入Organic Syntheses</a></h3><p>W. R. Dolbier Jr、F. Tian、J.-X. Duan、Q.-Y. Chen；2003；Organic Syntheses 80,172–176。 DOI：10.15227/orgsyn.080.0172。</p></article>
+<article id="source-cq-h21" data-source-group="original" data-source-year="2002"><code class="cq-display-search-key" hidden aria-hidden="true">A08 CQ-H21 含氟小环 二氟卡宾 A06 difluorocarbene cyclopropenes 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A08 · 原始论文</span><h3><a href="https://doi.org/10.1021/jo020431v" target="_blank" rel="noopener noreferrer">偕二氟碘代环丙烯及其反应</a></h3><p>Wei Xu、Qing-Yun Chen；2002；Journal of Organic Chemistry 67(26), 9421–9427。 DOI：10.1021/jo020431v。</p></article>
+<article id="source-cq-h24" data-source-group="original" data-source-year="2002"><code class="cq-display-search-key" hidden aria-hidden="true">A07 CQ-H24 吴恺 三氟乙基醚 氢氯氟烃 含氟氯代物 HCFC-133a trifluoroethyl ethers 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A07 · 原始论文</span><h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0022113901004699" target="_blank" rel="noopener noreferrer">三氟乙基醚研究</a></h3><p>Kai Wu、Qing-Yun Chen；2002；Journal of Fluorine Chemistry 113, 79–83。 DOI：10.1016/S0022-1139(01)00469-9。</p></article>
+<article id="source-cq-r04" data-source-group="research" data-source-year="2001"><code class="cq-display-search-key" hidden aria-hidden="true">A04 CQ-R04 F-53 铬雾抑制剂 A06 chrome mist suppressant 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A04 · 学术回顾</span><h3><a href="https://sioc-journal.cn/Jwk_yjhx/CN/abstract/abstract325798.shtml" target="_blank" rel="noopener noreferrer">抑铬雾剂F-53的研制带动了有机氟化学的发展</a></h3><p>陈庆云；2001；有机化学 21(11),805–809。</p></article>
+<article id="heritage-source-s07" data-source-group="original" data-source-year="2001"><code class="cq-display-search-key" hidden aria-hidden="true">A07 黄小庭 单电子转移 SET 碳氯键 碳氯键活化 含氟氯代物 single electron transfer C–Cl zero valent nickel 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A07 · 原始论文</span><h3><a href="https://pubmed.ncbi.nlm.nih.gov/11421787/" target="_blank" rel="noopener noreferrer">Nickel(0)-catalyzed fluoroalkylation of alkenes, alkynes, and aromatics with perfluoroalkyl chlorides</a></h3><p>黄小庭、陈庆云，2001；J. Org. Chem.，66(13)：4651–4656。DOI：10.1021/jo010178j。</p></article>
+<article id="source-cq-r07" data-source-group="original" data-source-year="2000"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-R07 多比尔 硅酯 TFDA 二氟卡宾 偕二氟环丙烷 difluorocarbene gem-difluorocyclopropane 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A06 · 原始论文</span><h3><a href="https://pubmed.ncbi.nlm.nih.gov/10814377/" target="_blank" rel="noopener noreferrer">TFDA用于偕二氟环丙烷合成</a></h3><p>F. Tian等，含W. R. Dolbier Jr与Q.-Y. Chen；2000；Organic Letters 2(4),563–564。 DOI：10.1021/ol0055622。</p></article>
+<article id="source-cq-r06" data-source-group="original" data-source-year="1999"><code class="cq-display-search-key" hidden aria-hidden="true">A07 CQ-R06 龙正宇 单电子转移 SET 碳氯键 碳氯键活化 C–Cl 含氟氯代物 single electron transfer DMSO 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A07 · 原始论文</span><h3><a href="https://pubs.acs.org/doi/abs/10.1021/jo9900937" target="_blank" rel="noopener noreferrer">The Activation of Carbon−Chlorine Bonds in Per- and Polyfluoroalkyl Chlorides: DMSO-Induced Hydroperfluoroalkylation of Alkenes and Alkynes with Sodium Dithionite</a></h3><p>Zheng-Yu Long、Qing-Yun Chen；1999；J. Org. Chem. 64(13),4775–4782。 DOI：10.1021/jo9900937。</p></article>
+<article id="source-cq-h17" data-source-group="original" data-source-year="1998"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-H17 费向树 田伟生 陈试剂 MFSDA 甾体 三氟甲基化 trifluoromethylation steroid 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A06 · 原始论文</span><h3><a href="https://doi.org/10.1039/A706552C" target="_blank" rel="noopener noreferrer">New, convenient route for trifluoromethylation of steroidal molecules</a></h3><p>Xiang-Shu Fei、Wei-Sheng Tian、Qing-Yun Chen；1998；Journal of the Chemical Society, Perkin Transactions 1, 1139–1142。 DOI：10.1039/A706552C。</p></article>
+<article id="heritage-source-s05" data-source-group="research" data-source-year="1998"><code class="cq-display-search-key" hidden aria-hidden="true">A05 制冷剂 臭氧层 林永达 CFC refrigerants ozone depletion 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A05 · 学术综述</span><h3><a href="https://manu56.magtech.com.cn/progchem/CN/volumn/volumn_1306.shtml" target="_blank" rel="noopener noreferrer">大气臭氧层破坏和CFCs替代物</a></h3><p>林永达、陈庆云，1998；化学进展，10(2)：228起。</p></article>
+<article id="source-cq-h06" data-source-group="history" data-source-year="1989"><code class="cq-display-search-key" hidden aria-hidden="true">CQ-H06 新华社 人民日报 science publishing</code><span class="source-kind">历史报道</span><h3><a href="https://cn.govopendata.com/renminribao/1989/02/11/3/" target="_blank" rel="noopener noreferrer">国内科技论文谁家最多</a></h3><p>新华社；1989；人民日报，1989-02-11，第3版（第三方转录）。</p></article>
+<article id="source-cq-r05" data-source-group="original" data-source-year="1989"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-R05 陈试剂 陈氏试剂 MFSDA 吴生文 三氟甲基化 氟磺酰二氟乙酸甲酯 Chen reagent Chen&#x27;s reagent methyl fluorosulfonyldifluoroacetate trifluoromethylation 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A06 · 原始论文</span><h3><a href="https://pubs.rsc.org/en/content/articlelanding/1989/c3/c39890000705" target="_blank" rel="noopener noreferrer">Methyl fluorosulphonyldifluoroacetate; a new trifluoromethylating agent</a></h3><p>Qing-Yun Chen、Sheng-Wen Wu；1989；J. Chem. Soc., Chem. Commun.,705–706。 DOI：10.1039/C39890000705。</p></article>
+<article id="source-cq-h16" data-source-group="original" data-source-year="1983"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-H16 含氟磺酸酯 硫氧键 fluorinated sulfonate ester bond cleavage 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A06 · 原始论文</span><h3><a href="https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zylzml0174/art/2023/art_bf002a4c386d49cba0c7fa5c65ad231b.html" target="_blank" rel="noopener noreferrer">全氟和多氟烷基磺酸酯的研究 X. 在亲核取代反应中全氟烷基3-氧杂全氟烷烃磺酸酯的唯一的硫-氧键断裂</a></h3><p>陈庆云、朱士正；1983；化学学报 41(11), 1044–1057。</p></article>
+<article id="source-cq-h03" data-source-group="history" data-source-year="1982"><code class="cq-display-search-key" hidden aria-hidden="true">A04 CQ-H03 F-53 铬雾抑制剂 chrome mist suppressant 人民日报</code><span class="source-kind reference-line-label">A04 · 历史报道</span><h3><a href="https://cn.govopendata.com/renminribao/1982/04/08/3/" target="_blank" rel="noopener noreferrer">上海科技新花</a></h3><p>肖关根；1982；人民日报，1982-04-08，第3版（第三方转录）。</p></article>
+<article id="source-cq-h07" data-source-group="original" data-source-year="1982"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-H07 含氟磺酸酯 硫氧键 碳氧键 fluorinated sulfonate ester bond cleavage 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A06 · 原始论文</span><h3><a href="https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zylzml0174/art/2023/art_af6c81873fd1471a9f3c1957e73d4de9.html" target="_blank" rel="noopener noreferrer">全氟和多氟烷基磺酸的研究 IV. 3-氧杂多氟烷烃磺酸酯的合成及其硫-氧和碳-氧键的断裂</a></h3><p>陈庆云、朱蓉仙、李宗珍、王珊娣、黄维垣；1982；化学学报 40(4), 337–352。</p></article>
+<article id="source-cq-h08" data-source-group="original" data-source-year="1982"><code class="cq-display-search-key" hidden aria-hidden="true">A06 CQ-H08 含氟磺酸酯 硫氧键 fluorinated sulfonate ester bond cleavage 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A06 · 原始论文</span><h3><a href="https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zylzml0174/art/2023/art_c7b5650a0a91477594053980bbbb6dd5.html" target="_blank" rel="noopener noreferrer">全氟和多氟烷基磺酸的研究. 全氟3-氧杂烷烃磺酸酯与亲核试剂反应中的单一的硫-氧键断裂</a></h3><p>陈庆云、朱士正；1982；化学学报 40(7), 670–673。</p></article>
+<article id="source-cq-h13" data-source-group="original" data-source-year="1980"><code class="cq-display-search-key" hidden aria-hidden="true">A02 CQ-H13 偏氟乙烯 含氟单体 氟油 调聚 vinylidene fluoride telomerization 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A02 · 原始论文</span><h3><a href="https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zylzml0174/art/2023/art_a4ee037c94d64df08c3671e611a43589.html" target="_blank" rel="noopener noreferrer">偏氟乙烯与全卤代烷烃的调聚反应及其产物的研究</a></h3><p>陈庆云、马振中、蒋锡夔、张元发、贾世茂；1980；化学学报 38(2), 175–184。</p></article>
+<article id="source-cq-h15" data-source-group="original" data-source-year="1979"><code class="cq-display-search-key" hidden aria-hidden="true">A04 CQ-H15 F-53 铬雾抑制剂 含氟醚磺酸 二氟卡宾 chrome mist suppressant perfluoroalkyl ether sulfonic acids</code><span class="source-kind reference-line-label">A04 · 原始论文</span><h3><a href="https://sioc.cas.cn/kxj/ml/hwy/xscj/202308/t20230823_6866955.html" target="_blank" rel="noopener noreferrer">全氟和多氟烷基磺酸的研究 II. 一些多氟烷基醚磺酸的合成</a></h3><p>全氟磺酸组；1979；化学学报 37，315–324。</p></article>
+<article id="source-cq-h14" data-source-group="original" data-source-year="1978"><code class="cq-display-search-key" hidden aria-hidden="true">A04 CQ-H14 F-53 铬雾抑制剂 含醚全氟磺酸 chrome mist suppressant</code><span class="source-kind reference-line-label">A04 · 原始论文</span><h3><a href="https://sioc.cas.cn/kxj/ml/hwy/xscj/202308/t20230823_6866954.html" target="_blank" rel="noopener noreferrer">Synthesis and Application of Oxa-Perfluoroalkane Sulfonic Acids</a></h3><p>Perfluorosulfonic Acid Group, Shanghai Institute of Organic Chemistry, Academia Sinica；1978；Scientia Sinica 21, 773–782。</p></article>
+<article id="source-cq-h05" data-source-group="original" data-source-year="1977"><code class="cq-display-search-key" hidden aria-hidden="true">A04 CQ-H05 F-53 F-53 铬雾抑制剂 抑铬雾剂 chrome mist suppressant chromium mist suppressor</code><span class="source-kind reference-line-label">A04 · 原始论文</span><h3><a href="https://sioc.cas.cn/kxj/ml/hwy/xscj/202308/t20230823_6866952.html" target="_blank" rel="noopener noreferrer">全氟烷基醚磺酸盐的制备和应用</a></h3><p>上海有机所著录列上海光明电镀厂、中国科学院上海有机化学研究所、江苏省泰州市电化厂。《化学学报》，1977，35：209–220。<a href="topics/f53/index.html#a04-authorship">署名记录</a></p></article>
+<article id="source-pf01" data-source-group="original" data-source-year="1966"><code class="cq-display-search-key" hidden aria-hidden="true">A03 PF01 全氟叔丁基 碘化物 诱导效应 PFtB perfluoro-tert-butyl iodide inductive effect 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A03 · 原始论文</span><h3><a href="https://sioc-journal.cn/Jwk_hxxb/CN/Y1966/V32/I1/18" target="_blank" rel="noopener noreferrer">全氟和多氟型有机化合物的化学特性——全氟叔丁基碘以及全氟烷基的诱导效应顺序</a></h3><p>陈庆云、蒋锡夔、陈秉启、梁梦兰；1966；化学学报 32(1),18–25。</p></article>
+<article id="source-cq-r03" data-source-group="research" data-source-year="1966"><code class="cq-display-search-key" hidden aria-hidden="true">A01 CQ-R03 含氟酮 六氟丙酮 fluorinated ketones carbonyl hexafluoroacetone 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A01 · 学术综述</span><h3><a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.196609471" target="_blank" rel="noopener noreferrer">含氟酮羰基反应的共同综述</a></h3><p>N. P. Gambaryan等，含Chen Ching-yun；1966；Angewandte Chemie International Edition in English 5,947–956。 DOI：10.1002/anie.196609471。</p></article>
+<article id="source-cq-r02" data-source-group="original" data-source-year="1962"><code class="cq-display-search-key" hidden aria-hidden="true">A01 CQ-R02 六氟丙酮 全氟丙酮 hexafluoroacetone perfluoroacetone 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A01 · 原始论文</span><h3><a href="https://link.springer.com/article/10.1007/BF00904766" target="_blank" rel="noopener noreferrer">六氟丙酮的若干反应</a></h3><p>I. I. Knunyants、N. P. Gambaryan、Ch’en Ch’ing-yun、E. M. Rokhlin；1962；Bulletin of the Academy of Sciences of the USSR, Division of Chemical Science 11,633–640。 DOI：10.1007/BF00904766。</p></article>
+<article id="source-cq-h12" data-source-group="original" data-source-year="1960"><code class="cq-display-search-key" hidden aria-hidden="true">A01 CQ-H12 键共轭 bond conjugation hexafluoroisopropylidene malonate 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A01 · 原始论文</span><h3><a href="https://www.mathnet.ru/rus/dan23922" target="_blank" rel="noopener noreferrer">双三氟甲基硝基乙烯及六氟异丙叉丙二酸酯中的键共轭</a></h3><p>Chen Qing-yun、N. P. Gambaryan、I. L. Knuniants；1960；Dokl. Akad. Nauk SSSR 133(5), 1113–1116。</p></article>
+<article id="source-cq-r01" data-source-group="original" data-source-year="1960"><code class="cq-display-search-key" hidden aria-hidden="true">A01 CQ-R01 噁唑酮 恶唑酮 oxazolone hexafluoroisopropylidene 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A01 · 原始论文</span><h3><a href="https://geodesic.mathdoc.fr/item/DAN_1960_134_6_a25/" target="_blank" rel="noopener noreferrer">早期俄文论文中的六氟异丙叉噁唑酮研究</a></h3><p>E. M. Rokhlin、N. P. Gambaryan、Chen Qing-yun、I. L. Knuniants；1960；Doklady Akademii Nauk 134(6),1367–1370。</p></article>
+<article id="cq-display-ref-a01-first" data-source-group="original" data-source-year="1960"><code class="cq-display-search-key" hidden aria-hidden="true">A01 陈庆云 六氟丙酮 六氟丙酮第一报 双酚AF 双酚 AF perfluoroacetone hexafluoroacetone bisphenol AF 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A01 · 原始论文</span><h3><a href="https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n100" target="_blank" rel="noopener noreferrer">Fluorinated ketones—Communication 1. Perfluoroacetone and its reactions with alcohols, organometallic compounds, and compounds containing mobile hydrogen</a></h3><p>I. L. Knunyants、Ch’en Ch’ing-yun（陈庆云）、N. P. Gambaryan，1960；9：647–653。DOI：10.1007/BF00910798。</p></article>
+<article id="source-cq-h02" data-source-group="original" data-source-year="1958"><code class="cq-display-search-key" hidden aria-hidden="true">A01 CQ-H02 双酚AF 双酚 AF 六氟双酚A bisphenol AF hexafluorobisphenol inventor certificate SU117491 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class="source-kind reference-line-label">A01 · 发明说明书</span><h3><a href="https://poleznayamodel.ru/patent/11/117491.html" target="_blank" rel="noopener noreferrer">第117491号发明人证书所附说明书：双（对羟基苯基）六氟丙烷的制备方法</a></h3><p>克鲁扬茨、陈庆云、甘巴里扬；1958（申请）；申请号604379/23；申请日1958-07-19。</p></article>
+<article id="heritage-source-s06" data-source-group="original"><code class="cq-display-search-key" hidden aria-hidden="true">A07 龙正宇 吴恺 含氟氯代物 碳氯键 C–Cl perfluoroalkyl chlorides patent</code><span class="source-kind reference-line-label">A07 · 专利</span><h3><a href="https://sioc.cas.cn/sourcedb/cn/zl/202306/t20230627_6789949.html" target="_blank" rel="noopener noreferrer">从全氟烷基氯制备全氟烷基碘</a></h3><p>中国科学院上海有机化学研究所；专利登记。</p></article>
+<article id="heritage-source-s08" data-source-group="history"><code class="cq-display-search-key" hidden aria-hidden="true">A09 陈庆云 生平照片 photo archive</code><span class="source-kind reference-line-label">A09 · 机构档案</span><h3><a href="https://sioc.cas.cn/dncqy/sptj/" target="_blank" rel="noopener noreferrer">陈庆云院士纪念专题：生平图集</a></h3><p>中国科学院上海有机化学研究所；机构历史图集。</p></article>
+<article id="heritage-source-s11" data-source-group="history"><code class="cq-display-search-key" hidden aria-hidden="true">A09 学术委员会 academic committee</code><span class="source-kind reference-line-label">A09 · 机构档案</span><h3><a href="https://sioc.cas.cn/fncm/overview/committee/" target="_blank" rel="noopener noreferrer">有机氟化学重点实验室历届学术委员会名单</a></h3><p>中国科学院上海有机化学研究所；机构历史名单。</p></article>
+<article id="catalog-chen-memorial" data-source-group="history"><code class="cq-display-search-key" hidden aria-hidden="true">A09 S1 陈庆云 纪念册 陈庆云院士 Qing-Yun Chen memorial</code><span class="source-kind reference-line-label">A09 · 机构档案</span><h3><a href="#source-s1">陈庆云纪念册</a></h3><p>中国科学院上海有机化学研究所，机构纪念资料。</p></article>
         </div>
       </details>
     </section>
@@ -2171,43 +2193,52 @@
   const input = document.getElementById('source-query');
   const count = document.getElementById('source-count');
   const empty = document.getElementById('source-empty');
-  const matchesList = document.getElementById('source-featured-matches');
+  const shortcuts = document.getElementById('source-quick-filters');
+  const buttons = Array.from(shortcuts.querySelectorAll('button'));
   const reading = document.getElementById('reference-reading');
   const summary = reading.querySelector('summary');
-  const records = Array.from(reading.querySelectorAll('article'));
-  const featured = Array.from(document.querySelectorAll('[data-reference-featured]'));
-  const normalize = value => value.normalize('NFKC').toLowerCase().replace(/[‐‑–—−]/g, '-');
+  const fullSummary = summary.textContent;
+  const normalize = value => value.normalize('NFKC').toLowerCase().replace(/[‐‑–—−]/g, '-').trim();
+  const records = Array.from(reading.querySelectorAll('article'), article => ({
+    article,
+    text: normalize(article.textContent),
+  }));
+  let group = '';
 
-  function matches(record, query) {
-    const text = normalize(record.textContent);
-    if (/^f-?53b?$/.test(query)) {
-      return (query.endsWith('b') ? /\bf-?53b\b/ : /\bf-?53\b/).test(text);
-    }
-    return text.includes(query);
+  function matchesTerm(text, term) {
+    if (/^f-?53b$/.test(term)) return /\bf-?53b\b/.test(text);
+    if (/^f-?53$/.test(term)) return /\bf-?53\b/.test(text);
+    return text.includes(term);
   }
 
   function update() {
-    const query = normalize(input.value.trim());
-    const matchingFeatured = query ? featured.filter(record => matches(record, query)) : [];
-    const links = matchingFeatured.map(record => {
-      const item = document.createElement('li');
-      const link = document.createElement('a');
-      link.href = '#' + record.id;
-      link.textContent = record.querySelector('h3').textContent;
-      item.append(link);
-      return item;
-    });
-    matchesList.replaceChildren(...links);
-    matchesList.hidden = !links.length;
-    records.forEach(record => { record.hidden = !matches(record, query); });
-    const matchingRecords = records.filter(record => !record.hidden).length;
-    const resultCount = matchingRecords + links.length;
-    count.hidden = !query;
-    count.textContent = query ? '找到 ' + resultCount + ' 条参考资料' : '';
-    empty.hidden = !query || resultCount > 0;
-    summary.textContent = query ? '匹配的书目' : '浏览完整书目';
-    reading.hidden = Boolean(query) && matchingRecords === 0;
-    if (query) reading.open = matchingRecords > 0;
+    const query = normalize(input.value);
+    const terms = query ? query.split(/\s+/) : [];
+    const filtering = Boolean(terms.length || group);
+    let visible = 0;
+    for (const {article, text} of records) {
+      const matching = (!group || article.dataset.sourceGroup === group) &&
+        terms.every(term => matchesTerm(text, term));
+      article.hidden = !matching;
+      if (matching) visible++;
+    }
+    count.hidden = !filtering;
+    count.textContent = '找到 ' + visible + ' 条参考资料';
+    empty.hidden = !filtering || visible > 0;
+    summary.textContent = filtering ? '浏览匹配书目（' + visible + ' 条）' : fullSummary;
+    reading.hidden = filtering && visible === 0;
+    if (filtering && visible) reading.open = true;
+    for (const button of buttons) {
+      const {sourceGroup, sourceKeyword} = button.dataset;
+      const active = sourceGroup ? sourceGroup === group : normalize(sourceKeyword) === query;
+      button.setAttribute('aria-pressed', String(active));
+    }
+  }
+
+  function reset() {
+    group = '';
+    input.value = '';
+    update();
   }
 
   function revealTarget() {
@@ -2215,22 +2246,27 @@
     try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
     const target = document.getElementById(id);
     if (!target || !reading.contains(target) || target === reading) return;
-    if (reading.hidden || target.closest('article')?.hidden) {
-      input.value = '';
-      update();
-    }
+    if (reading.hidden || target.closest('article')?.hidden) reset();
     reading.open = true;
     target.scrollIntoView();
   }
 
   form.hidden = false;
+  shortcuts.hidden = false;
   input.addEventListener('input', update);
   form.addEventListener('submit', event => { event.preventDefault(); update(); });
   document.getElementById('source-clear').addEventListener('click', () => {
-    input.value = '';
-    update();
+    reset();
     input.focus();
   });
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      const {sourceGroup, sourceKeyword} = button.dataset;
+      if (sourceGroup) group = sourceGroup === group ? '' : sourceGroup;
+      else input.value = normalize(input.value) === normalize(sourceKeyword) ? '' : sourceKeyword;
+      update();
+    });
+  }
   window.addEventListener('hashchange', revealTarget);
   revealTarget();
 })();
@@ -2924,4 +2960,119 @@
   "editorial_review_required": true,
   "source_count": 51
 }
-</script><script>(function(){'use strict';let data;try{data=JSON.parse(document.getElementById('citation-original-data').textContent)}catch(e){return}const byId=new Map(data.sources.map(s=>[s.id,s]));function reference(s){const row=(label,v)=>v===undefined||v===null||v===''?'':label+'：'+(Array.isArray(v)?v.join('、'):v);const view=Object.assign({},s,({"CQ-H01":{"url":"","formal_title":"氟缘笃志：陈庆云传","venue":"中国科学技术出版社，2024年6月第1版，ISBN 978-7-5236-0741-1"},"CQ-H12":{"url":"https://www.mathnet.ru/rus/dan23922"},"CQ-H14":{"url":"https://sioc.cas.cn/kxj/ml/hwy/xscj/202308/t20230823_6866954.html"},"CQ-H18":{"venue":"Organic Syntheses 87, 126–136"},"CQ-R21":{"url":"https://sioc-journal.cn/Jwk_hxxb/CN/10.6023/A23090434"},"CQ-H02":{"authors":"克鲁扬茨、陈庆云、甘巴里扬","year":"1958（申请）","formal_title":"第117491号发明人证书所附说明书：双（对羟基苯基）六氟丙烷的制备方法","venue":"申请号604379/23；申请日1958-07-19"},"CQ-H15":{"formal_title":"全氟和多氟烷基磺酸的研究 II. 一些多氟烷基醚磺酸的合成","venue":"化学学报 37，315–324","url":"https://sioc.cas.cn/kxj/ml/hwy/xscj/202308/t20230823_6866955.html"}})[s.id]||{});return [row('作者',view.authors),row('年份',view.year),row('题名',view.formal_title||view.display_title),row('刊物或出处',view.venue),row('DOI',view.doi),row('网址',view.url)].filter(Boolean).join('\n')}document.querySelectorAll('#public-references article[id^="source-"]').forEach(card=>{const id=card.id.slice(7).toUpperCase(),s=byId.get(id);if(!s)return;const wrap=document.createElement('span'),button=document.createElement('button'),status=document.createElement('span'),ta=document.createElement('textarea'),text=reference(s);wrap.className='copy-control';button.type='button';button.className='copy-button';button.textContent='复制书目';button.setAttribute('aria-label','复制完整书目');status.className='copy-status';status.setAttribute('role','status');ta.readOnly=true;ta.hidden=true;ta.value=text;ta.setAttribute('aria-label','完整书目文本，手动选择复制');button.addEventListener('click',async()=>{try{if(!navigator.clipboard||!navigator.clipboard.writeText)throw Error('不可用');await navigator.clipboard.writeText(text);ta.hidden=true;status.textContent='已复制书目'}catch(e){ta.hidden=false;status.textContent='无法自动复制，请选择下方完整文本并手动复制。';ta.focus();ta.select()}});wrap.append(button,status,ta);card.append(wrap)})})();</script><script>(function(){function revealReading(){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch(e){return}const target=document.getElementById(id);if(!target)return;let node=target;while(node){if(node.tagName==='DETAILS')node.open=true;node=node.parentElement}if(target.matches('details.supporting-record'))target.scrollIntoView()}window.addEventListener('hashchange',revealReading);revealReading()})();</script></body></html>
+</script><script>
+(function () {
+  'use strict';
+  let data;
+  try { data = JSON.parse(document.getElementById('citation-original-data').textContent); } catch { return; }
+  const byId = new Map(data.sources.map(source => [source.id, source]));
+  const supplementary = {
+    "home-ref-chem-2024": {
+      "authors": "刘超、郭勇、肖吉昌（Chao Liu, Yong Guo, Ji-Chang Xiao）",
+      "year": 2024,
+      "formal_title": "The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry",
+      "venue": "Chem 10(1), 7–18",
+      "doi": "10.1016/j.chempr.2023.12.002",
+      "url": "https://doi.org/10.1016/j.chempr.2023.12.002"
+    },
+    "home-ref-cen-2006": {
+      "authors": "Ann M. Thayer",
+      "year": "2006年6月5日",
+      "formal_title": "Fabulous Fluorine",
+      "venue": "Chemical & Engineering News 84(23), 15–24",
+      "doi": "10.1021/cen-v084n023.p015",
+      "url": "https://pubsapp.acs.org/email/cen/html/060606071341.html"
+    },
+    "source-chen-biography-2025": {
+      "authors": "朱晶",
+      "year": 2025,
+      "formal_title": "陈庆云传",
+      "venue": "中国科学技术出版社，「中国因他们而改变」科学家系列丛书第一辑，ISBN 978-7-5236-1367-2",
+      "url": "https://goodbook.nlc.cn/searchResultDetail?id=1233496585100861469&source=home&type=D"
+    }
+  };
+  const displayOverrides = {
+    "CQ-H01": {
+      "url": "",
+      "formal_title": "氟缘笃志：陈庆云传",
+      "venue": "中国科学技术出版社，2024年6月第1版，ISBN 978-7-5236-0741-1"
+    },
+    "CQ-H12": {
+      "url": "https://www.mathnet.ru/rus/dan23922"
+    },
+    "CQ-H14": {
+      "url": "https://sioc.cas.cn/kxj/ml/hwy/xscj/202308/t20230823_6866954.html"
+    },
+    "CQ-H18": {
+      "venue": "Organic Syntheses 87, 126–136"
+    },
+    "CQ-R21": {
+      "url": "https://sioc-journal.cn/Jwk_hxxb/CN/10.6023/A23090434"
+    },
+    "CQ-R25": {
+      "formal_title": "陈试剂的研究进展：从亲核三氟甲基化试剂到多功能氟烷基化试剂",
+      "venue": "化学试剂 48(10), 10–24",
+      "url": "https://hxsj.cbpt.cnki.net/portal/journal/portal/client/paper/ba7ce37c9c853e6aa9553a6d0d353b4e"
+    },
+    "CQ-H02": {
+      "authors": "克鲁扬茨、陈庆云、甘巴里扬",
+      "year": "1958（申请）",
+      "formal_title": "第117491号发明人证书所附说明书：双（对羟基苯基）六氟丙烷的制备方法",
+      "venue": "申请号604379/23；申请日1958-07-19"
+    },
+    "CQ-H15": {
+      "formal_title": "全氟和多氟烷基磺酸的研究 II. 一些多氟烷基醚磺酸的合成",
+      "venue": "化学学报 37，315–324",
+      "url": "https://sioc.cas.cn/kxj/ml/hwy/xscj/202308/t20230823_6866955.html"
+    }
+  };
+
+  function reference(source) {
+    const row = (label, value) => value === undefined || value === null || value === '' ? '' :
+      label + '：' + (Array.isArray(value) ? value.join('、') : value);
+    const view = {...source, ...displayOverrides[source.id]};
+    return [
+      row('作者', view.authors), row('年份', view.year), row('题名', view.formal_title || view.display_title),
+      row('刊物或出处', view.venue), row('DOI', view.doi), row('网址', view.url),
+    ].filter(Boolean).join('\n');
+  }
+
+  document.querySelectorAll('#public-references article[id]').forEach(card => {
+    const source = supplementary[card.id] || byId.get(card.id.replace(/^source-/, '').toUpperCase());
+    if (!source) return;
+    const wrap = document.createElement('span');
+    const button = document.createElement('button');
+    const status = document.createElement('span');
+    const textarea = document.createElement('textarea');
+    const text = reference(source);
+
+    wrap.className = 'copy-control';
+    button.type = 'button';
+    button.className = 'copy-button';
+    button.textContent = '复制书目';
+    button.setAttribute('aria-label', '复制完整书目');
+    status.className = 'copy-status';
+    status.setAttribute('role', 'status');
+    textarea.readOnly = true;
+    textarea.hidden = true;
+    textarea.value = text;
+    textarea.setAttribute('aria-label', '完整书目文本，手动选择复制');
+
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(text);
+        textarea.hidden = true;
+        status.textContent = '已复制书目';
+      } catch {
+        textarea.hidden = false;
+        status.textContent = '无法自动复制，请选择下方完整文本并手动复制。';
+        textarea.focus();
+        textarea.select();
+      }
+    });
+
+    wrap.append(button, status, textarea);
+    card.append(wrap);
+  });
+})();
+</script><script>(function(){function revealReading(){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch(e){return}const target=document.getElementById(id);if(!target)return;let node=target;while(node){if(node.tagName==='DETAILS')node.open=true;node=node.parentElement}if(target.matches('details.supporting-record'))target.scrollIntoView()}window.addEventListener('hashchange',revealReading);revealReading()})();</script></body></html>
