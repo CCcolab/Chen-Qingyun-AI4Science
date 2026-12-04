@@ -1,0 +1,81 @@
+{
+  "schema_version": "157.0",
+  "presentation_id": "PLATFORM-HOME-RESEARCH-LINES-ROUTES-20261204-v157",
+  "publication_kind": "home_research_lines_routes",
+  "previous_presentation_commit": "4f4d0b7574fb4919695988bf547efe5e79397d7f",
+  "changed_html_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v156.json",
+    "sha256": "3ed360899159c1c405928bd047904592cd660f16b6c9368a46d632fbc6acd417",
+    "presentation_id": "PLATFORM-HOME-RESEARCH-LINES-VALIDATION-20261204-v156"
+  },
+  "change_reason": "让专题入口校验使用已核定的编号位置，逐卡检查专题落点及兼容锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "26a0cd4f1269f42e96a956e25360f92cbde1a5e9c6a2502477fbb273951e495e",
+      "old_bytes": 16109,
+      "new_sha256": "c6f81d26d55a870492f67bd9c999f558ec822ab8c9ee8c710c5621359343d32d",
+      "new_bytes": 16306,
+      "edits": [
+        {
+          "old_offset": 3123,
+          "replacement": 0
+        },
+        {
+          "old_offset": 5099,
+          "replacement": 1
+        },
+        {
+          "old_offset": 12634,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "b1fe15c85a3a27d25339aa8e1d4c1eec1c2e58de507b091fcb39fe25c0cfecff",
+      "old_bytes": 23130,
+      "new_sha256": "4292495973bc9b26b743bedaea882c0d6efecccf9f4460c657b74825e9d2ddeb",
+      "new_bytes": 23296,
+      "edits": [
+        {
+          "old_offset": 6941,
+          "replacement": 3
+        },
+        {
+          "old_offset": 18073,
+          "replacement": 4
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "def inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries):\n",
+      "new": "def inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries, *, label_location='heading'):\n"
+    },
+    {
+      "old": "        if not re.match(number+r'\\b', entry.text()) or not valid:\n",
+      "new": "        label = entry.text()\n        if not valid or not label or (label_location == 'heading' and not re.match(number+r'\\b', label)):\n"
+    },
+    {
+      "old": "                    result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries))\n",
+      "new": "                    result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries,\n                                                          label_location=result['label_location']))\n"
+    },
+    {
+      "old": "",
+      "new": "import home_research_lines_routes_publication as home_research_lines_routes\n"
+    },
+    {
+      "old": "                 (home_research_lines_validation, home_research_lines_validation.V155_ADDITIONS))\n",
+      "new": "                 (home_research_lines_validation, home_research_lines_validation.V155_ADDITIONS),\n                 (home_research_lines_routes, home_research_lines_routes.V156_ADDITIONS))\n"
+    }
+  ]
+}

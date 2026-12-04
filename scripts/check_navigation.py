@@ -98,7 +98,7 @@ def destination(site, source, link):
 
 
 
-def inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries):
+def inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries, *, label_location='heading'):
     """Validate the homepage cards that combine the directory and achievement summaries."""
     grid = one((n for n in science.nodes() if 'home-lines-grid' in n.attrs.get('class', '').split()),
                'Research line grid')
@@ -128,7 +128,8 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, major_ent
             valid = path in routes and fragment == number.lower()+'-contributions'
         else:
             valid = path in routes and not fragment
-        if not re.match(number+r'\b', entry.text()) or not valid:
+        label = entry.text()
+        if not valid or not label or (label_location == 'heading' and not re.match(number+r'\b', label)):
             raise ValueError(number+' card heading must link to its own topic or achievement line')
         for ident, owner in LEGACY_ARCHIVES.items():
             if owner == number:
@@ -238,7 +239,8 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                     if science not in set(anchor.ancestors()):
                         raise ValueError(ident+' must remain inside the retained achievement-line preview')
                 if name == 'index.html' and 'home-research-lines' in science.attrs.get('class', '').split():
-                    result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries))
+                    result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries,
+                                                          label_location=result['label_location']))
                     return result
                 nav = one((n for n in science.nodes() if n.tag == 'nav' and n.attrs.get('aria-label') == '八条科研成果线主要贡献'), 'Eight-line achievement navigation')
                 anchors = links(nav)
