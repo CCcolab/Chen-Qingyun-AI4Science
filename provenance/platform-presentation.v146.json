@@ -1,0 +1,91 @@
+{
+  "schema_version": "146.0",
+  "presentation_id": "PLATFORM-HOME-BIOGRAPHY-ALIGNMENT-20261204-v146",
+  "publication_kind": "home_biography_alignment",
+  "previous_presentation_commit": "c48c309704f1b3f0b78a0d0c1c67f6b3dfa29f76",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v145.json",
+    "sha256": "e5bf02dd784d697865ed9f3acfb47f4cb31d08c036427d6466aeef2d14810a59",
+    "presentation_id": "PLATFORM-HOME-BIOGRAPHY-EVENTS-20261204-v145"
+  },
+  "change_reason": "删除首页生平卡的说明书括注和重复故事行，桌面同排卡片等高，保留专题链接与旧故事锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "d818422a4f42c1b96fa5a0f33a05ac747f22da0be073a1ab3f57ba4630bd8ffe",
+      "old_bytes": 216171,
+      "new_sha256": "67fe21769c08ad451f05174005bd2d8029e8dc2441f01c64985721e419747c64",
+      "new_bytes": 215963,
+      "edits": [
+        {
+          "old_offset": 6322,
+          "replacement": 0
+        },
+        {
+          "old_offset": 32145,
+          "replacement": 1
+        },
+        {
+          "old_offset": 33258,
+          "replacement": 2
+        },
+        {
+          "old_offset": 46099,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "4fe7866abe1fe7436d940861ee742917286830e36a28eb2cd8bf031ce180815f",
+      "old_bytes": 21472,
+      "new_sha256": "f5d4aad765a92676042ef9dada2b20dab3f64a1d4e14764d8f4b6ecca3af44fa",
+      "new_bytes": 21630,
+      "edits": [
+        {
+          "old_offset": 6189,
+          "replacement": 4
+        },
+        {
+          "old_offset": 16433,
+          "replacement": 5
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": ".home-biography-grid{align-items:start;margin:0;padding:0;list-style:none}\n",
+      "new": ".home-biography-grid{align-items:stretch;margin:0;padding:0;list-style:none}\n"
+    },
+    {
+      "old": "            <li><span class=\"home-biography-date\">1958—1959年</span><span class=\"home-biography-event\">与克鲁扬茨、甘巴里扬合作制得<a href=\"topics/early-fluoroketones/index.html#record-inventor-certificate\"><strong>双酚 AF</strong>（第117491号说明书）</a>。</span></li>\n",
+      "new": "            <li><span class=\"home-biography-date\">1958—1959年</span><span class=\"home-biography-event\">与克鲁扬茨、甘巴里扬合作制得<a href=\"topics/early-fluoroketones/index.html#record-inventor-certificate\"><strong>双酚 AF</strong></a>。</span></li>\n"
+    },
+    {
+      "old": "          <p class=\"home-story-links\"><span class=\"home-story-label\">延伸故事</span> <a id=\"heritage-story-st17\" href=\"people/stories/index.html#stories-st17\">在丹娘和克鲁扬茨身边学习</a></p>\n",
+      "new": ""
+    },
+    {
+      "old": "          <p class=\"home-story-links\"><span class=\"home-story-label\">延伸故事</span> <a href=\"people/stories/index.html#stories-st17\">在丹娘和克鲁扬茨身边学习</a></p>\n",
+      "new": "          <p class=\"home-story-links\"><span class=\"home-story-label\">延伸故事</span> <a id=\"heritage-story-st17\" href=\"people/stories/index.html#stories-st17\">在丹娘和克鲁扬茨身边学习</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "import home_biography_alignment_publication as home_biography_alignment\n"
+    },
+    {
+      "old": "                 (home_biography_events, home_biography_events.V144_ADDITIONS))\n",
+      "new": "                 (home_biography_events, home_biography_events.V144_ADDITIONS),\n                 (home_biography_alignment, home_biography_alignment.V145_ADDITIONS))\n"
+    }
+  ]
+}

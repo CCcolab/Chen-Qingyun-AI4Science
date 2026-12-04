@@ -100,6 +100,7 @@ import home_platform_removal_publication as home_platform_removal
 import echo_chronology_publication as echo_chronology
 import citation_chronology_publication as citation_chronology
 import home_biography_events_publication as home_biography_events
+import home_biography_alignment_publication as home_biography_alignment
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -259,7 +260,8 @@ def _previous(root):
                  (home_platform_removal, home_platform_removal.V141_ADDITIONS),
                  (echo_chronology, echo_chronology.V142_ADDITIONS),
                  (citation_chronology, citation_chronology.V143_ADDITIONS),
-                 (home_biography_events, home_biography_events.V144_ADDITIONS))
+                 (home_biography_events, home_biography_events.V144_ADDITIONS),
+                 (home_biography_alignment, home_biography_alignment.V145_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
