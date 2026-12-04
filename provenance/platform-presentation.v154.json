@@ -1,0 +1,149 @@
+{
+  "schema_version": "154.0",
+  "presentation_id": "PLATFORM-MAJOR-CARD-REFINEMENT-20261204-v154",
+  "publication_kind": "major_card_refinement",
+  "previous_presentation_commit": "eca7b7561bf9bc99ccf0639e91f7aa3f6dbc4122",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v153.json",
+    "sha256": "ea128fdab3433dd824f340de07dccd5c4fab21003a5363f173475a186fdbc6f2",
+    "presentation_id": "PLATFORM-ACHIEVEMENT-ECHO-COMPACT-20261204-v153"
+  },
+  "change_reason": "统一首页和成果汇总页四项成就的顺序及正文，补明甲酯的铜催化用途并采用20π非芳香异卟啉名称，保留原有跳转。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "4ce37b6e5e0a17fcc8466662fb6ce1406574219d496a439559e4889047fad3fa",
+      "old_bytes": 218986,
+      "new_sha256": "934353b895caf7b207db3cea9b4f3de9bac9a336c58f13d01a872cd44870ab67",
+      "new_bytes": 218930,
+      "edits": [
+        {
+          "old_offset": 22266,
+          "replacement": 0
+        },
+        {
+          "old_offset": 23193,
+          "replacement": 1
+        },
+        {
+          "old_offset": 23794,
+          "replacement": 2
+        },
+        {
+          "old_offset": 24790,
+          "replacement": 3
+        },
+        {
+          "old_offset": 25435,
+          "replacement": 4
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "538294f03c389a0c7055500250801475f1b0565e0e3210a94daa1c7c3e919f79",
+      "old_bytes": 68867,
+      "new_sha256": "08d2cfd52950eee44cf8afe22e4959ac98fcf686058b07b870cc0bca6aa7597b",
+      "new_bytes": 68752,
+      "edits": [
+        {
+          "old_offset": 15789,
+          "replacement": 5
+        },
+        {
+          "old_offset": 16726,
+          "replacement": 6
+        },
+        {
+          "old_offset": 17216,
+          "replacement": 7
+        },
+        {
+          "old_offset": 18310,
+          "replacement": 8
+        },
+        {
+          "old_offset": 19017,
+          "replacement": 9
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "305bfa149354a22ba355f4a2829d3b262b8f2d4efd91e07da7417042c31245b3",
+      "old_bytes": 22620,
+      "new_sha256": "255ec364bc852d0ebc6f58a85faa802adc4c14d4e73333358c0d556f622a907e",
+      "new_bytes": 22766,
+      "edits": [
+        {
+          "old_offset": 6707,
+          "replacement": 10
+        },
+        {
+          "old_offset": 17575,
+          "replacement": 11
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "        <p>陈庆云带领研究组自主研制含醚键的铬雾抑制剂，与实验厂、电镀厂合作推进试制和应用。研制中的含氟中间体也带动了基础研究。1982年展览资料记载已有985个使用单位，同年10月，项目获国家发明奖三等奖和上海市重大科研成果奖一等奖。</p>\n",
+      "new": "        <p>陈庆云带领研究组自主研制含醚键铬雾抑制剂，联合实验厂、电镀厂试制推广。1982年展览资料载有985个使用单位，10月项目获国家发明奖三等奖、上海市重大科研成果奖一等奖。含氟中间体带动基础研究。</p>\n"
+    },
+    {
+      "old": "        <p>陈庆云与合作者从含氟磺酸酯研究发展出两种合成试剂。1989年报道的甲酯 MFSDA 后来被称为“陈试剂”，用于引入三氟甲基。2000年报道的硅酯 TFDA 提供二氟卡宾，使部分缺电子烯烃也能生成含氟三元环。</p>\n",
+      "new": "        <p>陈庆云与合作者从含氟磺酸酯研究发展出两种试剂。1989年报道的甲酯 MFSDA 后称“陈试剂”，可在铜催化下引入三氟甲基。2000年报道的硅酯 TFDA 提供二氟卡宾，使部分缺电子烯烃也能生成含氟三元环。</p>\n"
+    },
+    {
+      "old": "      <article class=\"major-achievement-card\" id=\"major-achievement-porphyrins\">\n        <h3><a href=\"topics/fluoroporphyrins/index.html#fluoroalkylporphyrins\">氟烷基卟啉</a></h3>\n        <p>陈庆云与合作者在已成环的卟啉上直接引入氟烷基，再用偶联控制三氟甲基的取代位置和数量。2007年，团队从含四个三氟甲基的铜卟啉出发，分离出无中心金属的20π非芳香二氢卟啉，并测定了它的单晶结构。</p>\n        <ul class=\"major-achievement-links\">\n          <li><a href=\"topics/fluoroporphyrins/index.html#topic-fluoroporphyrins\">直接氟烷基化与定点取代</a></li>\n          <li><a href=\"topics/fluoroporphyrins/index.html#a08-representative-study\">20π非芳香大环的分离与表征</a></li>\n        </ul>\n      </article>\n",
+      "new": ""
+    },
+    {
+      "old": "        <p>陈庆云与合作者从溶剂效应出发，用金属、亲核试剂、氧化剂和光照发展多种氟烷基化方法，后续拓展到部分较难反应的含氟氯代物。陈庆云主持的项目获1989年度国家自然科学奖二等奖。</p>\n",
+      "new": "        <p>陈庆云与合作者从溶剂效应出发，用金属、亲核试剂、氧化剂和光照发展多种氟烷基化方法，并拓展到部分较难反应的含氟氯代物。他主持的单电子转移项目获1989年度国家自然科学奖二等奖。</p>\n"
+    },
+    {
+      "old": "",
+      "new": "        </ul>\n      </article>\n      <article class=\"major-achievement-card\" id=\"major-achievement-porphyrins\">\n        <h3><a href=\"topics/fluoroporphyrins/index.html#fluoroalkylporphyrins\">氟烷基卟啉</a></h3>\n        <p>陈庆云与合作者在卟啉环上直接引入氟烷基，再用偶联控制三氟甲基的取代位置和数量。2007年，团队从含四个三氟甲基的铜卟啉出发，分离出无中心金属的20π 非芳香异卟啉，并测定了它的单晶结构。</p>\n        <ul class=\"major-achievement-links\">\n          <li><a href=\"topics/fluoroporphyrins/index.html#topic-fluoroporphyrins\">直接氟烷基化与定点取代</a></li>\n          <li><a href=\"topics/fluoroporphyrins/index.html#a08-representative-study\">20π非芳香大环的分离与表征</a></li>\n"
+    },
+    {
+      "old": "<p>陈庆云带领研究组研制含醚键的F-53铬雾抑制剂，与实验厂、电镀厂协作，将抑雾剂从分子设计和合成推进到工厂试制、扩大试验与现场应用。研究过程中得到的含氟中间体，还为后续基础化学提供了原料。1982年10月，F-53研制项目获国家发明奖三等奖和上海市重大科研成果奖一等奖。</p>\n",
+      "new": "<p>陈庆云带领研究组自主研制含醚键铬雾抑制剂，联合实验厂、电镀厂试制推广。1982年展览资料载有985个使用单位，10月项目获国家发明奖三等奖、上海市重大科研成果奖一等奖。含氟中间体带动基础研究。</p>\n"
+    },
+    {
+      "old": "<p>陈庆云与合作者在1989年用甲酯MFSDA引入三氟甲基，后来这种甲酯被称为“陈试剂”。2000年的合作发展了硅酯TFDA，使二氟卡宾能在部分缺电子烯烃上构建偕二氟环丙烷。</p>\n",
+      "new": "<p>陈庆云与合作者从含氟磺酸酯研究发展出两种试剂。1989年报道的甲酯 MFSDA 后称“陈试剂”，可在铜催化下引入三氟甲基。2000年报道的硅酯 TFDA 提供二氟卡宾，使部分缺电子烯烃也能生成含氟三元环。</p>\n"
+    },
+    {
+      "old": "<article class=\"major-achievement-card\" id=\"major-achievement-porphyrins\"><h3><a href=\"../topics/fluoroporphyrins/index.html#fluoroalkylporphyrins\">氟烷基卟啉</a></h3>\n<p class=\"major-formula\">直接氟烷基化 · 20π非芳香大环</p>\n<p>陈庆云与合作者从已有卟啉出发，在环上直接引入氟烷基，又用偶联控制三氟甲基的取代位置和数量。由这类方法制得的含氟铜卟啉，为后来分离并表征20π非芳香大环提供了具体研究对象。</p>\n<p class=\"major-line\"><a href=\"../topics/fluoroporphyrins/index.html#topic-fluoroporphyrins\">卟啉的直接氟烷基化与定点取代</a> · <a href=\"../topics/fluoroporphyrins/index.html#a08-representative-study\">分离并表征20π非芳香大环</a> · <a href=\"#line-a08\">所属成果线 A08（交叉研究与晚年拓展）</a></p></article>\n",
+      "new": ""
+    },
+    {
+      "old": "<p>陈庆云与合作者研究怎样让含氟卤代物参与成键。金属和氧化剂开辟了烯烃加成途径，亲核试剂和光照分别用于取代与吡啶环氟烷基化。团队后来把部分较难反应的含氟氯代物也用于合成。陈庆云主持的相关项目获1989年度国家自然科学奖二等奖。</p>\n",
+      "new": "<p>陈庆云与合作者从溶剂效应出发，用金属、亲核试剂、氧化剂和光照发展多种氟烷基化方法，并拓展到部分较难反应的含氟氯代物。他主持的单电子转移项目获1989年度国家自然科学奖二等奖。</p>\n"
+    },
+    {
+      "old": "",
+      "new": "<article class=\"major-achievement-card\" id=\"major-achievement-porphyrins\"><h3><a href=\"../topics/fluoroporphyrins/index.html#fluoroalkylporphyrins\">氟烷基卟啉</a></h3>\n<p class=\"major-formula\">直接氟烷基化 · 20π 非芳香异卟啉</p>\n<p>陈庆云与合作者在卟啉环上直接引入氟烷基，再用偶联控制三氟甲基的取代位置和数量。2007年，团队从含四个三氟甲基的铜卟啉出发，分离出无中心金属的20π 非芳香异卟啉，并测定了它的单晶结构。</p>\n<p class=\"major-line\"><a href=\"../topics/fluoroporphyrins/index.html#topic-fluoroporphyrins\">卟啉的直接氟烷基化与定点取代</a> · <a href=\"../topics/fluoroporphyrins/index.html#a08-representative-study\">分离并表征20π非芳香大环</a> · <a href=\"#line-a08\">所属成果线 A08（交叉研究与晚年拓展）</a></p></article>\n"
+    },
+    {
+      "old": "",
+      "new": "import major_card_refinement_publication as major_card_refinement\n"
+    },
+    {
+      "old": "                 (achievement_echo_compact, achievement_echo_compact.V152_ADDITIONS))\n",
+      "new": "                 (achievement_echo_compact, achievement_echo_compact.V152_ADDITIONS),\n                 (major_card_refinement, major_card_refinement.V153_ADDITIONS))\n"
+    }
+  ]
+}
