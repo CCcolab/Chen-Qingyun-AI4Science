@@ -1,0 +1,125 @@
+{
+  "schema_version": "148.0",
+  "presentation_id": "PLATFORM-A01-CHRONOLOGY-20261204-v148",
+  "publication_kind": "a01_chronology",
+  "previous_presentation_commit": "ec9b4e29cace948cbb0be6d5b3e82171f732576f",
+  "changed_html_paths": [
+    "index.html",
+    "topics/early-fluoroketones/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v147.json",
+    "sha256": "6b610f9867f331fde2fe89b9ab914f2d40a65315e8ccc34c8070ecd8c7bc9200",
+    "presentation_id": "PLATFORM-HOME-BIOGRAPHY-COPY-20261204-v147"
+  },
+  "change_reason": "区分双酚AF实验与文书日期、第一报投稿与刊载日期，让首页两条A01链接直达可见出处。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "90bd5d205c880319dc8148eb228e40846d07061e1fafb8a8275cfadc2d163c62",
+      "old_bytes": 216802,
+      "new_sha256": "dd6e36eb25d218b75a18b30dd9f1315317719d6bfd5b6ed0bb46ac6ebfe35948",
+      "new_bytes": 216845,
+      "edits": [
+        {
+          "old_offset": 32277,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/index.html",
+      "old_sha256": "608343aecf7c01f57221a9d5f77c7c5a648aa57b31bf31bbf23a3218f48c88b3",
+      "old_bytes": 255553,
+      "new_sha256": "e90a931d5ddfd60a661cc706002a1835f9f7a58e30944b35b75c53d538c25260",
+      "new_bytes": 256808,
+      "edits": [
+        {
+          "old_offset": 28955,
+          "replacement": 1
+        },
+        {
+          "old_offset": 29273,
+          "replacement": 2
+        },
+        {
+          "old_offset": 31983,
+          "replacement": 3
+        },
+        {
+          "old_offset": 32869,
+          "replacement": 4
+        },
+        {
+          "old_offset": 36424,
+          "replacement": 5
+        },
+        {
+          "old_offset": 89871,
+          "replacement": 6
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "37a1e4c3e6b823c6bb39f77413d3caad168a6ba49fb7adc3b7bc1dc8a9afa412",
+      "old_bytes": 21768,
+      "new_sha256": "a18d415fa4e210e58eee228c9cc47db4d0ef84ad3cbeb5778dc76e88fcc1d2d6",
+      "new_bytes": 21886,
+      "edits": [
+        {
+          "old_offset": 6323,
+          "replacement": 7
+        },
+        {
+          "old_offset": 16733,
+          "replacement": 8
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "            <li><span class=\"home-biography-date\">1958—1959年</span><span class=\"home-biography-event\">制得<a href=\"topics/early-fluoroketones/index.html#record-inventor-certificate\"><strong>双酚 AF</strong></a>（与克鲁扬茨、甘巴里扬合作）。</span></li>\n            <li><time class=\"home-biography-date\" datetime=\"1960\">1960年</time><span class=\"home-biography-event\">发表<a href=\"topics/early-fluoroketones/index.html#a01-first-report\"><strong>六氟丙酮第一报</strong></a>（与导师合著）。</span></li>\n",
+      "new": "            <li><span class=\"home-biography-date\">1958—1959年</span><span class=\"home-biography-event\"><a href=\"topics/early-fluoroketones/index.html#record-inventor-certificate\"><strong>双酚 AF 制备方法</strong></a>于1958年申请，1959年获苏联发明人证书。</span></li>\n            <li><time class=\"home-biography-date\" datetime=\"1960-04\">1960年</time><span class=\"home-biography-event\">4月发表<a href=\"topics/early-fluoroketones/index.html#a01-first-report\"><strong>六氟丙酮第一报</strong></a>（与克鲁扬茨、甘巴里扬合著）。</span></li>\n"
+    },
+    {
+      "old": "<details class=\"cq-original-reading\"><summary>更多原文阅读：第一报反应、双酚原报字段与第117491号文书</summary><article id=\"a01-first-report\"><span class=\"status\">A01（全氟酮化学：六氟丙酮与双酚AF） · 原论文核读</span>\n",
+      "new": "<article id=\"a01-first-report\"><span class=\"status\">A01（全氟酮化学：六氟丙酮与双酚AF） · 原论文核读</span>\n"
+    },
+    {
+      "old": "\n\n",
+      "new": "<p>克鲁扬茨、陈庆云、甘巴里扬共同署名。英译本第647页记载原稿于1958年7月26日提交，俄文原刊载于1960年4月第4期，第686—692页。英译本载于第9卷第647—653页。</p>\n<p><a href=\"https://link.springer.com/article/10.1007/BF00910798\">出版社题录与摘要</a> · <a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n100\">馆藏英译本首页</a></p>\n<details class=\"cq-original-reading\"><summary>展开第一报的反应与产物</summary>\n"
+    },
+    {
+      "old": "<p>双酚XI、XII与说明书的原报字段，见下列文献对照；代表结果见本页详读。</p></article>\n",
+      "new": "<p>双酚XI、XII与说明书的原报字段，见下列文献对照；代表结果见本页详读。</p>\n</details></article>\n"
+    },
+    {
+      "old": "",
+      "new": "<details class=\"cq-original-reading\"><summary>双酚 AF 实验数据与共同署名</summary>\n"
+    },
+    {
+      "old": "<article id=\"record-inventor-certificate\"><h2>第117491号发明人证书与附属说明书</h2><p>第117491号发明人证书所附说明书以双（对羟基苯基）六氟丙烷制备方法为对象，由克鲁扬茨、陈庆云、甘巴里扬共同署名。说明书的投料与产物记录，和第一报中的XI分别保留。</p></article>\n<span id=\"A01-HIST-COOP-01\" class=\"cq-legacy-anchor\" aria-hidden=\"true\"></span></details><article id=\"a01-history-cooperation\"><h2>共同研究与尊重贡献</h2><p>研究中的合作也体现在署名与讨论中。</p><section id=\"A01-HIST-COOP-02\"><h3>把合作者贡献留在署名中</h3><p>克鲁扬茨支持陈庆云在共轭衍生物论文中首署，陈庆云也坚持保留甘巴里扬的贡献。133卷论文最终署名依次为陈庆云、甘巴里扬、克鲁扬茨。</p></section><section id=\"A01-HIST-COOP-03\"><h3>严谨要求与平等讨论</h3><p>严格要求与平等讨论并行，构成陈庆云早期研究训练的重要经验。</p></section><h3>后续技术文献中的明确引用</h3><p>1983年公开的EP0054227B1在前言回引上述1960论文及双酚路线。</p><p>该专利的引用属于后续技术文献记录，不能据此推定现今工业采用范围或裁定优先权。</p></article><div id=\"a01-historical-gaps\"></div>\n",
+      "new": "<span id=\"A01-HIST-COOP-01\" class=\"cq-legacy-anchor\" aria-hidden=\"true\"></span></details>\n<article id=\"record-inventor-certificate\">\n<h2>双酚 AF 与第117491号发明人证书</h2>\n<p>克鲁扬茨、陈庆云、甘巴里扬共同署名。《氟缘笃志：陈庆云传》第28页叙述了双酚 AF 制备实验，说明书载有制备实例，第一报也记录了化合物 XI 的制备。现有资料未注明这些实验的实施日期。</p>\n<dl>\n<dt><strong>申请与优先权</strong></dt><dd>附属说明书载申请日为1958年7月19日，申请号604379/23。传记第29页图3-4的证书书影载优先权日同为1958年7月19日。</dd>\n<dt><strong>国家登记</strong></dt><dd>证书书影载1958年11月20日登记。</dd>\n<dt><strong>获证年份与日期异文</strong></dt><dd>传记第28页记1959年获证，证书书影也落款1959年。书影日期可读作2月18日，传记第123页附录条目[1]列作2月19日，具体颁发日待原件核定。</dd>\n</dl>\n<p><a href=\"https://poleznayamodel.ru/patent/11/117491.html\">第117491号附属说明书（第三方镜像）</a> · <a href=\"#a01-historical-sources\">传记与论文出处</a></p>\n</article>\n<article id=\"a01-history-cooperation\"><h2>共同研究与尊重贡献</h2><p>研究中的合作也体现在署名与讨论中。</p><section id=\"A01-HIST-COOP-02\"><h3>把合作者贡献留在署名中</h3><p>克鲁扬茨支持陈庆云在共轭衍生物论文中首署，陈庆云也坚持保留甘巴里扬的贡献。133卷论文最终署名依次为陈庆云、甘巴里扬、克鲁扬茨。</p></section><section id=\"A01-HIST-COOP-03\"><h3>严谨要求与平等讨论</h3><p>严格要求与平等讨论并行，构成陈庆云早期研究训练的重要经验。</p></section><h3>后续技术文献中的明确引用</h3><p>1983年公开的EP0054227B1在前言回引上述1960论文及双酚路线。</p><p>该专利的引用属于后续技术文献记录，不能据此推定现今工业采用范围或裁定优先权。</p></article><div id=\"a01-historical-gaps\"></div>\n"
+    },
+    {
+      "old": "<h3>原始材料核读范围</h3><p>已取得并由AI核读1960年133卷p.1113–1116及134卷p.1367–1370，两篇各4页、共8页；专业原文核校与结构转录签认仍待补。第117491号已取得一页说明书扫描，授予证书正页仍未取得，不以该扫描补写1959年授予落款。尚未完成系统查新，不声明首次。</p>\n",
+      "new": "<h3>原始材料核读范围</h3><p>已取得并由AI核读1960年133卷p.1113–1116及134卷p.1367–1370，两篇各4页、共8页；专业原文核校与结构转录签认仍待补。第117491号有一页附属说明书扫描。证书日期另见<a href=\"#record-inventor-certificate\">传记第29页图3-4书影核读</a>。尚未完成系统查新，不声明首次。</p>\n"
+    },
+    {
+      "old": "",
+      "new": "import a01_chronology_publication as a01_chronology\n"
+    },
+    {
+      "old": "                 (home_biography_copy, home_biography_copy.V146_ADDITIONS))\n",
+      "new": "                 (home_biography_copy, home_biography_copy.V146_ADDITIONS),\n                 (a01_chronology, a01_chronology.V147_ADDITIONS))\n"
+    }
+  ]
+}
