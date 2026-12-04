@@ -15,7 +15,7 @@
 :is(.major-achievements,.home-biography,.home-research-lines) :is(h2,h3){font-family:inherit;line-height:1.35}
 :is(.major-achievements,.home-biography,.home-research-lines) h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}
 .major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.major-achievement-card,.home-biography-phase,.home-line-card{min-width:0;padding:12px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;overflow-wrap:anywhere}
+.major-achievement-card,.home-biography-phase,.home-heritage-card,.home-line-card{min-width:0;padding:12px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;overflow-wrap:anywhere}
 .major-achievement-card,.home-line-card,.home-line-body{display:flex;flex-direction:column;margin:0}
 .home-line-body{flex:1}
 .major-achievement-card h3{margin:0 0 .35em;font-size:var(--home-card-title-size)}
@@ -43,16 +43,23 @@
 .home-biography :is(#biography,#timeline){scroll-margin-top:24px}
 .home-biography-heritage{margin-top:1.25rem;padding-top:1rem;border-top:1px solid #d6e0d9}
 .home-biography-heritage>h3{font-size:1.28rem;margin-bottom:.7rem}
-.home-book-feature{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.85fr);gap:.5rem 1.1rem;align-items:start;margin-top:1.25rem;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;scroll-margin-top:24px}
+.home-book-feature{display:grid;grid-template-columns:84px minmax(0,1fr);gap:.75rem 1.1rem;align-items:start;margin-top:1.25rem;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;scroll-margin-top:24px}
+.home-book-cover{width:84px;margin:0}
+.home-book-cover img{display:block;width:100%;height:auto;border:1px solid #d6e0d9;border-radius:3px;box-shadow:0 2px 4px #183a3426}
+.home-book-cover figcaption{margin-top:.3rem;color:#506660;font-size:.7rem;line-height:1.35;text-align:center}
 .home-book-feature p{margin:0}
 .home-book-feature .home-book-label{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}
 .home-book-feature .home-book-meta{font-size:.88rem;color:#344e48}
-.home-book-feature .home-biography-nav{margin-top:.4rem}
-@media(max-width:640px){.home-book-feature{grid-template-columns:minmax(0,1fr)}}
-.home-heritage-grid{gap:12px 22px}
+.home-book-feature .home-book-description{margin-top:.4rem}
+.home-book-feature .home-biography-nav{margin-top:.65rem}
+@media(max-width:480px){.home-book-feature{column-gap:.75rem}.home-book-content{display:contents}.home-book-heading{align-self:center}.home-book-copy{grid-column:1/-1}}
+.home-heritage-grid{align-items:stretch}
+.home-heritage-card{display:flex;flex-direction:column;padding-block:14px}
+.home-heritage-card .home-story-links{margin-bottom:.65rem}
+.home-heritage-card .home-heritage-action{margin-top:auto}
+.home-heritage-story{display:inline-flex;gap:.4rem;white-space:nowrap}
 .home-heritage-grid h4{margin:0 0 .45em;font:700 var(--home-card-title-size)/1.35 var(--home-section-font)}
 .home-biography a{color:#155d55;text-underline-offset:.18em}
-.home-heritage-grid p+p{margin-top:.6rem}
 .home-biography-nav,.home-lines-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin:1rem 0 0;font-size:.9rem}
 .home-line-alias{display:block;scroll-margin-top:24px}
 @media(min-width:1080px){.home-lines-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -271,42 +278,57 @@
       </ol>
     </section>
     <!-- HERITAGE_LIFE_END -->
-    <p class="home-biography-source">生平年份见<a href="#source-cq-h01">《氟缘笃志：陈庆云传》</a>第112—122页年表。1992年整机试用见第57—58页，论文年份见各专题原刊。</p>
+    <p class="home-biography-source">注：生平与大事年份据<a href="#source-cq-h01">《氟缘笃志：陈庆云传》</a>年表及各专题原刊整理。</p>
     <section class="home-biography-heritage" aria-labelledby="home-biography-heritage-title">
       <h3 id="home-biography-heritage-title">学术传承与学科服务</h3>
       <div class="home-heritage-grid">
-        <article>
+        <article class="home-heritage-card">
           <h4>从实验训练到独立研究</h4>
-          <p>1984年获批为博士生导师。陈先生鼓励学生自己选题、带着谱图和解释来讨论，并要求学生独立起草论文，再一起修改。</p>
-          <p><a href="people/index.html#a09-representative-study">了解学生培养</a></p>
-          <p class="home-story-links"><span class="home-story-label">延伸故事</span> <a id="heritage-story-st05" href="people/stories/index.html#stories-st05">让学生自己选题</a> <a id="heritage-story-st07" href="people/stories/index.html#stories-st07">师生一起读文献、做研究</a> <a id="heritage-story-st14" href="people/stories/index.html#stories-st14">让学生写稿并指导修改</a> <a id="heritage-story-st22" href="people/stories/index.html#stories-st22">伯顿来信谈学生的研究训练</a></p>
+          <p>1984年获批为博士生导师，曾获中国科学院优秀研究生导师称号。他鼓励学生自主选题，带着谱图和自己的解释参加讨论，并独立起草论文，再由师生共同修改。</p>
+          <p class="home-story-links">
+            <span class="home-story-label">延伸故事</span>
+            <a id="heritage-story-st05" href="people/stories/index.html#stories-st05">自主选题</a>
+            <span class="home-heritage-story"><span aria-hidden="true">·</span> <a id="heritage-story-st07" href="people/stories/index.html#stories-st07">文献与实验讨论</a></span>
+            <span class="home-heritage-story"><span aria-hidden="true">·</span> <a id="heritage-story-st14" href="people/stories/index.html#stories-st14">春节改稿</a></span>
+            <span class="home-heritage-story"><span aria-hidden="true">·</span> <a id="heritage-story-st22" href="people/stories/index.html#stories-st22">伯顿谈研究训练</a></span>
+          </p>
+          <p class="home-heritage-action"><a href="people/index.html#a09-representative-study">了解育人与传承专题 →</a></p>
         </article>
-        <article>
-          <h4>通过期刊和会议推动学术交流</h4>
-          <p>1993年起担任《有机化学》主编。他通过期刊编辑和学术会议组织同行交流，也与国外同行讨论论文和研究方法。</p>
-          <p><a href="people/index.html#a09-service">了解学科服务与交流</a></p>
-          <p class="home-story-links"><span class="home-story-label">延伸故事</span> <a href="people/stories/index.html#stories-st20">在杜邦与 3M 介绍 F-53 研究</a> <a id="heritage-story-st24" href="people/stories/index.html#stories-st24">宇根山健治贺信里的研究线索</a></p>
+        <article class="home-heritage-card">
+          <h4>以期刊与国际会议服务学科</h4>
+          <p>1993年起担任《有机化学》主编，曾任国际纯粹与应用化学联合会（IUPAC）有机化学命名委员会中国国家代表。2005年担任在上海举行的第17届国际氟化学会议主席。</p>
+          <p class="home-story-links">
+            <span class="home-story-label">延伸故事</span>
+            <a href="people/stories/index.html#stories-st20">在杜邦与 3M 介绍 F-53</a>
+            <span class="home-heritage-story"><span aria-hidden="true">·</span> <a id="heritage-story-st24" href="people/stories/index.html#stories-st24">宇根山健治致贺来信</a></span>
+          </p>
+          <p class="home-heritage-action"><a href="people/index.html#a09-service">了解学科服务与交流 →</a></p>
         </article>
       </div>
       <nav class="home-biography-nav" id="heritage-stories" aria-label="学术传承延伸阅读">
         <a href="people/stories/index.html"><strong>阅读全部人物与合作故事 →</strong></a>
-        <a href="people/index.html#a09-awards">奖励与荣誉</a>
-        <a href="#references">参考资料</a>
       </nav>
     </section>
     <aside class="home-book-feature" id="reading-chen-qingyun" aria-labelledby="home-book-title">
-      <div>
-        <p class="home-book-label">主题出版推荐</p>
-        <h3 id="home-book-title">《陈庆云传》</h3>
-        <p class="home-book-meta">朱晶著 · 中国科学技术出版社 · 2025年</p>
-      </div>
-      <div>
-        <p>「中国因他们而改变」科学家系列丛书第一辑。从沅江求学、留苏研究写到参与含氟材料研制与培养后辈，带读者走近陈庆云的科研人生。</p>
-        <nav class="home-biography-nav" aria-label="传记推荐与史料">
-          <a href="achievements/citations/index.html#book-chen-qingyun-2025">查看书目及出版背景 →</a>
-          <a href="https://goodbook.nlc.cn/fileLocal/EBJ010031/20260402/ed330c45-838e-4d0d-a2b9-a1cad279b085.png">查看国家图书馆书影 ↗</a>
-          <a href="#source-cq-h01">查看学术参考书《氟缘笃志：陈庆云传》</a>
-        </nav>
+      <figure class="home-book-cover">
+        <img src="assets/chen-qingyun-biography-2025.png" alt="朱晶著《陈庆云传》2025年版书影" width="431" height="603" loading="lazy" decoding="async">
+        <figcaption>书影来源<br>国家图书馆网站</figcaption>
+      </figure>
+      <div class="home-book-content">
+        <div class="home-book-heading">
+          <p class="home-book-label">国家重点出版规划丛书 · 2025年第一辑</p>
+          <h3 id="home-book-title">《陈庆云传》</h3>
+          <p class="home-book-meta">朱晶著 · 中国科学技术出版社 · 2025年</p>
+        </div>
+        <div class="home-book-copy">
+          <p class="home-book-description">本书是「中国因他们而改变」科学家系列丛书第一辑12册之一，记录陈庆云从沅江求学、留苏研究到投身有机氟化学和培养后辈的经历。</p>
+          <p class="home-book-description">丛书以「中国科学家系列」列入<strong>中宣部2024年主题出版重点出版物选题</strong>和<strong>「十四五」国家重点出版物出版规划增补项目</strong>。2025北京文化论坛上，中国科协发布了「科学家精神和科学文化主题文库」出版工程。</p>
+          <nav class="home-biography-nav" aria-label="传记推荐与史料">
+            <a href="achievements/citations/index.html#book-chen-qingyun-2025">查看书目与出版背景 →</a>
+            <a href="https://www.sast.gov.cn/content.html?id=1971106923541458946&amp;cid=36" target="_blank" rel="noopener noreferrer">中国科协成果发布报道（上海市科协）↗</a>
+            <a href="#source-cq-h01">对照学术参考书《氟缘笃志：陈庆云传》</a>
+          </nav>
+        </div>
       </div>
     </aside>
   </div>
