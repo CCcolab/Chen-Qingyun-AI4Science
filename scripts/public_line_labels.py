@@ -81,7 +81,7 @@ class Projector(HTMLParser):
 
     def opaque(self, position):
         return self.frozen[0] <= position < self.frozen[1] or any(
-            tag in {'script','style','code','pre'} for tag in self.stack)
+            tag in {'script','style','code','pre'} for tag, _ in self.stack)
 
     def handle_starttag(self, tag, attrs):
         position = self.position()
@@ -94,7 +94,7 @@ class Projector(HTMLParser):
                 if new != old:
                     self.edits.append((position+match.start(3), position+match.end(3), new))
         if tag not in VOID:
-            self.stack.append(tag)
+            self.stack.append((tag, dict(attrs).get('class', '').split()))
 
     def handle_startendtag(self, tag, attrs):
         self.handle_starttag(tag, attrs)
@@ -102,17 +102,22 @@ class Projector(HTMLParser):
             self.handle_endtag(tag)
 
     def handle_endtag(self, tag):
-        if tag in self.stack:
-            index = len(self.stack)-1-self.stack[::-1].index(tag)
+        tags = [name for name, _ in self.stack]
+        if tag in tags:
+            index = len(tags)-1-tags[::-1].index(tag)
             del self.stack[index:]
 
     def handle_data(self, value):
         position = self.position()
         if self.opaque(position):
             return
-        # Bare numbering is meaningful in a table's explicit ID column.
-        if self.stack and self.stack[-1] == 'td' and value.strip() in LABELS:
-            return
+        if self.stack:
+            tag, classes = self.stack[-1]
+            # Table IDs and card eyebrows have their descriptive name next to them.
+            if tag == 'td' and value.strip() in LABELS:
+                return
+            if 'home-line-category' in classes and re.fullmatch(r'A0[1-9] · \S.*', value.strip()):
+                return
         new = display_text(value)
         if new != value:
             self.edits.append((position, position+len(value), new))

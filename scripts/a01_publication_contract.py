@@ -1520,22 +1520,13 @@ def apply_presentation_overlay(root: Path, entries: dict, *, chain: list) -> tup
 
 def inspect_line_numbering(path: Path, *, source: str | None = None,
                            label_location: str = 'auto') -> dict:
-    """Check current heading IDs or explicitly reconstructed legacy side IDs.
-
-    v11 puts the public ID/name in each card's main heading and reserves its
-    side column for chronology. Historical v3-v10 replay explicitly supplies
-    the reconstructed source and keeps its original side-label rule.
-    """
+    """Check numbered headings or eyebrows and replay the legacy side-label format."""
     expected = {'record-fluorinated-ionic-liquids': 'line-a08',
                 'record-publication-index': 'line-a09'}
     line_ids = ['line-a'+str(n).zfill(2) for n in range(1, 10)]
     expected_numbers = ['A'+str(n).zfill(2) for n in range(1, 10)]
     if label_location not in {'auto', 'side', 'heading'}:
         raise ValueError('Unknown primary achievement label location')
-    if (label_location == 'auto' and source is None
-            and any((parent/PRESENTATION_V11_PATH).is_file() for parent in path.resolve().parents)):
-        label_location = 'heading'
-
     class NumberingParser(HTMLParser):
         def __init__(self):
             super().__init__(convert_charrefs=True)
@@ -1556,7 +1547,8 @@ def inspect_line_numbering(path: Path, *, source: str | None = None,
                 tag == 'h3' and self.stack and 'case-main' in self.stack[-1][2]) else None)
             if 'achievement-detail' in ancestor_ids and owner is not None and kind is not None:
                 self.active_labels.append({'depth': len(self.stack), 'owner': owner,
-                                           'kind': kind, 'text': ''})
+                                           'kind': kind, 'text': '',
+                                           'eyebrow': 'home-line-category' in classes})
             if tag not in {'area', 'base', 'br', 'col', 'embed', 'hr', 'img',
                            'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'}:
                 self.stack.append((tag, ident, classes))
@@ -1583,15 +1575,26 @@ def inspect_line_numbering(path: Path, *, source: str | None = None,
     def numbers(kind):
         return [match.group(1) if (match := re.match(r'(A0[1-9])\b', row['text'].strip())) else None
                 for row in groups[kind]]
+    numbered_eyebrows = len(groups['side']) == len(line_ids) and all(
+        row['eyebrow'] and re.fullmatch(r'A0[1-9] · \S.*', row['text'].strip())
+        for row in groups['side'])
     if label_location == 'auto':
-        label_location = 'heading' if numbers('heading') == expected_numbers else 'side'
+        heading_required = source is None and any(
+            (parent/PRESENTATION_V11_PATH).is_file() for parent in path.resolve().parents)
+        if numbered_eyebrows:
+            label_location = 'side'
+        elif heading_required or numbers('heading') == expected_numbers:
+            label_location = 'heading'
+        else:
+            label_location = 'side'
     labels, values = groups[label_location], numbers(label_location)
     if [row['owner'] for row in labels] != line_ids or values != expected_numbers:
         raise ValueError('The primary achievement cards must be numbered A01 through A09 once, in order')
-    if label_location == 'heading' and ([row['owner'] for row in groups['side']] != line_ids or any(
-            re.search(r'(?<![A-Za-z0-9_-])A0[1-9](?![A-Za-z0-9_-])', row['text'])
-            for row in groups['side'])):
-        raise ValueError('Current primary card side columns must contain chronology without duplicate achievement IDs')
+    if label_location == 'heading' or numbered_eyebrows:
+        other = groups['side' if label_location == 'heading' else 'heading']
+        if [row['owner'] for row in other] != line_ids or any(
+                re.search(r'(?<![A-Za-z0-9_-])A0[1-9](?![A-Za-z0-9_-])', row['text']) for row in other):
+            raise ValueError('Primary card headings and chronology must not duplicate achievement IDs')
     if sorted(page.records) != sorted((name, True) for name in expected):
         raise ValueError('Each supplemental archive must appear once within its own achievement line')
     return {'primary_line_labels': values, 'label_location': label_location,

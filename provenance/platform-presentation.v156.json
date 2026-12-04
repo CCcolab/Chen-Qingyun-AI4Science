@@ -1,0 +1,173 @@
+{
+  "schema_version": "156.0",
+  "presentation_id": "PLATFORM-HOME-RESEARCH-LINES-VALIDATION-20261204-v156",
+  "publication_kind": "home_research_lines_validation",
+  "previous_presentation_commit": "d525fa25f8f755da5297698b9b97f611829f28d6",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v155.json",
+    "sha256": "0e946fc767fc7583ad2fc4c8d87de9df941cced5f89a62a1fb0086abbd86471a",
+    "presentation_id": "PLATFORM-HOME-RESEARCH-LINES-REFINEMENT-20261204-v155"
+  },
+  "change_reason": "适配成果线卡片编号上移后的发布校验，沿用规范的F-53标题并在A06正文标明陈试剂。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "468cfe888d4e82c1003546a37d90a5b2a84299625a772ab6f06f75487121a6e8",
+      "old_bytes": 219145,
+      "new_sha256": "daaae1f2dda74417201e3f885db77f214fba9de540540a95eaa249074f7b23a5",
+      "new_bytes": 219157,
+      "edits": [
+        {
+          "old_offset": 52134,
+          "replacement": 0
+        },
+        {
+          "old_offset": 54991,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "scripts/a01_publication_contract.py",
+      "old_sha256": "3eaae925e5d79c98a4702280ddc5e275e5a064f6ce064b39da14d02962e1a2f2",
+      "old_bytes": 326261,
+      "new_sha256": "ab3633b67edd71fb9acb8a9fbca9ae90acad7a12919590986c191eb09c879808",
+      "new_bytes": 326465,
+      "edits": [
+        {
+          "old_offset": 106517,
+          "replacement": 2
+        },
+        {
+          "old_offset": 107207,
+          "replacement": 3
+        },
+        {
+          "old_offset": 108591,
+          "replacement": 4
+        },
+        {
+          "old_offset": 110007,
+          "replacement": 5
+        },
+        {
+          "old_offset": 110040,
+          "replacement": 6
+        },
+        {
+          "old_offset": 110387,
+          "replacement": 7
+        }
+      ]
+    },
+    {
+      "path": "scripts/public_line_labels.py",
+      "old_sha256": "27776862621369ea922d97cc5a1d0ff927f1ec2aa5cbe93a0cacf66fee27f695",
+      "old_bytes": 9737,
+      "new_sha256": "10bf18beaedc50761798b83407d5d755978b9603763bff353fb63be849aaabd3",
+      "new_bytes": 9992,
+      "edits": [
+        {
+          "old_offset": 4072,
+          "replacement": 8
+        },
+        {
+          "old_offset": 4675,
+          "replacement": 9
+        },
+        {
+          "old_offset": 4897,
+          "replacement": 10
+        },
+        {
+          "old_offset": 5151,
+          "replacement": 11
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "afa196fc7ca26f95ab3b26829c8e1673db85f6ebaa8cb200eeeacb649e047ee0",
+      "old_bytes": 22948,
+      "new_sha256": "b1fe15c85a3a27d25339aa8e1d4c1eec1c2e58de507b091fcb39fe25c0cfecff",
+      "new_bytes": 23130,
+      "edits": [
+        {
+          "old_offset": 6857,
+          "replacement": 12
+        },
+        {
+          "old_offset": 17891,
+          "replacement": 13
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "          <h3><a href=\"topics/f53/index.html#a04-contributions\">F-53 铬雾抑制剂</a></h3>\n",
+      "new": "          <h3><a href=\"topics/f53/index.html#a04-contributions\">F-53铬雾抑制剂</a></h3>\n"
+    },
+    {
+      "old": "          <p>利用 F-53 研制所得原料，比较磺酸酯的硫–氧与碳–氧断键。陈庆云与吴生文报道甲酯 MFSDA 的三氟甲基化用途，其小组与多比尔团队发展硅酯 TFDA。</p>\n",
+      "new": "          <p>利用 F-53 研制所得原料，比较磺酸酯的硫–氧与碳–氧断键。陈庆云与吴生文报道甲酯陈试剂（MFSDA）的三氟甲基化用途，其小组与多比尔团队发展硅酯 TFDA。</p>\n"
+    },
+    {
+      "old": "    \"\"\"Check current heading IDs or explicitly reconstructed legacy side IDs.\n\n    v11 puts the public ID/name in each card's main heading and reserves its\n    side column for chronology. Historical v3-v10 replay explicitly supplies\n    the reconstructed source and keeps its original side-label rule.\n    \"\"\"\n",
+      "new": "    \"\"\"Check numbered headings or eyebrows and replay the legacy side-label format.\"\"\"\n"
+    },
+    {
+      "old": "    if (label_location == 'auto' and source is None\n            and any((parent/PRESENTATION_V11_PATH).is_file() for parent in path.resolve().parents)):\n        label_location = 'heading'\n\n",
+      "new": ""
+    },
+    {
+      "old": "                                           'kind': kind, 'text': ''})\n",
+      "new": "                                           'kind': kind, 'text': '',\n                                           'eyebrow': 'home-line-category' in classes})\n"
+    },
+    {
+      "old": "",
+      "new": "    numbered_eyebrows = len(groups['side']) == len(line_ids) and all(\n        row['eyebrow'] and re.fullmatch(r'A0[1-9] · \\S.*', row['text'].strip())\n        for row in groups['side'])\n"
+    },
+    {
+      "old": "        label_location = 'heading' if numbers('heading') == expected_numbers else 'side'\n",
+      "new": "        heading_required = source is None and any(\n            (parent/PRESENTATION_V11_PATH).is_file() for parent in path.resolve().parents)\n        if numbered_eyebrows:\n            label_location = 'side'\n        elif heading_required or numbers('heading') == expected_numbers:\n            label_location = 'heading'\n        else:\n            label_location = 'side'\n"
+    },
+    {
+      "old": "    if label_location == 'heading' and ([row['owner'] for row in groups['side']] != line_ids or any(\n            re.search(r'(?<![A-Za-z0-9_-])A0[1-9](?![A-Za-z0-9_-])', row['text'])\n            for row in groups['side'])):\n        raise ValueError('Current primary card side columns must contain chronology without duplicate achievement IDs')\n",
+      "new": "    if label_location == 'heading' or numbered_eyebrows:\n        other = groups['side' if label_location == 'heading' else 'heading']\n        if [row['owner'] for row in other] != line_ids or any(\n                re.search(r'(?<![A-Za-z0-9_-])A0[1-9](?![A-Za-z0-9_-])', row['text']) for row in other):\n            raise ValueError('Primary card headings and chronology must not duplicate achievement IDs')\n"
+    },
+    {
+      "old": "            tag in {'script','style','code','pre'} for tag in self.stack)\n",
+      "new": "            tag in {'script','style','code','pre'} for tag, _ in self.stack)\n"
+    },
+    {
+      "old": "            self.stack.append(tag)\n",
+      "new": "            self.stack.append((tag, dict(attrs).get('class', '').split()))\n"
+    },
+    {
+      "old": "        if tag in self.stack:\n            index = len(self.stack)-1-self.stack[::-1].index(tag)\n",
+      "new": "        tags = [name for name, _ in self.stack]\n        if tag in tags:\n            index = len(tags)-1-tags[::-1].index(tag)\n"
+    },
+    {
+      "old": "        # Bare numbering is meaningful in a table's explicit ID column.\n        if self.stack and self.stack[-1] == 'td' and value.strip() in LABELS:\n            return\n",
+      "new": "        if self.stack:\n            tag, classes = self.stack[-1]\n            # Table IDs and card eyebrows have their descriptive name next to them.\n            if tag == 'td' and value.strip() in LABELS:\n                return\n            if 'home-line-category' in classes and re.fullmatch(r'A0[1-9] · \\S.*', value.strip()):\n                return\n"
+    },
+    {
+      "old": "",
+      "new": "import home_research_lines_validation_publication as home_research_lines_validation\n"
+    },
+    {
+      "old": "                 (home_research_lines_refinement, home_research_lines_refinement.V154_ADDITIONS))\n",
+      "new": "                 (home_research_lines_refinement, home_research_lines_refinement.V154_ADDITIONS),\n                 (home_research_lines_validation, home_research_lines_validation.V155_ADDITIONS))\n"
+    }
+  ]
+}
