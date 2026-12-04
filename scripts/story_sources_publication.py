@@ -106,6 +106,7 @@ import a01_chronology_publication as a01_chronology
 import a01_chronology_archive_publication as a01_chronology_archive
 import home_biography_tidy_publication as home_biography_tidy
 import home_heritage_book_publication as home_heritage_book
+import achievement_echo_polish_publication as achievement_echo_polish
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -271,7 +272,8 @@ def _previous(root):
                  (a01_chronology, a01_chronology.V147_ADDITIONS),
                  (a01_chronology_archive, a01_chronology_archive.V148_ADDITIONS),
                  (home_biography_tidy, home_biography_tidy.V149_ADDITIONS),
-                 (home_heritage_book, home_heritage_book.V150_ADDITIONS))
+                 (home_heritage_book, home_heritage_book.V150_ADDITIONS),
+                 (achievement_echo_polish, achievement_echo_polish.V151_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
