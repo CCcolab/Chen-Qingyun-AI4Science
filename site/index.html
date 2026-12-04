@@ -29,9 +29,11 @@
 .home-biography h3,.home-research-lines :where(h3){margin:0 0 .45em;font-size:var(--home-card-title-size)}
 .home-biography-phase p,.home-heritage-grid p{margin:0}
 .home-biography-milestones{display:flex;flex:1;flex-direction:column;justify-content:space-between;list-style:none;margin:.7rem 0 0;padding:.24rem 0 0;border-top:1px solid #d6e0d9;font-size:.9rem;line-height:1.6}
-.home-biography-milestones>li{display:grid;grid-template-columns:6.2rem minmax(0,1fr);gap:.5rem;padding:.26rem 0}
+.home-biography-milestones>li{display:grid;grid-template-columns:5.8rem minmax(0,1fr);gap:.75rem;padding:.26rem 0}
 .home-biography-date{color:#344e48;font-size:.88rem;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.home-biography-event{text-wrap:pretty}
 .home-biography-event>strong,.home-biography-event a>strong{font-weight:700}
+.home-biography-event .home-biography-phrase{white-space:nowrap}
 .home-biography-source{margin:.8rem 0 0;color:#506660;font-size:.84rem;line-height:1.65}
 @media(max-width:420px){.home-biography-milestones>li{gap:.35rem}}
 .home-story-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:.16rem .65rem;padding-top:.5rem;border-top:1px solid #d6e0d9;color:#506660;font-size:.86rem;line-height:1.55}
@@ -209,30 +211,29 @@
       <span id="timeline-heading" class="home-line-alias" aria-hidden="true"></span>
       <ol id="timeline" class="home-biography-grid" role="list" aria-label="生平阶段与科研节点">
         <li class="home-biography-phase">
-          <p class="home-biography-period">1929—1956年</p>
+          <p class="home-biography-period">1929–1955年</p>
           <h3>从湖南沅江到北大化学系</h3>
           <ul class="home-biography-milestones" role="list">
             <li><time class="home-biography-date" datetime="1929-01-25">1929年</time><span class="home-biography-event"><strong>1月25日出生于湖南沅江</strong>。</span></li>
             <li><time class="home-biography-date" datetime="1948-10">1948年</time><span class="home-biography-event"><strong>考入北京大学</strong>，先就读西方语文学系。</span></li>
-            <li><time class="home-biography-date" datetime="1949-07">1949年</time><span class="home-biography-event"><strong>转入北大化学系</strong>，向邢其毅请教有机化学。</span></li>
-            <li><time class="home-biography-date" datetime="1952">1952年</time><span class="home-biography-event"><strong>北大毕业后进入中国科学院仪器馆</strong>，参加光学玻璃分析和标准电池试制。</span></li>
+            <li><time class="home-biography-date" datetime="1949-07">1949年</time><span class="home-biography-event"><strong>转入北大化学系</strong>，常向邢其毅请教有机化学。</span></li>
+            <li><time class="home-biography-date" datetime="1952">1952年</time><span class="home-biography-event"><strong>毕业后入中科院仪器馆</strong>，参与光学玻璃分析与<span class="home-biography-phrase">标准电池试制</span>。</span></li>
             <li><time class="home-biography-date" datetime="1955">1955年</time><span class="home-biography-event"><strong>获留苏资格</strong>，进入北京俄语学院预备部学习。</span></li>
           </ul>
         </li>
         <li class="home-biography-phase">
-          <p class="home-biography-period">1956—1963年</p>
+          <p class="home-biography-period">1956–1963年</p>
           <h3>留苏研究，回国参加氟材料研制</h3>
           <ul class="home-biography-milestones" role="list">
-            <li><time class="home-biography-date" datetime="1956">1956年</time><span class="home-biography-event"><strong>赴莫斯科留学</strong>，师从克鲁扬茨、甘巴里扬。</span></li>
-            <li><time class="home-biography-date" datetime="1957">1957年</time><span class="home-biography-event">开始研究<strong>六氟丙酮及其反应</strong>。</span></li>
-            <li><span class="home-biography-date">1958—1959年</span><span class="home-biography-event"><a href="topics/early-fluoroketones/index.html#record-inventor-certificate"><strong>双酚 AF 制备方法</strong></a>于1958年申请，1959年获苏联发明人证书。</span></li>
-            <li><time class="home-biography-date" datetime="1960-04">1960年</time><span class="home-biography-event">4月发表<a href="topics/early-fluoroketones/index.html#a01-first-report"><strong>六氟丙酮第一报</strong></a>（与克鲁扬茨、甘巴里扬合著）。</span></li>
-            <li><time class="home-biography-date" datetime="1960-06">1960年</time><span class="home-biography-event"><strong>获副博士学位后回国</strong>，同年加入蒋锡夔负责的氟橡胶课题组。</span></li>
-            <li><span class="home-biography-date">1960—1963年</span><span class="home-biography-event">参与<a href="topics/fluoromonomers/index.html#a02-representative-study"><strong>六氟丙烯制取与低温分离</strong></a>，为氟橡胶2号、3号研制提供单体。</span></li>
+            <li><span class="home-biography-date">1956–1957年</span><span class="home-biography-event"><strong>赴莫斯科留学</strong>，师从克鲁扬茨、甘巴里扬，研究<strong>六氟丙酮</strong>。</span></li>
+            <li><span class="home-biography-date">1958–1959年</span><span class="home-biography-event">申请<a href="topics/early-fluoroketones/index.html#record-inventor-certificate"><strong>双酚 AF 制备方法</strong></a>，次年获苏联发明人证书。</span></li>
+            <li><time class="home-biography-date" datetime="1960-04">1960年4月</time><span class="home-biography-event">发表<a href="topics/early-fluoroketones/index.html#a01-first-report"><strong>六氟丙酮第一报</strong></a>（与克鲁扬茨、甘巴里扬合著）。</span></li>
+            <li><time class="home-biography-date" datetime="1960-06">1960年6月</time><span class="home-biography-event"><strong>通过副博士答辩并启程回国</strong>，10月加入蒋锡夔课题组。</span></li>
+            <li><span class="home-biography-date">1960–1963年</span><span class="home-biography-event">参与<a href="topics/fluoromonomers/index.html#a02-representative-study"><strong>六氟丙烯制取与低温分离</strong></a>，支撑氟橡胶2、3号研制。</span></li>
           </ul>
         </li>
         <li class="home-biography-phase">
-          <p class="home-biography-period">1963—1999年</p>
+          <p class="home-biography-period">1963–1999年</p>
           <h3>在上海开展应用与基础研究</h3>
           <ul class="home-biography-milestones" role="list">
             <li><time class="home-biography-date" datetime="1963-07">1963年</time><span class="home-biography-event"><strong>随氟橡胶课题组调入上海有机所</strong>。</span></li>
@@ -240,7 +241,7 @@
             <li><time class="home-biography-date" datetime="1975">1975年</time><span class="home-biography-event"><a href="topics/f53/index.html#a04-design"><strong>启动 F-53 抑雾剂研制</strong></a>，联合工厂推进试制与应用。</span></li>
             <li><time class="home-biography-date" datetime="1980-02">1980年</time><span class="home-biography-event"><a href="topics/refrigerants/index.html#a05-chronology"><strong>F-115 研制获上海市重大科研成果奖三等奖</strong></a>。</span></li>
             <li><time class="home-biography-date" datetime="1982-10">1982年</time><span class="home-biography-event"><a href="topics/f53/index.html#a04-awards"><strong>F-53</strong></a> 获国家发明奖三等奖、上海市重大科研成果奖一等奖。</span></li>
-            <li><span class="home-biography-date">1982—1985年</span><span class="home-biography-event">合作研究<a href="topics/perfluorosulfonates/index.html#a06-deep-reading"><strong>含氟磺酸酯断键</strong></a>与<a href="topics/chen-reagent/index.html#a06-evolution">二氟卡宾前体</a>。</span></li>
+            <li><span class="home-biography-date">1982–1985年</span><span class="home-biography-event">合作研究<a href="topics/perfluorosulfonates/index.html#a06-deep-reading"><strong>含氟磺酸酯断键</strong></a>与<a href="topics/chen-reagent/index.html#a06-evolution">二氟卡宾前体</a>。</span></li>
             <li><time class="home-biography-date" datetime="1984">1984年</time><span class="home-biography-event">报道<a href="topics/single-electron-transfer/index.html#a07-solvent-discovery"><strong>氟烷基化中的溶剂效应</strong></a>（与陈亚雄、黄维垣合著）。</span></li>
             <li><time class="home-biography-date" datetime="1989">1989年</time><span class="home-biography-event">报道<a href="topics/chen-reagent/index.html#a06-representative-study"><strong>陈试剂用于三氟甲基化</strong></a>（与吴生文合著）。</span></li>
             <li><time class="home-biography-date" datetime="1990-08">1990年</time><span class="home-biography-event">主持的单电子转移研究获<a href="topics/single-electron-transfer/index.html#a07-awards"><strong>1989年度国家自然科学奖二等奖</strong></a>。</span></li>
@@ -250,7 +251,7 @@
           </ul>
         </li>
         <li class="home-biography-phase">
-          <p class="home-biography-period">2000—2023年</p>
+          <p class="home-biography-period">2000–2023年</p>
           <h3>把有机氟方法带入卟啉研究</h3>
           <ul class="home-biography-milestones" role="list">
             <li><time class="home-biography-date" datetime="2000">2000年</time><span class="home-biography-event"><strong>受聘湖南大学特聘教授</strong>，同郭灿城等研究氟烷基卟啉。</span></li>

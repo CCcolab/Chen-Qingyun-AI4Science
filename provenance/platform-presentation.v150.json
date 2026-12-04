@@ -1,0 +1,139 @@
+{
+  "schema_version": "150.0",
+  "presentation_id": "PLATFORM-HOME-BIOGRAPHY-TIDY-20261204-v150",
+  "publication_kind": "home_biography_tidy",
+  "previous_presentation_commit": "1397313114290d89fc52c4fa25c57acb57749a53",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v149.json",
+    "sha256": "78e29c16f4b182eb50b5412dc6fde38cd9a6c39cbd068d8da8dbd129b46fae1f",
+    "presentation_id": "PLATFORM-A01-CHRONOLOGY-ARCHIVE-20261204-v149"
+  },
+  "change_reason": "精简首页上排生平年表为各五条，区分1960年6月启程与10月入组，统一四张卡的日期列与年份连接号。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "dd6e36eb25d218b75a18b30dd9f1315317719d6bfd5b6ed0bb46ac6ebfe35948",
+      "old_bytes": 216845,
+      "new_sha256": "18e457d761dc15a860b304887dd26d8ab828086babe26af733394c1265273201",
+      "new_bytes": 216798,
+      "edits": [
+        {
+          "old_offset": 6979,
+          "replacement": 0
+        },
+        {
+          "old_offset": 7215,
+          "replacement": 1
+        },
+        {
+          "old_offset": 7292,
+          "replacement": 2
+        },
+        {
+          "old_offset": 30424,
+          "replacement": 3
+        },
+        {
+          "old_offset": 30983,
+          "replacement": 4
+        },
+        {
+          "old_offset": 31706,
+          "replacement": 5
+        },
+        {
+          "old_offset": 31891,
+          "replacement": 6
+        },
+        {
+          "old_offset": 33456,
+          "replacement": 7
+        },
+        {
+          "old_offset": 34896,
+          "replacement": 8
+        },
+        {
+          "old_offset": 36986,
+          "replacement": 9
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "f2c54cfb449da28d1b2e13b57793eb74b5c19f68d2cbde35519503d555d50c92",
+      "old_bytes": 22036,
+      "new_sha256": "8724997efa3a57ab35aa0acd168e9c464e3475e6765376428d10c4126a949528",
+      "new_bytes": 22174,
+      "edits": [
+        {
+          "old_offset": 6443,
+          "replacement": 10
+        },
+        {
+          "old_offset": 16995,
+          "replacement": 11
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": ".home-biography-milestones>li{display:grid;grid-template-columns:6.2rem minmax(0,1fr);gap:.5rem;padding:.26rem 0}\n",
+      "new": ".home-biography-milestones>li{display:grid;grid-template-columns:5.8rem minmax(0,1fr);gap:.75rem;padding:.26rem 0}\n"
+    },
+    {
+      "old": "",
+      "new": ".home-biography-event{text-wrap:pretty}\n"
+    },
+    {
+      "old": "",
+      "new": ".home-biography-event .home-biography-phrase{white-space:nowrap}\n"
+    },
+    {
+      "old": "          <p class=\"home-biography-period\">1929—1956年</p>\n",
+      "new": "          <p class=\"home-biography-period\">1929–1955年</p>\n"
+    },
+    {
+      "old": "            <li><time class=\"home-biography-date\" datetime=\"1949-07\">1949年</time><span class=\"home-biography-event\"><strong>转入北大化学系</strong>，向邢其毅请教有机化学。</span></li>\n            <li><time class=\"home-biography-date\" datetime=\"1952\">1952年</time><span class=\"home-biography-event\"><strong>北大毕业后进入中国科学院仪器馆</strong>，参加光学玻璃分析和标准电池试制。</span></li>\n",
+      "new": "            <li><time class=\"home-biography-date\" datetime=\"1949-07\">1949年</time><span class=\"home-biography-event\"><strong>转入北大化学系</strong>，常向邢其毅请教有机化学。</span></li>\n            <li><time class=\"home-biography-date\" datetime=\"1952\">1952年</time><span class=\"home-biography-event\"><strong>毕业后入中科院仪器馆</strong>，参与光学玻璃分析与<span class=\"home-biography-phrase\">标准电池试制</span>。</span></li>\n"
+    },
+    {
+      "old": "          <p class=\"home-biography-period\">1956—1963年</p>\n",
+      "new": "          <p class=\"home-biography-period\">1956–1963年</p>\n"
+    },
+    {
+      "old": "            <li><time class=\"home-biography-date\" datetime=\"1956\">1956年</time><span class=\"home-biography-event\"><strong>赴莫斯科留学</strong>，师从克鲁扬茨、甘巴里扬。</span></li>\n            <li><time class=\"home-biography-date\" datetime=\"1957\">1957年</time><span class=\"home-biography-event\">开始研究<strong>六氟丙酮及其反应</strong>。</span></li>\n            <li><span class=\"home-biography-date\">1958—1959年</span><span class=\"home-biography-event\"><a href=\"topics/early-fluoroketones/index.html#record-inventor-certificate\"><strong>双酚 AF 制备方法</strong></a>于1958年申请，1959年获苏联发明人证书。</span></li>\n            <li><time class=\"home-biography-date\" datetime=\"1960-04\">1960年</time><span class=\"home-biography-event\">4月发表<a href=\"topics/early-fluoroketones/index.html#a01-first-report\"><strong>六氟丙酮第一报</strong></a>（与克鲁扬茨、甘巴里扬合著）。</span></li>\n            <li><time class=\"home-biography-date\" datetime=\"1960-06\">1960年</time><span class=\"home-biography-event\"><strong>获副博士学位后回国</strong>，同年加入蒋锡夔负责的氟橡胶课题组。</span></li>\n            <li><span class=\"home-biography-date\">1960—1963年</span><span class=\"home-biography-event\">参与<a href=\"topics/fluoromonomers/index.html#a02-representative-study\"><strong>六氟丙烯制取与低温分离</strong></a>，为氟橡胶2号、3号研制提供单体。</span></li>\n",
+      "new": "            <li><span class=\"home-biography-date\">1956–1957年</span><span class=\"home-biography-event\"><strong>赴莫斯科留学</strong>，师从克鲁扬茨、甘巴里扬，研究<strong>六氟丙酮</strong>。</span></li>\n            <li><span class=\"home-biography-date\">1958–1959年</span><span class=\"home-biography-event\">申请<a href=\"topics/early-fluoroketones/index.html#record-inventor-certificate\"><strong>双酚 AF 制备方法</strong></a>，次年获苏联发明人证书。</span></li>\n            <li><time class=\"home-biography-date\" datetime=\"1960-04\">1960年4月</time><span class=\"home-biography-event\">发表<a href=\"topics/early-fluoroketones/index.html#a01-first-report\"><strong>六氟丙酮第一报</strong></a>（与克鲁扬茨、甘巴里扬合著）。</span></li>\n            <li><time class=\"home-biography-date\" datetime=\"1960-06\">1960年6月</time><span class=\"home-biography-event\"><strong>通过副博士答辩并启程回国</strong>，10月加入蒋锡夔课题组。</span></li>\n            <li><span class=\"home-biography-date\">1960–1963年</span><span class=\"home-biography-event\">参与<a href=\"topics/fluoromonomers/index.html#a02-representative-study\"><strong>六氟丙烯制取与低温分离</strong></a>，支撑氟橡胶2、3号研制。</span></li>\n"
+    },
+    {
+      "old": "          <p class=\"home-biography-period\">1963—1999年</p>\n",
+      "new": "          <p class=\"home-biography-period\">1963–1999年</p>\n"
+    },
+    {
+      "old": "            <li><span class=\"home-biography-date\">1982—1985年</span><span class=\"home-biography-event\">合作研究<a href=\"topics/perfluorosulfonates/index.html#a06-deep-reading\"><strong>含氟磺酸酯断键</strong></a>与<a href=\"topics/chen-reagent/index.html#a06-evolution\">二氟卡宾前体</a>。</span></li>\n",
+      "new": "            <li><span class=\"home-biography-date\">1982–1985年</span><span class=\"home-biography-event\">合作研究<a href=\"topics/perfluorosulfonates/index.html#a06-deep-reading\"><strong>含氟磺酸酯断键</strong></a>与<a href=\"topics/chen-reagent/index.html#a06-evolution\">二氟卡宾前体</a>。</span></li>\n"
+    },
+    {
+      "old": "          <p class=\"home-biography-period\">2000—2023年</p>\n",
+      "new": "          <p class=\"home-biography-period\">2000–2023年</p>\n"
+    },
+    {
+      "old": "",
+      "new": "import home_biography_tidy_publication as home_biography_tidy\n"
+    },
+    {
+      "old": "                 (a01_chronology_archive, a01_chronology_archive.V148_ADDITIONS))\n",
+      "new": "                 (a01_chronology_archive, a01_chronology_archive.V148_ADDITIONS),\n                 (home_biography_tidy, home_biography_tidy.V149_ADDITIONS))\n"
+    }
+  ]
+}
