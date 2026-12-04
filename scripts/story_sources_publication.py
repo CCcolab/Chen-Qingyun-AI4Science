@@ -103,6 +103,7 @@ import home_biography_events_publication as home_biography_events
 import home_biography_alignment_publication as home_biography_alignment
 import home_biography_copy_publication as home_biography_copy
 import a01_chronology_publication as a01_chronology
+import a01_chronology_archive_publication as a01_chronology_archive
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -265,7 +266,8 @@ def _previous(root):
                  (home_biography_events, home_biography_events.V144_ADDITIONS),
                  (home_biography_alignment, home_biography_alignment.V145_ADDITIONS),
                  (home_biography_copy, home_biography_copy.V146_ADDITIONS),
-                 (a01_chronology, a01_chronology.V147_ADDITIONS))
+                 (a01_chronology, a01_chronology.V147_ADDITIONS),
+                 (a01_chronology_archive, a01_chronology_archive.V148_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

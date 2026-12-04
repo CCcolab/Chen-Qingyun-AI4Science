@@ -1,0 +1,67 @@
+{
+  "schema_version": "149.0",
+  "presentation_id": "PLATFORM-A01-CHRONOLOGY-ARCHIVE-20261204-v149",
+  "publication_kind": "a01_chronology_archive",
+  "previous_presentation_commit": "1abbafd0fd8f20dd4b24776093247762a046b870",
+  "changed_html_paths": [
+    "topics/early-fluoroketones/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v148.json",
+    "sha256": "8cfe9141991f64a59fb9ab6a0160f144e1f8324e00530a6b56c957db583ba516",
+    "presentation_id": "PLATFORM-A01-CHRONOLOGY-20261204-v148"
+  },
+  "change_reason": "恢复绑定历史研究数据的归档原文，保留独立史料章节的双酚AF与第一报日期校正。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/topics/early-fluoroketones/index.html",
+      "old_sha256": "e90a931d5ddfd60a661cc706002a1835f9f7a58e30944b35b75c53d538c25260",
+      "old_bytes": 256808,
+      "new_sha256": "e8896b944756d2911625f76c7c2f9a360458fbc9ab7a9a60f673ed4d5e53bf5d",
+      "new_bytes": 256788,
+      "edits": [
+        {
+          "old_offset": 91106,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "a18d415fa4e210e58eee228c9cc47db4d0ef84ad3cbeb5778dc76e88fcc1d2d6",
+      "old_bytes": 21886,
+      "new_sha256": "f2c54cfb449da28d1b2e13b57793eb74b5c19f68d2cbde35519503d555d50c92",
+      "new_bytes": 22036,
+      "edits": [
+        {
+          "old_offset": 6375,
+          "replacement": 1
+        },
+        {
+          "old_offset": 16861,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "<h3>原始材料核读范围</h3><p>已取得并由AI核读1960年133卷p.1113–1116及134卷p.1367–1370，两篇各4页、共8页；专业原文核校与结构转录签认仍待补。第117491号有一页附属说明书扫描。证书日期另见<a href=\"#record-inventor-certificate\">传记第29页图3-4书影核读</a>。尚未完成系统查新，不声明首次。</p>\n",
+      "new": "<h3>原始材料核读范围</h3><p>已取得并由AI核读1960年133卷p.1113–1116及134卷p.1367–1370，两篇各4页、共8页；专业原文核校与结构转录签认仍待补。第117491号已取得一页说明书扫描，授予证书正页仍未取得，不以该扫描补写1959年授予落款。尚未完成系统查新，不声明首次。</p>\n"
+    },
+    {
+      "old": "",
+      "new": "import a01_chronology_archive_publication as a01_chronology_archive\n"
+    },
+    {
+      "old": "                 (a01_chronology, a01_chronology.V147_ADDITIONS))\n",
+      "new": "                 (a01_chronology, a01_chronology.V147_ADDITIONS),\n                 (a01_chronology_archive, a01_chronology_archive.V148_ADDITIONS))\n"
+    }
+  ]
+}
