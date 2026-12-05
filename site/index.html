@@ -20,6 +20,76 @@
 .home-line-body{flex:1}
 .major-achievement-card h3{margin:0 0 .35em;font-size:var(--home-card-title-size)}
 .major-achievement-card p,.home-line-card p{margin:0 0 .65rem}
+.major-achievements-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem 1rem;
+  margin-bottom: .9rem;
+}
+.major-achievements .major-achievements-heading h2 { margin: 0; }
+.major-achievement-views {
+  display: inline-flex;
+  gap: .2rem;
+  padding: 3px;
+  border: 1px solid #cfe0d4;
+  border-radius: 1.5rem;
+  background: #edf4ee;
+}
+.major-achievement-views button, .major-diagram-action {
+  padding: .32rem .75rem;
+  border: 0;
+  border-radius: 1rem;
+  background: transparent;
+  color: var(--teal);
+  font-size: .9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.major-achievement-views button[aria-pressed="true"] {
+  background: var(--teal);
+  color: var(--white);
+}
+.major-diagram-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .4rem .85rem;
+  margin-bottom: .45rem;
+  color: var(--soft);
+  font-size: .88rem;
+}
+.major-diagram-toolbar p { margin: 0; }
+.major-diagram-action {
+  border: 1px solid #b9cfc4;
+  background: var(--white);
+}
+.major-diagram-action:hover { background: #edf4ee; }
+.major-diagram-viewport { overflow-x: auto; }
+.major-diagram-viewport:focus-visible { outline: 3px solid #cc8b4a; }
+.major-diagram-viewport svg { display: block; width: 100%; min-width: 58rem; height: auto; }
+.major-diagram-scroll-hint { display: none; }
+@media (max-width: 1040px) {
+  .major-diagram-scroll-hint { display: inline; }
+}
+.major-diagram-modal {
+  width: min(74rem, calc(100% - 1.5rem));
+  max-height: calc(100% - 1.5rem);
+  padding: .75rem;
+  border: 1px solid #cfe0d4;
+  border-radius: 12px;
+  background: var(--white);
+  color: var(--ink);
+}
+.major-diagram-modal::backdrop { background: #102f30b8; }
+.major-diagram-modal .major-diagram-viewport svg { min-width: 70rem; }
+.major-diagram-modal .major-diagram-toolbar { justify-content: flex-end; }
+@media print {
+  .major-achievement-views, .major-diagram-action, .major-diagram-toolbar { display: none !important; }
+  .major-diagram-viewport svg { min-width: 0; }
+}
 .major-achievement-card a,.home-research-lines a{color:#155d55;text-underline-offset:.18em}
 .major-achievement-links,.home-line-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:auto 0 0;padding:0;list-style:none;color:#506660;font-size:.88rem}
 .home-biography-lede{max-width:66em;margin:0 0 1.2rem}
@@ -136,8 +206,223 @@
 <section class="hero" id="top"><div class="wrap hero-grid"><div><span class="centenary-badge">迎接陈庆云院士诞辰一百周年（1929—2029）</span><h1>陈庆云院士的科研成就与学术传承</h1><p class="hero-sub">中国有机氟化学开拓者之一</p><p class="hero-desc">陈庆云先生是我国有机氟化学开拓者之一，一生热爱祖国、服务人民、追求真理、开拓创新，以国家重大需求为己任，秉承“求实是本、奉献为先”的科学精神，在科技报国的道路上取得累累硕果。他学风正派、淡泊名利、集智攻关、甘为人梯，为我国氟化学、氟工业的发展和人才培养做出了重要贡献。</p><p class="kicker hero-kicker">生平 · 开拓成就 · 科学精神</p><div class="hero-actions"><a class="button primary" href="#people">走近陈先生 →</a><a class="button" href="#major-achievements">四项主要学术成就 →</a><a class="button" href="#chen-reagent-achievement">认识陈试剂 →</a></div></div><figure class="hero-portrait" id="home-portrait" aria-labelledby="home-portrait-caption"><div class="hero-portrait-image"><img src="assets/chen-qingyun-sioc.jpg" width="861" height="1135" alt="陈庆云院士肖像" fetchpriority="high" decoding="async"></div><figcaption id="home-portrait-caption">陈庆云院士<small class="portrait-lifespan" aria-label="生卒日期：1929年1月25日至2023年3月2日">（<time datetime="1929-01-25">1929.1.25</time>—<time datetime="2023-03-02">2023.3.2</time>）</small><small><a href="https://sioc.cas.cn/kxj/ml/cqy/">图片来源：上海有机所</a></small></figcaption></figure></div></section>
 <section class="major-achievements" id="major-achievements" aria-labelledby="major-achievements-title">
   <div class="wrap major-achievements-panel">
-    <h2 id="major-achievements-title">四项主要学术成就</h2>
-    <div class="major-achievement-grid">
+    <div class="major-achievements-heading">
+      <h2 id="major-achievements-title">四项主要学术成就</h2>
+      <div class="major-achievement-views" id="major-achievement-views" role="group" aria-label="选择成就阅读方式" hidden>
+        <button type="button" data-achievement-view="diagram" aria-controls="major-diagram-panel" aria-pressed="false">化学图解</button>
+        <button type="button" data-achievement-view="text" aria-controls="major-text-panel" aria-pressed="true">文字详述</button>
+      </div>
+    </div>
+    <div id="major-diagram-panel" hidden>
+      <div class="major-diagram-toolbar">
+        <p><span class="major-diagram-scroll-hint">左右滑动查看。 </span>选择图中成就进入专题。</p>
+        <button id="major-diagram-enlarge" class="major-diagram-action" type="button" aria-haspopup="dialog" hidden>放大图解</button>
+      </div>
+      <div id="major-diagram-viewport" class="major-diagram-viewport" role="region" aria-label="四项主要学术成就化学图解" tabindex="0">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 412" id="cq-achievements-svg" width="1120" height="412" role="group" aria-labelledby="cq-ach-title cq-ach-desc">
+          <title id="cq-ach-title">陈庆云院士四项主要学术成就示意图</title>
+          <desc id="cq-ach-desc">以中心氟原子（内层2电子、外层7电子）为轴，对应展示四项主要学术成就：左上 F-53铬雾抑制剂，右上陈试剂与二氟卡宾试剂，左下单电子转移反应，右下氟烷基卟啉（20π非芳香异卟啉）。</desc>
+
+          <defs>
+            <style>
+              #cq-achievements-svg .svg-bg { fill: #fffefa; }
+              #cq-achievements-svg .card-box { fill: #edf4ee; stroke: #cfe0d4; stroke-width: 1.2; transition: fill .18s ease, stroke .18s ease; }
+              #cq-achievements-svg .card-accent { fill: #176e62; }
+              #cq-achievements-svg .card-link { cursor: pointer; text-decoration: none; }
+              #cq-achievements-svg .card-link:hover .card-box, #cq-achievements-svg .card-link:focus .card-box { fill: #e3efe6; stroke: #176e62; stroke-width: 1.6; }
+              #cq-achievements-svg .formula-panel { fill: #fffefa; stroke: #d6e3d8; stroke-width: 1; }
+              #cq-achievements-svg .card-title { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; font-size: 18px; font-weight: 700; fill: #135c55; }
+              #cq-achievements-svg .card-sub { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; font-size: 12.5px; fill: #506660; }
+              #cq-achievements-svg .chem { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 16.5px; font-weight: 700; fill: #123f39; }
+              #cq-achievements-svg .chem-sm { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #123f39; }
+              #cq-achievements-svg .chem-note { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; font-size: 13px; font-weight: 600; fill: #46625f; }
+              #cq-achievements-svg .atom-f { font-family: Georgia, "Times New Roman", serif; font-size: 32px; font-weight: 700; fill: #fffefa; }
+              #cq-achievements-svg .atom-z { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #d8ebe3; }
+              #cq-achievements-svg .atom-caption { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; font-size: 12px; font-weight: 600; fill: #46625f; letter-spacing: .04em; }
+              #cq-achievements-svg .porph-label { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #123f39; }
+              #cq-achievements-svg .porph-nh { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #135c55; }
+              #cq-achievements-svg .pill { fill: #edf4ee; stroke: #176e62; stroke-width: 1.4; }
+            </style>
+
+            <radialGradient id="cq-ach-f-nucleus-grad" cx="38%" cy="34%" r="65%">
+              <stop offset="0%" stop-color="#1d8577"/>
+              <stop offset="100%" stop-color="#104943"/>
+            </radialGradient>
+
+            <marker id="cq-ach-rxn-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#176e62"/>
+            </marker>
+
+            <clipPath id="cq-ach-card-clip-tl"><rect x="14" y="14" width="414" height="176" rx="10"/></clipPath>
+            <clipPath id="cq-ach-card-clip-tr"><rect x="692" y="14" width="414" height="176" rx="10"/></clipPath>
+            <clipPath id="cq-ach-card-clip-bl"><rect x="14" y="222" width="414" height="176" rx="10"/></clipPath>
+            <clipPath id="cq-ach-card-clip-br"><rect x="692" y="222" width="414" height="176" rx="10"/></clipPath>
+          </defs>
+
+          <!-- Subtle canvas background -->
+          <rect class="svg-bg" x="0" y="0" width="1120" height="412" rx="12"/>
+
+          <!-- Subtle radial connectors from central fluorine atom to four cards -->
+          <g stroke="#9ab5a8" stroke-width="1.3" stroke-dasharray="4 4" fill="none" opacity="0.75">
+            <line x1="484" y1="148" x2="432" y2="112"/>
+            <line x1="636" y1="148" x2="688" y2="112"/>
+            <line x1="484" y1="264" x2="432" y2="300"/>
+            <line x1="636" y1="264" x2="688" y2="300"/>
+          </g>
+          <g fill="#176e62" opacity="0.65">
+            <circle cx="432" cy="112" r="3"/>
+            <circle cx="688" cy="112" r="3"/>
+            <circle cx="432" cy="300" r="3"/>
+            <circle cx="688" cy="300" r="3"/>
+          </g>
+
+          <!-- =========================================================
+               CENTER: FLUORINE ATOM (Z = 9, 1s² 2s² 2p⁵)
+               ========================================================= -->
+          <g transform="translate(560, 200)">
+            <circle cx="0" cy="0" r="110" fill="#f3f8f4" opacity="0.8"/>
+
+            <g transform="rotate(-18)">
+              <ellipse cx="0" cy="0" rx="100" ry="70" fill="none" stroke="#176e62" stroke-width="1.5" opacity="0.62"/>
+              <ellipse cx="0" cy="0" rx="56" ry="39" fill="none" stroke="#aa7545" stroke-width="1.5" opacity="0.78"/>
+
+              <!-- 2 inner electrons (1s²) -->
+              <g fill="#aa7545" stroke="#fffefa" stroke-width="2">
+                <circle cx="-48.5" cy="19.5" r="6.2"/>
+                <circle cx="48.5" cy="-19.5" r="6.2"/>
+              </g>
+
+              <!-- 7 outer electrons (2s² 2p⁵) -->
+              <g fill="#135c55" stroke="#fffefa" stroke-width="2">
+                <circle cx="96.6" cy="18.1" r="6.5"/>
+                <circle cx="40.0" cy="64.2" r="6.5"/>
+                <circle cx="-46.8" cy="61.9" r="6.5"/>
+                <circle cx="-98.3" cy="13.0" r="6.5"/>
+                <circle cx="-75.8" cy="-45.7" r="6.5"/>
+                <circle cx="3.7" cy="-70.0" r="6.5"/>
+                <circle cx="80.5" cy="-41.5" r="6.5"/>
+              </g>
+            </g>
+
+            <circle cx="0" cy="0" r="29" fill="url(#cq-ach-f-nucleus-grad)" stroke="#fffefa" stroke-width="2.5"/>
+            <text class="atom-z" x="-16" y="-8">9</text>
+            <text class="atom-f" x="2" y="11" text-anchor="middle">F</text>
+            <text class="atom-caption" x="0" y="112" text-anchor="middle">氟原子 · 1s<tspan dy="-4" font-size="9">2</tspan><tspan dy="4"> 2s</tspan><tspan dy="-4" font-size="9">2</tspan><tspan dy="4"> 2p</tspan><tspan dy="-4" font-size="9">5</tspan></text>
+          </g>
+
+          <!-- =========================================================
+               TOP-LEFT CARD: F-53铬雾抑制剂
+               ========================================================= -->
+          <a class="card-link" href="topics/f53/index.html#a04-contributions" aria-label="F-53铬雾抑制剂专题">
+            <rect class="card-box" x="14" y="14" width="414" height="176" rx="10"/>
+            <rect class="card-accent" x="14" y="14" width="4" height="176" clip-path="url(#cq-ach-card-clip-tl)"/>
+
+            <text class="card-title" x="34" y="45">F-53铬雾抑制剂</text>
+
+            <rect class="formula-panel" x="32" y="61" width="380" height="80" rx="7"/>
+            <text class="chem" x="222" y="107" text-anchor="middle">
+              CF<tspan dy="4" font-size="12">3</tspan><tspan dy="-4">CF</tspan><tspan dy="4" font-size="12">2</tspan><tspan dy="-4">(CF</tspan><tspan dy="4" font-size="12">2</tspan><tspan dy="-4">CF</tspan><tspan dy="4" font-size="12">2</tspan><tspan dy="-4">)</tspan><tspan dy="4" font-size="12">2</tspan><tspan dy="-4" fill="#aa7545">O</tspan>CF<tspan dy="4" font-size="12">2</tspan><tspan dy="-4">CF</tspan><tspan dy="4" font-size="12">2</tspan><tspan dy="-4">SO</tspan><tspan dy="4" font-size="12">3</tspan><tspan dy="-4">K</tspan>
+            </text>
+
+            <text class="card-sub" x="34" y="168">2001年回顾所列结构 · 自主研制、厂所协作与电镀应用</text>
+          </a>
+
+          <!-- =========================================================
+               TOP-RIGHT CARD: 陈试剂与二氟卡宾试剂
+               ========================================================= -->
+          <a class="card-link" href="topics/chen-reagent/index.html#a06-contributions" aria-label="陈试剂与二氟卡宾试剂专题">
+            <rect class="card-box" x="692" y="14" width="414" height="176" rx="10"/>
+            <rect class="card-accent" x="692" y="14" width="4" height="176" clip-path="url(#cq-ach-card-clip-tr)"/>
+
+            <text class="card-title" x="712" y="45">陈试剂与二氟卡宾试剂</text>
+
+            <rect class="formula-panel" x="710" y="61" width="380" height="80" rx="7"/>
+
+            <text class="chem-sm" x="726" y="90">
+              FSO<tspan dy="3.5" font-size="10.5">2</tspan><tspan dy="-3.5">CF</tspan><tspan dy="3.5" font-size="10.5">2</tspan><tspan dy="-3.5">COOMe</tspan><tspan class="chem-note" dx="-1">（陈试剂）</tspan>
+            </text>
+            <line x1="944" y1="85" x2="996" y2="85" stroke="#176e62" stroke-width="1.8" marker-end="url(#cq-ach-rxn-arrow)"/>
+            <text class="chem-note" x="1008" y="90">引入 –CF<tspan dy="3.5" font-size="10.5">3</tspan></text>
+
+            <text class="chem-sm" x="726" y="122">
+              FSO<tspan dy="3.5" font-size="10.5">2</tspan><tspan dy="-3.5">CF</tspan><tspan dy="3.5" font-size="10.5">2</tspan><tspan dy="-3.5">COOSiMe</tspan><tspan dy="3.5" font-size="10.5">3</tspan><tspan class="chem-note" dx="-1" dy="-3.5">（TFDA）</tspan>
+            </text>
+            <line x1="944" y1="117" x2="996" y2="117" stroke="#176e62" stroke-width="1.8" marker-end="url(#cq-ach-rxn-arrow)"/>
+            <text class="chem-note" x="1008" y="122">提供 :CF<tspan dy="3.5" font-size="10.5">2</tspan></text>
+
+            <text class="card-sub" x="712" y="168">1989 甲酯 MFSDA 三氟甲基化 · 2000 硅酯 TFDA 环加成</text>
+          </a>
+
+          <!-- =========================================================
+               BOTTOM-LEFT CARD: 单电子转移反应
+               ========================================================= -->
+          <a class="card-link" href="topics/single-electron-transfer/index.html#a07-contributions" aria-label="单电子转移反应专题">
+            <rect class="card-box" x="14" y="222" width="414" height="176" rx="10"/>
+            <rect class="card-accent" x="14" y="222" width="4" height="176" clip-path="url(#cq-ach-card-clip-bl)"/>
+
+            <text class="card-title" x="34" y="253">单电子转移反应</text>
+
+            <rect class="formula-panel" x="32" y="269" width="380" height="80" rx="7"/>
+
+            <!-- Substrate pill: R_F X -->
+            <rect class="pill" x="50" y="291" width="58" height="36" rx="8"/>
+            <text class="chem" x="79" y="315" text-anchor="middle">R<tspan dy="4" font-size="11.5">F</tspan><tspan dy="-4">–X</tspan></text>
+
+            <text class="chem-note" x="223" y="287" text-anchor="middle">金属、亲核试剂</text>
+            <text class="chem-note" x="223" y="305" text-anchor="middle">氧化剂、光照</text>
+
+            <!-- Reaction arrow -->
+            <line x1="124" y1="317" x2="318" y2="317" stroke="#176e62" stroke-width="2" marker-end="url(#cq-ach-rxn-arrow)"/>
+            <text class="chem-note" x="223" y="336" text-anchor="middle" font-size="11.5">SET 机理示意</text>
+
+            <rect class="pill" x="336" y="291" width="58" height="36" rx="8"/>
+            <text class="chem" x="366" y="315" text-anchor="middle">R<tspan dy="4" font-size="11.5">F</tspan><tspan dy="-4" fill="#aa7545">·</tspan></text>
+
+            <text class="card-sub" x="34" y="376">拓展至含氟氯代物成键 · 1989年度国家自然科学奖二等奖</text>
+          </a>
+
+          <!-- =========================================================
+               BOTTOM-RIGHT CARD: 氟烷基卟啉 (20π 非芳香异卟啉)
+               ========================================================= -->
+          <a class="card-link" href="topics/fluoroporphyrins/index.html#fluoroalkylporphyrins" aria-label="氟烷基卟啉专题">
+            <rect class="card-box" x="692" y="222" width="414" height="176" rx="10"/>
+            <rect class="card-accent" x="692" y="222" width="4" height="176" clip-path="url(#cq-ach-card-clip-br)"/>
+
+            <!-- Left white inset holding exact 20π isophlorin structure -->
+            <rect class="formula-panel" x="708" y="236" width="234" height="148" rx="7"/>
+
+            <g transform="translate(825,310) scale(.85)" aria-label="2007年论文支持信息第S2页化合物2的结构示意">
+              <g fill="none" stroke="#294c46" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M-11 -72H11L19 -49 42 -42 50 -19 72 -11V11L50 19 42 42 19 49 11 72H-11L-19 49 -42 42 -50 19 -72 11V-11L-50 -19 -42 -42 -19 -49Z"/>
+                <path d="M-19 -49 -6 -39M19 -49 6 -39M-19 49 -6 39M19 49 6 39M-50 -19 -42 -8M-50 19 -42 8M50 -19 42 -8M50 19 42 8"/>
+                <path d="M-42 -42 -54 -54M42 -42 54 -54M-42 42 -54 54M42 42 54 54M-72 -11 -88 -20M-72 11 -88 20M72 -11 88 -20M72 11 88 20"/>
+              </g>
+              <path d="M-8 -68H8M-8 68H8M-20 -45 -39 -39M20 -45 39 -39M-20 45 -39 39M20 45 39 39M-49 -15 -68 -8M49 -15 68 -8M-49 15 -68 8M49 15 68 8"
+                fill="none" stroke="#176e62" stroke-width="1.35" stroke-linecap="round"/>
+              <text class="porph-nh" x="0" y="-32" text-anchor="middle">NH</text>
+              <text class="porph-nh" x="0" y="39" text-anchor="middle">NH</text>
+              <text class="porph-nh" x="-32" y="4" text-anchor="middle">NH</text>
+              <text class="porph-nh" x="32" y="4" text-anchor="middle">HN</text>
+              <text class="porph-label" x="-56" y="-54" text-anchor="end">Ph</text>
+              <text class="porph-label" x="56" y="-54">Ph</text>
+              <text class="porph-label" x="-56" y="61" text-anchor="end">Ph</text>
+              <text class="porph-label" x="56" y="61">Ph</text>
+              <text class="porph-label" x="-90" y="-18" text-anchor="end">F<tspan dy="3" font-size="8.5">3</tspan><tspan dy="-3">C</tspan></text>
+              <text class="porph-label" x="-90" y="25" text-anchor="end">F<tspan dy="3" font-size="8.5">3</tspan><tspan dy="-3">C</tspan></text>
+              <text class="porph-label" x="90" y="-18">CF<tspan dy="3" font-size="8.5">3</tspan></text>
+              <text class="porph-label" x="90" y="25">CF<tspan dy="3" font-size="8.5">3</tspan></text>
+            </g>
+
+            <!-- Right text block inside bottom-right card (no classification eyebrow) -->
+            <text class="card-title" x="956" y="280">氟烷基卟啉</text>
+            <text class="card-sub" x="956" y="310">20π 非芳香异卟啉</text>
+            <text class="card-sub" x="956" y="334">2007年分离无金属大环</text>
+            <text class="card-sub" x="956" y="358">单晶表征 · 结构见原文</text>
+          </a>
+        </svg>
+      </div>
+    </div>
+    <div class="major-achievement-grid" id="major-text-panel">
       <article class="major-achievement-card" id="major-achievement-f53">
         <h3><a href="topics/f53/index.html#a04-contributions">F-53铬雾抑制剂</a></h3>
         <p>陈庆云带领研究组自主研制含醚键铬雾抑制剂，联合实验厂、电镀厂试制推广。1982年展览资料载有985个使用单位，10月项目获国家发明奖三等奖、上海市重大科研成果奖一等奖。含氟中间体带动基础研究。</p>
@@ -175,6 +460,78 @@
       </article>
     </div>
   </div>
+  <dialog class="major-diagram-modal" id="major-diagram-modal" aria-label="放大的化学图解">
+    <div class="major-diagram-toolbar">
+      <form method="dialog"><button id="major-diagram-close" class="major-diagram-action" type="submit">关闭图解</button></form>
+    </div>
+    <div id="major-diagram-modal-body"></div>
+  </dialog>
+  <script>
+    (() => {
+      const views = document.getElementById('major-achievement-views');
+      const diagram = document.getElementById('major-diagram-panel');
+      const text = document.getElementById('major-text-panel');
+      const desktop = matchMedia('(min-width: 768px)');
+      const buttons = [...views.querySelectorAll('button')];
+      let chosenView = false;
+
+      function select(view) {
+        diagram.hidden = view !== 'diagram';
+        text.hidden = view !== 'text';
+        for (const button of buttons) {
+          button.setAttribute('aria-pressed', String(button.dataset.achievementView === view));
+        }
+      }
+
+      function textAnchor() {
+        try {
+          const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+          return target && text.contains(target) ? target : null;
+        } catch {
+          return null;
+        }
+      }
+
+      function syncAnchor() {
+        const target = textAnchor();
+        if (!target || !text.hidden) return;
+        select('text');
+        target.scrollIntoView();
+      }
+
+      for (const button of buttons) {
+        button.addEventListener('click', () => {
+          chosenView = true;
+          select(button.dataset.achievementView);
+        });
+      }
+      desktop.addEventListener('change', () => {
+        if (!chosenView) select(desktop.matches && !textAnchor() ? 'diagram' : 'text');
+      });
+      window.addEventListener('hashchange', syncAnchor);
+      select(desktop.matches && !textAnchor() ? 'diagram' : 'text');
+      views.hidden = false;
+
+      const modal = document.getElementById('major-diagram-modal');
+      if (typeof modal.showModal !== 'function') return;
+      const enlarge = document.getElementById('major-diagram-enlarge');
+      const viewport = document.getElementById('major-diagram-viewport');
+      const modalBody = document.getElementById('major-diagram-modal-body');
+      enlarge.hidden = false;
+      let panelScrollLeft = 0;
+      enlarge.addEventListener('click', () => {
+        panelScrollLeft = viewport.scrollLeft;
+        modalBody.append(viewport);
+        modal.showModal();
+        viewport.scrollLeft = panelScrollLeft;
+      });
+      modal.addEventListener('close', () => {
+        diagram.append(viewport);
+        viewport.scrollLeft = panelScrollLeft;
+        enlarge.focus({preventScroll: true});
+      });
+    })();
+  </script>
 </section>
 
 <section class="home-achievement-echo" id="achievements-honors-impact" aria-labelledby="achievement-echo-title">

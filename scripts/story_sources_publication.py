@@ -114,6 +114,7 @@ import home_research_lines_validation_publication as home_research_lines_validat
 import home_research_lines_routes_publication as home_research_lines_routes
 import home_heritage_summary_publication as home_heritage_summary
 import home_reference_catalog_publication as home_reference_catalog
+import home_achievement_diagram_publication as home_achievement_diagram
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -287,7 +288,8 @@ def _previous(root):
                  (home_research_lines_validation, home_research_lines_validation.V155_ADDITIONS),
                  (home_research_lines_routes, home_research_lines_routes.V156_ADDITIONS),
                  (home_heritage_summary, home_heritage_summary.V157_ADDITIONS),
-                 (home_reference_catalog, home_reference_catalog.V158_ADDITIONS))
+                 (home_reference_catalog, home_reference_catalog.V158_ADDITIONS),
+                 (home_achievement_diagram, home_achievement_diagram.V159_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
