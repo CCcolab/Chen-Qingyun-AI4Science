@@ -117,6 +117,7 @@ import home_reference_catalog_publication as home_reference_catalog
 import home_achievement_diagram_publication as home_achievement_diagram
 import international_evidence_publication as international_evidence
 import international_evidence_followup_publication as international_evidence_followup
+import home_international_citation_links_publication as home_international_citation_links
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -293,7 +294,8 @@ def _previous(root):
                  (home_reference_catalog, home_reference_catalog.V158_ADDITIONS),
                  (home_achievement_diagram, home_achievement_diagram.V159_ADDITIONS),
                  (international_evidence, international_evidence.V160_ADDITIONS),
-                 (international_evidence_followup, international_evidence_followup.V161_ADDITIONS))
+                 (international_evidence_followup, international_evidence_followup.V161_ADDITIONS),
+                 (home_international_citation_links, home_international_citation_links.V162_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
