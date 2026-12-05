@@ -51,26 +51,7 @@
 @media(max-width:720px){.major-achievements{padding:45px 0}.major-achievement-grid{grid-template-columns:minmax(0,1fr);gap:18px}.major-achievement-card{padding:22px}.heritage-line-feature{grid-template-columns:1fr;gap:10px;padding:20px}}
 </style>
 <style id="honors-impact-style">
-.home-achievement-echo{--home-section-font:system-ui,-apple-system,"Microsoft YaHei",sans-serif;--home-section-title-size:clamp(1.45rem,3vw,2.05rem);--home-card-title-size:1.12rem}
-.home-achievement-echo-panel{padding:clamp(18px,4vw,38px);background:#fffefa;border:1px solid #d6e0d9;border-top:4px solid #176e62;border-radius:12px}
 @media(min-width:721px) and (max-width:1100px){.site-header .header-inner{flex-wrap:wrap;gap:8px 24px;padding:14px 0}.site-header .nav{flex-wrap:wrap;gap:8px 16px}}
-.home-achievement-echo{padding:12px 0;background:#f6f5ef;font-family:var(--home-section-font)}
-.home-achievement-echo .home-achievement-echo-panel{padding-block:clamp(16px,3vw,22px)}
-.home-achievement-echo h2,.home-achievement-echo h3{font-family:inherit;line-height:1.35}
-.home-achievement-echo h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}
-.home-achievement-echo-intro{max-width:68em;margin:0 0 1rem}
-.home-achievement-echo-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
-.home-achievement-echo-card{grid-column:span 2;display:flex;flex-direction:column;min-width:0;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px}
-.home-achievement-echo-card--guide{grid-column:span 3}
-.home-achievement-echo-summary{margin:0 0 .65rem;font-size:.9375rem;line-height:1.6}
-.home-achievement-echo-card h3{margin:0 0 .5rem;font-size:var(--home-card-title-size)}
-.home-achievement-echo-card ul{display:flex;flex:1;flex-direction:column;justify-content:space-between;gap:.45rem;padding-inline-start:1.15em;margin:0 0 .65rem;font-size:.9375rem;line-height:1.6}
-.home-achievement-echo-card a{color:#155d55;text-underline-offset:.18em}
-.home-achievement-echo-more{margin:auto 0 0;padding-top:.55rem;border-top:1px solid #d6e3d8;font-size:.9rem}
-.home-achievement-echo-note{margin:.7rem 0 0;color:var(--soft,#46625f);font-size:.85rem}
-.home-achievement-echo-all{margin:.55rem 0 0;font-size:.9rem;font-weight:700}
-.home-achievement-echo-all a{color:#155d55;text-underline-offset:.18em}
-@media(max-width:860px){.home-achievement-echo-grid{grid-template-columns:minmax(0,1fr)}.home-achievement-echo-card{grid-column:auto}}
 
 </style>
 <!-- READER_JOURNEY_STYLE:BEGIN -->
@@ -79,6 +60,7 @@
 <!-- ACHIEVEMENT_DISPLAY_STYLE:BEGIN -->
 <style id="cq-achievement-display-style">.cq-display-references{margin-top:2.5rem;padding-top:1.6rem;border-top:1px solid #d3dfdf;line-height:1.85}.cq-display-references h2{font-size:1.6rem}.cq-display-references li,.cq-display-references article{margin:.8rem 0;overflow-wrap:anywhere}.cq-display-references article h3{font-size:1rem;margin:.3rem 0}.cq-display-references p{margin:.4rem 0}.cq-display-anchor{scroll-margin-top:6rem}.cq-display-source-index{margin-top:1rem}.cq-display-source-index>summary{cursor:pointer;font-weight:600}.cq-display-science{line-height:1.85}.cq-display-science h3{margin-top:1.5rem}.cq-display-bibliography{padding-left:1.4rem}.cq-display-ai{margin:1.5rem 0;padding:1rem 1.2rem;background:#f3f7f7;border-left:3px solid #698987}.cq-display-references .source-search{display:flex;flex-wrap:wrap;gap:.6rem}.cq-display-references input{max-width:100%;box-sizing:border-box}.cq-display-references a{overflow-wrap:anywhere}.cq-display-references .meta{font-size:.9rem}@media(max-width:700px){.cq-display-references{margin-top:1.5rem}.cq-display-ai{padding:.8rem}.cq-display-references h2{font-size:1.4rem}}</style>
 <!-- ACHIEVEMENT_DISPLAY_STYLE:END -->
+<link rel="stylesheet" href="citations/record-archive.css?v=172">
 </head>
 <body>
 <a class="skip" href="#main">跳至正文</a>
@@ -123,21 +105,21 @@
         <h3>科技奖励与荣誉</h3>
         <ul>
           <li>1982 年 10 月，<a href="citations/awards/index.html#award-f53-national-1982">F-53 合作项目获国家发明奖三等奖</a>。上海有机所院士简历记载陈庆云排名第二。</li>
-          <li>1989 年度，陈庆云主持的<a href="citations/awards/index.html#award-set-national-1989">氟化学中单电子转移反应的研究</a>获国家自然科学奖二等奖，排名第一。</li>
+          <li>1989 年度，陈庆云主持的<a href="citations/awards/index.html#award-set-national-1989">氟化学中单电子转移反应的研究</a>获国家自然科学奖二等奖，据上海有机所院士简历排名第一。</li>
           <li>1993 年 11 月，陈庆云<a href="citations/awards/index.html#honor-academician-1993">当选中国科学院院士</a>，公布名单列于化学部。</li>
           <li>2004 年度，陈庆云获<a href="citations/awards/index.html#award-hlhl-2004">何梁何利基金科学与技术进步奖（化学奖）</a>。</li>
         </ul>
-        <p class="home-achievement-echo-more"><a href="citations/awards/index.html">查看更多奖励与荣誉（共 14 条） →</a></p>
+        <p class="home-achievement-echo-more"><a class="archive-nav-link" href="citations/awards/index.html">查看更多奖励与荣誉（共 14 条） →</a></p>
       </article>
       <article class="home-achievement-echo-card">
         <h3>国际评述与方法复核</h3>
         <ul>
           <li>2003 年，<a href="citations/international/index.html#orgsyn"><em lang="en">Organic Syntheses</em></a> 独立复核了硅酯 TFDA 的制备与二氟环丙烷化实例。</li>
-          <li>2011 年，Tomashenko 与 Grushin 在 <a href="citations/international/index.html#chem-rev-2011"><em lang="en">Chemical Reviews</em></a> 评述陈庆云与吴生文的陈试剂铜催化三氟甲基化方法。</li>
-          <li>2017 年，Reddy 等在 <a href="citations/international/index.html#reddy-anand-2017"><em lang="en">Chemical Reviews</em></a> 的异卟啉专题综述中讨论陈庆云及合作者分离表征的 20π 非芳香异卟啉。</li>
-          <li>2022 年，Baguia 与 Evano 在 <a href="citations/international/index.html#baguia-evano-2022"><em lang="en">Chem. Eur. J.</em></a> 回顾芳环全氟烷基化、卟啉侧链及氟烷基芳烃环化。</li>
+          <li>2011 年，Tomashenko 与 Grushin 在 <em lang="en">Chemical Reviews</em> 评述陈庆云与吴生文的<a href="citations/international/index.html#chem-rev-2011">陈试剂的铜催化三氟甲基化方法</a>。</li>
+          <li>2017 年，Reddy 等在 <em lang="en">Chemical Reviews</em> 的<a href="citations/international/index.html#reddy-anand-2017">异卟啉专题综述</a>中讨论陈庆云及合作者表征的 20π 非芳香异卟啉。</li>
+          <li>2022 年，Baguia 与 Evano 在 <a href="citations/international/index.html#baguia-evano-2022"><em lang="en">Chem.&nbsp;Eur.&nbsp;J.</em></a> 回顾芳环全氟烷基化、卟啉含氟侧链环化及氟烷基芳烃环化。</li>
         </ul>
-        <p class="home-achievement-echo-more"><a href="citations/international/index.html">查看更多评述与复核（共 21 条） →</a></p>
+        <p class="home-achievement-echo-more"><a class="archive-nav-link" href="citations/international/index.html">查看更多评述与复核（共 21 条） →</a></p>
       </article>
       <article class="home-achievement-echo-card">
         <h3>当代引证与跨界拓展</h3>
@@ -147,26 +129,26 @@
           <li>2026 年，Sarker 等研究<a href="citations/extensions/index.html#sarker-2026">卤键复合物的光致电子转移</a>，在引言回顾陈庆云团队 1992、1993 年的光反应工作。</li>
           <li>2026 年，南昌大学与卡尔斯鲁厄理工学院等机构的合作团队将甲酯 MFSDA 用作<a href="citations/extensions/index.html#battery">锂金属电池电解液添加剂</a>。</li>
         </ul>
-        <p class="home-achievement-echo-more"><a href="citations/extensions/index.html">查看更多引证与拓展（共 26 篇） →</a></p>
+        <p class="home-achievement-echo-more"><a class="archive-nav-link" href="citations/extensions/index.html">查看更多引证与拓展（共 26 篇） →</a></p>
       </article>
       <article class="home-achievement-echo-card home-achievement-echo-card--guide">
         <h3>传记出版、报道与学术回顾</h3>
         <ul>
           <li>2006 年，<a href="citations/publications/index.html#cen-thayer-2006"><em lang="en">C&amp;EN</em> 封面专题</a>具名报道陈庆云团队的三氟甲基化试剂。</li>
-          <li>2024 年，刘超、郭勇、肖吉昌在<a href="citations/publications/index.html#chem-legacy-2024"><em lang="en">Chem</em></a>回顾 F-53 如何带动后续基础研究。</li>
+          <li>2024 年，刘超、郭勇、肖吉昌在 <a href="citations/publications/index.html#chem-legacy-2024"><em lang="en">Chem</em></a> 回顾 F-53 如何带动后续基础研究。</li>
           <li>2024 年，朱晶、刘超的<a href="citations/publications/index.html#book-fluorine-biography-2024">《氟缘笃志：陈庆云传》</a>出版，收有生平年表和主要论著目录。</li>
           <li>2025 年，朱晶所著<a href="citations/publications/index.html#book-chen-qingyun-2025">《陈庆云传》</a>收入「中国因他们而改变」科学家系列丛书第一辑。</li>
         </ul>
-        <p class="home-achievement-echo-more"><a href="citations/publications/index.html">查看更多传记、报道与学术回顾（共 17 条） →</a></p>
+        <p class="home-achievement-echo-more"><a class="archive-nav-link" href="citations/publications/index.html">查看更多传记、报道与学术回顾（共 17 条） →</a></p>
       </article>
       <article class="home-achievement-echo-card home-achievement-echo-card--guide">
         <h3>OpenAlex 施引样本</h3>
-        <p class="home-achievement-echo-summary">检索所选 12 篇代表性原作的部分施引记录，可按成果线、年份、期刊和文献类型筛选，并下载 CSV。</p>
-        <p class="home-achievement-echo-more"><a href="citations/openalex/index.html">检索 OpenAlex 施引样本 →</a></p>
+        <p class="home-achievement-echo-summary">检索所选 12 篇代表性原作的部分施引记录，可按成果线、出版年、期刊、文献类型、题名或 DOI 筛选，回查原作并下载 CSV。</p>
+        <p class="home-achievement-echo-more"><a class="archive-nav-link" href="citations/openalex/index.html">检索 OpenAlex 施引样本 →</a></p>
       </article>
     </div>
     <p class="home-achievement-echo-note">合作署名及后续研究成果按各自原文著录。</p>
-    <p class="home-achievement-echo-all"><a href="citations/index.html">查看成就荣誉与学术回响全页 →</a></p>
+    <p class="home-achievement-echo-all"><a class="archive-nav-link" href="citations/index.html">查看成就荣誉与学术回响总览 →</a></p>
   </div>
 </section>
 

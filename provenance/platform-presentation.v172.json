@@ -1,0 +1,771 @@
+{
+  "schema_version": "172.0",
+  "presentation_id": "PLATFORM-HONORS-CITATIONS-CONSISTENCY-20261205-v172",
+  "publication_kind": "honors_citations_consistency",
+  "previous_presentation_commit": "d457a228cd6320769b960d79744ded12e48df944",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html",
+    "achievements/citations/index.html",
+    "achievements/citations/awards/index.html",
+    "achievements/citations/international/index.html",
+    "achievements/citations/extensions/index.html",
+    "achievements/citations/publications/index.html",
+    "achievements/citations/openalex/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v171.json",
+    "sha256": "f9f5c77bcacddd9a68e5b81bb5d828f0e3b2d868764f31e97b7edd9cff52fbeb",
+    "presentation_id": "PLATFORM-OPENALEX-ARCHIVE-OVERVIEW-20261205-v171"
+  },
+  "change_reason": "统一首页栏目、总览和五个档案的字体、排版和导航，校对首页精选文案、档案计数与链接落点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "3ad11887f367af55bd9f700c84e8bcb5d1a2a90057a1b281d35e485d977cdfa0",
+      "old_bytes": 262138,
+      "new_sha256": "6b11de588ca9df8441e9a0fe44c3bb413c751aab83c507b4d902cb0136549241",
+      "new_bytes": 260721,
+      "edits": [
+        {
+          "old_offset": 4997,
+          "replacement": 0
+        },
+        {
+          "old_offset": 12587,
+          "replacement": 1
+        },
+        {
+          "old_offset": 20177,
+          "replacement": 2
+        },
+        {
+          "old_offset": 48765,
+          "replacement": 3
+        },
+        {
+          "old_offset": 49211,
+          "replacement": 4
+        },
+        {
+          "old_offset": 49697,
+          "replacement": 5
+        },
+        {
+          "old_offset": 50438,
+          "replacement": 6
+        },
+        {
+          "old_offset": 51637,
+          "replacement": 7
+        },
+        {
+          "old_offset": 52171,
+          "replacement": 8
+        },
+        {
+          "old_offset": 52823,
+          "replacement": 9
+        },
+        {
+          "old_offset": 53214,
+          "replacement": 10
+        },
+        {
+          "old_offset": 53590,
+          "replacement": 11
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "e0133123d89f2b34fa4e33d3561c45a809b1e96725376972b2823c6fb602667c",
+      "old_bytes": 69576,
+      "new_sha256": "eafbf4519437c966c859023149867f1e4d989c28dcdde5fe35f744aae1abf1e0",
+      "new_bytes": 67843,
+      "edits": [
+        {
+          "old_offset": 7901,
+          "replacement": 12
+        },
+        {
+          "old_offset": 8398,
+          "replacement": 13
+        },
+        {
+          "old_offset": 12727,
+          "replacement": 14
+        },
+        {
+          "old_offset": 20146,
+          "replacement": 15
+        },
+        {
+          "old_offset": 20566,
+          "replacement": 16
+        },
+        {
+          "old_offset": 21026,
+          "replacement": 17
+        },
+        {
+          "old_offset": 21728,
+          "replacement": 18
+        },
+        {
+          "old_offset": 22862,
+          "replacement": 19
+        },
+        {
+          "old_offset": 23370,
+          "replacement": 20
+        },
+        {
+          "old_offset": 23983,
+          "replacement": 21
+        },
+        {
+          "old_offset": 24361,
+          "replacement": 22
+        },
+        {
+          "old_offset": 24724,
+          "replacement": 23
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/index.html",
+      "old_sha256": "cf81e7f6eb4b19eab25d7785a7380b6f7ba67a3a3ef8d149dd431a2fb6e5bd8c",
+      "old_bytes": 9370,
+      "new_sha256": "48c32a91943ee1cf0c1728830fb857ce6ea263f6b6b4a36734c8e7ac309d0ca7",
+      "new_bytes": 8848,
+      "edits": [
+        {
+          "old_offset": 34,
+          "replacement": 24
+        },
+        {
+          "old_offset": 429,
+          "replacement": 25
+        },
+        {
+          "old_offset": 1740,
+          "replacement": 26
+        },
+        {
+          "old_offset": 1893,
+          "replacement": 27
+        },
+        {
+          "old_offset": 2208,
+          "replacement": 28
+        },
+        {
+          "old_offset": 2528,
+          "replacement": 29
+        },
+        {
+          "old_offset": 2841,
+          "replacement": 30
+        },
+        {
+          "old_offset": 3153,
+          "replacement": 31
+        },
+        {
+          "old_offset": 3354,
+          "replacement": 32
+        },
+        {
+          "old_offset": 3403,
+          "replacement": 33
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/awards/index.html",
+      "old_sha256": "61402f8e3d751cfc531bed634a2ff6ed388770c0cedca8e791866fecc066a19a",
+      "old_bytes": 20530,
+      "new_sha256": "59cf6ed06516e0c7457d18cbe45d65c7befae8c749d5cac32339b3f745887566",
+      "new_bytes": 21093,
+      "edits": [
+        {
+          "old_offset": 34,
+          "replacement": 34
+        },
+        {
+          "old_offset": 425,
+          "replacement": 35
+        },
+        {
+          "old_offset": 575,
+          "replacement": 36
+        },
+        {
+          "old_offset": 1627,
+          "replacement": 37
+        },
+        {
+          "old_offset": 2124,
+          "replacement": 38
+        },
+        {
+          "old_offset": 17342,
+          "replacement": 39
+        },
+        {
+          "old_offset": 18061,
+          "replacement": 40
+        },
+        {
+          "old_offset": 20288,
+          "replacement": 41
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/international/index.html",
+      "old_sha256": "06b12558607112c9329bf280a61c11f609372ade3b1d449d6341e853490d6821",
+      "old_bytes": 26548,
+      "new_sha256": "417786c3154c992845340413f82332e3bad2608e2d6af2071a74ccac589380c2",
+      "new_bytes": 26807,
+      "edits": [
+        {
+          "old_offset": 34,
+          "replacement": 42
+        },
+        {
+          "old_offset": 434,
+          "replacement": 43
+        },
+        {
+          "old_offset": 1247,
+          "replacement": 44
+        },
+        {
+          "old_offset": 26368,
+          "replacement": 45
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/extensions/index.html",
+      "old_sha256": "4123c646d4389f332dd4567cbdbfa13de84d7abb5ebd590286eb28b7759a6e94",
+      "old_bytes": 37467,
+      "new_sha256": "210414b67851463fa0e2d03c0d609f15d4dd5b63b4fb0bfd60b04ab9ca70e63a",
+      "new_bytes": 37726,
+      "edits": [
+        {
+          "old_offset": 34,
+          "replacement": 46
+        },
+        {
+          "old_offset": 443,
+          "replacement": 47
+        },
+        {
+          "old_offset": 1284,
+          "replacement": 48
+        },
+        {
+          "old_offset": 37292,
+          "replacement": 49
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/publications/index.html",
+      "old_sha256": "3f60da223ffadd064fbe0cff0a82714efcf773e188846d7b6e55c8e4c2eb4770",
+      "old_bytes": 21795,
+      "new_sha256": "8bee7486ce37b976784681769561b4783bee86a85e7aec73bfa992d86c3e00ab",
+      "new_bytes": 22054,
+      "edits": [
+        {
+          "old_offset": 34,
+          "replacement": 50
+        },
+        {
+          "old_offset": 476,
+          "replacement": 51
+        },
+        {
+          "old_offset": 1310,
+          "replacement": 52
+        },
+        {
+          "old_offset": 21622,
+          "replacement": 53
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/openalex/index.html",
+      "old_sha256": "cf2700f6f8ec3d32e09ef3301a0b79fcbc91e2024e32c020e290a18b08cf9301",
+      "old_bytes": 388627,
+      "new_sha256": "9d38ff965efcbd3e36f4394a3b651d48dc08f87b85dd8b202af4d7be50c94458",
+      "new_bytes": 388922,
+      "edits": [
+        {
+          "old_offset": 34,
+          "replacement": 54
+        },
+        {
+          "old_offset": 459,
+          "replacement": 55
+        },
+        {
+          "old_offset": 635,
+          "replacement": 56
+        },
+        {
+          "old_offset": 978,
+          "replacement": 57
+        },
+        {
+          "old_offset": 2440,
+          "replacement": 58
+        },
+        {
+          "old_offset": 4970,
+          "replacement": 59
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/record-archive.css",
+      "old_sha256": "d01e27f932915d604a0ad8226655c890504a3f57555b16bfd27ac6dc26dad6c3",
+      "old_bytes": 2773,
+      "new_sha256": "62fab2c75a3949ea749796e6a878f1d75f7056b0a683a9c58e2f10ce5e238c70",
+      "new_bytes": 6479,
+      "edits": [
+        {
+          "old_offset": 1,
+          "replacement": 60
+        },
+        {
+          "old_offset": 169,
+          "replacement": 61
+        },
+        {
+          "old_offset": 257,
+          "replacement": 62
+        },
+        {
+          "old_offset": 278,
+          "replacement": 63
+        },
+        {
+          "old_offset": 328,
+          "replacement": 64
+        },
+        {
+          "old_offset": 947,
+          "replacement": 65
+        },
+        {
+          "old_offset": 1132,
+          "replacement": 66
+        },
+        {
+          "old_offset": 1234,
+          "replacement": 67
+        },
+        {
+          "old_offset": 1243,
+          "replacement": 68
+        },
+        {
+          "old_offset": 1517,
+          "replacement": 69
+        },
+        {
+          "old_offset": 1565,
+          "replacement": 70
+        },
+        {
+          "old_offset": 1710,
+          "replacement": 71
+        },
+        {
+          "old_offset": 1873,
+          "replacement": 72
+        },
+        {
+          "old_offset": 2052,
+          "replacement": 73
+        },
+        {
+          "old_offset": 2128,
+          "replacement": 74
+        },
+        {
+          "old_offset": 2192,
+          "replacement": 75
+        },
+        {
+          "old_offset": 2378,
+          "replacement": 76
+        },
+        {
+          "old_offset": 2392,
+          "replacement": 77
+        },
+        {
+          "old_offset": 2773,
+          "replacement": 78
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "2468e737cd4f387e09bb918c79d0a278eb0b394999eac98db141cd95d31e261d",
+      "old_bytes": 25643,
+      "new_sha256": "52ad1aa07edad1563be9d0bef6e58c7eb88079cd7e87e21e1a1feecb1a42bdaf",
+      "new_bytes": 25817,
+      "edits": [
+        {
+          "old_offset": 8081,
+          "replacement": 79
+        },
+        {
+          "old_offset": 20659,
+          "replacement": 80
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": ",.home-achievement-echo-panel",
+      "new": ""
+    },
+    {
+      "old": ".home-achievement-echo{padding:12px 0;background:#f6f5ef;font-family:var(--home-section-font)}\n.home-achievement-echo .home-achievement-echo-panel{padding-block:clamp(16px,3vw,22px)}\n.home-achievement-echo h2,.home-achievement-echo h3{font-family:inherit;line-height:1.35}\n.home-achievement-echo h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}\n.home-achievement-echo-intro{max-width:68em;margin:0 0 1rem}\n.home-achievement-echo-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}\n.home-achievement-echo-card{grid-column:span 2;display:flex;flex-direction:column;min-width:0;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px}\n.home-achievement-echo-card--guide{grid-column:span 3}\n.home-achievement-echo-summary{margin:0 0 .65rem;font-size:.9375rem;line-height:1.6}\n.home-achievement-echo-card h3{margin:0 0 .5rem;font-size:var(--home-card-title-size)}\n.home-achievement-echo-card ul{display:flex;flex:1;flex-direction:column;justify-content:space-between;gap:.45rem;padding-inline-start:1.15em;margin:0 0 .65rem;font-size:.9375rem;line-height:1.6}\n.home-achievement-echo-card a{color:#155d55;text-underline-offset:.18em}\n.home-achievement-echo-more{margin:auto 0 0;padding-top:.55rem;border-top:1px solid #d6e3d8;font-size:.9rem}\n.home-achievement-echo-note{margin:.7rem 0 0;color:var(--soft,#46625f);font-size:.85rem}\n.home-achievement-echo-all{margin:.55rem 0 0;font-size:.9rem;font-weight:700}\n.home-achievement-echo-all a{color:#155d55;text-underline-offset:.18em}\n@media(max-width:860px){.home-achievement-echo-grid{grid-template-columns:minmax(0,1fr)}.home-achievement-echo-card{grid-column:auto}}\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "<link rel=\"stylesheet\" href=\"achievements/citations/record-archive.css?v=172\">\n"
+    },
+    {
+      "old": "",
+      "new": "据上海有机所院士简历"
+    },
+    {
+      "old": "",
+      "new": "class=\"archive-nav-link\" "
+    },
+    {
+      "old": "a href=\"achievements/citations/international/index.html#chem-rev-2011\"><em lang=\"en\">Chemical Reviews</em></a> 评述陈庆云与吴生文的陈试剂铜催化三氟甲基化方法。</li>\n          <li>2017 年，Reddy 等在 <a href=\"achievements/citations/international/index.html#reddy-anand-2017\"><em lang=\"en\">Chemical Reviews</em></a> 的异卟啉专题综述中讨论陈庆云及合作者分离表征的 20π 非芳香异卟啉。</li>\n          <li>2022 年，Baguia 与 Evano 在 <a href=\"achievements/citations/international/index.html#baguia-evano-2022\"><em lang=\"en\">Chem. Eur. J.</em></a> 回顾芳环全氟烷基化、卟啉侧链",
+      "new": "em lang=\"en\">Chemical Reviews</em> 评述陈庆云与吴生文的<a href=\"achievements/citations/international/index.html#chem-rev-2011\">陈试剂的铜催化三氟甲基化方法</a>。</li>\n          <li>2017 年，Reddy 等在 <em lang=\"en\">Chemical Reviews</em> 的<a href=\"achievements/citations/international/index.html#reddy-anand-2017\">异卟啉专题综述</a>中讨论陈庆云及合作者表征的 20π 非芳香异卟啉。</li>\n          <li>2022 年，Baguia 与 Evano 在 <a href=\"achievements/citations/international/index.html#baguia-evano-2022\"><em lang=\"en\">Chem.&nbsp;Eur.&nbsp;J.</em></a> 回顾芳环全氟烷基化、卟啉含氟侧链环化"
+    },
+    {
+      "old": "",
+      "new": "class=\"archive-nav-link\" "
+    },
+    {
+      "old": "",
+      "new": "class=\"archive-nav-link\" "
+    },
+    {
+      "old": "<a href=\"achievements/citations/publications/index.html#chem-legacy-2024\"><em lang=\"en\">Chem</em></a>",
+      "new": " <a href=\"achievements/citations/publications/index.html#chem-legacy-2024\"><em lang=\"en\">Chem</em></a> "
+    },
+    {
+      "old": "",
+      "new": "class=\"archive-nav-link\" "
+    },
+    {
+      "old": "年份、期刊和文献类型筛选，并下载 CSV。</p>\n        <p class=\"home-achievement-echo-more\"><a",
+      "new": "出版年、期刊、文献类型、题名或 DOI 筛选，回查原作并下载 CSV。</p>\n        <p class=\"home-achievement-echo-more\"><a class=\"archive-nav-link\""
+    },
+    {
+      "old": "href=\"achievements/citations/index.html\">查看成就荣誉与学术回响全页",
+      "new": "class=\"archive-nav-link\" href=\"achievements/citations/index.html\">查看成就荣誉与学术回响总览"
+    },
+    {
+      "old": ".home-achievement-echo{--home-section-font:system-ui,-apple-system,\"Microsoft YaHei\",sans-serif;--home-section-title-size:clamp(1.45rem,3vw,2.05rem);--home-card-title-size:1.12rem}\n.home-achievement-echo-panel{padding:clamp(18px,4vw,38px);background:#fffefa;border:1px solid #d6e0d9;border-top:4px solid #176e62;border-radius:12px}\n",
+      "new": ""
+    },
+    {
+      "old": ".home-achievement-echo{padding:12px 0;background:#f6f5ef;font-family:var(--home-section-font)}\n.home-achievement-echo .home-achievement-echo-panel{padding-block:clamp(16px,3vw,22px)}\n.home-achievement-echo h2,.home-achievement-echo h3{font-family:inherit;line-height:1.35}\n.home-achievement-echo h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}\n.home-achievement-echo-intro{max-width:68em;margin:0 0 1rem}\n.home-achievement-echo-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}\n.home-achievement-echo-card{grid-column:span 2;display:flex;flex-direction:column;min-width:0;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px}\n.home-achievement-echo-card--guide{grid-column:span 3}\n.home-achievement-echo-summary{margin:0 0 .65rem;font-size:.9375rem;line-height:1.6}\n.home-achievement-echo-card h3{margin:0 0 .5rem;font-size:var(--home-card-title-size)}\n.home-achievement-echo-card ul{display:flex;flex:1;flex-direction:column;justify-content:space-between;gap:.45rem;padding-inline-start:1.15em;margin:0 0 .65rem;font-size:.9375rem;line-height:1.6}\n.home-achievement-echo-card a{color:#155d55;text-underline-offset:.18em}\n.home-achievement-echo-more{margin:auto 0 0;padding-top:.55rem;border-top:1px solid #d6e3d8;font-size:.9rem}\n.home-achievement-echo-note{margin:.7rem 0 0;color:var(--soft,#46625f);font-size:.85rem}\n.home-achievement-echo-all{margin:.55rem 0 0;font-size:.9rem;font-weight:700}\n.home-achievement-echo-all a{color:#155d55;text-underline-offset:.18em}\n@media(max-width:860px){.home-achievement-echo-grid{grid-template-columns:minmax(0,1fr)}.home-achievement-echo-card{grid-column:auto}}\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "<link rel=\"stylesheet\" href=\"citations/record-archive.css?v=172\">\n"
+    },
+    {
+      "old": "",
+      "new": "据上海有机所院士简历"
+    },
+    {
+      "old": "",
+      "new": "class=\"archive-nav-link\" "
+    },
+    {
+      "old": "a href=\"citations/international/index.html#chem-rev-2011\"><em lang=\"en\">Chemical Reviews</em></a> 评述陈庆云与吴生文的陈试剂铜催化三氟甲基化方法。</li>\n          <li>2017 年，Reddy 等在 <a href=\"citations/international/index.html#reddy-anand-2017\"><em lang=\"en\">Chemical Reviews</em></a> 的异卟啉专题综述中讨论陈庆云及合作者分离表征的 20π 非芳香异卟啉。</li>\n          <li>2022 年，Baguia 与 Evano 在 <a href=\"citations/international/index.html#baguia-evano-2022\"><em lang=\"en\">Chem. Eur. J.</em></a> 回顾芳环全氟烷基化、卟啉侧链",
+      "new": "em lang=\"en\">Chemical Reviews</em> 评述陈庆云与吴生文的<a href=\"citations/international/index.html#chem-rev-2011\">陈试剂的铜催化三氟甲基化方法</a>。</li>\n          <li>2017 年，Reddy 等在 <em lang=\"en\">Chemical Reviews</em> 的<a href=\"citations/international/index.html#reddy-anand-2017\">异卟啉专题综述</a>中讨论陈庆云及合作者表征的 20π 非芳香异卟啉。</li>\n          <li>2022 年，Baguia 与 Evano 在 <a href=\"citations/international/index.html#baguia-evano-2022\"><em lang=\"en\">Chem.&nbsp;Eur.&nbsp;J.</em></a> 回顾芳环全氟烷基化、卟啉含氟侧链环化"
+    },
+    {
+      "old": "",
+      "new": "class=\"archive-nav-link\" "
+    },
+    {
+      "old": "",
+      "new": "class=\"archive-nav-link\" "
+    },
+    {
+      "old": "<a href=\"citations/publications/index.html#chem-legacy-2024\"><em lang=\"en\">Chem</em></a>",
+      "new": " <a href=\"citations/publications/index.html#chem-legacy-2024\"><em lang=\"en\">Chem</em></a> "
+    },
+    {
+      "old": "",
+      "new": "class=\"archive-nav-link\" "
+    },
+    {
+      "old": "年份、期刊和文献类型筛选，并下载 CSV。</p>\n        <p class=\"home-achievement-echo-more\"><a",
+      "new": "出版年、期刊、文献类型、题名或 DOI 筛选，回查原作并下载 CSV。</p>\n        <p class=\"home-achievement-echo-more\"><a class=\"archive-nav-link\""
+    },
+    {
+      "old": "href=\"citations/index.html\">查看成就荣誉与学术回响全页",
+      "new": "class=\"archive-nav-link\" href=\"citations/index.html\">查看成就荣誉与学术回响总览"
+    },
+    {
+      "old": "",
+      "new": " class=\"citation-archive\""
+    },
+    {
+      "old": "\">\n  <style>\n    .guide-grid {\n      display: grid;\n      grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));\n      gap: .75rem;\n      margin-block: 1.15rem;\n    }\n    .guide-card {\n      min-width: 0;\n      padding: .8rem 1rem;\n      background: var(--wash);\n      border: 1px solid var(--line);\n      border-inline-start: .2rem solid var(--green);\n      border-radius: .5rem;\n    }\n    .guide-card:last-child { grid-column: 1 / -1; }\n    .guide-card h2 { font-size: 1.08rem; margin-bottom: .3rem; }\n    .guide-card p { margin-bottom: 0; }\n    .legacy-links { margin-top: 1rem; font-size: .9rem; }\n    .legacy-links summary { color: var(--green); cursor: pointer; }\n    .legacy-links ul { padding-inline-start: 1.4rem; }\n    .legacy-links li + li { margin-top: .25rem; }\n  </style",
+      "new": "?v=172\""
+    },
+    {
+      "old": "div class=\"guide-grid",
+      "new": "nav class=\"guide-grid\" aria-label=\"成就荣誉与学术回响栏目"
+    },
+    {
+      "old": "",
+      "new": "class=\"archive-nav-link\" "
+    },
+    {
+      "old": "href=\"international/index.html\">国际评述与方法复核</a></h2>\n        <p>独立实验复核与国际同行的综述和",
+      "new": "class=\"archive-nav-link\" href=\"international/index.html\">国际评述与方法复核</a></h2>\n        <p>独立实验复核与国际期刊的综述与"
+    },
+    {
+      "old": "",
+      "new": "class=\"archive-nav-link\" "
+    },
+    {
+      "old": "",
+      "new": "class=\"archive-nav-link\" "
+    },
+    {
+      "old": "",
+      "new": "class=\"archive-nav-link\" "
+    },
+    {
+      "old": "di",
+      "new": "na"
+    },
+    {
+      "old": "><a href=\"../index.html#achievements-honors-impact\">查看科研成果汇总</a> · <a",
+      "new": " class=\"guide-links\"><a class=\"archive-nav-link\" href=\"../index.html#achievements-honors-impact\">查看科研成果汇总</a>\n        <a class=\"archive-nav-link\""
+    },
+    {
+      "old": "",
+      "new": " class=\"citation-archive\""
+    },
+    {
+      "old": "",
+      "new": "?v=172"
+    },
+    {
+      "old": ".records h4 { font-size: 1.06rem; line-height: 1.35; margin: 0 0 .4rem; }\n",
+      "new": ""
+    },
+    {
+      "old": "href=\"../index.html\">总览</a>\n      <span aria-current=\"page\">科技奖励与荣誉</span>\n      <a href=\"../international/index.html\">国际评述与方法复核</a>\n      <a href=\"../extensions/index.html\">当代引证与跨界拓展</a>\n      <a href=\"../publications/index.html\">传记出版、报道与学术回顾</a>\n      <a",
+      "new": "class=\"archive-nav-link\" href=\"../index.html\">总览</a>\n      <span class=\"archive-nav-link\" aria-current=\"page\">科技奖励与荣誉</span>\n      <a class=\"archive-nav-link\" href=\"../international/index.html\">国际评述与方法复核</a>\n      <a class=\"archive-nav-link\" href=\"../extensions/index.html\">当代引证与跨界拓展</a>\n      <a class=\"archive-nav-link\" href=\"../publications/index.html\">传记出版、报道与学术回顾</a>\n      <a class=\"archive-nav-link\""
+    },
+    {
+      "old": "记录",
+      "new": ""
+    },
+    {
+      "old": ">陈庆云院士简历",
+      "new": " target=\"_blank\" rel=\"noopener noreferrer\">陈庆云院士简历 ↗"
+    },
+    {
+      "old": ">公告的公开转录</a>。《氟缘笃志：陈庆云传》第 46 页图 4-4 证书落款为 1982 年 7 月。证书第六位作「李兴亚」，该公告的网上转录作「李兴西」。</li>\n        <li id=\"a09-awards-hlhl\">何梁何利基金。<a href=\"https://xxgk.nwnu.edu.cn/_upload/article/files/2b/0e/5cabc16e420bac37193c730296b0/d7368689-b8ea-468b-a966-8651ff5041db.pdf#page=43\">2004年度获奖人员名单</a>，印刷第32页（西北师范大学公开存档PDF第43页），化学奖陈庆云条。另见<a href=\"../../../people/index.html#a09-source-heritage-s09\">上海有机所八十华诞报道</a>及传记第120页年表。</li>\n        <li id=\"a09-awards-huang\">中国科学院上海有机化学研究所。<a href=\"https://sioc.cas.cn/xwzx/tpxw/201210/t20121018_3660697.html\">陈庆云院士获首届“中国化学会黄维垣氟化学奖”</a>，2012年10月18日。传记第73页图6-6与第121页年表亦载。</li>\n        <li id=\"a09-awards-casad\">中国科学院学部「缅怀院士」。<a href=\"https://casad.cas.cn/zt2022/mhys/2023/202303/t20230303_4877581.html\">陈庆云院士</a>。载个人科技奖励与上海市荣誉。</li>\n        <li id=\"a09-awards-sioc\">中国科学院上海有机化学研究所。<a href=\"https://sioc.cas.cn/dncqy/sp/\">陈庆云院士生平</a>。载国家、院级、市级奖励及先进工作者、优秀研究生导师等荣誉。</li>\n        <li id=\"a09-awards-hnu\">湖南大学化学化工学院。<a href=\"https://cc.hnu.edu.cn/info/1312/19003.htm\">我院举行庆祝陈庆云院士八十华诞学术报告会</a>，2008年11月13日。学院报道所载国家自然科学奖三等奖次数和国家发明奖三等奖个人排名与上海有机所院士简历有差异。</li>\n        <li id=\"a09-awards-ns1989-catalog\">国家自然科学奖励委员会办公室编。《国家自然科学奖获奖项目简介 1989》。冶金工业出版社，1990 年。ISBN 7-5024-0829-0。<a href=\"https://www.kjlm.net/ebook/1392099.html\">书目与目录",
+      "new": " target=\"_blank\" rel=\"noopener noreferrer\">公告的公开转录 ↗</a>。《氟缘笃志：陈庆云传》第 46 页图 4-4 证书落款为 1982 年 7 月。证书第六位作「李兴亚」，该公告的网上转录作「李兴西」。</li>\n        <li id=\"a09-awards-hlhl\">何梁何利基金。<a href=\"https://xxgk.nwnu.edu.cn/_upload/article/files/2b/0e/5cabc16e420bac37193c730296b0/d7368689-b8ea-468b-a966-8651ff5041db.pdf#page=43\" target=\"_blank\" rel=\"noopener noreferrer\">2004年度获奖人员名单 ↗</a>，印刷第32页（西北师范大学公开存档PDF第43页），化学奖陈庆云条。另见<a href=\"../../../people/index.html#a09-source-heritage-s09\">上海有机所八十华诞报道</a>及传记第120页年表。</li>\n        <li id=\"a09-awards-huang\">中国科学院上海有机化学研究所。<a href=\"https://sioc.cas.cn/xwzx/tpxw/201210/t20121018_3660697.html\" target=\"_blank\" rel=\"noopener noreferrer\">陈庆云院士获首届“中国化学会黄维垣氟化学奖” ↗</a>，2012年10月18日。传记第73页图6-6与第121页年表亦载。</li>\n        <li id=\"a09-awards-casad\">中国科学院学部「缅怀院士」。<a href=\"https://casad.cas.cn/zt2022/mhys/2023/202303/t20230303_4877581.html\" target=\"_blank\" rel=\"noopener noreferrer\">陈庆云院士 ↗</a>。载个人科技奖励与上海市荣誉。</li>\n        <li id=\"a09-awards-sioc\">中国科学院上海有机化学研究所。<a href=\"https://sioc.cas.cn/dncqy/sp/\" target=\"_blank\" rel=\"noopener noreferrer\">陈庆云院士生平 ↗</a>。载国家、院级、市级奖励及先进工作者、优秀研究生导师等荣誉。</li>\n        <li id=\"a09-awards-hnu\">湖南大学化学化工学院。<a href=\"https://cc.hnu.edu.cn/info/1312/19003.htm\" target=\"_blank\" rel=\"noopener noreferrer\">我院举行庆祝陈庆云院士八十华诞学术报告会 ↗</a>，2008年11月13日。学院报道所载国家自然科学奖三等奖次数和国家发明奖三等奖个人排名与上海有机所院士简历有差异。</li>\n        <li id=\"a09-awards-ns1989-catalog\">国家自然科学奖励委员会办公室编。《国家自然科学奖获奖项目简介 1989》。冶金工业出版社，1990 年。ISBN 7-5024-0829-0。<a href=\"https://www.kjlm.net/ebook/1392099.html\" target=\"_blank\" rel=\"noopener noreferrer\">书目与目录 ↗"
+    },
+    {
+      "old": "#awards-title\">↑ 返回本页顶部</a> · <a href=\"../index.html\">返回成就荣誉与学术回响</a> · <a href=\"../../../people/index.html#a09-awards\">人物页奖励与荣誉",
+      "new": "../../../people/index.html#a09-awards\">查看人物页奖励与荣誉</a></p>\n      <p class=\"archive-return\"><a class=\"archive-nav-link\" href=\"#awards-title\">↑ 返回本页顶部</a>\n        <a class=\"archive-nav-link\" href=\"../index.html\">返回成就荣誉与学术回响"
+    },
+    {
+      "old": "",
+      "new": " class=\"citation-archive\""
+    },
+    {
+      "old": "",
+      "new": "?v=172"
+    },
+    {
+      "old": "href=\"../index.html\">总览</a>\n      <a href=\"../awards/index.html\">科技奖励与荣誉</a>\n      <span aria-current=\"page\">国际评述与方法复核</span>\n      <a href=\"../extensions/index.html\">当代引证与跨界拓展</a>\n      <a href=\"../publications/index.html\">传记出版、报道与学术回顾</a>\n      <a",
+      "new": "class=\"archive-nav-link\" href=\"../index.html\">总览</a>\n      <a class=\"archive-nav-link\" href=\"../awards/index.html\">科技奖励与荣誉</a>\n      <span class=\"archive-nav-link\" aria-current=\"page\">国际评述与方法复核</span>\n      <a class=\"archive-nav-link\" href=\"../extensions/index.html\">当代引证与跨界拓展</a>\n      <a class=\"archive-nav-link\" href=\"../publications/index.html\">传记出版、报道与学术回顾</a>\n      <a class=\"archive-nav-link\""
+    },
+    {
+      "old": "><a href=\"#international-title\">↑ 返回本页顶部</a> · <a",
+      "new": " class=\"archive-return\"><a class=\"archive-nav-link\" href=\"#international-title\">↑ 返回本页顶部</a>\n        <a class=\"archive-nav-link\""
+    },
+    {
+      "old": "",
+      "new": " class=\"citation-archive\""
+    },
+    {
+      "old": "",
+      "new": "?v=172"
+    },
+    {
+      "old": "href=\"../index.html\">总览</a>\n      <a href=\"../awards/index.html\">科技奖励与荣誉</a>\n      <a href=\"../international/index.html\">国际评述与方法复核</a>\n      <span aria-current=\"page\">当代引证与跨界拓展</span>\n      <a href=\"../publications/index.html\">传记出版、报道与学术回顾</a>\n      <a",
+      "new": "class=\"archive-nav-link\" href=\"../index.html\">总览</a>\n      <a class=\"archive-nav-link\" href=\"../awards/index.html\">科技奖励与荣誉</a>\n      <a class=\"archive-nav-link\" href=\"../international/index.html\">国际评述与方法复核</a>\n      <span class=\"archive-nav-link\" aria-current=\"page\">当代引证与跨界拓展</span>\n      <a class=\"archive-nav-link\" href=\"../publications/index.html\">传记出版、报道与学术回顾</a>\n      <a class=\"archive-nav-link\""
+    },
+    {
+      "old": "><a href=\"#extension-title\">↑ 返回本页顶部</a> · <a",
+      "new": " class=\"archive-return\"><a class=\"archive-nav-link\" href=\"#extension-title\">↑ 返回本页顶部</a>\n        <a class=\"archive-nav-link\""
+    },
+    {
+      "old": "",
+      "new": " class=\"citation-archive\""
+    },
+    {
+      "old": "",
+      "new": "?v=172"
+    },
+    {
+      "old": "href=\"../index.html\">总览</a>\n      <a href=\"../awards/index.html\">科技奖励与荣誉</a>\n      <a href=\"../international/index.html\">国际评述与方法复核</a>\n      <a href=\"../extensions/index.html\">当代引证与跨界拓展</a>\n      <span aria-current=\"page\">传记出版、报道与学术回顾</span>\n      <a",
+      "new": "class=\"archive-nav-link\" href=\"../index.html\">总览</a>\n      <a class=\"archive-nav-link\" href=\"../awards/index.html\">科技奖励与荣誉</a>\n      <a class=\"archive-nav-link\" href=\"../international/index.html\">国际评述与方法复核</a>\n      <a class=\"archive-nav-link\" href=\"../extensions/index.html\">当代引证与跨界拓展</a>\n      <span class=\"archive-nav-link\" aria-current=\"page\">传记出版、报道与学术回顾</span>\n      <a class=\"archive-nav-link\""
+    },
+    {
+      "old": "><a href=\"#history-title\">↑ 返回本页顶部</a> · <a",
+      "new": " class=\"archive-return\"><a class=\"archive-nav-link\" href=\"#history-title\">↑ 返回本页顶部</a>\n        <a class=\"archive-nav-link\""
+    },
+    {
+      "old": "",
+      "new": " class=\"citation-archive\""
+    },
+    {
+      "old": "",
+      "new": "?v=172"
+    },
+    {
+      "old": "",
+      "new": "citation-archive ."
+    },
+    {
+      "old": "",
+      "new": "citation-archive ."
+    },
+    {
+      "old": "href=\"../index.html\">总览</a>\n      <a href=\"../awards/index.html\">科技奖励与荣誉</a>\n      <a href=\"../international/index.html\">国际评述与方法复核</a>\n      <a href=\"../extensions/index.html\">当代引证与跨界拓展</a>\n      <a href=\"../publications/index.html\">传记出版、报道与学术回顾</a>\n      <span",
+      "new": "class=\"archive-nav-link\" href=\"../index.html\">总览</a>\n      <a class=\"archive-nav-link\" href=\"../awards/index.html\">科技奖励与荣誉</a>\n      <a class=\"archive-nav-link\" href=\"../international/index.html\">国际评述与方法复核</a>\n      <a class=\"archive-nav-link\" href=\"../extensions/index.html\">当代引证与跨界拓展</a>\n      <a class=\"archive-nav-link\" href=\"../publications/index.html\">传记出版、报道与学术回顾</a>\n      <span class=\"archive-nav-link\""
+    },
+    {
+      "old": "><a href=\"#archive-title\">↑ 返回本页顶部</a> · <a",
+      "new": " class=\"archive-return\"><a class=\"archive-nav-link\" href=\"#archive-title\">↑ 返回本页顶部</a>\n        <a class=\"archive-nav-link\""
+    },
+    {
+      "old": "root {\n  color-scheme: light;",
+      "new": "is(.citation-archive, .home-achievement-echo) {"
+    },
+    {
+      "old": "",
+      "new": "  --archive-title-size: clamp(1.6rem, 3vw, 2.15rem);\n  --archive-section-size: clamp(1.2rem, 2vw, 1.45rem);\n  --archive-card-size: 1.1rem;\n  --archive-small-size: .9rem;\n"
+    },
+    {
+      "old": "",
+      "new": "  font-size: 1rem;\n  line-height: 1.7;\n"
+    },
+    {
+      "old": "  background: var(--paper);\n  line-height: 1.7;\n",
+      "new": ""
+    },
+    {
+      "old": "* { box-sizing: border-box; }\nbody { margin: 0; }\nmain { max-width: 70rem; margin-inline: auto; padding: clamp(.75rem, 3vw, 2.25rem); }\na { color: var(--green); text-underline-offset: .2em; }\na:focus-visible, button:focus-visible { outline: .15rem solid var(--green); outline-offset: .15rem; }\nh1, h2, h3 { line-height: 1.35; }\nh1 { font-size: clamp(1.7rem, 4vw, 2.5rem); margin: .85rem 0 .7rem; }\nh2 { font-size: clamp(1.2rem, 2vw, 1.55rem); margin: 0 0 .6rem; }\nh3 { font-size: 1.06rem; margin: 0 0 .35rem; }\np { margin: 0 0 .7rem; }\n[id] { scroll-margin-block-start: 1rem; }\n[hidden] { display: none !important; }\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "citation-archive { color-scheme: light; background: var(--paper); }\n.citation-archive * { box-sizing: border-box; }\n.citation-archive body { margin: 0; }\n.citation-archive main { max-width: 70rem; margin-inline: auto; padding: clamp(.75rem, 3vw, 2.25rem); }\n:is(.citation-archive, .home-achievement-echo) a { color: var(--green); text-underline-offset: .2em; }\n:is(.citation-archive, .home-achievement-echo) :is(a, button, summary):focus-visible {\n  outline: .15rem solid var(--green);\n  outline-offset: .15rem;\n}\n.citation-archive :is(h1, h2, h3, h4),\n.home-achievement-echo :is(h2, h3) { font-family: inherit; line-height: 1.35; }\n.citation-archive h1,\n.home-achievement-echo h2 { font-size: var(--archive-title-size); margin: 0 0 .65rem; }\n.citation-archive h1 { margin-top: .85rem; }\n.citation-archive h2 { font-size: var(--archive-section-size); margin: 0 0 .6rem; }\n.citation-archive h3 { font-size: var(--archive-card-size); margin: 0 0 .35rem; }\n.citation-archive p { margin: 0 0 .7rem; }\n.citation-archive [id] { scroll-margin-block-start: 1rem; }\n.citation-archive [hidden] { display: none !important; }\n\n.citation-archive .panel,\n.home-achievement-echo-"
+    },
+    {
+      "old": "breadcrumb, .chapter-nav, .filters, .source-links",
+      "new": "citation-archive :is(.breadcrumb, .chapter-nav, .filters, .source-links)"
+    },
+    {
+      "old": "8",
+      "new": "65"
+    },
+    {
+      "old": "breadcrumb { color: var(--muted); font-size: .875rem; }\n.chapter-nav {\n  flex-wrap: nowrap;\n  overflow-x: auto;\n  padding: .25rem .25rem .7rem;\n  margin-block: 1rem;\n}\n.chapter-nav a, .chapter-nav [aria-current] {",
+      "new": "citation-archive .breadcrumb { color: var(--muted); font-size: var(--archive-small-size); }\n.citation-archive .chapter-nav { margin-block: .85rem 1.15rem; }\n:is(.citation-archive, .home-achievement-echo) .archive-nav-link {\n  display: inline-block;\n  max-width: 100%;\n  padding: .33rem .65rem;\n  background: var(--surface);"
+    },
+    {
+      "old": "padding: .4rem .65rem;\n  white-space: nowrap",
+      "new": "color: var(--green);\n  font-size: var(--archive-small-size);\n  font-weight: 650;\n  line-height: 1.45"
+    },
+    {
+      "old": ".chapter-nav [aria-current],",
+      "new": ":is(.citation-archive, .home-achievement-echo) a.archive-nav-link:hover {\n  background: var(--wash);\n  border-color: var(--green);\n}\n.citation-archive .chapter-nav .archive-nav-link[aria-current],\n.citation-archive"
+    },
+    {
+      "old": "archive-intro { max-width: 52rem; }\n.evidence, .muted { color: var(--muted); }\n.filters { padding-block: .35rem; }\n",
+      "new": "citation-archive .archive-intro,\n.home-achievement-echo-intro { max-width: 52rem; }\n.citation-archive :is(.evidence, .muted) { color: var(--muted); }\n.citation-archive .filters { padding-block: .35rem; }\n.citation-archive "
+    },
+    {
+      "old": ".9rem",
+      "new": "var(--archive-small-size)"
+    },
+    {
+      "old": "#filter-count { margin-block: .45rem; }\n",
+      "new": ".citation-archive #filter-count { margin-block: .45rem; }\n.citation-archive "
+    },
+    {
+      "old": "8",
+      "new": "75"
+    },
+    {
+      "old": "records li {",
+      "new": "citation-archive .records > li,\n.citation-archive .guide-card,\n.home-achievement-echo-card {\n  min-width: 0;"
+    },
+    {
+      "old": "5",
+      "new": ""
+    },
+    {
+      "old": "records li:target { outline: 2px solid var(--green); outline-offset: 2px; }\n.record-meta { color: var(--muted); font-size: .875rem; margin-bottom: .3rem; font-weight: 650; }\n.evidence, .source-links { font-size: .9rem; }\n.source-links { gap: .2rem .9rem; }\n",
+      "new": "citation-archive .records li:target {\n  outline: 2px solid var(--green);\n  outline-offset: 2px;\n}\n.citation-archive .records :is(h3, h4) { font-size: var(--archive-card-size); margin: 0 0 .35rem; }\n.citation-archive .record-meta {\n  color: var(--muted);\n  font-size: var(--archive-small-size);\n  margin-bottom: .3rem;\n  font-weight: 650;\n}\n.citation-archive :is(.evidence, .source-links) { font-size: var(--archive-small-size); }\n.citation-archive .source-links { gap: .2rem .9rem; }\n.citation-archive "
+    },
+    {
+      "old": "",
+      "new": ".citation-archive :is(.archive-return, .guide-links) { display: flex; flex-wrap: wrap; gap: .4rem .65rem; }\n.citation-archive .archive-return { margin-bottom: 0; }\n.citation-archive .guide-grid { margin-block: 1.15rem; }\n.citation-archive .guide-grid,\n.home-achievement-echo-grid {\n  display: grid;\n  grid-template-columns: repeat(6, minmax(0, 1fr));\n  gap: .75rem;\n}\n.citation-archive .guide-card,\n.home-achievement-echo-card { grid-column: span 2; }\n.citation-archive .guide-card:nth-child(n+4),\n.home-achievement-echo-card--guide { grid-column: span 3; }\n.citation-archive .guide-card h2 { margin: 0 0 .4rem; }\n.citation-archive .guide-card h2 .archive-nav-link { font-size: var(--archive-card-size); }\n.citation-archive .guide-card p { margin-bottom: 0; }\n.citation-archive .legacy-links { margin-top: 1rem; font-size: var(--archive-small-size); }\n.citation-archive .legacy-links summary { color: var(--green); cursor: pointer; }\n.citation-archive .legacy-links ul { padding-inline-start: 1.4rem; }\n.citation-archive .legacy-links li + li { margin-top: .25rem; }\n\n.home-achievement-echo { padding: 12px 0; background: var(--paper); }\n.home-achievement-echo-intro { margin: 0 0 1rem; }\n.home-achievement-echo-card { display: flex; flex-direction: column; }\n.home-achievement-echo-card h3 { font-size: var(--archive-card-size); margin: 0 0 .5rem; }\n.home-achievement-echo-card ul {\n  display: grid;\n  gap: .45rem;\n  flex: 1;\n  align-content: start;\n  padding-inline-start: 1.15em;\n  margin: 0 0 .65rem;\n}\n.home-achievement-echo-summary { margin: 0 0 .65rem; }\n.home-achievement-echo-more { margin: auto 0 0; padding-top: .55rem; border-top: 1px solid var(--line); }\n.home-achievement-echo-note { margin: .7rem 0 0; color: var(--muted); font-size: var(--archive-small-size); }\n.home-achievement-echo-all { margin: .55rem 0 0; }\n@media (max-width: 53.75rem) {\n  .citation-archive .guide-grid,\n  .home-achievement-echo-grid { grid-template-columns: minmax(0, 1fr); }\n  .citation-archive .guide-grid > .guide-card,\n  .home-achievement-echo-grid > .home-achievement-echo-card { grid-column: auto; }\n}\n\r\n"
+    },
+    {
+      "old": "",
+      "new": "import honors_citations_consistency_publication as honors_citations_consistency\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (honors_citations_consistency, honors_citations_consistency.V171_ADDITIONS)"
+    }
+  ]
+}

@@ -126,6 +126,7 @@ import awards_archive_asset_identity_publication as awards_archive_asset_identit
 import biography_publications_archive_publication as biography_publications_archive
 import biography_publications_labels_publication as biography_publications_labels
 import openalex_archive_overview_publication as openalex_archive_overview
+import honors_citations_consistency_publication as honors_citations_consistency
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -311,7 +312,8 @@ def _previous(root):
                  (awards_archive_asset_identity, awards_archive_asset_identity.V167_ADDITIONS),
                  (biography_publications_archive, biography_publications_archive.V168_ADDITIONS),
                  (biography_publications_labels, biography_publications_labels.V169_ADDITIONS),
-                 (openalex_archive_overview, openalex_archive_overview.V170_ADDITIONS))
+                 (openalex_archive_overview, openalex_archive_overview.V170_ADDITIONS),
+                 (honors_citations_consistency, honors_citations_consistency.V171_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

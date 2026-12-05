@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="citation-archive">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="检索陈庆云及合作者 12 篇代表性原作的部分 OpenAlex 施引样本，可按成果线、出版年、期刊、文献类型、题名或 DOI 筛选。">
   <title>OpenAlex 施引样本｜成就荣誉与学术回响</title>
-  <link rel="stylesheet" href="../record-archive.css">
+  <link rel="stylesheet" href="../record-archive.css?v=172">
   <style>
     .sample-method { margin-block: .7rem; }
     .sample-method summary { color: var(--green); cursor: pointer; }
     .sample-method p { margin-top: .45rem; }
-    .sample-filters {
+    .citation-archive .sample-filters {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: .65rem .85rem;
@@ -24,7 +24,7 @@
       min-width: 0;
     }
     @media (max-width: 48rem) {
-      .sample-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .citation-archive .sample-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     .sample-query { grid-column: 1 / -1; }
     .sample-filters select, .sample-filters input {
@@ -61,12 +61,12 @@
     <h1 id="archive-title">OpenAlex 施引样本</h1>
     <p class="archive-intro">检索所选 12 篇代表性原作的部分施引记录，查看施引文献和被引原作的链接。</p>
     <nav class="chapter-nav" aria-label="成就荣誉与学术回响栏目">
-      <a href="../index.html">总览</a>
-      <a href="../awards/index.html">科技奖励与荣誉</a>
-      <a href="../international/index.html">国际评述与方法复核</a>
-      <a href="../extensions/index.html">当代引证与跨界拓展</a>
-      <a href="../publications/index.html">传记出版、报道与学术回顾</a>
-      <span aria-current="page">OpenAlex 施引样本</span>
+      <a class="archive-nav-link" href="../index.html">总览</a>
+      <a class="archive-nav-link" href="../awards/index.html">科技奖励与荣誉</a>
+      <a class="archive-nav-link" href="../international/index.html">国际评述与方法复核</a>
+      <a class="archive-nav-link" href="../extensions/index.html">当代引证与跨界拓展</a>
+      <a class="archive-nav-link" href="../publications/index.html">传记出版、报道与学术回顾</a>
+      <span class="archive-nav-link" aria-current="page">OpenAlex 施引样本</span>
     </nav>
     <section aria-labelledby="sample-search-title">
       <h2 id="sample-search-title">检索施引文献</h2>
@@ -94,7 +94,8 @@
     </section>
     <footer class="archive-footer">
       <p>查阅逐条核对的引文及应用实例，可进入<a href="../extensions/index.html">当代引证与跨界拓展</a>。</p>
-      <p><a href="#archive-title">↑ 返回本页顶部</a> · <a href="../index.html">返回成就荣誉与学术回响</a></p>
+      <p class="archive-return"><a class="archive-nav-link" href="#archive-title">↑ 返回本页顶部</a>
+        <a class="archive-nav-link" href="../index.html">返回成就荣誉与学术回响</a></p>
     </footer>
   </article>
 </main>

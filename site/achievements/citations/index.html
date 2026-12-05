@@ -1,34 +1,11 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="citation-archive">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="陈庆云院士成就荣誉与学术回响的五个专题入口，可查获奖、评述、引证、传记出版及 OpenAlex 施引样本。">
   <title>成就荣誉与学术回响｜陈庆云院士</title>
-  <link rel="stylesheet" href="record-archive.css">
-  <style>
-    .guide-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-      gap: .75rem;
-      margin-block: 1.15rem;
-    }
-    .guide-card {
-      min-width: 0;
-      padding: .8rem 1rem;
-      background: var(--wash);
-      border: 1px solid var(--line);
-      border-inline-start: .2rem solid var(--green);
-      border-radius: .5rem;
-    }
-    .guide-card:last-child { grid-column: 1 / -1; }
-    .guide-card h2 { font-size: 1.08rem; margin-bottom: .3rem; }
-    .guide-card p { margin-bottom: 0; }
-    .legacy-links { margin-top: 1rem; font-size: .9rem; }
-    .legacy-links summary { color: var(--green); cursor: pointer; }
-    .legacy-links ul { padding-inline-start: 1.4rem; }
-    .legacy-links li + li { margin-top: .25rem; }
-  </style>
+  <link rel="stylesheet" href="record-archive.css?v=172">
 </head>
 <body>
 <main>
@@ -40,30 +17,31 @@
     </nav>
     <h1 id="citations-title">成就荣誉与学术回响</h1>
     <p class="archive-intro">查阅陈庆云院士及合作者的获奖记录、学术回响与出版资料。</p>
-    <div class="guide-grid">
+    <nav class="guide-grid" aria-label="成就荣誉与学术回响栏目">
       <section class="guide-card" id="awards" aria-labelledby="awards-title" data-archive-page>
-        <h2 id="awards-title"><a href="awards/index.html">科技奖励与荣誉</a></h2>
+        <h2 id="awards-title"><a class="archive-nav-link" href="awards/index.html">科技奖励与荣誉</a></h2>
         <p>科研项目授奖、个人奖励与荣誉称号，共 14 条核验记录。</p>
       </section>
       <section class="guide-card" id="international" aria-labelledby="international-title" data-archive-page>
-        <h2 id="international-title"><a href="international/index.html">国际评述与方法复核</a></h2>
-        <p>独立实验复核与国际同行的综述和展望，共 21 条核验记录。</p>
+        <h2 id="international-title"><a class="archive-nav-link" href="international/index.html">国际评述与方法复核</a></h2>
+        <p>独立实验复核与国际期刊的综述与展望，共 21 条核验记录。</p>
       </section>
       <section class="guide-card" id="extensions" aria-labelledby="extension-title" data-archive-page>
-        <h2 id="extension-title"><a href="extensions/index.html">当代引证与跨界拓展</a></h2>
+        <h2 id="extension-title"><a class="archive-nav-link" href="extensions/index.html">当代引证与跨界拓展</a></h2>
         <p>后续引证、制药工艺和跨界用途，共 26 篇核验文献。</p>
       </section>
       <section class="guide-card" id="publication-history" aria-labelledby="history-title" data-archive-page>
-        <h2 id="history-title"><a href="publications/index.html">传记出版、报道与学术回顾</a></h2>
+        <h2 id="history-title"><a class="archive-nav-link" href="publications/index.html">传记出版、报道与学术回顾</a></h2>
         <p>两部传记、相关报道与学术回顾，共 17 条核验记录。</p>
       </section>
       <section class="guide-card" id="archive" aria-labelledby="archive-title" data-archive-page>
-        <h2 id="archive-title"><a href="openalex/index.html">OpenAlex 施引样本</a></h2>
+        <h2 id="archive-title"><a class="archive-nav-link" href="openalex/index.html">OpenAlex 施引样本</a></h2>
         <p>检索所选 12 篇代表性原作的部分施引文献，可筛选、回查原作及下载原始 CSV。</p>
       </section>
-    </div>
+    </nav>
     <footer class="archive-footer">
-      <p><a href="../index.html#achievements-honors-impact">查看科研成果汇总</a> · <a href="../../people/index.html">查阅人物与学术传承</a></p>
+      <p class="guide-links"><a class="archive-nav-link" href="../index.html#achievements-honors-impact">查看科研成果汇总</a>
+        <a class="archive-nav-link" href="../../people/index.html">查阅人物与学术传承</a></p>
       <details class="legacy-links">
         <summary>按旧链接查找条目</summary>
         <ul>
