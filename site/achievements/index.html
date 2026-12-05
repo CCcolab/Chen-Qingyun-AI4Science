@@ -59,8 +59,10 @@
 .home-achievement-echo h2,.home-achievement-echo h3{font-family:inherit;line-height:1.35}
 .home-achievement-echo h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}
 .home-achievement-echo-intro{max-width:68em;margin:0 0 1rem}
-.home-achievement-echo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.home-achievement-echo-card{display:flex;flex-direction:column;min-width:0;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px}
+.home-achievement-echo-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.home-achievement-echo-card{grid-column:span 2;display:flex;flex-direction:column;min-width:0;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px}
+.home-achievement-echo-card--guide{grid-column:span 3}
+.home-achievement-echo-summary{margin:0 0 .65rem;font-size:.9375rem;line-height:1.6}
 .home-achievement-echo-card h3{margin:0 0 .5rem;font-size:var(--home-card-title-size)}
 .home-achievement-echo-card ul{display:flex;flex:1;flex-direction:column;justify-content:space-between;gap:.45rem;padding-inline-start:1.15em;margin:0 0 .65rem;font-size:.9375rem;line-height:1.6}
 .home-achievement-echo-card a{color:#155d55;text-underline-offset:.18em}
@@ -68,7 +70,7 @@
 .home-achievement-echo-note{margin:.7rem 0 0;color:var(--soft,#46625f);font-size:.85rem}
 .home-achievement-echo-all{margin:.55rem 0 0;font-size:.9rem;font-weight:700}
 .home-achievement-echo-all a{color:#155d55;text-underline-offset:.18em}
-@media(max-width:860px){.home-achievement-echo-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.home-achievement-echo-grid{grid-template-columns:minmax(0,1fr)}.home-achievement-echo-card{grid-column:auto}}
 
 </style>
 <!-- READER_JOURNEY_STYLE:BEGIN -->
@@ -115,15 +117,15 @@
   <span id="achievement-echo" aria-hidden="true"></span>
   <div class="wrap home-achievement-echo-panel">
     <h2 id="achievement-echo-title">成就荣誉与学术回响</h2>
-    <p class="home-achievement-echo-intro">从科研项目获奖、国际同行评述与独立复核，读到后来研究怎样引用和拓展这些工作。</p>
+    <p class="home-achievement-echo-intro">从科研获奖、国际评述与独立复核，到后续研究、传记与报道。也可检索代表性原作的施引样本。</p>
     <div class="home-achievement-echo-grid">
       <article class="home-achievement-echo-card">
         <h3>科技奖励与荣誉</h3>
         <ul>
           <li>1982 年 10 月，<a href="../topics/f53/index.html#a04-awards">F-53 合作项目</a>获国家发明奖三等奖和上海市重大科研成果奖一等奖。同年，陈庆云参与的<a href="../achievements/citations/index.html#a09-awards-1982">有机氟化学和自由基化学研究</a>获国家自然科学奖三等奖。他在两项国家级奖中均列第二。</li>
           <li>1989 年度，陈庆云主持的<a href="../topics/single-electron-transfer/index.html#a07-awards">单电子转移研究</a>获国家自然科学奖二等奖，排名第一。</li>
-          <li>1993 年当选中国科学院院士。2004 年获何梁何利基金科学与技术进步奖（化学奖），2012 年获首届中国化学会黄维垣氟化学奖。</li>
-          <li>2025 年，<a href="../achievements/citations/index.html#book-chen-qingyun-2025">《陈庆云传》</a>随「中国因他们而改变」丛书第一辑首批出版。该丛书入选中宣部主题出版重点出版物。</li>
+          <li>1993 年当选中国科学院院士，1994 年获评<a href="citations/index.html#a09-distinction-awards">上海市劳动模范</a>。</li>
+          <li>2004 年获<a href="citations/index.html#a09-personal-awards">何梁何利基金科学与技术进步奖（化学奖）</a>，2012 年获首届中国化学会黄维垣氟化学奖。</li>
         </ul>
         <p class="home-achievement-echo-more"><a href="citations/index.html#awards">查看完整获奖与荣誉 →</a></p>
       </article>
@@ -147,8 +149,18 @@
         </ul>
         <p class="home-achievement-echo-more"><a href="citations/index.html#extensions">查看当代引证与跨界拓展 →</a></p>
       </article>
+      <article class="home-achievement-echo-card home-achievement-echo-card--guide">
+        <h3>传记出版、报道与学术回顾</h3>
+        <p class="home-achievement-echo-summary">查阅《氟缘笃志：陈庆云传》《陈庆云传》、美国化学会 <em lang="en">C&amp;EN</em> 封面报道及合作者发表在 <em lang="en">Chem</em> 的学术回顾。</p>
+        <p class="home-achievement-echo-more"><a href="citations/index.html#publication-history">查看传记、报道与学术回顾 →</a></p>
+      </article>
+      <article class="home-achievement-echo-card home-achievement-echo-card--guide">
+        <h3>OpenAlex 施引样本</h3>
+        <p class="home-achievement-echo-summary">检索所选 12 篇代表性原作的部分施引记录，可按成果线、年份、期刊和文献类型筛选，并下载 CSV。</p>
+        <p class="home-achievement-echo-more"><a href="citations/index.html#archive">检索 OpenAlex 施引样本 →</a></p>
+      </article>
     </div>
-    <p class="home-achievement-echo-note">以上摘录代表性获奖、国际评述与近年引证实例。合作署名及后续研究成果按各自原文著录。</p>
+    <p class="home-achievement-echo-note">合作署名及后续研究成果按各自原文著录。</p>
     <p class="home-achievement-echo-all"><a href="citations/index.html">查看成就荣誉与学术回响全页 →</a></p>
   </div>
 </section>

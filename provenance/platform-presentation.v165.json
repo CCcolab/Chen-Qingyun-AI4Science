@@ -1,0 +1,165 @@
+{
+  "schema_version": "165.0",
+  "presentation_id": "PLATFORM-HOME-HONORS-FIVE-SECTIONS-20261205-v165",
+  "publication_kind": "home_honors_five_sections",
+  "previous_presentation_commit": "b9dc44bdef7aa86e40cfaa143a7d553c85c191e2",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v164.json",
+    "sha256": "fb2fca67c6a6fa73e42ca14afb02da0b921c7bcce8ba013c0ce316d0d3b1b9c1",
+    "presentation_id": "PLATFORM-INTERNATIONAL-REVIEW-ARCHIVE-20261205-v164"
+  },
+  "change_reason": "首页与成果汇总页在原三张精选卡下新增传记出版、报道与学术回顾和OpenAlex施引样本两个入口，组成五块。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "de328f209bf7412b61dfcb9d6dbe89ca271df6623f6c7efd85fa50ae5bec25d9",
+      "old_bytes": 260694,
+      "new_sha256": "8344e6d890c06edc6ead7c6555e5548852136571b8606e83496fd75efa33152b",
+      "new_bytes": 261821,
+      "edits": [
+        {
+          "old_offset": 13076,
+          "replacement": 0
+        },
+        {
+          "old_offset": 14081,
+          "replacement": 1
+        },
+        {
+          "old_offset": 47864,
+          "replacement": 2
+        },
+        {
+          "old_offset": 48745,
+          "replacement": 3
+        },
+        {
+          "old_offset": 51948,
+          "replacement": 4
+        },
+        {
+          "old_offset": 52001,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "9d76d46e8858fe4b18be35164b1af23f5f0eca8665006cce663895a7bd2de0b9",
+      "old_bytes": 68371,
+      "new_sha256": "d4f645ea8b9838beb92c34fb960afdf347d03790be0b46d9f7245f001548a86a",
+      "new_bytes": 69443,
+      "edits": [
+        {
+          "old_offset": 8887,
+          "replacement": 6
+        },
+        {
+          "old_offset": 9892,
+          "replacement": 7
+        },
+        {
+          "old_offset": 19271,
+          "replacement": 8
+        },
+        {
+          "old_offset": 20161,
+          "replacement": 9
+        },
+        {
+          "old_offset": 23294,
+          "replacement": 10
+        },
+        {
+          "old_offset": 23347,
+          "replacement": 11
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "82bcdfa4ac0a8fa9a84e1bbab5ba1f21c68efd2dc9e0194235f2d08acfa94197",
+      "old_bytes": 24454,
+      "new_sha256": "c6611bdb6934caa3253d1abb5017e65279485bab18dfdbdceb2eb46052eb8705",
+      "new_bytes": 24616,
+      "edits": [
+        {
+          "old_offset": 7547,
+          "replacement": 12
+        },
+        {
+          "old_offset": 19493,
+          "replacement": 13
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "3,minmax(0,1fr));gap:12px}\n.home-achievement-echo-card{display:flex;flex-direction:column;min-width:0;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px",
+      "new": "6,minmax(0,1fr));gap:12px}\n.home-achievement-echo-card{grid-column:span 2;display:flex;flex-direction:column;min-width:0;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px}\n.home-achievement-echo-card--guide{grid-column:span 3}\n.home-achievement-echo-summary{margin:0 0 .65rem;font-size:.9375rem;line-height:1.6"
+    },
+    {
+      "old": "",
+      "new": ".home-achievement-echo-card{grid-column:auto}"
+    },
+    {
+      "old": "项目获奖、国际同行评述与独立复核，读到后来研究怎样引用和拓展这些工作",
+      "new": "获奖、国际评述与独立复核，到后续研究、传记与报道。也可检索代表性原作的施引样本"
+    },
+    {
+      "old": "。2004 年获何梁何利基金科学与技术进步奖（化学奖），2012 年获首届中国化学会黄维垣氟化学奖。</li>\n          <li>2025 年，<a href=\"achievements/citations/index.html#book-chen-qingyun-2025\">《陈庆云传》</a>随「中国因他们而改变」丛书第一辑首批出版。该丛书入选中宣部主题出版重点出版物",
+      "new": "，1994 年获评<a href=\"achievements/citations/index.html#a09-distinction-awards\">上海市劳动模范</a>。</li>\n          <li>2004 年获<a href=\"achievements/citations/index.html#a09-personal-awards\">何梁何利基金科学与技术进步奖（化学奖）</a>，2012 年获首届中国化学会黄维垣氟化学奖"
+    },
+    {
+      "old": "",
+      "new": "      <article class=\"home-achievement-echo-card home-achievement-echo-card--guide\">\n        <h3>传记出版、报道与学术回顾</h3>\n        <p class=\"home-achievement-echo-summary\">查阅《氟缘笃志：陈庆云传》《陈庆云传》、美国化学会 <em lang=\"en\">C&amp;EN</em> 封面报道及合作者发表在 <em lang=\"en\">Chem</em> 的学术回顾。</p>\n        <p class=\"home-achievement-echo-more\"><a href=\"achievements/citations/index.html#publication-history\">查看传记、报道与学术回顾 →</a></p>\n      </article>\n      <article class=\"home-achievement-echo-card home-achievement-echo-card--guide\">\n        <h3>OpenAlex 施引样本</h3>\n        <p class=\"home-achievement-echo-summary\">检索所选 12 篇代表性原作的部分施引记录，可按成果线、年份、期刊和文献类型筛选，并下载 CSV。</p>\n        <p class=\"home-achievement-echo-more\"><a href=\"achievements/citations/index.html#archive\">检索 OpenAlex 施引样本 →</a></p>\n      </article>\n"
+    },
+    {
+      "old": "以上摘录代表性获奖、国际评述与近年引证实例。",
+      "new": ""
+    },
+    {
+      "old": "3,minmax(0,1fr));gap:12px}\n.home-achievement-echo-card{display:flex;flex-direction:column;min-width:0;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px",
+      "new": "6,minmax(0,1fr));gap:12px}\n.home-achievement-echo-card{grid-column:span 2;display:flex;flex-direction:column;min-width:0;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px}\n.home-achievement-echo-card--guide{grid-column:span 3}\n.home-achievement-echo-summary{margin:0 0 .65rem;font-size:.9375rem;line-height:1.6"
+    },
+    {
+      "old": "",
+      "new": ".home-achievement-echo-card{grid-column:auto}"
+    },
+    {
+      "old": "项目获奖、国际同行评述与独立复核，读到后来研究怎样引用和拓展这些工作",
+      "new": "获奖、国际评述与独立复核，到后续研究、传记与报道。也可检索代表性原作的施引样本"
+    },
+    {
+      "old": "。2004 年获何梁何利基金科学与技术进步奖（化学奖），2012 年获首届中国化学会黄维垣氟化学奖。</li>\n          <li>2025 年，<a href=\"../achievements/citations/index.html#book-chen-qingyun-2025\">《陈庆云传》</a>随「中国因他们而改变」丛书第一辑首批出版。该丛书入选中宣部主题出版重点出版物",
+      "new": "，1994 年获评<a href=\"citations/index.html#a09-distinction-awards\">上海市劳动模范</a>。</li>\n          <li>2004 年获<a href=\"citations/index.html#a09-personal-awards\">何梁何利基金科学与技术进步奖（化学奖）</a>，2012 年获首届中国化学会黄维垣氟化学奖"
+    },
+    {
+      "old": "",
+      "new": "      <article class=\"home-achievement-echo-card home-achievement-echo-card--guide\">\n        <h3>传记出版、报道与学术回顾</h3>\n        <p class=\"home-achievement-echo-summary\">查阅《氟缘笃志：陈庆云传》《陈庆云传》、美国化学会 <em lang=\"en\">C&amp;EN</em> 封面报道及合作者发表在 <em lang=\"en\">Chem</em> 的学术回顾。</p>\n        <p class=\"home-achievement-echo-more\"><a href=\"citations/index.html#publication-history\">查看传记、报道与学术回顾 →</a></p>\n      </article>\n      <article class=\"home-achievement-echo-card home-achievement-echo-card--guide\">\n        <h3>OpenAlex 施引样本</h3>\n        <p class=\"home-achievement-echo-summary\">检索所选 12 篇代表性原作的部分施引记录，可按成果线、年份、期刊和文献类型筛选，并下载 CSV。</p>\n        <p class=\"home-achievement-echo-more\"><a href=\"citations/index.html#archive\">检索 OpenAlex 施引样本 →</a></p>\n      </article>\n"
+    },
+    {
+      "old": "以上摘录代表性获奖、国际评述与近年引证实例。",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "import home_honors_five_sections_publication as home_honors_five_sections\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_honors_five_sections, home_honors_five_sections.V164_ADDITIONS)"
+    }
+  ]
+}
