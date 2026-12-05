@@ -1,0 +1,142 @@
+{
+  "schema_version": "164.0",
+  "presentation_id": "PLATFORM-INTERNATIONAL-REVIEW-ARCHIVE-20261205-v164",
+  "publication_kind": "international_review_archive",
+  "previous_presentation_commit": "e9b7e4a8652ace4fd81cac34f60aeada9f639f6c",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html",
+    "achievements/citations/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v163.json",
+    "sha256": "d3afb05356485ef7f4da3ca20ebfc17d88ba9bd8ab140458ba046907a4a7f04f",
+    "presentation_id": "PLATFORM-HOME-INTERNATIONAL-CITATION-LINKS-20261205-v163"
+  },
+  "change_reason": "独立呈现国际评述与方法复核的21条已核验记录，首页与成果汇总页保留四条精选，旧锚点继续访问对应条目。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "achievements/citations/international/index.html",
+      "sha256": "c933a505daef8f967455e84b8cfb3666369b7c3bfb9d1957cd941d6dee7a3cf7",
+      "bytes": 30312
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "994512db810527f066df5d8be984e0d8b648bf2781cda5849f60307f3f74f233",
+      "old_bytes": 260951,
+      "new_sha256": "de328f209bf7412b61dfcb9d6dbe89ca271df6623f6c7efd85fa50ae5bec25d9",
+      "new_bytes": 260694,
+      "edits": [
+        {
+          "old_offset": 49413,
+          "replacement": 0
+        },
+        {
+          "old_offset": 50690,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "1d693ee90386de3a9d22b767036c75f71e7b084da46d852bb7843723733d7290",
+      "old_bytes": 68589,
+      "new_sha256": "9d76d46e8858fe4b18be35164b1af23f5f0eca8665006cce663895a7bd2de0b9",
+      "new_bytes": 68371,
+      "edits": [
+        {
+          "old_offset": 20819,
+          "replacement": 2
+        },
+        {
+          "old_offset": 21992,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/index.html",
+      "old_sha256": "0e1442d29925d190592442e317612a353d0ea169f7160a667b5dcd86e4a4663b",
+      "old_bytes": 429089,
+      "new_sha256": "544611470c7ac5280dfccffe644b3c973c0c2d5d950a94c33b054619092734ce",
+      "new_bytes": 416736,
+      "edits": [
+        {
+          "old_offset": 4547,
+          "replacement": 4
+        },
+        {
+          "old_offset": 13222,
+          "replacement": 5
+        },
+        {
+          "old_offset": 32946,
+          "replacement": 6
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "632aaaae4a52be379ddab82b33b71ab1d93daf2adfac3b7c3cbe3aef39c7c8c4",
+      "old_bytes": 24280,
+      "new_sha256": "82bcdfa4ac0a8fa9a84e1bbab5ba1f21c68efd2dc9e0194235f2d08acfa94197",
+      "new_bytes": 24454,
+      "edits": [
+        {
+          "old_offset": 7467,
+          "replacement": 7
+        },
+        {
+          "old_offset": 19319,
+          "replacement": 8
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "、2010 年，<em lang=\"en\">Organic Syntheses</em> 分别独立复核了<a href=\"achievements/citations/index.html#orgsyn\">硅酯 TFDA 的制备与应用</a>和<a href=\"achievements/citations/index.html#orgsyn-steroids-2010\">甲酯 MFSDA 的甾体三氟甲基化</a>。</li>\n          <li>2011 年，Tomashenko 与 Grushin 在 <a href=\"achievements/citations/index.html#chem-rev-2011\"><em lang=\"en\">Chemical Reviews</em></a> 评述陈庆云与吴生文的铜催化方法。2017 年，Clarke 与 McGlacken 发表<a href=\"achievements/citations/index.html#mfsda-review-2017\">甲酯 MFSDA 专题综述</a>。</li>\n          <li>2021 年，<a href=\"achievements/citations/index.html#nature-primers-2021\">Britton 等的国际合著综述</a>将陈试剂列入有机氟化学发展年表。2022 年，<a href=\"achievements/citations/index.html#nature-chemistry-2022\">Lou 与 Willis</a>将游离酸、甲酯和硅酯 TFDA 列为二氟卡宾前体。</li>\n          <li>2022 年，<a href=\"achievements/citations/index.html#baguia-evano-2022\">Baguia 与 Evano 的 <em lang=\"en\">Chem. Eur. J.</em> 综述</a>回顾了芳环全氟烷基化、卟啉侧链环化",
+      "new": " 年，<a href=\"achievements/citations/international/index.html#orgsyn\"><em lang=\"en\">Organic Syntheses</em></a> 独立复核了硅酯 TFDA 的制备与二氟环丙烷化实例。</li>\n          <li>2011 年，Tomashenko 与 Grushin 在 <a href=\"achievements/citations/international/index.html#chem-rev-2011\"><em lang=\"en\">Chemical Reviews</em></a> 评述陈庆云与吴生文的陈试剂铜催化三氟甲基化方法。</li>\n          <li>2017 年，Reddy 等在 <a href=\"achievements/citations/international/index.html#reddy-anand-2017\"><em lang=\"en\">Chemical Reviews</em></a> 的异卟啉专题综述中讨论陈庆云及合作者分离表征的 20π 非芳香异卟啉。</li>\n          <li>2022 年，Baguia 与 Evano 在 <a href=\"achievements/citations/international/index.html#baguia-evano-2022\"><em lang=\"en\">Chem. Eur. J.</em></a> 回顾芳环全氟烷基化、卟啉侧链"
+    },
+    {
+      "old": "dex.html#international\">查看全部 7 条评述与复核",
+      "new": "ternational/index.html\">查看更多评述与复核（共 21 条）"
+    },
+    {
+      "old": "、2010 年，<em lang=\"en\">Organic Syntheses</em> 分别独立复核了<a href=\"citations/index.html#orgsyn\">硅酯 TFDA 的制备与应用</a>和<a href=\"citations/index.html#orgsyn-steroids-2010\">甲酯 MFSDA 的甾体三氟甲基化</a>。</li>\n          <li>2011 年，Tomashenko 与 Grushin 在 <a href=\"citations/index.html#chem-rev-2011\"><em lang=\"en\">Chemical Reviews</em></a> 评述陈庆云与吴生文的铜催化方法。2017 年，Clarke 与 McGlacken 发表<a href=\"citations/index.html#mfsda-review-2017\">甲酯 MFSDA 专题综述</a>。</li>\n          <li>2021 年，<a href=\"citations/index.html#nature-primers-2021\">Britton 等的国际合著综述</a>将陈试剂列入有机氟化学发展年表。2022 年，<a href=\"citations/index.html#nature-chemistry-2022\">Lou 与 Willis</a>将游离酸、甲酯和硅酯 TFDA 列为二氟卡宾前体。</li>\n          <li>2022 年，<a href=\"citations/index.html#baguia-evano-2022\">Baguia 与 Evano 的 <em lang=\"en\">Chem. Eur. J.</em> 综述</a>回顾了芳环全氟烷基化、卟啉侧链环化",
+      "new": " 年，<a href=\"citations/international/index.html#orgsyn\"><em lang=\"en\">Organic Syntheses</em></a> 独立复核了硅酯 TFDA 的制备与二氟环丙烷化实例。</li>\n          <li>2011 年，Tomashenko 与 Grushin 在 <a href=\"citations/international/index.html#chem-rev-2011\"><em lang=\"en\">Chemical Reviews</em></a> 评述陈庆云与吴生文的陈试剂铜催化三氟甲基化方法。</li>\n          <li>2017 年，Reddy 等在 <a href=\"citations/international/index.html#reddy-anand-2017\"><em lang=\"en\">Chemical Reviews</em></a> 的异卟啉专题综述中讨论陈庆云及合作者分离表征的 20π 非芳香异卟啉。</li>\n          <li>2022 年，Baguia 与 Evano 在 <a href=\"citations/international/index.html#baguia-evano-2022\"><em lang=\"en\">Chem. Eur. J.</em></a> 回顾芳环全氟烷基化、卟啉侧链"
+    },
+    {
+      "old": "dex.html#international\">查看全部 7 条评述与复核",
+      "new": "ternational/index.html\">查看更多评述与复核（共 21 条）"
+    },
+    {
+      "old": "#internationa",
+      "new": "international/index.htm"
+    },
+    {
+      "old": "ul id=\"international-records\" class=\"citation-list\">\n        <li id=\"orgsyn\"><strong>2003 · Organic Syntheses · 硅酯 TFDA 的制备与应用</strong><p>W. R. Dolbier Jr.、F. Tian、J.-X. Duan 与 Q.-Y. Chen 提交方法。Victoria D. Bock、David P. Richardson 与 Steven Wolff 独立核查了硅酯 TFDA 的制备，以及用它制备偕二氟环丙烷羧酸正丁酯的实例。</p><p class=\"muted\">实验复核 · <a href=\"https://orgsyn.org/demo.aspx?prep=v80p0172\" target=\"_blank\" rel=\"noopener noreferrer\">原刊方法与复核署名 ↗</a> · <a href=\"https://orgsyn.org/Content/pdfs/procedures/v80p0172.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">原刊 PDF ↗</a></p></li>\n        <li id=\"orgsyn-steroids-2010\"><strong>2010 · Organic Syntheses · 甲酯 MFSDA 用于甾体</strong><p>Xiang-Shu Fei、Wei-Sheng Tian、Kai Ding、Yun Wang 与 Qing-Yun Chen 提交方法。Takayuki Yamakawa 与 Tohru Fukuyama（福山透）独立核查了甾体溴代前体的制备及甲酯 MFSDA 在甾体第 4 位引入三氟甲基的实例。</p><p class=\"muted\">实验复核 · <a href=\"https://orgsyn.org/demo.aspx?prep=v87p0126\" target=\"_blank\" rel=\"noopener noreferrer\">原刊方法与复核署名 ↗</a> · <a href=\"https://orgsyn.org/Content/pdfs/procedures/v87p0126.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">原刊 PDF ↗</a></p></li>\n        <li id=\"chem-rev-2011\"><strong>2011 · Tomashenko 与 Grushin · Chemical Reviews</strong><p>第 4507 页图式 40 回顾陈庆云与吴生文 1989 年用甲酯 MFSDA 进行卤代芳烃三氟甲基化的方法，并指出该文已报告用催化量的碘化亚铜。综述将原作列为文献 100。</p><p class=\"muted\">综述图式 40 · <a href=\"https://doi.org/10.1021/cr1004293\" target=\"_blank\" rel=\"noopener noreferrer\">ACS 期刊入口 ↗</a> · <a href=\"https://doi.org/10.1039/C39890000705\" target=\"_blank\" rel=\"noopener noreferrer\">1989 年原论文 ↗</a> · <a href=\"../../topics/chen-reagent/index.html#ref-a06-tomashenko2011\">陈试剂专题的图式说明</a></p></li>\n        <li id=\"mfsda-review-2017\"><strong>2017 · Clarke 与 McGlacken · Chemistry – A European Journal（MFSDA 专题综述）</strong><p>爱尔兰科克大学两位作者专门梳理甲酯 MFSDA 的三氟甲基化用途。公开摘要明确指出，这项用途最早于 1989 年报道。综述于 2016 年在线发表，2017 年编入第 23 卷第 6 期，1219–1230 页。</p><p class=\"muted\">公开摘要 · <a href=\"https://research.ucc.ie/en/publications/methyl-fluorosulfonyldifluoroacetate-mfsda-an-underutilised-reage/\" target=\"_blank\" rel=\"noopener noreferrer\">科克大学摘要与题录 ↗</a> · <a href=\"https://doi.org/10.1002/chem.201602511\" target=\"_blank\" rel=\"noopener noreferrer\">期刊入口 ↗</a></p></li>\n        <li id=\"nature-primers-2021\"><strong>2021 · Britton 等 · Nature Reviews Methods Primers</strong><p>图 1a 在 1989 年栏标出甲酯 MFSDA（FSO₂CF₂CO₂CH₃）。正文第 1 页以“Chen’s reagent”介绍，第 5 页引述其铜介导的三氟甲基化用途，文献 84 为陈庆云与吴生文的 1989 年论文。这篇方法综述由加拿大西蒙弗雷泽大学、英国牛津大学和中国科学院上海有机化学研究所的研究者合著。上海有机所作者为林锦鸿、倪传法、肖吉昌和胡金波。1958 年美国专利已记载该甲酯的制备，1989 年原作报道的是它的三氟甲基化用途。</p><p class=\"muted\">国际合著方法综述 · <a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923621719945167.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">机构存档正文与署名 ↗</a> · <a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923621719945167.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">机构存档图 1a ↗</a> · <a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923621719945167.pdf#page=5\" target=\"_blank\" rel=\"noopener noreferrer\">铜介导三氟甲基化正文 ↗</a> · <a href=\"https://www.nature.com/articles/s43586-021-00042-1#ref-CR84\" target=\"_blank\" rel=\"noopener noreferrer\">期刊文献 84 ↗</a> · <a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923621719945167.pdf#page=20\" target=\"_blank\" rel=\"noopener noreferrer\">存档文献 84 ↗</a> · <a href=\"https://doi.org/10.1039/C39890000705\" target=\"_blank\" rel=\"noopener noreferrer\">1989 年原论文 ↗</a> · <a href=\"../../topics/chen-reagent/index.html#ref-a06-patent1958\">1958 年专利</a></p></li>\n        <li id=\"nature-chemistry-2022\"><strong>2022 · Lou 与 Willis · Nature Reviews Chemistry</strong><p>牛津大学两位作者在图 5B 将氟磺酰二氟乙酸的游离酸、甲酯与硅酯列为二氟卡宾前体。正文所引期刊正式版文献 140–143（作者稿 141–144）均有陈庆云署名。文献 140 为 2014 年综述，文献 141–143 依次对应 1986 年甲酯、1989 年游离酸和 2000 年硅酯 TFDA 的原始论文。</p><p class=\"muted\">综述图 5B · <a href=\"https://ora.ox.ac.uk/objects/uuid%3Ac34f767c-0ab6-4c65-aad5-0c96f8fc09b3/files/szw12z615z#page=17\" target=\"_blank\" rel=\"noopener noreferrer\">作者稿正文第 17 页 ↗</a> · <a href=\"https://ora.ox.ac.uk/objects/uuid%3Ac34f767c-0ab6-4c65-aad5-0c96f8fc09b3/files/szw12z615z#page=19\" target=\"_blank\" rel=\"noopener noreferrer\">作者稿图 5B（PDF 第 19 页） ↗</a> · <a href=\"https://ora.ox.ac.uk/objects/uuid%3Ac34f767c-0ab6-4c65-aad5-0c96f8fc09b3/files/szw12z615z#page=38\" target=\"_blank\" rel=\"noopener noreferrer\">作者稿文献 141–144 ↗</a> · <a href=\"https://www.nature.com/articles/s41570-021-00352-8#ref-CR140\" target=\"_blank\" rel=\"noopener noreferrer\">正式版文献 140–143 ↗</a> · <a href=\"https://www.nature.com/articles/s41570-021-00352-8#ref-CR143\" target=\"_blank\" rel=\"noopener noreferrer\">正式版 TFDA 引文 ↗</a> · <a href=\"https://doi.org/10.1021/ol0055622\" target=\"_blank\" rel=\"noopener noreferrer\">2000 年原论文 ↗</a></p></li>\n        <li id=\"baguia-evano-2022\"><strong>2022 · Baguia 与 Evano · Chemistry – A European Journal</strong><p>图式 16 的前三式依次回顾了黄小庭、龙正宇、陈庆云的含氟氯代物对芳环的氟烷基化（2001，文献 21），曾卓、刘超、金利美、郭灿城、陈庆云的卟啉含氟侧链分子内环化（2005，文献 22），以及曹海萍、肖吉昌、陈庆云将环化拓展到较简单芳香分子的工作（2006，文献 23）。</p><p class=\"muted\">外部综述 · <a href=\"https://doi.org/10.1002/chem.202200975\" target=\"_blank\" rel=\"noopener noreferrer\">期刊入口 ↗</a> · <a href=\"https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/342636/Holdings#objectFilesList1\" target=\"_blank\" rel=\"noopener noreferrer\">布鲁塞尔自由大学作者稿入口 ↗</a> · <a href=\"https://dipot.ulb.ac.be/dspace/bitstream/2013/342636/3/2022_Chem_Eur_J_Review_Perfluoroalkylation_Arenes.pdf#page=11\" target=\"_blank\" rel=\"noopener noreferrer\">作者稿图式 16（PDF 约 13 MB）↗</a> · <a href=\"../../topics/single-electron-transfer/index.html#ref-a07-baguia2022\">单电子转移专题引证</a> · <a href=\"../../topics/fluoroporphyrins/index.html#ref-a08-baguia2022\">卟啉专题引证</a></p></li>\n      </ul>\n      <p class=\"citation-back\"><a href=\"#citations-title\">↑ 返回本页目录</a></p",
+      "new": "p>已核验收录 21 条，包括 2 项独立实验复核和 19 篇综述与展望。</p>\n      <p><a href=\"international/index.html\">查看完整评述与复核档案 →</a></p>\n      <details>\n        <summary>通过旧条目查找新位置</summary>\n        <ul id=\"international-records\" class=\"citation-list\">\n          <li id=\"orgsyn\"><a href=\"international/index.html#orgsyn\">2003 · Organic Syntheses · 硅酯 TFDA 的制备与应用</a></li>\n          <li id=\"orgsyn-steroids-2010\"><a href=\"international/index.html#orgsyn-steroids-2010\">2010 · Organic Syntheses · 甲酯 MFSDA 用于甾体</a></li>\n          <li id=\"chem-rev-2011\"><a href=\"international/index.html#chem-rev-2011\">2011 · Tomashenko 与 Grushin · Chemical Reviews</a></li>\n          <li id=\"mfsda-review-2017\"><a href=\"international/index.html#mfsda-review-2017\">2017 · Clarke 与 McGlacken · Chemistry – A European Journal（MFSDA 专题综述）</a></li>\n          <li id=\"nature-primers-2021\"><a href=\"international/index.html#nature-primers-2021\">2021 · Britton 等 · Nature Reviews Methods Primers</a></li>\n          <li id=\"nature-chemistry-2022\"><a href=\"international/index.html#nature-chemistry-2022\">2022 · Lou 与 Willis · Nature Reviews Chemistry</a></li>\n          <li id=\"baguia-evano-2022\"><a href=\"international/index.html#baguia-evano-2022\">2022 · Baguia 与 Evano · Chemistry – A European Journal</a></li>\n        </ul>\n      </details"
+    },
+    {
+      "old": " type=\"application/json\" id=\"citation-data\">{\"metadata\":{\"source\":\"citing-works.csv\",\"source_sha256\":\"50d903233793a84e342727444d9fb49bbe333f37c9a1d6407e0944c0e512cf9b\",\"compiled_on\":\"2026-12-02\",\"source_scope\":\"用户提供的 OpenAlex 施引导出\",\"raw_records\":740,\"paired_ange_anie_editions\":45,\"normalized_records\":695,\"seed_count\":12,\"years\":[2026,2025,2024,2023,2022,2021,2020,2019,2018,2017,2016,2015,2014,2013,2012,2011,2010,2009,2008,2007,2006,2005,2004,2003,2002,2001,2000,1999,1998,1997,1996,1995,1994,1993,1992,1991,1990,1989],\"year_counts\":{\"2026\":24,\"2025\":12,\"2024\":20,\"2023\":18,\"2022\":19,\"2021\":29,\"2020\":34,\"2019\":37,\"2018\":34,\"2017\":50,\"2016\":37,\"2015\":38,\"2014\":48,\"2013\":43,\"2012\":35,\"2011\":34,\"2010\":18,\"2009\":17,\"2008\":15,\"2007\":10,\"2006\":17,\"2005\":11,\"2004\":12,\"2003\":12,\"2002\":8,\"2001\":8,\"2000\":10,\"1999\":5,\"1998\":2,\"1997\":8,\"1996\":5,\"1995\":3,\"1994\":5,\"1993\":6,\"1992\":5,\"1991\":4,\"1990\":1,\"1989\":1},\"lines\":[\"A01\",\"A06\",\"A07\",\"A08\"],\"types\":[\"article\",\"book\",\"book-chapter\",\"dissertation\",\"other\",\"paratext\",\"review\"],\"dedup_policy\":\"仅合并 DOI 后缀、年份和原作全部匹配的 ange/anie 双语版本，其余记录照录。\",\"limitation\":\"同名的机构作者稿与期刊版、图解与关联论文可能并行存在。索引关系不等同于正文语境核查。\",\"selected_note\":\"精选可包含同一分子后续用途、公开报道和复核原刊等样本之外的资料。\",\"verified_venue_groups\":[{\"id\":\"science\",\"name\":\"Science\",\"count\":2},{\"id\":\"nature\",\"name\":\"Nature 系列\",\"count\":7},{\"id\":\"chemrev\",\"name\":\"Chemical Reviews\",\"count\":11},{\"id\":\"jacs\",\"name\":\"Journal of the American Chemical Society\",\"count\":30},{\"id\":\"anie\",\"name\":\"Angewandte Chemie International Edition\",\"count\":46},{\"id\":\"oprd\",\"name\":\"Organic Process Research & Development\",\"count\":13},{\"id\":\"jmedchem\",\"name\":\"Journal of Medicinal Chemistry\",\"count\":12}],\"venue_scope\":\"按选定刊物 DOI 识别，Nature 系列仅此样本涉及的期刊，配套 PrimeView 仍计入总档案。\"},\"seed_works\":[{\"title\":\"1992 氨基吡啶的光诱导全氟烷基化\",\"url\":\"https://doi.org/10.1039/P19920001443\"},{\"title\":\"1989 陈试剂甲酯\",\"url\":\"https://doi.org/10.1039/C39890000705\"},{\"title\":\"2001 零价镍催化的含氟氯代物反应\",\"url\":\"https://doi.org/10.1021/jo010178j\"},{\"title\":\"2000 二氟卡宾硅酯 TFDA\",\"url\":\"https://doi.org/10.1021/ol0055622\"},{\"title\":\"2007 20π 氟烷基卟啉衍生物\",\"url\":\"https://doi.org/10.1021/ja070855c\"},{\"title\":\"1999 连二亚硫酸钠体系与碳–氯键活化\",\"url\":\"https://doi.org/10.1021/jo9900937\"},{\"title\":\"2004 亚磺化脱卤反应的影响因素\",\"url\":\"https://doi.org/10.1002/cjoc.20040220411\"},{\"title\":\"1993 二氟二碘甲烷的光诱导反应\",\"url\":\"https://doi.org/10.1039/P19930000645\"},{\"title\":\"1993 五氟碘苯的光诱导反应\",\"url\":\"https://doi.org/10.1039/P19930001705\"},{\"title\":\"1993 胺类与全氟烷基碘的络合及光反应\",\"url\":\"https://doi.org/10.1039/P19930002457\"},{\"title\":\"2009 20π 大环后续研究\",\"url\":\"https://doi.org/10.1055/s-0029-1217012\"},{\"title\":\"1960 全氟酮第一报\",\"url\":\"https://doi.org/10.1007/BF00910798\"}],\"selected\":{\"international\":[{\"year\":2003,\"line\":\"A06\",\"title\":\"Organic Syntheses · 硅酯 TFDA 的制备与应用\",\"evidence_scope\":\"independent_check\",\"evidence_label\":\"实验复核\",\"note\":\"W. R. Dolbier Jr.、F. Tian、J.-X. Duan 与 Q.-Y. Chen 提交方法。Victoria D. Bock、David P. Richardson 与 Steven Wolff 独立核查了硅酯 TFDA 的制备，以及用它制备偕二氟环丙烷羧酸正丁酯的实例。\",\"sources\":[{\"label\":\"原刊方法与复核署名\",\"url\":\"https://orgsyn.org/demo.aspx?prep=v80p0172\"},{\"label\":\"原刊 PDF\",\"url\":\"https://orgsyn.org/Content/pdfs/procedures/v80p0172.pdf\"}],\"doi\":\"10.15227/orgsyn.080.0172\",\"archive_id\":\"https://doi.org/10.15227/orgsyn.080.0172\",\"anchor\":\"orgsyn\"},{\"year\":2010,\"line\":\"A06\",\"title\":\"Organic Syntheses · 甲酯 MFSDA 用于甾体\",\"evidence_scope\":\"independent_check\",\"evidence_label\":\"实验复核\",\"note\":\"Xiang-Shu Fei、Wei-Sheng Tian、Kai Ding、Yun Wang 与 Qing-Yun Chen 提交方法。Takayuki Yamakawa 与 Tohru Fukuyama（福山透）独立核查了甾体溴代前体的制备及甲酯 MFSDA 在甾体第 4 位引入三氟甲基的实例。\",\"sources\":[{\"label\":\"原刊方法与复核署名\",\"url\":\"https://orgsyn.org/demo.aspx?prep=v87p0126\"},{\"label\":\"原刊 PDF\",\"url\":\"https://orgsyn.org/Content/pdfs/procedures/v87p0126.pdf\"}],\"doi\":\"10.15227/orgsyn.087.0126\",\"anchor\":\"orgsyn-steroids-2010\"},{\"year\":2011,\"line\":\"A06\",\"title\":\"Tomashenko 与 Grushin · Chemical Reviews\",\"evidence_scope\":\"citation_context_checked\",\"evidence_label\":\"综述图式 40\",\"note\":\"第 4507 页图式 40 回顾陈庆云与吴生文 1989 年用甲酯 MFSDA 进行卤代芳烃三氟甲基化的方法，并指出该文已报告用催化量的碘化亚铜。综述将原作列为文献 100。\",\"sources\":[{\"label\":\"ACS 期刊入口\",\"url\":\"https://doi.org/10.1021/cr1004293\"},{\"label\":\"1989 年原论文\",\"url\":\"https://doi.org/10.1039/C39890000705\"},{\"label\":\"陈试剂专题的图式说明\",\"url\":\"../../topics/chen-reagent/index.html#ref-a06-tomashenko2011\"}],\"doi\":\"10.1021/cr1004293\",\"archive_id\":\"https://doi.org/10.1021/cr1004293\",\"anchor\":\"chem-rev-2011\"},{\"year\":2017,\"line\":\"A06\",\"title\":\"Clarke 与 McGlacken · Chemistry – A European Journal（MFSDA 专题综述）\",\"evidence_scope\":\"abstract_checked\",\"evidence_label\":\"公开摘要\",\"note\":\"爱尔兰科克大学两位作者专门梳理甲酯 MFSDA 的三氟甲基化用途。公开摘要明确指出，这项用途最早于 1989 年报道。综述于 2016 年在线发表，2017 年编入第 23 卷第 6 期，1219–1230 页。\",\"sources\":[{\"label\":\"科克大学摘要与题录\",\"url\":\"https://research.ucc.ie/en/publications/methyl-fluorosulfonyldifluoroacetate-mfsda-an-underutilised-reage/\"},{\"label\":\"期刊入口\",\"url\":\"https://doi.org/10.1002/chem.201602511\"}],\"doi\":\"10.1002/chem.201602511\",\"archive_id\":\"https://doi.org/10.1002/chem.201602511\",\"anchor\":\"mfsda-review-2017\"},{\"year\":2021,\"line\":\"A06\",\"title\":\"Britton 等 · Nature Reviews Methods Primers\",\"evidence_scope\":\"citation_context_checked\",\"evidence_label\":\"国际合著方法综述\",\"note\":\"图 1a 在 1989 年栏标出甲酯 MFSDA（FSO₂CF₂CO₂CH₃）。正文第 1 页以“Chen’s reagent”介绍，第 5 页引述其铜介导的三氟甲基化用途，文献 84 为陈庆云与吴生文的 1989 年论文。这篇方法综述由加拿大西蒙弗雷泽大学、英国牛津大学和中国科学院上海有机化学研究所的研究者合著。上海有机所作者为林锦鸿、倪传法、肖吉昌和胡金波。1958 年美国专利已记载该甲酯的制备，1989 年原作报道的是它的三氟甲基化用途。\",\"sources\":[{\"label\":\"机构存档正文与署名\",\"url\":\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923621719945167.pdf#page=1\"},{\"label\":\"机构存档图 1a\",\"url\":\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923621719945167.pdf#page=2\"},{\"label\":\"铜介导三氟甲基化正文\",\"url\":\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923621719945167.pdf#page=5\"},{\"label\":\"期刊文献 84\",\"url\":\"https://www.nature.com/articles/s43586-021-00042-1#ref-CR84\"},{\"label\":\"存档文献 84\",\"url\":\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923621719945167.pdf#page=20\"},{\"label\":\"1989 年原论文\",\"url\":\"https://doi.org/10.1039/C39890000705\"},{\"label\":\"1958 年专利\",\"url\":\"../../topics/chen-reagent/index.html#ref-a06-patent1958\"}],\"doi\":\"10.1038/s43586-021-00042-1\",\"archive_id\":\"https://doi.org/10.1038/s43586-021-00042-1\",\"anchor\":\"nature-primers-2021\"},{\"year\":2022,\"line\":\"A06\",\"title\":\"Lou 与 Willis · Nature Reviews Chemistry\",\"evidence_scope\":\"citation_context_checked\",\"evidence_label\":\"综述图 5B\",\"note\":\"牛津大学两位作者在图 5B 将氟磺酰二氟乙酸的游离酸、甲酯与硅酯列为二氟卡宾前体。正文所引期刊正式版文献 140–143（作者稿 141–144）均有陈庆云署名。文献 140 为 2014 年综述，文献 141–143 依次对应 1986 年甲酯、1989 年游离酸和 2000 年硅酯 TFDA 的原始论文。\",\"sources\":[{\"label\":\"作者稿正文第 17 页\",\"url\":\"https://ora.ox.ac.uk/objects/uuid%3Ac34f767c-0ab6-4c65-aad5-0c96f8fc09b3/files/szw12z615z#page=17\"},{\"label\":\"作者稿图 5B（PDF 第 19 页）\",\"url\":\"https://ora.ox.ac.uk/objects/uuid%3Ac34f767c-0ab6-4c65-aad5-0c96f8fc09b3/files/szw12z615z#page=19\"},{\"label\":\"作者稿文献 141–144\",\"url\":\"https://ora.ox.ac.uk/objects/uuid%3Ac34f767c-0ab6-4c65-aad5-0c96f8fc09b3/files/szw12z615z#page=38\"},{\"label\":\"正式版文献 140–143\",\"url\":\"https://www.nature.com/articles/s41570-021-00352-8#ref-CR140\"},{\"label\":\"正式版 TFDA 引文\",\"url\":\"https://www.nature.com/articles/s41570-021-00352-8#ref-CR143\"},{\"label\":\"2000 年原论文\",\"url\":\"https://doi.org/10.1021/ol0055622\"}],\"doi\":\"10.1038/s41570-021-00352-8\",\"archive_id\":\"https://doi.org/10.1038/s41570-021-00352-8\",\"anchor\":\"nature-chemistry-2022\"},{\"year\":2022,\"line\":\"A07・A08\",\"title\":\"Baguia 与 Evano · Chemistry – A European Journal\",\"evidence_scope\":\"citation_context_checked\",\"evidence_label\":\"外部综述\",\"note\":\"图式 16 的前三式依次回顾了黄小庭、龙正宇、陈庆云的含氟氯代物对芳环的氟烷基化（2001，文献 21），曾卓、刘超、金利美、郭灿城、陈庆云的卟啉含氟侧链分子内环化（2005，文献 22），以及曹海萍、肖吉昌、陈庆云将环化拓展到较简单芳香分子的工作（2006，文献 23）。\",\"sources\":[{\"label\":\"期刊入口\",\"url\":\"https://doi.org/10.1002/chem.202200975\"},{\"label\":\"布鲁塞尔自由大学作者稿入口\",\"url\":\"https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/342636/Holdings#objectFilesList1\"},{\"label\":\"作者稿图式 16（PDF 约 13 MB）\",\"url\":\"https://dipot.ulb.ac.be/dspace/bitstream/2013/342636/3/2022_Chem_Eur_J_Review_Perfluoroalkylation_Arenes.pdf#page=11\"},{\"label\":\"单电子转移专题引证\",\"url\":\"../../topics/single-electron-transfer/index.html#ref-a07-baguia2022\"},{\"label\":\"卟啉专题引证\",\"url\":\"../../topics/fluoroporphyrins/index.html#ref-a08-baguia2022\"}],\"doi\":\"10.1002/chem.202200975\",\"anchor\":\"baguia-evano-2022\"}],",
+      "new": ">\nconst internationalSection = document.getElementById(\"international\");\nconst movedFragments = new Set([internationalSection.id,\n  ...[...internationalSection.querySelectorAll(\"[id]\")].map(element => element.id)]);\n\nfunction openMovedInternationalRecord() {\n  const fragment = window.location.hash.slice(1);\n  if (!movedFragments.has(fragment)) return;\n  const destination = new URL(\"international/index.html\", window.location.href);\n  destination.hash = fragment;\n  window.location.replace(destination.href);\n}\n\nwindow.addEventListener(\"hashchange\", openMovedInternationalRecord);\nopenMovedInternationalRecord();\n</script>\n<script type=\"application/json\" id=\"citation-data\">{\"metadata\":{\"source\":\"citing-works.csv\",\"source_sha256\":\"50d903233793a84e342727444d9fb49bbe333f37c9a1d6407e0944c0e512cf9b\",\"compiled_on\":\"2026-12-02\",\"source_scope\":\"用户提供的 OpenAlex 施引导出\",\"raw_records\":740,\"paired_ange_anie_editions\":45,\"normalized_records\":695,\"seed_count\":12,\"years\":[2026,2025,2024,2023,2022,2021,2020,2019,2018,2017,2016,2015,2014,2013,2012,2011,2010,2009,2008,2007,2006,2005,2004,2003,2002,2001,2000,1999,1998,1997,1996,1995,1994,1993,1992,1991,1990,1989],\"year_counts\":{\"2026\":24,\"2025\":12,\"2024\":20,\"2023\":18,\"2022\":19,\"2021\":29,\"2020\":34,\"2019\":37,\"2018\":34,\"2017\":50,\"2016\":37,\"2015\":38,\"2014\":48,\"2013\":43,\"2012\":35,\"2011\":34,\"2010\":18,\"2009\":17,\"2008\":15,\"2007\":10,\"2006\":17,\"2005\":11,\"2004\":12,\"2003\":12,\"2002\":8,\"2001\":8,\"2000\":10,\"1999\":5,\"1998\":2,\"1997\":8,\"1996\":5,\"1995\":3,\"1994\":5,\"1993\":6,\"1992\":5,\"1991\":4,\"1990\":1,\"1989\":1},\"lines\":[\"A01\",\"A06\",\"A07\",\"A08\"],\"types\":[\"article\",\"book\",\"book-chapter\",\"dissertation\",\"other\",\"paratext\",\"review\"],\"dedup_policy\":\"仅合并 DOI 后缀、年份和原作全部匹配的 ange/anie 双语版本，其余记录照录。\",\"limitation\":\"同名的机构作者稿与期刊版、图解与关联论文可能并行存在。索引关系不等同于正文语境核查。\",\"selected_note\":\"精选可包含同一分子后续用途、公开报道和复核原刊等样本之外的资料。\",\"verified_venue_groups\":[{\"id\":\"science\",\"name\":\"Science\",\"count\":2},{\"id\":\"nature\",\"name\":\"Nature 系列\",\"count\":7},{\"id\":\"chemrev\",\"name\":\"Chemical Reviews\",\"count\":11},{\"id\":\"jacs\",\"name\":\"Journal of the American Chemical Society\",\"count\":30},{\"id\":\"anie\",\"name\":\"Angewandte Chemie International Edition\",\"count\":46},{\"id\":\"oprd\",\"name\":\"Organic Process Research & Development\",\"count\":13},{\"id\":\"jmedchem\",\"name\":\"Journal of Medicinal Chemistry\",\"count\":12}],\"venue_scope\":\"按选定刊物 DOI 识别，Nature 系列仅此样本涉及的期刊，配套 PrimeView 仍计入总档案。\"},\"seed_works\":[{\"title\":\"1992 氨基吡啶的光诱导全氟烷基化\",\"url\":\"https://doi.org/10.1039/P19920001443\"},{\"title\":\"1989 陈试剂甲酯\",\"url\":\"https://doi.org/10.1039/C39890000705\"},{\"title\":\"2001 零价镍催化的含氟氯代物反应\",\"url\":\"https://doi.org/10.1021/jo010178j\"},{\"title\":\"2000 二氟卡宾硅酯 TFDA\",\"url\":\"https://doi.org/10.1021/ol0055622\"},{\"title\":\"2007 20π 氟烷基卟啉衍生物\",\"url\":\"https://doi.org/10.1021/ja070855c\"},{\"title\":\"1999 连二亚硫酸钠体系与碳–氯键活化\",\"url\":\"https://doi.org/10.1021/jo9900937\"},{\"title\":\"2004 亚磺化脱卤反应的影响因素\",\"url\":\"https://doi.org/10.1002/cjoc.20040220411\"},{\"title\":\"1993 二氟二碘甲烷的光诱导反应\",\"url\":\"https://doi.org/10.1039/P19930000645\"},{\"title\":\"1993 五氟碘苯的光诱导反应\",\"url\":\"https://doi.org/10.1039/P19930001705\"},{\"title\":\"1993 胺类与全氟烷基碘的络合及光反应\",\"url\":\"https://doi.org/10.1039/P19930002457\"},{\"title\":\"2009 20π 大环后续研究\",\"url\":\"https://doi.org/10.1055/s-0029-1217012\"},{\"title\":\"1960 全氟酮第一报\",\"url\":\"https://doi.org/10.1007/BF00910798\"}],\"selected\":{"
+    },
+    {
+      "old": "",
+      "new": "import international_review_archive_publication as international_review_archive\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (international_review_archive, international_review_archive.V163_ADDITIONS)"
+    }
+  ]
+}
