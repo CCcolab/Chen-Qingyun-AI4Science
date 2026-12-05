@@ -122,6 +122,7 @@ import international_review_archive_publication as international_review_archive
 import home_honors_five_sections_publication as home_honors_five_sections
 import contemporary_extensions_archive_publication as contemporary_extensions_archive
 import awards_archive_publication as awards_archive
+import awards_archive_asset_identity_publication as awards_archive_asset_identity
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -303,7 +304,8 @@ def _previous(root):
                  (international_review_archive, international_review_archive.V163_ADDITIONS),
                  (home_honors_five_sections, home_honors_five_sections.V164_ADDITIONS),
                  (contemporary_extensions_archive, contemporary_extensions_archive.V165_ADDITIONS),
-                 (awards_archive, awards_archive.V166_ADDITIONS))
+                 (awards_archive, awards_archive.V166_ADDITIONS),
+                 (awards_archive_asset_identity, awards_archive_asset_identity.V167_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
@@ -348,8 +350,10 @@ def historical_root(root: Path) -> Path:
 
 def _updated(entries, data):
     revised = dict(entries)
-    for route in data['changed_html_paths']:
-        row = next(row for row in data['reversible_text_files'] if row['path'] == 'site/'+route)
+    for row in data['reversible_text_files']:
+        if not row['path'].startswith('site/'):
+            continue
+        route = row['path'].removeprefix('site/')
         old = entries[route]
         if (old['sha256'], old['bytes']) != (row['old_sha256'], row['old_bytes']):
             raise ValueError('Page entry differs from the preceding publication: '+route)

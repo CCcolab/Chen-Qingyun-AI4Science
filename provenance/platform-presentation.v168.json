@@ -1,0 +1,57 @@
+{
+  "schema_version": "168.0",
+  "presentation_id": "PLATFORM-AWARDS-STATIC-ASSETS-20261205-v168",
+  "publication_kind": "awards_archive_asset_identity",
+  "previous_presentation_commit": "a418e82cbc97ee61392c5a7ee15ffe590a2b97d6",
+  "changed_html_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v167.json",
+    "sha256": "b715e013abb9ebab48945a0dd4e68bc120b29c9c0152254be7679c0818049b02",
+    "presentation_id": "PLATFORM-AWARDS-ARCHIVE-20261205-v167"
+  },
+  "change_reason": "发布时应用已核验静态资源的版本摘要，包括奖励档案共用筛选脚本。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "f5614f5defa03c93d6712b05054e08b619bca24a22cd7437ef86b67094eaaf26",
+      "old_bytes": 24920,
+      "new_sha256": "02ad1278d687e6d1c3e658c8c2f665ce7ab9a528a4d30a6274d91b2d0fbdca57",
+      "new_bytes": 25121,
+      "edits": [
+        {
+          "old_offset": 7759,
+          "replacement": 0
+        },
+        {
+          "old_offset": 19959,
+          "replacement": 1
+        },
+        {
+          "old_offset": 21595,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import awards_archive_asset_identity_publication as awards_archive_asset_identity\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (awards_archive_asset_identity, awards_archive_asset_identity.V167_ADDITIONS)"
+    },
+    {
+      "old": "ute in data['changed_html_paths']:\n        row = next(row for row in data['reversible_text_files'] if row['path'] == 'site/'+route",
+      "new": "w in data['reversible_text_files']:\n        if not row['path'].startswith('site/'):\n            continue\n        route = row['path'].removeprefix('site/'"
+    }
+  ]
+}
