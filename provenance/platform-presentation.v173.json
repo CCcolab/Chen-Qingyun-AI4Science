@@ -1,0 +1,74 @@
+{
+  "schema_version": "173.0",
+  "presentation_id": "PLATFORM-HOME-COLOR-PORTRAIT-20261206-v173",
+  "publication_kind": "home_color_portrait",
+  "previous_presentation_commit": "de0d1b02325dddc413b9c5a330fd43f08d9407b3",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v172.json",
+    "sha256": "c3869a8104d09fee396c3dba2bfc7d55ae8823464e6642734e7de90f8b2dc98a",
+    "presentation_id": "PLATFORM-HONORS-CITATIONS-CONSISTENCY-20261205-v172"
+  },
+  "change_reason": "首页使用项目方提供的陈庆云院士彩色照片原文件，并更新图注。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "assets/chen-qingyun-color.png",
+      "sha256": "43a7cbceec242281c3380799fbbff9d89b7daaff066123ce48d037204ad209a5",
+      "bytes": 1648963
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "6b11de588ca9df8441e9a0fe44c3bb413c751aab83c507b4d902cb0136549241",
+      "old_bytes": 260721,
+      "new_sha256": "b43fef3689e8513e493755d65e38b9974bb45ac99998a41fa4ba7a920e21044f",
+      "new_bytes": 260753,
+      "edits": [
+        {
+          "old_offset": 22963,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "52ad1aa07edad1563be9d0bef6e58c7eb88079cd7e87e21e1a1feecb1a42bdaf",
+      "old_bytes": 25817,
+      "new_sha256": "40c21f51142369ac19857390c3ca11da4a9aed0b703663e05b3919c3c498dce1",
+      "new_bytes": 25955,
+      "edits": [
+        {
+          "old_offset": 8161,
+          "replacement": 1
+        },
+        {
+          "old_offset": 20833,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "sioc.jpg\" width=\"861\" height=\"1135\" alt=\"陈庆云院士肖像\" fetchpriority=\"high\" decoding=\"async\"></div><figcaption id=\"home-portrait-caption\">陈庆云院士<small class=\"portrait-lifespan\" aria-label=\"生卒日期：1929年1月25日至2023年3月2日\">（<time datetime=\"1929-01-25\">1929.1.25</time>—<time datetime=\"2023-03-02\">2023.3.2</time>）</small><small><a href=\"https://sioc.cas.cn/kxj/ml/cqy/\">图片来源：上海有机所",
+      "new": "color.png\" width=\"861\" height=\"1135\" alt=\"陈庆云院士肖像\" fetchpriority=\"high\" decoding=\"async\"></div><figcaption id=\"home-portrait-caption\">陈庆云院士<small class=\"portrait-lifespan\" aria-label=\"生卒日期：1929年1月25日至2023年3月2日\">（<time datetime=\"1929-01-25\">1929.1.25</time>—<time datetime=\"2023-03-02\">2023.3.2</time>）</small><small>彩色照片由项目方提供 · <a href=\"https://sioc.cas.cn/kxj/ml/cqy/\">上海有机所院士资料"
+    },
+    {
+      "old": "",
+      "new": "import home_color_portrait_publication as home_color_portrait\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_color_portrait, home_color_portrait.V172_ADDITIONS)"
+    }
+  ]
+}
