@@ -1,0 +1,250 @@
+{
+  "schema_version": "166.0",
+  "presentation_id": "PLATFORM-CONTEMPORARY-EXTENSIONS-ARCHIVE-20261205-v166",
+  "publication_kind": "contemporary_extensions_archive",
+  "previous_presentation_commit": "6025f2c239399183d48772d0a30205187cee670f",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html",
+    "achievements/citations/index.html",
+    "achievements/citations/international/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v165.json",
+    "sha256": "2d1a1b62eef47de8539781e13a0192332ec0a49a5c55315a31d471fe2f4b4eb6",
+    "presentation_id": "PLATFORM-HOME-HONORS-FIVE-SECTIONS-20261205-v165"
+  },
+  "change_reason": "独立呈现当代引证与跨界拓展的26篇核验记录，首页和成果汇总页保留四篇精选，旧引证锚点跳转至新位置，OpenAlex样本保留原入口。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "achievements/citations/extensions/index.html",
+      "sha256": "859aff02403ba1463c06ca9975114ffbd0062c6f4aaee682ee5c72b6a376763c",
+      "bytes": 37472
+    },
+    {
+      "path": "achievements/citations/record-archive.css",
+      "sha256": "d01e27f932915d604a0ad8226655c890504a3f57555b16bfd27ac6dc26dad6c3",
+      "bytes": 2773
+    },
+    {
+      "path": "achievements/citations/record-archive.js",
+      "sha256": "18728853bc78439bbabb847f3cc63b9f9f604aa24ae947892cfb122026b38c6e",
+      "bytes": 1103
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "8344e6d890c06edc6ead7c6555e5548852136571b8606e83496fd75efa33152b",
+      "old_bytes": 261821,
+      "new_sha256": "70909de8cc999e405b8d9fcbdb90d38d3737cc58b00aa870ff38b92eb312d6d1",
+      "new_bytes": 261589,
+      "edits": [
+        {
+          "old_offset": 50863,
+          "replacement": 0
+        },
+        {
+          "old_offset": 52041,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "d4f645ea8b9838beb92c34fb960afdf347d03790be0b46d9f7245f001548a86a",
+      "old_bytes": 69443,
+      "new_sha256": "1dfe48a0be3355de4751d91d5303d96d9b6eaa2670f7f1a6214778f5c34bf295",
+      "new_bytes": 69141,
+      "edits": [
+        {
+          "old_offset": 22175,
+          "replacement": 2
+        },
+        {
+          "old_offset": 23358,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/index.html",
+      "old_sha256": "544611470c7ac5280dfccffe644b3c973c0c2d5d950a94c33b054619092734ce",
+      "old_bytes": 416736,
+      "new_sha256": "2c6611dbcc7e712fdfefd63196c177f82aa11025c56b613c21a11d17957d4538",
+      "new_bytes": 406283,
+      "edits": [
+        {
+          "old_offset": 4605,
+          "replacement": 4
+        },
+        {
+          "old_offset": 4699,
+          "replacement": 5
+        },
+        {
+          "old_offset": 14696,
+          "replacement": 6
+        },
+        {
+          "old_offset": 19277,
+          "replacement": 7
+        },
+        {
+          "old_offset": 27083,
+          "replacement": 8
+        },
+        {
+          "old_offset": 27310,
+          "replacement": 9
+        },
+        {
+          "old_offset": 27386,
+          "replacement": 10
+        },
+        {
+          "old_offset": 27636,
+          "replacement": 11
+        },
+        {
+          "old_offset": 30870,
+          "replacement": 12
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/international/index.html",
+      "old_sha256": "c933a505daef8f967455e84b8cfb3666369b7c3bfb9d1957cd941d6dee7a3cf7",
+      "old_bytes": 30312,
+      "new_sha256": "f67bb238d3303ac2047f28623ee957491e03b8ed6e0feda14fabd818763e2e71",
+      "new_bytes": 26553,
+      "edits": [
+        {
+          "old_offset": 385,
+          "replacement": 13
+        },
+        {
+          "old_offset": 4113,
+          "replacement": 14
+        },
+        {
+          "old_offset": 4744,
+          "replacement": 15
+        },
+        {
+          "old_offset": 5500,
+          "replacement": 16
+        },
+        {
+          "old_offset": 29180,
+          "replacement": 17
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "c6611bdb6934caa3253d1abb5017e65279485bab18dfdbdceb2eb46052eb8705",
+      "old_bytes": 24616,
+      "new_sha256": "c4a57d1867f28e0f34ce3899412a3a581e4525519678c1bbeed071013572c21b",
+      "new_bytes": 24802,
+      "edits": [
+        {
+          "old_offset": 7621,
+          "replacement": 18
+        },
+        {
+          "old_offset": 19655,
+          "replacement": 19
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "及合作者的 <a href=\"topics/fluoroporphyrins/index.html#ref-a08-sugimura2022\">20π 异卟啉研究</a>为参照，讨论大环结构与芳香性的关系。</li>\n          <li>2024 年，辉瑞团队报道相关游离酸用于<a href=\"topics/chen-reagent/index.html#ref-cq-r22\">含氟脯氨酸衍生物的工艺放大</a>。2025 年，首尔大学团队用<a href=\"achievements/citations/index.html#nucleoside\">陈试剂修饰核苷糖环</a>。</li>\n          <li>2026 年，Sarker 等在 <em lang=\"en\">ACS Omega</em> 讨论<a href=\"topics/single-electron-transfer/index.html#a07-recent-citations\">卤键复合物的光致电子转移</a>，并引用陈庆云及合作者 1992、1993 年的光反应研究。</li>\n          <li>2026 年，卡尔斯鲁厄理工学院等团队用陈试剂（MFSDA）作<a href=\"achievements/citations/index.html#battery\">锂金属电池电解液添加剂</a>。Peng 等在 <em lang=\"en\">Angew. Chem.</em> 的<a href=\"topics/fluoroporphyrins/index.html#ref-a08-peng2026\">钠基双离子储能论文</a>引述了 2007 年的 20π 大环研究",
+      "new": "等人的 <a href=\"achievements/citations/extensions/index.html#sugimura-2022\">20π 非芳香异卟啉</a>为对照，研究新制备的氰基化反芳香异卟啉。</li>\n          <li>2024 年，基因泰克团队在 <a href=\"achievements/citations/extensions/index.html#shen-divarasib-2024\">Divarasib 中间体首代工艺</a>中使用陈试剂。后续放大采用改进的三步路线。</li>\n          <li>2026 年，Sarker 等研究<a href=\"achievements/citations/extensions/index.html#sarker-2026\">卤键复合物的光致电子转移</a>，在引言回顾陈庆云团队 1992、1993 年的光反应工作。</li>\n          <li>2026 年，南昌大学与卡尔斯鲁厄理工学院等机构的合作团队将甲酯 MFSDA 用作<a href=\"achievements/citations/extensions/index.html#battery\">锂金属电池电解液添加剂</a>"
+    },
+    {
+      "old": "index.html#extensions\">查看当代引证与跨界拓展",
+      "new": "extensions/index.html\">查看更多引证与拓展（共 26 篇）"
+    },
+    {
+      "old": "及合作者的 <a href=\"../topics/fluoroporphyrins/index.html#ref-a08-sugimura2022\">20π 异卟啉研究</a>为参照，讨论大环结构与芳香性的关系。</li>\n          <li>2024 年，辉瑞团队报道相关游离酸用于<a href=\"../topics/chen-reagent/index.html#ref-cq-r22\">含氟脯氨酸衍生物的工艺放大</a>。2025 年，首尔大学团队用<a href=\"../achievements/citations/index.html#nucleoside\">陈试剂修饰核苷糖环</a>。</li>\n          <li>2026 年，Sarker 等在 <em lang=\"en\">ACS Omega</em> 讨论<a href=\"../topics/single-electron-transfer/index.html#a07-recent-citations\">卤键复合物的光致电子转移</a>，并引用陈庆云及合作者 1992、1993 年的光反应研究。</li>\n          <li>2026 年，卡尔斯鲁厄理工学院等团队用陈试剂（MFSDA）作<a href=\"../achievements/citations/index.html#battery\">锂金属电池电解液添加剂</a>。Peng 等在 <em lang=\"en\">Angew. Chem.</em> 的<a href=\"../topics/fluoroporphyrins/index.html#ref-a08-peng2026\">钠基双离子储能论文</a>引述了 2007 年的 20π 大环研究",
+      "new": "等人的 <a href=\"citations/extensions/index.html#sugimura-2022\">20π 非芳香异卟啉</a>为对照，研究新制备的氰基化反芳香异卟啉。</li>\n          <li>2024 年，基因泰克团队在 <a href=\"citations/extensions/index.html#shen-divarasib-2024\">Divarasib 中间体首代工艺</a>中使用陈试剂。后续放大采用改进的三步路线。</li>\n          <li>2026 年，Sarker 等研究<a href=\"citations/extensions/index.html#sarker-2026\">卤键复合物的光致电子转移</a>，在引言回顾陈庆云团队 1992、1993 年的光反应工作。</li>\n          <li>2026 年，南昌大学与卡尔斯鲁厄理工学院等机构的合作团队将甲酯 MFSDA 用作<a href=\"citations/extensions/index.html#battery\">锂金属电池电解液添加剂</a>"
+    },
+    {
+      "old": "index.html#extensions\">查看当代引证与跨界拓展",
+      "new": "extensions/index.html\">查看更多引证与拓展（共 26 篇）"
+    },
+    {
+      "old": "",
+      "new": "      <a href=\"extensions/index.html\">当代引证与跨界拓展</a>\n"
+    },
+    {
+      "old": "extensions\">当代引证与跨界拓展",
+      "new": "archive\">OpenAlex 施引样本"
+    },
+    {
+      "old": "",
+      "new": "    <section id=\"extensions\" class=\"archive-section\" aria-labelledby=\"extension-title\">\n      <h2 id=\"extension-title\">当代引证与跨界拓展</h2>\n      <p>专页已核验收录 26 篇，分条呈现后续引证、试剂与化合物应用及其原文出处。</p>\n      <p><a href=\"extensions/index.html\">查看完整引证与拓展档案 →</a></p>\n      <details>\n        <summary>通过旧条目查找新位置</summary>\n        <ul id=\"extension-records\" class=\"citation-list\">\n          <li id=\"science-2010\"><a href=\"extensions/index.html#science-2010\">2010 · Cho 等 · Science</a></li>\n          <li id=\"science-2018\"><a href=\"extensions/index.html#science-2018\">2018 · Le 等 · Science</a></li>\n          <li id=\"nucleoside\"><a href=\"extensions/index.html#nucleoside\">2025 · Song 等 · 核苷糖环修饰</a></li>\n          <li id=\"battery\"><a href=\"extensions/index.html#battery\">2026 · Li 等 · 锂金属电池的甲酯添加剂</a></li>\n        </ul>\n      </details>\n    </section>\n"
+    },
+    {
+      "old": "extensions\" class=\"archive-section\" aria-labelledby=\"extensions-title\">\n      <h2 id=\"extensions-title\">当代引证与跨界拓展</h2>\n      <p class=\"chapter-shortcut\"><a href=\"#archive\">筛选施引记录与下载 CSV ↓</a></p>\n      <ul id=\"extension-records\" class=\"citation-list\">\n        <li id=\"science-2010\"><strong>2010 · Cho 等 · Science</strong><p>MIT 的 Cho 等在作者稿第 1 页回顾铜介导的卤代芳烃三氟甲基化，陈庆云与吴生文的 1989 年论文列为第 4 页文献 13。Cho 等自己报道的是氯代芳烃的钯催化三氟甲基化，使用三氟甲基硅烷。</p><p class=\"muted\">正文背景引证 · <a href=\"https://dspace.mit.edu/handle/1721.1/79819\" target=\"_blank\" rel=\"noopener noreferrer\">麻省理工学院作者稿入口 ↗</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3005208/\" target=\"_blank\" rel=\"noopener noreferrer\">PMC 开放作者稿 ↗</a> · <a href=\"https://doi.org/10.1126/science.1190524\" target=\"_blank\" rel=\"noopener noreferrer\">出版商入口 ↗</a></p></li>\n        <li id=\"science-2018\"><strong>2018 · Le 等 · Science</strong><p>普林斯顿大学的 Le 等从第 1011 页回顾卤代芳烃的铜催化三氟甲基化，第 1014 页文献 26 是陈庆云与吴生文的 1989 年原作。Le 等报告的是溴代芳烃的铜与光氧化还原双催化，使用亲电三氟甲基化试剂。</p><p class=\"muted\">正文背景引证 · <a href=\"https://macmillan.princeton.edu/wp-content/uploads/A-radical-approach-to-the-copper-oxidative-addition-problem.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">正文第 1011 页 ↗</a> · <a href=\"https://macmillan.princeton.edu/wp-content/uploads/A-radical-approach-to-the-copper-oxidative-addition-problem.pdf#page=5\" target=\"_blank\" rel=\"noopener noreferrer\">文献 26 第 1014 页 ↗</a> · <a href=\"https://doi.org/10.1126/science.aat4133\" target=\"_blank\" rel=\"noopener noreferrer\">出版商入口 ↗</a></p></li>\n        <li><strong>2022 · Sugimura 等 · 20π 大环对照</strong><p>大阪大学团队在研究氰基化 20π 反芳香异卟啉时，将陈庆云团队 2007、2009 年的工作作为大环变形与芳香性关系的参照。</p><p class=\"muted\">作者稿正文与参考文献 · <a href=\"https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/62abd3d5eb1f0cc5588bbe49/original/20-antiaromatic-isophlorins-without-metallation-or-core-modification.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">ChemRxiv 作者稿引言（PDF 第 1 页）↗</a> · <a href=\"https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/62abd3d5eb1f0cc5588bbe49/original/20-antiaromatic-isophlorins-without-metallation-or-core-modification.pdf#page=5\" target=\"_blank\" rel=\"noopener noreferrer\">文献 3、4（PDF 第 5 页）↗</a> · <a href=\"https://resou.osaka-u.ac.jp/ja/research/2022/20221004_1\" target=\"_blank\" rel=\"noopener noreferrer\">大阪大学研究报道 ↗</a></p></li>\n        <li><strong>2024 · Cabrera 等 · 含氟脯氨酸衍生物工艺</strong><p>辉瑞团队在一条二氟甲氧基衍生物路线中使用氟磺酰二氟乙酸。摘要报告了该研究的多公斤级工艺放大。</p><p class=\"muted\">公开摘要核对，相关游离酸 · <a href=\"https://hero.epa.gov/reference/13080941/\" target=\"_blank\" rel=\"noopener noreferrer\">美国 EPA 文献库所载摘要 ↗</a> · <a href=\"https://doi.org/10.1021/acs.oprd.3c00493\" target=\"_blank\" rel=\"noopener noreferrer\">原论文入口 ↗</a></p></li>\n        <li id=\"nucleoside\"><strong>2025 · Song 等 · 核苷糖环修饰</strong><p>该文报告采用陈试剂，在核苷糖环骨架上引入三氟甲基。</p><p class=\"muted\">公开摘要核对，实际采用 · <a href=\"https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/\" target=\"_blank\" rel=\"noopener noreferrer\">首尔大学题录与摘要 ↗</a></p></li>\n        <li><strong>2026 · Sarker 等 · 光致电子转移</strong><p>引言回顾卤键复合物的光致电子转移，文献 17 引用 1993 年原作，文献 18 引用 1992 年原作。</p><p class=\"muted\">正文与文献表已核 · <a href=\"../../topics/single-electron-transfer/index.html#a07-recent-citations\">单电子转移专题的引据与出处</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC13280914/\" target=\"_blank\" rel=\"noopener noreferrer\">PMC 开放全文（引言与参考文献 17、18）↗</a> · <a href=\"https://pubs.acs.org/doi/10.1021/acsomega.6c01044\" target=\"_blank\" rel=\"noopener noreferrer\">ACS 期刊入口 ↗</a></p></li>\n        <li id=\"battery\"><strong>2026 · Li 等 · 锂金属电池的甲酯添加剂</strong><p>后续团队把氟磺酰二氟乙酸甲酯用作电解液添加剂，文中缩写为 MDFSA。该条登记的是分子与用途的关系。</p><p class=\"muted\">公开摘要核对，同一分子的后续用途 · <a href=\"https://publikationen.bibliothek.kit.edu/1000197061\" target=\"_blank\" rel=\"noopener noreferrer\">KIT 机构题录与摘要 ↗</a> · <a href=\"https://pubs.acs.org/aamick/article/18/35/47565/5328342/Fluorosulfonyl-Additive-Reinforced-Interphases-for\" target=\"_blank\" rel=\"noopener noreferrer\">ACS 期刊题录 ↗</a></p></li>\n        <li><strong>2026 · Peng 等 · 卟啉结构与钠基双离子储能</strong><p>文献 31 著录刘超、沈冬梅、陈庆云 2007 年的研究。正文引用语境仍待取得。</p><p class=\"muted\">参考文献关系已核 · <a href=\"../../topics/fluoroporphyrins/index.html#ref-a08-peng2026\">氟烷基卟啉专题的引证说明</a> · <a href=\"https://onlinelibrary.wiley.com/doi/10.1002/anie.5985645\" target=\"_blank\" rel=\"noopener noreferrer\">期刊题录与参考文献 31 ↗</a></p></li>\n      </ul>\n      <section id=\"archive\" class=\"chapter-subsection\" aria-labelledby=\"archive-title\">\n        <h3 id=\"archive-title\">OpenAlex 施引样本索引</h3>\n        <p>以下为所选 12 篇代表性原作在 OpenAlex 中的部分施引样本索引，仅作文献线索检索与 CSV 复核之用，不作为陈庆云院士全生涯论文的总被引统计。</p>\n        <p class=\"muted\">索引按出版年份从早到晚显示收录的引文关系。上方精选另外标明核对到的证据范围。近年复核、工艺和跨界用途归各项研究原作者。</p>\n        <p class=\"muted\">索引整理于 2026 年 12 月 2 日。按 DOI 后缀、年份和被引原作合并《德国应用化学》的对应德英版本，机构稿与期刊版可能分别收录。期刊筛选依据可识别的 DOI。</p>\n        <p><a class=\"citation-download\" href=\"citing-works.csv\" download=\"citing-works.csv\">下载原始 OpenAlex 样本（CSV）</a></p>\n        <div class=\"filters\">\n          <label>成果线 <select id=\"line-filter\"><option value=\"\">全部成果线</option></select></label>\n          <label>出版年 <select id=\"year-filter\"><option value=\"\">全部年份</option></select></label>\n          <label>期刊 <select id=\"journal-filter\"><option value=\"\">全部期刊</option></select></label>\n          <label>文献类型 <select id=\"type-filter\"><option value=\"\">全部类型</option></select></label>\n          <label>题名或 DOI <input id=\"query-filter\" type=\"search\" placeholder=\"例如 isophlorin 或 10.1039\"></label>\n        </div>\n        <p id=\"filter-results\" class=\"muted\" role=\"status\" aria-live=\"polite\"></p>\n        <ol id=\"archive-records\" class=\"citation-list\"></ol>\n        <button id=\"show-more\" type=\"button\" hidden>显示更多记录</button>\n        <noscript><p>筛选需要 JavaScript。原始 CSV 可直接下载。</p></noscript>\n        <p class=\"citation-back\"><a href=\"#citations-title\">↑ 返回本页目录</a></p>\n      </section",
+      "new": "archive\" class=\"archive-section\" aria-labelledby=\"archive-title\">\n      <h2 id=\"archive-title\">OpenAlex 施引样本索引</h2>\n      <p>以下为所选 12 篇代表性原作在 OpenAlex 中的部分施引样本索引，仅作文献线索检索与 CSV 复核之用，不作为陈庆云院士全生涯论文的总被引统计。</p>\n      <p class=\"muted\">索引按出版年份从早到晚显示收录的引文关系。<a href=\"extensions/index.html\">当代引证与跨界拓展</a>专页另行呈现逐条核验的证据。近年复核、工艺和跨界用途归各项研究原作者。</p>\n      <p class=\"muted\">索引整理于 2026 年 12 月 2 日。按 DOI 后缀、年份和被引原作合并《德国应用化学》的对应德英版本，机构稿与期刊版可能分别收录。期刊筛选依据可识别的 DOI。</p>\n      <p><a class=\"citation-download\" href=\"citing-works.csv\" download=\"citing-works.csv\">下载原始 OpenAlex 样本（CSV）</a></p>\n      <div class=\"filters\">\n        <label>成果线 <select id=\"line-filter\"><option value=\"\">全部成果线</option></select></label>\n        <label>出版年 <select id=\"year-filter\"><option value=\"\">全部年份</option></select></label>\n        <label>期刊 <select id=\"journal-filter\"><option value=\"\">全部期刊</option></select></label>\n        <label>文献类型 <select id=\"type-filter\"><option value=\"\">全部类型</option></select></label>\n        <label>题名或 DOI <input id=\"query-filter\" type=\"search\" placeholder=\"例如 isophlorin 或 10.1039\"></label>\n      </div>\n      <p id=\"filter-results\" class=\"muted\" role=\"status\" aria-live=\"polite\"></p>\n      <ol id=\"archive-records\" class=\"citation-list\"></ol>\n      <button id=\"show-more\" type=\"button\" hidden>显示更多记录</button>\n      <noscript><p>筛选需要 JavaScript。原始 CSV 可直接下载。</p></noscript>\n      <p class=\"citation-back\"><a href=\"#citations-title\">↑ 返回本页目录</a></p"
+    },
+    {
+      "old": "internationalSection = document.getElementById(\"international\");\nconst movedFragments = new Set([internationalSection.id,\n  ...[...internationalSection.querySelectorAll(\"[id]\")].map(element => element.id)]);",
+      "new": "recordPages = new Map();\nfor (const [id, page] of [\n  [\"international\", \"international/index.html\"],\n  [\"extensions\", \"extensions/index.html\"],\n]) {\n  const section = document.getElementById(id);\n  for (const item of [section, ...section.querySelectorAll(\"[id]\")]) {\n    recordPages.set(item.id, page);\n  }\n}"
+    },
+    {
+      "old": "International",
+      "new": ""
+    },
+    {
+      "old": "if (!movedFragments.has(fragment)) return;\n  const destination = new URL(\"international/index.html\"",
+      "new": "const page = recordPages.get(fragment);\n  if (!page) return;\n  const destination = new URL(page"
+    },
+    {
+      "old": "InternationalRecord);\nopenMovedInternational",
+      "new": "Record);\nopenMoved"
+    },
+    {
+      "old": "extensions\":[{\"year\":2010,\"line\":\"A06\",\"title\":\"Cho 等 · Science\",\"evidence_scope\":\"citation_context_checked\",\"evidence_label\":\"正文背景引证\",\"note\":\"MIT 的 Cho 等在作者稿第 1 页回顾铜介导的卤代芳烃三氟甲基化，陈庆云与吴生文的 1989 年论文列为第 4 页文献 13。Cho 等自己报道的是氯代芳烃的钯催化三氟甲基化，使用三氟甲基硅烷。\",\"sources\":[{\"label\":\"麻省理工学院作者稿入口\",\"url\":\"https://dspace.mit.edu/handle/1721.1/79819\"},{\"label\":\"PMC 开放作者稿\",\"url\":\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3005208/\"},{\"label\":\"出版商入口\",\"url\":\"https://doi.org/10.1126/science.1190524\"}],\"doi\":\"10.1126/science.1190524\",\"archive_id\":\"https://doi.org/10.1126/science.1190524\",\"anchor\":\"science-2010\"},{\"year\":2018,\"line\":\"A06\",\"title\":\"Le 等 · Science\",\"evidence_scope\":\"citation_context_checked\",\"evidence_label\":\"正文背景引证\",\"note\":\"普林斯顿大学的 Le 等从第 1011 页回顾卤代芳烃的铜催化三氟甲基化，第 1014 页文献 26 是陈庆云与吴生文的 1989 年原作。Le 等报告的是溴代芳烃的铜与光氧化还原双催化，使用亲电三氟甲基化试剂。\",\"sources\":[{\"label\":\"正文第 1011 页\",\"url\":\"https://macmillan.princeton.edu/wp-content/uploads/A-radical-approach-to-the-copper-oxidative-addition-problem.pdf#page=2\"},{\"label\":\"文献 26 第 1014 页\",\"url\":\"https://macmillan.princeton.edu/wp-content/uploads/A-radical-approach-to-the-copper-oxidative-addition-problem.pdf#page=5\"},{\"label\":\"出版商入口\",\"url\":\"https://doi.org/10.1126/science.aat4133\"}],\"doi\":\"10.1126/science.aat4133\",\"archive_id\":\"https://doi.org/10.1126/science.aat4133\",\"anchor\":\"science-2018\"},{\"year\":2022,\"line\":\"A08\",\"title\":\"Sugimura 等 · 20π 大环对照\",\"evidence_scope\":\"citation_context_checked\",\"evidence_label\":\"作者稿正文与参考文献\",\"note\":\"大阪大学团队在研究氰基化 20π 反芳香异卟啉时，将陈庆云团队 2007、2009 年的工作作为大环变形与芳香性关系的参照。\",\"sources\":[{\"label\":\"ChemRxiv 作者稿引言（PDF 第 1 页）\",\"url\":\"https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/62abd3d5eb1f0cc5588bbe49/original/20-antiaromatic-isophlorins-without-metallation-or-core-modification.pdf#page=1\"},{\"label\":\"文献 3、4（PDF 第 5 页）\",\"url\":\"https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/62abd3d5eb1f0cc5588bbe49/original/20-antiaromatic-isophlorins-without-metallation-or-core-modification.pdf#page=5\"},{\"label\":\"大阪大学研究报道\",\"url\":\"https://resou.osaka-u.ac.jp/ja/research/2022/20221004_1\"}],\"doi\":\"10.1002/ejoc.202200747\",\"archive_id\":\"https://doi.org/10.1002/ejoc.202200747\"},{\"year\":2024,\"line\":\"A06\",\"title\":\"Cabrera 等 · 含氟脯氨酸衍生物工艺\",\"evidence_scope\":\"abstract_checked\",\"evidence_label\":\"公开摘要核对，相关游离酸\",\"note\":\"辉瑞团队在一条二氟甲氧基衍生物路线中使用氟磺酰二氟乙酸。摘要报告了该研究的多公斤级工艺放大。\",\"sources\":[{\"label\":\"美国 EPA 文献库所载摘要\",\"url\":\"https://hero.epa.gov/reference/13080941/\"},{\"label\":\"原论文入口\",\"url\":\"https://doi.org/10.1021/acs.oprd.3c00493\"}],\"doi\":\"10.1021/acs.oprd.3c00493\"},{\"year\":2025,\"line\":\"A06\",\"title\":\"Song 等 · 核苷糖环修饰\",\"evidence_scope\":\"abstract_checked\",\"evidence_label\":\"公开摘要核对，实际采用\",\"note\":\"该文报告采用陈试剂，在核苷糖环骨架上引入三氟甲基。\",\"sources\":[{\"label\":\"首尔大学题录与摘要\",\"url\":\"https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/\"}],\"doi\":\"10.1021/acs.orglett.5c00325\",\"archive_id\":\"https://doi.org/10.1021/acs.orglett.5c00325\",\"anchor\":\"nucleoside\"},{\"year\":2026,\"line\":\"A07\",\"title\":\"Sarker 等 · 光致电子转移\",\"evidence_scope\":\"citation_context_checked\",\"evidence_label\":\"正文与文献表已核\",\"note\":\"引言回顾卤键复合物的光致电子转移，文献 17 引用 1993 年原作，文献 18 引用 1992 年原作。\",\"sources\":[{\"label\":\"单电子转移专题的引据与出处\",\"url\":\"../../topics/single-electron-transfer/index.html#a07-recent-citations\"},{\"label\":\"PMC 开放全文（引言与参考文献 17、18）\",\"url\":\"https://pmc.ncbi.nlm.nih.gov/articles/PMC13280914/\"},{\"label\":\"ACS 期刊入口\",\"url\":\"https://pubs.acs.org/doi/10.1021/acsomega.6c01044\"}],\"doi\":\"10.1021/acsomega.6c01044\",\"archive_id\":\"https://doi.org/10.1021/acsomega.6c01044\"},{\"year\":2026,\"line\":\"A06\",\"title\":\"Li 等 · 锂金属电池的甲酯添加剂\",\"evidence_scope\":\"abstract_checked\",\"evidence_label\":\"公开摘要核对，同一分子的后续用途\",\"note\":\"后续团队把氟磺酰二氟乙酸甲酯用作电解液添加剂，文中缩写为 MDFSA。该条登记的是分子与用途的关系。\",\"sources\":[{\"label\":\"KIT 机构题录与摘要\",\"url\":\"https://publikationen.bibliothek.kit.edu/1000197061\"},{\"label\":\"ACS 期刊题录\",\"url\":\"https://pubs.acs.org/aamick/article/18/35/47565/5328342/Fluorosulfonyl-Additive-Reinforced-Interphases-for\"}],\"doi\":\"10.1021/acsami.6c07324\",\"anchor\":\"battery\"},{\"year\":2026,\"line\":\"A08\",\"title\":\"Peng 等 · 卟啉结构与钠基双离子储能\",\"evidence_scope\":\"bibliography_checked\",\"evidence_label\":\"参考文献关系已核\",\"note\":\"文献 31 著录刘超、沈冬梅、陈庆云 2007 年的研究。正文引用语境仍待取得。\",\"sources\":[{\"label\":\"氟烷基卟啉专题的引证说明\",\"url\":\"../../topics/fluoroporphyrins/index.html#ref-a08-peng2026\"},{\"label\":\"期刊题录与参考文献 31\",\"url\":\"https://onlinelibrary.wiley.com/doi/10.1002/anie.5985645\"}],\"doi\":\"10.1002/anie.5985645\",\"archive_id\":\"https://doi.org/10.1002/anie.5985645\"}],\"",
+      "new": ""
+    },
+    {
+      "old": "style>\n:root {\n  color-scheme: light;\n  --ink: #142928;\n  --muted: #46625f;\n  --paper: #f4f3ed;\n  --surface: #fffdf9;\n  --wash: #eaf2ed;\n  --line: #cbdad2;\n  --green: #12665b;\n  font-family: \"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", system-ui, sans-serif;\n  color: var(--ink);\n  background: var(--paper);\n  line-height: 1.7;\n}\n* { box-sizing: border-box; }\nbody { margin: 0; }\nmain { max-width: 70rem; margin-inline: auto; padding: clamp(.75rem, 3vw, 2.25rem); }\na { color: var(--green); text-underline-offset: .2em; }\na:focus-visible, button:focus-visible { outline: .15rem solid var(--green); outline-offset: .15rem; }\nh1, h2, h3 { line-height: 1.35; }\nh1 { font-size: clamp(1.7rem, 4vw, 2.5rem); margin: .85rem 0 .7rem; }\nh2 { font-size: clamp(1.2rem, 2vw, 1.55rem); margin: 0 0 .6rem; }\nh3 { font-size: 1.06rem; margin: 0 0 .35rem; }\np { margin: 0 0 .7rem; }\n[id] { scroll-margin-block-start: 1rem; }\n[hidden] { display: none !important; }\n\n.panel {\n  background: var(--surface);\n  border: 1px solid var(--line);\n  border-block-start: .25rem solid var(--green);\n  border-radius: .65rem;\n  padding: clamp(1rem, 3vw, 2.1rem);\n}\n.breadcrumb, .chapter-nav, .filters, .source-links {\n  display: flex;\n  flex-wrap: wrap;\n  gap: .4rem .8rem;\n}\n.breadcrumb { color: var(--muted); font-size: .875rem; }\n.chapter-nav {\n  flex-wrap: nowrap;\n  overflow-x: auto;\n  padding: .25rem .25rem .7rem;\n  margin-block: 1rem;\n}\n.chapter-nav a, .chapter-nav [aria-current] {\n  border: 1px solid var(--line);\n  border-radius: .45rem;\n  padding: .4rem .65rem;\n  white-space: nowrap;\n}\n.chapter-nav [aria-current], .filters button[aria-pressed=\"true\"] {\n  background: var(--green);\n  border-color: var(--green);\n  color: white;\n}\n.archive-intro { max-width: 52rem; }\n.evidence, .muted { color: var(--muted); }\n.filters { padding-block: .35rem; }\n.filters button {\n  font: inherit;\n  font-size: .9rem;\n  color: var(--ink);\n  background: var(--surface);\n  border: 1px solid #9ab1a6;\n  border-radius: 999px;\n  min-height: 2.5rem;\n  padding: .3rem .75rem;\n  cursor: pointer;\n}\n#filter-count { margin-block: .45rem; }\n.records {\n  display: grid;\n  gap: .8rem;\n  padding: 0;\n  margin: .7rem 0 0;\n  list-style: none;\n}\n.records li {\n  overflow-wrap: anywhere;\n  background: var(--wash);\n  border: 1px solid var(--line);\n  border-inline-start: .2rem solid var(--green);\n  border-radius: .5rem;\n  padding: .85rem 1rem;\n}\n.records li:target { outline: 2px solid var(--green); outline-offset: 2px; }\n.record-meta { color: var(--muted); font-size: .875rem; margin-bottom: .3rem; font-weight: 650; }\n.evidence, .source-links { font-size: .9rem; }\n.source-links { gap: .2rem .9rem; }\n.archive-footer {\n  border-block-start: 1px solid var(--line);\n  margin-block-start: 1.2rem;\n  padding-block-start: 1rem;\n}\n  </style",
+      "new": "link rel=\"stylesheet\" href=\"../record-archive.css\">\n  <script defer src=\"../record-archive.js\"></script"
+    },
+    {
+      "old": "index.html#extensions",
+      "new": "extensions/index.html"
+    },
+    {
+      "old": "",
+      "new": "data-archive-filters "
+    },
+    {
+      "old": "",
+      "new": "data-archive-records "
+    },
+    {
+      "old": "<script>\nconst filters = document.querySelector(\"#review-filters\");\nconst choices = [...filters.querySelectorAll(\"button[data-filter]\")];\nconst entries = [...document.querySelectorAll(\"#international-records > li\")];\nconst status = document.querySelector(\"#filter-count\");\n\nfunction applyFilter(filter) {\n  let visible = 0;\n  for (const entry of entries) {\n    const matches = filter === \"all\" || entry.dataset.kind === filter\n      || entry.dataset.topics.split(\" \").includes(filter);\n    entry.hidden = !matches;\n    if (matches) visible++;\n  }\n  for (const button of choices) {\n    button.setAttribute(\"aria-pressed\", String(button.dataset.filter === filter));\n  }\n  status.textContent = filter === \"all\" ? \"\" : \"显示 \" + visible + \" 条记录。\";\n}\n\nfilters.hidden = false;\nfor (const button of choices) {\n  button.addEventListener(\"click\", () => applyFilter(button.dataset.filter));\n}\nwindow.addEventListener(\"hashchange\", () => {\n  const target = entries.find(entry => \"#\" + entry.id === window.location.hash);\n  if (target?.hidden) {\n    applyFilter(\"all\");\n    target.scrollIntoView();\n  }\n});\n</script>\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "import contemporary_extensions_archive_publication as contemporary_extensions_archive\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (contemporary_extensions_archive, contemporary_extensions_archive.V165_ADDITIONS)"
+    }
+  ]
+}
