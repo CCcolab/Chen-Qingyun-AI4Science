@@ -121,6 +121,7 @@ import home_international_citation_links_publication as home_international_citat
 import international_review_archive_publication as international_review_archive
 import home_honors_five_sections_publication as home_honors_five_sections
 import contemporary_extensions_archive_publication as contemporary_extensions_archive
+import awards_archive_publication as awards_archive
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -301,7 +302,8 @@ def _previous(root):
                  (home_international_citation_links, home_international_citation_links.V162_ADDITIONS),
                  (international_review_archive, international_review_archive.V163_ADDITIONS),
                  (home_honors_five_sections, home_honors_five_sections.V164_ADDITIONS),
-                 (contemporary_extensions_archive, contemporary_extensions_archive.V165_ADDITIONS))
+                 (contemporary_extensions_archive, contemporary_extensions_archive.V165_ADDITIONS),
+                 (awards_archive, awards_archive.V166_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
