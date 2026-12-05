@@ -1,0 +1,76 @@
+{
+  "schema_version": "170.0",
+  "presentation_id": "PLATFORM-BIOGRAPHY-PUBLICATIONS-LABELS-20261205-v170",
+  "publication_kind": "biography_publications_labels",
+  "previous_presentation_commit": "ad0a7dda9865b5b6b71e8924bb55681d4f025f97",
+  "changed_html_paths": [
+    "achievements/citations/publications/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v169.json",
+    "sha256": "fa1fcfafe75eda13faeaaa70dfb1fabf7d8d10bc14bdc68a9e25887c36e17c55",
+    "presentation_id": "PLATFORM-BIOGRAPHY-PUBLICATIONS-ARCHIVE-20261205-v169"
+  },
+  "change_reason": "用专题名称说明两条文献链接的落点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/achievements/citations/publications/index.html",
+      "old_sha256": "34301b44d3e29660afaa16bb98dba8f5552a49189b9820ad140af858f61c60c7",
+      "old_bytes": 21776,
+      "new_sha256": "dd682cc7e598ab301ae5e7bdc401221867d602514b2955f71e5fe9dba459e6eb",
+      "new_bytes": 21794,
+      "edits": [
+        {
+          "old_offset": 3822,
+          "replacement": 0
+        },
+        {
+          "old_offset": 11261,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "175884d80d4d097c22b698e9f48d9c5576bc05a0839a67b3811c65ddddffe5aa",
+      "old_bytes": 25303,
+      "new_sha256": "7a3bc8338df50ed33061b85bd7efadd56cdb70a2b34db81ddf2ee511cc7677b1",
+      "new_bytes": 25481,
+      "edits": [
+        {
+          "old_offset": 7925,
+          "replacement": 2
+        },
+        {
+          "old_offset": 20319,
+          "replacement": 3
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "A03 ",
+      "new": "全氟叔丁基"
+    },
+    {
+      "old": "A07 专题的 2001 年",
+      "new": "2001 年全氟烷基氯化物"
+    },
+    {
+      "old": "",
+      "new": "import biography_publications_labels_publication as biography_publications_labels\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (biography_publications_labels, biography_publications_labels.V169_ADDITIONS)"
+    }
+  ]
+}
