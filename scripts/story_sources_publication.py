@@ -129,6 +129,7 @@ import openalex_archive_overview_publication as openalex_archive_overview
 import honors_citations_consistency_publication as honors_citations_consistency
 import home_color_portrait_publication as home_color_portrait
 import home_color_portrait_caption_publication as home_color_portrait_caption
+import sioc_academic_achievements_publication as sioc_academic_achievements
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -317,7 +318,8 @@ def _previous(root):
                  (openalex_archive_overview, openalex_archive_overview.V170_ADDITIONS),
                  (honors_citations_consistency, honors_citations_consistency.V171_ADDITIONS),
                  (home_color_portrait, home_color_portrait.V172_ADDITIONS),
-                 (home_color_portrait_caption, home_color_portrait_caption.V173_ADDITIONS))
+                 (home_color_portrait_caption, home_color_portrait_caption.V173_ADDITIONS),
+                 (sioc_academic_achievements, sioc_academic_achievements.V174_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
