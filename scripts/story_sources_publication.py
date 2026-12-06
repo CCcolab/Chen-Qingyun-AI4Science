@@ -131,6 +131,7 @@ import home_color_portrait_publication as home_color_portrait
 import home_color_portrait_caption_publication as home_color_portrait_caption
 import sioc_academic_achievements_publication as sioc_academic_achievements
 import home_research_lines_diagram_publication as home_research_lines_diagram
+import home_research_lines_source_review_publication as home_research_lines_source_review
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -321,7 +322,8 @@ def _previous(root):
                  (home_color_portrait, home_color_portrait.V172_ADDITIONS),
                  (home_color_portrait_caption, home_color_portrait_caption.V173_ADDITIONS),
                  (sioc_academic_achievements, sioc_academic_achievements.V174_ADDITIONS),
-                 (home_research_lines_diagram, home_research_lines_diagram.V175_ADDITIONS))
+                 (home_research_lines_diagram, home_research_lines_diagram.V175_ADDITIONS),
+                 (home_research_lines_source_review, home_research_lines_source_review.V176_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
