@@ -143,6 +143,7 @@ import home_chem_publisher_note_publication as home_chem_publisher_note
 import home_chem_access_status_publication as home_chem_access_status
 import publications_chem_access_status_publication as publications_chem_access_status
 import site_chem_citation_access_publication as site_chem_citation_access
+import home_biography_chronicle_publication as home_biography_chronicle
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -345,7 +346,8 @@ def _previous(root):
                  (home_chem_publisher_note, home_chem_publisher_note.V184_ADDITIONS),
                  (home_chem_access_status, home_chem_access_status.V185_ADDITIONS),
                  (publications_chem_access_status, publications_chem_access_status.V186_ADDITIONS),
-                 (site_chem_citation_access, site_chem_citation_access.V187_ADDITIONS))
+                 (site_chem_citation_access, site_chem_citation_access.V187_ADDITIONS),
+                 (home_biography_chronicle, home_biography_chronicle.V188_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

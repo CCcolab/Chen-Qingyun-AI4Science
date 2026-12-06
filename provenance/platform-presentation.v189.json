@@ -1,0 +1,156 @@
+{
+  "schema_version": "189.0",
+  "presentation_id": "PLATFORM-HOME-BIOGRAPHY-CHRONICLE-20261206-v189",
+  "publication_kind": "home_biography_chronicle",
+  "previous_presentation_commit": "73b97e7db1e97c30b39f219ec702b41eb2d27032",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v188.json",
+    "sha256": "890e9a62aff20b56918e271bac63a28d959bd7c439808e25487dc533e5967e3f",
+    "presentation_id": "PLATFORM-SITE-CHEM-CITATION-ACCESS-20261206-v188"
+  },
+  "change_reason": "将首页生平年表改为四个可切换阶段和完整年表视图，保留 34 条纪年、传承内容与旧锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "93e274e4248e94fc5a15d7d2c0e446647388d47765f741fe5e23e0a746c48abc",
+      "old_bytes": 330775,
+      "new_sha256": "66a8564e51a0730bc3e9c765518c758ef8d49b33389462a78037cf9562a3f4b0",
+      "new_bytes": 337743,
+      "edits": [
+        {
+          "old_offset": 5386,
+          "replacement": 0
+        },
+        {
+          "old_offset": 10711,
+          "replacement": 1
+        },
+        {
+          "old_offset": 11104,
+          "replacement": 2
+        },
+        {
+          "old_offset": 11877,
+          "replacement": 3
+        },
+        {
+          "old_offset": 15409,
+          "replacement": 4
+        },
+        {
+          "old_offset": 85536,
+          "replacement": 5
+        },
+        {
+          "old_offset": 85657,
+          "replacement": 6
+        },
+        {
+          "old_offset": 85775,
+          "replacement": 7
+        },
+        {
+          "old_offset": 87088,
+          "replacement": 8
+        },
+        {
+          "old_offset": 88654,
+          "replacement": 9
+        },
+        {
+          "old_offset": 92184,
+          "replacement": 10
+        },
+        {
+          "old_offset": 95602,
+          "replacement": 11
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "c21e709a0c9fe4d7a9c5b5f4bfb6882828724f2ebe0377561f00f5c6d11e0313",
+      "old_bytes": 28373,
+      "new_sha256": "c2fcf167618505a580a1bec134654b231783c41f215c5b585dc675ec327504ea",
+      "new_bytes": 28531,
+      "edits": [
+        {
+          "old_offset": 9327,
+          "replacement": 12
+        },
+        {
+          "old_offset": 23389,
+          "replacement": 13
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "biography-grid,.home-heritage-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.major-achievement-card,.home-biography-phase",
+      "new": "heritage-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.major-achievement-card"
+    },
+    {
+      "old": "grid{align-items:stretch;margin:0;padding:0;list-style:none}\n.home-biography-phase{display:flex;flex-direction:column}\n.home-biography-phase .home-biography-period,",
+      "new": "chronicle{border:1px solid #cedbd0;border-radius:12px;background:#fcfbf5}\n.home-biography-controls{padding:.7rem clamp(.7rem,2vw,1.35rem) .48rem;border-radius:11px 11px 0 0;background:#153b37;color:#fffefa}\n.home-biography-controls[hidden],.home-biography-phase[hidden]{display:none}\n.home-biography-chapters{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.35rem}\n.home-biography-chapters::before{position:absolute;inset-inline:12.5%;bottom:.62rem;height:1px;background:#87a79b;content:\"\"}\n.home-biography-chapters button{position:relative;display:grid;justify-items:center;gap:.08rem;min-width:0;min-height:64px;padding:.5rem .25rem 0;border:0;border-radius:6px;background:transparent;color:#e4eee8;cursor:pointer;line-height:1.4}\n.home-biography-chapters button:hover,.home-biography-chapters button[aria-pressed=\"true\"]{background:linear-gradient(#26504a 0 calc(100% - 1.05rem),transparent calc(100% - 1.05rem));color:#fffefa}\n.home-biography-chapters button::after{width:.62rem;height:.62rem;margin:.38rem 0 .31rem;border:2px solid #bad0c4;border-radius:50%;background:#153b37;content:\"\"}\n.home-biography-chapters button[aria-pressed=\"true\"]::after{border-color:#f2cf9b;background:#f2cf9b;box-shadow:0 0 0 3px #374a3e}\n.home-biography-chapters .home-biography-range{font:700 clamp(1.04rem,2.1vw,1.57rem)/1.3 var(--serif);font-variant-numeric:tabular-nums;white-space:nowrap}\n.home-biography-chapters .home-biography-short-title{font-size:.82rem;font-weight:600}\n.home-biography-all{display:block;min-height:44px;margin:.13rem 0 0 auto;padding:.2rem .42rem;border:0;background:transparent;color:#f2cf9b;cursor:pointer;font-size:.84rem;text-decoration:underline;text-underline-offset:.23em}\n.home-biography-all:hover{color:#fffefa}\n.home-biography-grid{margin:0;padding:0;list-style:none}\n.home-biography-phase{display:grid;grid-template-columns:minmax(11rem,1fr) minmax(0,3fr);gap:clamp(.8rem,2.8vw,2rem);min-width:0;padding:clamp(.8rem,2.65vw,1.8rem);scroll-margin-top:24px}\n.home-biography-phase:not([hidden]) ~ .home-biography-phase:not([hidden]){border-top:1px solid #cedbd0}\n.home-biography-phase-heading{align-self:start;padding:.85rem .8rem .9rem clamp(.7rem,2vw,1.1rem);border-left:3px solid #aa7545;background:#eaf0e6}\n.home-biography-phase .home-biography-period{margin:0 0 .48rem;color:#155d55;font:700 clamp(1.4rem,2.7vw,2rem)/1.15 var(--serif);font-variant-numeric:tabular-nums;letter-spacing:-.05em}\n"
+    },
+    {
+      "old": " p,.home-heritage-grid p{margin:0}\n.home-biography-milestones{display:flex;flex:1;flex-direction:column;justify-content:space-between;list-style:none;margin:.7rem 0 0;padding:.24rem 0 0;border-top:1px solid #d6e0d9;font-size:.9rem;line-height:1.6}\n.home-biography-milestones>li{display:grid;grid-template-columns:5.8rem minmax(0,1fr);gap:.75rem;padding:.26rem 0}\n.home-biography-date{color:#344e48;font-size:.88",
+      "new": "-heading h3{margin:0;text-wrap:balance}\n.home-heritage-grid p{margin:0}\n.home-biography-milestones{display:grid;align-content:start;gap:.58rem;list-style:none;min-width:0;margin:.1rem 0 0;padding:0 0 0 1.08rem;border-left:1px solid #b8c9bd;font-size:.9rem;line-height:1.62}\n.home-biography-milestones>li{position:relative;display:grid;grid-template-columns:6.3rem minmax(0,1fr);gap:.58rem;min-width:0;overflow-wrap:anywhere}\n.home-biography-milestones>li::before{position:absolute;inset-inline-start:-1.29rem;top:.5em;width:.38rem;height:.38rem;border:1px solid #4b7969;border-radius:50%;background:#fcfbf5;content:\"\"}\n.home-biography-date{color:#344e48;font-size:.86"
+    },
+    {
+      "old": "420px){.home-biography-milestones>li{gap:.35rem}",
+      "new": "720px){\n  .home-biography-phase{grid-template-columns:minmax(0,1fr)}\n  .home-biography-phase-heading{padding:.55rem .75rem}\n  .home-biography-phase .home-biography-period{margin-bottom:.22rem}\n}\n@media(max-width:520px){\n  .home-biography-chapters{grid-template-columns:repeat(2,minmax(0,1fr))}\n  .home-biography-chapters::before{display:none}\n  .home-biography-chapters button{justify-items:start;min-height:56px;padding:.38rem .52rem;border:1px solid #577c70}\n  .home-biography-chapters button::after{position:absolute;inset-inline-end:.5rem;bottom:.5rem;margin:0}\n  .home-biography-chapters button:hover,.home-biography-chapters button[aria-pressed=\"true\"]{background:#26504a}\n  .home-biography-chapters button[aria-pressed=\"true\"]{border-color:#f2cf9b}\n  .home-biography-milestones>li{grid-template-columns:minmax(0,1fr);gap:.08rem}\n}\n@media(max-width:360px){.home-biography-chapters .home-biography-range{font-size:.94rem}}\n@media print{\n  .home-biography-controls{display:none !important}\n  .home-biography-phase[hidden]{display:grid !important}\n  .home-biography-phase-heading{break-after:avoid}\n  .home-biography-milestones>li{break-inside:avoid}\n"
+    },
+    {
+      "old": "biography-grid,.home-",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "class=\"home-biography-chronicle\" "
+    },
+    {
+      "old": "",
+      "new": "      <div class=\"home-biography-controls\" hidden>\n        <div class=\"home-biography-chapters\" role=\"group\" aria-label=\"选择生平阶段\">\n          <button type=\"button\" aria-controls=\"biography-1929\" aria-pressed=\"false\"><span class=\"home-biography-range\">1929–1955</span><span class=\"home-biography-short-title\">求学与启程</span></button>\n          <button type=\"button\" aria-controls=\"biography-1956\" aria-pressed=\"false\"><span class=\"home-biography-range\">1956–1963</span><span class=\"home-biography-short-title\">留苏与回国</span></button>\n          <button type=\"button\" aria-controls=\"biography-1963\" aria-pressed=\"false\"><span class=\"home-biography-range\">1963–1999</span><span class=\"home-biography-short-title\">上海攻关</span></button>\n          <button type=\"button\" aria-controls=\"biography-2000\" aria-pressed=\"false\"><span class=\"home-biography-range\">2000–2023</span><span class=\"home-biography-short-title\">卟啉与拓展</span></button>\n        </div>\n        <button type=\"button\" class=\"home-biography-all\" aria-controls=\"timeline\" aria-expanded=\"false\">查看完整年表</button>\n      </div>\n"
+    },
+    {
+      "old": "class=\"home-biography-phase\">\n          <p class=\"home-biography-period\">1929–1955年</p>\n          <h3>从湖南沅江到北大化学系</h3",
+      "new": "id=\"biography-1929\" class=\"home-biography-phase\">\n          <header class=\"home-biography-phase-heading\">\n            <p class=\"home-biography-period\">1929–1955年</p>\n            <h3>从湖南沅江到北大化学系</h3>\n          </header"
+    },
+    {
+      "old": "class=\"home-biography-phase\">\n          <p class=\"home-biography-period\">1956–1963年</p>\n          <h3>留苏研究，回国参加氟材料研制</h3",
+      "new": "id=\"biography-1956\" class=\"home-biography-phase\">\n          <header class=\"home-biography-phase-heading\">\n            <p class=\"home-biography-period\">1956–1963年</p>\n            <h3>留苏研究，回国参加氟材料研制</h3>\n          </header"
+    },
+    {
+      "old": "class=\"home-biography-phase\">\n          <p class=\"home-biography-period\">1963–1999年</p>\n          <h3>在上海开展应用与基础研究</h3",
+      "new": "id=\"biography-1963\" class=\"home-biography-phase\">\n          <header class=\"home-biography-phase-heading\">\n            <p class=\"home-biography-period\">1963–1999年</p>\n            <h3>在上海开展应用与基础研究</h3>\n          </header"
+    },
+    {
+      "old": "class=\"home-biography-phase\">\n          <p class=\"home-biography-period\">2000–2023年</p>\n          <h3>把有机氟方法带入卟啉研究</h3",
+      "new": "id=\"biography-2000\" class=\"home-biography-phase\">\n          <header class=\"home-biography-phase-heading\">\n            <p class=\"home-biography-period\">2000–2023年</p>\n            <h3>把有机氟方法带入卟啉研究</h3>\n          </header"
+    },
+    {
+      "old": "",
+      "new": "    <script>\n    (() => {\n      const chronicle = document.getElementById('biography');\n      const controls = chronicle.querySelector('.home-biography-controls');\n      const chapters = [...controls.querySelectorAll('.home-biography-chapters button')];\n      const panels = chapters.map(chapter => document.getElementById(chapter.getAttribute('aria-controls')));\n      const allButton = controls.querySelector('.home-biography-all');\n      let activeChapter = 0;\n      let showAll = false;\n\n      function updateView() {\n        panels.forEach((panel, index) => {\n          const active = index === activeChapter;\n          panel.hidden = !showAll && !active;\n          chapters[index].setAttribute('aria-pressed', String(!showAll && active));\n        });\n        allButton.setAttribute('aria-expanded', String(showAll));\n        allButton.textContent = showAll ? '返回按章浏览' : '查看完整年表';\n      }\n\n      function selectChapter(index) {\n        activeChapter = index;\n        showAll = false;\n        updateView();\n      }\n\n      function openLinkedView() {\n        const hash = location.hash;\n        if (hash === '#timeline' || hash === '#timeline-heading') {\n          showAll = true;\n          updateView();\n          return;\n        }\n        const linkedChapter = panels.findIndex(panel => hash === '#' + panel.id);\n        if (linkedChapter !== -1) selectChapter(linkedChapter);\n      }\n\n      chapters.forEach((chapter, index) => {\n        chapter.addEventListener('click', () => selectChapter(index));\n      });\n      allButton.addEventListener('click', () => {\n        showAll = !showAll;\n        updateView();\n      });\n      window.addEventListener('hashchange', openLinkedView);\n      updateView();\n      openLinkedView();\n      controls.hidden = false;\n    })();\n    </script>\n"
+    },
+    {
+      "old": "",
+      "new": "import home_biography_chronicle_publication as home_biography_chronicle\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_biography_chronicle, home_biography_chronicle.V188_ADDITIONS)"
+    }
+  ]
+}

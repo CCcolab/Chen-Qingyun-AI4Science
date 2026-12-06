@@ -14,8 +14,8 @@
 :is(.major-achievements-panel,.home-biography-panel,.home-research-lines-panel){padding:clamp(18px,4vw,38px);background:#fffefa;border:1px solid #d6e0d9;border-top:4px solid #176e62;border-radius:12px}
 :is(.major-achievements,.home-biography,.home-research-lines) :is(h2,h3){font-family:inherit;line-height:1.35}
 :is(.major-achievements,.home-biography,.home-research-lines) h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}
-.major-achievement-grid,.home-biography-grid,.home-heritage-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.major-achievement-card,.home-biography-phase,.home-heritage-card,.home-line-card{min-width:0;padding:12px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;overflow-wrap:anywhere}
+.major-achievement-grid,.home-heritage-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.major-achievement-card,.home-heritage-card,.home-line-card{min-width:0;padding:12px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;overflow-wrap:anywhere}
 .major-achievement-card,.home-line-card,.home-line-body{display:flex;flex-direction:column;margin:0}
 .home-line-body{flex:1}
 .major-achievement-card h3{margin:0 0 .35em;font-size:var(--home-card-title-size)}
@@ -143,19 +143,57 @@
 .major-achievement-card a,.home-research-lines a{color:#155d55;text-underline-offset:.18em}
 .major-achievement-links,.home-line-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:auto 0 0;padding:0;list-style:none;color:#506660;font-size:.88rem}
 .home-biography-lede{max-width:66em;margin:0 0 1.2rem}
-.home-biography-grid{align-items:stretch;margin:0;padding:0;list-style:none}
-.home-biography-phase{display:flex;flex-direction:column}
-.home-biography-phase .home-biography-period,.home-line-card .home-line-category{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}
+.home-biography-chronicle{border:1px solid #cedbd0;border-radius:12px;background:#fcfbf5}
+.home-biography-controls{padding:.7rem clamp(.7rem,2vw,1.35rem) .48rem;border-radius:11px 11px 0 0;background:#153b37;color:#fffefa}
+.home-biography-controls[hidden],.home-biography-phase[hidden]{display:none}
+.home-biography-chapters{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.35rem}
+.home-biography-chapters::before{position:absolute;inset-inline:12.5%;bottom:.62rem;height:1px;background:#87a79b;content:""}
+.home-biography-chapters button{position:relative;display:grid;justify-items:center;gap:.08rem;min-width:0;min-height:64px;padding:.5rem .25rem 0;border:0;border-radius:6px;background:transparent;color:#e4eee8;cursor:pointer;line-height:1.4}
+.home-biography-chapters button:hover,.home-biography-chapters button[aria-pressed="true"]{background:linear-gradient(#26504a 0 calc(100% - 1.05rem),transparent calc(100% - 1.05rem));color:#fffefa}
+.home-biography-chapters button::after{width:.62rem;height:.62rem;margin:.38rem 0 .31rem;border:2px solid #bad0c4;border-radius:50%;background:#153b37;content:""}
+.home-biography-chapters button[aria-pressed="true"]::after{border-color:#f2cf9b;background:#f2cf9b;box-shadow:0 0 0 3px #374a3e}
+.home-biography-chapters .home-biography-range{font:700 clamp(1.04rem,2.1vw,1.57rem)/1.3 var(--serif);font-variant-numeric:tabular-nums;white-space:nowrap}
+.home-biography-chapters .home-biography-short-title{font-size:.82rem;font-weight:600}
+.home-biography-all{display:block;min-height:44px;margin:.13rem 0 0 auto;padding:.2rem .42rem;border:0;background:transparent;color:#f2cf9b;cursor:pointer;font-size:.84rem;text-decoration:underline;text-underline-offset:.23em}
+.home-biography-all:hover{color:#fffefa}
+.home-biography-grid{margin:0;padding:0;list-style:none}
+.home-biography-phase{display:grid;grid-template-columns:minmax(11rem,1fr) minmax(0,3fr);gap:clamp(.8rem,2.8vw,2rem);min-width:0;padding:clamp(.8rem,2.65vw,1.8rem);scroll-margin-top:24px}
+.home-biography-phase:not([hidden]) ~ .home-biography-phase:not([hidden]){border-top:1px solid #cedbd0}
+.home-biography-phase-heading{align-self:start;padding:.85rem .8rem .9rem clamp(.7rem,2vw,1.1rem);border-left:3px solid #aa7545;background:#eaf0e6}
+.home-biography-phase .home-biography-period{margin:0 0 .48rem;color:#155d55;font:700 clamp(1.4rem,2.7vw,2rem)/1.15 var(--serif);font-variant-numeric:tabular-nums;letter-spacing:-.05em}
+.home-line-card .home-line-category{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}
 .home-biography h3,.home-research-lines :where(h3){margin:0 0 .45em;font-size:var(--home-card-title-size)}
-.home-biography-phase p,.home-heritage-grid p{margin:0}
-.home-biography-milestones{display:flex;flex:1;flex-direction:column;justify-content:space-between;list-style:none;margin:.7rem 0 0;padding:.24rem 0 0;border-top:1px solid #d6e0d9;font-size:.9rem;line-height:1.6}
-.home-biography-milestones>li{display:grid;grid-template-columns:5.8rem minmax(0,1fr);gap:.75rem;padding:.26rem 0}
-.home-biography-date{color:#344e48;font-size:.88rem;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.home-biography-phase-heading h3{margin:0;text-wrap:balance}
+.home-heritage-grid p{margin:0}
+.home-biography-milestones{display:grid;align-content:start;gap:.58rem;list-style:none;min-width:0;margin:.1rem 0 0;padding:0 0 0 1.08rem;border-left:1px solid #b8c9bd;font-size:.9rem;line-height:1.62}
+.home-biography-milestones>li{position:relative;display:grid;grid-template-columns:6.3rem minmax(0,1fr);gap:.58rem;min-width:0;overflow-wrap:anywhere}
+.home-biography-milestones>li::before{position:absolute;inset-inline-start:-1.29rem;top:.5em;width:.38rem;height:.38rem;border:1px solid #4b7969;border-radius:50%;background:#fcfbf5;content:""}
+.home-biography-date{color:#344e48;font-size:.86rem;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 .home-biography-event{text-wrap:pretty}
 .home-biography-event>strong,.home-biography-event a>strong{font-weight:700}
 .home-biography-event .home-biography-phrase{white-space:nowrap}
 .home-biography-source{margin:.8rem 0 0;color:#506660;font-size:.84rem;line-height:1.65}
-@media(max-width:420px){.home-biography-milestones>li{gap:.35rem}}
+@media(max-width:720px){
+  .home-biography-phase{grid-template-columns:minmax(0,1fr)}
+  .home-biography-phase-heading{padding:.55rem .75rem}
+  .home-biography-phase .home-biography-period{margin-bottom:.22rem}
+}
+@media(max-width:520px){
+  .home-biography-chapters{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .home-biography-chapters::before{display:none}
+  .home-biography-chapters button{justify-items:start;min-height:56px;padding:.38rem .52rem;border:1px solid #577c70}
+  .home-biography-chapters button::after{position:absolute;inset-inline-end:.5rem;bottom:.5rem;margin:0}
+  .home-biography-chapters button:hover,.home-biography-chapters button[aria-pressed="true"]{background:#26504a}
+  .home-biography-chapters button[aria-pressed="true"]{border-color:#f2cf9b}
+  .home-biography-milestones>li{grid-template-columns:minmax(0,1fr);gap:.08rem}
+}
+@media(max-width:360px){.home-biography-chapters .home-biography-range{font-size:.94rem}}
+@media print{
+  .home-biography-controls{display:none !important}
+  .home-biography-phase[hidden]{display:grid !important}
+  .home-biography-phase-heading{break-after:avoid}
+  .home-biography-milestones>li{break-inside:avoid}
+}
 .home-story-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:.16rem .65rem;padding-top:.5rem;border-top:1px solid #d6e0d9;color:#506660;font-size:.86rem;line-height:1.55}
 :is(.home-biography-phase,.home-line-body) .home-story-links{margin:.65rem 0 0}
 .home-story-label{font-weight:600;margin-inline-end:.15rem}
@@ -196,7 +234,7 @@
 .home-diagram-sources ul { margin: .55rem 0 0; padding-inline-start: 1.3rem; }
 .home-diagram-sources li + li { margin-top: .55rem; }
 .home-lines-grid{align-items:stretch}
-@media(max-width:640px){.major-achievement-grid,.home-biography-grid,.home-heritage-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.major-achievement-grid,.home-heritage-grid{grid-template-columns:minmax(0,1fr)}}
 
 @media(min-width:721px) and (max-width:1100px){.site-header .header-inner{flex-wrap:wrap;gap:8px 24px;padding:14px 0}.site-header .nav{flex-wrap:wrap;gap:8px 16px}}
 
@@ -598,12 +636,23 @@
     <h2 id="home-biography-title">走近陈先生：生平、研究历程与学术传承</h2>
     <p class="home-biography-lede">陈庆云是我国有机氟化学的开拓者之一。他从六氟丙酮反应起步，参与含氟材料研制，又从生产和实验中提出新的化学问题。这种从观察出发、用实验追问的研究方法，也贯穿于他对学生的指导。</p>
     <!-- HERITAGE_LIFE_BEGIN -->
-    <section id="biography" aria-label="生平与研究历程">
+    <section id="biography" class="home-biography-chronicle" aria-label="生平与研究历程">
       <span id="timeline-heading" class="home-line-alias" aria-hidden="true"></span>
+      <div class="home-biography-controls" hidden>
+        <div class="home-biography-chapters" role="group" aria-label="选择生平阶段">
+          <button type="button" aria-controls="biography-1929" aria-pressed="false"><span class="home-biography-range">1929–1955</span><span class="home-biography-short-title">求学与启程</span></button>
+          <button type="button" aria-controls="biography-1956" aria-pressed="false"><span class="home-biography-range">1956–1963</span><span class="home-biography-short-title">留苏与回国</span></button>
+          <button type="button" aria-controls="biography-1963" aria-pressed="false"><span class="home-biography-range">1963–1999</span><span class="home-biography-short-title">上海攻关</span></button>
+          <button type="button" aria-controls="biography-2000" aria-pressed="false"><span class="home-biography-range">2000–2023</span><span class="home-biography-short-title">卟啉与拓展</span></button>
+        </div>
+        <button type="button" class="home-biography-all" aria-controls="timeline" aria-expanded="false">查看完整年表</button>
+      </div>
       <ol id="timeline" class="home-biography-grid" role="list" aria-label="生平阶段与科研节点">
-        <li class="home-biography-phase">
-          <p class="home-biography-period">1929–1955年</p>
-          <h3>从湖南沅江到北大化学系</h3>
+        <li id="biography-1929" class="home-biography-phase">
+          <header class="home-biography-phase-heading">
+            <p class="home-biography-period">1929–1955年</p>
+            <h3>从湖南沅江到北大化学系</h3>
+          </header>
           <ul class="home-biography-milestones" role="list">
             <li><time class="home-biography-date" datetime="1929-01-25">1929年</time><span class="home-biography-event"><strong>1月25日出生于湖南沅江</strong>。</span></li>
             <li><time class="home-biography-date" datetime="1948-10">1948年</time><span class="home-biography-event"><strong>考入北京大学</strong>，先就读西方语文学系。</span></li>
@@ -612,9 +661,11 @@
             <li><time class="home-biography-date" datetime="1955">1955年</time><span class="home-biography-event"><strong>获留苏资格</strong>，进入北京俄语学院预备部学习。</span></li>
           </ul>
         </li>
-        <li class="home-biography-phase">
-          <p class="home-biography-period">1956–1963年</p>
-          <h3>留苏研究，回国参加氟材料研制</h3>
+        <li id="biography-1956" class="home-biography-phase">
+          <header class="home-biography-phase-heading">
+            <p class="home-biography-period">1956–1963年</p>
+            <h3>留苏研究，回国参加氟材料研制</h3>
+          </header>
           <ul class="home-biography-milestones" role="list">
             <li><span class="home-biography-date">1956–1957年</span><span class="home-biography-event"><strong>赴莫斯科留学</strong>，师从克鲁扬茨、甘巴里扬，研究<strong>六氟丙酮</strong>。</span></li>
             <li><span class="home-biography-date">1958–1959年</span><span class="home-biography-event">申请<a href="topics/early-fluoroketones/index.html#record-inventor-certificate"><strong>双酚 AF 制备方法</strong></a>，次年获苏联发明人证书。</span></li>
@@ -623,9 +674,11 @@
             <li><span class="home-biography-date">1960–1963年</span><span class="home-biography-event">参与<a href="topics/fluoromonomers/index.html#a02-representative-study"><strong>六氟丙烯制取与低温分离</strong></a>，支撑氟橡胶2、3号研制。</span></li>
           </ul>
         </li>
-        <li class="home-biography-phase">
-          <p class="home-biography-period">1963–1999年</p>
-          <h3>在上海开展应用与基础研究</h3>
+        <li id="biography-1963" class="home-biography-phase">
+          <header class="home-biography-phase-heading">
+            <p class="home-biography-period">1963–1999年</p>
+            <h3>在上海开展应用与基础研究</h3>
+          </header>
           <ul class="home-biography-milestones" role="list">
             <li><time class="home-biography-date" datetime="1963-07">1963年</time><span class="home-biography-event"><strong>随氟橡胶课题组调入上海有机所</strong>。</span></li>
             <li><time class="home-biography-date" datetime="1966">1966年</time><span class="home-biography-event">发表<a href="pftb/index.html#a03-deep-reading"><strong>全氟叔丁基的反应与电子效应</strong></a>研究（与蒋锡夔等合著）。</span></li>
@@ -641,9 +694,11 @@
             <li><time class="home-biography-date" datetime="1999">1999年</time><span class="home-biography-event">报道<a href="topics/single-electron-transfer/index.html#a07-representative-study"><strong>特定含氟氯代物的碳—氯键活化</strong></a>（与龙正宇合著）。</span></li>
           </ul>
         </li>
-        <li class="home-biography-phase">
-          <p class="home-biography-period">2000–2023年</p>
-          <h3>把有机氟方法带入卟啉研究</h3>
+        <li id="biography-2000" class="home-biography-phase">
+          <header class="home-biography-phase-heading">
+            <p class="home-biography-period">2000–2023年</p>
+            <h3>把有机氟方法带入卟啉研究</h3>
+          </header>
           <ul class="home-biography-milestones" role="list">
             <li><time class="home-biography-date" datetime="2000">2000年</time><span class="home-biography-event"><strong>受聘湖南大学特聘教授</strong>，同郭灿城等研究氟烷基卟啉。</span></li>
             <li><time class="home-biography-date" datetime="2000">2000年</time><span class="home-biography-event">报道<a href="topics/chen-reagent/index.html#a06-tfda-cooperation"><strong>硅酯 TFDA 合成含氟三元环</strong></a>（与多比尔团队合作）。</span></li>
@@ -661,6 +716,56 @@
         </li>
       </ol>
     </section>
+    <script>
+    (() => {
+      const chronicle = document.getElementById('biography');
+      const controls = chronicle.querySelector('.home-biography-controls');
+      const chapters = [...controls.querySelectorAll('.home-biography-chapters button')];
+      const panels = chapters.map(chapter => document.getElementById(chapter.getAttribute('aria-controls')));
+      const allButton = controls.querySelector('.home-biography-all');
+      let activeChapter = 0;
+      let showAll = false;
+
+      function updateView() {
+        panels.forEach((panel, index) => {
+          const active = index === activeChapter;
+          panel.hidden = !showAll && !active;
+          chapters[index].setAttribute('aria-pressed', String(!showAll && active));
+        });
+        allButton.setAttribute('aria-expanded', String(showAll));
+        allButton.textContent = showAll ? '返回按章浏览' : '查看完整年表';
+      }
+
+      function selectChapter(index) {
+        activeChapter = index;
+        showAll = false;
+        updateView();
+      }
+
+      function openLinkedView() {
+        const hash = location.hash;
+        if (hash === '#timeline' || hash === '#timeline-heading') {
+          showAll = true;
+          updateView();
+          return;
+        }
+        const linkedChapter = panels.findIndex(panel => hash === '#' + panel.id);
+        if (linkedChapter !== -1) selectChapter(linkedChapter);
+      }
+
+      chapters.forEach((chapter, index) => {
+        chapter.addEventListener('click', () => selectChapter(index));
+      });
+      allButton.addEventListener('click', () => {
+        showAll = !showAll;
+        updateView();
+      });
+      window.addEventListener('hashchange', openLinkedView);
+      updateView();
+      openLinkedView();
+      controls.hidden = false;
+    })();
+    </script>
     <!-- HERITAGE_LIFE_END -->
     <p class="home-biography-source">注：生平与大事年份据<a href="#source-cq-h01">《氟缘笃志：陈庆云传》</a>年表及各专题原刊整理。</p>
     <section class="home-biography-heritage" aria-labelledby="home-biography-heritage-title">
