@@ -211,7 +211,6 @@
 .home-reference-topics a:hover,.source-quick-filters button:hover{background:#dfece3}
 .source-quick-filters{display:flex;flex-wrap:wrap;gap:.4rem;margin:.15rem 0 .7rem;font-size:.88rem}
 .source-quick-filters button[aria-pressed="true"]{background:var(--teal);color:white;border-color:var(--teal)}
-.home-reference-grid .copy-control{align-self:flex-start;margin:auto 0 0;padding-top:.55rem}
 .source-scope{margin:.25rem 0 .65rem;color:var(--soft);font-size:.92rem}
 .source-kind{display:inline-block;margin:0 0 .35rem;padding:.04rem .5rem;border-radius:1rem;background:#edf4ee;color:var(--teal);font-size:.8rem}
 .home-reference-catalog form{display:flex;align-items:end;flex-wrap:wrap;gap:.55rem;margin:.55rem 0 .7rem}
@@ -1385,7 +1384,7 @@
           <span hidden aria-hidden="true" class="cq-display-search-key">S1</span>
           <p class="home-line-category">机构纪念资料</p>
           <h3><a href="https://sioc.cas.cn/kxj/ml/cqy/jnc/" target="_blank" rel="noopener noreferrer">陈庆云纪念册</a></h3>
-          <p>中国科学院上海有机化学研究所。可在线阅读生平与科研回顾。首页导语取自该所<a id="home-ref-sioc-obituary" href="https://sioc.cas.cn/dncqy/" target="_blank" rel="noopener noreferrer">纪念专题的讣告</a>。</p>
+          <p>中国科学院上海有机化学研究所。可在线阅读生平与科研回顾。首页导语取自该所<a id="home-ref-sioc-obituary" href="https://sioc.cas.cn/dncqy/" target="_blank" rel="noopener noreferrer">纪念专题的讣告</a>。<a href="https://www.sioc.ac.cn/kxj/ml/cqy/" target="_blank" rel="noopener noreferrer">上海有机化学研究所科学家精神</a></p>
           <p><a id="home-ref-casad-profile" href="https://casad.cas.cn/zt2022/mhys/2023/202303/t20230303_4877581.html" target="_blank" rel="noopener noreferrer">中国科学院学部「陈庆云院士」介绍</a></p>
         </article>
         <article class="home-line-card" id="home-ref-chem-2024">
@@ -3796,22 +3795,6 @@
   try { data = JSON.parse(document.getElementById('citation-original-data').textContent); } catch { return; }
   const byId = new Map(data.sources.map(source => [source.id, source]));
   const supplementary = {
-    "home-ref-chem-2024": {
-      "authors": "刘超、郭勇、肖吉昌（Chao Liu, Yong Guo, Ji-Chang Xiao）",
-      "year": 2024,
-      "formal_title": "The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry",
-      "venue": "Chem 10(1), 7–18",
-      "doi": "10.1016/j.chempr.2023.12.002",
-      "url": "https://doi.org/10.1016/j.chempr.2023.12.002"
-    },
-    "home-ref-cen-2006": {
-      "authors": "Ann M. Thayer",
-      "year": "2006年6月5日",
-      "formal_title": "Fabulous Fluorine",
-      "venue": "Chemical & Engineering News 84(23), 15–24",
-      "doi": "10.1021/cen-v084n023.p015",
-      "url": "https://pubsapp.acs.org/email/cen/html/060606071341.html"
-    },
     "source-chen-biography-2025": {
       "authors": "朱晶",
       "year": 2025,
@@ -3821,11 +3804,6 @@
     }
   };
   const displayOverrides = {
-    "CQ-H01": {
-      "url": "",
-      "formal_title": "氟缘笃志：陈庆云传",
-      "venue": "中国科学技术出版社，2024年6月第1版，ISBN 978-7-5236-0741-1"
-    },
     "CQ-H12": {
       "url": "https://www.mathnet.ru/rus/dan23922"
     },
@@ -3866,7 +3844,7 @@
     ].filter(Boolean).join('\n');
   }
 
-  document.querySelectorAll('#public-references article[id]').forEach(card => {
+  document.querySelectorAll('#reference-reading article[id]').forEach(card => {
     const source = supplementary[card.id] || byId.get(card.id.replace(/^source-/, '').toUpperCase());
     if (!source) return;
     const wrap = document.createElement('span');

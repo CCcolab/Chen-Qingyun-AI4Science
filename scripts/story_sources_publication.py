@@ -138,6 +138,7 @@ import sioc_spirit_visit_wording_publication as sioc_spirit_visit_wording
 import home_echo_publications_layout_publication as home_echo_publications_layout
 import home_echo_cover_publication as home_echo_cover
 import home_echo_inline_cover_publication as home_echo_inline_cover
+import home_reference_links_publication as home_reference_links
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -335,7 +336,8 @@ def _previous(root):
                  (sioc_spirit_visit_wording, sioc_spirit_visit_wording.V179_ADDITIONS),
                  (home_echo_publications_layout, home_echo_publications_layout.V180_ADDITIONS),
                  (home_echo_cover, home_echo_cover.V181_ADDITIONS),
-                 (home_echo_inline_cover, home_echo_inline_cover.V182_ADDITIONS))
+                 (home_echo_inline_cover, home_echo_inline_cover.V182_ADDITIONS),
+                 (home_reference_links, home_reference_links.V183_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

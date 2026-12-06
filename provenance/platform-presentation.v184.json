@@ -1,0 +1,100 @@
+{
+  "schema_version": "184.0",
+  "presentation_id": "PLATFORM-HOME-REFERENCE-LINKS-20261206-v184",
+  "publication_kind": "home_reference_links",
+  "previous_presentation_commit": "31989bd2c523439c6c27f053fa4db2a1df133cba",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v183.json",
+    "sha256": "9e98e85707755e5c8bbf9fadcfa7351929456bf384b8e90e8feb42039ec5a8b0",
+    "presentation_id": "PLATFORM-HOME-ECHO-INLINE-COVER-20261206-v183"
+  },
+  "change_reason": "删除首页四张精选参考资料卡片的复制按钮，补充上海有机化学研究所科学家精神专题链接。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "bc963652589f6361a8f77068524f3c164ff4798b6de1b385f85fa90e83e8420d",
+      "old_bytes": 331483,
+      "new_sha256": "58ad3d9d4f3d6f7fdfccddc4660ab37f9d5f760192a882ba79c40fed310510ce",
+      "new_bytes": 330650,
+      "edits": [
+        {
+          "old_offset": 16729,
+          "replacement": 0
+        },
+        {
+          "old_offset": 150325,
+          "replacement": 1
+        },
+        {
+          "old_offset": 326657,
+          "replacement": 2
+        },
+        {
+          "old_offset": 327741,
+          "replacement": 3
+        },
+        {
+          "old_offset": 329665,
+          "replacement": 4
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "f9f9b5dbdd513d761a2a91f536b42aa2478bbd0c6b67eae95b2c7f214b610f9e",
+      "old_bytes": 27571,
+      "new_sha256": "194a4385bce97b7e0ccde0dd99d0f93e214f32a51640ac4303b14f59a36eb9d0",
+      "new_bytes": 27713,
+      "edits": [
+        {
+          "old_offset": 8961,
+          "replacement": 5
+        },
+        {
+          "old_offset": 22587,
+          "replacement": 6
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": ".home-reference-grid .copy-control{align-self:flex-start;margin:auto 0 0;padding-top:.55rem}\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机化学研究所科学家精神</a><"
+    },
+    {
+      "old": "    \"home-ref-chem-2024\": {\n      \"authors\": \"刘超、郭勇、肖吉昌（Chao Liu, Yong Guo, Ji-Chang Xiao）\",\n      \"year\": 2024,\n      \"formal_title\": \"The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry\",\n      \"venue\": \"Chem 10(1), 7–18\",\n      \"doi\": \"10.1016/j.chempr.2023.12.002\",\n      \"url\": \"https://doi.org/10.1016/j.chempr.2023.12.002\"\n    },\n    \"home-ref-cen-2006\": {\n      \"authors\": \"Ann M. Thayer\",\n      \"year\": \"2006年6月5日\",\n      \"formal_title\": \"Fabulous Fluorine\",\n      \"venue\": \"Chemical & Engineering News 84(23), 15–24\",\n      \"doi\": \"10.1021/cen-v084n023.p015\",\n      \"url\": \"https://pubsapp.acs.org/email/cen/html/060606071341.html\"\n    },\n",
+      "new": ""
+    },
+    {
+      "old": "    \"CQ-H01\": {\n      \"url\": \"\",\n      \"formal_title\": \"氟缘笃志：陈庆云传\",\n      \"venue\": \"中国科学技术出版社，2024年6月第1版，ISBN 978-7-5236-0741-1\"\n    },\n",
+      "new": ""
+    },
+    {
+      "old": "public-references",
+      "new": "reference-reading"
+    },
+    {
+      "old": "",
+      "new": "import home_reference_links_publication as home_reference_links\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_reference_links, home_reference_links.V183_ADDITIONS)"
+    }
+  ]
+}
