@@ -1,0 +1,68 @@
+{
+  "schema_version": "186.0",
+  "presentation_id": "PLATFORM-HOME-CHEM-ACCESS-STATUS-20261206-v186",
+  "publication_kind": "home_chem_access_status",
+  "previous_presentation_commit": "3da6d92d4ea008d2a8b32a861dd46c634cf888df",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v185.json",
+    "sha256": "ba191b196ac04d5318a10c860a5f097e89d41be4670cf44a16e47836d240c646",
+    "presentation_id": "PLATFORM-HOME-CHEM-PUBLISHER-NOTE-20261206-v185"
+  },
+  "change_reason": "明确 Chem 卡片可直接查阅图书馆摘要，开放索引所列 Cell Press PDF 实测仍遇访问验证。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "4ef30387b164a127605786ba558349e3520d2f6b5c7cbf9274cb85529e1a0451",
+      "old_bytes": 330671,
+      "new_sha256": "65179443a1715aeaafe6f5af37df1957830e89eb4b52b6a965970c9bad868493",
+      "new_bytes": 330752,
+      "edits": [
+        {
+          "old_offset": 150929,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "dd46131320e6b0ff1dab4bc69bf080483d15979dc2d71b687ccca66c2ae629cc",
+      "old_bytes": 27871,
+      "new_sha256": "ece545aa0fe088798a8aa58cee20b8aa4035eb3ed7199b58ca826b1710122a49",
+      "new_bytes": 28025,
+      "edits": [
+        {
+          "old_offset": 9097,
+          "replacement": 1
+        },
+        {
+          "old_offset": 22887,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "          <p>可直接阅读摘要。暂未核实可直接打开的全文。</p>\n"
+    },
+    {
+      "old": "",
+      "new": "import home_chem_access_status_publication as home_chem_access_status\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_chem_access_status, home_chem_access_status.V185_ADDITIONS)"
+    }
+  ]
+}
