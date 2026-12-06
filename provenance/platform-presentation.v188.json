@@ -1,0 +1,218 @@
+{
+  "schema_version": "188.0",
+  "presentation_id": "PLATFORM-SITE-CHEM-CITATION-ACCESS-20261206-v188",
+  "publication_kind": "site_chem_citation_access",
+  "previous_presentation_commit": "d1795f3faffb2494e54c899cd765ad4250555c3e",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html",
+    "achievements/citations/openalex/index.html",
+    "achievements/citations/publications/index.html",
+    "people/index.html",
+    "topics/f53/index.html",
+    "topics/fluoroporphyrins/index.html",
+    "topics/refrigerants/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v187.json",
+    "sha256": "df8b563634cde3b29068a11a28a43f435a088746c8c90c76c4a18f36be413451",
+    "presentation_id": "PLATFORM-PUBLICATIONS-CHEM-ACCESS-20261206-v187"
+  },
+  "change_reason": "统一各页 Chem 回顾的书目和访问说明。保留 OpenAlex 原始记录，在检索结果补注正式刊期，并核正 2001 年回顾的引文编号。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "65179443a1715aeaafe6f5af37df1957830e89eb4b52b6a965970c9bad868493",
+      "old_bytes": 330752,
+      "new_sha256": "93e274e4248e94fc5a15d7d2c0e446647388d47765f741fe5e23e0a746c48abc",
+      "new_bytes": 330775,
+      "edits": [
+        {
+          "old_offset": 151253,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "eafbf4519437c966c859023149867f1e4d989c28dcdde5fe35f744aae1abf1e0",
+      "old_bytes": 67843,
+      "new_sha256": "251e3a3f9471b54c7fddf716d7b5221bc3c7b95a7aae11db80ca287f5908fa49",
+      "new_bytes": 67906,
+      "edits": [
+        {
+          "old_offset": 21663,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/openalex/index.html",
+      "old_sha256": "9d38ff965efcbd3e36f4394a3b651d48dc08f87b85dd8b202af4d7be50c94458",
+      "old_bytes": 388922,
+      "new_sha256": "6e49b6e75e4e937e13fea9e7727aceef678f73f0e41fb833ba016c41d8360429",
+      "new_bytes": 389917,
+      "edits": [
+        {
+          "old_offset": 9763,
+          "replacement": 2
+        },
+        {
+          "old_offset": 384451,
+          "replacement": 3
+        },
+        {
+          "old_offset": 386421,
+          "replacement": 4
+        },
+        {
+          "old_offset": 386888,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/publications/index.html",
+      "old_sha256": "5e71c553b02e1f6abda2492165f45a90161c112129c2f7caa54fa7a9f79f38ff",
+      "old_bytes": 22347,
+      "new_sha256": "ecd14ec268fdf52a2a64cec5b594c251f97167afc4bf2322c4ad908dd9233cd4",
+      "new_bytes": 22347,
+      "edits": [
+        {
+          "old_offset": 6548,
+          "replacement": 6
+        }
+      ]
+    },
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "e726d45daf0e5878ec2033e6898960fd0618161daba22dede7e16887b2760ede",
+      "old_bytes": 39610,
+      "new_sha256": "380da1255bd3c02bee0e894575ebd030b09886442e2e6fd13d6aab418211361f",
+      "new_bytes": 39969,
+      "edits": [
+        {
+          "old_offset": 36909,
+          "replacement": 7
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "50a230a42e567d01fb1a5dcaa405f2a3cc0610fe01f5411c15b94d862944cfc0",
+      "old_bytes": 39393,
+      "new_sha256": "b05287819a761cd2a1b1804814c88a72758131085c799247bc590525dd6f5cb1",
+      "new_bytes": 39752,
+      "edits": [
+        {
+          "old_offset": 34167,
+          "replacement": 8
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoroporphyrins/index.html",
+      "old_sha256": "16ca2b4ac0530e266e4029390da37ed3d8a840ace12fdf3d73c8dac6c7f3d839",
+      "old_bytes": 34871,
+      "new_sha256": "4cbb7a7012616cf30167ebcec673293a84a18abb3863f80eed2d2b66a9c91fa7",
+      "new_bytes": 35214,
+      "edits": [
+        {
+          "old_offset": 32817,
+          "replacement": 9
+        }
+      ]
+    },
+    {
+      "path": "site/topics/refrigerants/index.html",
+      "old_sha256": "44e5f7088a067e8375180f55e8b197a6e21940ad94723dd891eb3ea90a878879",
+      "old_bytes": 28009,
+      "new_sha256": "f844db3ea091cb6e8d70c26fdabd85208bae1062d1803fb6a68ddb21e2740ad5",
+      "new_bytes": 28393,
+      "edits": [
+        {
+          "old_offset": 25887,
+          "replacement": 10
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "78cd28ada38e9ee574ec6c9405fe1d432470ed176ecb1e8a53a9ffc2110c95ee",
+      "old_bytes": 28211,
+      "new_sha256": "c21e709a0c9fe4d7a9c5b5f4bfb6882828724f2ebe0377561f00f5c6d11e0313",
+      "new_bytes": 28373,
+      "edits": [
+        {
+          "old_offset": 9253,
+          "replacement": 11
+        },
+        {
+          "old_offset": 23227,
+          "replacement": 12
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "doi.org/10.1016/j.chempr.2023.12.002",
+      "new": "www.sciencedirect.com/science/article/pii/S2451929423005739"
+    },
+    {
+      "old": "",
+      "new": "可直接阅读摘要。暂未核实可直接打开的全文。"
+    },
+    {
+      "old": "介绍\",\"url\":\"https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html\"},{\"label\":\"出版商入口\",\"url\":\"https://doi.org/10.1016/j.chempr.2023.12.002\"}],\"doi\":\"10.1016/j.chempr.2023.12.002\",\"archive_id\":\"https://doi.org/10.1016/j.chempr.2023.12.002",
+      "new": "摘要\",\"url\":\"https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html#:~:text=The%20legacy%20of%20Prof.\"},{\"label\":\"出版商入口（可能需验证）\",\"url\":\"https://www.sciencedirect.com/science/article/pii/S2451929423005739\"}],\"doi\":\"10.1016/j.chempr.2023.12.002\",\"archive_id\":\"https://doi.org/10.1016/j.chempr.2023.12.002\",\"verified_citation\":\"正式刊期为 2024 年第 10 卷第 1 期，7–18 页。DOI 10.1016/j.chempr.2023.12.002。\",\"access_note\":\"可直接阅读摘要。暂未核实可直接打开的全文。\",\"bibliography_href\":\"../publications/index.html#chem-legacy-2024"
+    },
+    {
+      "old": "",
+      "new": "const reviewedPublications = new Map(data.selected.history\n  .filter(record => record.verified_citation)\n  .map(record => [record.archive_id, record]));\n"
+    },
+    {
+      "old": "meta = makeElement(\"p\", `${record.",
+      "new": "reviewed = reviewedPublications.get(record.id);\n    const year = reviewed ? `${record.year}（OpenAlex 样本年份）` : record.year;\n    const meta = makeElement(\"p\", `${"
+    },
+    {
+      "old": "cord.url), meta, ",
+      "new": "viewed?.bibliography_href ?? record.url), meta);\n    if (reviewed) {\n      const access = makeElement(\"p\", reviewed.access_note);\n      reviewed.sources.forEach(({label, url}, index) => {\n        if (index) access.append(\" · \");\n        access.append(makeLink(label, url));\n      });\n      item.append(makeElement(\"p\", reviewed.verified_citation), access);\n    }\n    item.append("
+    },
+    {
+      "old": "2",
+      "new": "1"
+    },
+    {
+      "old": "a href=\"https://www.sciencedirect.com/science/article/pii/S2451929423005739\">The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry</a>。Chem，2024，10(1)：7–18。DOI 10.1016/j.chempr.2023.12.002。",
+      "new": "em lang=\"en\">The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry</em>。《Chem》，2024，10(1)：7–18。DOI 10.1016/j.chempr.2023.12.002。可直接阅读摘要。暂未核实可直接打开的全文。<a href=\"https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html#:~:text=The%20legacy%20of%20Prof.\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所图书馆摘要</a> · <a href=\"https://www.sciencedirect.com/science/article/pii/S2451929423005739\" target=\"_blank\" rel=\"noopener noreferrer\">出版商入口（可能需验证）</a>"
+    },
+    {
+      "old": "a href=\"https://www.sciencedirect.com/science/article/pii/S2451929423005739\">The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry</a>。Chem，2024，10(1)：7–18。DOI 10.1016/j.chempr.2023.12.002。",
+      "new": "em lang=\"en\">The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry</em>。《Chem》，2024，10(1)：7–18。DOI 10.1016/j.chempr.2023.12.002。可直接阅读摘要。暂未核实可直接打开的全文。<a href=\"https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html#:~:text=The%20legacy%20of%20Prof.\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所图书馆摘要</a> · <a href=\"https://www.sciencedirect.com/science/article/pii/S2451929423005739\" target=\"_blank\" rel=\"noopener noreferrer\">出版商入口（可能需验证）</a>"
+    },
+    {
+      "old": "The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry。Chem，2024，10(1)：7–18。DOI 10.1016/j.chempr.2023.12.002。回顾含氟卟啉合成与20π异卟啉研究。<a href=\"https://api.crossref.org/works/10.1016/j.chempr.2023.12.002\">Crossref题录（JSON",
+      "new": "<em lang=\"en\">The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry</em>。《Chem》，2024，10(1)：7–18。DOI 10.1016/j.chempr.2023.12.002。回顾含氟卟啉合成与20π异卟啉研究。可直接阅读摘要。暂未核实可直接打开的全文。<a href=\"https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html#:~:text=The%20legacy%20of%20Prof.\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所图书馆摘要</a> · <a href=\"https://www.sciencedirect.com/science/article/pii/S2451929423005739\" target=\"_blank\" rel=\"noopener noreferrer\">出版商入口（可能需验证"
+    },
+    {
+      "old": "a href=\"https://www.sciencedirect.com/science/article/pii/S2451929423005739\">The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry</a>。<em>Chem</em>，2024，10(1)：7–18。 参见HFC-134a液相工艺部分。《氟缘笃志：陈庆云传》第57–58、120页亦记此项研究。具体温度和压力以原始实验记录为准。",
+      "new": "em lang=\"en\">The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry</em>。《Chem》，2024，10(1)：7–18。DOI 10.1016/j.chempr.2023.12.002。参见HFC-134a液相工艺部分。《氟缘笃志：陈庆云传》第57–58、120页亦记此项研究。具体温度和压力以原始实验记录为准。可直接阅读摘要。暂未核实可直接打开的全文。<a href=\"https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html#:~:text=The%20legacy%20of%20Prof.\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所图书馆摘要</a> · <a href=\"https://www.sciencedirect.com/science/article/pii/S2451929423005739\" target=\"_blank\" rel=\"noopener noreferrer\">出版商入口（可能需验证）</a>"
+    },
+    {
+      "old": "",
+      "new": "import site_chem_citation_access_publication as site_chem_citation_access\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (site_chem_citation_access, site_chem_citation_access.V187_ADDITIONS)"
+    }
+  ]
+}
