@@ -1,0 +1,68 @@
+{
+  "schema_version": "180.0",
+  "presentation_id": "PLATFORM-SIOC-SCIENTIST-SPIRIT-VISIT-WORDING-20261206-v180",
+  "publication_kind": "sioc_spirit_visit_wording",
+  "previous_presentation_commit": "860282c05ae1e2ad36eb3f71dbe04869698e1426",
+  "changed_html_paths": [
+    "people/stories/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v179.json",
+    "sha256": "21f92328aba4ef5ba802f528c8de33983ad7eac9a0013109fbd7299fc0a24b92",
+    "presentation_id": "PLATFORM-SIOC-SCIENTIST-SPIRIT-PEOPLE-20261206-v179"
+  },
+  "change_reason": "1989年10月回访按传记可核内容著录接待经过。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/people/stories/index.html",
+      "old_sha256": "f15c3f5e181220ac6ce9f82b8147a12ee8428a47e3029d1da2cf76c87cb7ef15",
+      "old_bytes": 30431,
+      "new_sha256": "13537701b84bb7c459204812e3180c24e8a4c6f0d43e34be342fac96bd06244c",
+      "new_bytes": 30433,
+      "edits": [
+        {
+          "old_offset": 16760,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "fda2e0938c86b036a93355e5e56c04ad72b908e4b0e8b70b71bbef469d7ae2da",
+      "old_bytes": 26959,
+      "new_sha256": "edf0570c294875cd75ee7eaa78a41bf4db261c21e870b1a23ece69331fcacfd1",
+      "new_bytes": 27121,
+      "edits": [
+        {
+          "old_offset": 8683,
+          "replacement": 1
+        },
+        {
+          "old_offset": 21975,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "陈庆云在上海接待了 Furin 来访",
+      "new": "Furin 教授来访，陈庆云接待了他"
+    },
+    {
+      "old": "",
+      "new": "import sioc_spirit_visit_wording_publication as sioc_spirit_visit_wording\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (sioc_spirit_visit_wording, sioc_spirit_visit_wording.V179_ADDITIONS)"
+    }
+  ]
+}

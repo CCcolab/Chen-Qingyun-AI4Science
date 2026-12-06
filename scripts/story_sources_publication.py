@@ -134,6 +134,7 @@ import home_research_lines_diagram_publication as home_research_lines_diagram
 import home_research_lines_source_review_publication as home_research_lines_source_review
 import sioc_scientist_spirit_entry_publication as sioc_scientist_spirit_entry
 import sioc_spirit_people_publication as sioc_spirit_people
+import sioc_spirit_visit_wording_publication as sioc_spirit_visit_wording
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -327,7 +328,8 @@ def _previous(root):
                  (home_research_lines_diagram, home_research_lines_diagram.V175_ADDITIONS),
                  (home_research_lines_source_review, home_research_lines_source_review.V176_ADDITIONS),
                  (sioc_scientist_spirit_entry, sioc_scientist_spirit_entry.V177_ADDITIONS),
-                 (sioc_spirit_people, sioc_spirit_people.V178_ADDITIONS))
+                 (sioc_spirit_people, sioc_spirit_people.V178_ADDITIONS),
+                 (sioc_spirit_visit_wording, sioc_spirit_visit_wording.V179_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
