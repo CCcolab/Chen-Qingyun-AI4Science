@@ -1,0 +1,76 @@
+{
+  "schema_version": "178.0",
+  "presentation_id": "PLATFORM-SIOC-SCIENTIST-SPIRIT-ENTRY-20261206-v178",
+  "publication_kind": "sioc_scientist_spirit_entry",
+  "previous_presentation_commit": "32d73da7abd66fdbcf495c7272ec712e3da90511",
+  "changed_html_paths": [
+    "achievements/citations/publications/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v177.json",
+    "sha256": "d7e903a3d9c68a33934418ca32ae9d806e29cf78716a0a8c9efb16b798b86ab9",
+    "presentation_id": "PLATFORM-HOME-RESEARCH-LINES-SOURCE-REVIEW-20261206-v177"
+  },
+  "change_reason": "在既有机构纪念资料中补充上海有机所「科学家精神」陈庆云专题总入口。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/achievements/citations/publications/index.html",
+      "old_sha256": "8bee7486ce37b976784681769561b4783bee86a85e7aec73bfa992d86c3e00ab",
+      "old_bytes": 22054,
+      "new_sha256": "93def37d55dea776e7bcb293c5b6894fdb7519b47f2d0266f587eab0b6f2f645",
+      "new_bytes": 22273,
+      "edits": [
+        {
+          "old_offset": 15294,
+          "replacement": 0
+        },
+        {
+          "old_offset": 15849,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "862624980a030f3d0c27fa9824f2eee9477efa6c010ce3dd5ccc9fce0b23da0e",
+      "old_bytes": 26655,
+      "new_sha256": "89557044cfac9d3a01654c9b8a019c998121384f4ab9e16c0878398a77becfb3",
+      "new_bytes": 26825,
+      "edits": [
+        {
+          "old_offset": 8545,
+          "replacement": 2
+        },
+        {
+          "old_offset": 21671,
+          "replacement": 3
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "纪念册入口。这组材料用于核对生平节点、职务及机构记载。</p>\n          <p class=\"evidence\">已核机构讣告、学部介绍与",
+      "new": "「科学家精神」专题和纪念册入口。这组材料用于核对生平节点、职务及机构记载。</p>\n          <p class=\"evidence\">已核机构讣告、学部介绍、「科学家精神」专题和"
+    },
+    {
+      "old": "",
+      "new": "            <a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所「科学家精神」陈庆云专题 ↗</a>\n"
+    },
+    {
+      "old": "",
+      "new": "import sioc_scientist_spirit_entry_publication as sioc_scientist_spirit_entry\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (sioc_scientist_spirit_entry, sioc_scientist_spirit_entry.V177_ADDITIONS)"
+    }
+  ]
+}
