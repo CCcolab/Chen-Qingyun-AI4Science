@@ -1,0 +1,68 @@
+{
+  "schema_version": "185.0",
+  "presentation_id": "PLATFORM-HOME-CHEM-PUBLISHER-NOTE-20261206-v185",
+  "publication_kind": "home_chem_publisher_note",
+  "previous_presentation_commit": "62bf4995059cdfdad5803b7798689ac550da5cd7",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v184.json",
+    "sha256": "a0a85e473d4853c80578c5d8676c87ac400af2ef02517d5310b97d69ac2e9017",
+    "presentation_id": "PLATFORM-HOME-REFERENCE-LINKS-20261206-v184"
+  },
+  "change_reason": "正式站核对两张参考资料卡片，标明 Chem 出版商入口可能要求安全验证。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "58ad3d9d4f3d6f7fdfccddc4660ab37f9d5f760192a882ba79c40fed310510ce",
+      "old_bytes": 330650,
+      "new_sha256": "4ef30387b164a127605786ba558349e3520d2f6b5c7cbf9274cb85529e1a0451",
+      "new_bytes": 330671,
+      "edits": [
+        {
+          "old_offset": 151267,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "194a4385bce97b7e0ccde0dd99d0f93e214f32a51640ac4303b14f59a36eb9d0",
+      "old_bytes": 27713,
+      "new_sha256": "dd46131320e6b0ff1dab4bc69bf080483d15979dc2d71b687ccca66c2ae629cc",
+      "new_bytes": 27871,
+      "edits": [
+        {
+          "old_offset": 9025,
+          "replacement": 1
+        },
+        {
+          "old_offset": 22729,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "（可能需验证）"
+    },
+    {
+      "old": "",
+      "new": "import home_chem_publisher_note_publication as home_chem_publisher_note\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_chem_publisher_note, home_chem_publisher_note.V184_ADDITIONS)"
+    }
+  ]
+}
