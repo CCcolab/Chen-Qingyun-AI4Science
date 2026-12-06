@@ -163,7 +163,19 @@
 .home-biography :is(#biography,#timeline){scroll-margin-top:24px}
 .home-biography-heritage{margin-top:1.25rem;padding-top:1rem;border-top:1px solid #d6e0d9}
 .home-biography-heritage>h3{font-size:1.28rem;margin-bottom:.7rem}
-.home-book-feature{display:grid;grid-template-columns:84px minmax(0,1fr);gap:.75rem 1.1rem;align-items:start;margin-top:1.25rem;padding:14px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;scroll-margin-top:24px}
+.home-echo-publications,.home-achievement-echo-grid>.home-echo-openalex{grid-column:1/-1}
+.home-echo-publications>h3{margin:.3rem 0 .65rem;font-size:var(--archive-card-size);line-height:1.35}
+.home-echo-publications-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;align-items:stretch}
+.home-echo-publications-grid>.home-echo-publications-records{grid-column:auto}
+.home-book-feature{display:grid;grid-template-columns:84px minmax(0,1fr);gap:.65rem 1rem;align-items:start;margin:0;padding:.8rem 1rem;background:var(--wash);border:1px solid var(--line);border-inline-start:.2rem solid var(--green);border-radius:.5rem;scroll-margin-top:24px}
+.home-book-heading h4{margin:0 0 .3rem;font-size:var(--archive-card-size);line-height:1.35}
+.home-achievement-echo-grid>.home-echo-openalex{flex-direction:row;align-items:center;justify-content:space-between;gap:.5rem 1.25rem}
+.home-echo-openalex .home-achievement-echo-summary{margin:0}
+.home-echo-openalex .home-achievement-echo-more{flex:none;margin:0;padding:0;border:0}
+@media(max-width:53.75rem){
+  .home-echo-publications-grid{grid-template-columns:minmax(0,1fr)}
+  .home-achievement-echo-grid>.home-echo-openalex{flex-direction:column;align-items:flex-start}
+}
 .home-book-cover{width:84px;margin:0}
 .home-book-cover img{display:block;width:100%;height:auto;border:1px solid #d6e0d9;border-radius:3px;box-shadow:0 2px 4px #183a3426}
 .home-book-cover figcaption{margin-top:.3rem;color:#506660;font-size:.7rem;line-height:1.35;text-align:center}
@@ -538,19 +550,46 @@
         </ul>
         <p class="home-achievement-echo-more"><a class="archive-nav-link" href="achievements/citations/extensions/index.html">查看更多引证与拓展（共 26 篇） →</a></p>
       </article>
-      <article class="home-achievement-echo-card home-achievement-echo-card--guide">
-        <h3>传记出版、报道与学术回顾</h3>
-        <ul>
-          <li>2006 年，<a href="achievements/citations/publications/index.html#cen-thayer-2006"><em lang="en">C&amp;EN</em> 封面专题</a>具名报道陈庆云团队的三氟甲基化试剂。</li>
-          <li>2024 年，刘超、郭勇、肖吉昌在 <a href="achievements/citations/publications/index.html#chem-legacy-2024"><em lang="en">Chem</em></a> 回顾 F-53 如何带动后续基础研究。</li>
-          <li>2024 年，朱晶、刘超的<a href="achievements/citations/publications/index.html#book-fluorine-biography-2024">《氟缘笃志：陈庆云传》</a>出版，收有生平年表和主要论著目录。</li>
-          <li>2025 年，朱晶所著<a href="achievements/citations/publications/index.html#book-chen-qingyun-2025">《陈庆云传》</a>收入「中国因他们而改变」科学家系列丛书第一辑。</li>
-        </ul>
-        <p class="home-achievement-echo-more"><a class="archive-nav-link" href="achievements/citations/publications/index.html">查看更多传记、报道与学术回顾（共 17 条） →</a></p>
-      </article>
-      <article class="home-achievement-echo-card home-achievement-echo-card--guide">
-        <h3>OpenAlex 施引样本</h3>
-        <p class="home-achievement-echo-summary">检索所选 12 篇代表性原作的部分施引记录，可按成果线、出版年、期刊、文献类型、题名或 DOI 筛选，回查原作并下载 CSV。</p>
+      <section class="home-echo-publications" aria-labelledby="home-echo-publications-title">
+        <h3 id="home-echo-publications-title">传记出版、报道与学术回顾</h3>
+        <div class="home-echo-publications-grid">
+          <aside class="home-book-feature" id="reading-chen-qingyun" aria-labelledby="home-book-title">
+            <figure class="home-book-cover">
+              <img src="assets/chen-qingyun-biography-2025.png" alt="朱晶著《陈庆云传》2025年版书影" width="431" height="603" loading="lazy" decoding="async">
+              <figcaption>书影来源<br>国家图书馆网站</figcaption>
+            </figure>
+            <div class="home-book-content">
+              <div class="home-book-heading">
+                <p class="home-book-label">国家重点出版规划丛书 · 2025年第一辑</p>
+                <h4 id="home-book-title">《陈庆云传》</h4>
+                <p class="home-book-meta">朱晶著 · 中国科学技术出版社 · 2025年</p>
+              </div>
+              <div class="home-book-copy">
+                <p class="home-book-description">本书是「中国因他们而改变」科学家系列丛书第一辑12册之一，记录陈庆云从沅江求学、留苏研究到投身有机氟化学和培养后辈的经历。</p>
+                <p class="home-book-description">丛书以「中国科学家系列」列入<strong>中宣部2024年主题出版重点出版物选题</strong>和<strong>「十四五」国家重点出版物出版规划增补项目</strong>。2025北京文化论坛上，中国科协发布了「科学家精神和科学文化主题文库」出版工程。</p>
+                <nav class="home-biography-nav" aria-label="传记推荐与史料">
+                  <a href="achievements/citations/publications/index.html#book-chen-qingyun-2025">查看书目与出版背景 →</a>
+                  <a href="https://www.sast.gov.cn/content.html?id=1971106923541458946&amp;cid=36" target="_blank" rel="noopener noreferrer">中国科协成果发布报道（上海市科协）↗</a>
+                  <a href="#source-cq-h01">对照学术参考书《氟缘笃志：陈庆云传》</a>
+                </nav>
+              </div>
+            </div>
+          </aside>
+          <div class="home-achievement-echo-card home-echo-publications-records">
+            <ul>
+              <li>2006 年，<a href="achievements/citations/publications/index.html#cen-thayer-2006"><em lang="en">C&amp;EN</em> 封面专题</a>具名报道陈庆云团队的三氟甲基化试剂。</li>
+              <li>2024 年，刘超、郭勇、肖吉昌在 <a href="achievements/citations/publications/index.html#chem-legacy-2024"><em lang="en">Chem</em></a> 回顾 F-53 如何带动后续基础研究。</li>
+              <li>2024 年，朱晶、刘超的<a href="achievements/citations/publications/index.html#book-fluorine-biography-2024">《氟缘笃志：陈庆云传》</a>出版，收有生平年表和主要论著目录。</li>
+            </ul>
+            <p class="home-achievement-echo-more"><a class="archive-nav-link" href="achievements/citations/publications/index.html">查看更多传记、报道与学术回顾（共 17 条） →</a></p>
+          </div>
+        </div>
+      </section>
+      <article class="home-achievement-echo-card home-echo-openalex">
+        <div>
+          <h3>OpenAlex 施引样本</h3>
+          <p class="home-achievement-echo-summary">检索 12 篇代表性原作的部分施引记录，按成果线、年份、期刊、类型、题名或 DOI 筛选，回查原作并下载 CSV。</p>
+        </div>
         <p class="home-achievement-echo-more"><a class="archive-nav-link" href="achievements/citations/openalex/index.html">检索 OpenAlex 施引样本 →</a></p>
       </article>
     </div>
@@ -647,28 +686,6 @@
         <a id="heritage-stories" href="people/stories/index.html"><strong>阅读全部人物与合作故事 →</strong></a>
       </nav>
     </section>
-    <aside class="home-book-feature" id="reading-chen-qingyun" aria-labelledby="home-book-title">
-      <figure class="home-book-cover">
-        <img src="assets/chen-qingyun-biography-2025.png" alt="朱晶著《陈庆云传》2025年版书影" width="431" height="603" loading="lazy" decoding="async">
-        <figcaption>书影来源<br>国家图书馆网站</figcaption>
-      </figure>
-      <div class="home-book-content">
-        <div class="home-book-heading">
-          <p class="home-book-label">国家重点出版规划丛书 · 2025年第一辑</p>
-          <h3 id="home-book-title">《陈庆云传》</h3>
-          <p class="home-book-meta">朱晶著 · 中国科学技术出版社 · 2025年</p>
-        </div>
-        <div class="home-book-copy">
-          <p class="home-book-description">本书是「中国因他们而改变」科学家系列丛书第一辑12册之一，记录陈庆云从沅江求学、留苏研究到投身有机氟化学和培养后辈的经历。</p>
-          <p class="home-book-description">丛书以「中国科学家系列」列入<strong>中宣部2024年主题出版重点出版物选题</strong>和<strong>「十四五」国家重点出版物出版规划增补项目</strong>。2025北京文化论坛上，中国科协发布了「科学家精神和科学文化主题文库」出版工程。</p>
-          <nav class="home-biography-nav" aria-label="传记推荐与史料">
-            <a href="achievements/citations/publications/index.html#book-chen-qingyun-2025">查看书目与出版背景 →</a>
-            <a href="https://www.sast.gov.cn/content.html?id=1971106923541458946&amp;cid=36" target="_blank" rel="noopener noreferrer">中国科协成果发布报道（上海市科协）↗</a>
-            <a href="#source-cq-h01">对照学术参考书《氟缘笃志：陈庆云传》</a>
-          </nav>
-        </div>
-      </div>
-    </aside>
   </div>
 </section>
 
