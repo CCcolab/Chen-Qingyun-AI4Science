@@ -1,0 +1,68 @@
+{
+  "schema_version": "174.0",
+  "presentation_id": "PLATFORM-HOME-COLOR-PORTRAIT-CAPTION-20261206-v174",
+  "publication_kind": "home_color_portrait_caption",
+  "previous_presentation_commit": "2ae0017f80f6504bcd83bc8972dde718ac40ec34",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v173.json",
+    "sha256": "d0f12b3e653a001cba89eb3ef08168bc5e01962ca304a74d028f4ab08d54b1a4",
+    "presentation_id": "PLATFORM-HOME-COLOR-PORTRAIT-20261206-v173"
+  },
+  "change_reason": "精简彩照图注，以适应移动端卡片宽度。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "b43fef3689e8513e493755d65e38b9974bb45ac99998a41fa4ba7a920e21044f",
+      "old_bytes": 260753,
+      "new_sha256": "fe78a2e57be5b4b37a08d216e6939a7ed7c22d4e2b616e521699c62f5266e8b6",
+      "new_bytes": 260747,
+      "edits": [
+        {
+          "old_offset": 23336,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "40c21f51142369ac19857390c3ca11da4a9aed0b703663e05b3919c3c498dce1",
+      "old_bytes": 25955,
+      "new_sha256": "eb75dccc0782e209110d0c751f97afd621f5e0a0588e7ab9ae48a22a47e8cf33",
+      "new_bytes": 26125,
+      "edits": [
+        {
+          "old_offset": 8223,
+          "replacement": 1
+        },
+        {
+          "old_offset": 20971,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "色照片",
+      "new": "照"
+    },
+    {
+      "old": "",
+      "new": "import home_color_portrait_caption_publication as home_color_portrait_caption\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_color_portrait_caption, home_color_portrait_caption.V173_ADDITIONS)"
+    }
+  ]
+}
