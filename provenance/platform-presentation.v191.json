@@ -1,0 +1,94 @@
+{
+  "schema_version": "191.0",
+  "presentation_id": "PLATFORM-A01-FIRST-REPORT-ACCESS-20261207-v191",
+  "publication_kind": "a01_first_report_access",
+  "previous_presentation_commit": "6df5489a144ab42a2498f6b78878fb608fe81392",
+  "changed_html_paths": [
+    "index.html",
+    "topics/early-fluoroketones/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v190.json",
+    "sha256": "81d9dc422fa878573d0091048effd08775608ae45f70dc5cb6f3ae5570972d35",
+    "presentation_id": "PLATFORM-HOME-BIOGRAPHY-SOURCE-AUDIT-20261206-v190"
+  },
+  "change_reason": "为六氟丙酮第一报提供馆藏英译全文、逐页图像和双版本页码证据，区分俄文期刊馆藏题录与出版社摘要。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "7fb10275984c39142354149ffc3eadf86d48a7ccf4282e95d5425dc8213ec839",
+      "old_bytes": 337887,
+      "new_sha256": "89c5d27f57ba61623f20e843e215b7e9fe3789ca584e4ae616594f43b5cd434e",
+      "new_bytes": 338167,
+      "edits": [
+        {
+          "old_offset": 207064,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/index.html",
+      "old_sha256": "e8896b944756d2911625f76c7c2f9a360458fbc9ab7a9a60f673ed4d5e53bf5d",
+      "old_bytes": 256788,
+      "new_sha256": "1101b6b6b2bac5b929f558959fa84ef3f9be9302e4c6f9bcb02d774da85a872a",
+      "new_bytes": 259512,
+      "edits": [
+        {
+          "old_offset": 29208,
+          "replacement": 1
+        },
+        {
+          "old_offset": 251994,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "bb4911595a2cf7966ccbe53e2b6a8a725c2c684a71a742fdfbf537be44fbeba2",
+      "old_bytes": 28701,
+      "new_sha256": "a1763a119b716dacce224813dd74684facfafd9e4ecfe8712f97521abecdf6dd",
+      "new_bytes": 28855,
+      "edits": [
+        {
+          "old_offset": 9477,
+          "replacement": 3
+        },
+        {
+          "old_offset": 23717,
+          "replacement": 4
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n100\" target=\"_blank\" rel=\"noopener noreferrer\">Fluorinated ketones—Communication 1. Perfluoroacetone and its reactions with alcohols, organometallic compounds, and compounds containing mobile hydrogen</a></h3><p>I. L. Knunyants、Ch’en Ch’ing-yun（陈庆云）、N. P. Gambaryan，1960；9：647–653。DOI：10.1007/BF00910798。",
+      "new": "topics/early-fluoroketones/index.html#a01-first-report\">Fluorinated ketones—Communication 1. Perfluoroacetone and its reactions with alcohols, organometallic compounds, and compounds containing mobile hydrogen</a></h3><p>I. L. Knunyants、Ch’en Ch’ing-yun（陈庆云）、N. P. Gambaryan，1960。英译本 9(4)，647–653 页，DOI 10.1007/BF00910798。俄文原刊第 4 期，686–692 页，全文入口尚待核实。</p><p><a href=\"topics/early-fluoroketones/index.html#a01-first-report-english-pages\">查看馆藏英译全文（逐页）</a> · <a href=\"https://link.springer.com/article/10.1007/BF00910798\" target=\"_blank\" rel=\"noopener noreferrer\">Springer 题录与摘要</a>"
+    },
+    {
+      "old": "647页记载原稿于1958年7月26日提交，俄文原刊载于1960年4月第4期，第686—692页。英译本载于第9卷第647—653页。</p>\n<p><a href=\"https://link.springer.com/article/10.1007/BF00910798\">出版社题录与摘要</a> · <a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n100\">馆藏英译本首页</a>",
+      "new": " 647 页注明原稿于 1958 年 7 月 26 日提交，译自俄文原刊 1960 年 4 月第 4 期第 686–692 页。英译本为同年第 9 卷第 4 期第 647–653 页。</p>\n<p><a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/sim_russian-chemical-bulletin_1960-04_4.pdf#page=101\" target=\"_blank\" rel=\"noopener noreferrer\">馆藏整期 PDF（约 63 MB，定位论文首页）</a> · <a href=\"https://link.springer.com/article/10.1007/BF00910798\" target=\"_blank\" rel=\"noopener noreferrer\">Springer 题录与摘要</a>（出版社全文需订阅或购买）</p>\n<p id=\"a01-first-report-english-pages\">Internet Archive 公开馆藏英译全文页图（按印刷页码） <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n100.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"查看英译第647页\">647</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n101.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"查看英译第648页\">648</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n102.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"查看英译第649页\">649</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n103.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"查看英译第650页\">650</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n104.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"查看英译第651页\">651</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n105.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"查看英译第652页\">652</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n106.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"查看英译第653页\">653</a></p>\n<p>馆藏整期 PDF 的第 101–107 页对应英译印刷页第 647–653 页。<a href=\"https://link.springer.com/content/pdf/10.1007/BF00910812.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">英译本当期目录（PDF）</a>将本篇首页列为英译 647、俄文 686，下一篇始于英译 654、俄文 693，印证了两种版本的篇目页码范围。俄文原刊全文尚未取得，正文段落的逐页对应仍待核对。"
+    },
+    {
+      "old": "<a href=\"https://link.springer.com/article/10.1007/BF00910798\">Fluorinated ketones—Communication 1. Perfluoroacetone and its reactions with alcohols, organometallic compounds, and compounds containing mobile hydrogen</a>。1960，9：647–653。DOI：10.1007/BF00910798。<a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1960-04_4/page/n100\">馆藏英译原文</a>；俄文原刊：Izvestiya Akademii Nauk SSSR, Otdelenie Khimicheskikh Nauk，1960，No. 4：686–692",
+      "new": "Fluorinated ketones—Communication 1. Perfluoroacetone and its reactions with alcohols, organometallic compounds, and compounds containing mobile hydrogen。英译本 1960，9(4)：647–653，DOI 10.1007/BF00910798。<a href=\"#a01-first-report-english-pages\">逐页阅读英译全文</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/sim_russian-chemical-bulletin_1960-04_4.pdf#page=101\" target=\"_blank\" rel=\"noopener noreferrer\">馆藏整期 PDF（约 63 MB，定位论文首页）</a> · <a href=\"https://link.springer.com/article/10.1007/BF00910798\" target=\"_blank\" rel=\"noopener noreferrer\">Springer 题录与摘要</a>。俄文原刊 <i lang=\"ru\">Известия Академии наук СССР. Отделение химических наук</i>，1960 年第 4 期，686–692 页。<a href=\"https://link.springer.com/content/pdf/10.1007/BF00910812.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">英译本当期目录（PDF）</a> · <a href=\"https://ci.nii.ac.jp/ncid/AA00685673?l=en\" target=\"_blank\" rel=\"noopener noreferrer\">俄文期刊馆藏目录（题录）</a>。俄文全文尚未核实可直达"
+    },
+    {
+      "old": "",
+      "new": "import a01_first_report_access_publication as a01_first_report_access\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (a01_first_report_access, a01_first_report_access.V190_ADDITIONS)"
+    }
+  ]
+}
