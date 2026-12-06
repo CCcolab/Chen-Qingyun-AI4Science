@@ -1,0 +1,98 @@
+{
+  "schema_version": "182.0",
+  "presentation_id": "PLATFORM-HOME-ECHO-COVER-20261206-v182",
+  "publication_kind": "home_echo_cover",
+  "previous_presentation_commit": "671c26aa9f9e223c56a707c5ff4568b1c9751c15",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v181.json",
+    "sha256": "9071effb89b845ec769c9c13b9e9d697c734853469fb4c0eb7d486b8b62bfb66",
+    "presentation_id": "PLATFORM-HOME-ECHO-PUBLICATIONS-LAYOUT-20261206-v181"
+  },
+  "change_reason": "为首页传记书影提供轻量完整封面、去掉左卡三条底链，并将两列调整为三比二。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "assets/chen-qingyun-biography-2025-cover.webp",
+      "sha256": "12ffd27fe5633c82bb91b46eeba8bf60fb738c712d4fc67ef3cf4a81344b811a",
+      "bytes": 47144
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "84699f3e0b3f4d6da2931553affa96866177aace7781f54873ba1a48fe677833",
+      "old_bytes": 301574,
+      "new_sha256": "d7e8cef1a1322c785fdd49647c52adae860cc0080f96e4f769a46210e523bbac",
+      "new_bytes": 301126,
+      "edits": [
+        {
+          "old_offset": 12790,
+          "replacement": 0
+        },
+        {
+          "old_offset": 14311,
+          "replacement": 1
+        },
+        {
+          "old_offset": 51442,
+          "replacement": 2
+        },
+        {
+          "old_offset": 52703,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "dd1395608fd6edeacc3531797a97e14d121f4198e8a69e7f34e4444b41e9d8ba",
+      "old_bytes": 27299,
+      "new_sha256": "0227c9f196d0203a6daa0c7d1570f149aebc268d1070cb9cf00c6b4e77b2677f",
+      "new_bytes": 27421,
+      "edits": [
+        {
+          "old_offset": 8839,
+          "replacement": 4
+        },
+        {
+          "old_offset": 22315,
+          "replacement": 5
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "repeat(2,minmax(0,1fr)",
+      "new": "minmax(0,3fr) minmax(0,2fr"
+    },
+    {
+      "old": ".home-book-feature .home-biography-nav{margin-top:.65rem}\n",
+      "new": ""
+    },
+    {
+      "old": "img src=\"assets/chen-qingyun-biography-2025.png\" alt=\"朱晶著《陈庆云传》2025年版书影\" width=\"431\" height=\"603\" loading=\"lazy\" decoding=\"async\"",
+      "new": "picture>\n                <source srcset=\"assets/chen-qingyun-biography-2025-cover.webp\" type=\"image/webp\">\n                <img src=\"assets/chen-qingyun-biography-2025.png\" alt=\"朱晶著《陈庆云传》2025年版书影\" width=\"431\" height=\"603\" loading=\"eager\" decoding=\"sync\">\n              </picture"
+    },
+    {
+      "old": "                <nav class=\"home-biography-nav\" aria-label=\"传记推荐与史料\">\n                  <a href=\"achievements/citations/publications/index.html#book-chen-qingyun-2025\">查看书目与出版背景 →</a>\n                  <a href=\"https://www.sast.gov.cn/content.html?id=1971106923541458946&amp;cid=36\" target=\"_blank\" rel=\"noopener noreferrer\">中国科协成果发布报道（上海市科协）↗</a>\n                  <a href=\"#source-cq-h01\">对照学术参考书《氟缘笃志：陈庆云传》</a>\n                </nav>\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "import home_echo_cover_publication as home_echo_cover\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_echo_cover, home_echo_cover.V181_ADDITIONS)"
+    }
+  ]
+}

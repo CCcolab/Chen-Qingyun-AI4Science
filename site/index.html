@@ -165,7 +165,7 @@
 .home-biography-heritage>h3{font-size:1.28rem;margin-bottom:.7rem}
 .home-echo-publications,.home-achievement-echo-grid>.home-echo-openalex{grid-column:1/-1}
 .home-echo-publications>h3{margin:.3rem 0 .65rem;font-size:var(--archive-card-size);line-height:1.35}
-.home-echo-publications-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;align-items:stretch}
+.home-echo-publications-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:.75rem;align-items:stretch}
 .home-echo-publications-grid>.home-echo-publications-records{grid-column:auto}
 .home-book-feature{display:grid;grid-template-columns:84px minmax(0,1fr);gap:.65rem 1rem;align-items:start;margin:0;padding:.8rem 1rem;background:var(--wash);border:1px solid var(--line);border-inline-start:.2rem solid var(--green);border-radius:.5rem;scroll-margin-top:24px}
 .home-book-heading h4{margin:0 0 .3rem;font-size:var(--archive-card-size);line-height:1.35}
@@ -183,7 +183,6 @@
 .home-book-feature .home-book-label{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}
 .home-book-feature .home-book-meta{font-size:.88rem;color:#344e48}
 .home-book-feature .home-book-description{margin-top:.4rem}
-.home-book-feature .home-biography-nav{margin-top:.65rem}
 @media(max-width:480px){.home-book-feature{column-gap:.75rem}.home-book-content{display:contents}.home-book-heading{align-self:center}.home-book-copy{grid-column:1/-1}}
 .home-heritage-grid{align-items:stretch}
 .home-heritage-card{display:flex;flex-direction:column;height:100%;padding-block:14px}
@@ -555,7 +554,10 @@
         <div class="home-echo-publications-grid">
           <aside class="home-book-feature" id="reading-chen-qingyun" aria-labelledby="home-book-title">
             <figure class="home-book-cover">
-              <img src="assets/chen-qingyun-biography-2025.png" alt="朱晶著《陈庆云传》2025年版书影" width="431" height="603" loading="lazy" decoding="async">
+              <picture>
+                <source srcset="assets/chen-qingyun-biography-2025-cover.webp" type="image/webp">
+                <img src="assets/chen-qingyun-biography-2025.png" alt="朱晶著《陈庆云传》2025年版书影" width="431" height="603" loading="eager" decoding="sync">
+              </picture>
               <figcaption>书影来源<br>国家图书馆网站</figcaption>
             </figure>
             <div class="home-book-content">
@@ -567,11 +569,6 @@
               <div class="home-book-copy">
                 <p class="home-book-description">本书是「中国因他们而改变」科学家系列丛书第一辑12册之一，记录陈庆云从沅江求学、留苏研究到投身有机氟化学和培养后辈的经历。</p>
                 <p class="home-book-description">丛书以「中国科学家系列」列入<strong>中宣部2024年主题出版重点出版物选题</strong>和<strong>「十四五」国家重点出版物出版规划增补项目</strong>。2025北京文化论坛上，中国科协发布了「科学家精神和科学文化主题文库」出版工程。</p>
-                <nav class="home-biography-nav" aria-label="传记推荐与史料">
-                  <a href="achievements/citations/publications/index.html#book-chen-qingyun-2025">查看书目与出版背景 →</a>
-                  <a href="https://www.sast.gov.cn/content.html?id=1971106923541458946&amp;cid=36" target="_blank" rel="noopener noreferrer">中国科协成果发布报道（上海市科协）↗</a>
-                  <a href="#source-cq-h01">对照学术参考书《氟缘笃志：陈庆云传》</a>
-                </nav>
               </div>
             </div>
           </aside>
