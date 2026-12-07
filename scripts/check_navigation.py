@@ -10,7 +10,7 @@ import re
 from urllib.parse import unquote, urlsplit
 
 from a01_publication_contract import inspect_line_numbering
-from public_line_labels import display_text
+from public_line_labels import LABEL_PATH, display_text
 
 ROOT = Path(__file__).resolve().parents[1]
 DIRECTORY = 'topics/index.html'
@@ -161,6 +161,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
             report['errors'].append(name+': '+str(error))
 
     try:
+        labels = json.loads((root/LABEL_PATH).read_bytes()).get('current_labels', {})
         registry = json.loads((site/'data/achievement-lines.json').read_text('utf-8'))['lines']
         if [line['id'] for line in registry] != LINES:
             raise ValueError('The source registry must retain A01 through A09 in order')
@@ -204,7 +205,8 @@ def inspect_navigation(root: Path = ROOT) -> dict:
             def topic_check(name=name, owner=owner):
                 anchors = links(page(name))
                 belonging = one((a for a in anchors if '所属成果线' in a.text()), 'Topic ownership link')
-                if belonging.text() != display_text('所属成果线 '+owner) or destination(site, name, belonging) != ('index.html', 'line-'+owner.lower()):
+                label = f'所属成果线 {owner}（{labels[owner]}）' if owner in labels else display_text('所属成果线 '+owner)
+                if belonging.text() != label or destination(site, name, belonging) != ('index.html', 'line-'+owner.lower()):
                     raise ValueError('Topic ownership must match source registry '+owner)
                 indexes = [a for a in anchors if '专题索引' in a.text()]
                 if len(indexes) < 2 or not any(a.text().startswith('返回专题索引') for a in indexes):

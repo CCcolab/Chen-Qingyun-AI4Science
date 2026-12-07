@@ -1,0 +1,82 @@
+{
+  "schema_version": "197.0",
+  "presentation_id": "PLATFORM-MAJOR-REVIEW-NAVIGATION-20261207-v197",
+  "publication_kind": "major_review_navigation",
+  "previous_presentation_commit": "82dde2e72d3afba4340bed52157a3ef910e6fd9b",
+  "changed_html_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v196.json",
+    "sha256": "c86817dfba5f83f6c71870959f28676bea98e28583d10314a373651eddeed4e8",
+    "presentation_id": "PLATFORM-MAJOR-REVIEW-REPLAY-20261207-v196"
+  },
+  "change_reason": "专题归属的校验按对应版本的公开命名读取成果线标题，仍核验成果线编号与跳转。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "8b0665a844ede948fe1b6b61c3b0f7f4d8cc85196e0ca9a16d985cc16cb0a2f0",
+      "old_bytes": 29549,
+      "new_sha256": "f657528fc761104516f2e1bd4521f26be635ea351c27a5b9ad002093b3e395df",
+      "new_bytes": 29703,
+      "edits": [
+        {
+          "old_offset": 9859,
+          "replacement": 0
+        },
+        {
+          "old_offset": 24565,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "c6f81d26d55a870492f67bd9c999f558ec822ab8c9ee8c710c5621359343d32d",
+      "old_bytes": 16306,
+      "new_sha256": "b62f9b3086a6106d14b5a68104c901e1f637eaef5783be9656a960d4dfc62960",
+      "new_bytes": 16506,
+      "edits": [
+        {
+          "old_offset": 375,
+          "replacement": 2
+        },
+        {
+          "old_offset": 6787,
+          "replacement": 3
+        },
+        {
+          "old_offset": 9935,
+          "replacement": 4
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "import major_review_navigation_publication as major_review_navigation\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (major_review_navigation, major_review_navigation.V196_ADDITIONS)"
+    },
+    {
+      "old": "",
+      "new": "LABEL_PATH, "
+    },
+    {
+      "old": "",
+      "new": "        labels = json.loads((root/LABEL_PATH).read_bytes()).get('current_labels', {})\n"
+    },
+    {
+      "old": "if belonging.text() != display_text('所属成果线 '+owner)",
+      "new": "label = f'所属成果线 {owner}（{labels[owner]}）' if owner in labels else display_text('所属成果线 '+owner)\n                if belonging.text() != label"
+    }
+  ]
+}
