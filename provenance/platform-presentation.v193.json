@@ -1,0 +1,68 @@
+{
+  "schema_version": "193.0",
+  "presentation_id": "PLATFORM-F53-PARAGRAPH-LOCATOR-20261207-v193",
+  "publication_kind": "f53_paragraph_locator",
+  "previous_presentation_commit": "d135d273c2d72051daede8bc9810aaa3d39f097f",
+  "changed_html_paths": [
+    "topics/f53/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v192.json",
+    "sha256": "a50619a734f2d995b2dba1e65f730a7552739947aa3a80c10c19c0d815dff588",
+    "presentation_id": "PLATFORM-F53-SOURCE-PRECISION-20261207-v192"
+  },
+  "change_reason": "将F-53后续研究的报道链接定位到第3节列明三个研究组工作的段落。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "2f1d73eadfd885c7cc43df62d9c6415a723ee45daa2f5ee5b333a19a38758e8d",
+      "old_bytes": 45007,
+      "new_sha256": "28f59cfba9d0d5d6e7ca6cacac3c7b7f2278261db8542a4d1e267d58f8adf62d",
+      "new_bytes": 45030,
+      "edits": [
+        {
+          "old_offset": 37396,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "a21a051e02d8bcf740ae5f06afc318e4b503da1fc0666f13c6a9534489e30adf",
+      "old_bytes": 28997,
+      "new_sha256": "adb9ad3aaf6298c1081163ae509d5548d9f4e815b5ba7af064f4bfc9dea0f679",
+      "new_bytes": 29143,
+      "edits": [
+        {
+          "old_offset": 9611,
+          "replacement": 1
+        },
+        {
+          "old_offset": 24013,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "9%93%AC%E9%9B%BE%E6%8A%91%E5%88%B6%E5%89%82F-53%E7%A0%94%E5%88%B6%E5%87%BA%E6%9D%A5%E5%90%8E",
+      "new": "4%B8%8A%E6%B5%B7%E6%9C%89%E6%9C%BA%E6%89%80%E5%90%84%E4%B8%AA%E6%B0%9F%E5%8C%96%E5%AD%A6%E8%AF%BE%E9%A2%98%E7%BB%84"
+    },
+    {
+      "old": "",
+      "new": "import f53_paragraph_locator_publication as f53_paragraph_locator\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_paragraph_locator, f53_paragraph_locator.V192_ADDITIONS)"
+    }
+  ]
+}
