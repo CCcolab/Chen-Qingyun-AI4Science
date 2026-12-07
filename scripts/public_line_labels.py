@@ -10,7 +10,9 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 LABEL_PATH = 'content/achievement-labels.v1.json'
-LABELS = json.loads((ROOT/LABEL_PATH).read_text('utf-8'))['labels']
+LABEL_MAPPING = json.loads((ROOT/LABEL_PATH).read_text('utf-8'))
+LABELS = LABEL_MAPPING['labels']
+CURRENT_LABELS = {**LABELS, **LABEL_MAPPING.get('current_labels', {})}
 ALIASES = {key: [value] for key, value in LABELS.items()}
 ALIASES['A01'] += ['全氟酮化学早期研究：六氟丙酮与双酚AF', '全氟酮化学早期研究', '全氟酮化学']
 ALIASES['A03'] += ['全氟叔丁基（PFtB）早期研究', 'PFtB 早期研究', 'PFtB早期研究']
@@ -51,7 +53,7 @@ def display_text(value: str) -> str:
     def expand(match):
         identifier = match.group()
         tail = value[match.end():]
-        if tail.startswith('（'+LABELS[identifier]+'）'):
+        if tail.startswith(('（'+LABELS[identifier]+'）', '（'+CURRENT_LABELS[identifier]+'）')):
             return identifier
         return reference(identifier)
     value = TOKEN.sub(expand, value)
@@ -191,8 +193,17 @@ def inspect_line_labels(root: Path) -> dict:
         original = (root/name).read_text('utf-8')
         if project_markdown(original) != original:
             errors.append('Public document references are not descriptive: '+name)
+    major_achievements = LABEL_MAPPING.get('major_achievements', {})
+    if major_achievements:
+        home = (root/'site/index.html').read_text('utf-8')
+        diagram = home.split('id="cq-achievements-svg"', 1)[1].split('</svg>', 1)[0]
+        cards = home.split('id="major-text-panel">', 1)[1].split('id="major-diagram-modal"', 1)[0]
+        for record in major_achievements.values():
+            title, target = escape(record['title']), escape(record['target'])
+            if f'href="{target}">{title}</a>' not in cards or f'href="{target}" aria-label="{title}"' not in diagram:
+                errors.append('Homepage card and diagram differ from the major achievement mapping: '+title)
     return {'status': 'failed' if errors else 'passed', 'pages': len(pages),
-            'documents': len(DOCUMENTS), 'labels': LABELS, 'errors': errors,
+            'documents': len(DOCUMENTS), 'labels': CURRENT_LABELS, 'errors': errors,
             'raw_scientific_data_changed': False, 'M0_resumed': False}
 
 

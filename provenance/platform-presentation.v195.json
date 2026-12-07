@@ -1,0 +1,758 @@
+{
+  "schema_version": "195.0",
+  "presentation_id": "PLATFORM-HOME-MAJOR-REVIEW-20261207-v195",
+  "publication_kind": "home_major_review",
+  "previous_presentation_commit": "18591d4e35fcaaf0a9666bce73ee46200c23326e",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html",
+    "people/stories/index.html",
+    "research/index.html",
+    "topics/index.html",
+    "topics/f53/index.html",
+    "topics/chen-reagent/index.html",
+    "topics/single-electron-transfer/index.html",
+    "topics/fluoroporphyrins/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v194.json",
+    "sha256": "30856d813398f9172614ba78c410cff2a26140e355d6e445174b64073d1396f4",
+    "presentation_id": "PLATFORM-F53-REFERENCE-ALIAS-20261207-v194"
+  },
+  "change_reason": "更新首页四项主要成就图解、文字与证据入口，修正交互和结构化元数据，统一A07成果线名称并调整首页学术回响实例。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "89c5d27f57ba61623f20e843e215b7e9fe3789ca584e4ae616594f43b5cd434e",
+      "old_bytes": 338167,
+      "new_sha256": "b398f00b52ed91b69753fe1866ae2bf5e23c4a6600f312e0c6d00c529eb55d39",
+      "new_bytes": 353193,
+      "edits": [
+        {
+          "old_offset": 388,
+          "replacement": 0
+        },
+        {
+          "old_offset": 6198,
+          "replacement": 1
+        },
+        {
+          "old_offset": 30278,
+          "replacement": 2
+        },
+        {
+          "old_offset": 30780,
+          "replacement": 3
+        },
+        {
+          "old_offset": 30874,
+          "replacement": 4
+        },
+        {
+          "old_offset": 31445,
+          "replacement": 5
+        },
+        {
+          "old_offset": 33221,
+          "replacement": 6
+        },
+        {
+          "old_offset": 38309,
+          "replacement": 7
+        },
+        {
+          "old_offset": 39343,
+          "replacement": 8
+        },
+        {
+          "old_offset": 39796,
+          "replacement": 9
+        },
+        {
+          "old_offset": 40233,
+          "replacement": 10
+        },
+        {
+          "old_offset": 40485,
+          "replacement": 11
+        },
+        {
+          "old_offset": 40760,
+          "replacement": 12
+        },
+        {
+          "old_offset": 41061,
+          "replacement": 13
+        },
+        {
+          "old_offset": 41323,
+          "replacement": 14
+        },
+        {
+          "old_offset": 41765,
+          "replacement": 15
+        },
+        {
+          "old_offset": 42183,
+          "replacement": 16
+        },
+        {
+          "old_offset": 42425,
+          "replacement": 17
+        },
+        {
+          "old_offset": 42674,
+          "replacement": 18
+        },
+        {
+          "old_offset": 42904,
+          "replacement": 19
+        },
+        {
+          "old_offset": 43161,
+          "replacement": 20
+        },
+        {
+          "old_offset": 43624,
+          "replacement": 21
+        },
+        {
+          "old_offset": 44019,
+          "replacement": 22
+        },
+        {
+          "old_offset": 44714,
+          "replacement": 23
+        },
+        {
+          "old_offset": 46210,
+          "replacement": 24
+        },
+        {
+          "old_offset": 46795,
+          "replacement": 25
+        },
+        {
+          "old_offset": 47185,
+          "replacement": 26
+        },
+        {
+          "old_offset": 47465,
+          "replacement": 27
+        },
+        {
+          "old_offset": 47674,
+          "replacement": 28
+        },
+        {
+          "old_offset": 48043,
+          "replacement": 29
+        },
+        {
+          "old_offset": 48460,
+          "replacement": 30
+        },
+        {
+          "old_offset": 48830,
+          "replacement": 31
+        },
+        {
+          "old_offset": 49327,
+          "replacement": 32
+        },
+        {
+          "old_offset": 49700,
+          "replacement": 33
+        },
+        {
+          "old_offset": 52108,
+          "replacement": 34
+        },
+        {
+          "old_offset": 53825,
+          "replacement": 35
+        },
+        {
+          "old_offset": 54049,
+          "replacement": 36
+        },
+        {
+          "old_offset": 150302,
+          "replacement": 37
+        },
+        {
+          "old_offset": 150757,
+          "replacement": 38
+        },
+        {
+          "old_offset": 151669,
+          "replacement": 39
+        },
+        {
+          "old_offset": 237971,
+          "replacement": 40
+        },
+        {
+          "old_offset": 262521,
+          "replacement": 41
+        },
+        {
+          "old_offset": 263035,
+          "replacement": 42
+        },
+        {
+          "old_offset": 290965,
+          "replacement": 43
+        },
+        {
+          "old_offset": 305011,
+          "replacement": 44
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "251e3a3f9471b54c7fddf716d7b5221bc3c7b95a7aae11db80ca287f5908fa49",
+      "old_bytes": 67906,
+      "new_sha256": "baedcbeb0a05d66de6aeb3db75d8a7b88772906d5f5c0d7341124bd815a75035",
+      "new_bytes": 68012,
+      "edits": [
+        {
+          "old_offset": 13495,
+          "replacement": 45
+        },
+        {
+          "old_offset": 16224,
+          "replacement": 46
+        },
+        {
+          "old_offset": 18886,
+          "replacement": 47
+        },
+        {
+          "old_offset": 20512,
+          "replacement": 48
+        },
+        {
+          "old_offset": 20723,
+          "replacement": 49
+        },
+        {
+          "old_offset": 26900,
+          "replacement": 50
+        },
+        {
+          "old_offset": 38658,
+          "replacement": 51
+        },
+        {
+          "old_offset": 39551,
+          "replacement": 52
+        },
+        {
+          "old_offset": 52329,
+          "replacement": 53
+        }
+      ]
+    },
+    {
+      "path": "site/people/stories/index.html",
+      "old_sha256": "13537701b84bb7c459204812e3180c24e8a4c6f0d43e34be342fac96bd06244c",
+      "old_bytes": 30433,
+      "new_sha256": "b6536ad81825d733aed855644506e2c8799b1c1d946683370bd67afd6c7d6367",
+      "new_bytes": 30453,
+      "edits": [
+        {
+          "old_offset": 20910,
+          "replacement": 54
+        }
+      ]
+    },
+    {
+      "path": "site/research/index.html",
+      "old_sha256": "be7ee8b5d7c76fae0e02504b56fa7caed5f18fca1566062b73409053e0246ae4",
+      "old_bytes": 80759,
+      "new_sha256": "69f3d7a2f9a2710dd2a8e6ec45cec12d7089929b2a9cc4fd826ec43c2b6116dd",
+      "new_bytes": 80802,
+      "edits": [
+        {
+          "old_offset": 7076,
+          "replacement": 55
+        },
+        {
+          "old_offset": 62894,
+          "replacement": 56
+        },
+        {
+          "old_offset": 66505,
+          "replacement": 57
+        },
+        {
+          "old_offset": 68605,
+          "replacement": 58
+        }
+      ]
+    },
+    {
+      "path": "site/topics/index.html",
+      "old_sha256": "d31752a6eeaba3c93648a965dfa1fbee2029e3661d7471544978dcc561ba98fa",
+      "old_bytes": 8969,
+      "new_sha256": "8140b454cd70f910e5951c503bb98bcc7028d81635a0c63082de7326e3c9566f",
+      "new_bytes": 8974,
+      "edits": [
+        {
+          "old_offset": 6459,
+          "replacement": 59
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "72984804686711b92552bbbe0417a2fce7e657c9933e59a75603b7ab635ccb4e",
+      "old_bytes": 45072,
+      "new_sha256": "0a7d2677627586fed9d402733f36cf3ecec79a1ecd29997fcb444624189de805",
+      "new_bytes": 45569,
+      "edits": [
+        {
+          "old_offset": 28868,
+          "replacement": 60
+        },
+        {
+          "old_offset": 44385,
+          "replacement": 61
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "17f2a5e4745cfb69f9d02ff453350074591dae133d6f5800b553948016974b43",
+      "old_bytes": 43190,
+      "new_sha256": "7a1e2d0f5c30eb383cf0f010dfaa2f6baf86bd9edc2b9e50329bbf6127a0fece",
+      "new_bytes": 43823,
+      "edits": [
+        {
+          "old_offset": 29904,
+          "replacement": 62
+        },
+        {
+          "old_offset": 32411,
+          "replacement": 63
+        },
+        {
+          "old_offset": 40313,
+          "replacement": 64
+        }
+      ]
+    },
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "cff5ea83a6e9c3b4e20302ceae4b0a4d4203a6da6c3574d8e3473d804b602836",
+      "old_bytes": 43010,
+      "new_sha256": "445b79e424100233b993ee6777e561bdb10d9b340fd6dccf564e7a7cbc5f82d8",
+      "new_bytes": 43025,
+      "edits": [
+        {
+          "old_offset": 170,
+          "replacement": 65
+        },
+        {
+          "old_offset": 6198,
+          "replacement": 66
+        },
+        {
+          "old_offset": 6379,
+          "replacement": 67
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoroporphyrins/index.html",
+      "old_sha256": "4cbb7a7012616cf30167ebcec673293a84a18abb3863f80eed2d2b66a9c91fa7",
+      "old_bytes": 35214,
+      "new_sha256": "ae900effc4a8865c6612a1f237e06634b26093f2c73a688ea31bb4111e782eb2",
+      "new_bytes": 35367,
+      "edits": [
+        {
+          "old_offset": 18154,
+          "replacement": 68
+        },
+        {
+          "old_offset": 29667,
+          "replacement": 69
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "3e60a1b4bd3a6dcb2572518d0bc57d5b1812865dc3438ca51e4ec29adf60c118",
+      "old_bytes": 29281,
+      "new_sha256": "e38a991e13c94b0613fb737caaf103b07bc7c8a438b7350a0ead56c550bc441f",
+      "new_bytes": 29411,
+      "edits": [
+        {
+          "old_offset": 9739,
+          "replacement": 70
+        },
+        {
+          "old_offset": 24297,
+          "replacement": 71
+        }
+      ]
+    },
+    {
+      "path": "content/achievement-labels.v1.json",
+      "old_sha256": "b63cec91955db4431480bb9bd9d886e794bc4a5f67ec5e36352c9cee91231cf8",
+      "old_bytes": 564,
+      "new_sha256": "6e4355654d30747875650466329c08dad415a466d9e30c6ee8f4fab472ded4b7",
+      "new_bytes": 1190,
+      "edits": [
+        {
+          "old_offset": 558,
+          "replacement": 72
+        }
+      ]
+    },
+    {
+      "path": "scripts/public_line_labels.py",
+      "old_sha256": "ef4b665d7dc4bc53c812f94e886c96e57dc62726e666e11ecc320385e85679b0",
+      "old_bytes": 10050,
+      "new_sha256": "19a9c12b591ce6fd65994935010f40cbdab268f1ed6b91fa838952579aacfea4",
+      "new_bytes": 10896,
+      "edits": [
+        {
+          "old_offset": 337,
+          "replacement": 73
+        },
+        {
+          "old_offset": 2953,
+          "replacement": 74
+        },
+        {
+          "old_offset": 8941,
+          "replacement": 75
+        },
+        {
+          "old_offset": 9069,
+          "replacement": 76
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"https://cccolab.github.io/Chen-Qingyun-AI4Science/#chen-qingyun\",\n      \"@type\": \"Person\",\n      \"name\": \"陈庆云\",\n      \"alternateName\": \"Qing-Yun Chen\",\n      \"birthDate\": \"1929-01-25\",\n      \"deathDate\": \"2023-03-02\",\n      \"jobTitle\": \"中国科学院院士\",\n      \"url\": \"https://cccolab.github.io/Chen-Qingyun-AI4Science/#people\",\n      \"sameAs\": [\n        \"https://sioc.cas.cn/sourcedb/cn/team/ys/200906/t20090621_6770739.html\"\n      ],\n      \"affiliation\": {\n        \"@type\": \"Organization\",\n        \"name\": \"中国科学院上海有机化学研究所\"\n      }\n    },\n    {\n      \"@type\": \"ScholarlyArticle\",\n      \"@id\": \"https://sioc-journal.cn/Jwk_hxxb/CN/Y1979/V37/I4/315\",\n      \"url\": \"https://sioc-journal.cn/Jwk_hxxb/CN/Y1979/V37/I4/315\",\n      \"headline\": \"全氟和多氟烷基磺酸的研究 II. 一些多氟烷基醚磺酸的合成\",\n      \"author\": [\n        {\n          \"@type\": \"Organization\",\n          \"name\": \"全氟磺酸组\"\n        }\n      ],\n      \"datePublished\": \"1979\",\n      \"pageStart\": \"315\",\n      \"pageEnd\": \"324\",\n      \"isPartOf\": {\n        \"@type\": \"PublicationIssue\",\n        \"issueNumber\": \"4\",\n        \"isPartOf\": {\n          \"@type\": \"PublicationVolume\",\n          \"volumeNumber\": \"37\",\n          \"isPartOf\": {\n            \"@type\": \"Periodical\",\n            \"name\": \"化学学报\"\n          }\n        }\n      }\n    },\n    {\n      \"@type\": \"ScholarlyArticle\",\n      \"@id\": \"https://doi.org/10.1039/C39890000705\",\n      \"url\": \"https://doi.org/10.1039/C39890000705\",\n      \"headline\": \"Methyl fluorosulphonyldifluoroacetate; a new trifluoromethylating agent\",\n      \"author\": [\n        {\n          \"@id\": \"https://cccolab.github.io/Chen-Qingyun-AI4Science/#chen-qingyun\"\n        },\n        {\n          \"@type\": \"Person\",\n          \"name\": \"Sheng-Wen Wu\"\n        }\n      ],\n      \"datePublished\": \"1989\",\n      \"pageStart\": \"705\",\n      \"pageEnd\": \"706\",\n      \"isPartOf\": {\n        \"@type\": \"PublicationIssue\",\n        \"issueNumber\": \"11\",\n        \"isPartOf\": {\n          \"@type\": \"Periodical\",\n          \"name\": \"Journal of the Chemical Society, Chemical Communications\"\n        }\n      },\n      \"identifier\": {\n        \"@type\": \"PropertyValue\",\n        \"propertyID\": \"DOI\",\n        \"value\": \"10.1039/C39890000705\"\n      }\n    },\n    {\n      \"@type\": \"ScholarlyArticle\",\n      \"@id\": \"https://doi.org/10.1021/ol0055622\",\n      \"url\": \"https://doi.org/10.1021/ol0055622\",\n      \"headline\": \"A Novel and Highly Efficient Synthesis of gem-Difluorocyclopropanes\",\n      \"author\": [\n        {\n          \"@type\": \"Person\",\n          \"name\": \"Feng Tian\"\n        },\n        {\n          \"@type\": \"Person\",\n          \"name\": \"Virginie Kruger\"\n        },\n        {\n          \"@type\": \"Person\",\n          \"name\": \"Olivia Bautista\"\n        },\n        {\n          \"@type\": \"Person\",\n          \"name\": \"Jian-Xin Duan\"\n        },\n        {\n          \"@type\": \"Person\",\n          \"name\": \"An-Rong Li\"\n        },\n        {\n          \"@type\": \"Person\",\n          \"name\": \"William R. Dolbier Jr.\"\n        },\n        {\n          \"@id\": \"https://cccolab.github.io/Chen-Qingyun-AI4Science/#chen-qingyun\"\n        }\n      ],\n      \"datePublished\": \"2000\",\n      \"pageStart\": \"563\",\n      \"pageEnd\": \"564\",\n      \"isPartOf\": {\n        \"@type\": \"PublicationIssue\",\n        \"issueNumber\": \"4\",\n        \"isPartOf\": {\n          \"@type\": \"PublicationVolume\",\n          \"volumeNumber\": \"2\",\n          \"isPartOf\": {\n            \"@type\": \"Periodical\",\n            \"name\": \"Organic Letters\"\n          }\n        }\n      },\n      \"identifier\": {\n        \"@type\": \"PropertyValue\",\n        \"propertyID\": \"DOI\",\n        \"value\": \"10.1021/ol0055622\"\n      }\n    },\n    {\n      \"@type\": \"ScholarlyArticle\",\n      \"@id\": \"https://doi.org/10.1021/jo9900937\",\n      \"url\": \"https://doi.org/10.1021/jo9900937\",\n      \"headline\": \"The Activation of Carbon−Chlorine Bonds in Per- and Polyfluoroalkyl Chlorides: DMSO-Induced Hydroperfluoroalkylation of Alkenes and Alkynes with Sodium Dithionite\",\n      \"author\": [\n        {\n          \"@type\": \"Person\",\n          \"name\": \"Zheng-Yu Long\"\n        },\n        {\n          \"@id\": \"https://cccolab.github.io/Chen-Qingyun-AI4Science/#chen-qingyun\"\n        }\n      ],\n      \"datePublished\": \"1999\",\n      \"pageStart\": \"4775\",\n      \"pageEnd\": \"4782\",\n      \"isPartOf\": {\n        \"@type\": \"PublicationIssue\",\n        \"issueNumber\": \"13\",\n        \"isPartOf\": {\n          \"@type\": \"PublicationVolume\",\n          \"volumeNumber\": \"64\",\n          \"isPartOf\": {\n            \"@type\": \"Periodical\",\n            \"name\": \"The Journal of Organic Chemistry\"\n          }\n        }\n      },\n      \"identifier\": {\n        \"@type\": \"PropertyValue\",\n        \"propertyID\": \"DOI\",\n        \"value\": \"10.1021/jo9900937\"\n      }\n    },\n    {\n      \"@type\": \"ScholarlyArticle\",\n      \"@id\": \"https://doi.org/10.1021/ja070855c\",\n      \"url\": \"https://doi.org/10.1021/ja070855c\",\n      \"headline\": \"Synthesis and Reactions of 20 π-Electron β-Tetrakis(trifluoromethyl)-meso-tetraphenylporphyrins\",\n      \"author\": [\n        {\n          \"@type\": \"Person\",\n          \"name\": \"Chao Liu\"\n        },\n        {\n          \"@type\": \"Person\",\n          \"name\": \"Dong-Mei Shen\"\n        },\n        {\n          \"@id\": \"https://cccolab.github.io/Chen-Qingyun-AI4Science/#chen-qingyun\"\n        }\n      ],\n      \"datePublished\": \"2007\",\n      \"pageStart\": \"5814\",\n      \"pageEnd\": \"5815\",\n      \"isPartOf\": {\n        \"@type\": \"PublicationIssue\",\n        \"issueNumber\": \"18\",\n        \"isPartOf\": {\n          \"@type\": \"PublicationVolume\",\n          \"volumeNumber\": \"129\",\n          \"isPartOf\": {\n            \"@type\": \"Periodical\",\n            \"name\": \"Journal of the American Chemical Society\"\n          }\n        }\n      },\n      \"identifier\": {\n        \"@type\": \"PropertyValue\",\n        \"propertyID\": \"DOI\",\n        \"value\": \"10.1021/ja070855c\"\n      }\n    }\n  ]\n}\n</script>\n"
+    },
+    {
+      "old": "",
+      "new": "#chen-reagent-achievement { scroll-margin-top: 1.5rem; }\n.major-achievement-intro { margin: 0 0 1rem; color: var(--soft); }\n#major-diagram-enlarge { margin-inline-start: auto; }\n#major-text-panel .major-achievement-thesis { font-weight: 650; color: var(--teal); }\n#major-text-panel .major-achievement-links { padding-top: .55rem; border-top: 1px solid var(--line); }\n@media print {\n  #major-diagram-panel { display: none !important; }\n  #major-achievements #major-text-panel[hidden] { display: grid !important; }\n}\n"
+    },
+    {
+      "old": "",
+      "new": " id=\"chen-reagent-achievement\" data-diagram-text-entry"
+    },
+    {
+      "old": "",
+      "new": "    <p class=\"major-achievement-intro\">四项主要学术成就是从<a href=\"#achievement-lines-preview\">八条科研成果线</a>中选出的代表性突破。可切换化学图解或文字详述，点击成就标题进入专题页。</p>\n"
+    },
+    {
+      "old": "><span class=\"major-diagram-scroll-hint\">左右滑动查看。 </span>选择图中成就进入专题",
+      "new": " class=\"major-diagram-scroll-hint\">左右滑动查看完整图解"
+    },
+    {
+      "old": " ",
+      "new": "\" aria-describedby=\""
+    },
+    {
+      "old": "4px; font-weight: 700; fill: #123f39; }\n              #cq-achievements-svg .chem-note { font-family: \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", system-ui, sans-serif; font-size: 13px; font-weight: 600; fill: #46625f",
+      "new": "3px; font-weight: 700; fill: #123f39; }\n              #cq-achievements-svg .chem-note { font-family: \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", system-ui, sans-serif; font-size: 12px; font-weight: 600; fill: #46625f; }\n              #cq-achievements-svg .chem-rxn-cond { font-family: \"PingFang SC\", \"Microsoft YaHei\", \"Segoe UI\", system-ui, sans-serif; font-size: 9.5px; font-weight: 600; fill: #46625f; }\n              #cq-achievements-svg .chem-prod { font-family: \"PingFang SC\", \"Microsoft YaHei\", \"Segoe UI\", system-ui, sans-serif; font-size: 12.5px; font-weight: 700; fill: #135c55; }\n              #cq-achievements-svg .chem-cond { font-family: \"PingFang SC\", \"Microsoft YaHei\", \"Segoe UI\", system-ui, sans-serif; font-size: 12.5px; font-weight: 600; fill: #172b29; }\n              #cq-achievements-svg .card-sub-sm { font-family: \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", system-ui, sans-serif; font-size: 11.8px; fill: #506660; }\n              #cq-achievements-svg .card-sub-gold { font-family: \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", system-ui, sans-serif; font-size: 11px; font-weight: 600; fill: #8b6236; }\n              #cq-achievements-svg .chem-italic { font-family: Georgia, \"Times New Roman\", serif; font-style: italic; font-weight: 700; fill: #172b29"
+    },
+    {
+      "old": "专题",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "-sm"
+    },
+    {
+      "old": "专题",
+      "new": ""
+    },
+    {
+      "old": "0\">\n              FSO<tspan dy=\"3.5\" font-size=\"10.5\">2</tspan><tspan dy=\"-3.5\">CF</tspan><tspan dy=\"3.5\" font-size=\"10.5\">2</tspan><tspan dy=\"-3.5",
+      "new": "2\">\n              FSO<tspan dy=\"3\" font-size=\"9.5\">2</tspan><tspan dy=\"-3\">CF</tspan><tspan dy=\"3\" font-size=\"9.5\">2</tspan><tspan dy=\"-3"
+    },
+    {
+      "old": "line x1=\"944\" y1=\"85\" x2=\"996\" y2=\"85\" stroke=\"#176e62\" stroke-width=\"1.8\" marker-end=\"url(#cq-ach-rxn-arrow)\"/>\n            <text class=\"chem-note\" x=\"1008\" y=\"90\">引入 –CF<tspan dy=\"3.5\" font-size=\"10",
+      "new": "text class=\"chem-rxn-cond\" x=\"957\" y=\"81\" text-anchor=\"middle\">催化 CuI / DMF</text>\n            <line x1=\"912\" y1=\"88\" x2=\"1002\" y2=\"88\" stroke=\"#176e62\" stroke-width=\"1.75\" marker-end=\"url(#cq-ach-rxn-arrow)\"/>\n            <text class=\"chem-prod\" x=\"1012\" y=\"92\">引入 –CF<tspan dy=\"3\" font-size=\"9"
+    },
+    {
+      "old": "2\">\n              FSO<tspan dy=\"3.5\" font-size=\"10.5\">2</tspan><tspan dy=\"-3.5\">CF</tspan><tspan dy=\"3.5\" font-size=\"10.5\">2</tspan><tspan dy=\"-3.5\">COOSiMe</tspan><tspan dy=\"3.5\" font-size=\"10.5\">3</tspan><tspan class=\"chem-note\" dx=\"-1\" dy=\"-3.5",
+      "new": "6\">\n              FSO<tspan dy=\"3\" font-size=\"9.5\">2</tspan><tspan dy=\"-3\">CF</tspan><tspan dy=\"3\" font-size=\"9.5\">2</tspan><tspan dy=\"-3\">COOSiMe</tspan><tspan dy=\"3\" font-size=\"9.5\">3</tspan><tspan class=\"chem-note\" dx=\"-1\" dy=\"-3"
+    },
+    {
+      "old": "line x1=\"944\" y1=\"117\" x2=\"996\" y2=\"117\" stroke=\"#176e62\" stroke-width=\"1.8\" marker-end=\"url(#cq-ach-rxn-arrow)\"/>\n            <text class=\"chem-note\" x=\"1008\" y=\"122\">提供 :CF<tspan dy=\"3.5\" font-size=\"10",
+      "new": "text class=\"chem-rxn-cond\" x=\"957\" y=\"115\" text-anchor=\"middle\">F<tspan dy=\"-3\" font-size=\"7.5\">–</tspan><tspan dy=\"3\"> 催化</tspan></text>\n            <line x1=\"912\" y1=\"122\" x2=\"1002\" y2=\"122\" stroke=\"#176e62\" stroke-width=\"1.75\" marker-end=\"url(#cq-ach-rxn-arrow)\"/>\n            <text class=\"chem-prod\" x=\"1012\" y=\"126\">提供 <tspan fill=\"#aa7545\" font-weight=\"900\">:</tspan>CF<tspan dy=\"3\" font-size=\"9"
+    },
+    {
+      "old": "\" x=\"712\" y=\"168\">1989 甲酯 MFSDA 三氟甲基化 · 2000 硅酯 TFDA 环加成",
+      "new": "-sm\" x=\"712\" y=\"168\">1989 甲酯催化三氟甲基化 · 2000 硅酯环丙烷化 · 2003/2010 复核"
+    },
+    {
+      "old": "专题",
+      "new": ""
+    },
+    {
+      "old": " X -->\n            <rect class=\"pill\" x=\"50\" y=\"291\" width=\"58\" height=\"36\" rx=\"8\"/>\n            <text class=\"chem\" x=\"79",
+      "new": "–X -->\n            <rect class=\"pill\" x=\"46\" y=\"291\" width=\"64\" height=\"36\" rx=\"8\"/>\n            <text class=\"chem\" x=\"78"
+    },
+    {
+      "old": "text class=\"chem-note\" x=\"223\" y=\"287\" text-anchor=\"middle\">金属、亲核试剂</text>\n            <text class=\"chem-note\" x=\"223\" y=\"305",
+      "new": "!-- Conditions above reaction arrow -->\n            <text class=\"chem-cond\" x=\"222\" y=\"291\" text-anchor=\"middle\">金属、亲核试剂</text>\n            <text class=\"chem-cond\" x=\"222\" y=\"308"
+    },
+    {
+      "old": "4\" y1=\"317\" x2=\"318\" y2=\"317\" stroke=\"#176e62\" stroke-width=\"2\" marker-end=\"url(#cq-ach-rxn-arrow)\"/>\n            <text class=\"chem-note\" x=\"223\" y=\"336\" text-anchor=\"middle\" font-size=\"11.5\">SET ",
+      "new": "2\" y1=\"318\" x2=\"320\" y2=\"318\" stroke=\"#176e62\" stroke-width=\"2\" marker-end=\"url(#cq-ach-rxn-arrow)\"/>\n            <text class=\"chem-note\" x=\"222\" y=\"337\" text-anchor=\"middle\" font-size=\"11.5\">单电子转移"
+    },
+    {
+      "old": "rect class=\"pill\" x=\"336\" y=\"291\" width=\"58\" height=\"36\" rx=\"8\"/>\n            <text class=\"chem\" x=\"366\" y=\"315\" text-anchor=\"middle\">R<tspan dy=\"4\" font-size=\"11.5\">F</tspan><tspan dy=\"-4\" fill=\"#aa7545\">·</tspan></text",
+      "new": "!-- Product radical pill: R_F• -->\n            <rect class=\"pill\" x=\"334\" y=\"291\" width=\"64\" height=\"36\" rx=\"8\"/>\n            <text class=\"chem\" x=\"365\" y=\"316\" text-anchor=\"middle\">R<tspan dy=\"4\" font-size=\"11.5\">F</tspan></text>\n            <circle cx=\"376\" cy=\"305\" r=\"2.3\" fill=\"#aa7545\"/"
+    },
+    {
+      "old": "\" x=\"34\" y=\"376\">拓展至",
+      "new": "-sm\" x=\"34\" y=\"376\">拓展至特定"
+    },
+    {
+      "old": "专题",
+      "new": ""
+    },
+    {
+      "old": "g transform=\"translate(825,310) scale(.85)\" aria-label=\"2007年论文支持信息第S2页化合物2的结构示意\">\n              <g fill=\"none\" stroke=\"#294c46\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n                <path d=\"M-11 -72H11L19 -49 42 -42 50 -19 72 -11V11L50 19 42 42 19 49 11 72H-11L-19 49 -42 42 -50 19 -72 11V-11L-50 -19 -42 -42 -19 -49Z\"/>\n                <path d=\"M-19 -49 -6 -39M19 -49 6 -39M-19 49 -6 39M19 49 6 39M-50 -19 -42 -8M-50 19 -42 8M50 -19 42 -8M50 19 42 8\"/>\n                <path d=\"M-42 -42 -54 -54M42 -42 54 -54M-42 42 -54 54M42 42 54 54M-72 -11 -88 -20M-72 11 -88 20M72 -11 88 -20M72 11 88 20",
+      "new": "!-- Mathematically symmetric convex ChemDraw-grade 20π β-tetrakis(CF3)-meso-tetraphenylisophlorin -->\n            <g transform=\"translate(825, 310) scale(0.90)\">\n              <g stroke=\"#294c46\" stroke-width=\"1.45\" stroke-linecap=\"round\">\n                <line x1=\"-18\" y1=\"-38\" x2=\"-7\" y2=\"-28\"/>\n                <line x1=\"18\" y1=\"-38\" x2=\"7\" y2=\"-28\"/>\n                <line x1=\"-18\" y1=\"38\" x2=\"-7\" y2=\"28\"/>\n                <line x1=\"18\" y1=\"38\" x2=\"7\" y2=\"28\"/>\n                <line x1=\"-42\" y1=\"-17\" x2=\"-31\" y2=\"-7\"/>\n                <line x1=\"-42\" y1=\"17\" x2=\"-31\" y2=\"7\"/>\n                <line x1=\"42\" y1=\"-17\" x2=\"31\" y2=\"-7\"/>\n                <line x1=\"42\" y1=\"17\" x2=\"31\" y2=\"7"
+    },
+    {
+      "old": "path d=\"M-8 -68H8M-8 68H8M-20 -45 -39 -39M20 -45 39 -39M-20 45 -39 39M20 45 39 39M-49 -15 -68 -8M49 -15 68 -8M-49 15 -68 8M49 15 68 8\"\n                fill=\"none\" stroke=\"#176e62\" stroke-width=\"1.35\" stroke-linecap=\"round\"/>\n              <text class=\"porph-nh\" x=\"0\" y=\"-32\" text-anchor=\"middle\">NH</text>\n              <text class=\"porph-nh\" x=\"0\" y=\"39\" text-anchor=\"middle\">NH</text>\n              <text class=\"porph-nh\" x=\"-32\" y=\"4\" text-anchor=\"middle\">NH</text>\n              <text class=\"porph-nh\" x=\"32\" y=\"4\" text-anchor=\"middle\">HN</text>\n              <text class=\"porph-label\" x=\"-56\" y=\"-54\" text-anchor=\"end\">Ph</text>\n              <text class=\"porph-label\" x=\"56\" y=\"-54\">Ph</text>\n              <text class=\"porph-label\" x=\"-56\" y=\"61\" text-anchor=\"end\">Ph</text>\n              <text class=\"porph-label\" x=\"56\" y=\"61\">Ph</text>\n              <text class=\"porph-label\" x=\"-90\" y=\"-18\" text-anchor=\"end\">F<tspan dy=\"3\" font-size=\"8.5\">3</tspan><tspan dy=\"-3\">C</tspan></text>\n              <text class=\"porph-label\" x=\"-90\" y=\"25\" text-anchor=\"end\">F<tspan dy=\"3\" font-size=\"8.5\">3</tspan><tspan dy=\"-3\">C</tspan></text>\n              <text class=\"porph-label\" x=\"90\" y=\"-18\">CF<tspan dy=\"3\" font-size=\"8.5\">3</tspan></text>\n              <text class=\"porph-label\" x=\"90\" y=\"25",
+      "new": "g stroke=\"#294c46\" stroke-width=\"1.45\" stroke-linecap=\"round\">\n                <line x1=\"-37\" y1=\"-33\" x2=\"-48\" y2=\"-45\"/>\n                <line x1=\"37\" y1=\"-33\" x2=\"48\" y2=\"-45\"/>\n                <line x1=\"-37\" y1=\"33\" x2=\"-48\" y2=\"45\"/>\n                <line x1=\"37\" y1=\"33\" x2=\"48\" y2=\"45\"/>\n                <line x1=\"-62\" y1=\"-11\" x2=\"-76\" y2=\"-18\"/>\n                <line x1=\"-62\" y1=\"11\" x2=\"-76\" y2=\"18\"/>\n                <line x1=\"62\" y1=\"-11\" x2=\"76\" y2=\"-18\"/>\n                <line x1=\"62\" y1=\"11\" x2=\"76\" y2=\"18\"/>\n              </g>\n              <polygon\n                points=\"-11,-58 11,-58 18,-38 37,-33 42,-17 62,-11 62,11 42,17 37,33 18,38 11,58 -11,58 -18,38 -37,33 -42,17 -62,11 -62,-11 -42,-17 -37,-33 -18,-38\"\n                fill=\"none\" stroke=\"#123f39\" stroke-width=\"2.45\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n              <g stroke=\"#176e62\" stroke-width=\"1.5\" stroke-linecap=\"round\">\n                <line x1=\"-8.5\" y1=\"-53.3\" x2=\"8.5\" y2=\"-53.3\"/>\n                <line x1=\"-8.5\" y1=\"53.3\" x2=\"8.5\" y2=\"53.3\"/>\n                <line x1=\"-44.2\" y1=\"-12.5\" x2=\"-58.0\" y2=\"-8.3\"/>\n                <line x1=\"-44.2\" y1=\"12.5\" x2=\"-58.0\" y2=\"8.3\"/>\n                <line x1=\"44.2\" y1=\"-12.5\" x2=\"58.0\" y2=\"-8.3\"/>\n                <line x1=\"44.2\" y1=\"12.5\" x2=\"58.0\" y2=\"8.3\"/>\n                <line x1=\"-34.2\" y1=\"-28.8\" x2=\"-19.5\" y2=\"-32.6\"/>\n                <line x1=\"34.2\" y1=\"-28.8\" x2=\"19.5\" y2=\"-32.6\"/>\n                <line x1=\"-34.2\" y1=\"28.8\" x2=\"-19.5\" y2=\"32.6\"/>\n                <line x1=\"34.2\" y1=\"28.8\" x2=\"19.5\" y2=\"32.6\"/>\n              </g>\n              <text class=\"porph-nh\" x=\"0\" y=\"-18\" text-anchor=\"middle\">NH</text>\n              <text class=\"porph-nh\" x=\"0\" y=\"26\" text-anchor=\"middle\">NH</text>\n              <text class=\"porph-nh\" x=\"-26\" y=\"4\" text-anchor=\"middle\">NH</text>\n              <text class=\"porph-nh\" x=\"26\" y=\"4\" text-anchor=\"middle\">HN</text>\n              <text class=\"porph-label\" x=\"-51\" y=\"-48\" text-anchor=\"end\">Ph</text>\n              <text class=\"porph-label\" x=\"51\" y=\"-48\" text-anchor=\"start\">Ph</text>\n              <text class=\"porph-label\" x=\"-51\" y=\"57\" text-anchor=\"end\">Ph</text>\n              <text class=\"porph-label\" x=\"51\" y=\"57\" text-anchor=\"start\">Ph</text>\n              <text class=\"porph-label\" x=\"-79\" y=\"-16\" text-anchor=\"end\">F<tspan dy=\"3\" font-size=\"8.5\">3</tspan><tspan dy=\"-3\">C</tspan></text>\n              <text class=\"porph-label\" x=\"-79\" y=\"23\" text-anchor=\"end\">F<tspan dy=\"3\" font-size=\"8.5\">3</tspan><tspan dy=\"-3\">C</tspan></text>\n              <text class=\"porph-label\" x=\"79\" y=\"-16\" text-anchor=\"start\">CF<tspan dy=\"3\" font-size=\"8.5\">3</tspan></text>\n              <text class=\"porph-label\" x=\"79\" y=\"23\" text-anchor=\"start"
+    },
+    {
+      "old": "6\" y=\"280\">氟烷基卟啉</text>\n            <text class=\"card-sub\" x=\"956\" y=\"310\">20π 非芳香异卟啉</text>\n            <text class=\"card-sub\" x=\"956\" y=\"334\">2007年分离无金属大环</text>\n            <text class=\"card-sub\" x=\"956\" y=\"358\">单晶表征 · 结构见原文",
+      "new": "9\" y=\"272\">氟烷基卟啉</text>\n            <text class=\"card-sub\" x=\"959\" y=\"301\">20π 非芳香异卟啉</text>\n            <text class=\"card-sub-sm\" x=\"959\" y=\"324\">2007年分离无金属大环</text>\n            <text class=\"card-sub-sm\" x=\"959\" y=\"347\">单晶表征 · 结构见原文</text>\n            <text class=\"card-sub-gold\" x=\"959\" y=\"370\">回应伍德沃德 1961 年设想"
+    },
+    {
+      "old": ">陈庆云带领研究组自主研制含醚键铬雾抑制剂，联合实验厂、电镀厂试制推广。1982年展览资料载有985个使用单位，10月项目获国家发明奖三等奖、上海市重大科研成果奖一等奖。含氟中间体带动基础",
+      "new": " class=\"major-achievement-thesis\">一项电镀车间的任务，催生了自主研制的含醚键抑雾剂，并带动后续基础研究。</p>\n        <p>1975 年起，陈庆云带领研究组从四氟乙烷‑β‑磺内酯、四氟乙烯等原料出发，研制含醚键全氟烷基磺酸钾盐 F-53，并与上海有机所实验厂、上海光明电镀厂等单位合作试制和试用。1979 年完成扩大试验。1982 年展览资料记载，实验厂具备年产 2 吨的能力，全国有 985 个使用单位。同年 10 月，合作项目获国家发明奖三等奖和上海市重大科研成果奖一等奖。据上海有机所院士简历，陈庆云在国家发明奖中排名第二。研制所得的中间体和副产物带动了含氟磺酸酯、二氟卡宾和三氟甲基化研究。</p>\n        <p>2013 年，Wang 等报道了末端含氯工业品 F-53B 的环境检出、降解与生态毒性筛查。陈庆云在 2018 年 2 月 9 日访谈中谈到长链含氟表面活性剂的持久性，传记同页记述了郭勇的替代"
+    },
+    {
+      "old": "</a></li>\n          <li><a href=\"topics/f53/index.html#a04-scale-up\">工厂试制</a></li>\n          <li><a href=\"topics/f53/index.html#a04-awards\">获奖记录",
+      "new": "与实测比较</a></li>\n          <li><a href=\"topics/f53/index.html#a04-source-1979\">1979 年原刊</a></li>\n          <li><a href=\"topics/f53/index.html#a04-book-industry\">厂所试制与推广史料</a></li>\n          <li><a href=\"achievements/citations/awards/index.html#award-f53-national-1982\">获奖记录与排名</a></li>\n          <li><a href=\"topics/f53/index.html#a04-historical-perspective\">环境研究与传记访谈"
+    },
+    {
+      "old": "        <span id=\"chen-reagent-achievement\"></span>\n",
+      "new": ""
+    },
+    {
+      "old": ">陈庆云与合作者从含氟磺酸酯研究发展出两种试剂。1989年报道的甲酯 MFSDA 后称“陈试剂”，可在铜催化下引入三氟甲基。2000年报道的硅酯 TFDA 提供二氟卡宾，使部分缺电子烯烃也能生成含氟三元环",
+      "new": " class=\"major-achievement-thesis\">同一含氟骨架的甲酯和硅酯，分别用于催化三氟甲基化与二氟卡宾环丙烷化。</p>\n        <p>1989 年，陈庆云与吴生文报告，氟磺酰基二氟乙酸甲酯（MFSDA，后称“陈试剂”）可在催化量碘化亚铜参与下，向所试芳基、烯基和烷基卤化物引入三氟甲基。甲酯的制备见于 1958 年授权的美国专利 US2852554A 实施例 IV，1989 年论文报告的是其催化三氟甲基化用途。2000 年，田丰、Dolbier、陈庆云等七位作者报道了三甲基硅酯 TFDA。该硅酯用三甲基氯硅烷制备，在氟离子催化下提供二氟卡宾，使丙烯酸正丁酯等缺电子烯烃也能环丙烷化。2003 年硅酯制备及应用、2010 年甲酯用于甾体的实例先后经 <em lang=\"en\">Organic Syntheses</em> 独立复核。</p>\n        <p>基因泰克 2024 年报道的 <a href=\"achievements/citations/extensions/index.html#shen-divarasib-2024\">Divarasib 中间体首代工艺</a>使用甲酯，首尔大学团队 2025 年也用甲酯<a href=\"achievements/citations/extensions/index.html#nucleoside\">修饰核苷糖环</a>。辉瑞 2024 年报道的<a href=\"achievements/citations/extensions/index.html#cabrera-2024\">二氟甲氧基脯氨酸衍生物工艺</a>使用相关游离酸 FSO₂CF₂CO₂H"
+    },
+    {
+      "old": "a06-representative-study\">用陈试剂引入三氟甲基</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#a06-tfda-cooperation\">用二氟卡宾构建含氟三元环",
+      "new": "ref-a06-patent1958\">1958 年专利</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#ref-cq-r05\">1989 年原刊</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#ref-cq-r07\">2000 年 TFDA 论文</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#ref-a06-orgsyn-checking\">两次独立复核</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#ref-cq-r21\">2024 年机理计算</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#cr-source-s01\">2018 年期刊题名</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#ref-a06-xie2020\">2020 年综述</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#ref-a06-su2026\">2026 年综述"
+    },
+    {
+      "old": ">陈庆云与合作者从溶剂效应出发，用金属、亲核试剂、氧化剂和光照发展多种氟烷基化方法，并拓展到部分较难反应的含氟氯代物。他主持的单电子转移项目获1989年度国家自然科学奖二等奖",
+      "new": " class=\"major-achievement-thesis\">从换溶剂改变产物的观察出发，研究不同的单电子转移引发体系，并拓展至特定含氟氯代物成键。</p>\n        <p>1984 年，陈庆云、陈亚雄与黄维垣报道了溶剂对碘苯氟烷基化的影响。研究组随后考察低价金属、亲核试剂、氧化剂和光照等引发方式，针对具体反应提出单电子转移或自由基链路径，发展多类氟烷基加成与取代方法。陈庆云主持的“氟化学中单电子转移反应的研究”获 1989 年度国家自然科学奖二等奖，据上海有机所院士简历排名第一。</p>\n        <p>1999 年，龙正宇与陈庆云用连二亚硫酸钠和二甲基亚砜实现特定全氟或多氟烷基氯代物的 C–Cl 键活化，使之与烯烃、炔烃成键。2001 年，黄小庭与陈庆云报道零价镍催化方法，适用对象包括部分缺电子烯烃"
+    },
+    {
+      "old": "a07-initiation-systems\">不同引发方式</a></li>\n          <li><a href=\"topics/single-electron-transfer/index.html#a07-solvent-followup\">溶剂与温度对照</a></li>\n          <li><a href=\"topics/single-electron-transfer/index.html#a07-awards\">获奖记录",
+      "new": "ref-a07-acta1984-906\">1984 年溶剂效应</a></li>\n          <li><a href=\"topics/single-electron-transfer/index.html#ref-cq-r06\">1999 年 C–Cl 键活化</a></li>\n          <li><a href=\"topics/single-electron-transfer/index.html#ref-heritage-s07\">2001 年零价镍体系</a></li>\n          <li><a href=\"achievements/citations/awards/index.html#award-set-national-1989\">国家自然科学奖记录</a></li>\n          <li><a href=\"achievements/citations/international/index.html#baguia-evano-2022\">2022 年综述</a></li>\n          <li><a href=\"topics/single-electron-transfer/index.html#a07-recent-citations\">2026 年光化学引证"
+    },
+    {
+      "old": ">陈庆云与合作者在卟啉环上直接引入氟烷基，再用偶联控制三氟甲基的取代位置和数量。2007年，团队从含四个三氟甲基的铜卟啉出发，分离出无中心金属的20π 非芳香异卟啉，并测定了它的单晶结构",
+      "new": " class=\"major-achievement-thesis\">把氟烷基化方法用于已成环的卟啉，以单晶结构为伍德沃德的 20π 异卟啉设想提供实验实例。</p>\n        <p>2000 年起，陈庆云受聘为湖南大学特聘教授，与郭灿城等合作开展有机氟与卟啉交叉研究。2003 年，金利美、曾卓、郭灿城与陈庆云把亚磺化脱卤方法用于自由碱卟啉，在吡咯 β 位直接引入全氟烷基。2005 年，刘超与陈庆云观察到所试溴代锌卟啉发生铜置换，随后发展了溴代铜、镍卟啉的钯催化定点三氟甲基化。论文所列四个 β 位取代的铜卟啉分离收率为 95%。</p>\n        <p>2007 年，刘超、沈冬梅与陈庆云从这种铜卟啉出发，经锌还原分离出无中心金属的 20π 非芳香异卟啉，并测定单晶结构。2017 年综述第 2.5 节讨论了外围三氟甲基的吸电子作用和内环氢的空间拥挤，为理解该大环的稳定性和鞍形构型提供线索"
+    },
+    {
+      "old": "topic-fluoroporphyrins\">直接氟烷基化与定点取代</a></li>\n          <li><a href=\"topics/fluoroporphyrins/index.html#a08-representative-study\">20π非芳香大环的分离与表征",
+      "new": "ref-cq-h09\">2003 年直接氟烷基化</a></li>\n          <li><a href=\"topics/fluoroporphyrins/index.html#ref-cq-h19\">2005 年定点取代</a></li>\n          <li><a href=\"topics/fluoroporphyrins/index.html#ref-cq-r10\">2007 年异卟啉单晶</a></li>\n          <li><a href=\"topics/fluoroporphyrins/index.html#ref-a08-woodward1961\">1961 年伍德沃德原文</a></li>\n          <li><a href=\"achievements/citations/international/index.html#reddy-anand-2017\">2017 年综述</a></li>\n          <li><a href=\"achievements/citations/extensions/index.html#sugimura-2022\">2022 年对照研究"
+    },
+    {
+      "old": "2003 年，<a href=\"achievements/citations/international/index.html#orgsyn\"><em lang=\"en\">Organic Syntheses</em></a> 独立复核了硅酯 TFDA 的制备与二氟环丙烷化实例",
+      "new": "<em lang=\"en\">Organic Syntheses</em> 于 <a href=\"achievements/citations/international/index.html#orgsyn\">2003 年复核 TFDA 的制备与环丙烷化</a>，于 <a href=\"achievements/citations/international/index.html#orgsyn-steroids-2010\">2010 年复核 MFSDA 的甾体三氟甲基化</a>"
+    },
+    {
+      "old": "",
+      "new": "          <li>2025 年，首尔大学 Song 等用<a href=\"achievements/citations/extensions/index.html#nucleoside\">陈试剂修饰核苷糖环</a>，并在文献 26(a) 引用 1989 年原作。</li>\n"
+    },
+    {
+      "old": "          <li>2026 年，南昌大学与卡尔斯鲁厄理工学院等机构的合作团队将甲酯 MFSDA 用作<a href=\"achievements/citations/extensions/index.html#battery\">锂金属电池电解液添加剂</a>。</li>\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "      const textEntry = section.querySelector('[data-diagram-text-entry]');\n"
+    },
+    {
+      "old": "text.contains(target",
+      "new": "(target === textEntry || text.contains(target)"
+    },
+    {
+      "old": "",
+      "new": "      }\n      if (textEntry) {\n        for (const link of document.querySelectorAll(`a[href=\"#${textEntry.id}\"]`)) {\n          link.addEventListener('click', () => showAnchor(textEntry));\n        }\n"
+    },
+    {
+      "old": "",
+      "new": " 键"
+    },
+    {
+      "old": "活化\",\n      \"contribution\": \"与合作者系统研究不同引发条件下的含氟卤代物转化，并把特定含氟氯代物的C–Cl",
+      "new": "键活化\",\n      \"contribution\": \"与合作者系统研究不同引发条件下的含氟卤代物转化，并把特定含氟氯代物的C–Cl 键"
+    },
+    {
+      "old": "",
+      "new": " 键"
+    },
+    {
+      "old": "",
+      "new": " 键"
+    },
+    {
+      "old": "",
+      "new": " 键"
+    },
+    {
+      "old": "C–Cl",
+      "new": " C–Cl 键"
+    },
+    {
+      "old": "C–Cl",
+      "new": " C–Cl 键"
+    },
+    {
+      "old": "2003 年，<a href=\"citations/international/index.html#orgsyn\"><em lang=\"en\">Organic Syntheses</em></a> 独立复核了硅酯 TFDA 的制备与二氟环丙烷化实例",
+      "new": "<em lang=\"en\">Organic Syntheses</em> 于 <a href=\"citations/international/index.html#orgsyn\">2003 年复核 TFDA 的制备与环丙烷化</a>，于 <a href=\"citations/international/index.html#orgsyn-steroids-2010\">2010 年复核 MFSDA 的甾体三氟甲基化</a>"
+    },
+    {
+      "old": "",
+      "new": "          <li>2025 年，首尔大学 Song 等用<a href=\"citations/extensions/index.html#nucleoside\">陈试剂修饰核苷糖环</a>，并在文献 26(a) 引用 1989 年原作。</li>\n"
+    },
+    {
+      "old": "          <li>2026 年，南昌大学与卡尔斯鲁厄理工学院等机构的合作团队将甲酯 MFSDA 用作<a href=\"citations/extensions/index.html#battery\">锂金属电池电解液添加剂</a>。</li>\n",
+      "new": ""
+    },
+    {
+      "old": "C–Cl",
+      "new": " C–Cl 键"
+    },
+    {
+      "old": "C–Cl",
+      "new": " C–Cl 键"
+    },
+    {
+      "old": "C–Cl",
+      "new": " C–Cl 键"
+    },
+    {
+      "old": "C–Cl活化）</span><span class=\"heritage-tag\">A09（学科建设与人才培养）</span><p class=\"heritage-locator\">故事涉及碘代物／铜粉／碘苯体系，不作为后续C–Cl",
+      "new": " C–Cl 键活化）</span><span class=\"heritage-tag\">A09（学科建设与人才培养）</span><p class=\"heritage-locator\">故事涉及碘代物／铜粉／碘苯体系，不作为后续C–Cl 键"
+    },
+    {
+      "old": "C–Cl活化） · A08（交叉研究与晚年拓展） · A09（学科建设与人才培养）</p><h2>宇根山健治贺信里的研究线索</h2><p>上海有机所保存的一张1996年照片里，陈庆云与宇根山健治在露台上合影。十三年后，两人在上海的一场学术聚会上再度相见。</p><p>2009年2月19日，日本冈山大学的宇根山健治与夫人来到上海，参加陈庆云的八十寿辰庆贺会。上海有机所次日的报道记载，庆贺会后，林国强主持学术报告会，宇根山健治与美国3M公司的裘再明、上海有机所的黎占亭分别作了报告。</p><p>宇根山在贺信中谈到，两种名称相近的试剂在合成中各有用途：甲酯试剂用于三氟甲基化，硅酯试剂用于二氟环丙烷化。宇根山还谈及单电子转移反应与含氟烷基卟啉。读者从这封信的记述中，可以看到一位同领域的研究者具体关注陈庆云的哪些工作。</p><nav class=\"story-actions\" aria-label=\"宇根山健治贺信里的研究线索后续阅读\"><a href=\"../../topics/single-electron-transfer/index.html#a07-initiation-systems\">A07（单电子转移与C–Cl活化）引发方法</a> · <a href=\"../../topics/chen-reagent/index.html#a06-contributions\">阅读A06（磺酸酯、二氟卡宾与三氟甲基化）成果</a> · <a href=\"../../topics/fluoroporphyrins/index.html#fluoroalkylporphyrins\">氟烷基卟啉与20π大环</a> · <a href=\"../../index.html#heritage-story-st24\">返回首页本则入口</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n<article class=\"story\" id=\"stories-st25\"><p class=\"story-line\">A07（单电子转移与C–Cl活化） · A09（学科建设与人才培养）</p><h2>从企业原料问题接续碳–氯键转化研究</h2><p>2010年，张成潘与陈庆云访问中化蓝天集团。集团在太仓设有氟化工研发基地和生产车间。企业提出一个实际问题：怎样把生产中产生的五氟氯乙烷转为有用的含氟产品？这把企业原料与研究团队已有的碳–氯键转化方法联系起来。</p><p>张成潘回忆，团队利用改进的脱卤亚磺化反应，先把该原料转为相应亚磺酸盐，再制得五氟碘乙烷。实验室阶段开发完成后，他们将工作移交企业；企业后来反馈能够重复，并可在原有反应规模上放大。企业提出需求，研究团队开展实验室开发，再由企业反馈后续进展，实验室方法由此走向新的应用对象。</p><p>陈先生也向胡金波、肖吉昌等年轻同行谈起类似的研究取向：重视国家和社会需要，并在解决实际问题的过程中发现基础性的科学问题。把原料、反应与用途连在一起，需要研究人员和企业共同工作。这段经历保存了合作过程与企业反馈，体现了他把氟化学用起来的持续追求。</p><nav class=\"story-actions\" aria-label=\"从企业原料问题接续碳–氯键转化研究后续阅读\"><a href=\"../../topics/single-electron-transfer/index.html#a07-enterprise-cooperation\">阅读A07（单电子转移与C–Cl",
+      "new": " C–Cl 键活化） · A08（交叉研究与晚年拓展） · A09（学科建设与人才培养）</p><h2>宇根山健治贺信里的研究线索</h2><p>上海有机所保存的一张1996年照片里，陈庆云与宇根山健治在露台上合影。十三年后，两人在上海的一场学术聚会上再度相见。</p><p>2009年2月19日，日本冈山大学的宇根山健治与夫人来到上海，参加陈庆云的八十寿辰庆贺会。上海有机所次日的报道记载，庆贺会后，林国强主持学术报告会，宇根山健治与美国3M公司的裘再明、上海有机所的黎占亭分别作了报告。</p><p>宇根山在贺信中谈到，两种名称相近的试剂在合成中各有用途：甲酯试剂用于三氟甲基化，硅酯试剂用于二氟环丙烷化。宇根山还谈及单电子转移反应与含氟烷基卟啉。读者从这封信的记述中，可以看到一位同领域的研究者具体关注陈庆云的哪些工作。</p><nav class=\"story-actions\" aria-label=\"宇根山健治贺信里的研究线索后续阅读\"><a href=\"../../topics/single-electron-transfer/index.html#a07-initiation-systems\">A07（单电子转移与 C–Cl 键活化）引发方法</a> · <a href=\"../../topics/chen-reagent/index.html#a06-contributions\">阅读A06（磺酸酯、二氟卡宾与三氟甲基化）成果</a> · <a href=\"../../topics/fluoroporphyrins/index.html#fluoroalkylporphyrins\">氟烷基卟啉与20π大环</a> · <a href=\"../../index.html#heritage-story-st24\">返回首页本则入口</a> · <a href=\"#story-index\">返回故事目录 ↑</a></nav></article>\n<article class=\"story\" id=\"stories-st25\"><p class=\"story-line\">A07（单电子转移与 C–Cl 键活化） · A09（学科建设与人才培养）</p><h2>从企业原料问题接续碳–氯键转化研究</h2><p>2010年，张成潘与陈庆云访问中化蓝天集团。集团在太仓设有氟化工研发基地和生产车间。企业提出一个实际问题：怎样把生产中产生的五氟氯乙烷转为有用的含氟产品？这把企业原料与研究团队已有的碳–氯键转化方法联系起来。</p><p>张成潘回忆，团队利用改进的脱卤亚磺化反应，先把该原料转为相应亚磺酸盐，再制得五氟碘乙烷。实验室阶段开发完成后，他们将工作移交企业；企业后来反馈能够重复，并可在原有反应规模上放大。企业提出需求，研究团队开展实验室开发，再由企业反馈后续进展，实验室方法由此走向新的应用对象。</p><p>陈先生也向胡金波、肖吉昌等年轻同行谈起类似的研究取向：重视国家和社会需要，并在解决实际问题的过程中发现基础性的科学问题。把原料、反应与用途连在一起，需要研究人员和企业共同工作。这段经历保存了合作过程与企业反馈，体现了他把氟化学用起来的持续追求。</p><nav class=\"story-actions\" aria-label=\"从企业原料问题接续碳–氯键转化研究后续阅读\"><a href=\"../../topics/single-electron-transfer/index.html#a07-enterprise-cooperation\">阅读A07（单电子转移与 C–Cl 键"
+    },
+    {
+      "old": "C–Cl",
+      "new": " C–Cl 键"
+    },
+    {
+      "old": "C–Cl活化）</h2>\n<p class=\"line-question\">从溶剂效应到含氟C–Cl活化，陈先生与合作者怎样发展具体氟烷基化方法？</p>\n<nav aria-label=\"A07（单电子转移与C–Cl",
+      "new": " C–Cl 键活化）</h2>\n<p class=\"line-question\">从溶剂效应到含氟C–Cl 键活化，陈先生与合作者怎样发展具体氟烷基化方法？</p>\n<nav aria-label=\"A07（单电子转移与 C–Cl 键"
+    },
+    {
+      "old": "C–Cl活化）成果脉络；陈亚雄的发现过程、龙正宇与黄小庭等的接续研究分别具名呈现。原脱卤亚磺化发现归黄维垣小组，陈先生团队的方法拓展另行说明。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A07_ACADEMIC_ACHIEVEMENTS_zh-CN.md\">A07（单电子转移与C–Cl活化）的具体学术贡献与合作 →</a></p></div><div class=\"record\"><h4>新增原作引用：从溶剂到具体反应</h4><p>新增关联1984年碘苯氟烷基化溶剂研究题录、1986年铜体系摘要，以及1999／2001两种C–Cl方法的原摘要。合成结果、抑制实验及未捕获到氟烷基铜的结果、原作者提出的可能SET解释分别呈现；1999摘要的方法贡献不被改写为完整机理证明。</p><p class=\"links\"><a href=\"../topics/single-electron-transfer/index.html\">单电子转移与C–Cl活化历史专题 →</a></p></div><div class=\"record\"><h4>附件与技术文书</h4><p>1999／2001两份SI提供反应条件与谱图等补充材料；正文与SI分层使用。同一申请的CN1752059A和CN1298686C两份完整说明书及权利要求对应核读登记保留；陈庆云、曹海萍为共同发明人。版本对照见上文，本轮没有新增实验或计算。</p></div></div></div>\n<div class=\"pending-work\" id=\"ai-a07-pending\"><h3>证据范围与待核事项</h3><ul><li>历史方法、原报观察与合作贡献归原作者；平台本轮完成资料关联与新增引用核对，相关解读仍待专业审阅。</li><li>SET解释按具体对象和原作者证据范围介绍；C–Cl",
+      "new": " C–Cl 键活化）成果脉络；陈亚雄的发现过程、龙正宇与黄小庭等的接续研究分别具名呈现。原脱卤亚磺化发现归黄维垣小组，陈先生团队的方法拓展另行说明。</p><p class=\"links\"><a href=\"https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/A07_ACADEMIC_ACHIEVEMENTS_zh-CN.md\">A07（单电子转移与 C–Cl 键活化）的具体学术贡献与合作 →</a></p></div><div class=\"record\"><h4>新增原作引用：从溶剂到具体反应</h4><p>新增关联1984年碘苯氟烷基化溶剂研究题录、1986年铜体系摘要，以及1999／2001两种C–Cl方法的原摘要。合成结果、抑制实验及未捕获到氟烷基铜的结果、原作者提出的可能SET解释分别呈现；1999摘要的方法贡献不被改写为完整机理证明。</p><p class=\"links\"><a href=\"../topics/single-electron-transfer/index.html\">单电子转移与 C–Cl 键活化历史专题 →</a></p></div><div class=\"record\"><h4>附件与技术文书</h4><p>1999／2001两份SI提供反应条件与谱图等补充材料；正文与SI分层使用。同一申请的CN1752059A和CN1298686C两份完整说明书及权利要求对应核读登记保留；陈庆云、曹海萍为共同发明人。版本对照见上文，本轮没有新增实验或计算。</p></div></div></div>\n<div class=\"pending-work\" id=\"ai-a07-pending\"><h3>证据范围与待核事项</h3><ul><li>历史方法、原报观察与合作贡献归原作者；平台本轮完成资料关联与新增引用核对，相关解读仍待专业审阅。</li><li>SET解释按具体对象和原作者证据范围介绍；C–Cl 键"
+    },
+    {
+      "old": "C–Cl",
+      "new": " C–Cl 键"
+    },
+    {
+      "old": "C–Cl",
+      "new": " C–Cl 键"
+    },
+    {
+      "old": "",
+      "new": "  <p id=\"a04-environment-interview\">2018年2月9日，陈庆云在访谈中谈到长链含氟表面活性剂的环境持久性，并提出应关注F-53是否存在类似问题。传记同页记载，郭勇在开展寻找替代化学的研究。<a href=\"#a04-book-environment\">访谈和传记出处</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "        <li id=\"a04-book-environment\"><strong>环境持久性与替代研究。</strong> 第86页正文及注1记陈庆云2018年2月9日访谈，同页记郭勇开展的替代研究。</li>\n"
+    },
+    {
+      "old": "s.google.com/patent/US2852554A/en#description\">美国专利US2852554A",
+      "new": "images.storage.googleapis.com/25/df/03/533c23114c92c9/US2852554.pdf#page=2\">美国专利US2852554A（PDF第2页，第4栏）"
+    },
+    {
+      "old": "<a href=\"https://search.crossref.org/?from_ui=yes&amp;q=10.1039/C8QO00025E\">Crossref题录",
+      "new": "上海有机所的郭勇为通讯作者之一。<a href=\"https://pubs.rsc.org/en/content/articlepdf/2018/qo/c8qo00025e#page=1\">原刊第1143页（可能触发访问验证）</a> · <a href=\"#ref-cq-r21\">《化学学报》机理研究的文献[4]"
+    },
+    {
+      "old": "",
+      "new": "    <li id=\"ref-a06-su2026\">苏雪、丁婧、曾广原、庞婉、刘超。<a href=\"https://hxsj.cbpt.cnki.net/portal/journal/portal/client/paper/671d50ac1996c3090a3397d524f5b5af\">《陈试剂的研究进展：从亲核三氟甲基化试剂到多功能氟烷基化试剂》（期刊摘要）</a>。《化学试剂》，2026。DOI 10.13822/j.cnki.hxsj.2026.0211。作者梳理2020–2026年报道的反应和用途。</li>\n"
+    },
+    {
+      "old": "C–Cl",
+      "new": " C–Cl 键"
+    },
+    {
+      "old": "C–Cl",
+      "new": " C–Cl 键"
+    },
+    {
+      "old": "C–Cl",
+      "new": " C–Cl 键"
+    },
+    {
+      "old": "C–Cl",
+      "new": " C–Cl 键"
+    },
+    {
+      "old": "api.crossref.org/works/10.1351/pac196102030383\">Crossref题录（JSON）",
+      "new": "media.iupac.org/publications/pac/1961/pdf/0203x0383.pdf#page=14\">IUPAC原文（PDF第14页，可能触发访问验证）</a> · <a href=\"https://pubmed.ncbi.nlm.nih.gov/27966924/\">2017年综述摘要对该设想的回顾"
+    },
+    {
+      "old": "",
+      "new": "import home_major_review_publication as home_major_review\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_major_review, home_major_review.V194_ADDITIONS)"
+    },
+    {
+      "old": "",
+      "new": "  },\n  \"current_labels\": {\n    \"A07\": \"单电子转移与 C–Cl 键活化\"\n  },\n  \"major_achievements\": {\n    \"A04\": {\n      \"title\": \"F-53铬雾抑制剂\",\n      \"target\": \"topics/f53/index.html#a04-contributions\"\n    },\n    \"A06\": {\n      \"title\": \"陈试剂与二氟卡宾试剂\",\n      \"target\": \"topics/chen-reagent/index.html#a06-contributions\"\n    },\n    \"A07\": {\n      \"title\": \"单电子转移反应\",\n      \"target\": \"topics/single-electron-transfer/index.html#a07-contributions\"\n    },\n    \"A08\": {\n      \"title\": \"氟烷基卟啉\",\n      \"target\": \"topics/fluoroporphyrins/index.html#fluoroalkylporphyrins\"\n    }\n"
+    },
+    {
+      "old": "S = json.loads((ROOT/LABEL_PATH).read_text('utf-8'))['labels']",
+      "new": "_MAPPING = json.loads((ROOT/LABEL_PATH).read_text('utf-8'))\nLABELS = LABEL_MAPPING['labels']\nCURRENT_LABELS = {**LABELS, **LABEL_MAPPING.get('current_labels', {})}"
+    },
+    {
+      "old": "'（'+LABELS[identifier]+'）'",
+      "new": "('（'+LABELS[identifier]+'）', '（'+CURRENT_LABELS[identifier]+'）')"
+    },
+    {
+      "old": "",
+      "new": "    major_achievements = LABEL_MAPPING.get('major_achievements', {})\n    if major_achievements:\n        home = (root/'site/index.html').read_text('utf-8')\n        diagram = home.split('id=\"cq-achievements-svg\"', 1)[1].split('</svg>', 1)[0]\n        cards = home.split('id=\"major-text-panel\">', 1)[1].split('id=\"major-diagram-modal\"', 1)[0]\n        for record in major_achievements.values():\n            title, target = escape(record['title']), escape(record['target'])\n            if f'href=\"{target}\">{title}</a>' not in cards or f'href=\"{target}\" aria-label=\"{title}\"' not in diagram:\n                errors.append('Homepage card and diagram differ from the major achievement mapping: '+title)\n"
+    },
+    {
+      "old": "",
+      "new": "CURRENT_"
+    }
+  ]
+}
