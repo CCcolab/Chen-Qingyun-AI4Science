@@ -1,0 +1,133 @@
+{
+  "schema_version": "196.0",
+  "presentation_id": "PLATFORM-MAJOR-REVIEW-REPLAY-20261207-v196",
+  "publication_kind": "major_review_replay",
+  "previous_presentation_commit": "ea3455537b303a3e95c286e1dc6066d12390a047",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v195.json",
+    "sha256": "e6b70b4c277dab1c0f5b26456c7ca9170f9a8891763410caf6cebb8abe4dfdb7",
+    "presentation_id": "PLATFORM-HOME-MAJOR-REVIEW-20261207-v195"
+  },
+  "change_reason": "让命名检查读取对应发布版本的映射表，并保持首页原始资料与引证数据逐字一致。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "b398f00b52ed91b69753fe1866ae2bf5e23c4a6600f312e0c6d00c529eb55d39",
+      "old_bytes": 353193,
+      "new_sha256": "a2b20b4606e21840a862a98ab085626e6e54558b3e6fa21eaa14847806574994",
+      "new_bytes": 353170,
+      "edits": [
+        {
+          "old_offset": 252974,
+          "replacement": 0
+        },
+        {
+          "old_offset": 277528,
+          "replacement": 1
+        },
+        {
+          "old_offset": 278049,
+          "replacement": 2
+        },
+        {
+          "old_offset": 305983,
+          "replacement": 3
+        },
+        {
+          "old_offset": 320033,
+          "replacement": 4
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "e38a991e13c94b0613fb737caaf103b07bc7c8a438b7350a0ead56c550bc441f",
+      "old_bytes": 29411,
+      "new_sha256": "8b0665a844ede948fe1b6b61c3b0f7f4d8cc85196e0ca9a16d985cc16cb0a2f0",
+      "new_bytes": 29549,
+      "edits": [
+        {
+          "old_offset": 9797,
+          "replacement": 5
+        },
+        {
+          "old_offset": 24427,
+          "replacement": 6
+        }
+      ]
+    },
+    {
+      "path": "scripts/public_line_labels.py",
+      "old_sha256": "19a9c12b591ce6fd65994935010f40cbdab268f1ed6b91fa838952579aacfea4",
+      "old_bytes": 10896,
+      "new_sha256": "bc260832b63fb46c8151198861c99015000b0c935dace90c98527233bc78effe",
+      "new_bytes": 10995,
+      "edits": [
+        {
+          "old_offset": 9090,
+          "replacement": 7
+        },
+        {
+          "old_offset": 9262,
+          "replacement": 8
+        },
+        {
+          "old_offset": 9907,
+          "replacement": 9
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": " 键",
+      "new": ""
+    },
+    {
+      "old": "键活化\",\n      \"contribution\": \"与合作者系统研究不同引发条件下的含氟卤代物转化，并把特定含氟氯代物的C–Cl 键",
+      "new": "活化\",\n      \"contribution\": \"与合作者系统研究不同引发条件下的含氟卤代物转化，并把特定含氟氯代物的C–Cl"
+    },
+    {
+      "old": " 键",
+      "new": ""
+    },
+    {
+      "old": " 键",
+      "new": ""
+    },
+    {
+      "old": " 键",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "import major_review_replay_publication as major_review_replay\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (major_review_replay, major_review_replay.V195_ADDITIONS)"
+    },
+    {
+      "old": "jor_achievements = LABEL_MAPPING",
+      "new": "pping = json.loads((root/LABEL_PATH).read_bytes())\n    major_achievements = mapping"
+    },
+    {
+      "old": "split('id=\"cq-achievements-svg\"', 1)[1].split('</svg>', 1)[0]\n        cards = home.split('id=\"major-text-panel\">', 1)[1].split('id=\"major-diagram-modal\"', 1",
+      "new": "partition('id=\"cq-achievements-svg\"')[2].partition('</svg>')[0]\n        cards = home.partition('id=\"major-text-panel\">')[2].partition('id=\"major-diagram-modal\"'"
+    },
+    {
+      "old": "CURRENT_LABELS",
+      "new": "{**mapping['labels'], **mapping.get('current_labels', {})}"
+    }
+  ]
+}

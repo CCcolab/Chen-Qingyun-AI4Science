@@ -193,17 +193,18 @@ def inspect_line_labels(root: Path) -> dict:
         original = (root/name).read_text('utf-8')
         if project_markdown(original) != original:
             errors.append('Public document references are not descriptive: '+name)
-    major_achievements = LABEL_MAPPING.get('major_achievements', {})
+    mapping = json.loads((root/LABEL_PATH).read_bytes())
+    major_achievements = mapping.get('major_achievements', {})
     if major_achievements:
         home = (root/'site/index.html').read_text('utf-8')
-        diagram = home.split('id="cq-achievements-svg"', 1)[1].split('</svg>', 1)[0]
-        cards = home.split('id="major-text-panel">', 1)[1].split('id="major-diagram-modal"', 1)[0]
+        diagram = home.partition('id="cq-achievements-svg"')[2].partition('</svg>')[0]
+        cards = home.partition('id="major-text-panel">')[2].partition('id="major-diagram-modal"')[0]
         for record in major_achievements.values():
             title, target = escape(record['title']), escape(record['target'])
             if f'href="{target}">{title}</a>' not in cards or f'href="{target}" aria-label="{title}"' not in diagram:
                 errors.append('Homepage card and diagram differ from the major achievement mapping: '+title)
     return {'status': 'failed' if errors else 'passed', 'pages': len(pages),
-            'documents': len(DOCUMENTS), 'labels': CURRENT_LABELS, 'errors': errors,
+            'documents': len(DOCUMENTS), 'labels': {**mapping['labels'], **mapping.get('current_labels', {})}, 'errors': errors,
             'raw_scientific_data_changed': False, 'M0_resumed': False}
 
 
