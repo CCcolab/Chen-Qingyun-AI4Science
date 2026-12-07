@@ -1,0 +1,228 @@
+{
+  "schema_version": "192.0",
+  "presentation_id": "PLATFORM-F53-SOURCE-PRECISION-20261207-v192",
+  "publication_kind": "f53_source_precision",
+  "previous_presentation_commit": "91be71713a78ed0a2cc941af38b1b6ecbe2f9be9",
+  "changed_html_paths": [
+    "topics/f53/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v191.json",
+    "sha256": "108a03a918546b1e7c6a5099944d2cae975f28c44bad80d92d8a052cc2b826ce",
+    "presentation_id": "PLATFORM-A01-FIRST-REPORT-ACCESS-20261207-v191"
+  },
+  "change_reason": "校核F-53早期原刊的表面张力数据与2001年回顾的产量记录，为正文补齐可核出处及页码，修复失效或无法定位的参考链接。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "b05287819a761cd2a1b1804814c88a72758131085c799247bc590525dd6f5cb1",
+      "old_bytes": 39752,
+      "new_sha256": "2f1d73eadfd885c7cc43df62d9c6415a723ee45daa2f5ee5b333a19a38758e8d",
+      "new_bytes": 45007,
+      "edits": [
+        {
+          "old_offset": 7722,
+          "replacement": 0
+        },
+        {
+          "old_offset": 7806,
+          "replacement": 1
+        },
+        {
+          "old_offset": 11015,
+          "replacement": 2
+        },
+        {
+          "old_offset": 12171,
+          "replacement": 3
+        },
+        {
+          "old_offset": 13127,
+          "replacement": 4
+        },
+        {
+          "old_offset": 13490,
+          "replacement": 5
+        },
+        {
+          "old_offset": 13733,
+          "replacement": 6
+        },
+        {
+          "old_offset": 14619,
+          "replacement": 7
+        },
+        {
+          "old_offset": 16031,
+          "replacement": 8
+        },
+        {
+          "old_offset": 16618,
+          "replacement": 9
+        },
+        {
+          "old_offset": 17338,
+          "replacement": 10
+        },
+        {
+          "old_offset": 17990,
+          "replacement": 11
+        },
+        {
+          "old_offset": 19497,
+          "replacement": 12
+        },
+        {
+          "old_offset": 20267,
+          "replacement": 13
+        },
+        {
+          "old_offset": 21193,
+          "replacement": 14
+        },
+        {
+          "old_offset": 22636,
+          "replacement": 15
+        },
+        {
+          "old_offset": 25661,
+          "replacement": 16
+        },
+        {
+          "old_offset": 28417,
+          "replacement": 17
+        },
+        {
+          "old_offset": 29752,
+          "replacement": 18
+        },
+        {
+          "old_offset": 31191,
+          "replacement": 19
+        },
+        {
+          "old_offset": 34319,
+          "replacement": 20
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "a1763a119b716dacce224813dd74684facfafd9e4ecfe8712f97521abecdf6dd",
+      "old_bytes": 28855,
+      "new_sha256": "a21a051e02d8bcf740ae5f06afc318e4b503da1fc0666f13c6a9534489e30adf",
+      "new_bytes": 28997,
+      "edits": [
+        {
+          "old_offset": 9547,
+          "replacement": 21
+        },
+        {
+          "old_offset": 23871,
+          "replacement": 22
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "refs",
+      "new": "public-references [id]"
+    },
+    {
+      "old": "",
+      "new": "  #public-references .a04-source-locators { margin: .4rem 0 .7rem; padding-inline-start: 1.25em; list-style: disc; }\n"
+    },
+    {
+      "old": "source-book\">回忆",
+      "new": "book-design\">回忆出处</a> · <a href=\"#a04-source-3m\">Zeromist原始"
+    },
+    {
+      "old": "后来回忆，设计路线时已经知道分子链中会引入氧，但当时还不知道这对性能有何影响。使用效果出来后，他推测醚氧可能是抑雾表现较好的原因之一。<a href=\"#a04-source-book",
+      "new": "回忆，设计时已经知道分子链中会引入醚氧。看到车间的使用效果后，他推测醚氧可能是抑雾表现较好的原因之一。<a href=\"#a04-book-design"
+    },
+    {
+      "old": "表4的两条八碳钾盐记录，24.5 ℃水溶液环法测定（达因/厘米）</caption>\n      <thead><tr><th scope=\"col\">原刊样品</th><th scope=\"col\">浓度 1×10⁻⁴%</th><th scope=\"col\">浓度 5×10⁻⁴",
+      "new": "1979年原刊表4前两行。24.5 ℃水溶液环法测定，单位为达因/厘米</caption>\n      <thead><tr><th scope=\"col\">样品及水溶液浓度</th><th scope=\"col\">5×10⁻⁴%</th><th scope=\"col\">1×10⁻⁴%</th><th scope=\"col\">5×10⁻⁵%</th><th scope=\"col\">1×10⁻⁵%</th><th scope=\"col\">5×10⁻⁶"
+    },
+    {
+      "old": "52.4</td><td>42.7</td></tr>\n        <tr id=\"a04-table4-chlorinated\"><th scope=\"row\">末端含氯 <span class=\"a04-formula\">ClCF₂(CF₂)₅OCF₂CF₂SO₃K</span></th><td>54.5</td><td>44.9",
+      "new": "42.7</td><td>52.4</td><td>55.8</td><td>64.2</td><td>66.4</td></tr>\n        <tr id=\"a04-table4-chlorinated\"><th scope=\"row\">末端含氯 <span class=\"a04-formula\">ClCF₂(CF₂)₅OCF₂CF₂SO₃K</span></th><td>44.9</td><td>54.5</td><td>58.0</td><td>63.5</td><td>65.5"
+    },
+    {
+      "old": "这些数值描述水溶液的表面张力。实际镀槽中的抑雾效果见<a href=\"#a04-workshop\">现场记录</a>。<a href=\"#a04-identity-caption\">查看两种钾盐与商品名的关系</a>。</p>\n  <p class=\"a04-source\"><a href=\"#a04-source-book\">制备路线与一氯化碘回用</a> · <a href=\"#a04-source-3m\">Zeromist的成分与研制资料</a> · <a href=\"#a04-source-1979\">查阅1979年原刊及表4页码",
+      "new": "前三个浓度下全氟端钾盐的表面张力较低，最低两个浓度下末端含氯样品较低。两种样品均含醚氧，表4比较的是碳链末端的差异。实际镀槽中的抑雾效果见<a href=\"#a04-workshop\">现场记录</a>。<a href=\"#a04-identity-caption\">查看两种钾盐与商品名的关系</a>。</p>\n  <p class=\"a04-source\"><a href=\"#a04-source-book-route\">链末取代与碘的回用</a> · <a href=\"#a04-source-3m\">Zeromist的镀铬资料</a> · <a href=\"#a04-source-1979-table4\">查阅原刊第320页表4"
+    },
+    {
+      "old": "",
+      "new": "#a04-visit-report-titles\">报告题名与出处</a> · <a href=\""
+    },
+    {
+      "old": "source-book\">陈庆云回忆工厂试制</a> · <a href=\"#a04-authorship\">合作署名记录</a> · <a href=\"#a04-source-1979\">1979年论文",
+      "new": "book-trial\">工厂试制与扩试记载</a> · <a href=\"#a04-authorship\">合作署名记录</a> · <a href=\"#a04-source-1979-p323\">1979年原刊第323页"
+    },
+    {
+      "old": "全国已有985个使用单位。按当时奖励审批材料的统计口径，至1988年夏，项目已获1050万元纯利润效益。<a href=\"#a04-source-book\">推广与效益记录",
+      "new": "展览资料记载全国已有985个使用单位。按当时奖励审批材料的统计口径，至1988年夏，项目已获1050万元纯利润效益。陈庆云在2001年回顾中另记，过去十多年间年产量为6吨，供应千余家电镀厂。<a href=\"#a04-book-industry\">1982年展览资料与奖励审批材料</a> · <a href=\"#ref-cq-r04-p805\">2001年回顾第805页"
+    },
+    {
+      "old": " · <a href=\"#a04-source-1982\">1982年应用报道</a>",
+      "new": ""
+    },
+    {
+      "old": "source-book\">《氟缘笃志：陈庆云传》年表</a>记载，陈庆云于1981年在上海光明电镀厂参加现场测试。同一张现场照片在<a href=\"#a04-source-cas\">传记与中国科学院转载报道</a>中标作1981年，在<a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/sgjy/tnull_6866349.html\">上海有机所「时光剪影」</a>中标作1982年秋，拍摄年份待进一步核对。<a href=\"#a04-source-cas\">《中国科学报》后来回顾</a>，1982年上海电镀厂使用F-53的镀槽液面浮起一层微小泡沫。</p>\n  <p id=\"a04-1982-reported-figures\">1982年《人民日报》称，采用F-53可使铬雾逸出量“降低一千倍”、铬酸用量节约20%以上，并写道“可以取消烟囱、铁塔、风机等净化装置”。报道未列具体工况。后来项目奖励审批材料也记录了工人劳动条件的改善。",
+      "new": "book-field\">《氟缘笃志：陈庆云传》图注和年表</a>记载，陈庆云于1981年在上海光明电镀厂参加现场测试。同一张现场照片在<a href=\"#a04-source-cas-field\">传记与中国科学院转载报道</a>中标作1981年，在<a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/sgjy/tnull_6866349.html\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所「时光剪影」</a>中标作1982年秋，拍摄年份待进一步核对。<a href=\"#a04-source-cas-field\">《中国科学报》后来回顾</a>，1982年上海电镀厂使用F-53的镀槽液面浮起一层微小泡沫。</p>\n  <p id=\"a04-1982-reported-figures\">1982年《人民日报》报道称，采用F-53可使铬雾逸出量“降低一千倍”、铬酸用量节约20%以上，并提到当时工厂的净化装置变化。报道未列具体工况。后来项目奖励审批材料也记录了工人劳动条件的改善。<a href=\"#a04-source-1982\">同期报道的铬雾段落</a>"
+    },
+    {
+      "old": "",
+      "new": "a href=\"#a04-book-factories\">两份工厂用例的原始出处</a><"
+    },
+    {
+      "old": "\">合成方法出处（原刊第315页）</a></p>\n  <p>研究组用色谱—质谱分析了四氟乙烯与一氯化碘反应体系中的副产物，并据此提出一条可能路径：先形成次卤酸酯，随后与烯烃加成，或分解生成二氟卡宾和氟光气。二氟卡宾是原作者根据副产物推断的中间体。原刊也保留了另一条可能的分解路径。<a href=\"#a04-source-1979",
+      "new": "-p315\">合成方法出处（原刊第315页）</a></p>\n  <p>研究组用色谱—质谱分析了四氟乙烯与一氯化碘反应体系中的副产物，并据此提出一条可能路径：先形成次卤酸酯，随后与烯烃加成，或分解生成二氟卡宾和氟光气。二氟卡宾是原作者根据副产物推断的中间体。原刊也保留了另一条可能的分解路径。<a href=\"#a04-source-1979-path"
+    },
+    {
+      "old": "团队通过变换酯基和亲核试剂，比较硫—氧与碳—氧断裂的产物，建立结构与反应选择性的联系。<a href=\"../perfluorosulfonates/index.html#a06-deep-reading\">磺酸酯断键实验</a></li>\n    <li><strong>单电子转移与成键。</strong> 陈庆云团队研究金属及过渡金属引发的反应，后续拓展到特定含氟氯代物。黄维垣团队发展亚磺化脱卤反应，胡昌明团队研究氧化还原引发体系。<a href=\"../single-electron-transfer/index.html#a07-contributions\">单电子转移与碳氯键活化</a></li>\n    <li><strong>二氟卡宾与三氟甲基化。</strong> F-53路线所用的四氟乙烷-β-磺内酯也是氟磺酰二氟乙酸甲酯的直接前体。陈庆云与吴生文后来开发了这种甲酯的三氟甲基化用途，它被称作“陈试剂”。此后，陈庆云与合作者还沿含氟磺酸衍生物发展了二氟卡宾试剂。<a href=\"../chen-reagent/index.html#a06-contributions\">陈试剂与二氟卡宾试剂",
+      "new": "从含醚磺酰氟出发制成不同结构的磺酸酯。陈庆云与合作者通过产物判断，在所试亲核反应中发生的是硫—氧断裂、碳—氧断裂，或两种路径。<a href=\"../perfluorosulfonates/index.html#a06-deep-reading\">磺酸酯断键实验</a></li>\n    <li><strong>单电子转移与成键。</strong> 研究组从全氟碘代物的加成和溶剂效应追问电子怎样转移，后续将成键拓展到特定含氟氯代物。陈庆云2001年回顾分别列出本组的金属引发、黄维垣组的亚磺化脱卤、胡昌明组的氧化还原体系。<a href=\"../single-electron-transfer/index.html#a07-solvent-discovery\">溶剂效应的原始证据</a> · <a href=\"#ref-cq-r04-p805\">三组工作与F-53的关系</a></li>\n    <li><strong>二氟卡宾与三氟甲基化。</strong> 四氟乙烷-β-磺内酯是F-53路线的起始原料，也是合成甲酯MFSDA的前体。团队先后研究多种二氟卡宾前体。1989年，陈庆云与吴生文报告用甲酯MFSDA在铜催化下引入三氟甲基，该甲酯后来被称为“陈试剂”。<a href=\"../chen-reagent/index.html#a06-evolution\">二氟卡宾前体</a> · <a href=\"../chen-reagent/index.html#ref-cq-r05\">1989年论文及原刊入口</a> · <a href=\"#a04-source-sioc-f53b\">共同原料与试剂发展"
+    },
+    {
+      "old": "source-book\">回忆出处</a> · <a href=\"#ref-cq-r04\">陈庆云2001年回顾</a> · <a href=\"#a04-source-cas\">中国科学院刊载的学科史报道",
+      "new": "book-continuity\">回忆与传记出处</a> · <a href=\"#ref-cq-r04\">陈庆云2001年回顾全文入口</a> · <a href=\"#a04-source-cas\">学科史报道第3节"
+    },
+    {
+      "old": "\">原刊第315、319–320、323页</a> · <a href=\"#ref-s1\">全氟端钾盐的研制路线</a> · <a href=\"#a04-source-book",
+      "new": "-p323\">原刊第323页与第321页表6</a> · <a href=\"#ref-s1\">全氟端钾盐的研制路线</a> · <a href=\"#a04-source-book-route"
+    },
+    {
+      "old": "\">1979年原刊</a> · <a href=\"#a04-source-sioc-f53b\">上海有机所后续记载</a></li>\n    <li><strong>年代及数字。</strong> 1979年为路线扩大试验，1982年的2吨为年产能力，985为使用单位数。1988年的纯利润效益、1982年报纸的每吨测算、工厂用例和原刊物性各按原出处理解。</li>\n    <li><strong>产品命名。</strong> 现有回忆把“53”与记录送检样品的实验本第53页相联系。",
+      "new": "-table4\">1979年原刊表4</a> · <a href=\"#a04-source-sioc-f53b\">上海有机所后续记载</a></li>\n    <li><strong>年代及数字。</strong> 1979年为路线扩大试验，1982年的2吨为当时年产能力，985为使用单位数。2001年回顾所述6吨为后来的年产量。1988年的纯利润效益、1982年报纸的每吨测算、工厂用例和原刊物性各按原出处理解。</li>\n    <li><strong>产品命名。</strong> 现有回忆把“53”与记录送检样品的实验本第53页相联系。<a href=\"#a04-book-design\">传记出处</a>"
+    },
+    {
+      "old": "\">1979年原刊参考文献</a></li>\n  <li id=\"a04-award-cas-record\"><strong>获奖项目与年份。</strong> 传记第53页正文和图5-3用「抑铬雾剂F-53及其制备」，第116页年表用「抑铬雾剂F-53的研制」，两处所记获奖年月均为1982年10月。第55页图5-5为F-115制冷剂项目的获奖证书书影，第116页年表记该项目于1980年2月获上海市重大科研成果奖三等奖。<a href=\"#a04-source-book\">传记书目与页码",
+      "new": "-p323\">1979年原刊参考文献</a></li>\n    <li id=\"a04-award-cas-record\"><strong>获奖项目与年份。</strong> 传记第53页正文和图5-3用「抑铬雾剂F-53及其制备」，第116页年表用「抑铬雾剂F-53的研制」，两处所记获奖年月均为1982年10月。<a href=\"#a04-source-national-award\">F-53证书与授奖公告"
+    },
+    {
+      "old": ">《全氟烷基醚磺酸盐的制备和应用》机构著录</a>。《化学学报》1977，35：209–220。上海有机所机构条目列出起页209。<a href=\"#a04-authorship\">参见两种署名记录说明</a>。</li>\n    <li id=\"a04-source-1978\">中国科学院上海有机化学研究所全氟磺酸组。<a href=\"https://sioc.cas.cn/kxj/ml/hwy/xscj/202308/t20230823_6866954.html\">《Synthesis and Application of Oxa-Perfluoroalkane Sulfonic Acids》机构著录</a>。Scientia Sinica，1978，21卷，第773页起。1979年原刊参考文献[1]并列引述这篇英文论文和1977年《化学学报》论文。</li>\n    <li id=\"a04-source-1979\"><span id=\"a04-study-source-cq-h15\"></span><span id=\"a04-deep-reading-source-cq-h15\"></span>全氟磺酸组。<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/Y1979/V37/I4/315\">《全氟和多氟烷基磺酸的研究 II. 一些多氟烷基醚磺酸的合成》</a>。《化学学报》1979，37(4)：315–324。链接为期刊摘要页，可从页内找 PDF，也可从<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/volumn/volumn_1548.shtml\">当期目录</a>进入。合成方法见第315页，原作者的机理讨论见第318–319页。第319页另记末端氯代钾盐的抑雾用途及碘氯化物的回收，第320页（PDF第6页）表4列水溶液表面张力，第321页表6为核磁记录，第323页载氯化实例、致谢与参考文献[1]。</li>\n    <li id=\"ref-cq-r04\"><span id=\"a04-study-source-cq-r04\"></span>陈庆云。<a href=\"https://sioc-journal.cn/Jwk_yjhx/EN/Y2001/V21/I11/805\">《抑铬雾剂F-53的研制带动了有机氟化学的发展》（英文摘要）</a>。《有机化学》2001，21(11)：805–809。摘要列出 F-53 结构式。</li>\n    <li id=\"a04-source-1982\"><span id=\"a04-study-source-cq-h03\"></span>肖关根。<a href=\"https://www.rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1982/04/1982-04-08.htm\">《上海科技新花》（第三方转录）</a>。《人民日报》1982-04-08，第3版，组稿最后一条。</li>\n    <li id=\"a04-source-national-award\">《氟缘笃志：陈庆云传》第53页图5-3为国家发明证书书影，编号A00212，等级「三等」，落款1982年10月。第116页年表亦记该项获奖。<a href=\"#a04-source-book\">传记书目信息</a>。《人民日报》1982年8月1日第4版曾刊登<a href=\"https://www.rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1982/08/1982-08-01.htm\">《国家科委发明评选委员会公告》（第三方转录）</a>，将项目列入三等奖。报纸转录中的项目名以证书校准",
+      "new": " target=\"_blank\" rel=\"noopener noreferrer\">《全氟烷基醚磺酸盐的制备和应用》（上海有机所题录）</a>。《化学学报》1977，35卷，第209页起。可核题名、起页及合作单位。暂未找到可直达的原刊全文。<a href=\"#a04-authorship\">两处署名的对照</a>。</li>\n    <li id=\"a04-source-1978\">中国科学院上海有机化学研究所全氟磺酸组。<a href=\"https://sioc.cas.cn/kxj/ml/hwy/xscj/202308/t20230823_6866954.html\" target=\"_blank\" rel=\"noopener noreferrer\">《Synthesis and Application of Oxa-Perfluoroalkane Sulfonic Acids》（上海有机所题录）</a>。<i>Scientia Sinica</i>，1978，21卷，第773页起。暂未找到可直达的原刊全文。<a href=\"#a04-source-1979-p323\">1979年原刊的参考文献[1]</a>并列引述两篇论文。</li>\n    <li id=\"a04-source-1979\"><span id=\"a04-study-source-cq-h15\"></span><span id=\"a04-deep-reading-source-cq-h15\"></span>全氟磺酸组。《全氟和多氟烷基磺酸的研究 II. 一些多氟烷基醚磺酸的合成》。《化学学报》1979，37(4)：315–324。打开<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/Y1979/V37/I4/315\" target=\"_blank\" rel=\"noopener noreferrer\">期刊原文入口</a>后点「PDF」可读全文。<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/volumn/volumn_1548.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">当期目录</a>亦列出此文。\n      <ul class=\"a04-source-locators\">\n        <li id=\"a04-source-1979-p315\"><strong>合成范围。</strong> 第315页（PDF第1页）摘要概括反应涉及的烯烃与卤化试剂。</li>\n        <li id=\"a04-source-1979-path\"><strong>反应路径与端基。</strong> 第318–319页（PDF第4–5页）讨论副产物、机理推断、回收碘的氯化物，以及末端氯代钾盐的用途。</li>\n        <li id=\"a04-source-1979-table4\"><strong>表面张力。</strong> 第320页表4（PDF第6页）前两行可对照全氟端与末端含氯的八碳钾盐。</li>\n        <li id=\"a04-source-1979-p323\"><strong>十碳实例、致谢与署名。</strong> 第323页（PDF第9页）载换氯实例、协助分析单位及参考文献[1]。核磁数据见第321页表6（PDF第7页）。</li>\n      </ul>\n    </li>\n    <li id=\"ref-cq-r04\"><span id=\"a04-study-source-cq-r04\"></span>陈庆云。《抑铬雾剂F-53的研制带动了有机氟化学的发展》。《有机化学》2001，21(11)：805–809。打开<a href=\"https://sioc-journal.cn/Jwk_yjhx/CN/abstract/abstract325798.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">期刊中文原文入口</a>后点「PDF」可读全文。\n      <ul class=\"a04-source-locators\">\n        <li id=\"ref-cq-r04-p805\"><strong>F-53结构、年产量与研究分工。</strong> 第805页（PDF第1页）载全氟端钾盐结构，回顾过去十多年年产6吨、供应千余家电镀厂，并列出三个研究组利用含氟中间体开展的工作。</li>\n      </ul>\n    </li>\n    <li id=\"a04-source-1982\">肖关根。<a href=\"https://cn.govopendata.com/renminribao/1982/04/08/3/#article-593309:~:text=%E5%A6%82%E6%9E%9C%E9%87%87%E7%94%A8%E4%B8%8A%E6%B5%B7%E6%9C%89%E6%9C%BA%E6%89%80%E7%A0%94%E5%88%B6%E7%9A%84F53%E9%93%AC%E9%9B%BE%E6%8A%91%E5%88%B6%E5%89%82\" target=\"_blank\" rel=\"noopener noreferrer\">《上海科技新花》（第三方转录，定位铬雾段落）</a>。《人民日报》1982年4月8日第3版。铬雾及铬酸用量数据与每吨节能测算均见该段。</li>\n    <li id=\"a04-source-national-award\">《氟缘笃志：陈庆云传》第53页图5-3为国家发明证书书影，编号A00212，等级「三等」，落款1982年10月。第116页年表亦记该项获奖。<a href=\"#a04-source-book\">传记书目信息</a>。《人民日报》1982年8月1日第4版<a href=\"https://cn.govopendata.com/renminribao/1982/08/01/4/#article-602783:~:text=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E4%B8%8A%E6%B5%B7%E6%9C%89%E6%9C%BA%E5%8C%96%E5%AD%A6%E7%A0%94%E7%A9%B6%E6%89%80%E9%BB%84%E7%BB%B4%E5%9E%A3%E7%AD%89\" target=\"_blank\" rel=\"noopener noreferrer\">《国家科委发明评选委员会公告》（第三方转录，定位授奖条目）</a>将项目列入三等奖。项目名称按证书书影著录"
+    },
+    {
+      "old": "可直接阅读摘要。暂未核实可直接打开的全文。<a href=\"https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html#:~:text=The%20legacy%20of%20Prof.\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所图书馆摘要</a> · <a href=\"https://www.sciencedirect.com/science/article/pii/S2451929423005739\" target=\"_blank\" rel=\"noopener noreferrer\">出版商入口（可能需验证）</a></li>\n    <li id=\"a04-source-cas\">杨晨。<a href=\"https://www.cas.cn/zt/sszt/75yq/zlzq/202409/t20240913_5031733.shtml\">《“上海氟”，何以为？》</a>。《中国科学报》2024-06-21，中国科学院转载。含1981年现场图注及不同研究组的工作。</li>\n    <li id=\"a04-source-sioc-f53b\"><a href=\"https://sioc.cas.cn/news/kjdt/202306/t20230602_6768151.html\">上海有机所关于含氟中间体与后续研究的报道</a>。2018年1月30日。正文列 F-53B 的八碳末端氯代结构。</li>\n    <li id=\"a04-source-huang-anniversary\"><a href=\"https://www.sioc.ac.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf\">《黄维垣院士90华诞志庆集》（PDF）</a>。第54–55页陈庆云《高山景行 士之楷模》记载赴美途中所作报告。</li>\n    <li id=\"a04-source-1979-visit\">陈庆云。<a href=\"https://sioc.cas.cn/kxj/ml/cqy/shhd/201702/W020230825637128817177.jpg\">《氟化学的进展——介绍美国第四次冬季氟化学会议》（原页扫描图）</a>。《自然杂志》印刷第360页，左栏记载代表团的报告题名。</li>\n    <li id=\"ref-s1\"><a href=\"https://sioc.cas.cn/kxj/ml/cqy/jnc/\">中国科学院上海有机化学研究所陈庆云纪念册</a>。F-53研制段记述全氟端钾盐的制备路线。</li>\n    <li id=\"a04-source-3m\">H. G. Bryce。<a href=\"https://www.ag.state.mn.us/Office/Cases/3M/docs/PTX/PTX3022.pdf#page=97\">Industrial and Utilitarian Aspects of Fluorine Chemistry</a>。印刷第391页图55及第392页正文记载Zeromist所用八碳磺酸盐及其镀液表面张力。第495页参考文献85注明Udylite商标。另见Neil MacKay的<a href=\"https://www.ag.state.mn.us/Office/Cases/3M/docs/PTX/PTX1365.pdf#page=33\">A Chemical History of 3M 1933–1990</a>印刷第51页，记述Udylite与3M的分工。</li>\n    <li id=\"ref-cq-r12\">Siwen Wang等。<a href=\"https://hero.epa.gov/reference/2850951/\">2013年F-53B环境研究摘要（美国环保署文献库）</a>。Environmental Science &amp; Technology，47：10163–10170。结构见第10164页表1，商品化回顾见第10163页，温州采样与降解筛查见第10167–10169页。<a href=\"https://doi.org/10.1021/es401525n\">DOI 10.1021/es401525n</a>。</li>\n    <li id=\"a04-source-niva-2017\">挪威水研究所（NIVA）。<a href=\"https://www.niva.no/en/news/chinese-pfos-alternative-overlooked-for-30-years\">First Report of a Chinese PFOS Alternative Overlooked for 30 Years</a>。2017年12月22日。报道所涉对象为含氯F-53B，原研究见<a href=\"#ref-cq-r12\">Wang等2013年论文</a>。</li>\n  <li id=\"a04-source-ruan-2015\">Ting Ruan等。<a href=\"https://hero.epa.gov/reference/2850116/\">2015年F-53B商品组分分析摘要（美国环保署文献库）</a>。Environmental Science &amp; Technology，49(11)：6519–6527。<a href=\"https://doi.org/10.1021/acs.est.5b01010\">DOI 10.1021/acs.est.5b01010</a>。</li>\n    <li id=\"a04-source-iarc\">国际癌症研究机构（IARC）。<a href=\"https://www.ncbi.nlm.nih.gov/sites/books/NBK304377/\">六价铬化合物致癌性评估</a>。《IARC专著》第100C卷，2012年，“Chromium (VI) Compounds”第5节将六价铬化合物列为对人类致癌（第1类）。<a href=\"https://archive.cdc.gov/www_cdc_gov/niosh/topics/hexchrom/default.html\">美国国家职业安全卫生研究所的六价铬职业健康资料</a>。</li>\n    <li id=\"a04-source-stockholm\">《斯德哥尔摩公约》。<a href=\"https://treaties.un.org/doc/Publication/CN/2009/CN.524.2009-Eng.pdf#page=19\">缔约方大会决定SC-4/17（2009），用途条款</a>。<a href=\"https://treaties.un.org/doc/Publication/CN/2019/CN.588.2019-Eng.pdf#page=6\">缔约方大会决定SC-9/4（2019），中文豁免条款</a>。</li>\n    <li id=\"a04-source-book\"><span id=\"a04-study-source-heritage-s01\"></span>朱晶、刘超。《氟缘笃志：陈庆云传》。中国科学技术出版社，2024。ISBN 978-7-5236-0741-1。第48–55、60–63、69、88、116页。第60页梳理F-53中间体和三个研究组的后续工作，第88页记陈庆云回顾工业路线如何带出二氟卡宾和三氟甲基化研究。<span id=\"a04-source-book-route\">第51页载陈庆云对链末换氟及改用换氯的回忆。</span>现场测试见第53页图5-2及第116页年表。工厂用例见第52页注3所引李宗志《使用F53的经济效果》（《天津电镀》1981年第1期第19页）及注4所引《环境保护技术革新丛书》第1集（1983年，第173–174页）。工业能力及推广数见第52页注2，效益见第54页注1所引升级奖励审批呈报表。",
+      "new": "<a href=\"https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html#:~:text=The%20legacy%20of%20Prof.\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所图书馆摘要可直接阅读</a>。出版商入口本次触发访问验证，尚未核实全文可以直达。</li>\n    <li id=\"a04-source-cas\">杨晨。<a href=\"https://www.cas.cn/zt/sszt/75yq/zlzq/202409/t20240913_5031733.shtml#:~:text=%E9%93%AC%E9%9B%BE%E6%8A%91%E5%88%B6%E5%89%82F-53%E7%A0%94%E5%88%B6%E5%87%BA%E6%9D%A5%E5%90%8E\" target=\"_blank\" rel=\"noopener noreferrer\">《“上海氟”，何以为？》第3节</a>。《中国科学报》2024年6月21日，中国科学院转载。第3节梳理F-53中间体与各研究组后续工作的关系。\n      <ul class=\"a04-source-locators\">\n        <li id=\"a04-source-cas-field\"><a href=\"https://www.cas.cn/zt/sszt/75yq/zlzq/202409/t20240913_5031733.shtml#:~:text=%E5%9C%A8%E4%B8%8A%E6%B5%B7%E5%85%89%E6%98%8E%E7%94%B5%E9%95%80%E5%8E%82%E8%BF%9B%E8%A1%8C%E6%B5%8B%E8%AF%95\" target=\"_blank\" rel=\"noopener noreferrer\">1981年现场照片图注</a> · <a href=\"https://www.cas.cn/zt/sszt/75yq/zlzq/202409/t20240913_5031733.shtml#:~:text=%E5%BD%93%E9%99%88%E5%BA%86%E4%BA%91%E5%86%8D%E6%AC%A1%E8%B5%B0%E8%BF%9B%E4%B8%8A%E6%B5%B7%E7%94%B5%E9%95%80%E5%8E%82%E6%97%B6\" target=\"_blank\" rel=\"noopener noreferrer\">1982年上海电镀厂现场回顾</a>。</li>\n      </ul>\n    </li>\n    <li id=\"a04-source-sioc-f53b\"><a href=\"https://sioc.cas.cn/news/kjdt/202306/t20230602_6768151.html#:~:text=F-53B\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所关于含氟中间体与后续研究的报道</a>。正文列 F-53B 的八碳末端氯代结构。</li>\n    <li id=\"a04-source-huang-anniversary\"><a href=\"https://www.sioc.ac.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf#page=28\" target=\"_blank\" rel=\"noopener noreferrer\">《黄维垣院士90华诞志庆集》（PDF第28页）</a>。对应印刷第54–55页，陈庆云《高山景行 士之楷模》记载赴美途中所作报告。</li>\n    <li id=\"a04-source-1979-visit\">陈庆云。<a href=\"https://sioc.cas.cn/kxj/ml/cqy/shhd/201702/W020230825637128817177.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">《氟化学的进展——介绍美国第四次冬季氟化学会议》（原页扫描图）</a>。《自然杂志》印刷第360页，左栏记载代表团的报告题名。</li>\n    <li id=\"ref-s1\"><a href=\"https://sioc.cas.cn/kxj/ml/cqy/jnc/#:~:text=%E5%BA%94%E4%B8%8A%E6%B5%B7%E5%B8%82%E7%94%B5%E9%95%80%E8%A1%8C%E4%B8%9A%E7%9A%84%E8%A6%81%E6%B1%82\" target=\"_blank\" rel=\"noopener noreferrer\">中国科学院上海有机化学研究所陈庆云纪念册（定位F-53研制段）</a>。该段记述全氟端钾盐的制备路线。</li>\n    <li id=\"a04-source-3m\">H. G. Bryce。《Industrial and Utilitarian Aspects of Fluorine Chemistry》，载 J. H. Simons 主编 <i>Fluorine Chemistry</i> 第5卷（1964），第295–498页。印刷第391页图55及第392页正文记载镀铬用Zeromist的八碳全氟磺酸盐，第495页参考文献85注明Udylite商标。<a href=\"https://shop.elsevier.com/books/fluorine-chemistry-v5/simons/978-0-12-395578-4#:~:text=Industrial%20and%20Utilitarian%20Aspects%20of%20Fluorine%20Chemistry\" target=\"_blank\" rel=\"noopener noreferrer\">出版社目录（第4章）</a>。另见Neil MacKay《A Chemical History of 3M 1933–1990》第51页，记述Udylite与3M的分工。明尼苏达州诉讼档案原件编号分别为 PTX3022（PDF第97–98、201页）与 PTX1365（PDF第33页），在线原件本次未能稳定打开。</li>\n    <li id=\"ref-cq-r12\">Siwen Wang等。<a href=\"https://hero.epa.gov/reference/2850951/\" target=\"_blank\" rel=\"noopener noreferrer\">2013年F-53B环境研究摘要（美国环保署文献库）</a>。<i>Environmental Science &amp; Technology</i>，47(18)：10163–10170。结构见第10164页表1，商品化回顾见第10163页，温州采样与降解筛查见第10167–10169页。DOI 10.1021/es401525n。</li>\n    <li id=\"a04-source-niva-2017\">挪威水研究所（NIVA）。<a href=\"https://www.niva.no/en/news/chinese-pfos-alternative-overlooked-for-30-years\" target=\"_blank\" rel=\"noopener noreferrer\">First Report of a Chinese PFOS Alternative Overlooked for 30 Years</a>。2017年12月22日。报道所涉对象为含氯F-53B，原研究见<a href=\"#ref-cq-r12\">Wang等2013年论文</a>。</li>\n  <li id=\"a04-source-ruan-2015\">Ting Ruan等。<a href=\"https://hero.epa.gov/reference/2850116/\" target=\"_blank\" rel=\"noopener noreferrer\">2015年F-53B商品组分分析摘要（美国环保署文献库）</a>。<i>Environmental Science &amp; Technology</i>，49(11)：6519–6527。DOI 10.1021/acs.est.5b01010。</li>\n    <li id=\"a04-source-iarc\">国际癌症研究机构（IARC）。<a href=\"https://www.ncbi.nlm.nih.gov/sites/books/NBK304377/\" target=\"_blank\" rel=\"noopener noreferrer\">六价铬化合物致癌性评估</a>。《IARC专著》第100C卷，2012年，“Chromium (VI) Compounds”第5节将六价铬化合物列为对人类致癌（第1类）。<a href=\"https://archive.cdc.gov/www_cdc_gov/niosh/topics/hexchrom/default.html\" target=\"_blank\" rel=\"noopener noreferrer\">美国国家职业安全卫生研究所的六价铬职业健康资料</a>。</li>\n    <li id=\"a04-source-stockholm\">《斯德哥尔摩公约》。<a href=\"https://treaties.un.org/doc/Publication/CN/2009/CN.524.2009-Eng.pdf#page=19\" target=\"_blank\" rel=\"noopener noreferrer\">缔约方大会决定SC-4/17（2009），用途条款</a>。<a href=\"https://treaties.un.org/doc/Publication/CN/2019/CN.588.2019-Eng.pdf#page=6\" target=\"_blank\" rel=\"noopener noreferrer\">缔约方大会决定SC-9/4（2019），中文豁免条款</a>。</li>\n    <li id=\"a04-source-book\"><span id=\"a04-study-source-heritage-s01\"></span>朱晶、刘超。《氟缘笃志：陈庆云传》。中国科学技术出版社，2024。ISBN 978-7-5236-0741-1。<a href=\"../../index.html#source-cq-h01\">书目与版本</a>。以下均为纸本页码。\n      <ul class=\"a04-source-locators\">\n        <li id=\"a04-book-design\"><strong>分子设计与命名。</strong> 第49–51页记路线探索与实验本第53页，第88页记陈庆云关于含醚键设计和现场效果的回忆。</li>\n        <li id=\"a04-source-book-route\"><strong>端基取代。</strong> 第51页载换氟、换氯及一氯化碘回用的回忆，见该页注1所列2018年2月2日访谈。</li>\n        <li id=\"a04-book-trial\"><strong>工厂合作与扩试。</strong> 第51页正文及注3转引《中国科学院环境科学成果简介》（1980，第149–150页，内部资料）。第52页正文及注1记顾子恺参与试制的访谈。</li>\n        <li id=\"a04-book-industry\"><strong>推广、产能与效益。</strong> 第52页正文及注2转引1982年科技成果展览资料，第186页。第53–54页正文及第54页注1转引《中国科学院升级奖励审批呈报表》。</li>\n        <li id=\"a04-book-field\"><strong>现场测试。</strong> 第53页图5-2和第116页年表记1981年上海光明电镀厂测试。</li>\n        <li id=\"a04-book-factories\"><strong>工厂用例。</strong> 第52页正文及注3转引李宗志《使用F53的经济效果》（《天津电镀》1981年第1期，第19页），注4转引《环境保护技术革新丛书》第1集（1983，第173–174页）。镀层质量另见第53页。</li>\n        <li id=\"a04-book-continuity\"><strong>中间体与后续课题。</strong> 第60–66页记两类中间体与研究组分工。第88页记陈庆云对工业路线与二氟卡宾、三氟甲基化研究的回忆。</li>\n      </ul>\n    "
+    },
+    {
+      "old": "",
+      "new": "import f53_source_precision_publication as f53_source_precision\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_source_precision, f53_source_precision.V191_ADDITIONS)"
+    }
+  ]
+}
