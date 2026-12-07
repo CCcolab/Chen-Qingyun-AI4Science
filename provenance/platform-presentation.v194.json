@@ -1,0 +1,68 @@
+{
+  "schema_version": "194.0",
+  "presentation_id": "PLATFORM-F53-REFERENCE-ALIAS-20261207-v194",
+  "publication_kind": "f53_reference_alias",
+  "previous_presentation_commit": "fa5400131a8af748c13487c6058b05b9595d7d0c",
+  "changed_html_paths": [
+    "topics/f53/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v193.json",
+    "sha256": "2a98fb48caa541ec9e7ae52961de3253f3cf91a01b9fb7e5fe599b5cc4368e12",
+    "presentation_id": "PLATFORM-F53-PARAGRAPH-LOCATOR-20261207-v193"
+  },
+  "change_reason": "保留1982年《人民日报》报道的研究资料兼容锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "28f59cfba9d0d5d6e7ca6cacac3c7b7f2278261db8542a4d1e267d58f8adf62d",
+      "old_bytes": 45030,
+      "new_sha256": "72984804686711b92552bbbe0417a2fce7e657c9933e59a75603b7ab635ccb4e",
+      "new_bytes": 45072,
+      "edits": [
+        {
+          "old_offset": 35269,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "adb9ad3aaf6298c1081163ae509d5548d9f4e815b5ba7af064f4bfc9dea0f679",
+      "old_bytes": 29143,
+      "new_sha256": "3e60a1b4bd3a6dcb2572518d0bc57d5b1812865dc3438ca51e4ec29adf60c118",
+      "new_bytes": 29281,
+      "edits": [
+        {
+          "old_offset": 9677,
+          "replacement": 1
+        },
+        {
+          "old_offset": 24159,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "<span id=\"a04-study-source-cq-h03\"></span>"
+    },
+    {
+      "old": "",
+      "new": "import f53_reference_alias_publication as f53_reference_alias\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_reference_alias, f53_reference_alias.V193_ADDITIONS)"
+    }
+  ]
+}

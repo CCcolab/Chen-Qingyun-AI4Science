@@ -148,6 +148,7 @@ import home_biography_source_audit_publication as home_biography_source_audit
 import a01_first_report_access_publication as a01_first_report_access
 import f53_source_precision_publication as f53_source_precision
 import f53_paragraph_locator_publication as f53_paragraph_locator
+import f53_reference_alias_publication as f53_reference_alias
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -355,7 +356,8 @@ def _previous(root):
                  (home_biography_source_audit, home_biography_source_audit.V189_ADDITIONS),
                  (a01_first_report_access, a01_first_report_access.V190_ADDITIONS),
                  (f53_source_precision, f53_source_precision.V191_ADDITIONS),
-                 (f53_paragraph_locator, f53_paragraph_locator.V192_ADDITIONS))
+                 (f53_paragraph_locator, f53_paragraph_locator.V192_ADDITIONS),
+                 (f53_reference_alias, f53_reference_alias.V193_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
