@@ -1,0 +1,124 @@
+{
+  "schema_version": "207.0",
+  "presentation_id": "PLATFORM-F53-SECTION-EVIDENCE-20261208-v207",
+  "publication_kind": "f53_section_evidence",
+  "previous_presentation_commit": "37f3548a1ee5a6a6e9917eef3c150eba6342f37a",
+  "changed_html_paths": [
+    "topics/f53/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v206.json",
+    "sha256": "386c421aec1df0f758f2c4bbf69404fe338e250e3b2bf96627bf26c0c592b1fc",
+    "presentation_id": "PLATFORM-F53-CONTINUITY-MOBILE-20261208-v206"
+  },
+  "change_reason": "核正F-53的研制缘起、访谈与综述归属，独立呈现制冷剂和环境研究，保留旧锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "47936d0087e1c323e9e2fcc5c5156054404de3a3a47717b31c143d3263862c40",
+      "old_bytes": 54455,
+      "new_sha256": "00231082ef9c0c03299394c69f2941b2a6add05f9e716bd1b10bfef52c1d10b2",
+      "new_bytes": 55534,
+      "edits": [
+        {
+          "old_offset": 5533,
+          "replacement": 0
+        },
+        {
+          "old_offset": 8819,
+          "replacement": 1
+        },
+        {
+          "old_offset": 11279,
+          "replacement": 2
+        },
+        {
+          "old_offset": 11744,
+          "replacement": 3
+        },
+        {
+          "old_offset": 24724,
+          "replacement": 4
+        },
+        {
+          "old_offset": 29312,
+          "replacement": 5
+        },
+        {
+          "old_offset": 31100,
+          "replacement": 6
+        },
+        {
+          "old_offset": 33029,
+          "replacement": 7
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "18d00d9e64625a18dec41ee527dd96dadee55e15c0b9ea44d371ce2ecbd24191",
+      "old_bytes": 30973,
+      "new_sha256": "68ab8dcebd09077b045bcdb2e39d8dbc2ffbe6b1dc91f5fa89df8dfdaac01730",
+      "new_bytes": 31115,
+      "edits": [
+        {
+          "old_offset": 10501,
+          "replacement": 8
+        },
+        {
+          "old_offset": 25989,
+          "replacement": 9
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "  <a class=\"cq-journey-link\" href=\"#a04-refrigerant-connections\">制冷剂研究的衔接</a>\n  <a class=\"cq-journey-link\" href=\"#a04-historical-perspective\">F-53B 环境研究</a>\n"
+    },
+    {
+      "old": "电镀行业降低车间铬雾的需要，上海有机所全氟磺酸组利用离子交换膜研究积累的含氟原料，建立了引入醚氧并以调聚延长氟碳链的路线。研究组与实验厂、电镀厂协作，将含醚磺酸盐制成镀铬抑雾剂 F-53。路线中获得的双官能含氟中间体推动了后续的亚磺化脱卤、单电子转移和断键研究。2013年，工业含氯产品 <a href=\"#a04-historical-perspective-title\">F-53B 的环境检出与降解性</a>有了专门研究",
+      "new": "市电镀行业的要求，上海有机所全氟磺酸组着手研制用于减轻车间铬酸雾的抑雾剂。研究组利用离子交换膜研究积累的含氟原料，建立了含醚磺酸盐的制备路线，并与实验厂、电镀厂合作试制和推广 F-53。研制中的中间体和副产物后来用于有机氟基础研究，也为后续制冷剂研究提供了原料和液相工艺经验。2013年，研究者报告了工业含氯产品 <a href=\"#a04-historical-perspective-title\">F-53B 的环境检出与降解性</a>"
+    },
+    {
+      "old": "",
+      "new": "  <h3>研制缘起</h3>\n  <p>上海市电镀行业提出了减轻镀铬车间铬酸雾的需求。陈庆云想到，所里此前研制离子交换膜时已积累多种含氟原料和产物，可以从中寻找制备全氟烷基磺酸盐抑雾剂的原料。研究组由此探索出含醚键的路线。<a href=\"#ref-s1\">上海有机所纪念册</a> · <a href=\"#a04-book-design\">《氟缘笃志：陈庆云传》第49–51页</a></p>\n"
+    },
+    {
+      "old": "陈庆云回忆，这项含醚路线是研究组独立发展的。<a href=\"#a04-book-design\">回忆出处</a> · <a href=\"#a04-source-3m\">Zeromist原始出处</a></p>\n  <p>用作起始原料的四氟乙烷-β-磺内酯，早见于美国杜邦 England 等人与苏联克鲁扬茨团队的研究。2013年，上海有机所张成潘、陈庆云、郭勇、肖吉昌合著的综述指出，中国化学家在1970年代率先由四氟乙烯和该磺内酯合成了 <span class=\"a04-formula\">XCF₂CF₂OCF₂CF₂SO₂F</span>（X 为 I、Br 或 Cl）。分子同时带有卤素和磺酰氟两个可反应部位，后来发展为一类常用的双官能氟烷基化试剂。<a href=\"#a04-source-sultone-origins\">磺内酯早期研究</a> · <a href=\"#a04-source-tetrahedron-2013\">2013年综述与原始引文",
+      "new": "谈到把醚氧引入抑雾剂的氟碳链，陈庆云在访谈中说“这是我们独创的”。<a href=\"#a04-book-design\">传记第88页所引访谈</a> · <a href=\"#a04-source-3m\">Zeromist原始出处</a></p>\n  <p>用作起始原料的四氟乙烷-β-磺内酯，早见于美国杜邦 England 等人与苏联克鲁扬茨（Кнунянц，Knunyants）团队的研究。陈庆云参与撰写的2013年《Tetrahedron》综述回顾称，中国化学家在1970年代率先由四氟乙烯和该磺内酯合成了 <span class=\"a04-formula\">XCF₂CF₂OCF₂CF₂SO₂F</span>（X 为 I、Br 或 Cl）。分子同时带有卤素和磺酰氟两个可反应部位，后来发展为一类常用的双官能氟烷基化试剂。<a href=\"#a04-source-sultone-origins\">磺内酯早期研究</a> · <a href=\"#a04-source-tetrahedron-2013\">2013年综述及所引原作</a> · <a href=\"#a04-source-1979-p315\">1979年原刊合成范围"
+    },
+    {
+      "old": "  <span class=\"a04-anchor-alias\" id=\"a04-historical-perspective\" aria-hidden=\"true\"></span>\n  <span class=\"a04-anchor-alias\" id=\"a04-source-stockholm\" aria-hidden=\"true\"></span>\n  <h3 id=\"a04-historical-perspective-title\">F-53B 的后续环境研究</h3>\n  <p>2013年，Wang等在温州电镀园区废水及瓯江排口附近地表水中检出含氯 F-53B，受测样品在28天筛查中未达到易生物降解判据。论文所测八碳结构与<a href=\"#a04-table4-chlorinated\">1979年原刊表4第二行</a>相同。后续文献转引了<a href=\"#a04-source-1976\">1976年《材料保护》的 F-53 研制与应用题录</a>，当时试用批次的结构仍需查原刊和生产档案。<a href=\"#ref-cq-r12\">2013年环境研究</a></p>\n  <p>2015年，Ruan等在所测商品样品中鉴定出八碳和十碳两种末端氯代含氟醚磺酸盐。2016年刊出的研究在东格陵兰2012—2013年采集的环斑海豹、北极熊和虎鲸肝脏样本中检出 F-53B 的八碳组分。<a href=\"#a04-source-ruan-2015\">商品组分研究</a> · <a href=\"#a04-source-greenland-2016\">东格陵兰研究第3.1节</a></p>\n  <p id=\"a04-environment-interview\">2018年2月9日，陈庆云在访谈中谈到长链含氟表面活性剂的环境持久性，并提出应关注 F-53 是否存在类似问题。传记同页记载郭勇开展替代研究。<a href=\"#a04-book-environment\">访谈与传记第86页</a></p>\n  <p>2023年，Cheng等分析2013、2015和2021年采集的中国市场抑雾剂样品，根据结果认为6:2氟调聚磺酸盐（6:2 FTS）已成为主要替代品。2026年综述结合市场调查和部分电镀园区监测，进一步描述了6:2 FTS 使用增加的趋势。这些结果的适用范围取决于产品取样和监测点位。<a href=\"#a04-source-market-2023\">商品样本与结论</a> · <a href=\"#a04-source-wastewater-2026\">电镀废水综述</a></p>\n",
+      "new": ""
+    },
+    {
+      "old": "    <li><strong>钯催化偶联。</strong> 陈庆云与杨震宇于1986年报告氟烷基磺酸苯酯与炔、烯的钯催化偶联。陈庆云、何亚波和杨震宇随后报告了与有机锡试剂的偶联，陈庆云与何亚波于1990年进一步报道有机锌、锡、铝试剂的适用范围。2001年回顾可核实含醚磺酰氟与磺酸酯研究的联系，偶联样品是否直接来自 F-53 试制中间体仍待核实。<a href=\"#a04-source-pd-coupling\">偶联原作与回顾</a></li>\n",
+      "new": ""
+    },
+    {
+      "old": "h3 id=\"a04-refrigerant-connections\">与制冷剂研究的两条联系</h3>\n  <p><strong>副产物用于制备 F-115，继而配制 F-502。</strong> 陈庆云组织605研究小组，将 F-53 研制中的含碘副产物 <span class=\"a04-formula\">ClCF₂CF₂I</span> 用作制备 F-115 的一路原料。团队把所制 F-115 与 F-22 按已有配方配成 F-502。1978年“致冷剂小组”的论文记录了含碘前体的制备及其向 F-115 的转化。<a href=\"#a04-book-refrigerants\">传记第55页</a> · <a href=\"../refrigerants/index.html#a05-deep-reading\">F-115 的1978年原刊与数据</a></p>\n  <p><strong>液相工艺经验延伸到 HFC-134a。</strong> 陈庆云在1989年承担氟利昂代用品项目后，参考 F-53 研制积累的经验，选择研究 HFC-134a 的液相制备。据传记记载，初期试验曾用 F-53 及其衍生物作催化剂。随后，团队仅用氟化钾水溶液即可在所试条件下将 F-133a 转化为 HFC-134a，并继续研究高温水介质中的反应。<a href=\"#a04-book-refrigerants\">传记第57–58页</a> · <a href=\"../refrigerants/index.html#a05-research-continuity\">水相工艺与后续研究",
+      "new": "p><strong>同期的磺酸酯偶联研究。</strong> 陈庆云与杨震宇于1986年报道氟烷基磺酸苯酯与炔、烯的钯催化偶联。陈庆云、何亚波和杨震宇随后报道了有机锡试剂的偶联，陈庆云与何亚波于1990年进一步报道有机锌、锡、铝试剂的适用范围。目前所查资料可以确认反应所用的磺酸酯类型，样品来源是否直接关联 F-53 试制仍待核实。<a href=\"#a04-source-pd-coupling\">偶联原作"
+    },
+    {
+      "old": "",
+      "new": "  <p class=\"a04-chapter-return\"><a href=\"#a04-contributions\">返回成就概览</a></p>\n</section>\n\n<section class=\"a04-panel\" id=\"a04-refrigerant-connections\" aria-labelledby=\"a04-refrigerant-connections-title\">\n  <h2 id=\"a04-refrigerant-connections-title\">与制冷剂研究的两条联系</h2>\n  <p><strong>副产物用于制备 F-115，继而配制 F-502。</strong> 陈庆云组织605研究小组，将 F-53 研制中的含碘副产物 <span class=\"a04-formula\">ClCF₂CF₂I</span> 用作制备 F-115 的一路原料。团队把所制 F-115 与 F-22 按已有配方配成 F-502。1978年“致冷剂小组”的论文记录了含碘前体的制备及其向 F-115 的转化。<a href=\"#a04-book-refrigerants\">传记第55页</a> · <a href=\"../refrigerants/index.html#a05-deep-reading\">F-115 的1978年原刊与数据</a></p>\n  <p><strong>液相工艺经验延伸到 HFC-134a。</strong> 陈庆云在1989年承担氟利昂代用品项目后，参考 F-53 研制积累的经验，选择研究 HFC-134a 的液相制备。据传记记载，初期试验曾用 F-53 及其衍生物作催化剂。随后，团队仅用氟化钾水溶液即可在所试条件下将 F-133a 转化为 HFC-134a，并继续研究高温水介质中的反应。<a href=\"#a04-book-refrigerants\">传记第57–58页</a> · <a href=\"../refrigerants/index.html#a05-research-continuity\">水相工艺与后续研究</a></p>\n  <p class=\"a04-chapter-return\"><a href=\"#a04-contributions\">返回成就概览</a></p>\n</section>\n\n<section class=\"a04-panel\" id=\"a04-historical-perspective\" aria-labelledby=\"a04-historical-perspective-title\">\n  <span class=\"a04-anchor-alias\" id=\"a04-source-stockholm\" aria-hidden=\"true\"></span>\n  <h2 id=\"a04-historical-perspective-title\">F-53B 的后续环境研究</h2>\n  <p>2013年，Wang等在温州电镀园区废水及瓯江排口附近地表水中检出含氯 F-53B，受测样品在28天筛查中未达到易生物降解判据。论文所测八碳结构与<a href=\"#a04-table4-chlorinated\">1979年原刊表4第二行</a>相同。后续文献转引了<a href=\"#a04-source-1976\">1976年《材料保护》的 F-53 研制与应用题录</a>，当时试用批次的结构仍需查原刊和生产档案。<a href=\"#ref-cq-r12\">2013年环境研究</a></p>\n  <p>2015年，Ruan等在所测商品样品中鉴定出八碳和十碳两种末端氯代含氟醚磺酸盐。2016年刊出的研究在东格陵兰2012—2013年采集的环斑海豹、北极熊和虎鲸肝脏样本中检出 F-53B 的八碳组分。<a href=\"#a04-source-ruan-2015\">商品组分研究</a> · <a href=\"#a04-source-greenland-2016\">东格陵兰研究第3.1节</a></p>\n  <p id=\"a04-environment-interview\">2018年2月9日，陈庆云在访谈中谈到长链含氟表面活性剂的环境持久性，并提出应关注 F-53 是否存在类似问题。传记同页记载郭勇开展替代研究。<a href=\"#a04-book-environment\">访谈与传记第86页</a></p>\n  <p>2023年，Cheng等分析2013、2015和2021年采集的中国市场抑雾剂样品，根据结果认为6:2氟调聚磺酸盐（6:2 FTS）已成为主要替代品。2026年综述结合市场调查和部分电镀园区监测，进一步描述了6:2 FTS 使用增加的趋势。这些结果的适用范围取决于产品取样和监测点位。<a href=\"#a04-source-market-2023\">商品样本与结论</a> · <a href=\"#a04-source-wastewater-2026\">电镀废水综述</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "import f53_section_evidence_publication as f53_section_evidence\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_section_evidence, f53_section_evidence.V206_ADDITIONS)"
+    }
+  ]
+}
