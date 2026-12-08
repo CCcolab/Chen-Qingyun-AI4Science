@@ -244,7 +244,25 @@
 .major-achievement-intro { margin: 0 0 1rem; color: var(--soft); }
 #major-diagram-enlarge { margin-inline-start: auto; }
 #major-text-panel .major-achievement-thesis { font-weight: 650; color: var(--teal); }
-#major-text-panel .major-achievement-links { padding-top: .55rem; border-top: 1px solid var(--line); }
+#major-text-panel .major-achievement-links { column-gap: .65rem; padding-top: .55rem; border-top: 1px solid var(--line); }
+#major-text-panel .major-achievement-links a { display: inline-block; }
+.card-chem-strip {
+  display: grid;
+  gap: .4rem;
+  margin: 0 0 .75rem;
+  padding: .55rem .7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--white);
+  font-size: .875rem;
+  line-height: 1.55;
+}
+.card-chem-strip > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .55rem; }
+.card-chem-strip dt { flex: 0 0 5.25rem; font-weight: 650; color: var(--teal); }
+.card-chem-strip dd { flex: 1 1 11rem; min-width: 0; margin: 0; }
+.card-chem-strip .chem-formula { display: inline-block; max-width: 100%; }
+.card-chem-strip :is(sub,sup) { line-height: 0; }
+.card-chem-strip .chem-accent { color: #84542f; font-weight: 750; }
 @media print {
   #major-diagram-panel { display: none !important; }
   #major-achievements #major-text-panel[hidden] { display: grid !important; }
@@ -503,9 +521,41 @@
 <main id="main" tabindex="-1">
 
 <style>
-.hero{background:var(--dark);color:#f5f7ef;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;min-height:550px;gap:80px;align-items:center;padding:80px 0}.hero .kicker{color:#a5c2b3}.hero-kicker{margin:0}.hero-kicker+.hero-actions{margin-top:16px}.centenary-badge{display:inline-block;margin-bottom:12px;padding:5px 10px;border:1px solid #8fb0a0;color:#dce9df;font-size:14px;letter-spacing:.08em}.hero h1,.hero-sub{font-family:var(--home-section-font);font-weight:700;line-height:1.35}.hero h1{font-size:var(--home-section-title-size);margin:20px 0 12px}.hero-sub{color:#bad0c0;font-size:var(--home-card-title-size)}.hero-desc{font-size:17px;color:#c9d9d0;max-width:520px;margin-top:34px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-actions .button{border-color:#c7d8c9;color:#fff}.hero-actions .primary{background:#edf2e8;border-color:#edf2e8;color:#173f3a}.hero-visual{height:370px;position:relative;border-top:1px solid #6d8e80;border-bottom:1px solid #6d8e80;display:flex;align-items:center;justify-content:center}.orb{width:min(300px,75%);aspect-ratio:1;border:1px solid #729689;border-radius:50%;position:relative;display:grid;place-items:center}.orb:before,.orb:after{content:'';position:absolute;border:1px solid #4c766a;border-radius:50%;inset:18%}.orb:after{inset:36%;background:#d6e2d0}.orbit-label{position:absolute;font-size:12px;letter-spacing:.12em;color:#c8d9ce}.ol1{left:0;top:20px}.ol2{right:0;bottom:22px}.hero-note{position:absolute;bottom:-35px;right:0;font-size:11px;color:#a4bcaf;letter-spacing:.1em}@media(max-width:720px){.hero-grid{display:block;padding:58px 0 68px}.hero-visual{height:240px;margin-top:55px}.orb{height:195px;width:195px}.centenary-badge{font-size:12px;letter-spacing:.04em}}
+.hero{background:var(--dark);color:#f5f7ef;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;min-height:550px;gap:80px;align-items:center;padding:80px 0}.centenary-badge{display:inline-block;margin-bottom:12px;padding:5px 10px;border:1px solid #8fb0a0;color:#dce9df;font-size:14px;letter-spacing:.08em}.hero h1,.hero-sub{font-family:var(--home-section-font);font-weight:700;line-height:1.35}.hero h1{font-size:var(--home-section-title-size);margin:20px 0 12px}.hero-sub{color:#bad0c0;font-size:var(--home-card-title-size)}.hero-desc{font-size:17px;color:#c9d9d0;max-width:520px;margin-top:34px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-actions .button{border-color:#c7d8c9;color:#fff}.hero-actions .primary{background:#edf2e8;border-color:#edf2e8;color:#173f3a}.hero-visual{height:370px;position:relative;border-top:1px solid #6d8e80;border-bottom:1px solid #6d8e80;display:flex;align-items:center;justify-content:center}.orb{width:min(300px,75%);aspect-ratio:1;border:1px solid #729689;border-radius:50%;position:relative;display:grid;place-items:center}.orb:before,.orb:after{content:'';position:absolute;border:1px solid #4c766a;border-radius:50%;inset:18%}.orb:after{inset:36%;background:#d6e2d0}.orbit-label{position:absolute;font-size:12px;letter-spacing:.12em;color:#c8d9ce}.ol1{left:0;top:20px}.ol2{right:0;bottom:22px}.hero-note{position:absolute;bottom:-35px;right:0;font-size:11px;color:#a4bcaf;letter-spacing:.1em}@media(max-width:720px){.hero-grid{display:block;padding:58px 0 68px}.hero-visual{height:240px;margin-top:55px}.orb{height:195px;width:195px}.centenary-badge{font-size:12px;letter-spacing:.04em}}
+.hero-grid { grid-template-columns: minmax(0, 1.6fr) minmax(220px, 1fr); gap: clamp(26px, 5vw, 68px); padding: clamp(32px, 5vw, 68px) 0; }
+.hero-desc { max-width: 39rem; margin: 1.4rem 0 .85rem; }
+.hero-desc a { color: #edf2e8; white-space: nowrap; }
+.hero-desc-compact { display: none; }
+.hero-spirit { margin: 0; color: #bad0c0; font-size: .9rem; }
+.hero-actions { gap: .45rem; margin-top: 1.15rem; }
+.hero-actions .button { min-height: 40px; padding: .35rem .65rem; }
+@media (max-width: 720px) {
+  .hero-grid { min-height: auto; padding: 20px 0 30px; }
+  .hero .centenary-badge { margin-bottom: 5px; }
+  .hero h1 { margin: 10px 0 8px; text-wrap: balance; }
+  .hero-sub { margin-bottom: 0; }
+  .hero-desc-wide { display: none; }
+  .hero-desc-compact { display: block; margin-top: .8rem; font-size: .95rem; line-height: 1.65; }
+  .hero-spirit { line-height: 1.6; }
+  .hero-portrait { max-width: 174px; margin-top: 20px; }
+}
+@media print {
+  .hero-spirit, .hero-desc a { color: black; }
+}
 </style>
-<section class="hero" id="top"><div class="wrap hero-grid"><div><span class="centenary-badge">迎接陈庆云院士诞辰一百周年（1929—2029）</span><h1>陈庆云院士的科研成就与学术传承</h1><p class="hero-sub">中国有机氟化学开拓者之一</p><p class="hero-desc">陈庆云先生是我国有机氟化学开拓者之一，一生热爱祖国、服务人民、追求真理、开拓创新，以国家重大需求为己任，秉承“求实是本、奉献为先”的科学精神，在科技报国的道路上取得累累硕果。他学风正派、淡泊名利、集智攻关、甘为人梯，为我国氟化学、氟工业的发展和人才培养做出了重要贡献。</p><p class="kicker hero-kicker">生平 · 开拓成就 · 科学精神</p><div class="hero-actions"><a class="button primary" href="#people">走近陈先生 →</a><a class="button" href="#major-achievements">四项主要学术成就 →</a><a class="button" href="#chen-reagent-achievement">认识陈试剂 →</a></div></div><figure class="hero-portrait" id="home-portrait" aria-labelledby="home-portrait-caption"><div class="hero-portrait-image"><img src="assets/chen-qingyun-color.png" width="861" height="1135" alt="陈庆云院士肖像" fetchpriority="high" decoding="async"></div><figcaption id="home-portrait-caption">陈庆云院士<small class="portrait-lifespan" aria-label="生卒日期：1929年1月25日至2023年3月2日">（<time datetime="1929-01-25">1929.1.25</time>—<time datetime="2023-03-02">2023.3.2</time>）</small><small>彩照由项目方提供 · <a href="https://sioc.cas.cn/kxj/ml/cqy/">上海有机所院士资料</a></small></figcaption></figure></div></section>
+<section class="hero" id="top"><div class="wrap hero-grid"><div><span class="centenary-badge">迎接陈庆云院士诞辰一百周年（1929—2029）</span><h1>陈庆云院士的科研成就与学术传承</h1><p class="hero-sub">中国有机氟化学开拓者之一</p>
+  <p class="hero-desc hero-desc-wide">陈庆云先生从国家交办的任务出发，又从工业实践中提出基础化学问题。研制铬雾抑制剂 F-53 时所用的四氟乙烷-β-磺内酯，也是制备甲酯 MFSDA 的前体。由同一骨架发展的甲酯<a href="#chen-reagent-achievement">“陈试剂”</a>和硅酯 TFDA，分别用于铜催化三氟甲基化与二氟卡宾环丙烷化。从六氟丙酮、含氟单体和全氟叔丁基卤化物，到单电子转移与 20π 非芳香异卟啉，他与合作者六十余年的工作贯通了工业需求与基础探索。</p>
+  <p class="hero-desc hero-desc-compact">陈庆云和合作者从研制 F-53 积累的含氟原料发展出<a href="#chen-reagent-achievement">“陈试剂”</a>与 TFDA，又探索单电子转移反应，并将氟烷基化方法用于卟啉研究，分离出 20π 非芳香异卟啉。</p>
+  <p class="hero-spirit">他秉承“求实是本、奉献为先”，学风正派、淡泊名利、集智攻关、甘为人梯，为我国氟化学、氟工业的发展和人才培养做出了重要贡献。</p>
+  <nav class="hero-actions" aria-label="首页快速定位">
+    <a class="button primary" href="#major-achievements">四项主要成就</a>
+    <a class="button" href="#achievement-lines-preview">完整科研脉络</a>
+    <a class="button" href="#people">生平与传承</a>
+    <a class="button" href="#achievements-honors-impact">荣誉与回响</a>
+    <a class="button" href="#references">参考资料</a>
+  </nav>
+</div>
+<figure class="hero-portrait" id="home-portrait" aria-labelledby="home-portrait-caption"><div class="hero-portrait-image"><img src="assets/chen-qingyun-color.png" width="861" height="1135" alt="陈庆云院士肖像" fetchpriority="high" decoding="async"></div><figcaption id="home-portrait-caption">陈庆云院士<small class="portrait-lifespan" aria-label="生卒日期：1929年1月25日至2023年3月2日">（<time datetime="1929-01-25">1929.1.25</time>—<time datetime="2023-03-02">2023.3.2</time>）</small><small>彩照由项目方提供 · <a href="https://sioc.cas.cn/kxj/ml/cqy/">上海有机所院士资料</a></small></figcaption></figure></div></section>
 <section class="major-achievements" id="major-achievements" aria-labelledby="major-achievements-title" data-diagram-switcher>
   <div class="wrap major-achievements-panel">
     <div class="major-achievements-heading" id="chen-reagent-achievement" data-diagram-text-entry>
@@ -769,59 +819,70 @@
     <div class="major-achievement-grid" id="major-text-panel">
       <article class="major-achievement-card" id="major-achievement-f53">
         <h3><a href="topics/f53/index.html#a04-contributions">F-53铬雾抑制剂</a></h3>
-        <p class="major-achievement-thesis">一项电镀车间的任务，催生了自主研制的含醚键抑雾剂，并带动后续基础研究。</p>
-        <p>1975 年起，陈庆云带领研究组从四氟乙烷‑β‑磺内酯、四氟乙烯等原料出发，研制含醚键全氟烷基磺酸钾盐 F-53，并与上海有机所实验厂、上海光明电镀厂等单位合作试制和试用。1979 年完成扩大试验。1982 年展览资料记载，实验厂具备年产 2 吨的能力，全国有 985 个使用单位。同年 10 月，合作项目获国家发明奖三等奖和上海市重大科研成果奖一等奖。据上海有机所院士简历，陈庆云在国家发明奖中排名第二。研制所得的中间体和副产物带动了含氟磺酸酯、二氟卡宾和三氟甲基化研究。</p>
-        <p>2013 年，Wang 等报道了末端含氯工业品 F-53B 的环境检出、降解与生态毒性筛查。陈庆云在 2018 年 2 月 9 日访谈中谈到长链含氟表面活性剂的持久性，传记同页记述了郭勇的替代研究。</p>
+        <p class="major-achievement-thesis">自主研制含醚键电镀抑雾剂，带动有机氟基础研究。</p>
+        <dl class="card-chem-strip">
+          <div><dt>F-53</dt><dd><span class="chem-formula">CF<sub>3</sub>(CF<sub>2</sub>)<sub>5</sub><b class="chem-accent">O</b>CF<sub>2</sub>CF<sub>2</sub>SO<sub>3</sub>K</span>（2001 年回顾所列结构）</dd></div>
+          <div><dt>F-53B</dt><dd><span class="chem-formula"><b class="chem-accent">Cl</b>(CF<sub>2</sub>)<sub>6</sub>OCF<sub>2</sub>CF<sub>2</sub>SO<sub>3</sub>K</span>（末端含氯工业品）</dd></div>
+          <div><dt>后续研究</dt><dd>磺酸酯 S–O 与 C–O 键断裂、二氟卡宾与三氟甲基化</dd></div>
+        </dl>
+        <p>1975 年起，陈庆云带领研究组与上海有机所实验厂、上海光明电镀厂等协作，研制 F-53 抑制镀铬酸雾。1979 年完成扩大试验，1982 年展览资料记载实验厂年产能力 2 吨、全国有 985 个使用单位。同年合作项目获国家发明奖三等奖，陈庆云排名第二。</p>
+        <p><strong>环境边界。</strong>2013 年，清华大学黄俊团队（第一作者 Siwen Wang）与挪威水研究所报告了 F-53B 的环境检出，并测试其降解性和对斑马鱼的急性毒性。陈庆云在 2018 年 2 月 9 日访谈中谈及长链含氟表面活性剂的持久性。传记同页记述了郭勇的替代研究。</p>
         <ul class="major-achievement-links">
-          <li><a href="topics/f53/index.html#a04-design">分子设计与实测比较</a></li>
-          <li><a href="topics/f53/index.html#a04-source-1979">1979 年原刊</a></li>
+          <li><a href="topics/f53/index.html#a04-design">分子设计与原刊</a></li>
           <li><a href="topics/f53/index.html#a04-book-industry">厂所试制与推广史料</a></li>
-          <li><a href="achievements/citations/awards/index.html#award-f53-national-1982">获奖记录与排名</a></li>
+          <li><a href="achievements/citations/awards/index.html#award-f53-national-1982">国家发明奖记录</a></li>
           <li><a href="topics/f53/index.html#a04-historical-perspective">环境研究与传记访谈</a></li>
         </ul>
       </article>
       <article class="major-achievement-card" id="major-achievement-reagents">
         <h3 id="chen-reagent-achievement-title"><a href="topics/chen-reagent/index.html#a06-contributions">陈试剂与二氟卡宾试剂</a></h3>
-        <p class="major-achievement-thesis">同一含氟骨架的甲酯和硅酯，分别用于催化三氟甲基化与二氟卡宾环丙烷化。</p>
-        <p>1989 年，陈庆云与吴生文报告，氟磺酰基二氟乙酸甲酯（MFSDA，后称“陈试剂”）可在催化量碘化亚铜参与下，向所试芳基、烯基和烷基卤化物引入三氟甲基。甲酯的制备见于 1958 年授权的美国专利 US2852554A 实施例 IV，1989 年论文报告的是其催化三氟甲基化用途。2000 年，田丰、Dolbier、陈庆云等七位作者报道了三甲基硅酯 TFDA。该硅酯用三甲基氯硅烷制备，在氟离子催化下提供二氟卡宾，使丙烯酸正丁酯等缺电子烯烃也能环丙烷化。2003 年硅酯制备及应用、2010 年甲酯用于甾体的实例先后经 <em lang="en">Organic Syntheses</em> 独立复核。</p>
-        <p>基因泰克 2024 年报道的 <a href="achievements/citations/extensions/index.html#shen-divarasib-2024">Divarasib 中间体首代工艺</a>使用甲酯，首尔大学团队 2025 年也用甲酯<a href="achievements/citations/extensions/index.html#nucleoside">修饰核苷糖环</a>。辉瑞 2024 年报道的<a href="achievements/citations/extensions/index.html#cabrera-2024">二氟甲氧基脯氨酸衍生物工艺</a>使用相关游离酸 FSO₂CF₂CO₂H。</p>
+        <p class="major-achievement-thesis">同一含氟骨架，甲酯引入三氟甲基，硅酯提供二氟卡宾。</p>
+        <dl class="card-chem-strip">
+          <div><dt>MFSDA</dt><dd><span class="chem-formula">FSO<sub>2</sub>CF<sub>2</sub>CO<sub>2</sub>Me</span>（CuI 催化）→ 引入 <span class="chem-formula">–CF<sub>3</sub></span></dd></div>
+          <div><dt>TFDA</dt><dd><span class="chem-formula">FSO<sub>2</sub>CF<sub>2</sub>CO<sub>2</sub>SiMe<sub>3</sub></span>（F<sup>−</sup> 催化）→ <span class="chem-formula">:CF<sub>2</sub></span> → 偕二氟环丙烷</dd></div>
+          <div><dt>机理线索</dt><dd><a href="topics/chen-reagent/index.html#ref-cq-r21">2024 年理论研究</a>提出甲酯反应经由 <span class="chem-formula">CF<sub>3</sub>Cu</span></dd></div>
+        </dl>
+        <p>甲酯 MFSDA 的制备见 1958 年美国专利 US2852554A。1989 年，陈庆云与吴生文报道用催化量碘化亚铜引入三氟甲基。2000 年，田丰、Dolbier、陈庆云等报道硅酯 TFDA，使部分缺电子烯烃也能发生二氟卡宾环丙烷化。<em lang="en">Org. Synth.</em> 分别于 2003 年和 2010 年独立复核硅酯方法及甲酯用于甾体的实例。</p>
+        <p><strong>当代应用。</strong>基因泰克报道的 <a href="achievements/citations/extensions/index.html#shen-divarasib-2024">Divarasib 中间体首代工艺</a>（2024）和首尔大学的<a href="achievements/citations/extensions/index.html#nucleoside">核苷糖环修饰</a>（2025）使用甲酯。辉瑞的<a href="achievements/citations/extensions/index.html#cabrera-2024">脯氨酸衍生物工艺</a>（2024）使用相关游离酸 FSO<sub>2</sub>CF<sub>2</sub>CO<sub>2</sub>H。</p>
         <ul class="major-achievement-links">
-          <li><a href="topics/chen-reagent/index.html#ref-a06-patent1958">1958 年专利</a></li>
-          <li><a href="topics/chen-reagent/index.html#ref-cq-r05">1989 年原刊</a></li>
-          <li><a href="topics/chen-reagent/index.html#ref-cq-r07">2000 年 TFDA 论文</a></li>
+          <li><a href="topics/chen-reagent/index.html#a06-representative-study">1958 专利与 1989 原刊</a></li>
+          <li><a href="topics/chen-reagent/index.html#ref-cq-r07">2000 TFDA 论文</a></li>
           <li><a href="topics/chen-reagent/index.html#ref-a06-orgsyn-checking">两次独立复核</a></li>
-          <li><a href="topics/chen-reagent/index.html#ref-cq-r21">2024 年机理计算</a></li>
-          <li><a href="topics/chen-reagent/index.html#cr-source-s01">2018 年期刊题名</a></li>
-          <li><a href="topics/chen-reagent/index.html#ref-a06-xie2020">2020 年综述</a></li>
-          <li><a href="topics/chen-reagent/index.html#ref-a06-su2026">2026 年综述</a></li>
+          <li><a href="topics/chen-reagent/index.html#ref-a06-su2026">陈试剂综述</a></li>
         </ul>
       </article>
       <article class="major-achievement-card" id="major-achievement-set">
         <h3><a href="topics/single-electron-transfer/index.html#a07-contributions">单电子转移反应</a></h3>
-        <p class="major-achievement-thesis">从换溶剂改变产物的观察出发，研究不同的单电子转移引发体系，并拓展至特定含氟氯代物成键。</p>
-        <p>1984 年，陈庆云、陈亚雄与黄维垣报道了溶剂对碘苯氟烷基化的影响。研究组随后考察低价金属、亲核试剂、氧化剂和光照等引发方式，针对具体反应提出单电子转移或自由基链路径，发展多类氟烷基加成与取代方法。陈庆云主持的“氟化学中单电子转移反应的研究”获 1989 年度国家自然科学奖二等奖，据上海有机所院士简历排名第一。</p>
-        <p>1999 年，龙正宇与陈庆云用连二亚硫酸钠和二甲基亚砜实现特定全氟或多氟烷基氯代物的 C–Cl 键活化，使之与烯烃、炔烃成键。2001 年，黄小庭与陈庆云报道零价镍催化方法，适用对象包括部分缺电子烯烃。</p>
+        <p class="major-achievement-thesis">从溶剂效应出发，追踪电子转移，拓展含氟氯代物成键。</p>
+        <dl class="card-chem-strip">
+          <div><dt>SET 示意</dt><dd><span class="chem-formula">R<sub>F</sub>–X + e<sup>−</sup> → R<sub>F</sub>• + X<sup>−</sup></span>（示意可能的活化路径）</dd></div>
+          <div><dt>引发体系</dt><dd>低价金属、亲核试剂、氧化剂、光照</dd></div>
+          <div><dt>C–Cl 活化</dt><dd>特定 <span class="chem-formula">R<sub>F</sub>–Cl</span>（<span class="chem-formula">Na<sub>2</sub>S<sub>2</sub>O<sub>4</sub> / DMSO</span> 或零价镍催化体系）</dd></div>
+        </dl>
+        <p>1984 年，陈庆云、陈亚雄与黄维垣报道碘苯氟烷基化的溶剂效应。研究组随后比较不同引发体系，针对具体反应提出单电子转移或自由基链路径。陈庆云主持的“氟化学中单电子转移反应的研究”获 1989 年度国家自然科学奖二等奖，排名第一。</p>
+        <p><strong>成键拓展。</strong>1999 年，龙正宇、陈庆云用连二亚硫酸钠与二甲基亚砜，使特定全氟或多氟烷基氯代物与烯烃、炔烃成键。2001 年，黄小庭、陈庆云报道零价镍催化体系，适用对象包括部分缺电子烯烃。</p>
         <ul class="major-achievement-links">
           <li><a href="topics/single-electron-transfer/index.html#ref-a07-acta1984-906">1984 年溶剂效应</a></li>
           <li><a href="topics/single-electron-transfer/index.html#ref-cq-r06">1999 年 C–Cl 键活化</a></li>
           <li><a href="topics/single-electron-transfer/index.html#ref-heritage-s07">2001 年零价镍体系</a></li>
-          <li><a href="achievements/citations/awards/index.html#award-set-national-1989">国家自然科学奖记录</a></li>
-          <li><a href="achievements/citations/international/index.html#baguia-evano-2022">2022 年综述</a></li>
-          <li><a href="topics/single-electron-transfer/index.html#a07-recent-citations">2026 年光化学引证</a></li>
+          <li><a href="achievements/citations/awards/index.html#award-set-national-1989">1989 年度获奖</a></li>
         </ul>
       </article>
       <article class="major-achievement-card" id="major-achievement-porphyrins">
         <h3><a href="topics/fluoroporphyrins/index.html#fluoroalkylporphyrins">氟烷基卟啉</a></h3>
-        <p class="major-achievement-thesis">把氟烷基化方法用于已成环的卟啉，以单晶结构为伍德沃德的 20π 异卟啉设想提供实验实例。</p>
-        <p>2000 年起，陈庆云受聘为湖南大学特聘教授，与郭灿城等合作开展有机氟与卟啉交叉研究。2003 年，金利美、曾卓、郭灿城与陈庆云把亚磺化脱卤方法用于自由碱卟啉，在吡咯 β 位直接引入全氟烷基。2005 年，刘超与陈庆云观察到所试溴代锌卟啉发生铜置换，随后发展了溴代铜、镍卟啉的钯催化定点三氟甲基化。论文所列四个 β 位取代的铜卟啉分离收率为 95%。</p>
-        <p>2007 年，刘超、沈冬梅与陈庆云从这种铜卟啉出发，经锌还原分离出无中心金属的 20π 非芳香异卟啉，并测定单晶结构。2017 年综述第 2.5 节讨论了外围三氟甲基的吸电子作用和内环氢的空间拥挤，为理解该大环的稳定性和鞍形构型提供线索。</p>
+        <p class="major-achievement-thesis">在成环卟啉上引入氟烷基，获得可分离的 20π 异卟啉。</p>
+        <dl class="card-chem-strip">
+          <div><dt>2003</dt><dd>自由碱卟啉 → 吡咯 β 位全氟烷基化</dd></div>
+          <div><dt>2005</dt><dd>溴代铜、镍卟啉（MFSDA / CuI / 钯催化）→ 定点三氟甲基化</dd></div>
+          <div><dt>2007</dt><dd>四 <span class="chem-formula">β–CF<sub>3</sub></span> 取代的铜卟啉（锌还原）→ 20π 非芳香异卟啉</dd></div>
+        </dl>
+        <p>2000 年起，陈庆云与湖南大学郭灿城等开展合作。2003 年，金利美、曾卓、郭灿城与陈庆云用亚磺化脱卤法在自由碱卟啉的 β 位引入全氟烷基。2005 年，刘超与陈庆云由溴代锌卟啉的铜置换现象出发，发展钯催化定点三氟甲基化，四取代铜卟啉的一例分离收率为 95%。</p>
+        <p><strong>大环结构。</strong>2007 年，刘超、沈冬梅与陈庆云分离并用单晶表征无中心金属的 20π 非芳香异卟啉，为<a href="topics/fluoroporphyrins/index.html#ref-a08-woodward1961">伍德沃德 1961 年的设想</a>提供实验实例。2017 年综述讨论了外围三氟甲基与内环氢对该大环稳定性和构型的影响。</p>
         <ul class="major-achievement-links">
           <li><a href="topics/fluoroporphyrins/index.html#ref-cq-h09">2003 年直接氟烷基化</a></li>
           <li><a href="topics/fluoroporphyrins/index.html#ref-cq-h19">2005 年定点取代</a></li>
           <li><a href="topics/fluoroporphyrins/index.html#ref-cq-r10">2007 年异卟啉单晶</a></li>
-          <li><a href="topics/fluoroporphyrins/index.html#ref-a08-woodward1961">1961 年伍德沃德原文</a></li>
-          <li><a href="achievements/citations/international/index.html#reddy-anand-2017">2017 年综述</a></li>
-          <li><a href="achievements/citations/extensions/index.html#sugimura-2022">2022 年对照研究</a></li>
+          <li><a href="achievements/citations/international/index.html#reddy-anand-2017">2017 年异卟啉综述</a></li>
         </ul>
       </article>
     </div>

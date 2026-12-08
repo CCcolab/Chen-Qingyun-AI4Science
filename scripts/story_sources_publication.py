@@ -152,6 +152,7 @@ import f53_reference_alias_publication as f53_reference_alias
 import home_major_review_publication as home_major_review
 import major_review_replay_publication as major_review_replay
 import major_review_navigation_publication as major_review_navigation
+import home_review_final_copy_publication as home_review_final_copy
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -363,7 +364,8 @@ def _previous(root):
                  (f53_reference_alias, f53_reference_alias.V193_ADDITIONS),
                  (home_major_review, home_major_review.V194_ADDITIONS),
                  (major_review_replay, major_review_replay.V195_ADDITIONS),
-                 (major_review_navigation, major_review_navigation.V196_ADDITIONS))
+                 (major_review_navigation, major_review_navigation.V196_ADDITIONS),
+                 (home_review_final_copy, home_review_final_copy.V197_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
