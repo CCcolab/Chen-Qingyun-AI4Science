@@ -10,7 +10,7 @@ import re
 from urllib.parse import unquote, urlsplit
 
 from a01_publication_contract import inspect_line_numbering
-from public_line_labels import LABEL_PATH, display_text
+from public_line_labels import LABEL_PATH, LABELS, display_text
 
 ROOT = Path(__file__).resolve().parents[1]
 DIRECTORY = 'topics/index.html'
@@ -205,8 +205,10 @@ def inspect_navigation(root: Path = ROOT) -> dict:
             def topic_check(name=name, owner=owner):
                 anchors = links(page(name))
                 belonging = one((a for a in anchors if '所属成果线' in a.text()), 'Topic ownership link')
-                label = f'所属成果线 {owner}（{labels[owner]}）' if owner in labels else display_text('所属成果线 '+owner)
-                if belonging.text() != label or destination(site, name, belonging) != ('index.html', 'line-'+owner.lower()):
+                owner_name = labels.get(owner, LABELS[owner])
+                label = f'所属成果线 {owner}（{owner_name}）'
+                if (belonging.text() not in {label, f'所属成果线：{owner_name}'}
+                        or destination(site, name, belonging) != ('index.html', 'line-'+owner.lower())):
                     raise ValueError('Topic ownership must match source registry '+owner)
                 indexes = [a for a in anchors if '专题索引' in a.text()]
                 if len(indexes) < 2 or not any(a.text().startswith('返回专题索引') for a in indexes):
@@ -218,8 +220,11 @@ def inspect_navigation(root: Path = ROOT) -> dict:
 
         for name in ('index.html', 'achievements/index.html'):
             def overview_check(name=name):
-                result = inspect_line_numbering(site/name)
                 overview = page(name)
+                names_only = name == 'index.html' and any(
+                    n.attrs.get('id') == 'achievement-detail' and n.attrs.get('data-line-labels') == 'names'
+                    for n in overview.nodes())
+                result = inspect_line_numbering(site/name, label_location='names' if names_only else 'auto')
                 legacy_navs = [n for n in overview.nodes() if n.tag == 'nav'
                                and n.attrs.get('aria-label') == '按九条成果线查阅专题']
                 if legacy_navs:
