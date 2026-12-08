@@ -1,0 +1,216 @@
+{
+  "schema_version": "204.0",
+  "presentation_id": "PLATFORM-F53-RESEARCH-EVIDENCE-20261208-v204",
+  "publication_kind": "f53_research_evidence",
+  "previous_presentation_commit": "c765d6dddc3279130e9a12d955176b656c683dc0",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html",
+    "topics/f53/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v203.json",
+    "sha256": "6d4d3bfd48a8aade340d45ab873dbd887b7c559b4d1b61dc61522448577230c8",
+    "presentation_id": "PLATFORM-F53-OVERVIEW-LINKS-20261208-v203"
+  },
+  "change_reason": "补核F-53研制、学术衔接与环境研究的文献，统一首页图文结构式和推广口径。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "9bcfb58417b72e54b8956751ccb44136953fc9cfb32e9919743dfb7f284b4fb2",
+      "old_bytes": 354306,
+      "new_sha256": "820ae74f05b9a2fdc1d03c3f3c5fb67e165f83b17b2da31ba40e61069835683a",
+      "new_bytes": 354314,
+      "edits": [
+        {
+          "old_offset": 48282,
+          "replacement": 0
+        },
+        {
+          "old_offset": 59037,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "baedcbeb0a05d66de6aeb3db75d8a7b88772906d5f5c0d7341124bd815a75035",
+      "old_bytes": 68012,
+      "new_sha256": "26dc3e0cd79e04ce07603b509609e4928a194c54a4af000be50f5e59939acd44",
+      "new_bytes": 68047,
+      "edits": [
+        {
+          "old_offset": 13937,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "5814c16730ee0cbd9cb8afcd467a1c0889bd3e3ce25d0a15a7a2ca4802fe0e33",
+      "old_bytes": 43040,
+      "new_sha256": "cc6baede4604c2cf692295806c8dc6823944dec5f3c0b5e37b6138bb63db517a",
+      "new_bytes": 51765,
+      "edits": [
+        {
+          "old_offset": 8099,
+          "replacement": 3
+        },
+        {
+          "old_offset": 9850,
+          "replacement": 4
+        },
+        {
+          "old_offset": 10737,
+          "replacement": 5
+        },
+        {
+          "old_offset": 14389,
+          "replacement": 6
+        },
+        {
+          "old_offset": 15847,
+          "replacement": 7
+        },
+        {
+          "old_offset": 17123,
+          "replacement": 8
+        },
+        {
+          "old_offset": 18503,
+          "replacement": 9
+        },
+        {
+          "old_offset": 22767,
+          "replacement": 10
+        },
+        {
+          "old_offset": 23497,
+          "replacement": 11
+        },
+        {
+          "old_offset": 25496,
+          "replacement": 12
+        },
+        {
+          "old_offset": 28260,
+          "replacement": 13
+        },
+        {
+          "old_offset": 32492,
+          "replacement": 14
+        },
+        {
+          "old_offset": 32514,
+          "replacement": 15
+        },
+        {
+          "old_offset": 39944,
+          "replacement": 16
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "25aee8660f65fcd28a5bd1b7e48458a78b2e642aed85368a74ced5fa950c3fca",
+      "old_bytes": 30543,
+      "new_sha256": "cde187f1e7bda26cd21c7f7585fa6964727c4a325301c46a6e3c01a957ec44d6",
+      "new_bytes": 30689,
+      "edits": [
+        {
+          "old_offset": 10307,
+          "replacement": 17
+        },
+        {
+          "old_offset": 25559,
+          "replacement": 18
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "CF</tspan><tspan dy=\"4\" font-size=\"12\">2</tspan><tspan dy=\"-4\">(CF</tspan><tspan dy=\"4\" font-size=\"12\">2</tspan><tspan dy=\"-4\">CF</tspan><tspan dy=\"4\" font-size=\"12\">2</tspan><tspan dy=\"-4\">)</tspan><tspan dy=\"4\" font-size=\"12\">2",
+      "new": "(CF</tspan><tspan dy=\"4\" font-size=\"12\">2</tspan><tspan dy=\"-4\">)</tspan><tspan dy=\"4\" font-size=\"12\">5"
+    },
+    {
+      "old": "上海有机所实验厂、上海光明电镀厂等协作，研制 F-53 抑制镀铬酸雾。1979 年完成扩大试验，1982 年展览资料记载实验厂年产能力 2 吨、全国有 985 个使用单位。同年合作项目获国家发明奖三等奖，陈庆云排名第二",
+      "new": "实验厂、电镀厂等协作研制 F-53，1979 年完成扩大试验。1982 年展览资料记载实验厂年产能力 2 吨，全国有 985 个使用单位，未逐批注明产品结构。同年合作项目获国家发明奖三等奖，陈庆云排名第二。2013 年，研究者报告了工业含氯产品 <a href=\"topics/f53/index.html#a04-historical-perspective-title\">F-53B 的环境检出与降解性</a>"
+    },
+    {
+      "old": "CF₂(CF₂CF₂)₂OCF₂CF₂SO₃K<br><small>陈庆云2001年回顾所列结构</small></p>\n<p>陈庆云带领研究组自主研制含醚键铬雾抑制剂，联合实验厂、电镀厂试制推广。1982年展览资料载有985个使用单位，10月",
+      "new": "(CF₂)₅OCF₂CF₂SO₃K<br><small>陈庆云2001年回顾所列结构</small></p>\n<p>陈庆云带领研究组自主研制含醚键铬雾抑制剂，联合实验厂、电镀厂试制推广。1982年展览资料载有985个使用单位，未逐批注明产品结构。同年10月，合作"
+    },
+    {
+      "old": "陈庆云带领上海有机所研究组回应电镀车间的铬雾问题。他们利用离子交换膜研究积累的含氟原料，探索五条制备路线，走通了在氟碳链中引入醚氧的路线，研制出一类含醚键的铬雾抑制剂。电镀厂试用和实验厂扩大试验把这一新结构带入生产现场。研制中得到的双官能含氟原料，又推动了后来被称为“上海氟”的有机氟化学研究。",
+      "new": "应上海电镀行业降低车间铬雾的需要，上海有机所全氟磺酸组利用离子交换膜研究积累的含氟原料，建立了引入醚氧并以调聚延长氟碳链的路线。研究组与实验厂、电镀厂协作，将含醚磺酸盐制成镀铬抑雾剂 F-53。路线中获得的双官能含氟中间体推动了后续的亚磺化脱卤、单电子转移和断键研究。2013年，工业含氯产品 <a href=\"#a04-historical-perspective-title\">F-53B 的环境检出与降解性</a>有了专门研究。<a href=\"#ref-s1\">研制缘起</a>"
+    },
+    {
+      "old": "发表了含醚磺酰氟的合成方法，并据副产物推测二氟卡宾的生成。研制积累的含氟原料和中间体，为多个研究组开展磺酸酯断键、单电子转移与三氟甲基化研究提供了起点",
+      "new": "报告了含醚磺酰氟的合成方法，并据副产物推测二氟卡宾的生成。含碘中间体用于1981年发现的亚磺化脱卤反应，路线原料四氟乙烷-β-磺内酯后来也用于研究二氟卡宾前体"
+    },
+    {
+      "old": "八碳全氟磺酸盐，碳链中没有醚键。陈庆云带领研究组利用离子交换膜研究积累的原料，从四氟乙烷-β-磺内酯、四氟乙烯和一氯化碘出发，先制备含醚前体，再经调聚延长氟碳链。所得磺酸盐的氟碳链中嵌有醚氧。谈到这项设计时，陈庆云回忆：“这是我们独创的。”<a href=\"#a04-book-design\">回忆出处</a> · <a href=\"#a04-source-3m\">Zeromist原始出处",
+      "new": "分子链不含醚键的八碳全氟磺酸盐。上海有机所研究组从四氟乙烷-β-磺内酯、四氟乙烯等出发，先制备含醚前体，再以调聚延长氟碳链。陈庆云回忆，这项含醚路线是研究组独立发展的。<a href=\"#a04-book-design\">回忆出处</a> · <a href=\"#a04-source-3m\">Zeromist原始出处</a></p>\n  <p>用作起始原料的四氟乙烷-β-磺内酯，早见于美国杜邦 England 等人与苏联克鲁扬茨团队的研究。2013年，上海有机所张成潘、陈庆云、郭勇、肖吉昌合著的综述指出，中国化学家在1970年代率先由四氟乙烯和该磺内酯合成了 <span class=\"a04-formula\">XCF₂CF₂OCF₂CF₂SO₂F</span>（X 为 I、Br 或 Cl）。分子同时带有卤素和磺酰氟两个可反应部位，后来发展为一类常用的双官能氟烷基化试剂。<a href=\"#a04-source-sultone-origins\">磺内酯早期研究</a> · <a href=\"#a04-source-tetrahedron-2013\">2013年综述与原始引文"
+    },
+    {
+      "old": "该实例记录投料29克（0.04 mol）、分离产物23克、收率81.4%及色谱纯度100%。原文未说明收率计算口径，所列质量与收率的换算差异有待核对",
+      "new": "原刊记投料29克（0.04 mol）、分离产物23克、收率81.4%及色谱纯度100%。按所列氯代产物的摩尔质量约634.6 g/mol和1:1物质的量关系换算，理论产物约25.4克，23克相当于约90.6%，与原刊数值相差约9.2个百分点。原刊未说明81.4%的计算口径，差异原因待核"
+    },
+    {
+      "old": "两种样品均含醚氧，表4比较的是碳链末端的差异。实际镀槽中的抑雾效果",
+      "new": "表4比较的是两种醚磺酸盐的碳链末端差异，缺少无醚键的对照，无法据此检验醚氧是否改善抑雾。实际镀槽中的表现"
+    },
+    {
+      "old": "陈庆云负责组织路线探索，并随项目进入实验厂。黄维垣参与送样和相关分析，研究组在实验室制备并比较样品。",
+      "new": "研制由上海有机所全氟磺酸组与工厂共同完成。传记记载陈庆云组织路线探索，黄维垣负责实验室样品送检及相关分析。国家发明奖证书署「中国科学院上海有机化学研究所黄维垣等」，上海有机所院士简历记陈庆云排名第二。<a href=\"#a04-book-design\">路线与送样记载</a> · <a href=\"#a04-source-national-award\">授奖证书及排名出处</a>"
+    },
+    {
+      "old": "全国已有985个使用单位",
+      "new": "，以 F-53 名义推广的抑雾剂在全国已有985个使用单位。资料未逐批列出产品结构"
+    },
+    {
+      "old": "。受测样品在28天实验室筛查中未达到易生物降解判据。论文所测八碳结构与<a href=\"#a04-table4-chlorinated\">1979年原刊表4第二行</a>相同，开始使用含氯商品的确切时间未明。2015年，Ruan等在所测商品样品中鉴定出八碳和十碳两种末端氯代含氟醚磺酸盐。<a href=\"#ref-cq-r12\">2013年环境研究</a> · <a href=\"#a04-source-ruan-2015\">2015年商品组分研究",
+      "new": "，受测样品在28天筛查中未达到易生物降解判据。论文所测八碳结构与<a href=\"#a04-table4-chlorinated\">1979年原刊表4第二行</a>相同。后续文献转引了<a href=\"#a04-source-1976\">1976年《材料保护》的 F-53 研制与应用题录</a>，当时试用批次的结构仍需查原刊和生产档案。<a href=\"#ref-cq-r12\">2013年环境研究</a></p>\n  <p>2015年，Ruan等在所测商品样品中鉴定出八碳和十碳两种末端氯代含氟醚磺酸盐。2016年刊出的研究在东格陵兰2012—2013年采集的环斑海豹、北极熊和虎鲸肝脏样本中检出 F-53B 的八碳组分。<a href=\"#a04-source-ruan-2015\">商品组分研究</a> · <a href=\"#a04-source-greenland-2016\">东格陵兰研究第3.1节"
+    },
+    {
+      "old": "",
+      "new": "  <p>2023年，Cheng等分析2013、2015和2021年采集的中国市场抑雾剂样品，根据结果认为6:2氟调聚磺酸盐（6:2 FTS）已成为主要替代品。2026年综述结合市场调查和部分电镀园区监测，进一步描述了6:2 FTS 使用增加的趋势。这些结果的适用范围取决于产品取样和监测点位。<a href=\"#a04-source-market-2023\">商品样本与结论</a> · <a href=\"#a04-source-wastewater-2026\">电镀废水综述</a></p>\n"
+    },
+    {
+      "old": "单电子转移与成键。</strong> 研究组从全氟碘代物的加成和溶剂效应追问电子怎样转移，后续将成键拓展到特定含氟氯代物。陈庆云2001年回顾分别列出本组的金属引发、黄维垣组的亚磺化脱卤、胡昌明组的氧化还原体系。<a href=\"../single-electron-transfer/index.html#a07-solvent-discovery\">溶剂效应的原始证据</a> · <a href=\"#ref-cq-r04-p805\">三组工作与F-53的关系</a></li>\n    <li><strong>二氟卡宾与三氟甲基化。</strong> 四氟乙烷-β-磺内酯是F-53路线的起始原料，也是合成甲酯MFSDA的前体。团队先后研究多种二氟卡宾前体。1989年，陈庆云与吴生文报告用甲酯MFSDA在铜催化下引入三氟甲基，该甲酯后来被称为“陈试剂”。<a href=\"../chen-reagent/index.html#a06-evolution\">二氟卡宾前体</a> · <a href=\"../chen-reagent/index.html#ref-cq-r05\">1989年论文及原刊入口</a> · <a href=\"#a04-source-sioc-f53b\">共同原料与试剂发展",
+      "new": "亚磺化脱卤与单电子转移。</strong> 1981年，黄炳南、黄维垣、胡昌明报道 F-53 研制中的含碘中间体 <span class=\"a04-formula\">ICF₂CF₂OCF₂CF₂SO₂F</span> 可发生脱碘亚磺化反应。原作记载使用亚硫酸钾，2012年综述回顾发现经过时记为亚硫酸钠。陈庆云团队后来从氟烷基化的溶剂效应研究单电子转移，并将成键拓展到特定含氟氯代物。胡昌明团队发展了氧化还原引发体系。<a href=\"#a04-source-sulfinato-2012\">1981年原作与发现经过</a> · <a href=\"../single-electron-transfer/index.html#a07-solvent-discovery\">溶剂效应原文</a> · <a href=\"#ref-cq-r04-p805\">各组工作回顾</a></li>\n    <li><strong>钯催化偶联。</strong> 陈庆云与杨震宇于1986年报告氟烷基磺酸苯酯与炔、烯的钯催化偶联。陈庆云、何亚波和杨震宇随后报告了与有机锡试剂的偶联，陈庆云与何亚波于1990年进一步报道有机锌、锡、铝试剂的适用范围。2001年回顾可核实含醚磺酰氟与磺酸酯研究的联系，偶联样品是否直接来自 F-53 试制中间体仍待核实。<a href=\"#a04-source-pd-coupling\">偶联原作与回顾</a></li>\n    <li><strong>二氟卡宾与三氟甲基化。</strong> 四氟乙烷-β-磺内酯是 F-53 路线与甲酯 MFSDA 的共同起始原料。据2017年《National Science Review》综述，陈庆云等自1980年代起由该磺内酯报道了18种二氟卡宾前体。其中，氟磺酰基二氟乙酸 <span class=\"a04-formula\">FSO₂CF₂CO₂H</span> 是首个被报道能在酸性条件下产生二氟卡宾的前体。1989年，陈庆云与吴生文报道甲酯 MFSDA 的铜催化三氟甲基化用途，该甲酯后来被称为“陈试剂”。<a href=\"#a04-source-nsr-2017\">前体统计与酸性生成出处</a> · <a href=\"../chen-reagent/index.html#ref-cq-r05\">1989年原文"
+    },
+    {
+      "old": "",
+      "new": "    <li id=\"a04-source-1976\">上海光明电镀厂、中国科学院上海有机化学研究所、江苏泰州电化厂。《材料保护》1976年第3期，第27–32页，卷期在转引中记为3(3)。<a href=\"https://chm.pops.int/Portals/0/Repository/Publication_Stockholm%20Convention%20POPs%20phase-out%20and%20alternatives.pdf#page=146\" target=\"_blank\" rel=\"noopener noreferrer\">公开技术报告转引题录（PDF第146页，参考文献255）</a>将题名译为 <i lang=\"en\">Preparation of F-53 and its application in chrome mist suppression</i>。中文原题和原刊全文待核。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "        <li id=\"ref-cq-r04-p806\"><strong>含醚磺酰氟与磺酸酯研究。</strong> <a href=\"https://sioc-journal.cn/Jwk_yjhx/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=325798#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">第806页（PDF第2页）</a>列出由含氟烯烃合成含醚化合物的路线及磺酸酯断键研究。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "    <li id=\"a04-source-sultone-origins\">四氟乙烷-β-磺内酯的早期研究。D. C. England 等，<a href=\"https://doi.org/10.1021/ja01508a051\" target=\"_blank\" rel=\"noopener noreferrer\"><i lang=\"en\">Reactions of Fluoroölefins with Sulfur Trioxide</i></a>，<i>J. Am. Chem. Soc.</i> 1960，82(23)：6181–6188。I. L. Knunyants、G. A. Sokolski，<a href=\"https://doi.org/10.1002/anie.197205831\" target=\"_blank\" rel=\"noopener noreferrer\"><i lang=\"en\">Fluorinated β-Sultones</i></a>，<i>Angew. Chem. Int. Ed. Engl.</i> 1972，11(7)：583–595。</li>\n    <li id=\"a04-source-tetrahedron-2013\">张成潘、陈庆云、郭勇、肖吉昌。<i lang=\"en\">Bi-functional fluoroalkylation reagents: an introduction to halo-substituted 3-oxa-perfluoroalkanesulfonyl fluorides</i>。<i>Tetrahedron</i> 2013，69(51)：10955–10989。<a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0040402013016037\" target=\"_blank\" rel=\"noopener noreferrer\">期刊摘要与引言</a> · <a href=\"https://www.sioc.ac.cn/xiaogroup/publications/thesis/2013/202407/P020240725468832281258.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所存档（PDF第2页）</a>。引言及参考文献4(a)–(c)述及1970年代的合成。DOI 10.1016/j.tet.2013.10.058。</li>\n    <li id=\"a04-source-sulfinato-2012\">黄炳南、黄维垣、胡昌明。<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/Y1981/V39/I5/481\" target=\"_blank\" rel=\"noopener noreferrer\">《全氟烷基碘化物的脱碘亚磺化反应和合成全氟磺酸的新方法》</a>。《化学学报》1981，39(5)：481–483。发现经过另见张成潘、陈庆云、郭勇、肖吉昌、Yu-Cheng Gu 的综述 <i lang=\"en\">Progress in fluoroalkylation of organic compounds via sulfinatodehalogenation initiation system</i>，<i>Chem. Soc. Rev.</i> 2012，41：4536–4559。<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所存档（第4537页，PDF第2页）</a> · <a href=\"https://doi.org/10.1039/C2CS15352A\" target=\"_blank\" rel=\"noopener noreferrer\">期刊题录与摘要</a>。</li>\n    <li id=\"a04-source-pd-coupling\">陈庆云、杨震宇，<a href=\"https://doi.org/10.1016/S0040-4039(00)84208-2\" target=\"_blank\" rel=\"noopener noreferrer\"><i>Tetrahedron Lett.</i> 1986，27(10)：1171–1174</a>（炔、烯）。陈庆云、何亚波、杨震宇，<a href=\"https://sioc-journal.cn/Jwk_yjhx/CN/abstract/abstract329932.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">《有机化学》1987，7(6)：474–476</a>（有机锡）。陈庆云、何亚波，<a href=\"https://doi.org/10.1002/cjoc.19900080511\" target=\"_blank\" rel=\"noopener noreferrer\"><i>Chin. J. Chem.</i> 1990，8(5)：451–468</a>（有机锌、锡、铝）。另见<a href=\"#ref-cq-r04-p806\">2001年回顾第806页</a>。</li>\n    <li id=\"a04-source-nsr-2017\">Qinghe Liu、Chuanfa Ni、Jinbo Hu。<i lang=\"en\">China’s flourishing synthetic organofluorine chemistry: innovations in the new millennium</i>。<i>National Science Review</i> 2017，4(3)：303–325。<a href=\"https://academic.oup.com/nsr/article/4/3/303/3888637#:~:text=18%20difluorocarbene%20precursors\" target=\"_blank\" rel=\"noopener noreferrer\">期刊全文（定位二氟卡宾前体段）</a>。DOI 10.1093/nsr/nwx058。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "    <li id=\"a04-source-greenland-2016\">Wouter A. Gebbink等。<i lang=\"en\">Observation of emerging per- and polyfluoroalkyl substances (PFASs) in Greenland marine mammals</i>。<i>Chemosphere</i> 2016，144：2384–2391，2015年在线，DOI 10.1016/j.chemosphere.2015.10.116。<a href=\"https://nammco.no/wp-content/uploads/2017/08/fi06-gebbink-et-al.-2015.pdf#page=3\" target=\"_blank\" rel=\"noopener noreferrer\">北大西洋海洋哺乳动物委员会存档全文</a>，检出结果见第3.1节及表1（原刊第2386页，PDF第3页）。</li>\n    <li id=\"a04-source-market-2023\">Xue Cheng等。<i lang=\"en\">Target and non-target analysis of per- and polyfluoroalkyl substances in representative chrome mist suppressants on the Chinese market</i>。<i>Chemosphere</i> 2023，337：139419。<a href=\"https://pubmed.ncbi.nlm.nih.gov/37419156/\" target=\"_blank\" rel=\"noopener noreferrer\">PubMed摘要</a> · <a href=\"https://doi.org/10.1016/j.chemosphere.2023.139419\" target=\"_blank\" rel=\"noopener noreferrer\">期刊入口（采样年份见引言）</a>。</li>\n    <li id=\"a04-source-wastewater-2026\">Yaolong Xu、Fujun Ma、Hong Chang。<i lang=\"en\">Occurrence and Treatment Technologies of Per- and Polyfluoroalkyl Substances in Electroplating Wastewater: A Review</i>。<i>Toxics</i> 2026，14(8)：661。<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC13517630/pdf/#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">公开全文（PDF第4页）</a>第3.1节、图3讨论市场样本和园区监测。DOI 10.3390/toxics14080661。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "import f53_research_evidence_publication as f53_research_evidence\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_research_evidence, f53_research_evidence.V203_ADDITIONS)"
+    }
+  ]
+}
