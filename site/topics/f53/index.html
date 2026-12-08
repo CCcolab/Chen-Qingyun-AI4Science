@@ -45,6 +45,23 @@
   .a04-table-surface .a04-formula { display: block; }
   @container (width < 38rem) { .a04-table-figure .a04-scroll-hint { display: block; } }
   @container (width < 45rem) { .a04-table-figure .a04-surface-scroll-hint { display: block; } }
+  .a04-scheme { margin: 16px 0; border: 1px solid var(--line); border-radius: 8px; }
+  .a04-scheme-preview { display: block; padding: .5rem; text-align: right; }
+  .a04-scheme img, .a04-scheme-dialog img { display: block; width: 100%; height: auto; }
+  .a04-scheme figcaption { padding: .5rem .75rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; overflow-wrap: anywhere; }
+  .a04-scheme-preview span, .a04-scheme-close { display: inline-block; padding: .25rem .75rem; border: 1px solid #b9cfc4; border-radius: 1rem; background: #fffefa; color: var(--accent); font: inherit; font-size: .9rem; font-weight: 600; }
+  .a04-scheme-preview span { margin-top: .35rem; }
+  .a04-scheme-close { cursor: pointer; }
+  .a04-scheme-preview:hover span, .a04-scheme-close:hover { background: #edf4ee; }
+  .a04-scheme-dialog { width: min(74rem, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem); padding: .75rem; border: 1px solid #cfe0d4; border-radius: 12px; background: #fffefa; color: var(--ink); }
+  .a04-scheme-dialog::backdrop { background: #102f30b8; }
+  .a04-scheme-dialog-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .75rem; }
+  .a04-scheme-dialog-heading h2 { margin: 0; font-size: 1.05rem; line-height: 1.4; }
+  .a04-scheme-dialog-view { overflow: auto; max-height: 72dvh; }
+  .a04-scheme-dialog-view img { min-width: 70rem; }
+  .a04-scheme-dialog-hint { display: none; margin: .35rem 0; color: var(--muted); font-size: .85rem; }
+  .a04-scheme-dialog-view:focus-visible, .a04-scheme-close:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  @media (max-width: 74rem) { .a04-scheme-dialog-hint { display: block; } }
   .a04-formula { overflow-wrap: anywhere; }
   .a04-source { color: var(--muted); font-size: .92rem; }
   .a04-panel .a04-chapter-return { max-width: none; margin: 1.25rem 0 0; padding-top: .7rem; border-top: 1px solid var(--line); font-size: .92rem; }
@@ -85,10 +102,17 @@
   <span class="a04-anchor-alias" id="a04-representative-study" aria-hidden="true"></span>
   <h2 id="a04-representative-study-title">设计含醚键的新型抑雾剂</h2>
   <h3>研制缘起</h3>
-  <p>上海市电镀行业提出了减轻镀铬车间铬酸雾的需求。陈庆云想到，所里此前研制离子交换膜时已积累多种含氟原料和产物，可以从中寻找制备全氟烷基磺酸盐抑雾剂的原料。研究组由此探索出含醚键的路线。<a href="#ref-s1">上海有机所纪念册</a> · <a href="#a04-book-design">《氟缘笃志：陈庆云传》第49–51页</a></p>
+  <p>应上海市电镀行业减轻铬酸雾的需要，陈庆云提出利用所里研制离子交换膜时积累的含氟原料，探索含醚抑雾剂。<a href="#ref-s1">上海有机所纪念册</a> · <a href="#a04-book-design">《氟缘笃志：陈庆云传》第49–51页</a></p>
   <h3>与国外产品的结构和路线对照</h3>
-  <p>Zeromist是当时国外镀铬抑雾方案的一例。美国公开档案记载，Udylite在3M协助下开发了电镀用途，并以Zeromist名义销售，3M提供含氟表面活性剂。技术文献将其表面活性成分记为分子链不含醚键的八碳全氟磺酸盐。上海有机所研究组从四氟乙烷-β-磺内酯、四氟乙烯等出发，先制备含醚前体，再以调聚延长氟碳链。谈到把醚氧引入抑雾剂的氟碳链，陈庆云在访谈中说“这是我们独创的”。<a href="#a04-book-design">传记第88页所引访谈</a> · <a href="#a04-source-3m">Zeromist原始出处</a></p>
-  <p>用作起始原料的四氟乙烷-β-磺内酯，早见于美国杜邦 England 等人与苏联克鲁扬茨（Кнунянц，Knunyants）团队的研究。陈庆云参与撰写的2013年《Tetrahedron》综述回顾称，中国化学家在1970年代率先由四氟乙烯和该磺内酯合成了 <span class="a04-formula">XCF₂CF₂OCF₂CF₂SO₂F</span>（X 为 I、Br 或 Cl）。分子同时带有卤素和磺酰氟两个可反应部位，后来发展为一类常用的双官能氟烷基化试剂。<a href="#a04-source-sultone-origins">磺内酯早期研究</a> · <a href="#a04-source-tetrahedron-2013">2013年综述及所引原作</a> · <a href="#a04-source-1979-p315">1979年原刊合成范围</a></p>
+  <p>美国公开档案记载，Udylite在3M协助下开发电镀用途，并以Zeromist名义销售，3M提供含氟表面活性剂。谈到把醚氧引入抑雾剂的氟碳链，陈庆云在访谈中说“这是我们独创的”。<a href="#a04-book-design">传记第88页所引访谈</a> · <a href="#a04-source-3m">Zeromist原始出处</a></p>
+  <p>四氟乙烷-β-磺内酯早见于美国杜邦 England 等人与苏联克鲁扬茨（Кнунянц，Knunyants）团队的研究。陈庆云参与撰写的2013年《Tetrahedron》综述回顾称，中国化学家于1970年代率先由四氟乙烯和该磺内酯合成了图示一类含醚磺酰氟，末端卤素包括碘、溴和氯。后来这类分子被用作双官能氟烷基化试剂。<a href="#a04-source-sultone-origins">磺内酯早期研究</a> · <a href="#a04-source-tetrahedron-2013">2013年综述及所引原作</a> · <a href="#a04-source-1979-p315">1979年原刊合成范围</a></p>
+  <figure class="a04-scheme" id="a04-scheme1">
+    <a class="a04-scheme-preview" href="../../assets/f53_scheme1_route_comparison.svg" data-title="图 1　铬雾抑制剂的路线与结构对照" aria-label="放大图 1：铬雾抑制剂的路线与结构对照">
+      <img src="../../assets/f53_scheme1_route_comparison.svg" width="1120" height="500" alt="对照既有电化学氟化路线与上海有机所的含醚调聚路线，示出全氟端和含氯端两种代表性结构。" loading="lazy">
+      <span aria-hidden="true">放大图解</span>
+    </a>
+    <figcaption><strong>图 1　铬雾抑制剂的路线与结构对照。</strong> 985 是以 F-53 名义推广的使用单位数，早期批次组成仍需核对。管道进釜的先例据陈庆云回忆。<a href="#a04-historical-perspective">F-53B 的后续环境研究</a></figcaption>
+  </figure>
   <figure class="a04-table-figure">
     <figcaption id="a04-comparison-caption">国外既有方案与F-53的结构、路线对照</figcaption>
     <p class="a04-scroll-hint">左右滑动查看完整表格</p>
@@ -97,24 +121,24 @@
         <thead><tr><th scope="col">比较维度</th><th scope="col">国外既有方案（以Zeromist为例）</th><th scope="col">上海有机所F-53研究</th></tr></thead>
         <tbody>
           <tr><th scope="row">代表分子</th><td>八碳全氟磺酸盐，氟碳骨架无醚氧。</td><td>陈庆云2001年回顾所列结构为 <span class="a04-formula">CF₃(CF₂)₅OCF₂CF₂SO₃K</span>，醚氧位于氟碳链中。</td></tr>
-          <tr><th scope="row">路线起点</th><td>既有的全氟磺酸盐路线可用电解氟化制备前体。</td><td>从含氟磺内酯和四氟乙烯等原料出发，先形成含醚前体，再经调聚延长氟碳链。制备上列全氟端钾盐时，碳链末端由碘换成氟，磺酰氟端再水解成盐。<a href="#ref-s1">研制路线</a> · <a href="#a04-source-book-route">链末换氟的回忆</a></td></tr>
+          <tr><th scope="row">路线要点</th><td>可用电解氟化制备全氟磺酸盐前体。</td><td>图1所示的含醚调聚路线，链末换氟后水解得全氟端钾盐。<a href="#ref-s1">研制路线</a> · <a href="#a04-source-book-route">链末换氟的回忆</a></td></tr>
         </tbody>
       </table>
     </div>
   </figure>
-  <p>陈庆云回忆，设计时已经知道分子链中会引入醚氧。看到车间的使用效果后，他推测醚氧可能是抑雾表现较好的原因之一。<a href="#a04-book-design">分子设计回忆</a></p>
+  <p>看到车间的使用效果后，陈庆云推测，设计时引入的醚氧可能改善了抑雾表现。<a href="#a04-book-design">分子设计回忆</a></p>
   <span class="a04-anchor-alias" id="a04-scope" aria-hidden="true"></span>
   <h3 id="a04-scope-title">F-53 与 F-53B 的结构及名称</h3>
-  <p id="a04-identity-caption">陈庆云2001年回顾所列 F-53 是全氟端钾盐。1979年原刊表4还列出八碳末端含氯钾盐，结构对应后来称为 F-53B 的八碳组分。早期以 F-53 名义试用和推广的各批产品，具体结构仍需按生产记录和规格核对。<a href="#ref-cq-r04-p805">2001年回顾</a> · <a href="#a04-source-1979-table4">1979年原刊表4</a> · <a href="#a04-source-sioc-f53b">上海有机所后续记载</a></p>
+  <p id="a04-identity-caption">图1所列 F-53 是陈庆云2001年回顾中的全氟端钾盐。1979年原刊表4第二行对应后来称为 F-53B 的八碳组分。早期试用和推广批次的具体组成仍需按生产记录核对。<a href="#ref-cq-r04-p805">2001年回顾</a> · <a href="#a04-source-1979-table4">1979年原刊表4</a> · <a href="#a04-source-sioc-f53b">上海有机所后续记载</a></p>
   <p>据传记转引的回忆，“F”是氟的元素符号，“53”来自记录送检样品的实验本第53页。<a href="#a04-book-design">命名出处</a></p>
   <h3>末端换氯与表面张力</h3>
-  <p>陈庆云回忆，研究组为降低制备成本，改用较简便的链末换氯，并把所得的一氯化碘回用于前段。1979年原刊第319页记载，反应可定量回收一氯化碘或三氯化碘。<a href="#a04-source-book-route">工艺回忆</a> · <a href="#a04-source-1979-path">原刊讨论</a></p>
+  <p>据陈庆云回忆，链末换氯意在降低成本。原刊第319页记载可定量回收一氯化碘或三氯化碘。<a href="#a04-source-book-route">工艺回忆</a> · <a href="#a04-source-1979-path">原刊讨论</a></p>
   <span class="a04-anchor-alias" id="a04-deep-reading" aria-hidden="true"></span>
   <span class="a04-anchor-alias" id="a04-deep-reading-title" aria-hidden="true"></span>
   <p id="a04-deep-reading-figure-caption"><strong>原刊实例。</strong> 第323页以十碳含碘磺酰氟为例，记录了从 <span class="a04-formula">I(CF₂CF₂)₄OCF₂CF₂SO₂F</span> 到 <span class="a04-formula">Cl(CF₂CF₂)₄OCF₂CF₂SO₂F</span> 的链末换氯。产物仍保留磺酰氟端。水解成磺酸钾后，碳数和链末氯保留。<a href="#a04-source-1979-p323">原刊第323页及核磁数据</a></p>
   <span class="a04-anchor-alias" id="a04-deep-reading-table-caption" aria-hidden="true"></span>
   <p id="a04-yield-check">原刊记投料29克（0.04 mol）、分离产物23克、收率81.4%及色谱纯度100%。按所列氯代产物的摩尔质量约634.6 g/mol和1:1物质的量关系换算，理论产物约25.4克，23克相当于约90.6%，与原刊数值相差约9.2个百分点。原刊未说明81.4%的计算口径，差异原因待核。<a href="#a04-source-1979-p323">原刊实验记载</a></p>
-  <p>原刊还指出，八碳和十碳末端含氯钾盐均可作抑雾剂。第320页表4提供了两种八碳醚磺酸钾在相同条件下的表面张力数据。</p>
+  <p>原刊报告八碳和十碳末端含氯钾盐均可作抑雾剂。</p>
   <figure class="a04-table-figure">
     <figcaption id="a04-surface-tension-caption">1979年原刊表4前两行。24.5 ℃水溶液环法测定，单位为达因/厘米</figcaption>
     <p class="a04-scroll-hint a04-surface-scroll-hint">左右滑动查看完整表格</p>
@@ -175,16 +199,22 @@
   <span class="a04-anchor-alias" id="a04-research-continuity" aria-hidden="true"></span>
   <h2 id="a04-continuity-title">合成新方法带动基础研究</h2>
   <h3>含醚化合物的合成与反应路径推断</h3>
-  <p>1979年，“全氟磺酸组”报告了以四氟乙烷-β-磺内酯等为起点，在氟化钾参与下，一步构建含醚键多氟磺酰氟骨架的方法。原刊列有四氟乙烯、六氟丙烯等多种烯烃，以及一氯化碘、溴、氯等卤化试剂。这使同类分子可以沿一条合成思路变化骨架和端基。<a href="#a04-source-1979-p315">合成方法出处（原刊第315页）</a></p>
-  <p>研究组用色谱—质谱分析了四氟乙烯与一氯化碘反应体系中的副产物，并据此提出一条可能路径：先形成次卤酸酯，随后与烯烃加成，或分解生成二氟卡宾和氟光气。二氟卡宾是原作者根据副产物推断的中间体。原刊也保留了另一条可能的分解路径。<a href="#a04-source-1979-path">反应路径讨论出处（原刊第318–319页）</a></p>
+  <p>1979年，“全氟磺酸组”报道含醚多氟磺酰氟的合成。原刊列出的烯烃包括四氟乙烯、六氟丙烯，卤化试剂包括一氯化碘、溴和氯。<a href="#a04-source-1979-p315">合成方法出处（原刊第315页）</a></p>
+  <p>图2的二氟卡宾生成路径，是原作者根据副产物的色谱—质谱分析提出的推断。原刊还保留了另一种分解路径。<a href="#a04-source-1979-path">反应路径讨论出处（原刊第318–319页）</a></p>
   <h3>研制怎样带动“上海氟”的基础研究</h3>
-  <p>研究组从一条工业路线中获得了两类可继续改造的分子。一类是末端分别带氯和碘的含氟原料，便于研究碳链延长和较难活化的碳—氯键。另一类是含醚键、两端带碘和磺酰氟的前体，可进一步得到磺酸衍生物，比较不同结构和亲核试剂下的断键行为。</p>
+  <figure class="a04-scheme" id="a04-scheme2">
+    <a class="a04-scheme-preview" href="../../assets/f53_scheme2_shanghai_fluorine.svg" data-title="图 2　F-53 研制与后续研究的联系" aria-label="放大图 2：F-53 研制与后续研究的联系">
+      <img src="../../assets/f53_scheme2_shanghai_fluorine.svg" width="1120" height="530" alt="从共同原料、含醚中间体、含碘副产物和液相经验追踪试剂、断键、单电子转移及制冷剂研究。" loading="lazy">
+      <span aria-hidden="true">放大图解</span>
+    </a>
+    <figcaption><strong>图 2　F-53 研制与后续研究的联系。</strong> 图中所涉过渡金属偶联为同期研究，偶联样品是否直接来自 F-53 试制仍待核实。<a href="#a04-refrigerant-connections">制冷剂研究的两条联系</a></figcaption>
+  </figure>
   <ol>
-    <li><strong>断键选择性。</strong> 从含醚磺酰氟出发制成不同结构的磺酸酯。陈庆云与合作者通过产物判断，在所试亲核反应中发生的是硫—氧断裂、碳—氧断裂，或两种路径。<a href="../perfluorosulfonates/index.html#a06-deep-reading">磺酸酯断键实验</a></li>
+    <li><strong>断键选择性。</strong> 陈庆云与合作者根据磺酸酯亲核反应的产物，区分硫—氧断裂、碳—氧断裂或两条路径并存。<a href="../perfluorosulfonates/index.html#a06-deep-reading">磺酸酯断键实验</a></li>
     <li><strong>亚磺化脱卤与单电子转移。</strong> 1981年，黄炳南、黄维垣、胡昌明报道 F-53 研制中的含碘中间体 <span class="a04-formula">ICF₂CF₂OCF₂CF₂SO₂F</span> 可发生脱碘亚磺化反应。原作记载使用亚硫酸钾，2012年综述回顾发现经过时记为亚硫酸钠。陈庆云团队后来从氟烷基化的溶剂效应研究单电子转移，并将成键拓展到特定含氟氯代物。胡昌明团队发展了氧化还原引发体系。<a href="#a04-source-sulfinato-2012">1981年原作与发现经过</a> · <a href="../single-electron-transfer/index.html#a07-solvent-discovery">溶剂效应原文</a> · <a href="#ref-cq-r04-p805">各组工作回顾</a></li>
-    <li><strong>二氟卡宾与三氟甲基化。</strong> 四氟乙烷-β-磺内酯是 F-53 路线与甲酯 MFSDA 的共同起始原料。据2017年《National Science Review》综述，陈庆云等自1980年代起由该磺内酯报道了18种二氟卡宾前体。其中，氟磺酰基二氟乙酸 <span class="a04-formula">FSO₂CF₂CO₂H</span> 是首个被报道能在酸性条件下产生二氟卡宾的前体。1989年，陈庆云与吴生文报道甲酯 MFSDA 的铜催化三氟甲基化用途，该甲酯后来被称为“陈试剂”。<a href="#a04-source-nsr-2017">前体统计与酸性生成出处</a> · <a href="../chen-reagent/index.html#ref-cq-r05">1989年原文</a></li>
+    <li><strong>二氟卡宾与三氟甲基化。</strong> 据2017年《National Science Review》综述，陈庆云等自1980年代起由该磺内酯报道了18种二氟卡宾前体。氟磺酰基二氟乙酸 <span class="a04-formula">FSO₂CF₂CO₂H</span> 是首个被报道能在酸性条件下产生二氟卡宾的前体。1989年，陈庆云与吴生文报道了甲酯 MFSDA 的铜催化三氟甲基化用途，该甲酯后来被称为“陈试剂”。<a href="#a04-source-nsr-2017">前体统计与酸性生成出处</a> · <a href="../chen-reagent/index.html#ref-cq-r05">1989年原文</a></li>
   </ol>
-  <p>2024年，刘超、郭勇、肖吉昌在《Chem》撰文回顾了这段转折。工业路线提供的含氟中间体，使上海有机所不同研究组可以从共同的原料出发，分别发展氟烷基卤化物的引发体系和其他基础研究。<a href="#a04-source-chem2024">英文人物回顾</a></p>
+  <p>刘超、郭勇、肖吉昌在2024年《Chem》一文中回顾了各组如何利用研制积累的含氟中间体。<a href="#a04-source-chem2024">英文人物回顾</a></p>
   <p>陈庆云回忆：“我们小组的一系列工作是由F-53带动出来的。”<a href="#a04-book-continuity">回忆与传记出处</a> · <a href="#ref-cq-r04">陈庆云2001年回顾全文入口</a> · <a href="#a04-source-cas">学科史报道第3节</a></p>
   <p><strong>同期的磺酸酯偶联研究。</strong> 陈庆云与杨震宇于1986年报道氟烷基磺酸苯酯与炔、烯的钯催化偶联。陈庆云、何亚波和杨震宇随后报道了有机锡试剂的偶联，陈庆云与何亚波于1990年进一步报道有机锌、锡、铝试剂的适用范围。目前所查资料可以确认反应所用的磺酸酯类型，样品来源是否直接关联 F-53 试制仍待核实。<a href="#a04-source-pd-coupling">偶联原作</a></p>
   <h3 id="a04-international-exchange">1979年会议与赴美交流</h3>
@@ -275,4 +305,38 @@
   </ol>
   <nav class="cq-journey-nav" aria-label="页末阅读导航"><a href="../../index.html">返回平台首页</a><a href="../../index.html#line-a04">F-53铬雾抑制剂成果线</a><a href="../../index.html#achievement-lines-preview">返回完整科研脉络</a><a href="#a04-contributions">返回成就概览</a></nav>
 </section>
+<dialog class="a04-scheme-dialog" id="a04-scheme-modal" aria-labelledby="a04-scheme-modal-title">
+  <div class="a04-scheme-dialog-heading">
+    <h2 id="a04-scheme-modal-title">放大的图解</h2>
+    <form method="dialog"><button class="a04-scheme-close" type="submit" autofocus>关闭图解</button></form>
+  </div>
+  <p class="a04-scheme-dialog-hint">左右滑动查看全图</p>
+  <div class="a04-scheme-dialog-view" role="region" aria-labelledby="a04-scheme-modal-title" tabindex="0"></div>
+</dialog>
+<script>
+  (() => {
+    const modal = document.getElementById('a04-scheme-modal');
+    if (typeof modal.showModal !== 'function') return;
+    const title = document.getElementById('a04-scheme-modal-title');
+    const viewport = modal.querySelector('.a04-scheme-dialog-view');
+    let opener;
+
+    for (const preview of document.querySelectorAll('.a04-scheme-preview')) {
+      preview.setAttribute('aria-haspopup', 'dialog');
+      preview.setAttribute('aria-controls', modal.id);
+      preview.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        opener = preview;
+        title.textContent = preview.dataset.title;
+        const image = preview.querySelector('img').cloneNode();
+        image.removeAttribute('loading');
+        viewport.replaceChildren(image);
+        modal.showModal();
+        viewport.scrollTo(0, 0);
+      });
+    }
+    modal.addEventListener('close', () => opener.focus({preventScroll: true}));
+  })();
+</script>
 </main><footer class="wrap">陈庆云院士的科研成果、共同贡献与学术传承。</footer></body></html>

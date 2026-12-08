@@ -1,0 +1,183 @@
+{
+  "schema_version": "208.0",
+  "presentation_id": "PLATFORM-F53-VERIFIED-SCHEMES-20261208-v208",
+  "publication_kind": "f53_schemes",
+  "previous_presentation_commit": "91d0657a1c26fe1022a99270f0c97b289ad0b6cd",
+  "changed_html_paths": [
+    "topics/f53/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v207.json",
+    "sha256": "7c514ab7a20bf55cfd1162202d88ee7fd94159f93c7a35693b45213289458215",
+    "presentation_id": "PLATFORM-F53-SECTION-EVIDENCE-20261208-v207"
+  },
+  "change_reason": "原样嵌入两张F-53精校矢量图，补充放大预览与图注，缩减图文重复。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "assets/f53_scheme1_route_comparison.svg",
+      "sha256": "df37b22c03e9ee49104b8e3c987030aef87cf6cb073f1898099a6477861b32cc",
+      "bytes": 16122
+    },
+    {
+      "path": "assets/f53_scheme2_shanghai_fluorine.svg",
+      "sha256": "aaac74e1667b3353afbf7001d10b76b13b44657436ae5189f56f6b0e4cf6189b",
+      "bytes": 19446
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "00231082ef9c0c03299394c69f2941b2a6add05f9e716bd1b10bfef52c1d10b2",
+      "old_bytes": 55534,
+      "new_sha256": "37bf81eaee87958914c1e629bb88855555c5ea889060b7f9dac504bf6a52a0e3",
+      "new_bytes": 58590,
+      "edits": [
+        {
+          "old_offset": 8073,
+          "replacement": 0
+        },
+        {
+          "old_offset": 11510,
+          "replacement": 1
+        },
+        {
+          "old_offset": 11971,
+          "replacement": 2
+        },
+        {
+          "old_offset": 14150,
+          "replacement": 3
+        },
+        {
+          "old_offset": 14602,
+          "replacement": 4
+        },
+        {
+          "old_offset": 14990,
+          "replacement": 5
+        },
+        {
+          "old_offset": 15637,
+          "replacement": 6
+        },
+        {
+          "old_offset": 17079,
+          "replacement": 7
+        },
+        {
+          "old_offset": 25919,
+          "replacement": 8
+        },
+        {
+          "old_offset": 26790,
+          "replacement": 9
+        },
+        {
+          "old_offset": 27181,
+          "replacement": 10
+        },
+        {
+          "old_offset": 28245,
+          "replacement": 11
+        },
+        {
+          "old_offset": 28889,
+          "replacement": 12
+        },
+        {
+          "old_offset": 55419,
+          "replacement": 13
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "68ab8dcebd09077b045bcdb2e39d8dbc2ffbe6b1dc91f5fa89df8dfdaac01730",
+      "old_bytes": 31115,
+      "new_sha256": "bebfac00cd3fe77287745acb9b86bbd2c90b9dbaefbf3b1c14f9cc696a344143",
+      "new_bytes": 31221,
+      "edits": [
+        {
+          "old_offset": 10565,
+          "replacement": 14
+        },
+        {
+          "old_offset": 26131,
+          "replacement": 15
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "  .a04-scheme { margin: 16px 0; border: 1px solid var(--line); border-radius: 8px; }\n  .a04-scheme-preview { display: block; padding: .5rem; text-align: right; }\n  .a04-scheme img, .a04-scheme-dialog img { display: block; width: 100%; height: auto; }\n  .a04-scheme figcaption { padding: .5rem .75rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; overflow-wrap: anywhere; }\n  .a04-scheme-preview span, .a04-scheme-close { display: inline-block; padding: .25rem .75rem; border: 1px solid #b9cfc4; border-radius: 1rem; background: #fffefa; color: var(--accent); font: inherit; font-size: .9rem; font-weight: 600; }\n  .a04-scheme-preview span { margin-top: .35rem; }\n  .a04-scheme-close { cursor: pointer; }\n  .a04-scheme-preview:hover span, .a04-scheme-close:hover { background: #edf4ee; }\n  .a04-scheme-dialog { width: min(74rem, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem); padding: .75rem; border: 1px solid #cfe0d4; border-radius: 12px; background: #fffefa; color: var(--ink); }\n  .a04-scheme-dialog::backdrop { background: #102f30b8; }\n  .a04-scheme-dialog-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .75rem; }\n  .a04-scheme-dialog-heading h2 { margin: 0; font-size: 1.05rem; line-height: 1.4; }\n  .a04-scheme-dialog-view { overflow: auto; max-height: 72dvh; }\n  .a04-scheme-dialog-view img { min-width: 70rem; }\n  .a04-scheme-dialog-hint { display: none; margin: .35rem 0; color: var(--muted); font-size: .85rem; }\n  .a04-scheme-dialog-view:focus-visible, .a04-scheme-close:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }\n  @media (max-width: 74rem) { .a04-scheme-dialog-hint { display: block; } }\n"
+    },
+    {
+      "old": "上海市电镀行业提出了减轻镀铬车间铬酸雾的需求。陈庆云想到，所里此前研制离子交换膜时已积累多种含氟原料和产物，可以从中寻找制备全氟烷基磺酸盐抑雾剂的原料。研究组由此探索出含醚键的路线",
+      "new": "应上海市电镀行业减轻铬酸雾的需要，陈庆云提出利用所里研制离子交换膜时积累的含氟原料，探索含醚抑雾剂"
+    },
+    {
+      "old": "Zeromist是当时国外镀铬抑雾方案的一例。美国公开档案记载，Udylite在3M协助下开发了电镀用途，并以Zeromist名义销售，3M提供含氟表面活性剂。技术文献将其表面活性成分记为分子链不含醚键的八碳全氟磺酸盐。上海有机所研究组从四氟乙烷-β-磺内酯、四氟乙烯等出发，先制备含醚前体，再以调聚延长氟碳链。谈到把醚氧引入抑雾剂的氟碳链，陈庆云在访谈中说“这是我们独创的”。<a href=\"#a04-book-design\">传记第88页所引访谈</a> · <a href=\"#a04-source-3m\">Zeromist原始出处</a></p>\n  <p>用作起始原料的四氟乙烷-β-磺内酯，早见于美国杜邦 England 等人与苏联克鲁扬茨（Кнунянц，Knunyants）团队的研究。陈庆云参与撰写的2013年《Tetrahedron》综述回顾称，中国化学家在1970年代率先由四氟乙烯和该磺内酯合成了 <span class=\"a04-formula\">XCF₂CF₂OCF₂CF₂SO₂F</span>（X 为 I、Br 或 Cl）。分子同时带有卤素和磺酰氟两个可反应部位，后来发展为一类常用的双官能氟烷基化试剂。<a href=\"#a04-source-sultone-origins\">磺内酯早期研究</a> · <a href=\"#a04-source-tetrahedron-2013\">2013年综述及所引原作</a> · <a href=\"#a04-source-1979-p315\">1979年原刊合成范围</a></p",
+      "new": "美国公开档案记载，Udylite在3M协助下开发电镀用途，并以Zeromist名义销售，3M提供含氟表面活性剂。谈到把醚氧引入抑雾剂的氟碳链，陈庆云在访谈中说“这是我们独创的”。<a href=\"#a04-book-design\">传记第88页所引访谈</a> · <a href=\"#a04-source-3m\">Zeromist原始出处</a></p>\n  <p>四氟乙烷-β-磺内酯早见于美国杜邦 England 等人与苏联克鲁扬茨（Кнунянц，Knunyants）团队的研究。陈庆云参与撰写的2013年《Tetrahedron》综述回顾称，中国化学家于1970年代率先由四氟乙烯和该磺内酯合成了图示一类含醚磺酰氟，末端卤素包括碘、溴和氯。后来这类分子被用作双官能氟烷基化试剂。<a href=\"#a04-source-sultone-origins\">磺内酯早期研究</a> · <a href=\"#a04-source-tetrahedron-2013\">2013年综述及所引原作</a> · <a href=\"#a04-source-1979-p315\">1979年原刊合成范围</a></p>\n  <figure class=\"a04-scheme\" id=\"a04-scheme1\">\n    <a class=\"a04-scheme-preview\" href=\"../../assets/f53_scheme1_route_comparison.svg\" data-title=\"图 1　铬雾抑制剂的路线与结构对照\" aria-label=\"放大图 1：铬雾抑制剂的路线与结构对照\">\n      <img src=\"../../assets/f53_scheme1_route_comparison.svg\" width=\"1120\" height=\"500\" alt=\"对照既有电化学氟化路线与上海有机所的含醚调聚路线，示出全氟端和含氯端两种代表性结构。\" loading=\"lazy\">\n      <span aria-hidden=\"true\">放大图解</span>\n    </a>\n    <figcaption><strong>图 1　铬雾抑制剂的路线与结构对照。</strong> 985 是以 F-53 名义推广的使用单位数，早期批次组成仍需核对。管道进釜的先例据陈庆云回忆。<a href=\"#a04-historical-perspective\">F-53B 的后续环境研究</a></figcaption>\n  </figure"
+    },
+    {
+      "old": "起点</th><td>既有的全氟磺酸盐路线可用电解氟化制备前体。</td><td>从含氟磺内酯和四氟乙烯等原料出发，先形成含醚前体，再经调聚延长氟碳链。制备上列全氟端钾盐时，碳链末端由碘换成氟，磺酰氟端再水解成",
+      "new": "要点</th><td>可用电解氟化制备全氟磺酸盐前体。</td><td>图1所示的含醚调聚路线，链末换氟后水解得全氟端钾"
+    },
+    {
+      "old": "陈庆云回忆，设计时已经知道分子链中会引入醚氧。看到车间的使用效果后，他推测醚氧可能是抑雾表现较好的原因之一",
+      "new": "看到车间的使用效果后，陈庆云推测，设计时引入的醚氧可能改善了抑雾表现"
+    },
+    {
+      "old": "陈庆云2001年回顾所列 F-53 是全氟端钾盐。1979年原刊表4还列出八碳末端含氯钾盐，结构对应后来称为 F-53B 的八碳组分。早期以 F-53 名义试用和推广的各批产品，具体结构仍需按生产记录和规格",
+      "new": "图1所列 F-53 是陈庆云2001年回顾中的全氟端钾盐。1979年原刊表4第二行对应后来称为 F-53B 的八碳组分。早期试用和推广批次的具体组成仍需按生产记录"
+    },
+    {
+      "old": "陈庆云回忆，研究组为降低制备成本，改用较简便的链末换氯，并把所得的一氯化碘回用于前段。1979年原刊第319页记载，反应",
+      "new": "据陈庆云回忆，链末换氯意在降低成本。原刊第319页记载"
+    },
+    {
+      "old": "还指出，八碳和十碳末端含氯钾盐均可作抑雾剂。第320页表4提供了两种八碳醚磺酸钾在相同条件下的表面张力数据",
+      "new": "报告八碳和十碳末端含氯钾盐均可作抑雾剂"
+    },
+    {
+      "old": "告了以四氟乙烷-β-磺内酯等为起点，在氟化钾参与下，一步构建含醚键多氟磺酰氟骨架的方法。原刊列有四氟乙烯、六氟丙烯等多种烯烃，以及一氯化碘、溴、氯等卤化试剂。这使同类分子可以沿一条合成思路变化骨架和端基。<a href=\"#a04-source-1979-p315\">合成方法出处（原刊第315页）</a></p>\n  <p>研究组用色谱—质谱分析了四氟乙烯与一氯化碘反应体系中的副产物，并据此提出一条可能路径：先形成次卤酸酯，随后与烯烃加成，或分解生成二氟卡宾和氟光气。二氟卡宾是原作者根据副产物推断的中间体。原刊也保留了另一条可能的",
+      "new": "道含醚多氟磺酰氟的合成。原刊列出的烯烃包括四氟乙烯、六氟丙烯，卤化试剂包括一氯化碘、溴和氯。<a href=\"#a04-source-1979-p315\">合成方法出处（原刊第315页）</a></p>\n  <p>图2的二氟卡宾生成路径，是原作者根据副产物的色谱—质谱分析提出的推断。原刊还保留了另一种"
+    },
+    {
+      "old": "p>研究组从一条工业路线中获得了两类可继续改造的分子。一类是末端分别带氯和碘的含氟原料，便于研究碳链延长和较难活化的碳—氯键。另一类是含醚键、两端带碘和磺酰氟的前体，可进一步得到磺酸衍生物，比较不同结构和亲核试剂下的断键行为。</p",
+      "new": "figure class=\"a04-scheme\" id=\"a04-scheme2\">\n    <a class=\"a04-scheme-preview\" href=\"../../assets/f53_scheme2_shanghai_fluorine.svg\" data-title=\"图 2　F-53 研制与后续研究的联系\" aria-label=\"放大图 2：F-53 研制与后续研究的联系\">\n      <img src=\"../../assets/f53_scheme2_shanghai_fluorine.svg\" width=\"1120\" height=\"530\" alt=\"从共同原料、含醚中间体、含碘副产物和液相经验追踪试剂、断键、单电子转移及制冷剂研究。\" loading=\"lazy\">\n      <span aria-hidden=\"true\">放大图解</span>\n    </a>\n    <figcaption><strong>图 2　F-53 研制与后续研究的联系。</strong> 图中所涉过渡金属偶联为同期研究，偶联样品是否直接来自 F-53 试制仍待核实。<a href=\"#a04-refrigerant-connections\">制冷剂研究的两条联系</a></figcaption>\n  </figure"
+    },
+    {
+      "old": "从含醚磺酰氟出发制成不同结构的磺酸酯。陈庆云与合作者通过产物判断，在所试亲核反应中发生的是硫—氧断裂、碳—氧断裂，或两种路径",
+      "new": "陈庆云与合作者根据磺酸酯亲核反应的产物，区分硫—氧断裂、碳—氧断裂或两条路径并存"
+    },
+    {
+      "old": "四氟乙烷-β-磺内酯是 F-53 路线与甲酯 MFSDA 的共同起始原料。据2017年《National Science Review》综述，陈庆云等自1980年代起由该磺内酯报道了18种二氟卡宾前体。其中，氟磺酰基二氟乙酸 <span class=\"a04-formula\">FSO₂CF₂CO₂H</span> 是首个被报道能在酸性条件下产生二氟卡宾的前体。1989年，陈庆云与吴生文报道",
+      "new": "据2017年《National Science Review》综述，陈庆云等自1980年代起由该磺内酯报道了18种二氟卡宾前体。氟磺酰基二氟乙酸 <span class=\"a04-formula\">FSO₂CF₂CO₂H</span> 是首个被报道能在酸性条件下产生二氟卡宾的前体。1989年，陈庆云与吴生文报道了"
+    },
+    {
+      "old": "2024年，刘超、郭勇、肖吉昌在《Chem》撰文回顾了这段转折。工业路线提供的含氟中间体，使上海有机所不同研究组可以从共同的原料出发，分别发展氟烷基卤化物的引发体系和其他基础研究",
+      "new": "刘超、郭勇、肖吉昌在2024年《Chem》一文中回顾了各组如何利用研制积累的含氟中间体"
+    },
+    {
+      "old": "",
+      "new": "<dialog class=\"a04-scheme-dialog\" id=\"a04-scheme-modal\" aria-labelledby=\"a04-scheme-modal-title\">\n  <div class=\"a04-scheme-dialog-heading\">\n    <h2 id=\"a04-scheme-modal-title\">放大的图解</h2>\n    <form method=\"dialog\"><button class=\"a04-scheme-close\" type=\"submit\" autofocus>关闭图解</button></form>\n  </div>\n  <p class=\"a04-scheme-dialog-hint\">左右滑动查看全图</p>\n  <div class=\"a04-scheme-dialog-view\" role=\"region\" aria-labelledby=\"a04-scheme-modal-title\" tabindex=\"0\"></div>\n</dialog>\n<script>\n  (() => {\n    const modal = document.getElementById('a04-scheme-modal');\n    if (typeof modal.showModal !== 'function') return;\n    const title = document.getElementById('a04-scheme-modal-title');\n    const viewport = modal.querySelector('.a04-scheme-dialog-view');\n    let opener;\n\n    for (const preview of document.querySelectorAll('.a04-scheme-preview')) {\n      preview.setAttribute('aria-haspopup', 'dialog');\n      preview.setAttribute('aria-controls', modal.id);\n      preview.addEventListener('click', event => {\n        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;\n        event.preventDefault();\n        opener = preview;\n        title.textContent = preview.dataset.title;\n        const image = preview.querySelector('img').cloneNode();\n        image.removeAttribute('loading');\n        viewport.replaceChildren(image);\n        modal.showModal();\n        viewport.scrollTo(0, 0);\n      });\n    }\n    modal.addEventListener('close', () => opener.focus({preventScroll: true}));\n  })();\n</script>\n"
+    },
+    {
+      "old": "",
+      "new": "import f53_schemes_publication as f53_schemes\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_schemes, f53_schemes.V207_ADDITIONS)"
+    }
+  ]
+}
