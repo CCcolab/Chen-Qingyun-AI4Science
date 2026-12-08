@@ -1,0 +1,76 @@
+{
+  "schema_version": "205.0",
+  "presentation_id": "PLATFORM-F53-EVIDENCE-ACCESS-20261208-v205",
+  "publication_kind": "f53_evidence_access",
+  "previous_presentation_commit": "1f61b065151d461a6f837e632c11a090ab35cbd3",
+  "changed_html_paths": [
+    "topics/f53/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v204.json",
+    "sha256": "2e4827a5f14d1d1400f839148fdea8f54708458aa54aa4314c34a02c8204faa1",
+    "presentation_id": "PLATFORM-F53-RESEARCH-EVIDENCE-20261208-v204"
+  },
+  "change_reason": "将二氟卡宾前体和电镀废水综述链接定位到可直达的公开PDF原页。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "cc6baede4604c2cf692295806c8dc6823944dec5f3c0b5e37b6138bb63db517a",
+      "old_bytes": 51765,
+      "new_sha256": "f6604ee38bcd2f1bdc60837caae2be25a52d15309601a56b85f36e2fd32c9770",
+      "new_bytes": 51915,
+      "edits": [
+        {
+          "old_offset": 39487,
+          "replacement": 0
+        },
+        {
+          "old_offset": 48453,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "cde187f1e7bda26cd21c7f7585fa6964727c4a325301c46a6e3c01a957ec44d6",
+      "old_bytes": 30689,
+      "new_sha256": "b6d4dd756c583aaf6341efc920cbbb7ae26b9293f5a90f320bc4a110dcf4ae7b",
+      "new_bytes": 30827,
+      "edits": [
+        {
+          "old_offset": 10373,
+          "replacement": 2
+        },
+        {
+          "old_offset": 25705,
+          "replacement": 3
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "academic.oup.com/nsr/article/4/3/303/3888637#:~:text=18%20difluorocarbene%20precursors\" target=\"_blank\" rel=\"noopener noreferrer\">期刊全文（定位二氟卡宾前体段）",
+      "new": "www.sioc.ac.cn/hjbktz/lwfb/202109/P020210923576712142943.pdf#page=3\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所存档（第305页，PDF第3页）</a> · <a href=\"https://academic.oup.com/nsr/article/4/3/303/3888637\" target=\"_blank\" rel=\"noopener noreferrer\">期刊文章页"
+    },
+    {
+      "old": "pmc.ncbi.nlm.nih.gov/articles/PMC13517630/pdf/#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">公开",
+      "new": "mdpi-res.com/d_attachment/toxics/toxics-14-00661/article_deploy/toxics-14-00661.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">期刊"
+    },
+    {
+      "old": "",
+      "new": "import f53_evidence_access_publication as f53_evidence_access\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_evidence_access, f53_evidence_access.V204_ADDITIONS)"
+    }
+  ]
+}
