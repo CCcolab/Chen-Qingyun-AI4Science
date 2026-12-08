@@ -1,0 +1,68 @@
+{
+  "schema_version": "201.0",
+  "presentation_id": "PLATFORM-F53-HOME-OVERVIEW-20261208-v201",
+  "publication_kind": "f53_home_overview",
+  "previous_presentation_commit": "83eaca6fad7134451e259e80cb1fe092e2b4d4ca",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v200.json",
+    "sha256": "4bdcd705564d39b522b9a45e3be20afd78051c798d5be90b8695cbe7b0ba9e84",
+    "presentation_id": "PLATFORM-F53-DETAIL-CHECK-20261208-v200"
+  },
+  "change_reason": "首页四项F-53子链接与专题概览统一标题、顺序与章节锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "fc980067b72b076ef7dbdfe91664f5839ac217539eaf83386056e800ecca6d45",
+      "old_bytes": 354871,
+      "new_sha256": "030519d962b6e45ba9583ffd3448c0229886caf30b04b577b960ef3c89839cd7",
+      "new_bytes": 354890,
+      "edits": [
+        {
+          "old_offset": 59426,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "3e8eec679ec607f6c37db5e834d3482701ad3b61db53f5c9bdd24b8f2cd9746c",
+      "old_bytes": 30117,
+      "new_sha256": "abf2961ca4dd8a8bacf3e9ff3474170f2a6e9f714d65ac120ded85b778f0c4f5",
+      "new_bytes": 30247,
+      "edits": [
+        {
+          "old_offset": 10115,
+          "replacement": 1
+        },
+        {
+          "old_offset": 25133,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "分子设计与原刊</a></li>\n          <li><a href=\"topics/f53/index.html#a04-scale-up\">厂所试制与扩大试验</a></li>\n          <li><a href=\"topics/f53/index.html#a04-awards\">国家发明奖记录</a></li>\n          <li><a href=\"topics/f53/index.html#a04-historical-perspective\">环境研究与传记访谈",
+      "new": "设计含醚键的新型抑雾剂</a></li>\n          <li><a href=\"topics/f53/index.html#a04-scale-up\">从实验室样品到工厂试制</a></li>\n          <li><a href=\"topics/f53/index.html#a04-application\">近千个单位采用 F-53</a></li>\n          <li><a href=\"topics/f53/index.html#a04-science\">合成新方法带动基础研究"
+    },
+    {
+      "old": "",
+      "new": "import f53_home_overview_publication as f53_home_overview\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_home_overview, f53_home_overview.V200_ADDITIONS)"
+    }
+  ]
+}
