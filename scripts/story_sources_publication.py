@@ -157,6 +157,7 @@ import home_memorial_intro_publication as home_memorial_intro
 import f53_detail_check_publication as f53_detail_check
 import f53_home_overview_publication as f53_home_overview
 import f53_reading_consolidation_publication as f53_reading_consolidation
+import f53_overview_links_publication as f53_overview_links
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -373,7 +374,8 @@ def _previous(root):
                  (home_memorial_intro, home_memorial_intro.V198_ADDITIONS),
                  (f53_detail_check, f53_detail_check.V199_ADDITIONS),
                  (f53_home_overview, f53_home_overview.V200_ADDITIONS),
-                 (f53_reading_consolidation, f53_reading_consolidation.V201_ADDITIONS))
+                 (f53_reading_consolidation, f53_reading_consolidation.V201_ADDITIONS),
+                 (f53_overview_links, f53_overview_links.V202_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

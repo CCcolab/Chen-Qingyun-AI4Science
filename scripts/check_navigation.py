@@ -210,10 +210,13 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                 if (belonging.text() not in {label, f'所属成果线：{owner_name}'}
                         or destination(site, name, belonging) != ('index.html', 'line-'+owner.lower())):
                     raise ValueError('Topic ownership must match source registry '+owner)
-                indexes = [a for a in anchors if '专题索引' in a.text()]
-                if len(indexes) < 2 or not any(a.text().startswith('返回专题索引') for a in indexes):
+                index_label, index_target = '专题索引', (DIRECTORY, '')
+                if name == 'topics/f53/index.html' and any(a.text() == '完整科研脉络' for a in anchors):
+                    index_label, index_target = '完整科研脉络', ('index.html', 'achievement-lines-preview')
+                indexes = [a for a in anchors if index_label in a.text()]
+                if len(indexes) < 2 or not any(a.text().startswith('返回'+index_label) for a in indexes):
                     raise ValueError('Both topic index and return-to-index entries are required')
-                if any(destination(site, name, a) != (DIRECTORY, '') for a in indexes):
+                if any(destination(site, name, a) != index_target for a in indexes):
                     raise ValueError('Every topic-index entry must lead to the real directory')
                 return {'achievement_line': owner, 'directory_links_checked': len(indexes)}
             check(name, topic_check)

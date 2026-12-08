@@ -1,0 +1,157 @@
+{
+  "schema_version": "203.0",
+  "presentation_id": "PLATFORM-F53-OVERVIEW-LINKS-20261208-v203",
+  "publication_kind": "f53_overview_links",
+  "previous_presentation_commit": "b7d4277ccd65e4e68bb110f5077c7fe410829ccc",
+  "changed_html_paths": [
+    "topics/f53/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v202.json",
+    "sha256": "5a92476f01ab26ddce334bf6d535bcafc45d5e4e4e061670b6a89573202e7627",
+    "presentation_id": "PLATFORM-F53-READING-CONSOLIDATION-20261208-v202"
+  },
+  "change_reason": "校正F-53页首及参考资料入口，凝练四章概览的研究与工艺贡献。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "34f52aa300a3fd58cb5b6ec8f6e8af89bd745b5673dd1c369fb3a015a349282b",
+      "old_bytes": 42874,
+      "new_sha256": "5814c16730ee0cbd9cb8afcd467a1c0889bd3e3ce25d0a15a7a2ca4802fe0e33",
+      "new_bytes": 43040,
+      "edits": [
+        {
+          "old_offset": 4644,
+          "replacement": 0
+        },
+        {
+          "old_offset": 4938,
+          "replacement": 1
+        },
+        {
+          "old_offset": 5851,
+          "replacement": 2
+        },
+        {
+          "old_offset": 6736,
+          "replacement": 3
+        },
+        {
+          "old_offset": 7566,
+          "replacement": 4
+        },
+        {
+          "old_offset": 8675,
+          "replacement": 5
+        },
+        {
+          "old_offset": 10029,
+          "replacement": 6
+        },
+        {
+          "old_offset": 27903,
+          "replacement": 7
+        },
+        {
+          "old_offset": 42578,
+          "replacement": 8
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "4177fa4785fc624c07159e5ac58206b545648c409b8cf8cf6a0a6e8033431c71",
+      "old_bytes": 30409,
+      "new_sha256": "25aee8660f65fcd28a5bd1b7e48458a78b2e642aed85368a74ced5fa950c3fca",
+      "new_bytes": 30543,
+      "edits": [
+        {
+          "old_offset": 10247,
+          "replacement": 9
+        },
+        {
+          "old_offset": 25425,
+          "replacement": 10
+        }
+      ]
+    },
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "6a3e96cc0f485206513d85f53639ac6e0f3aa71f0675fefe5f3f2ae942404d74",
+      "old_bytes": 16842,
+      "new_sha256": "f1198122ccb48fb82eb82130b683502da5de7f8ad1eff1be9486ae1dd7a476f6",
+      "new_bytes": 17137,
+      "edits": [
+        {
+          "old_offset": 10459,
+          "replacement": 11
+        },
+        {
+          "old_offset": 10774,
+          "replacement": 12
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "topics/index.html\">专题索引",
+      "new": "index.html#major-achievements\">四项主要学术成就"
+    },
+    {
+      "old": "achievements/index.html#heritage-inventory\">九条成果线",
+      "new": "index.html#achievement-lines-preview\">完整科研脉络"
+    },
+    {
+      "old": "ref",
+      "new": "public-reference"
+    },
+    {
+      "old": "  .a04-card .a04-card-scope { margin-top: .4rem; color: var(--muted); font-size: .88rem; }\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": ", #public-references"
+    },
+    {
+      "old": "<h3><a href=\"#a04-design\">设计含醚键的新型抑雾剂</a></h3><p>1975年启动研制，不到三年制得含醚键抑雾剂的实验室样品。</p><p class=\"a04-card-scope\">与国外产品的结构对照、末端换氯及原刊表面张力数据。</p></div>\n    <div class=\"a04-card\"><h3><a href=\"#a04-scale-up\">从实验室样品到工厂试制</a></h3><p>研究组与实验厂合作，把实验室的制备方法用于工厂试制，1979年完成扩大试验。1982年展览资料记载，实验厂具备年产2吨的能力。</p><p class=\"a04-card-scope\">试制、设备改进及各单位的分工。</p></div>\n    <div class=\"a04-card\"><h3><a href=\"#a04-application\">近千个单位采用 F-53</a></h3><p>1982年展览资料记载全国已有985个使用单位。1982年10月，F-53研制项目获国家发明奖三等奖和上海市重大科研成果奖一等奖。</p><p class=\"a04-card-scope\">车间试用、工厂推广、项目获奖与后续环境研究。</p></div>\n    <div class=\"a04-card\"><h3><a href=\"#a04-science\">合成新方法带动基础研究</a></h3><p>1979年原刊发表了合成一系列含醚磺酰氟的方法，并根据副产物提出了生成二氟卡宾的解释。</p><p class=\"a04-card-scope\">合成方法、反应路径推断、后续研究与国际交流。</p>",
+      "new": "\n      <h3><a href=\"#a04-design\">设计含醚键的新型抑雾剂</a></h3>\n      <p>研究组在氟碳链中引入醚氧，以调聚延长碳链，建立了含醚键抑雾剂的制备路线。改用末端换氯并回用一氯化碘，降低了制备成本。1979年原刊比较了全氟端与末端含氯钾盐的表面张力。</p>\n    </div>\n    <div class=\"a04-card\">\n      <h3><a href=\"#a04-scale-up\">从实验室样品到工厂试制</a></h3>\n      <p>试制时，实验厂顾子恺等工程人员用管道向高压反应釜供给四氟乙烯。1979年，厂所合作通过扩大试验验证了路线的工业可行性。1982年展览资料记载，实验厂具备年产2吨的能力。</p>\n    </div>\n    <div class=\"a04-card\">\n      <h3><a href=\"#a04-application\">近千个单位采用 F-53</a></h3>\n      <p>F-53降低镀液表面张力，从镀槽液面减少铬雾逸出。经电镀厂试用后逐步推广，1982年展览资料记载全国已有985个使用单位。同年，合作项目获国家发明奖三等奖和上海市重大科研成果奖一等奖。</p>\n    </div>\n    <div class=\"a04-card\">\n      <h3><a href=\"#a04-science\">合成新方法带动基础研究</a></h3>\n      <p>1979年原刊发表了含醚磺酰氟的合成方法，并据副产物推测二氟卡宾的生成。研制积累的含氟原料和中间体，为多个研究组开展磺酸酯断键、单电子转移与三氟甲基化研究提供了起点。</p>\n    "
+    },
+    {
+      "old": "ref",
+      "new": "public-reference"
+    },
+    {
+      "old": "",
+      "new": " aria-labelledby=\"refs\""
+    },
+    {
+      "old": "achievements/index.html#line-a04\">F-53铬雾抑制剂成果线</a><a href=\"../index.html\">返回专题索引",
+      "new": "index.html#line-a04\">F-53铬雾抑制剂成果线</a><a href=\"../../index.html#achievement-lines-preview\">返回完整科研脉络"
+    },
+    {
+      "old": "",
+      "new": "import f53_overview_links_publication as f53_overview_links\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_overview_links, f53_overview_links.V202_ADDITIONS)"
+    },
+    {
+      "old": "es = [a for a in anchors if '专题索引' in a.text()]\n                if len(indexes) < 2 or not any(a.text().startswith('返回专题索引'",
+      "new": "_label, index_target = '专题索引', (DIRECTORY, '')\n                if name == 'topics/f53/index.html' and any(a.text() == '完整科研脉络' for a in anchors):\n                    index_label, index_target = '完整科研脉络', ('index.html', 'achievement-lines-preview')\n                indexes = [a for a in anchors if index_label in a.text()]\n                if len(indexes) < 2 or not any(a.text().startswith('返回'+index_label"
+    },
+    {
+      "old": "(DIRECTORY, '')",
+      "new": "index_target"
+    }
+  ]
+}
