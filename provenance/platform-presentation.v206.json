@@ -1,0 +1,188 @@
+{
+  "schema_version": "206.0",
+  "presentation_id": "PLATFORM-F53-CONTINUITY-MOBILE-20261208-v206",
+  "publication_kind": "f53_continuity_mobile",
+  "previous_presentation_commit": "f5117664cb3b2e3686548af53133bdbad8887270",
+  "changed_html_paths": [
+    "topics/f53/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v205.json",
+    "sha256": "d33aef5ccc26745862304b955b393186a73a1ea7d04796528daa7036ee0e177f",
+    "presentation_id": "PLATFORM-F53-EVIDENCE-ACCESS-20261208-v205"
+  },
+  "change_reason": "补充F-53与两项制冷剂研究的衔接，优化移动端导航、表格和页面描述。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "f6604ee38bcd2f1bdc60837caae2be25a52d15309601a56b85f36e2fd32c9770",
+      "old_bytes": 51915,
+      "new_sha256": "47936d0087e1c323e9e2fcc5c5156054404de3a3a47717b31c143d3263862c40",
+      "new_bytes": 54455,
+      "edits": [
+        {
+          "old_offset": 3128,
+          "replacement": 0
+        },
+        {
+          "old_offset": 4493,
+          "replacement": 1
+        },
+        {
+          "old_offset": 4855,
+          "replacement": 2
+        },
+        {
+          "old_offset": 5023,
+          "replacement": 3
+        },
+        {
+          "old_offset": 5161,
+          "replacement": 4
+        },
+        {
+          "old_offset": 5313,
+          "replacement": 5
+        },
+        {
+          "old_offset": 5467,
+          "replacement": 6
+        },
+        {
+          "old_offset": 5617,
+          "replacement": 7
+        },
+        {
+          "old_offset": 5770,
+          "replacement": 8
+        },
+        {
+          "old_offset": 5984,
+          "replacement": 9
+        },
+        {
+          "old_offset": 6782,
+          "replacement": 10
+        },
+        {
+          "old_offset": 7181,
+          "replacement": 11
+        },
+        {
+          "old_offset": 11849,
+          "replacement": 12
+        },
+        {
+          "old_offset": 15598,
+          "replacement": 13
+        },
+        {
+          "old_offset": 29985,
+          "replacement": 14
+        },
+        {
+          "old_offset": 51024,
+          "replacement": 15
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "b6d4dd756c583aaf6341efc920cbbb7ae26b9293f5a90f320bc4a110dcf4ae7b",
+      "old_bytes": 30827,
+      "new_sha256": "18d00d9e64625a18dec41ee527dd96dadee55e15c0b9ea44d371ce2ecbd24191",
+      "new_bytes": 30973,
+      "edits": [
+        {
+          "old_offset": 10435,
+          "replacement": 16
+        },
+        {
+          "old_offset": 25843,
+          "replacement": 17
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "<meta name=\"description\" content=\"介绍上海有机所与实验厂、电镀厂合作研制 F-53 含醚键铬雾抑制剂的历程，查阅1979年原刊、制冷剂研究的衔接及 F-53B 的后续环境研究。\">\n"
+    },
+    {
+      "old": " style=\"font-size:.9rem;line-height:1.8;margin:12px 0\"><a href=\"../../index.html#line-a04\">所属成果线：F-53铬雾抑制剂</a> ·",
+      "new": "><a href=\"../../index.html#line-a04\">所属成果线：F-53铬雾抑制剂</a>"
+    },
+    {
+      "old": "  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n",
+      "new": ""
+    },
+    {
+      "old": "  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n",
+      "new": ""
+    },
+    {
+      "old": "  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n",
+      "new": ""
+    },
+    {
+      "old": "  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n",
+      "new": ""
+    },
+    {
+      "old": "  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n",
+      "new": ""
+    },
+    {
+      "old": "  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n",
+      "new": ""
+    },
+    {
+      "old": "  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "  header .reader-breadcrumbs { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 12px 0; font-size: .9rem; }\n  header .cq-reader-nav { gap: .35rem .55rem; }\n  header .cq-reader-nav a { padding: .24rem .55rem; border: 1px solid #71938b; border-radius: 6px; }\n"
+    },
+    {
+      "old": " { overflow-x: auto; max-width: 100%; margin: 16px 0; border: 1px solid var(--line); }\n  .a04-table table { border-collapse: collapse; min-width: 36rem; width: 100%; }\n  .a04-table caption { text-align: left; padding: 10px 12px; background: #edf4ee; font-weight: 650",
+      "new": "-figure { container-type: inline-size; margin: 16px 0; border: 1px solid var(--line); }\n  .a04-table-figure figcaption { padding: 10px 12px; background: #edf4ee; font-weight: 650; }\n  .a04-table-figure .a04-scroll-hint { display: none; margin: 0; padding: .3rem 12px; color: var(--muted); font-size: .85rem; }\n  .a04-table { overflow-x: auto; max-width: 100%; }\n  .a04-table:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }\n  .a04-table table { border-collapse: collapse; min-width: 38rem; width: 100%"
+    },
+    {
+      "old": "",
+      "new": "  .a04-table th:first-child { min-width: 6rem; white-space: nowrap; }\n  .a04-table-surface table { min-width: 45rem; }\n  .a04-table-surface :is(th, td) { white-space: nowrap; }\n  .a04-table .a04-formula { white-space: nowrap; overflow-wrap: normal; }\n  .a04-table-surface .a04-formula { display: block; }\n  @container (width < 38rem) { .a04-table-figure .a04-scroll-hint { display: block; } }\n  @container (width < 45rem) { .a04-table-figure .a04-surface-scroll-hint { display: block; } }\n"
+    },
+    {
+      "old": "div class=\"a04-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a04-comparison-caption\">\n    <table>\n      <caption id=\"a04-comparison-caption\">国外既有方案与F-53的结构、路线对照</caption>\n      <thead><tr><th scope=\"col\">比较维度</th><th scope=\"col\">国外既有方案（以Zeromist为例）</th><th scope=\"col\">上海有机所F-53研究</th></tr></thead>\n      <tbody>\n        <tr><th scope=\"row\">代表分子</th><td>八碳全氟磺酸盐，氟碳骨架无醚氧。</td><td>陈庆云2001年回顾所列结构为 <span class=\"a04-formula\">CF₃(CF₂)₅OCF₂CF₂SO₃K</span>，醚氧位于氟碳链中。</td></tr>\n        <tr><th scope=\"row\">路线起点</th><td>既有的全氟磺酸盐路线可用电解氟化制备前体。</td><td>从含氟磺内酯和四氟乙烯等原料出发，先形成含醚前体，再经调聚延长氟碳链。制备上列全氟端钾盐时，碳链末端由碘换成氟，磺酰氟端再水解成盐。<a href=\"#ref-s1\">研制路线</a> · <a href=\"#a04-source-book-route\">链末换氟的回忆</a></td></tr>\n      </tbody>\n    </table>\n  </div",
+      "new": "figure class=\"a04-table-figure\">\n    <figcaption id=\"a04-comparison-caption\">国外既有方案与F-53的结构、路线对照</figcaption>\n    <p class=\"a04-scroll-hint\">左右滑动查看完整表格</p>\n    <div class=\"a04-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a04-comparison-caption\">\n      <table aria-labelledby=\"a04-comparison-caption\">\n        <thead><tr><th scope=\"col\">比较维度</th><th scope=\"col\">国外既有方案（以Zeromist为例）</th><th scope=\"col\">上海有机所F-53研究</th></tr></thead>\n        <tbody>\n          <tr><th scope=\"row\">代表分子</th><td>八碳全氟磺酸盐，氟碳骨架无醚氧。</td><td>陈庆云2001年回顾所列结构为 <span class=\"a04-formula\">CF₃(CF₂)₅OCF₂CF₂SO₃K</span>，醚氧位于氟碳链中。</td></tr>\n          <tr><th scope=\"row\">路线起点</th><td>既有的全氟磺酸盐路线可用电解氟化制备前体。</td><td>从含氟磺内酯和四氟乙烯等原料出发，先形成含醚前体，再经调聚延长氟碳链。制备上列全氟端钾盐时，碳链末端由碘换成氟，磺酰氟端再水解成盐。<a href=\"#ref-s1\">研制路线</a> · <a href=\"#a04-source-book-route\">链末换氟的回忆</a></td></tr>\n        </tbody>\n      </table>\n    </div>\n  </figure"
+    },
+    {
+      "old": "div class=\"a04-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a04-surface-tension-caption\">\n    <table>\n      <caption id=\"a04-surface-tension-caption\">1979年原刊表4前两行。24.5 ℃水溶液环法测定，单位为达因/厘米</caption>\n      <thead><tr><th scope=\"col\">样品及水溶液浓度</th><th scope=\"col\">5×10⁻⁴%</th><th scope=\"col\">1×10⁻⁴%</th><th scope=\"col\">5×10⁻⁵%</th><th scope=\"col\">1×10⁻⁵%</th><th scope=\"col\">5×10⁻⁶%</th></tr></thead>\n      <tbody>\n        <tr><th scope=\"row\">全氟端 <span class=\"a04-formula\">CF₃(CF₂)₅OCF₂CF₂SO₃K</span></th><td>42.7</td><td>52.4</td><td>55.8</td><td>64.2</td><td>66.4</td></tr>\n        <tr id=\"a04-table4-chlorinated\"><th scope=\"row\">末端含氯 <span class=\"a04-formula\">ClCF₂(CF₂)₅OCF₂CF₂SO₃K</span></th><td>44.9</td><td>54.5</td><td>58.0</td><td>63.5</td><td>65.5</td></tr>\n      </tbody>\n    </table>\n  </div",
+      "new": "figure class=\"a04-table-figure\">\n    <figcaption id=\"a04-surface-tension-caption\">1979年原刊表4前两行。24.5 ℃水溶液环法测定，单位为达因/厘米</figcaption>\n    <p class=\"a04-scroll-hint a04-surface-scroll-hint\">左右滑动查看完整表格</p>\n    <div class=\"a04-table a04-table-surface\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a04-surface-tension-caption\">\n      <table aria-labelledby=\"a04-surface-tension-caption\">\n        <thead><tr><th scope=\"col\">样品及水溶液浓度</th><th scope=\"col\">5×10⁻⁴%</th><th scope=\"col\">1×10⁻⁴%</th><th scope=\"col\">5×10⁻⁵%</th><th scope=\"col\">1×10⁻⁵%</th><th scope=\"col\">5×10⁻⁶%</th></tr></thead>\n        <tbody>\n          <tr><th scope=\"row\">全氟端 <span class=\"a04-formula\">CF₃(CF₂)₅OCF₂CF₂SO₃K</span></th><td>42.7</td><td>52.4</td><td>55.8</td><td>64.2</td><td>66.4</td></tr>\n          <tr id=\"a04-table4-chlorinated\"><th scope=\"row\">末端含氯 <span class=\"a04-formula\">ClCF₂(CF₂)₅OCF₂CF₂SO₃K</span></th><td>44.9</td><td>54.5</td><td>58.0</td><td>63.5</td><td>65.5</td></tr>\n        </tbody>\n      </table>\n    </div>\n  </figure"
+    },
+    {
+      "old": "",
+      "new": "  <h3 id=\"a04-refrigerant-connections\">与制冷剂研究的两条联系</h3>\n  <p><strong>副产物用于制备 F-115，继而配制 F-502。</strong> 陈庆云组织605研究小组，将 F-53 研制中的含碘副产物 <span class=\"a04-formula\">ClCF₂CF₂I</span> 用作制备 F-115 的一路原料。团队把所制 F-115 与 F-22 按已有配方配成 F-502。1978年“致冷剂小组”的论文记录了含碘前体的制备及其向 F-115 的转化。<a href=\"#a04-book-refrigerants\">传记第55页</a> · <a href=\"../refrigerants/index.html#a05-deep-reading\">F-115 的1978年原刊与数据</a></p>\n  <p><strong>液相工艺经验延伸到 HFC-134a。</strong> 陈庆云在1989年承担氟利昂代用品项目后，参考 F-53 研制积累的经验，选择研究 HFC-134a 的液相制备。据传记记载，初期试验曾用 F-53 及其衍生物作催化剂。随后，团队仅用氟化钾水溶液即可在所试条件下将 F-133a 转化为 HFC-134a，并继续研究高温水介质中的反应。<a href=\"#a04-book-refrigerants\">传记第57–58页</a> · <a href=\"../refrigerants/index.html#a05-research-continuity\">水相工艺与后续研究</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "        <li id=\"a04-book-refrigerants\"><strong>制冷剂研究的衔接。</strong> 第55页记载含碘副产物用于 F-115 制备及 F-502 配制。第57–58页记载 HFC-134a 液相路线的选择、添加 F-53 的试验及后续水相研究。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "import f53_continuity_mobile_publication as f53_continuity_mobile\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_continuity_mobile, f53_continuity_mobile.V205_ADDITIONS)"
+    }
+  ]
+}
