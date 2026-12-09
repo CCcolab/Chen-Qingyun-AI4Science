@@ -1,0 +1,166 @@
+{
+  "schema_version": "213.0",
+  "presentation_id": "PLATFORM-CHEN-REAGENT-IMPACT-EVIDENCE-20261209-v213",
+  "publication_kind": "chen_reagent_impact_evidence",
+  "previous_presentation_commit": "f62304dbf820815ff2ac0305d95f154c9e23788a",
+  "changed_html_paths": [
+    "index.html",
+    "topics/chen-reagent/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v212.json",
+    "sha256": "03b887edcaccc90f0a9778de9c25cece301e8cf24c867451957355b1bea51931",
+    "presentation_id": "PLATFORM-CHEN-REAGENT-SCHEMES-20261209-v212"
+  },
+  "change_reason": "以原文补充陈试剂命名沿用、科学开拓和工业应用证据，首页简述方法综述中的名称并举。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "e5d24cd7b448fc796e37839e35b21b07c0abac4d67a61b95fed691c597e8eefd",
+      "old_bytes": 352951,
+      "new_sha256": "cdc7a1a82527b0ae2e470ef57f7321bed79ce215bfff1ba16f5f27f2e6acba5a",
+      "new_bytes": 353139,
+      "edits": [
+        {
+          "old_offset": 60850,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "d3ebbc864f93c058decdebbcef92b677a6825ee5fca089c32ce15df37f4211d8",
+      "old_bytes": 50349,
+      "new_sha256": "734229eaf06125dabfaa64bbfbaed8a19aea5ea515d948324e49c64bfc6042b9",
+      "new_bytes": 59154,
+      "edits": [
+        {
+          "old_offset": 11927,
+          "replacement": 1
+        },
+        {
+          "old_offset": 15193,
+          "replacement": 2
+        },
+        {
+          "old_offset": 20616,
+          "replacement": 3
+        },
+        {
+          "old_offset": 21348,
+          "replacement": 4
+        },
+        {
+          "old_offset": 26257,
+          "replacement": 5
+        },
+        {
+          "old_offset": 28522,
+          "replacement": 6
+        },
+        {
+          "old_offset": 28583,
+          "replacement": 7
+        },
+        {
+          "old_offset": 29945,
+          "replacement": 8
+        },
+        {
+          "old_offset": 32163,
+          "replacement": 9
+        },
+        {
+          "old_offset": 45025,
+          "replacement": 10
+        },
+        {
+          "old_offset": 48043,
+          "replacement": 11
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "bbad15cd8f06f22039d2000c10a587fe5c97d0f65fa91f7c7d95cd37eac416b7",
+      "old_bytes": 31793,
+      "new_sha256": "231d78ba21c1dafe0e1256c06c85d553420b39d654cd599efb74fcd69f1c14f2",
+      "new_bytes": 31967,
+      "edits": [
+        {
+          "old_offset": 10869,
+          "replacement": 12
+        },
+        {
+          "old_offset": 26809,
+          "replacement": 13
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "2021 年，《Nature Reviews Methods Primers》将甲酯“陈试剂”与 <a href=\"topics/chen-reagent/index.html#a06-name-in-methods\">Ruppert–Prakash 等人名试剂</a>并列介绍。"
+    },
+    {
+      "old": "",
+      "new": ".a06-evidence-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .95rem; }\n.a06-evidence-table caption { padding: .25rem 0 .5rem; text-align: left; color: var(--muted); }\n.a06-evidence-table th, .a06-evidence-table td { padding: .55rem .65rem; border: 1px solid var(--line); text-align: left; vertical-align: top; overflow-wrap: anywhere; }\n.a06-evidence-table thead { background: #eaf3ed; }\n.a06-evidence-table tr > :first-child { width: 4.4rem; white-space: nowrap; }\n@media (max-width: 600px) {\n  .a06-evidence-table th, .a06-evidence-table td { padding: .45rem; }\n  .a06-evidence-table tr > :first-child { width: 3.4rem; }\n}\n"
+    },
+    {
+      "old": "",
+      "new": "  <ul>\n    <li><strong>从卡宾前体找到三氟甲基来源。</strong> 研究甲酯时观察到副产物氟仿，由此想到把这一骨架用于三氟甲基化。<a href=\"#a06-trifluoromethylation-systems\">实验线索与原作</a></li>\n    <li><strong>用催化量铜实现卤代芳烃三氟甲基化。</strong> 上海有机所生平与倪传法等的综述均将 1989 年工作记为这类铜催化反应的首例。<a href=\"#ref-a06-sioc-biography\">所方生平</a> · <a href=\"#ref-a06-ni2015\">综述第 3.1.7 节</a></li>\n    <li><strong>同一甲酯发展出三类用途。</strong> 随条件变化，甲酯可提供三氟甲基、二氟卡宾或保留酯基的二氟烷基自由基。同源硅酯、铜盐和银盐又各有成键用途。<a href=\"#ref-a06-xie2020\">专题综述</a> · <a href=\"#a06-evolution\">后续反应实例</a></li>\n    <li><strong>从 F-53 研制转入基础研究。</strong> 研制铬雾抑制剂积累的含氟原料，为研究磺酸酯断键和二氟卡宾化学提供了起点。胡金波在导读中以“任务带学科”概括这段来历。<a href=\"../f53/index.html#a04-science\">F-53 与基础研究</a> · <a href=\"#ref-a06-hu-editorial2020\">胡金波导读</a></li>\n  </ul>\n"
+    },
+    {
+      "old": "从专题综述到实际合成。</strong> 2020 年《中国化学》“化学基石”栏目中，谢奇强与胡金波以 <span lang=\"en\">Chen’s Reagent</span> 为题，归纳了甲酯的三氟甲基化、二氟亚甲基化与二氟烷基化用途。2021 年中、加、英研究者合著的方法综述以该名称介绍甲酯，并将 1989 年工作列入学科时间线。后续德里大学与美国 Rasayan Inc. 合作团队、基因泰克团队及首尔大学团队也在原刊摘要中用这一名称说明实际用途。<a href=\"#ref-a06-xie2020\">“化学基石”专题</a> · <a href=\"#ref-cq-r19\">国际合著综述图 1a</a> · ",
+      "new": "不同团队沿用同一名称描述实际用途。</strong> 后续德里大学与美国 Rasayan Inc. 合作团队、基因泰克团队及首尔大学团队，也在原刊摘要里用这一名称指明用于反应的甲酯。"
+    },
+    {
+      "old": ">一篇写着“未充分利用”的综述</h3>\n  <p>爱尔兰科克大学 Clarke 与 McGlacken 在 2017 年的专题综述中，回溯了 1989 年的方法，并指出甲酯在复杂分子的后期三氟甲基化中还有可挖掘的用途。后期修饰让研究者能在已构建的分子骨架上引入三氟甲基，再比较所得衍生物。朱晶在传记后记中记述，陈庆云接受访谈时拿出这篇文章，特别谈到题目中的“未充分利用”。<a href=\"#ref-cq-r14\">科克大学题录与摘要</a> · <a href=\"#a06-source-book\">传记第 164–165 页",
+      "new": " id=\"a06-name-in-methods\">从人名试剂的称呼到合成工具</h3>\n  <p>2021 年，加拿大、英国和中国研究者合著的《Nature Reviews Methods Primers》方法综述，在导言列举亲核、亲电和自由基氟烷基化试剂时，将陈试剂与 Ruppert–Prakash、Langlois、Umemoto、Togni 试剂并列介绍。图 1a 另把陈庆云与吴生文 1989 年的工作列入有机氟化学时间线。<a href=\"#ref-cq-r19\">综述导言与图 1a</a></p>\n  <p>2020 年，谢奇强与胡金波的陈试剂综述是《中国化学》“化学基石”栏目的首篇论文。胡金波在导读中指出，半个世纪里各国研究者发展了数十种三氟甲基化试剂，经实践检验进入合成化学家“工具箱”的只有少数几种，陈试剂是其中之一。其用途可以从已发表的<a href=\"#a06-chen-reagent-applications\">独立复核、工艺放大和复杂分子合成实例</a>追溯。<a href=\"#ref-a06-xie2020\">专题综述</a> · <a href=\"#ref-a06-hu-editorial2020\">栏目公告与导读</a></p>\n  <h3 id=\"a06-undervalued-review\">一篇写着“未充分利用”的综述</h3>\n  <p>爱尔兰科克大学 Clarke 与 McGlacken 在 2017 年的专题综述中，认为这种相对低成本的试剂仍有可挖掘的用途，尤其值得考察它在复杂分子后期修饰中的作用。朱晶在传记后记中记述，陈庆云接受访谈时拿出这篇文章，特别谈到题目中的“未充分利用”。<a href=\"#ref-cq-r14\">科克大学题录与摘要</a> · <a href=\"#a06-source-book\">传记第 164–165 页</a></p>\n  <p>这篇综述引用了葛兰素史克的研究。2012 年，Chong 等用甲酯在候选药物中间体路线上引入三氟甲基，报道了以 300 克吡唑并吡啶二羧酸酯为起点的放大验证。文中提及多公斤物料是项目目标。默沙东另一条路线的 2014 年论文记录了公斤级实验，单批分离出 25.6 千克三氟甲基化中间体。<a href=\"#ref-a06-gsk2012\">葛兰素史克原作图式 3 与放大段</a> · <a href=\"#ref-a06-merck2014\">默沙东原作图式 11 与实验部分"
+    },
+    {
+      "old": "ul>\n    <li><strong>在碱基上引入三氟甲基。</strong> 2021 年，德里大学与美国 Rasayan Inc. 合作，在《Current Protocols》发表嘧啶核苷的直接三氟甲基化方法，明确使用陈试剂在碱基 5 位成键，制得三氟胸苷及相关类似物。<a href=\"#ref-a06-mangla2021\">方法摘要与作者单位</a></li>\n    <li><strong>甲酯用于药物中间体。</strong> 2024 年，基因泰克团队报道在 Divarasib 中间体的首代工艺中，以陈试剂对碘代吡啶进行铜介导三氟甲基化。该实例使用过量的铜，改进路线采用了不同的反应。<a href=\"../../achievements/citations/extensions/index.html#shen-divarasib-2024\">两代工艺及原刊摘要</a></li>\n    <li><strong>游离酸用于工艺放大。</strong> 2024 年，辉瑞团队用氟磺酰二氟乙酸游离酸制备二氟甲氧基脯氨酸衍生物。原刊摘要所说的最高 10 千克指整项二氟甲氧基与三氟甲氧基衍生物工艺研究的放大规模。<a href=\"#ref-cq-r22\">工艺论文摘要</a></li>\n    <li><strong>在糖环骨架上引入三氟甲基。</strong> 2025 年，首尔大学 Song 等将陈试剂用于核苷糖骨架修饰，再用所得中间体制备多种环戊烯基核苷类似物。两项核苷研究分别针对碱基和糖环骨架。<a href=\"#ref-cq-r23\">首尔大学所载原刊摘要</a></li>\n  </ul",
+      "new": "table class=\"a06-evidence-table\">\n    <caption>专利披露、实验复核、方法评述与应用记录（2000–2025）</caption>\n    <thead><tr><th scope=\"col\">年份</th><th scope=\"col\">出处与所记录的用途</th></tr></thead>\n    <tbody>\n      <tr><th scope=\"row\">2000</th><td><strong>旭硝子英国专利公开。</strong> 引用 1989 年原作，实例 1–9 以甲酯进行三氟甲基化。<a href=\"#ref-a06-asahi2000\">专利背景与实例</a></td></tr>\n      <tr><th scope=\"row\">2003</th><td><strong>硅酯的独立复核。</strong> 《Organic Syntheses》复核 TFDA 制备与缺电子烯烃环丙烷化实例。<a href=\"#ref-cq-r08\">期刊全文</a></td></tr>\n      <tr><th scope=\"row\">2005</th><td><strong>Wiley 合成试剂工具书。</strong> 收录陈庆云撰写的 TFDA 条目。<a href=\"#ref-a06-eros2005\">条目</a></td></tr>\n      <tr><th scope=\"row\">2010</th><td><strong>甲酯的独立复核。</strong> 《Organic Syntheses》复核甾体 4 位三氟甲基化。<a href=\"#ref-cq-h18\">期刊全文</a></td></tr>\n      <tr><th scope=\"row\">2012</th><td><strong>葛兰素史克放大验证。</strong> 以 300 克起始底物验证候选药物中间体路线。<a href=\"#ref-a06-gsk2012\">原作图式 3 与放大段</a></td></tr>\n      <tr><th scope=\"row\">2014</th><td><strong>默沙东公斤级工艺。</strong> 用甲酯成键，单批分离出 25.6 千克中间体，收率 77%。<a href=\"#ref-a06-merck2014\">原作图式 11 与实验部分</a></td></tr>\n      <tr><th scope=\"row\">2017</th><td><strong>科克大学专题综述。</strong> 回顾甲酯的三氟甲基化用途与应用潜力。<a href=\"#a06-undervalued-review\">综述与访谈回忆</a></td></tr>\n      <tr><th scope=\"row\">2021</th><td><strong>德里大学与 Rasayan Inc. 合作。</strong> 用甲酯修饰核苷碱基 5 位，合成三氟胸苷及类似物。<a href=\"#ref-a06-mangla2021\">方法摘要与作者单位</a></td></tr>\n      <tr><th scope=\"row\">2024</th><td><strong>基因泰克首代工艺。</strong> 用甲酯和过量铜制备 Divarasib 中间体，改进路线采用另一反应。<a href=\"../../achievements/citations/extensions/index.html#shen-divarasib-2024\">两代工艺及原刊摘要</a></td></tr>\n      <tr><th scope=\"row\">2025</th><td><strong>首尔大学合成核苷类似物。</strong> 用甲酯修饰核苷糖环骨架，制备环戊烯基核苷类似物。<a href=\"#ref-cq-r23\">首尔大学所载原刊摘要</a></td></tr>\n    </tbody>\n  </table>\n  <p><strong>相关游离酸的工艺应用。</strong> 2024 年，辉瑞团队用氟磺酰二氟乙酸游离酸制备二氟甲氧基脯氨酸衍生物。原刊摘要中的最高 10 千克是整项二氟甲氧基与三氟甲氧基衍生物工艺研究的放大规模。<a href=\"#ref-cq-r22\">工艺论文摘要</a></p>\n  <details class=\"a06-audit-note\">\n    <summary>氯二氟乙酸甲酯的相关工艺</summary>\n    <p>勃林格殷格翰团队 2013 年的公斤级路线用氯二氟乙酸甲酯作三氟甲基来源。该论文的参考文献第 12 条引用苏德宝、段建新与陈庆云 1991 年关于这一试剂的工作，第 17 条另引陈庆云与吴生文的 1989 年论文。<a href=\"#ref-a06-boehringer2013\">工艺原刊及出版者引文记录</a></p>\n  </details"
+    },
+    {
+      "old": "",
+      "new": "  <p>上海有机所生平记载，陈庆云在这条研究线上合成和发现了 14 种二氟卡宾新前体，发展了 8 种三氟甲基化试剂，甲酯 MFSDA 是其中最具代表性的试剂之一。中国科学院的纪念资料亦记述甲酯以“陈试剂”之名在国内外得到应用。<a href=\"#ref-a06-sioc-biography\">上海有机所生平</a> · <a href=\"#ref-a06-cas-memorial\">中国科学院纪念资料</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "    <li><strong>甲酯｜二氟卡宾环加成。</strong> 2012 年，佛罗里达大学 Eusterwiemann、Martinez 与 Dolbier 证实，甲酯在特定条件下也可作为二氟卡宾前体，使丙烯酸正丁酯形成偕二氟环丙烷。<a href=\"#ref-a06-mfsda-carbene2012\">甲酯环丙烷化论文</a></li>\n"
+    },
+    {
+      "old": "Zhao 等报道用铜(II)催化甲酯与所试芳基碘代物的反应。黄广龙与薛小松在 2024 年正式刊出的论文中，通过理论计算提出碘化亚铜在特定体系中有两种作用，碘离子启动甲酯的转化，亚铜络合物捕获生成的二氟卡宾，由此通向三氟甲基铜。<a href=\"#ref-cq-r05\">原作者的机理讨论</a> · <a href=\"#cr-source-s01\">2018 年论文</a> · <a href=\"#ref-cq-r21\">2024 年理论论文",
+      "new": "Shiyu Zhao、郭勇等报道用铜(II)催化甲酯与所试芳基及杂芳基碘代物的反应。黄广龙与薛小松在 2024 年正式刊出的论文中，通过理论计算提出碘化亚铜在特定体系中有两种作用，碘离子启动甲酯的转化，亚铜络合物捕获生成的二氟卡宾，由此通向三氟甲基铜。<a href=\"#ref-cq-r05\">原作者的机理讨论</a> · <a href=\"#cr-source-s01\">2018 年论文</a> · <a href=\"#ref-cq-r21\">2024 年理论论文</a></p>\n  <p>2026 年，上海应用技术大学苏雪、丁婧、曾广原、庞婉与刘超发表专题综述，回顾了甲酯及同源试剂近年来的反应拓展。<a href=\"#ref-a06-su2026\">《化学试剂》摘要"
+    },
+    {
+      "old": "",
+      "new": "    <li id=\"ref-a06-sioc-biography\">中国科学院上海有机化学研究所。<a href=\"https://www.sioc.cas.cn/dncqy/sp/\">陈庆云院士生平</a>。载 F-53 后续基础研究、二氟卡宾前体与三氟甲基化试剂数量，以及铜催化反应的评价。</li>\n    <li id=\"ref-a06-cas-memorial\">中国科学院。<a href=\"https://www.cas.cn/zt/rwzt/2024qm/202403/t20240328_5010119.shtml\">陈庆云纪念资料</a>，2024 年 3 月 28 日。载“陈试剂”在国内外的应用。</li>\n    <li id=\"ref-a06-hu-editorial2020\">上海有机所联合编辑室。<a href=\"https://sioc-journal.cn/CN/news/news94.shtml\">《中国化学》“化学基石”栏目公告与胡金波导读</a>，2020 年 3 月 30 日。</li>\n    <li id=\"ref-a06-eros2005\">Qing-Yun Chen。<a href=\"https://onlinelibrary.wiley.com/doi/10.1002/047084289X.rn00530\">Trimethylsilyl Fluorosulfonyldifluoroacetate</a>。<em>Encyclopedia of Reagents for Organic Synthesis</em>，2005 年 10 月 15 日。DOI 10.1002/047084289X.rn00530。</li>\n    <li id=\"ref-a06-gsk2012\">Pek Chong 等（葛兰素史克）。<a href=\"https://doi.org/10.1016/j.tetlet.2012.09.136\">Synthesis of 7-trifluoromethylpyrazolo[1,5-a]pyridinedicarboxylate</a>。<em>Tetrahedron Letters</em>，2012，53(50)：6786–6788。参见图式 3 和放大段，另见<a href=\"https://www.sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf#page=5\">公开综述第 206 页图式 14</a>。</li>\n    <li id=\"ref-a06-merck2014\">Matthew L. Maddess、Jeremy P. Scott 等（默沙东）。<a href=\"https://pubs.acs.org/doi/abs/10.1021/op5000489\">选择性雌激素受体 β 激动剂候选物的工艺论文</a>。<em>Organic Process Research &amp; Development</em>，2014，18(4)：528–538。第 534 页图式 11 与实验部分记录中间体 56 → 57。<a href=\"https://www.sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf#page=5\">公开综述第 206 页图式 15</a>。DOI 10.1021/op5000489。</li>\n    <li id=\"ref-a06-boehringer2013\"><a href=\"https://pubs.acs.org/doi/10.1021/op400061w\">勃林格殷格翰工艺原刊</a>。<em>Organic Process Research &amp; Development</em>，2013，17(6)：940–945。<a href=\"https://api.crossref.org/works/10.1021/op400061w\">Crossref 出版者引文记录</a>第 12 条为苏德宝等 1991 年论文（DOI 10.1016/0040-4039(91)80566-O），第 17 条为陈庆云、吴生文 1989 年原作。</li>\n    <li id=\"ref-a06-mfsda-carbene2012\">Steffen Eusterwiemann、Henry Martinez、William R. Dolbier Jr.。<a href=\"https://pubmed.ncbi.nlm.nih.gov/22612642/\">甲酯作为二氟卡宾前体的论文摘要</a>。<em>Journal of Organic Chemistry</em>，2012，77(12)：5461–5464。DOI 10.1021/jo300876z。文中将该甲酯缩写为 MDFA。</li>\n"
+    },
+    {
+      "old": "（Asahi Glass Co., Ltd.）英国专利申请GB2339781A，2000年2月9日公开。<a href=\"https://patents.google.com/patent/GB2339781A/en#description\">公开说明书</a>的先有技术第（6）项引1989年陈庆云与吴生文的论文。</li>\n    <li id=\"ref-a06-su2026\">苏雪、丁婧、曾广原、庞婉、刘超。<a href=\"https://hxsj.cbpt.cnki.net/portal/journal/portal/client/paper/671d50ac1996c3090a3397d524f5b5af\">《陈试剂的研究进展：从亲核三氟甲基化试剂到多功能氟烷基化试剂》（期刊摘要）</a>。《化学试剂》，2026。DOI 10.13822/j.cnki.hxsj.2026.0211。作者梳理2020–2026",
+      "new": "英国专利申请 GB2339781A，1999 年申请，2000 年 2 月 9 日公开。<a href=\"https://patents.google.com/patent/GB2339781A/en#description\">公开说明书</a>的先有技术第（6）项引用陈庆云与吴生文 1989 年论文，实例 1–9 与表 1 记载了甲酯的实际使用。</li>\n    <li id=\"ref-a06-su2026\">苏雪、丁婧、曾广原、庞婉、刘超。<a href=\"https://hxsj.cbpt.cnki.net/portal/journal/portal/client/paper/ba7ce37c9c853e6aa9553a6d0d353b4e\">《陈试剂的研究进展：从亲核三氟甲基化试剂到多功能氟烷基化试剂》（期刊摘要）</a>。《化学试剂》，2026，48(10)：10–24。DOI 10.13822/j.cnki.hxsj.2026.0211。作者梳理 2020–2026 "
+    },
+    {
+      "old": "2\">上海有机所存档图1a（PDF第2",
+      "new": "1\">导言并举人名试剂（PDF 第 1 页）</a> · <a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923621719945167.pdf#page=2\">历史时间线图 1a（PDF 第 2 "
+    },
+    {
+      "old": "",
+      "new": "import chen_reagent_impact_evidence_publication as chen_reagent_impact_evidence\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (chen_reagent_impact_evidence, chen_reagent_impact_evidence.V212_ADDITIONS)"
+    }
+  ]
+}
