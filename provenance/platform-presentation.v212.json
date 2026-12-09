@@ -1,0 +1,103 @@
+{
+  "schema_version": "212.0",
+  "presentation_id": "PLATFORM-CHEN-REAGENT-SCHEMES-20261209-v212",
+  "publication_kind": "chen_reagent_schemes",
+  "previous_presentation_commit": "1edb33f5d65e7cd2296a1e19eff4ef56bdd57714",
+  "changed_html_paths": [
+    "topics/chen-reagent/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v211.json",
+    "sha256": "df85412e656f01ad6978e088f829bf2709846e0c0dc8bc7cc603c28d8c68239d",
+    "presentation_id": "PLATFORM-CHEN-REAGENT-IMPACT-20261209-v211"
+  },
+  "change_reason": "按定稿原样嵌入两张陈试剂图解，支持点击放大与手机横滑。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "assets/chen_reagent_scheme1_platform_mechanism.svg",
+      "sha256": "973636b438d9f2a348ef28165b9afed4e090e44ce88bbbd1f49c1db51df3a54a",
+      "bytes": 23236
+    },
+    {
+      "path": "assets/chen_reagent_scheme2_global_impact_timeline.svg",
+      "sha256": "ca790fa61fc5f547b5e6440380ab59fe52fc4fab95c08f5dbb99a5a26452585a",
+      "bytes": 15880
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "007721512ac48e23fb2e6f6243f9da5e0222678f66ce03c325076962f97ff6c7",
+      "old_bytes": 45466,
+      "new_sha256": "d3ebbc864f93c058decdebbcef92b677a6825ee5fca089c32ce15df37f4211d8",
+      "new_bytes": 50349,
+      "edits": [
+        {
+          "old_offset": 10202,
+          "replacement": 0
+        },
+        {
+          "old_offset": 14415,
+          "replacement": 1
+        },
+        {
+          "old_offset": 16004,
+          "replacement": 2
+        },
+        {
+          "old_offset": 45351,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "525a9327e2292cb2379794c0d9783db630f3a33ff5865b7201f5560be0903a46",
+      "old_bytes": 31651,
+      "new_sha256": "bbad15cd8f06f22039d2000c10a587fe5c97d0f65fa91f7c7d95cd37eac416b7",
+      "new_bytes": 31793,
+      "edits": [
+        {
+          "old_offset": 10805,
+          "replacement": 4
+        },
+        {
+          "old_offset": 26667,
+          "replacement": 5
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": ".a06-scheme { margin: 16px 0; border: 1px solid var(--line); border-radius: 8px; }\n.a06-scheme-preview { display: block; padding: .5rem; text-align: right; }\n.a06-scheme img, .a06-scheme-dialog img { display: block; width: 100%; height: auto; }\n.a06-scheme figcaption { padding: .5rem .75rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; overflow-wrap: anywhere; }\n.a06-scheme-preview span, .a06-scheme-close { display: inline-block; padding: .25rem .75rem; border: 1px solid #b9cfc4; border-radius: 1rem; background: #fffefa; color: var(--accent); font: inherit; font-size: .9rem; font-weight: 600; }\n.a06-scheme-preview span { margin-top: .35rem; }\n.a06-scheme-close { cursor: pointer; }\n.a06-scheme-preview:hover span, .a06-scheme-close:hover { background: #edf4ee; }\n.a06-scheme-dialog { width: min(74rem, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem); padding: .75rem; border: 1px solid #cfe0d4; border-radius: 12px; background: #fffefa; color: var(--ink); }\n.a06-scheme-dialog::backdrop { background: #102f30b8; }\n.a06-scheme-dialog-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .75rem; }\n.a06-scheme-dialog-heading h2 { margin: 0; font-size: 1.05rem; line-height: 1.4; }\n.a06-scheme-dialog-view { overflow: auto; max-height: 72dvh; overscroll-behavior: contain; }\n.a06-scheme-dialog-view img { min-width: 1120px; }\n.a06-scheme-dialog-hint { display: none; margin: .35rem 0; color: var(--muted); font-size: .85rem; }\n.a06-scheme-dialog-view:focus-visible, .a06-scheme-close:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }\n@media (max-width: 74rem) { .a06-scheme-dialog-hint { display: block; } }\n"
+    },
+    {
+      "old": "",
+      "new": "  <figure class=\"a06-scheme\" id=\"a06-scheme1\">\n    <a class=\"a06-scheme-preview\" href=\"../../assets/chen_reagent_scheme1_platform_mechanism.svg\" data-title=\"图 1 · 陈试剂的反应实例与机理对照\" aria-label=\"放大图解：图 1 陈试剂的反应实例与机理对照\">\n      <img src=\"../../assets/chen_reagent_scheme1_platform_mechanism.svg\" width=\"1120\" height=\"572\" loading=\"lazy\" alt=\"对氯碘苯的选择性三氟甲基化，1989 年机理假说与 2024 年计算路径，以及同源试剂的反应实例\">\n      <span>放大图解</span>\n    </a>\n    <figcaption>图 1 · 陈试剂的反应实例与机理对照。上部并列 1989 年反应实例、原作者假说和 2024 年计算路径，下部对照甲酯光反应、硅酯、相关盐与游离酸的用途。</figcaption>\n  </figure>\n"
+    },
+    {
+      "old": "",
+      "new": "  <figure class=\"a06-scheme\" id=\"a06-scheme2\">\n    <a class=\"a06-scheme-preview\" href=\"../../assets/chen_reagent_scheme2_global_impact_timeline.svg\" data-title=\"图 2 · 陈试剂的名称沿用与应用时间轴\" aria-label=\"放大图解：图 2 陈试剂的名称沿用与应用时间轴\">\n      <img src=\"../../assets/chen_reagent_scheme2_global_impact_timeline.svg\" width=\"1120\" height=\"536\" loading=\"lazy\" alt=\"1989 至 2026 年陈试剂的方法发展、独立实验复核、中外文献用名与后续应用时间轴\">\n      <span>放大图解</span>\n    </a>\n    <figcaption>图 2 · 陈试剂的名称沿用与应用时间轴。上部按年排列方法、复核与文献实例，下部汇列复杂分子合成、药物中间体工艺和试剂目录记录。</figcaption>\n  </figure>\n"
+    },
+    {
+      "old": "",
+      "new": "\n<dialog class=\"a06-scheme-dialog\" id=\"a06-scheme-modal\" aria-labelledby=\"a06-scheme-modal-title\">\n  <div class=\"a06-scheme-dialog-heading\">\n    <h2 id=\"a06-scheme-modal-title\">放大的图解</h2>\n    <form method=\"dialog\"><button class=\"a06-scheme-close\" type=\"submit\" autofocus>关闭图解</button></form>\n  </div>\n  <p class=\"a06-scheme-dialog-hint\">左右滑动查看全图</p>\n  <div class=\"a06-scheme-dialog-view\" role=\"region\" aria-labelledby=\"a06-scheme-modal-title\" tabindex=\"0\"></div>\n</dialog>\n<script>\n  (() => {\n    const modal = document.getElementById('a06-scheme-modal');\n    if (typeof modal.showModal !== 'function') return;\n    const title = document.getElementById('a06-scheme-modal-title');\n    const viewport = modal.querySelector('.a06-scheme-dialog-view');\n    let opener;\n\n    for (const preview of document.querySelectorAll('.a06-scheme-preview')) {\n      preview.setAttribute('aria-haspopup', 'dialog');\n      preview.setAttribute('aria-controls', modal.id);\n      preview.addEventListener('click', event => {\n        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;\n        event.preventDefault();\n        opener = preview;\n        title.textContent = preview.dataset.title;\n        const image = preview.querySelector('img').cloneNode();\n        image.removeAttribute('loading');\n        viewport.replaceChildren(image);\n        modal.showModal();\n        viewport.scrollTo(0, 0);\n      });\n    }\n    modal.addEventListener('close', () => opener.focus({preventScroll: true}));\n  })();\n</script>\n"
+    },
+    {
+      "old": "",
+      "new": "import chen_reagent_schemes_publication as chen_reagent_schemes\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (chen_reagent_schemes, chen_reagent_schemes.V211_ADDITIONS)"
+    }
+  ]
+}

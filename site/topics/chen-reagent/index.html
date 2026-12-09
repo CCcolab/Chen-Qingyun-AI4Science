@@ -105,6 +105,23 @@ header .cq-reader-nav a { padding: .24rem .55rem; border: 1px solid #71938b; bor
 .a06-audit-note > summary { color: var(--accent); font-weight: 600; cursor: pointer; }
 .a06-chapter .a06-return { max-width: none; margin: 1.25rem 0 0; padding-top: .7rem; border-top: 1px solid var(--line); font-size: .92rem; }
 .a06-anchor-alias { display: block; }
+.a06-scheme { margin: 16px 0; border: 1px solid var(--line); border-radius: 8px; }
+.a06-scheme-preview { display: block; padding: .5rem; text-align: right; }
+.a06-scheme img, .a06-scheme-dialog img { display: block; width: 100%; height: auto; }
+.a06-scheme figcaption { padding: .5rem .75rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; overflow-wrap: anywhere; }
+.a06-scheme-preview span, .a06-scheme-close { display: inline-block; padding: .25rem .75rem; border: 1px solid #b9cfc4; border-radius: 1rem; background: #fffefa; color: var(--accent); font: inherit; font-size: .9rem; font-weight: 600; }
+.a06-scheme-preview span { margin-top: .35rem; }
+.a06-scheme-close { cursor: pointer; }
+.a06-scheme-preview:hover span, .a06-scheme-close:hover { background: #edf4ee; }
+.a06-scheme-dialog { width: min(74rem, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem); padding: .75rem; border: 1px solid #cfe0d4; border-radius: 12px; background: #fffefa; color: var(--ink); }
+.a06-scheme-dialog::backdrop { background: #102f30b8; }
+.a06-scheme-dialog-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .75rem; }
+.a06-scheme-dialog-heading h2 { margin: 0; font-size: 1.05rem; line-height: 1.4; }
+.a06-scheme-dialog-view { overflow: auto; max-height: 72dvh; overscroll-behavior: contain; }
+.a06-scheme-dialog-view img { min-width: 1120px; }
+.a06-scheme-dialog-hint { display: none; margin: .35rem 0; color: var(--muted); font-size: .85rem; }
+.a06-scheme-dialog-view:focus-visible, .a06-scheme-close:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+@media (max-width: 74rem) { .a06-scheme-dialog-hint { display: block; } }
 </style>
 <section class="cq-achievement-overview" id="a06-contributions" aria-labelledby="a06-contributions-title">
   <h2 id="a06-contributions-title">“陈试剂”的由来与影响</h2>
@@ -141,6 +158,13 @@ header .cq-reader-nav a { padding: .24rem .55rem; border: 1px solid #71938b; bor
   <h3 id="a06-trifluoromethylation-systems">从氟仿副产物到催化成键</h3>
   <p>早期芳香三氟甲基化已有碘代三氟甲烷与铜粉的实例。传记记载，陈庆云与吴生文研究甲酯作二氟卡宾前体时，观察到副产物氟仿（CF₃H），由此转向探索如何把三氟甲基接到底物上。1989 年，他们用催化量碘化亚铜实现所试芳基、烯基及烷基卤化物的三氟甲基化。<a href="#ref-a06-kobayashi1969">早期实例</a> · <a href="#a06-source-book">传记第 67–69 页</a> · <a href="#ref-cq-r05">原论文</a></p>
   <p>这项方法让研究者可以从分子上已有的卤代位点出发，选择引入三氟甲基的位置。以对氯碘苯为例，原刊表 1 第 6 项中碘被取代，氯留在原位，按甲酯用量计的分离收率为 78%。不同底物的转化率、分离收率和反应条件见原刊表 1。<a href="#ref-cq-r05">原刊表 1 与脚注</a></p>
+  <figure class="a06-scheme" id="a06-scheme1">
+    <a class="a06-scheme-preview" href="../../assets/chen_reagent_scheme1_platform_mechanism.svg" data-title="图 1 · 陈试剂的反应实例与机理对照" aria-label="放大图解：图 1 陈试剂的反应实例与机理对照">
+      <img src="../../assets/chen_reagent_scheme1_platform_mechanism.svg" width="1120" height="572" loading="lazy" alt="对氯碘苯的选择性三氟甲基化，1989 年机理假说与 2024 年计算路径，以及同源试剂的反应实例">
+      <span>放大图解</span>
+    </a>
+    <figcaption>图 1 · 陈试剂的反应实例与机理对照。上部并列 1989 年反应实例、原作者假说和 2024 年计算路径，下部对照甲酯光反应、硅酯、相关盐与游离酸的用途。</figcaption>
+  </figure>
   <p>Tomashenko 与 Grushin 在 2011 年《Chemical Reviews》综述中，将这一工作纳入金属催化芳环三氟甲基化的发展脉络。倪传法等在 2015 年的综述中将它列为铜催化芳环三氟甲基化的首例。<a href="#ref-a06-tomashenko2011">2011 年综述图式 40</a> · <a href="#ref-a06-ni2015">2015 年综述图式 61</a></p>
   <span id="a06-continued-method-development" class="a06-anchor-alias" aria-hidden="true"></span>
   <h3 id="a06-representative-study-story">接续研究与反应条件</h3>
@@ -149,6 +173,13 @@ header .cq-reader-nav a { padding: .24rem .55rem; border: 1px solid #71938b; bor
   <span id="a06-historical-perspective" class="a06-anchor-alias" aria-hidden="true"></span>
   <h3 id="a06-historical-perspective-title">“陈试剂”在中外文献中的沿用</h3>
   <p>《氟缘笃志：陈庆云传》第 109 页记载，国际同行把这一甲酯称为“陈试剂”。下列文献均将名称与 MFSDA 对应。最初提出这一称呼的人和时间仍待考。<a href="#a06-source-book">传记记载</a> · <a href="#chen-reagent-evidence">分子结构与 CAS 号</a></p>
+  <figure class="a06-scheme" id="a06-scheme2">
+    <a class="a06-scheme-preview" href="../../assets/chen_reagent_scheme2_global_impact_timeline.svg" data-title="图 2 · 陈试剂的名称沿用与应用时间轴" aria-label="放大图解：图 2 陈试剂的名称沿用与应用时间轴">
+      <img src="../../assets/chen_reagent_scheme2_global_impact_timeline.svg" width="1120" height="536" loading="lazy" alt="1989 至 2026 年陈试剂的方法发展、独立实验复核、中外文献用名与后续应用时间轴">
+      <span>放大图解</span>
+    </a>
+    <figcaption>图 2 · 陈试剂的名称沿用与应用时间轴。上部按年排列方法、复核与文献实例，下部汇列复杂分子合成、药物中间体工艺和试剂目录记录。</figcaption>
+  </figure>
   <ul>
     <li><strong>国内研究者把称呼用于原始论文与综述。</strong> 倪传法等在 2014 年在线、2015 年刊出的《Chemical Reviews》综述中写作 <span lang="en">Chen reagent</span>。2016 年，上海有机所与东华大学卿凤翎等在光催化二氟烷基化论文摘要中使用 <span lang="en">Chen’s reagent</span>。2017 年《National Science Review》综述再次用这个称呼讨论甲酯的铜参与反应，2018 年 Zhao 等将其写入论文题名。<a href="#ref-a06-ni2015">2015 年综述第 3.1.7 节</a> · <a href="#ref-cq-r13">2016 年原文摘要</a> · <a href="#ref-a06-nsr2017">2017 年综述图式 7</a> · <a href="#cr-source-s01">2018 年题名</a></li>
     <li><strong>海外同行用同一称呼辨认试剂。</strong> 巴西弗卢米嫩塞联邦大学 Costa 在 2017 年在线发表的综述中，以 <span lang="en">Chen’s reagent</span> 评述甲酯用于非活化烯烃光催化二氟烷基化的实例。2019 年，比利时列日大学 Lemos 等将该名与甲酯分子式及 CAS 680-15-9 并列。两篇文章都讨论了这一甲酯作为二氟烷基来源的新用途。<a href="#ref-a06-costa2017">巴西综述图式 12</a> · <a href="#ref-a06-lemos2019">比利时综述第 1.2 节</a></li>
@@ -261,4 +292,39 @@ header .cq-reader-nav a { padding: .24rem .55rem; border: 1px solid #71938b; bor
     <li id="ref-cq-r19">Robert Britton、Véronique Gouverneur、Jin-Hong Lin、Michael Meanwell、Chuanfa Ni、Gabriele Pupo、Ji-Chang Xiao、Jinbo Hu。Contemporary synthetic strategies in organofluorine chemistry。<em>Nature Reviews Methods Primers</em>，2021，1：47。<a href="https://doi.org/10.1038/s43586-021-00042-1">期刊正式版</a> · <a href="https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923621719945167.pdf#page=2">上海有机所存档图1a（PDF第2页）</a> · <a href="https://www.nature.com/articles/s43586-021-00042-1#ref-CR84">文献84</a>。图1a记录了该甲酯于1989年用于三氟甲基化的工作，文献84指向<a href="#ref-cq-r05">陈庆云与吴生文的原论文</a>。</li>
   </ol>
 </section>
-<nav class="cq-journey-nav" aria-label="页末阅读导航"><a href="../../index.html">返回平台首页</a> · <a href="../../achievements/index.html#line-a06">返回成果汇总</a> · <a href="../index.html">返回专题索引</a> · <a href="#a06-contributions"><span aria-hidden="true">↑ </span>返回本页概览</a></nav></main><footer class="wrap">陈庆云院士的科研成果、共同贡献与学术传承。</footer></body></html>
+<nav class="cq-journey-nav" aria-label="页末阅读导航"><a href="../../index.html">返回平台首页</a> · <a href="../../achievements/index.html#line-a06">返回成果汇总</a> · <a href="../index.html">返回专题索引</a> · <a href="#a06-contributions"><span aria-hidden="true">↑ </span>返回本页概览</a></nav>
+<dialog class="a06-scheme-dialog" id="a06-scheme-modal" aria-labelledby="a06-scheme-modal-title">
+  <div class="a06-scheme-dialog-heading">
+    <h2 id="a06-scheme-modal-title">放大的图解</h2>
+    <form method="dialog"><button class="a06-scheme-close" type="submit" autofocus>关闭图解</button></form>
+  </div>
+  <p class="a06-scheme-dialog-hint">左右滑动查看全图</p>
+  <div class="a06-scheme-dialog-view" role="region" aria-labelledby="a06-scheme-modal-title" tabindex="0"></div>
+</dialog>
+<script>
+  (() => {
+    const modal = document.getElementById('a06-scheme-modal');
+    if (typeof modal.showModal !== 'function') return;
+    const title = document.getElementById('a06-scheme-modal-title');
+    const viewport = modal.querySelector('.a06-scheme-dialog-view');
+    let opener;
+
+    for (const preview of document.querySelectorAll('.a06-scheme-preview')) {
+      preview.setAttribute('aria-haspopup', 'dialog');
+      preview.setAttribute('aria-controls', modal.id);
+      preview.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        opener = preview;
+        title.textContent = preview.dataset.title;
+        const image = preview.querySelector('img').cloneNode();
+        image.removeAttribute('loading');
+        viewport.replaceChildren(image);
+        modal.showModal();
+        viewport.scrollTo(0, 0);
+      });
+    }
+    modal.addEventListener('close', () => opener.focus({preventScroll: true}));
+  })();
+</script>
+</main><footer class="wrap">陈庆云院士的科研成果、共同贡献与学术传承。</footer></body></html>
