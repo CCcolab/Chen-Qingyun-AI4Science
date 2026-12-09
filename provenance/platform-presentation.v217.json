@@ -1,0 +1,116 @@
+{
+  "schema_version": "217.0",
+  "presentation_id": "PLATFORM-CHEN-REAGENT-RECEPTION-20261209-v217",
+  "publication_kind": "chen_reagent_reception",
+  "previous_presentation_commit": "4b0ac6af09d0a4bb8279f6b656581213f9c1dfc9",
+  "changed_html_paths": [
+    "topics/chen-reagent/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v216.json",
+    "sha256": "047af7266d194111c59f76c4597dbc14801398bb4c8bdf04a143c4f92498ce39",
+    "presentation_id": "PLATFORM-SET-SCHEMES-20261209-v216"
+  },
+  "change_reason": "补充陈试剂方法的海外报道与学位论文回顾，分述机理解释，核正用名出处，并连接铜卟啉和异卟啉研究。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "734229eaf06125dabfaa64bbfbaed8a19aea5ea515d948324e49c64bfc6042b9",
+      "old_bytes": 59154,
+      "new_sha256": "0d995cc7c5485a70f93afc2c088e4d8313eba507cf53c937592dc6ebf1ecceac",
+      "new_bytes": 60827,
+      "edits": [
+        {
+          "old_offset": 12808,
+          "replacement": 0
+        },
+        {
+          "old_offset": 23105,
+          "replacement": 1
+        },
+        {
+          "old_offset": 23855,
+          "replacement": 2
+        },
+        {
+          "old_offset": 28232,
+          "replacement": 3
+        },
+        {
+          "old_offset": 35420,
+          "replacement": 4
+        },
+        {
+          "old_offset": 55221,
+          "replacement": 5
+        },
+        {
+          "old_offset": 56015,
+          "replacement": 6
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "f7d4881a993d38957564f29a30b07e594f2e6cde4bc8f38441619bb880c45ea2",
+      "old_bytes": 32349,
+      "new_sha256": "8df85431a79f8bc1f9423aefa2c5240ad5e143deadddb8fa0a242ac1036d5480",
+      "new_bytes": 32499,
+      "edits": [
+        {
+          "old_offset": 11119,
+          "replacement": 7
+        },
+        {
+          "old_offset": 27365,
+          "replacement": 8
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "在二氟卡宾研究中观察到的氟仿，为陈庆云与吴生文提供了成键线索。1989 年，两人报道用催化量碘化亚铜，把甲酯 MFSDA 提供的三氟甲基接到所试有机卤代物上。1958 年专利已有甲酯制备记录，1989 年的工作开辟了它的三氟甲基化用途",
+      "new": "1958 年专利已记载甲酯 MFSDA 的制备。这种甲酯的分子结构中没有三氟甲基（–CF₃）。在二氟卡宾研究中观察到的副产物氟仿，为陈庆云与吴生文提供了线索。1989 年，两人报道用催化量碘化亚铜，使这一甲酯成为所试有机卤代物的三氟甲基来源"
+    },
+    {
+      "old": "、Umemoto、Togni 试剂并列介绍。图 1a 另把",
+      "new": " 和 Umemoto 试剂并列。后文的三氟甲基化小节还列举了 Togni 试剂。图 1a 将"
+    },
+    {
+      "old": "",
+      "new": "  <h3 id=\"a06-method-reception\">专业报道与学位论文如何介绍这项方法</h3>\n  <p>2006 年，Ann M. Thayer 在《Chemical &amp; Engineering News》封面报道中，点名介绍陈庆云在上海有机所发展的氟磺酰二氟乙酸酯类，说明这些试剂在铜催化下可提供三氟甲基。2015 年，Miriam L. Ó Dúill 在牛津大学博士论文的方法回顾中，用图式 36(a) 重列陈庆云、吴生文 1989 年报道的反应。两处均采用化学名称。<a href=\"#ref-a06-thayer2006\">2006 年封面报道</a> · <a href=\"#ref-a06-oxford2015\">2015 年博士论文第 60–61 页</a></p>\n"
+    },
+    {
+      "old": "预设的溴代位点进行钯催化偶联，获得四个 β 位被取代的铜卟啉，一例分离收率为 95%。这两项研究把引入三氟甲基推进到结构较复杂、取代位置明确的对象。<a href=\"#ref-a06-steroid1998\">甾体原作</a> · <a href=\"#ref-a06-porphyrins2005\">卟啉原作</a> · <a href=\"../fluoroporphyrins/index.html#record-porphyrin-collaboration\">氟烷基卟啉专题",
+      "new": "的溴代位点进行钯催化偶联，得到四个 β 位带三氟甲基的铜卟啉（Cu7），分离收率为 95%。<a href=\"#ref-a06-steroid1998\">甾体原作</a> · <a href=\"#ref-a06-porphyrins2005\">卟啉原作</a> · <a href=\"../fluoroporphyrins/index.html#record-porphyrin-collaboration\">氟烷基卟啉专题</a></p>\n  <p>2007 年，刘超、沈冬梅与陈庆云以同一结构的铜卟啉为起始物（该文编号 Cu1），经锌还原分离出无中心金属的 20π 非芳香异卟啉，并测定了单晶结构。<a href=\"../fluoroporphyrins/index.html#a08-isophlorin\">2007 年的分离与结构表征"
+    },
+    {
+      "old": "原作者根据副产物与对照实验，提出二氟卡宾与氟离子结合后形成三氟甲基物种的可能路径。2018 年，Shiyu Zhao、郭勇等报道用铜(II)催化甲酯与所试芳基及杂芳基碘代物的反应。黄广龙与薛小松在 2024 年正式刊出的论文中，通过理论计算提出碘化亚铜在特定体系中有两种作用，碘离子启动甲酯的转化，亚铜络合物捕获生成的二氟卡宾，由此通向三氟甲基铜。<a href=\"#ref-cq-r05\">原作者的机理讨论</a> · <a href=\"#cr-source-s01\">2018 年论文</a> · <a href=\"#ref-cq-r21\">2024 年理论论文",
+      "new": "，陈庆云与吴生文根据副产物和对照实验提出，二氟卡宾先与氟离子结合形成三氟甲基阴离子，再生成含铜物种。2018 年，Shiyu Zhao、郭勇等报道用铜(II)催化甲酯与所试芳基及杂芳基碘代物的反应。<a href=\"#ref-cq-r05\">1989 年机理假说</a> · <a href=\"#cr-source-s01\">2018 年论文</a></p>\n  <p>2024 年，黄广龙与薛小松发表的密度泛函理论计算提出了另一种次序。碘离子先启动甲酯转化，关键脱羧步骤可在没有亚铜离子参与的情况下进行。随后，亚铜络合物先捕获二氟卡宾，所得中间体再与氟离子结合，形成三氟甲基亚铜。图 1 并列展示两种机理解释。<a href=\"#ref-cq-r21\">2024 年理论论文</a> · <a href=\"#a06-scheme1\">图 1 机理对照"
+    },
+    {
+      "old": "年，导师Véronique Gouverneur。第3.2.2.1节。<a href=\"https://ora.ox.ac.uk/objects/uuid%3A25373cc9-ae25-45c4-aafc-a1706e289ea3/files/md0b61ac769db3ada403b52e72846c6fb#page=76\">正文第60页（PDF第76页）</a> · <a href=\"https://ora.ox.ac.uk/objects/uuid%3A25373cc9-ae25-45c4-aafc-a1706e289ea3/files/md0b61ac769db3ada403b52e72846c6fb#page=77\">图式36(a)（正文第61页，PDF第77页）</a>",
+      "new": " 年，导师 Véronique Gouverneur。第 3.2.2.1 节回顾 1989 年方法，见<a href=\"https://ora.ox.ac.uk/objects/uuid%3A25373cc9-ae25-45c4-aafc-a1706e289ea3/files/md0b61ac769db3ada403b52e72846c6fb#page=76\">正文第 60 页（PDF 第 76 页）</a>及<a href=\"https://ora.ox.ac.uk/objects/uuid%3A25373cc9-ae25-45c4-aafc-a1706e289ea3/files/md0b61ac769db3ada403b52e72846c6fb#page=77\">图式 36(a)（正文第 61 页，PDF 第 77 页）</a>。<a href=\"https://ora.ox.ac.uk/objects/uuid%3A25373cc9-ae25-45c4-aafc-a1706e289ea3/files/md0b61ac769db3ada403b52e72846c6fb#page=32\">第 1.4 节</a>另述使用氯二氟乙酸甲酯的放射性标记方法"
+    },
+    {
+      "old": "<a href=\"https://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?sid=87570085\">PubChem 分子与目录登记</a> · <a href=\"https://www.tcichemicals.com/assets/brochure-pdfs/Brochure_R5051_E.pdf#page=8\">TCI F0311（目录第 8 页）</a>，Aldrich 编号 390755",
+      "new": "TCI 与 Sigma-Aldrich 均使用化学名称编目。<a href=\"https://www.tcichemicals.com/US/en/p/F0311\">TCI F0311 产品资料</a> · <a href=\"https://www.tcichemicals.com/assets/brochure-pdfs/Brochure_R5051_E.pdf#page=8\">TCI 目录第 8 页</a> · <a href=\"https://www.sigmaaldrich.com/US/en/product/aldrich/390755\">Sigma-Aldrich 390755 产品资料</a>。两家提交的记录也可在 PubChem 查阅。<a href=\"https://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?sid=87570085\">TCI 物质登记</a> · <a href=\"https://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?sid=24864345\">Sigma-Aldrich 物质登记</a>"
+    },
+    {
+      "old": "",
+      "new": "import chen_reagent_reception_publication as chen_reagent_reception\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (chen_reagent_reception, chen_reagent_reception.V216_ADDITIONS)"
+    }
+  ]
+}
