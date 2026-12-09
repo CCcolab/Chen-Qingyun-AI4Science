@@ -1,0 +1,318 @@
+{
+  "schema_version": "210.0",
+  "presentation_id": "PLATFORM-CHEN-REAGENT-TOPIC-20261209-v210",
+  "publication_kind": "chen_reagent_topic",
+  "previous_presentation_commit": "41210ec59d19203d77efec4383e3bbf4ece866a2",
+  "changed_html_paths": [
+    "index.html",
+    "topics/chen-reagent/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v209.json",
+    "sha256": "117d4dc98c770560ae76a261d49574801eef25f313b049f5d5749a0081d882c8",
+    "presentation_id": "PLATFORM-F53-WORKORDER-COMPLETION-20261209-v209"
+  },
+  "change_reason": "重整陈试剂与二氟卡宾试剂专题，归并原刊证据并删减首页两张卡的指定内容。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "2b520db8a6dc770e257b305e281b5bdd8884043e551daf789f7f7d40f29cf129",
+      "old_bytes": 354322,
+      "new_sha256": "e5d24cd7b448fc796e37839e35b21b07c0abac4d67a61b95fed691c597e8eefd",
+      "new_bytes": 352951,
+      "edits": [
+        {
+          "old_offset": 59389,
+          "replacement": 0
+        },
+        {
+          "old_offset": 61262,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "7a1e2d0f5c30eb383cf0f010dfaa2f6baf86bd9edc2b9e50329bbf6127a0fece",
+      "old_bytes": 43823,
+      "new_sha256": "e26e88e316f55f3d18c5fe79af76a424ff357c4118723bad03d3fdc1040ea330",
+      "new_bytes": 38575,
+      "edits": [
+        {
+          "old_offset": 138,
+          "replacement": 2
+        },
+        {
+          "old_offset": 6009,
+          "replacement": 3
+        },
+        {
+          "old_offset": 6518,
+          "replacement": 4
+        },
+        {
+          "old_offset": 6561,
+          "replacement": 5
+        },
+        {
+          "old_offset": 7472,
+          "replacement": 6
+        },
+        {
+          "old_offset": 7970,
+          "replacement": 7
+        },
+        {
+          "old_offset": 8380,
+          "replacement": 8
+        },
+        {
+          "old_offset": 8689,
+          "replacement": 9
+        },
+        {
+          "old_offset": 10292,
+          "replacement": 10
+        },
+        {
+          "old_offset": 11098,
+          "replacement": 11
+        },
+        {
+          "old_offset": 11773,
+          "replacement": 12
+        },
+        {
+          "old_offset": 12145,
+          "replacement": 13
+        },
+        {
+          "old_offset": 12491,
+          "replacement": 14
+        },
+        {
+          "old_offset": 12837,
+          "replacement": 15
+        },
+        {
+          "old_offset": 13149,
+          "replacement": 16
+        },
+        {
+          "old_offset": 13388,
+          "replacement": 17
+        },
+        {
+          "old_offset": 13523,
+          "replacement": 18
+        },
+        {
+          "old_offset": 14727,
+          "replacement": 19
+        },
+        {
+          "old_offset": 15360,
+          "replacement": 20
+        },
+        {
+          "old_offset": 15603,
+          "replacement": 21
+        },
+        {
+          "old_offset": 15722,
+          "replacement": 22
+        },
+        {
+          "old_offset": 17743,
+          "replacement": 23
+        },
+        {
+          "old_offset": 20170,
+          "replacement": 24
+        },
+        {
+          "old_offset": 22019,
+          "replacement": 25
+        },
+        {
+          "old_offset": 28843,
+          "replacement": 26
+        },
+        {
+          "old_offset": 30553,
+          "replacement": 27
+        },
+        {
+          "old_offset": 34590,
+          "replacement": 28
+        },
+        {
+          "old_offset": 40102,
+          "replacement": 29
+        },
+        {
+          "old_offset": 42569,
+          "replacement": 30
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "f6dff7439d9e8c7fc5407513da4dfc560c104eb4bdb014a4181f86e2b973e87d",
+      "old_bytes": 31379,
+      "new_sha256": "55b246936d5aa02a48517c9e35ec61f2d697ef0a9438058654ed8bd53fe86fb6",
+      "new_bytes": 31513,
+      "edits": [
+        {
+          "old_offset": 10683,
+          "replacement": 31
+        },
+        {
+          "old_offset": 26395,
+          "replacement": 32
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "        <ul class=\"major-achievement-links\">\n          <li><a href=\"topics/f53/index.html#a04-design\">含醚分子设计</a></li>\n          <li><a href=\"topics/f53/index.html#a04-scale-up\">厂所扩试</a></li>\n          <li><a href=\"topics/f53/index.html#a04-application\">镀槽应用与推广</a></li>\n          <li><a href=\"topics/f53/index.html#a04-science\">“上海氟”研究</a></li>\n        </ul>\n",
+      "new": ""
+    },
+    {
+      "old": "        <p><strong>当代应用。</strong>基因泰克报道的 <a href=\"achievements/citations/extensions/index.html#shen-divarasib-2024\">Divarasib 中间体首代工艺</a>（2024）和首尔大学的<a href=\"achievements/citations/extensions/index.html#nucleoside\">核苷糖环修饰</a>（2025）使用甲酯。辉瑞的<a href=\"achievements/citations/extensions/index.html#cabrera-2024\">脯氨酸衍生物工艺</a>（2024）使用相关游离酸 FSO<sub>2</sub>CF<sub>2</sub>CO<sub>2</sub>H。</p>\n        <ul class=\"major-achievement-links\">\n          <li><a href=\"topics/chen-reagent/index.html#a06-representative-study\">专利与 1989 原刊</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#ref-cq-r07\">TFDA 原刊</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#ref-a06-orgsyn-checking\">两次独立复核</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#ref-a06-su2026\">陈试剂综述</a></li>\n        </ul>\n",
+      "new": ""
+    },
+    {
+      "old": "A06（磺酸酯、二氟卡宾与三氟甲基化）｜",
+      "new": ""
+    },
+    {
+      "old": "ai{margin:1.5rem 0;padding:1rem 1.2rem;background:#f3f7f7;border-left:3px solid #698987}.cq-display-references .source-search{display:flex;flex-wrap:wrap;gap:.6rem}.cq-display-references input{max-width:100%;box-sizing:border-box}.cq-display-references a{overflow-wrap:anywhere}.cq-display-references .meta{font-size:.9rem}@media(max-width:700px){.cq-display-references{margin-top:1.5rem}.cq-display-ai{padding:.8",
+      "new": "references .source-search{display:flex;flex-wrap:wrap;gap:.6rem}.cq-display-references input{max-width:100%;box-sizing:border-box}.cq-display-references a{overflow-wrap:anywhere}.cq-display-references .meta{font-size:.9rem}@media(max-width:700px){.cq-display-references{margin-top:1.5"
+    },
+    {
+      "old": "",
+      "new": "<meta name=\"description\" content=\"查阅陈试剂 MFSDA 的三氟甲基化、硅酯 TFDA 的二氟卡宾环丙烷化、两项独立实验复核与后续合成应用。\">\n"
+    },
+    {
+      "old": "",
+      "new": "header .reader-breadcrumbs { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 12px 0; font-size: .9rem; }\nheader .cq-reader-nav { gap: .35rem .55rem; }\nheader .cq-reader-nav a { padding: .24rem .55rem; border: 1px solid #71938b; border-radius: 6px; }\n"
+    },
+    {
+      "old": ".cq-achievement-overview .cq-achievement-note {\n  margin-top: .4rem;\n  color: var(--muted);\n  font-size: .88rem;\n}\n",
+      "new": ""
+    },
+    {
+      "old": " style=\"font-size:.9rem;line-height:1.8;margin:12px 0\">\n  <a href=\"../../index.html#line-a06\">所属成果线 A06（磺酸酯、二氟卡宾与三氟甲基化）</a> <span aria-hidden=\"true\">·</span> <a href=\"../../topics/index.html\">专题索引</a>\n",
+      "new": ">\n    <a href=\"../../index.html#line-a06\">所属成果线：磺酸酯、二氟卡宾与三氟甲基化</a>\n    <a href=\"../index.html\">专题索引</a>\n  "
+    },
+    {
+      "old": "span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"../../achievements/index.html#heritage-inventory\">九条成果线</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span",
+      "new": "a class=\"cq-journey-link\" href=\"../../index.html#achievement-lines-preview\">完整科研脉络</a"
+    },
+    {
+      "old": "span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a06-representative-study\">发展“陈试剂”，引入三氟甲基</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a06-tfda-cooperation\">用二氟卡宾构建含氟三元环</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a06-steroid-application\">从复杂分子合成到国际应用</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a06-evolution\">拓展反应类型，追问试剂机理</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a06-deep-reading\">原刊精读</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a06-ai-collation\">AI辅助资料整理",
+      "new": "a class=\"cq-journey-link\" href=\"#a06-representative-study\">甲酯与三氟甲基化</a>\n  <a class=\"cq-journey-link\" href=\"#a06-tfda-cooperation\">硅酯与二氟卡宾环丙烷化</a>\n  <a class=\"cq-journey-link\" href=\"#a06-steroid-application\">复杂分子合成与工艺应用</a>\n  <a class=\"cq-journey-link\" href=\"#a06-evolution\">反应拓展与机理</a>\n  <a class=\"cq-journey-link\" href=\"#public-references\">参考资料"
+    },
+    {
+      "old": "table { overflow-x: auto; max-width: 100%; margin: 16px 0; border: 1px solid var(--line); }\n.a06-table:focus-visible { outline: 3px solid #aa7545; outline-offset: 3px; }\n.a06-table table { border-collapse: collapse; min-width: 36rem; width: 100%; }\n.a06-table caption { text-align: left; padding: 10px 12px; background: #edf4ee; font-weight: 650; }\n.a06-table th, .a06-table td { border-top: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top",
+      "new": "formula { white-space: nowrap; }\n.a06-audit-note { margin: .8rem 0; padding: .5rem .75rem; border: 1px solid var(--line); border-radius: 6px; background: #f6f8f4; color: var(--muted); font-size: .92rem; }\n.a06-audit-note > summary { color: var(--accent); font-weight: 600; cursor: pointer"
+    },
+    {
+      "old": "陈试剂与二氟卡宾试剂：引入三氟甲基与构建含氟三元环</h2>\n  <p class=\"cq-achievement-lede\">陈庆云与合作者从F-53研制积累的含氟原料出发，把断键研究发展成两种成键方法。1989年，陈庆云与吴生文将氟磺酰基二氟乙酸甲酯（MFSDA，后来被称为“陈试剂”）用作三氟甲基来源。2000年，陈庆云小组与威廉·多比尔团队发展了相应的三甲基硅酯（TFDA），用它提供二氟卡宾，使部分难以反应的烯烃也能形成含氟三元环。</p>\n  <nav class=\"cq-achievement-grid\" aria-label=\"四项核心成就",
+      "new": "甲酯与硅酯的两种成键方法</h2>\n  <p class=\"cq-achievement-lede\">F-53 研制积累的含氟原料，为陈庆云与合作者研究磺酸酯断键和二氟卡宾提供了起点。1989 年，陈庆云与吴生文报道了甲酯 MFSDA 的铜催化三氟甲基化用途。2000 年，田丰、多比尔、陈庆云等报道硅酯 TFDA，使部分缺电子烯烃也能经二氟卡宾加成形成含氟三元环。</p>\n  <nav class=\"cq-achievement-grid\" aria-label=\"专题四章"
+    },
+    {
+      "old": "发展“陈试剂”，引入三氟甲基</a></h3>\n      <p>1989年，陈庆云与吴生文把甲酯用于有机卤代物的三氟甲基化。对氯碘苯中，碘被取代，氯保留，产物的分离收率为78%。</p>\n      <p class=\"cq-achievement-note\">从氟仿副产物到催化取代",
+      "new": "甲酯与三氟甲基化</a></h3>\n      <p>1958 年专利已记载甲酯制备。1989 年报道其催化三氟甲基化用途，对氯碘苯一例保留氯，分离收率 78%"
+    },
+    {
+      "old": "用二氟卡宾构建含氟三元环</a></h3>\n      <p>陈庆云小组与多比尔团队研制硅酯TFDA。2000年报道的丙烯酸正丁酯实例，环丙烷化产率为73%。</p>\n      <p class=\"cq-achievement-note\">缺电子烯烃、跨国合作与后续对照",
+      "new": "硅酯与二氟卡宾环丙烷化</a></h3>\n      <p>中美团队用 TFDA 提供二氟卡宾，使丙烯酸正丁酯等缺电子烯烃发生环丙烷化。制备与应用于 2003 年获独立实验复核"
+    },
+    {
+      "old": "从复杂分子合成到国际应用</a></h3>\n      <p>甲酯用于甾体和卟啉的定点修饰，后来也进入核苷类似物研究。相关游离酸另被用于辉瑞的工艺放大。</p>\n      <p class=\"cq-achievement-note\">从代表性实验到不同团队的应用",
+      "new": "复杂分子合成与工艺应用</a></h3>\n      <p>甲酯用于甾体和卟啉的定点取代，也用于药物中间体及核苷类似物合成。辉瑞另将相关游离酸用于工艺放大"
+    },
+    {
+      "old": "拓展反应类型，追问试剂机理</a></h3>\n      <p>后续研究发展出光催化二氟烷基化和银盐双官能化。理论研究则考察了甲酯怎样成为三氟甲基来源。</p>\n      <p class=\"cq-achievement-note\">区分甲酯、金属盐及各自的研究贡献",
+      "new": "反应拓展与机理</a></h3>\n      <p>含氟磺酸衍生物研究带来多种卡宾前体。后续研究拓展至甲酯光反应及相关铜盐、银盐的成键用途，并探讨铜催化机理"
+    },
+    {
+      "old": "  <p class=\"cq-achievement-references\"><a href=\"#refs\">参考资料</a></p>\n",
+      "new": ""
+    },
+    {
+      "old": "发展“陈试剂”，引入三氟甲基",
+      "new": "甲酯与三氟甲基化"
+    },
+    {
+      "old": "h3 id=\"a06-trifluoromethylation-systems\">从氟仿副产物找到新用途</h3>\n  <p>早期芳香三氟甲基化可用碘代三氟甲烷和铜粉。陈庆云与吴生文在研究甲酯MFSDA怎样生成二氟卡宾时，观察到意外产物氟仿（CF₃H）。他们由此追问，能否把反应中形成的三氟甲基物种接到目标分子上？1989年的论文给出做法：以甲酯供给三氟甲基，在催化量碘化亚铜参与下，与所试芳基、烯基和烷基卤化物反应。<a href=\"#ref-a06-kobayashi1969\">1969年实例</a> · <a href=\"#ref-cq-r05\">1989年原刊</a></p>\n  <h3>在同一分子上选择反应位点</h3>\n  <p>对氯碘苯同时带氯和碘，原刊表1第6项显示三氟甲基取代碘，氯留在原位。按表1脚注c，此项分离收率为78%，以甲酯用量为基准。原作者结合副产物和对照，提出二氟卡宾可能与氟离子结合形成三氟甲基物种，并讨论铜如何参与转化。<a href=\"#ref-cq-r05\">表1与原作者讨论</a> · <a href=\"#ref-a06-xie2020\">公开综述图式",
+      "new": "span id=\"a06-source-notes\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n  <span id=\"a06-scope-caption\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n  <span id=\"chen-reagent-contribution\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n  <h3 id=\"chen-reagent-contribution-title\">从已有化合物发现新用途</h3>\n  <p id=\"chen-reagent-evidence\">“陈试剂”指氟磺酰基二氟乙酸甲酯（MFSDA，<span class=\"a06-formula\">FSO₂CF₂CO₂Me</span>，CAS 680-15-9）。1958 年 David C. England 的美国专利已记载该甲酯的制备。1989 年陈庆云与吴生文报道的是它作为三氟甲基来源的用途。相关游离酸、硅酯 TFDA 和铜盐、银盐在各自论文中以不同化合物使用。<a href=\"#ref-a06-patent1958\">专利实施例 IV</a> · <a href=\"#ref-cq-r05\">1989 年原刊</a> · <a href=\"#ref-a06-catalogs\">分子身份与试剂目录</a></p>\n  <h3 id=\"a06-trifluoromethylation-systems\">从氟仿副产物到催化成键</h3>\n  <p>早期芳香三氟甲基化已有碘代三氟甲烷与铜粉的实例。传记记载，陈庆云与吴生文研究甲酯作二氟卡宾前体时，观察到副产物氟仿（CF₃H），由此转向探索如何把三氟甲基接到底物上。1989 年，他们用催化量碘化亚铜实现所试芳基、烯基及烷基卤化物的三氟甲基化。<a href=\"#ref-a06-kobayashi1969\">早期实例</a> · <a href=\"#a06-source-book\">传记第 67–69 页</a> · <a href=\"#ref-cq-r05\">原论文</a></p>\n  <p>对氯碘苯同时带碘和氯。原刊表 1 第 6 项中，三氟甲基取代碘，氯留在原位，按甲酯用量计的分离收率为 78%。表 1 对苄氯、苄溴、苄碘分别列了转化率和分离收率，比较时需看各条所列条件。<a href=\"#ref-cq-r05\">原刊表 1 与脚注</a> · <a href=\"#ref-a06-xie2020\">开放综述图式 "
+    },
+    {
+      "old": "合作接力：从产率波动研究反应条件</h3>\n  <p>杨国英接续吴生文的实验时遇到产率波动，逐项比较后注意到溶剂干燥程度的影响，随后考察了铜粉体系。陈庆云、杨国英与吴生文于1991年发表研究，根据抑制实验讨论电子转移路径。<a href=\"#a06-source-book\">接续研究的书目与页码</a> · <a href=\"#ref-a06-copper1991\">1991",
+      "new": "接续研究与反应条件</h3>\n  <p>杨国英接续吴生文的实验时遇到产率波动，比较后注意到溶剂干燥程度的影响，随后考察铜粉体系。陈庆云、杨国英与吴生文在 1991 年论文中根据抑制实验讨论电子转移路径。<a href=\"#a06-source-book\">传记第 67–69 页</a> · <a href=\"#ref-a06-copper1991\">1991 "
+    },
+    {
+      "old": "",
+      "new": "  <span id=\"a06-historical-perspective\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n  <h3 id=\"a06-historical-perspective-title\">方法评述与名称沿用</h3>\n  <p>Tomashenko 与 Grushin 在 2011 年《Chemical Reviews》图式 40 评述了该甲酯用于催化三氟甲基化的方法。“Chen’s reagent”见于 2018 年 Zhao 等的论文题名，谢奇强与胡金波在 2020 年以此为题作专题综述。2021 年 Britton 等的国际合著方法综述将 1989 年工作列入学科时间线。<a href=\"#ref-a06-tomashenko2011\">2011 年综述</a> · <a href=\"#cr-source-s01\">2018 年题名</a> · <a href=\"#ref-a06-xie2020\">2020 年专题综述</a> · <a href=\"#ref-cq-r19\">2021 年综述图 1a</a></p>\n"
+    },
+    {
+      "old": "用二氟卡宾构建含氟三元环",
+      "new": "硅酯与二氟卡宾环丙烷化"
+    },
+    {
+      "old": "加到碳碳双键上，可以形成一个三元环，其中两个氟连在同一个碳上，称为偕二氟环丙烷。丙烯酸酯等缺电子烯烃较难发生这类加成。陈庆云小组与多比尔团队发展了氟磺酰基二氟乙酸三甲基硅酯TFDA（FSO₂CF₂CO₂SiMe₃），用它在氟离子催化下提供二氟卡宾。<a href=\"#ref-cq-r07\">2000年论文</a></p>\n  <p>2000年论文摘要报告，丙烯酸正丁酯的环丙烷化产率为73%。2003年《Organic Syntheses》B段另报告分离得15.4克产物，收率55%。同篇附注11记载，独立核查所得样品含少量未反应的丙烯酸正丁酯。团队2004年的对照研究还表明，较早使用的氯二氟乙酸钠在另一组条件下也能与该底物加成。TFDA为这一类底物提供了新的制备选择。<a href=\"#ref-cq-r08\">2003年方法B段与附注11</a> · <a href=\"#ref-a06-comparison2004\">2004年比较实验</a></p>\n  <h3>跨国合作与小环研究</h3>\n  <p>2000年论文由Feng Tian、Virginie Kruger、Olivia Bautista、Jian-Xin Duan、An-Rong Li、William R. Dolbier Jr.与陈庆云共同发表。随后徐伟与陈庆云研究含碘的偕二氟环丙烯，程战领与陈庆云继续探索二氟卡宾与多重键的环加成。<a href=\"#a06-source-book\">硅酯合作的书目与页码</a> · <a href=\"../fluorinated-small-rings/index.html#record-small-rings\">含氟小环专题</a></p>\n  <p>2004年，佛罗里达大学、波兹南亚当·密茨凯维奇大学与上海有机所的15位作者继续比较TFDA与其他二氟卡宾前体，考察反应性不同的烯烃。多比尔是通讯作者，陈庆云以中国科学院上海有机化学研究所为署名单位。<a href=\"#ref-a06-comparison2004\">比较研究、完整署名及机构",
+      "new": "与碳碳双键加成，可形成两个氟连在同一碳上的偕二氟环丙烷。丙烯酸酯等缺电子烯烃在许多早期体系中难以进行这类加成。田丰、Virginie Kruger、Olivia Bautista、段建新、An-Rong Li、William R. Dolbier Jr. 与陈庆云于 2000 年报道，氟磺酰基二氟乙酸三甲基硅酯（TFDA，<span class=\"a06-formula\">FSO₂CF₂CO₂SiMe₃</span>）可在氟离子催化下提供二氟卡宾。丙烯酸正丁酯一例报告产率 73%。<a href=\"#ref-cq-r07\">2000 年原文摘要</a></p>\n  <span id=\"a06-deep-reading\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n  <span id=\"a06-deep-reading-title\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n  <span id=\"heritage-context\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n  <span id=\"a06-cooperation-caption\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n  <span id=\"a06-methods-caption\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n  <h3 id=\"a06-historical-methods\">2003 年独立复核</h3>\n  <p>Dolbier、田丰、段建新与陈庆云向《Organic Syntheses》提交 TFDA 的制备及应用实例，由 Victoria D. Bock、David P. Richardson 和 Steven Wolff 复核。该篇 B 段报告分离 15.4 克产物（55%），附注 11 记录核查样品中有少量未反应的丙烯酸正丁酯。附注 5 提醒硅酯对水分敏感。73% 和 55% 分属两篇实验记录。<a href=\"#ref-cq-r08\">制备记录 B 段及附注 5、11</a> · <a href=\"#ref-a06-orgsyn-checking\">期刊的独立实验核查规则</a></p>\n  <details class=\"a06-audit-note\">\n    <summary>硅酯制备中的名称异文</summary>\n    <p>传记第 75 页写“甲基三氯硅烷”（MeSiCl₃）。2003 年原刊 A 段使用的是 <em lang=\"en\">chlorotrimethylsilane</em>，即三甲基氯硅烷（Me₃SiCl），与 TFDA 的三甲基硅酯端基一致。<a href=\"#a06-source-book\">传记出处</a> · <a href=\"#ref-cq-r08\">原刊 A 段及附注 4</a></p>\n  </details>\n  <h3>适用范围与后续合作</h3>\n  <p>2004 年，佛罗里达大学、波兹南亚当·密茨凯维奇大学和上海有机所作者比较了几种前体，发现较早使用的氯二氟乙酸钠在另一组条件下也能与丙烯酸正丁酯加成。国内后续工作还探索了含碘的偕二氟环丙烯及二氟卡宾与多重键的环加成。<a href=\"#ref-a06-comparison2004\">2004 年比较研究第 2.1 节</a> · <a href=\"../fluorinated-small-rings/index.html#record-small-rings\">含氟小环专题"
+    },
+    {
+      "old": "从复杂分子合成到国际应用</h2>\n  <h3>在甾体和卟啉上选择取代位置</h3>\n  <p>1998年，Xiang-Shu Fei、Wei-Sheng Tian与陈庆云报道甾体三氟甲基化。2010年的制备记录展示了如何用甲酯在甾体4位以–CF₃替换溴，首批重结晶得到2.8克产物（79%），母液另得0.12克（3.4%）。2005年，刘超与陈庆云在卟啉上利用预设的溴代位点进行钯催化偶联。四个β位被取代的一例铜卟啉，分离收率为95%。<a href=\"#ref-a06-steroid1998\">甾体原始论文</a> · <a href=\"#ref-cq-h18\">2010年制备记录</a> · <a href=\"#ref-a06-porphyrins2005\">2005年卟啉论文</a> · <a href=\"../fluoroporphyrins/index.html#record-porphyrin-collaboration\">卟啉定点改造</a></p>\n  <h3>从试剂目录到后续研究</h3>\n  <p>1992年，McClinton等的综述已引用1989年的甲酯论文。甲酯后来收入Aldrich与TCI的试剂目录。2017年，爱尔兰科克大学的Clarke与McGlacken发表专题综述，讨论它在复杂分子后期修饰中的用途和适用范围。2025年，首尔大学Song等用甲酯在糖骨架引入三氟甲基，制备了环戊烯基核苷类似物。<a href=\"#ref-a06-mcclinton1992\">1992年综述</a> · <a href=\"#ref-a06-catalogs\">试剂目录编号</a> · <a href=\"#ref-cq-r14\">2017年综述</a> · <a href=\"#ref-cq-r23\">2025年核苷论文</a></p>\n  <p>2024年，辉瑞Cabrera等把相关游离酸FSO₂CF₂CO₂H用于二氟甲氧基脯氨酸衍生物的工艺路线，另以银介导的氧化路线制备三氟甲氧基衍生物。论文摘要记载，该项工艺开发的产量最高达到10公斤。<a href=\"#ref-cq-r22\">辉瑞原作者的工艺报告</a></p>\n  <h3>同一甲酯用于电池研究</h3>\n  <p>2026年，Li等把同一甲酯用作锂金属电池的电解液添加剂，文中简称MDFSA。他们研究的是锂离子的溶剂化和电极界面成膜，属于该分子在电化学中的新用途。<a href=\"#ref-cq-r24\">原作者的电池研究</a></p>\n  <p><a href=\"#a06-evolution\">继续阅读甲酯的光反应与其他后续合成方法 →</a></p",
+      "new": "复杂分子合成与工艺应用</h2>\n  <h3>甾体和卟啉的定点修饰</h3>\n  <p>1998 年，费向树、田伟生和陈庆云报道甾体三氟甲基化。2005 年，刘超与陈庆云利用卟啉上预设的溴代位点进行钯催化偶联，获得四个 β 位被取代的铜卟啉，一例分离收率为 95%。这两项研究把引入三氟甲基推进到结构较复杂、取代位置明确的对象。<a href=\"#ref-a06-steroid1998\">甾体原作</a> · <a href=\"#ref-a06-porphyrins2005\">卟啉原作</a> · <a href=\"../fluoroporphyrins/index.html#record-porphyrin-collaboration\">氟烷基卟啉专题</a></p>\n  <h3>2010 年独立复核</h3>\n  <p>费向树、田伟生、Kai Ding、Yun Wang 与陈庆云向《Organic Syntheses》提交以甲酯在甾体 4 位用三氟甲基替换溴的制备记录，由 Takayuki Yamakawa 和福山透复核。B 段记录首批重结晶得 2.8 克（79%），母液另得 0.12 克（3.4%）。附注 9 解释，复核者换用 NMP 来避免甲酯与原溶剂 DMF 反应所产生的副产物及其升华分离步骤。<a href=\"#ref-cq-h18\">2010 年刊载方法及附注 9</a></p>\n  <h3>后续团队的合成与工艺实例</h3>\n  <ul>\n    <li><strong>甲酯用于药物中间体。</strong> 2024 年，基因泰克团队报道在 Divarasib 中间体首代工艺中用陈试剂对碘代吡啶进行铜介导三氟甲基化，改进路线采用了不同的反应。<a href=\"../../achievements/citations/extensions/index.html#shen-divarasib-2024\">两代工艺及原刊摘要</a></li>\n    <li><strong>游离酸用于工艺放大。</strong> 2024 年，辉瑞团队用氟磺酰二氟乙酸游离酸制备二氟甲氧基脯氨酸衍生物。原刊摘要所说的最高 10 千克指整项二氟甲氧基与三氟甲氧基衍生物工艺研究的放大规模。<a href=\"#ref-cq-r22\">工艺论文摘要</a></li>\n    <li><strong>甲酯用于核苷类似物。</strong> 2025 年，首尔大学 Song 等用陈试剂在核苷糖骨架上引入三氟甲基，用所得中间体制备环戊烯基核苷类似物。<a href=\"#ref-cq-r23\">首尔大学所载原刊摘要</a></li>\n  </ul"
+    },
+    {
+      "old": "拓展反应类型，追问试剂机理</h2>\n  <h3>从断键研究发展多种卡宾前体</h3>\n  <p>F-53研制积累的含氟磺内酯为断键研究提供了原料。陈庆云与朱士正于1985年报告了以二氟甲磺酸在酸性条件下产生二氟卡宾的实例。后来发展出的前体覆盖酸性、碱性和中性条件，使研究者可以根据底物选择生成卡宾的方式。<a href=\"../f53/index.html#a04-science\">F-53带动的基础研究</a> · <a href=\"#ref-a06-acid1985\">1985年论文</a> · <a href=\"#a06-source-book\">卡宾前体研究的书目与页码</a></p>\n  <h3>从甲酯的光反应到铜盐和银盐</h3>\n  <p>2016年，卿凤翎等在可见光条件下用甲酯提供带甲酯基的二氟烷基片段。同年，Gang Zhao、Hao Wu、Zhiwei Xiao、陈庆云与刘超报道了相关游离酸的铜盐用于芳基卤代物三氟甲基化。2017年，刘永安、吴浩、郭勇、肖吉昌、陈庆云与刘超在一些烯烃双键的两端分别引入–CF₃与–SO₂F，报道产物中的三氟甲基和磺酰部分均来自同一银盐。作者对反应路径的解释涉及原位释放的二氧化硫。<a href=\"#ref-cq-r13\">光催化论文</a> · <a href=\"#ref-a06-cu2016\">铜盐论文</a> · <a href=\"#ref-a06-ag2017\">银盐论文</a></p>\n  <p>2018年，Shiyu Zhao等在论文题名中使用“Chen’s reagent”，并以铜(II)催化所试芳基碘代物的三氟甲基化。原刊列郭勇和Hui-Min Liu为通讯作者。2024年，黄广龙与薛小松用理论计算考察甲酯在碘化亚铜体系中如何形成三氟甲基铜，给出特定模型下的候选反应路径。<a href=\"#cr-source-s01\">2018年原刊</a> · <a href=\"#ref-cq-r21\">2024",
+      "new": "反应拓展与机理</h2>\n  <h3>从磺酸酯断键到二氟卡宾前体</h3>\n  <p>F-53 研制积累的含氟原料为后续断键研究提供了起点。1985 年陈庆云与朱士正报道二氟甲磺酸在酸性条件下产生二氟卡宾，后续研究还发展了适用于碱性、中性条件的前体。传记第 66 页另作“朱仕正”，此处按 1985 年原刊署名著录。<a href=\"../f53/index.html#a04-science\">F-53 与后续研究</a> · <a href=\"#ref-a06-acid1985\">1985 年原刊</a> · <a href=\"#a06-source-book\">传记出处</a></p>\n  <h3>甲酯、铜盐和银盐各有成键用途</h3>\n  <ul>\n    <li><strong>甲酯｜光催化二氟烷基化。</strong> 2016 年，Wei Yu、Xiu-Hua Xu 与卿凤翎用甲酯提供保留甲酯基的二氟烷基片段。<a href=\"#ref-cq-r13\">光催化论文</a></li>\n    <li><strong>铜盐｜三氟甲基化。</strong> 同年，Gang Zhao、Hao Wu、Zhiwei Xiao、陈庆云与刘超报道相关铜盐用于芳基卤代物的三氟甲基化。<a href=\"#ref-a06-cu2016\">铜盐论文</a></li>\n    <li><strong>银盐｜烯烃双官能化。</strong> 2017 年，刘永安、吴浩、郭勇、肖吉昌、陈庆云与刘超在烯烃双键两端分别引入 –CF₃ 和 –SO₂F，原作认为这两个基团均来自同一银盐。<a href=\"#ref-a06-ag2017\">银盐论文</a></li>\n  </ul>\n  <h3>铜催化机理的证据层级</h3>\n  <p>1989 年原作者根据副产物与对照实验，提出二氟卡宾与氟离子结合后形成三氟甲基物种的可能路径。2018 年，Zhao 等报道用铜(II)催化甲酯与所试芳基碘代物的反应。黄广龙与薛小松在 2024 年正式刊出的论文中，以理论计算考察甲酯在碘化亚铜体系下生成三氟甲基铜的路径。<a href=\"#ref-cq-r05\">原作者的机理讨论</a> · <a href=\"#cr-source-s01\">2018 年论文</a> · <a href=\"#ref-cq-r21\">2024 "
+    },
+    {
+      "old": "<section class=\"a06-chapter\" id=\"a06-deep-reading\" aria-labelledby=\"a06-deep-reading-title\">\n  <h2 id=\"a06-deep-reading-title\">延伸阅读 · 原刊精读</h2>\n  <span id=\"heritage-context\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n  <span id=\"a06-cooperation-caption\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n  <h3 id=\"a06-historical-methods\">两项方法的提交与核查</h3>\n  <div class=\"a06-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a06-methods-caption\">\n    <table>\n      <caption id=\"a06-methods-caption\">《Organic Syntheses》的方法与合作分工</caption>\n      <thead><tr><th scope=\"col\">方法</th><th scope=\"col\">方法提交者</th><th scope=\"col\">独立核查者</th></tr></thead>\n      <tbody>\n        <tr><th scope=\"row\"><a href=\"#ref-cq-r08\">2003年TFDA硅酯与含氟三元环</a></th><td>W. R. Dolbier Jr.、F. Tian、J.-X. Duan、Q.-Y. Chen</td><td>Victoria D. Bock、David P. Richardson、Steven Wolff</td></tr>\n        <tr><th scope=\"row\"><a href=\"#ref-cq-h18\">2010年MFSDA甲酯与甾体三氟甲基化</a></th><td>Xiang-Shu Fei、Wei-Sheng Tian、Kai Ding、Yun Wang、Qing-Yun Chen</td><td>Takayuki Yamakawa、Tohru Fukuyama</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <p>美国化学会有机化学分部介绍，《Organic Syntheses》的发表流程要求反应在编辑实验室成功重做至少两次。两篇制备记录分别列出提交者及独立核查者，2003年硅酯篇核查二氟卡宾的环加成，2010年甲酯篇核查甾体的三氟甲基化。<a href=\"#ref-a06-orgsyn-checking\">核查程序</a></p>\n  <p>2010年的附注9记录了核查者为何调整溶剂。甲酯会与原溶剂DMF反应生成副产物CF₃SO₂CH=CHNMe₂。它与目标甾体在薄层色谱上的迁移相近，提交者用升华分离。核查者换用NMP后省去了这一步。<a href=\"#ref-cq-h18\">2010年附注9</a></p>\n  <p class=\"a06-return\"><a href=\"#a06-contributions\"><span aria-hidden=\"true\">↑ </span>返回本页概览</a></p>\n</section>\n\n<section class=\"a06-chapter\" id=\"a06-historical-perspective\" aria-labelledby=\"a06-historical-perspective-title\">\n  <h2 id=\"a06-historical-perspective-title\">历史贡献与今天的认识</h2>\n  <p>选择甲酯或硅酯，取决于目标结构、底物与反应条件。1989年论文把苄氯、苄溴和苄碘在各自条件下的转化率和分离收率分开列出。2003年的硅酯方法附注记录了TFDA对水分敏感。<a href=\"#ref-cq-r05\">1989年表1第8–10项</a> · <a href=\"#ref-cq-r08\">2003年TFDA附注5</a></p>\n  <p>2006年6月5日，美国化学会新闻周刊《Chemical &amp; Engineering News》刊出 Ann M. Thayer 的封面报道《Fabulous Fluorine》。文章从药物和农化分子的含氟设计谈起，点名介绍陈庆云在上海有机所开展的氟磺酰二氟乙酸酯研究，以及这类酯可在铜催化下提供三氟甲基。1989年，陈庆云与吴生文共同报告了其中甲酯的三氟甲基化用途。<a href=\"#ref-a06-thayer2006\">2006年封面报道</a> · <a href=\"#ref-cq-r05\">1989年原论文</a></p>\n  <p>2011年，西班牙加泰罗尼亚化学研究所的Tomashenko与Grushin在《Chemical Reviews》图式40中讨论了这项工作，指出它已能用催化量的碘化亚铜实现芳环三氟甲基化。2018年，山东大学作者在Beilstein期刊《有机氟化学 IV》专题中，把它列为用该甲酯和碘化亚铜催化卤代芳烃三氟甲基化的首例。<a href=\"#ref-a06-tomashenko2011\">图式40的出处</a> · <a href=\"#ref-a06-beilstein2018\">2018年综述</a></p>\n  <p>1989年的论文也进入了专利和后续教学研究文献。2000年公开的旭硝子（Asahi Glass）英国专利申请在先有技术第（6）项引用了陈庆云与吴生文的方法。2011年Roy等的综述把它纳入卤代芳烃的三氟甲基化方法，2015年牛津大学Ó Dúill的博士论文在图式36(a)重列这项反应。<a href=\"#ref-a06-asahi2000\">专利原文</a> · <a href=\"#ref-a06-roy2011\">Roy等综述的出处</a> · <a href=\"#ref-a06-oxford2015\">牛津大学学位论文</a></p>\n  <p>2020年，上海有机所的谢奇强与胡金波系统回顾了陈试剂的发现、方法演变和应用。《Chinese Journal of Chemistry》编辑部将这篇评述列为“Cornerstones in Chemistry”栏目的首篇文章。<a href=\"#ref-a06-xie2020\">专题评述与编辑部介绍</a></p>\n  <p>2021年，Britton等在有机氟合成方法总览中介绍陈试剂，并在图1a的学科时间线上标出甲酯试剂于1989年用于三氟甲基化的工作。<a href=\"#ref-cq-r19\">综述图1a</a> · <a href=\"#ref-cq-r05\">1989年原论文</a></p>\n</section>\n\n<section class=\"a06-chapter\" id=\"a06-source-notes\" aria-labelledby=\"a06-scope-caption\">\n  <h2 id=\"a06-scope-caption\">资料来源与名称说明</h2>\n  <span id=\"chen-reagent-contribution\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n  <h3 id=\"chen-reagent-contribution-title\">甲酯的分子身份与命名</h3>\n  <p id=\"chen-reagent-evidence\">“陈试剂”在本专题指氟磺酰基二氟乙酸甲酯MFSDA（FSO₂CF₂CO₂Me，Me表示甲基），CAS号680-15-9。1958年美国专利已记载甲酯的制备，陈庆云与吴生文于1989年开发的是它的三氟甲基化用途。相关游离酸、硅酯TFDA以及铜盐和银盐各有独立的结构与用途。<a href=\"#ref-a06-patent1958\">1958年专利</a> · <a href=\"#ref-cq-r05\">1989年论文</a> · <a href=\"#cr-source-s01\">2018年的论文命名实例</a> · <a href=\"#cr-source-s03\">中国科学院人物专题</a> · <a href=\"#cr-source-s02\">上海应用技术大学学术回顾</a></p>\n  <h3>硅酯制备中的名称异文</h3>\n  <p>《氟缘笃志：陈庆云传》第75页写“甲基三氯硅烷”（MeSiCl₃）。2003年原刊A段写的是<em>chlorotrimethylsilane</em>，即三甲基氯硅烷（Me₃SiCl），与产物的–CO₂SiMe₃结构一致。本页的实验记述采用原刊名称。<a href=\"#a06-source-book\">传记第75页</a> · <a href=\"#ref-cq-r08\">原刊A段</a></p>\n  <p>传记第66页将合作者姓名写为“朱仕正”，1985年论文署名为“朱士正”。该项成果按论文署名登记。<a href=\"#ref-a06-acid1985\">1985年原刊署名</a></p>\n</section>\n\n<section id=\"a06-ai-collation\" class=\"cq-display-ai\" aria-labelledby=\"a06-ai-title\">\n  <h2 id=\"a06-ai-title\">AI辅助整理与研究</h2>\n  <p>平台借助AI整理两种试剂的原论文、实验记录和方法核查说明，并逐步对照出处，方便读者按试剂和用途查阅原作。</p>\n  <p><a href=\"../../research/index.html#ai-a06\">查看AI辅助整理与研究 →</a></p>\n</section>\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "  <span id=\"a06-ai-collation\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n  <span id=\"a06-ai-title\" class=\"a06-anchor-alias\" aria-hidden=\"true\"></span>\n"
+    },
+    {
+      "old": "hero.epa.gov/reference/13099873/\">美国环保署文献库所载原作者摘要</a>记丙烯酸正丁酯实例的73%。</li>\n    <li id=\"ref-cq-r08\"><span id=\"a06-study-source-cq-r08\" class=\"cq-display-alias\"></span>W. R. Dolbier Jr、F. Tian、J.-X. Duan、Q.-Y. Chen：Preparation and Use of a New Difluorocarbene Reagent. Trimethylsilyl 2-Fluorosulfonyl-2,2-difluoroacetate: n-Butyl 2,2-Difluorocyclopropanecarboxylate。2003，Organic Syntheses 80：172–176。DOI 10.15227/orgsyn.080.0172。B段记分离量与收率，附注11记核查样品的残留起始物。<a href=\"https://orgsyn.org/demo.aspx?prep=v80p0172\">期刊网页版全文</a> · <a href=\"https://www.orgsyn.org/Content/pdfs/procedures/v80p0172.pdf\">官方 PDF</a></li>\n    <li id=\"ref-cq-h18\"><span id=\"a06-study-source-cq-h18\" class=\"cq-display-alias\"></span>Xiang-Shu Fei、Wei-Sheng Tian、Kai Ding、Yun Wang、Qing-Yun Chen：New, convenient route for trifluoromethylation of steroidal molecules。2010，Organic Syntheses 87：126–136。DOI 10.15227/orgsyn.087.0126。第126页列提交者及核查者，第128页B段载首批重结晶及母液回收结果，附注9记核查时的溶剂调整。<a href=\"https://orgsyn.org/demo.aspx?prep=v87p0126\">期刊网页版全文</a> · <a href=\"https://www.orgsyn.org/Content/pdfs/procedures/v87p0126.pdf\">官方 PDF",
+      "new": "pubmed.ncbi.nlm.nih.gov/10814377/\">PubMed 所载原作者摘要</a>记丙烯酸正丁酯实例的 73%。</li>\n    <li id=\"ref-cq-r08\"><span id=\"a06-study-source-cq-r08\" class=\"cq-display-alias\"></span>W. R. Dolbier Jr、F. Tian、J.-X. Duan、Q.-Y. Chen：Preparation and Use of a New Difluorocarbene Reagent. Trimethylsilyl 2-Fluorosulfonyl-2,2-difluoroacetate: n-Butyl 2,2-Difluorocyclopropanecarboxylate。2003，Organic Syntheses 80：172–176。DOI 10.15227/orgsyn.080.0172。B段记分离量与收率，附注11记核查样品的残留起始物。<a href=\"https://www.orgsyn.org/demo.aspx?prep=v80p0172\">期刊网页版全文</a> · <a href=\"https://www.orgsyn.org/Content/pdfs/procedures/v80p0172.pdf\">官方 PDF</a></li>\n    <li id=\"ref-cq-h18\"><span id=\"a06-study-source-cq-h18\" class=\"cq-display-alias\"></span>Xiang-Shu Fei、Wei-Sheng Tian、Kai Ding、Yun Wang、Qing-Yun Chen：New, convenient route for trifluoromethylation of steroidal molecules。2010，Organic Syntheses 87：126–136。DOI 10.15227/orgsyn.087.0126。第126页列提交者及核查者，第128页B段载首批重结晶及母液回收结果，附注9记核查时的溶剂调整。<a href=\"https://www.orgsyn.org/demo.aspx?prep=v87p0126\">期刊网页版全文</a> · <a href=\"https://www.orgsyn.org/Content/pdfs/procedures/v87p0126.pdf#page=3\">第 128 页 B 段（PDF 第 3 页）"
+    },
+    {
+      "old": "Xue Li、Yuxin Rao等，含Stefano Passerini与Shan Fang：<a href=\"https://publikationen.bibliothek.kit.edu/1000197061\">同名化学实体用于锂金属电池电解液添加剂</a>。2026，ACS Applied Materials &amp; Interfaces 18(35),47565–47577。 DOI 10.1021/acsami.6c07324。</li>\n    <li id=\"ref-a06-steroid1998\">Xiang-Shu Fei、Wei-Sheng Tian、Qing-Yun Chen：New, convenient route for trifluoromethylation of steroidal molecules。1998，Journal of the Chemical Society, Perkin Transactions 1, 1139–1142。 DOI 10.1039/A706552C。<a href=\"https://search.crossref.org/?from_ui=yes&amp;q=10.1039/A706552C\">Crossref题录</a></li>\n    <li id=\"ref-a06-porphyrins2005\">Chao Liu、Qing-Yun Chen：2005年卟啉定点三氟甲基化论文。European Journal of Organic Chemistry，2005(17)：3680–3686。表2列四个β位取代实例。 DOI 10.1002/ejoc.200500027。<a href=\"https://search.crossref.org/?from_ui=yes&amp;q=10.1002/ejoc.200500027\">Crossref题录</a></li>\n    <li id=\"ref-a06-cu2016\">Gang Zhao、Hao Wu、Zhiwei Xiao、Qing-Yun Chen、Chao Liu：含氟铜盐用于卤代芳烃三氟甲基化。2016，RSC Advances 6, 50250–50254。 DOI 10.1039/C6RA09011G。<a href=\"https://pdfs.semanticscholar.org/6d7c/bcf5ac28620da2497bd7b009b618d0e884b5.pdf\">开放获取原文 PDF（Semantic Scholar）",
+      "new": "<a href=\"../../achievements/citations/extensions/index.html#battery\">跨界应用档案 · Li 等报道的甲酯电解液添加剂</a>。2026 年，原文简称 MDFSA，研究的是同一甲酯在锂金属电池中的用途。DOI 10.1021/acsami.6c07324。</li>\n    <li id=\"ref-a06-steroid1998\">Xiang-Shu Fei、Wei-Sheng Tian、Qing-Yun Chen：New, convenient route for trifluoromethylation of steroidal molecules。1998，Journal of the Chemical Society, Perkin Transactions 1, 1139–1142。 DOI 10.1039/A706552C。<a href=\"https://pubs.rsc.org/en/content/articlelanding/1998/p1/a706552c\">RSC 期刊入口</a></li>\n    <li id=\"ref-a06-porphyrins2005\">Chao Liu、Qing-Yun Chen：2005年卟啉定点三氟甲基化论文。European Journal of Organic Chemistry，2005(17)：3680–3686。表2列四个β位取代实例。 DOI 10.1002/ejoc.200500027。<a href=\"https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/ejoc.200500027\">Wiley 期刊入口</a></li>\n    <li id=\"ref-a06-cu2016\">Gang Zhao、Hao Wu、Zhiwei Xiao、Qing-Yun Chen、Chao Liu：含氟铜盐用于卤代芳烃三氟甲基化。2016，RSC Advances 6, 50250–50254。 DOI 10.1039/C6RA09011G。<a href=\"https://pubs.rsc.org/en/content/articlehtml/2016/ra/c6ra09011g\">RSC 期刊原文"
+    },
+    {
+      "old": "api.crossref.org/works/10.1016/S0040-4020(01)80011-9\">Crossref题录（JSON）",
+      "new": "pubs.rsc.org/ja/content/forwardlinks?doi=10.1039%2Fc39890000705\">RSC 原作施引索引"
+    },
+    {
+      "old": "目录编号为Aldrich 390755和TCI F0311，CAS号为680-15-9",
+      "new": " CAS 号为 680-15-9。<a href=\"https://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?sid=87570085\">PubChem 分子与目录登记</a> · <a href=\"https://www.tcichemicals.com/assets/brochure-pdfs/Brochure_R5051_E.pdf#page=8\">TCI F0311（目录第 8 页）</a>，Aldrich 编号 390755"
+    },
+    {
+      "old": "",
+      "new": "import chen_reagent_topic_publication as chen_reagent_topic\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (chen_reagent_topic, chen_reagent_topic.V209_ADDITIONS)"
+    }
+  ]
+}

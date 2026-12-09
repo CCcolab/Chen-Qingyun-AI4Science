@@ -164,6 +164,7 @@ import f53_continuity_mobile_publication as f53_continuity_mobile
 import f53_section_evidence_publication as f53_section_evidence
 import f53_schemes_publication as f53_schemes
 import f53_workorder_completion_publication as f53_workorder_completion
+import chen_reagent_topic_publication as chen_reagent_topic
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -387,7 +388,8 @@ def _previous(root):
                  (f53_continuity_mobile, f53_continuity_mobile.V205_ADDITIONS),
                  (f53_section_evidence, f53_section_evidence.V206_ADDITIONS),
                  (f53_schemes, f53_schemes.V207_ADDITIONS),
-                 (f53_workorder_completion, f53_workorder_completion.V208_ADDITIONS))
+                 (f53_workorder_completion, f53_workorder_completion.V208_ADDITIONS),
+                 (chen_reagent_topic, chen_reagent_topic.V209_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
