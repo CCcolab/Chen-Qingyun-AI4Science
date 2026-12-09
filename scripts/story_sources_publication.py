@@ -170,6 +170,7 @@ import chen_reagent_schemes_publication as chen_reagent_schemes
 import chen_reagent_impact_evidence_publication as chen_reagent_impact_evidence
 import set_topic_refinement_publication as set_topic_refinement
 import set_topic_evidence_publication as set_topic_evidence
+import set_schemes_publication as set_schemes
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -399,7 +400,8 @@ def _previous(root):
                  (chen_reagent_schemes, chen_reagent_schemes.V211_ADDITIONS),
                  (chen_reagent_impact_evidence, chen_reagent_impact_evidence.V212_ADDITIONS),
                  (set_topic_refinement, set_topic_refinement.V213_ADDITIONS),
-                 (set_topic_evidence, set_topic_evidence.V214_ADDITIONS))
+                 (set_topic_evidence, set_topic_evidence.V214_ADDITIONS),
+                 (set_schemes, set_schemes.V215_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

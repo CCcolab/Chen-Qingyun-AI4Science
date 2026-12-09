@@ -1,0 +1,127 @@
+{
+  "schema_version": "216.0",
+  "presentation_id": "PLATFORM-SET-SCHEMES-20261209-v216",
+  "publication_kind": "set_schemes",
+  "previous_presentation_commit": "b4c8a06b530d7526dafccebacdfe6e73a1a7aa24",
+  "changed_html_paths": [
+    "topics/single-electron-transfer/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v215.json",
+    "sha256": "e23e7e74156cce95826e41a7497a173698c79a474df1399a5c9e6a815f4e6e81",
+    "presentation_id": "PLATFORM-SET-TOPIC-EVIDENCE-20261209-v215"
+  },
+  "change_reason": "嵌入两张单电子转移图解，校正站内副本的文献归属与机理措辞，支持点击放大与手机横滑。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "assets/set_scheme1_mechanism_and_initiators.svg",
+      "sha256": "ce64de9cb954470a57ac88056b985656dc405822ac00f6620b767c02e1f80cc1",
+      "bytes": 19171
+    },
+    {
+      "path": "assets/set_scheme2_ccl_activation_and_hcfc.svg",
+      "sha256": "26946269275451f4216cf8465c4b1a8261b63679d2826d61211edfa96a085bb7",
+      "bytes": 17967
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "6da124063159a1c4520d1091a816c6cc61bad8e6ff22d9255d64463077dfb9d3",
+      "old_bytes": 47764,
+      "new_sha256": "7de064daa877f9f9f402d124061f1abbd1430761451162ccd45bb436ae11e09e",
+      "new_bytes": 53157,
+      "edits": [
+        {
+          "old_offset": 9098,
+          "replacement": 0
+        },
+        {
+          "old_offset": 9630,
+          "replacement": 1
+        },
+        {
+          "old_offset": 10424,
+          "replacement": 2
+        },
+        {
+          "old_offset": 10695,
+          "replacement": 3
+        },
+        {
+          "old_offset": 15155,
+          "replacement": 4
+        },
+        {
+          "old_offset": 24788,
+          "replacement": 5
+        },
+        {
+          "old_offset": 47671,
+          "replacement": 6
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "c265bd29580177382cbed508dba70ed2a0647ac63c1b989b7e3272d9d3db1872",
+      "old_bytes": 32243,
+      "new_sha256": "f7d4881a993d38957564f29a30b07e594f2e6cde4bc8f38441619bb880c45ea2",
+      "new_bytes": 32349,
+      "edits": [
+        {
+          "old_offset": 11073,
+          "replacement": 7
+        },
+        {
+          "old_offset": 27259,
+          "replacement": 8
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": ".a07-scheme { margin: 1rem 0; border: 1px solid var(--line); border-radius: 8px; }\n.a07-scheme-preview { display: block; padding: .5rem; text-align: right; }\n.a07-scheme img, .a07-scheme-dialog img { display: block; width: 100%; height: auto; }\n.a07-scheme figcaption { padding: .5rem .75rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; overflow-wrap: anywhere; }\n.a07-scheme-preview span, .a07-scheme-close { display: inline-block; padding: .25rem .75rem; border: 1px solid #b9cfc4; border-radius: 1rem; background: #fffefa; color: var(--accent); font: inherit; font-size: .9rem; font-weight: 600; }\n.a07-scheme-preview span { margin-top: .35rem; }\n.a07-scheme-close { cursor: pointer; }\n.a07-scheme-preview:hover span, .a07-scheme-close:hover { background: #edf4ee; }\n.a07-scheme-dialog { width: min(74rem, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem); padding: .75rem; border: 1px solid #cfe0d4; border-radius: 12px; background: #fffefa; color: var(--ink); }\n.a07-scheme-dialog::backdrop { background: #102f30b8; }\n.a07-scheme-dialog-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .75rem; }\n.a07-scheme-dialog-heading h2 { margin: 0; font-size: 1.05rem; line-height: 1.4; }\n.a07-scheme-dialog-view { overflow: auto; max-height: 72dvh; overscroll-behavior: contain; }\n.a07-scheme-dialog-view img { min-width: 1120px; }\n.a07-scheme-dialog-hint { display: none; margin: .35rem 0; color: var(--muted); font-size: .85rem; }\n.a07-scheme-dialog-view:focus-visible, .a07-scheme-close:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }\n@media (max-width: 74rem) { .a07-scheme-dialog-hint { display: block; } }\n"
+    },
+    {
+      "old": "从这一疑问出发，用抑制、自由基关环及金属价态对照研究氟烷基如何成键，并把低价金属、亲核试剂、氧化剂和光照用于不同反应。这项研究获 1989 年度国家自然科学奖二等奖。后续工作进一步让部分反应较困难的含氟氯代物直接参与成键",
+      "new": "用抑制、自由基关环、捕获及金属价态对照，系统研究不同条件下的氟烷基成键。该研究获 1989 年度国家自然科学奖二等奖，陈庆云排名第一。后续工作以两套互补体系让特定含氟氯代物参与成键，并通过选择不同的金属体系，使同一种氯代原料转化为两种不同的产物"
+    },
+    {
+      "old": "低价金属和氧化剂促成烯烃加成，亲核试剂用于构建 C–S 键，光照使全氟烷基可以接到氨基吡啶环上",
+      "new": "从低价金属、亲核试剂、氧化剂到光照，研究组把引发方式与具体成键对应起来。1992、1993 年的光反应研究在 2026 年被卤键光化学论文回引"
+    },
+    {
+      "old": "在特定含氟氯代物上，连二亚硫酸钠体系实现与烯烃、炔烃和富电子芳烃成键，零价镍体系又扩展到",
+      "new": "1999 年用连二亚硫酸钠与 DMSO 使特定含氟氯代物与烯烃、炔烃成键。2001 年用零价镍体系拓展至"
+    },
+    {
+      "old": "",
+      "new": "  <figure class=\"a07-scheme\" id=\"a07-scheme1\">\n    <a class=\"a07-scheme-preview\" href=\"../../assets/set_scheme1_mechanism_and_initiators.svg\" data-title=\"图 1 · 溶剂效应与四类单电子转移引发体系\" aria-label=\"放大图解：图 1 溶剂效应与四类单电子转移引发体系\">\n      <img src=\"../../assets/set_scheme1_mechanism_and_initiators.svg\" width=\"1120\" height=\"554\" loading=\"lazy\" alt=\"溶剂对照和自由基探针的结果，以及低价金属、亲核试剂、氧化剂和光照四类引发体系。\">\n      <span aria-hidden=\"true\">放大图解</span>\n    </a>\n    <figcaption><strong>图 1　溶剂效应与四类单电子转移引发体系。</strong> 1985 年铜体系的抑制、关环及捕获实验是作者判断反应途径的依据。图中叔胺与碘代物的卤键示意对应 2019 年研究。<a href=\"#ref-a07-solvent-olefin1985\">铜体系原刊</a> · <a href=\"#ref-a07-su2019-hydroxytrifluoromethylation\">2019 年光反应</a></figcaption>\n  </figure>\n"
+    },
+    {
+      "old": "",
+      "new": "  <figure class=\"a07-scheme\" id=\"a07-scheme2\">\n    <a class=\"a07-scheme-preview\" href=\"../../assets/set_scheme2_ccl_activation_and_hcfc.svg\" data-title=\"图 2 · C–Cl 键活化与含氟氯代原料的选择性转化\" aria-label=\"放大图解：图 2 C–Cl 键活化与含氟氯代原料的选择性转化\">\n      <img src=\"../../assets/set_scheme2_ccl_activation_and_hcfc.svg\" width=\"1120\" height=\"556\" loading=\"lazy\" alt=\"对比 1999 年连二亚硫酸钠与 2001 年零价镍两套成键体系，并概述含氟氯代原料的选择性转化。\">\n      <span aria-hidden=\"true\">放大图解</span>\n    </a>\n    <figcaption><strong>图 2　C–Cl 键活化与含氟氯代原料的选择性转化。</strong> 1999 年表 4 的加成产物比例与 2001 年实例 3aa 的分离收率分别按各自原刊著录。企业试验及受控物质背景见后文。<a href=\"#ref-cq-r06\">1999 年原作</a> · <a href=\"#ref-heritage-s07\">2001 年原作</a> · <a href=\"#record-ccl-activation\">氯代原料转化</a></figcaption>\n  </figure>\n"
+    },
+    {
+      "old": "",
+      "new": "<dialog class=\"a07-scheme-dialog\" id=\"a07-scheme-modal\" aria-labelledby=\"a07-scheme-modal-title\">\n  <div class=\"a07-scheme-dialog-heading\">\n    <h2 id=\"a07-scheme-modal-title\">放大的图解</h2>\n    <form method=\"dialog\"><button class=\"a07-scheme-close\" type=\"submit\" autofocus>关闭图解</button></form>\n  </div>\n  <p class=\"a07-scheme-dialog-hint\">左右滑动查看全图</p>\n  <div class=\"a07-scheme-dialog-view\" role=\"region\" aria-labelledby=\"a07-scheme-modal-title\" tabindex=\"0\"></div>\n</dialog>\n<script>\n  (() => {\n    const modal = document.getElementById('a07-scheme-modal');\n    if (typeof modal.showModal !== 'function') return;\n    const title = document.getElementById('a07-scheme-modal-title');\n    const viewport = modal.querySelector('.a07-scheme-dialog-view');\n    let opener;\n\n    for (const preview of document.querySelectorAll('.a07-scheme-preview')) {\n      preview.setAttribute('aria-haspopup', 'dialog');\n      preview.setAttribute('aria-controls', modal.id);\n      preview.addEventListener('click', event => {\n        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;\n        event.preventDefault();\n        opener = preview;\n        title.textContent = preview.dataset.title;\n        const image = preview.querySelector('img').cloneNode();\n        image.removeAttribute('loading');\n        viewport.replaceChildren(image);\n        modal.showModal();\n        viewport.scrollTo(0, 0);\n      });\n    }\n    modal.addEventListener('close', () => opener.focus({preventScroll: true}));\n  })();\n</script>\n"
+    },
+    {
+      "old": "",
+      "new": "import set_schemes_publication as set_schemes\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (set_schemes, set_schemes.V215_ADDITIONS)"
+    }
+  ]
+}

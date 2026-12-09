@@ -118,6 +118,23 @@
 .a07-context-note summary { color: var(--accent); font-weight: 600; cursor: pointer; }
 header .cq-journey-nav { gap: .5rem; }
 header .cq-journey-link { padding: .35rem .55rem; border: 1px solid #769994; border-radius: 6px; }
+.a07-scheme { margin: 1rem 0; border: 1px solid var(--line); border-radius: 8px; }
+.a07-scheme-preview { display: block; padding: .5rem; text-align: right; }
+.a07-scheme img, .a07-scheme-dialog img { display: block; width: 100%; height: auto; }
+.a07-scheme figcaption { padding: .5rem .75rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; overflow-wrap: anywhere; }
+.a07-scheme-preview span, .a07-scheme-close { display: inline-block; padding: .25rem .75rem; border: 1px solid #b9cfc4; border-radius: 1rem; background: #fffefa; color: var(--accent); font: inherit; font-size: .9rem; font-weight: 600; }
+.a07-scheme-preview span { margin-top: .35rem; }
+.a07-scheme-close { cursor: pointer; }
+.a07-scheme-preview:hover span, .a07-scheme-close:hover { background: #edf4ee; }
+.a07-scheme-dialog { width: min(74rem, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem); padding: .75rem; border: 1px solid #cfe0d4; border-radius: 12px; background: #fffefa; color: var(--ink); }
+.a07-scheme-dialog::backdrop { background: #102f30b8; }
+.a07-scheme-dialog-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .75rem; }
+.a07-scheme-dialog-heading h2 { margin: 0; font-size: 1.05rem; line-height: 1.4; }
+.a07-scheme-dialog-view { overflow: auto; max-height: 72dvh; overscroll-behavior: contain; }
+.a07-scheme-dialog-view img { min-width: 1120px; }
+.a07-scheme-dialog-hint { display: none; margin: .35rem 0; color: var(--muted); font-size: .85rem; }
+.a07-scheme-dialog-view:focus-visible, .a07-scheme-close:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+@media (max-width: 74rem) { .a07-scheme-dialog-hint { display: block; } }
 @media (max-width: 600px) {
   .a07-table table { font-size: .9rem; }
   .a07-table th, .a07-table td { padding: .45rem; overflow-wrap: anywhere; }
@@ -126,7 +143,7 @@ header .cq-journey-link { padding: .35rem .55rem; border: 1px solid #769994; bor
 </style>
 <section class="cq-achievement-overview" id="a07-contributions" aria-labelledby="a07-contributions-title">
   <h2 id="a07-contributions-title">单电子转移反应：从溶剂效应到成键方法</h2>
-  <p class="cq-achievement-lede">更换溶剂后，同一类含氟底物为什么会给出不同产物？陈庆云与合作者从这一疑问出发，用抑制、自由基关环及金属价态对照研究氟烷基如何成键，并把低价金属、亲核试剂、氧化剂和光照用于不同反应。这项研究获 1989 年度国家自然科学奖二等奖。后续工作进一步让部分反应较困难的含氟氯代物直接参与成键。</p>
+  <p class="cq-achievement-lede">更换溶剂后，同一类含氟底物为什么会给出不同产物？陈庆云与合作者用抑制、自由基关环、捕获及金属价态对照，系统研究不同条件下的氟烷基成键。该研究获 1989 年度国家自然科学奖二等奖，陈庆云排名第一。后续工作以两套互补体系让特定含氟氯代物参与成键，并通过选择不同的金属体系，使同一种氯代原料转化为两种不同的产物。</p>
   <nav class="cq-achievement-grid" aria-label="四项核心成就">
     <article>
       <h3><a href="#topic-single-electron-transfer">从溶剂效应追问反应途径</a></h3>
@@ -134,11 +151,11 @@ header .cq-journey-link { padding: .35rem .55rem; border: 1px solid #769994; bor
     </article>
     <article>
       <h3><a href="#a07-initiation-systems">用不同引发方式发展氟烷基化</a></h3>
-      <p>低价金属和氧化剂促成烯烃加成，亲核试剂用于构建 C–S 键，光照使全氟烷基可以接到氨基吡啶环上。</p>
+      <p>从低价金属、亲核试剂、氧化剂到光照，研究组把引发方式与具体成键对应起来。1992、1993 年的光反应研究在 2026 年被卤键光化学论文回引。</p>
     </article>
     <article>
       <h3><a href="#a07-representative-study">让特定含氟氯代物参与成键</a></h3>
-      <p>在特定含氟氯代物上，连二亚硫酸钠体系实现与烯烃、炔烃和富电子芳烃成键，零价镍体系又扩展到部分缺电子烯烃。</p>
+      <p>1999 年用连二亚硫酸钠与 DMSO 使特定含氟氯代物与烯烃、炔烃成键。2001 年用零价镍体系拓展至部分缺电子烯烃。</p>
     </article>
     <article>
       <h3><a href="#record-ccl-activation">含氟氯代原料的选择性转化</a></h3>
@@ -170,6 +187,13 @@ header .cq-journey-link { padding: .35rem .55rem; border: 1px solid #769994; bor
   <p>陈庆云 2001 年回顾列举了铜、锌、镁、铁、雷尼镍及钯、铂、铑、铱的络合物等引发体系。比较金属价态、溶剂和自由基探针的结果，可以看出作者怎样判断各组反应的途径。<a href="#ref-cq-r04">2001 年回顾第 806–807 页</a></p>
   <h3 id="a07-set-synthesis">从铜参与的加成得到反式含氟烯烃</h3>
   <p>1986 年，陈庆云与杨震宇先得到氟烷基碘与乙烯基三甲基硅烷的加成物，再将加成物转化为反式含氟烯烃。乙腈中的铜体系受到抑制剂影响，碘苯捕获也未检出氟烷基铜。作者据此提出可能由单电子转移启动自由基链式反应。<a href="#ref-a07-acta1986-265">1986 年论文</a></p>
+  <figure class="a07-scheme" id="a07-scheme1">
+    <a class="a07-scheme-preview" href="../../assets/set_scheme1_mechanism_and_initiators.svg" data-title="图 1 · 溶剂效应与四类单电子转移引发体系" aria-label="放大图解：图 1 溶剂效应与四类单电子转移引发体系">
+      <img src="../../assets/set_scheme1_mechanism_and_initiators.svg" width="1120" height="554" loading="lazy" alt="溶剂对照和自由基探针的结果，以及低价金属、亲核试剂、氧化剂和光照四类引发体系。">
+      <span aria-hidden="true">放大图解</span>
+    </a>
+    <figcaption><strong>图 1　溶剂效应与四类单电子转移引发体系。</strong> 1985 年铜体系的抑制、关环及捕获实验是作者判断反应途径的依据。图中叔胺与碘代物的卤键示意对应 2019 年研究。<a href="#ref-a07-solvent-olefin1985">铜体系原刊</a> · <a href="#ref-a07-su2019-hydroxytrifluoromethylation">2019 年光反应</a></figcaption>
+  </figure>
   <div class="a07-table" role="region" tabindex="0" aria-labelledby="a07-systems-caption">
     <table>
       <caption id="a07-systems-caption">不同引发体系的合成结果、对照和机理解释</caption>
@@ -218,6 +242,13 @@ header .cq-journey-link { padding: .35rem .55rem; border: 1px solid #769994; bor
   <span id="a07-deep-reading" class="a07-anchor-alias" aria-hidden="true"></span>
   <h3 id="a07-deep-reading-title">从原刊看两种活化体系</h3>
   <span id="a07-deep-reading-figure-caption" class="a07-anchor-alias" aria-hidden="true"></span>
+  <figure class="a07-scheme" id="a07-scheme2">
+    <a class="a07-scheme-preview" href="../../assets/set_scheme2_ccl_activation_and_hcfc.svg" data-title="图 2 · C–Cl 键活化与含氟氯代原料的选择性转化" aria-label="放大图解：图 2 C–Cl 键活化与含氟氯代原料的选择性转化">
+      <img src="../../assets/set_scheme2_ccl_activation_and_hcfc.svg" width="1120" height="556" loading="lazy" alt="对比 1999 年连二亚硫酸钠与 2001 年零价镍两套成键体系，并概述含氟氯代原料的选择性转化。">
+      <span aria-hidden="true">放大图解</span>
+    </a>
+    <figcaption><strong>图 2　C–Cl 键活化与含氟氯代原料的选择性转化。</strong> 1999 年表 4 的加成产物比例与 2001 年实例 3aa 的分离收率分别按各自原刊著录。企业试验及受控物质背景见后文。<a href="#ref-cq-r06">1999 年原作</a> · <a href="#ref-heritage-s07">2001 年原作</a> · <a href="#record-ccl-activation">氯代原料转化</a></figcaption>
+  </figure>
   <div class="a07-table" role="region" tabindex="0" aria-labelledby="a07-deep-reading-table-caption">
     <table>
       <caption id="a07-deep-reading-table-caption">1999 年与 2001 年的代表性实验</caption>
@@ -343,6 +374,40 @@ header .cq-journey-link { padding: .35rem .55rem; border: 1px solid #769994; bor
 </section>
 <nav class="cq-journey-nav" aria-label="页末阅读导航"><a href="../../index.html">返回平台首页</a> · <a href="../../achievements/index.html#line-a07">返回成果汇总</a> · <a href="../index.html">返回专题索引</a> · <a href="#a07-contributions"><span aria-hidden="true">↑ </span>返回本页概览</a></nav>
 </main>
+<dialog class="a07-scheme-dialog" id="a07-scheme-modal" aria-labelledby="a07-scheme-modal-title">
+  <div class="a07-scheme-dialog-heading">
+    <h2 id="a07-scheme-modal-title">放大的图解</h2>
+    <form method="dialog"><button class="a07-scheme-close" type="submit" autofocus>关闭图解</button></form>
+  </div>
+  <p class="a07-scheme-dialog-hint">左右滑动查看全图</p>
+  <div class="a07-scheme-dialog-view" role="region" aria-labelledby="a07-scheme-modal-title" tabindex="0"></div>
+</dialog>
+<script>
+  (() => {
+    const modal = document.getElementById('a07-scheme-modal');
+    if (typeof modal.showModal !== 'function') return;
+    const title = document.getElementById('a07-scheme-modal-title');
+    const viewport = modal.querySelector('.a07-scheme-dialog-view');
+    let opener;
+
+    for (const preview of document.querySelectorAll('.a07-scheme-preview')) {
+      preview.setAttribute('aria-haspopup', 'dialog');
+      preview.setAttribute('aria-controls', modal.id);
+      preview.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        opener = preview;
+        title.textContent = preview.dataset.title;
+        const image = preview.querySelector('img').cloneNode();
+        image.removeAttribute('loading');
+        viewport.replaceChildren(image);
+        modal.showModal();
+        viewport.scrollTo(0, 0);
+      });
+    }
+    modal.addEventListener('close', () => opener.focus({preventScroll: true}));
+  })();
+</script>
 <footer class="wrap">陈庆云院士的科研成就与学术传承</footer>
 </body>
 </html>
