@@ -1,0 +1,342 @@
+{
+  "schema_version": "209.0",
+  "presentation_id": "PLATFORM-F53-WORKORDER-COMPLETION-20261209-v209",
+  "publication_kind": "f53_workorder_completion",
+  "previous_presentation_commit": "8444afb0bc70c29f1cb665fe1f549200751e9ebd",
+  "changed_html_paths": [
+    "index.html",
+    "topics/f53/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v208.json",
+    "sha256": "3d11d02b291031ce26ea418a317c5e93a5f47f5c33665f2740123c89f09a0c75",
+    "presentation_id": "PLATFORM-F53-VERIFIED-SCHEMES-20261208-v208"
+  },
+  "change_reason": "补齐F-53工单的署名、工艺考辨和首页入口，保留表4数据与原始矢量图。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "820ae74f05b9a2fdc1d03c3f3c5fb67e165f83b17b2da31ba40e61069835683a",
+      "old_bytes": 354314,
+      "new_sha256": "2b520db8a6dc770e257b305e281b5bdd8884043e551daf789f7f7d40f29cf129",
+      "new_bytes": 354322,
+      "edits": [
+        {
+          "old_offset": 58911,
+          "replacement": 0
+        },
+        {
+          "old_offset": 59434,
+          "replacement": 1
+        },
+        {
+          "old_offset": 61888,
+          "replacement": 2
+        },
+        {
+          "old_offset": 63888,
+          "replacement": 3
+        },
+        {
+          "old_offset": 65883,
+          "replacement": 4
+        },
+        {
+          "old_offset": 153454,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "37bf81eaee87958914c1e629bb88855555c5ea889060b7f9dac504bf6a52a0e3",
+      "old_bytes": 58590,
+      "new_sha256": "f263323af1372a2c0cb852c5cd2c20919c9dca1d3fe91ca7059fdf7e19878eae",
+      "new_bytes": 63521,
+      "edits": [
+        {
+          "old_offset": 5236,
+          "replacement": 6
+        },
+        {
+          "old_offset": 9903,
+          "replacement": 7
+        },
+        {
+          "old_offset": 10651,
+          "replacement": 8
+        },
+        {
+          "old_offset": 11428,
+          "replacement": 9
+        },
+        {
+          "old_offset": 11801,
+          "replacement": 10
+        },
+        {
+          "old_offset": 12167,
+          "replacement": 11
+        },
+        {
+          "old_offset": 12542,
+          "replacement": 12
+        },
+        {
+          "old_offset": 13170,
+          "replacement": 13
+        },
+        {
+          "old_offset": 13238,
+          "replacement": 14
+        },
+        {
+          "old_offset": 13610,
+          "replacement": 15
+        },
+        {
+          "old_offset": 14743,
+          "replacement": 16
+        },
+        {
+          "old_offset": 16152,
+          "replacement": 17
+        },
+        {
+          "old_offset": 16649,
+          "replacement": 18
+        },
+        {
+          "old_offset": 17466,
+          "replacement": 19
+        },
+        {
+          "old_offset": 18397,
+          "replacement": 20
+        },
+        {
+          "old_offset": 20357,
+          "replacement": 21
+        },
+        {
+          "old_offset": 20969,
+          "replacement": 22
+        },
+        {
+          "old_offset": 22145,
+          "replacement": 23
+        },
+        {
+          "old_offset": 23006,
+          "replacement": 24
+        },
+        {
+          "old_offset": 24117,
+          "replacement": 25
+        },
+        {
+          "old_offset": 25369,
+          "replacement": 26
+        },
+        {
+          "old_offset": 27428,
+          "replacement": 27
+        },
+        {
+          "old_offset": 28296,
+          "replacement": 28
+        },
+        {
+          "old_offset": 30516,
+          "replacement": 29
+        },
+        {
+          "old_offset": 31557,
+          "replacement": 30
+        },
+        {
+          "old_offset": 33999,
+          "replacement": 31
+        },
+        {
+          "old_offset": 50998,
+          "replacement": 32
+        },
+        {
+          "old_offset": 57436,
+          "replacement": 33
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "bebfac00cd3fe77287745acb9b86bbd2c90b9dbaefbf3b1c14f9cc696a344143",
+      "old_bytes": 31221,
+      "new_sha256": "f6dff7439d9e8c7fc5407513da4dfc560c104eb4bdb014a4181f86e2b973e87d",
+      "new_bytes": 31379,
+      "edits": [
+        {
+          "old_offset": 10611,
+          "replacement": 34
+        },
+        {
+          "old_offset": 26237,
+          "replacement": 35
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "实验厂、电镀厂等协作研制 F-53，1979 年完成扩大试验。1982 年展览资料记载实验厂年产能力 2 吨，全国有 985 个使用单位，未逐批注明产品结构。同年合作项目获国家发明奖三等奖，陈庆云排名第二。2013 年，研究者",
+      "new": "上海有机所实验厂、上海光明电镀厂等协作研制 F-53，1979 年完成扩大试验。1982 年展览资料记载实验厂年产能力 2 吨，全国有 985 个使用单位，未逐批注明产品结构。同年合作项目获国家发明奖三等奖，陈庆云排名第二。2013 年，清华大学环境学院黄俊团队等"
+    },
+    {
+      "old": "设计含醚键的新型抑雾剂</a></li>\n          <li><a href=\"topics/f53/index.html#a04-scale-up\">从实验室样品到工厂试制</a></li>\n          <li><a href=\"topics/f53/index.html#a04-application\">近千个单位采用 F-53</a></li>\n          <li><a href=\"topics/f53/index.html#a04-science\">合成新方法带动基础",
+      "new": "含醚分子设计</a></li>\n          <li><a href=\"topics/f53/index.html#a04-scale-up\">厂所扩试</a></li>\n          <li><a href=\"topics/f53/index.html#a04-application\">镀槽应用与推广</a></li>\n          <li><a href=\"topics/f53/index.html#a04-science\">“上海氟”"
+    },
+    {
+      "old": "1958 专利与 1989 原刊</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#ref-cq-r07\">2000 TFDA 论文",
+      "new": "专利与 1989 原刊</a></li>\n          <li><a href=\"topics/chen-reagent/index.html#ref-cq-r07\">TFDA 原刊"
+    },
+    {
+      "old": "1984 年溶剂效应</a></li>\n          <li><a href=\"topics/single-electron-transfer/index.html#ref-cq-r06\">1999 年 C–Cl 键活化</a></li>\n          <li><a href=\"topics/single-electron-transfer/index.html#ref-heritage-s07\">2001 年",
+      "new": "溶剂效应</a></li>\n          <li><a href=\"topics/single-electron-transfer/index.html#ref-cq-r06\">C–Cl 键活化</a></li>\n          <li><a href=\"topics/single-electron-transfer/index.html#ref-heritage-s07\">"
+    },
+    {
+      "old": "2003 年直接氟烷基化</a></li>\n          <li><a href=\"topics/fluoroporphyrins/index.html#ref-cq-h19\">2005 年定点取代</a></li>\n          <li><a href=\"topics/fluoroporphyrins/index.html#ref-cq-r10\">2007 年异卟啉单晶</a></li>\n          <li><a href=\"achievements/citations/international/index.html#reddy-anand-2017\">2017 年",
+      "new": "直接氟烷基化</a></li>\n          <li><a href=\"topics/fluoroporphyrins/index.html#ref-cq-h19\">定点三氟甲基化</a></li>\n          <li><a href=\"topics/fluoroporphyrins/index.html#ref-cq-r10\">20π 异卟啉单晶</a></li>\n          <li><a href=\"achievements/citations/international/index.html#reddy-anand-2017\">"
+    },
+    {
+      "old": "",
+      "new": "，副产物和液相工艺经验延伸至制冷剂研究"
+    },
+    {
+      "old": "设计含醚键的新型抑雾剂</a>\n  <a class=\"cq-journey-link\" href=\"#a04-scale-up\">从实验室样品到工厂试制</a>\n  <a class=\"cq-journey-link\" href=\"#a04-application\">近千个单位采用 F-53</a>\n  <a class=\"cq-journey-link\" href=\"#a04-science\">合成新方法带动基础",
+      "new": "非电解调聚与含醚分子设计</a>\n  <a class=\"cq-journey-link\" href=\"#a04-scale-up\">四氟乙烯管道进釜与厂所扩试</a>\n  <a class=\"cq-journey-link\" href=\"#a04-application\">强氧化镀槽应用与千家推广</a>\n  <a class=\"cq-journey-link\" href=\"#a04-science\">工业路线带动“上海氟”"
+    },
+    {
+      "old": "",
+      "new": "  .a04-audit-note { margin: .8rem 0; padding: .5rem .75rem; border: 1px solid var(--line); border-radius: 6px; background: #f6f8f4; color: var(--muted); font-size: .92rem; }\n  .a04-audit-note > summary { color: var(--accent); font-weight: 600; cursor: pointer; }\n  .a04-audit-note > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }\n"
+    },
+    {
+      "old": "中国自主研制的含醚键铬雾抑制剂</h2>\n    <p>1975年，应上海市电镀行业的要求，上海有机所全氟磺酸组着手研制用于减轻车间铬酸雾的抑雾剂。研究组利用离子交换膜研究积累的含氟原料，建立了含醚磺酸盐的制备路线，并与实验厂、电镀厂合作试制和推广 F-53。研制中的中间体和副产物后来用于有机氟基础研究，也为后续制冷剂研究提供了原料和液相工艺经验。2013年，研究者报告了工业含氯产品 <a href=\"#a04-historical-perspective-title\">F-53B 的环境检出与降解性</a>。<a href=\"#ref-s1\">研制缘起",
+      "new": "绕开电解氟化、自主创制的含醚键铬雾抑制剂</h2>\n    <p>1975年，应上海市电镀行业减轻铬酸雾的要求，陈庆云带领上海有机所研究组探索五条制备路线。他们利用离子交换膜研究积累的含氟原料，以四氟乙烷-β-磺内酯和四氟乙烯经开环、调聚制得含醚中间体，开发了适用于强酸、强氧化镀铬液的 F-53，并与实验厂、电镀厂协作试制推广。含氟中间体、副产物和液相工艺经验也用于后续基础研究及制冷剂研制。<a href=\"#a04-book-design\">研制缘起</a> · <a href=\"#a04-historical-perspective\">工业含氯产品 F-53B 的环境研究"
+    },
+    {
+      "old": "设计含醚键的新型抑雾剂</a></h3>\n      <p>研究组在氟碳链中引入醚氧，以调聚延长碳链，建立了含醚键抑雾剂的制备路线。改用末端换氯并回用一氯化碘，降低了制备成本。1979年原刊比较了全氟端与末端含氯钾盐",
+      "new": "非电解调聚与含醚分子设计</a></h3>\n      <p>研究组经开环、调聚构筑定域含醚的直链骨架。链末换氯保留另一端磺酰氟，回收的一氯化碘可回用于前段。1979年原刊比较了两种链末结构"
+    },
+    {
+      "old": "从实验室样品到工厂试制</a></h3>\n      <p>试制时，实验厂顾子恺等工程人员用管道向高压反应釜供给四氟乙烯。1979年，厂所合作通过扩大试验验证了路线的工业可行性。1982年展览资料记载，实验厂具备年产2吨的",
+      "new": "四氟乙烯管道进釜与厂所扩试</a></h3>\n      <p>上海有机所实验厂顾子恺等在试制时用管道将四氟乙烯送入高压反应釜。据陈庆云回忆，这在国内属先例。1979年完成扩大试验，1982年展览资料记载实验厂具备年产2吨"
+    },
+    {
+      "old": "近千个单位采用 F-53</a></h3>\n      <p>F-53降低镀液表面张力，从镀槽液面减少铬雾逸出。经电镀厂试用后逐步推广，1982年展览资料记载全国已有985个使用单位。同年，合作项目获国家发明奖三等奖",
+      "new": "强氧化镀槽应用与千家推广</a></h3>\n      <p>F-53 降低镀液表面张力，抑制铬雾逸出。1982年展览资料记载全国已有985个使用单位。同年，合作项目获国家发明奖三等奖（陈庆云排名第二）"
+    },
+    {
+      "old": "合成新方法带动基础研究</a></h3>\n      <p>1979年原刊报告了含醚磺酰氟的合成方法，并据副产物推测二氟卡宾的生成。含碘中间体用于1981年发现的亚磺化脱卤反应，路线原料四氟乙烷-β-磺内酯后来也用于研究二氟卡宾前体",
+      "new": "工业路线带动“上海氟”研究</a></h3>\n      <p>1979年原刊据副产物推断二氟卡宾的生成。原料和中间体延伸至亚磺化脱卤、单电子转移、陈试剂与制冷剂研究。同年，陈庆云赴美并在杜邦、3M 等单位介绍 F-53 研究"
+    },
+    {
+      "old": "设计含醚键的新型抑雾剂",
+      "new": "非电解调聚与含醚分子设计"
+    },
+    {
+      "old": "应上海市电镀行业减轻铬酸雾的需要，陈庆云提出利用所里研制离子交换膜时积累的含氟原料，探索含醚抑雾剂。<a href=\"#ref-s1\">上海有机所纪念册</a> · <a href=\"#a04-book-design\">《氟缘笃志：陈庆云传》第49–51页",
+      "new": "当时进口含氟抑雾剂价格高，采购也困难。应上海市电镀行业减轻铬酸雾的需要，研究组利用所里研制离子交换膜时积累的含氟原料，探索含醚抑雾剂。<a href=\"#ref-s1\">上海有机所纪念册</a> · <a href=\"#a04-book-design\">《氟缘笃志：陈庆云传》第49–51页</a></p>\n  <p>硬铬镀槽的铬酸溶液酸性强、氧化性强，抑雾剂须在其中保持稳定。既有镀铬工艺利用全氟辛烷磺酸盐的耐受性降低镀液表面张力，以减少铬雾逸出。<a href=\"#a04-source-plating-bath\">镀铬液与抑雾剂的技术资料"
+    },
+    {
+      "old": "在3M协助下开发电镀用途，并以Zeromist名义销售，3M提供含氟表面活性剂。谈到把醚氧引入抑雾剂的氟碳链，陈庆云在访谈中说“这是我们独创的”。<a href=\"#a04-book-design\">传记第88页所引访谈</a> · <a href=\"#a04-source-3m\">Zeromist原始出处",
+      "new": " 在 3M 协助下开发全氟磺酸盐的电镀用途，以 Zeromist 名义销售，3M 提供含氟表面活性剂。电化学氟化制备这类全氟磺酸盐前体时，可能伴随碳链重排和断裂，产生支链异构体与不同链长的组分。上海有机所采用开环、调聚，所得直链骨架从磺酸盐端数起在第3位含醚氧，调聚产物有八碳、十碳等同系物。谈到把醚氧引入抑雾剂的氟碳链，陈庆云在访谈中说“这是我们独创的”。<a href=\"#a04-book-design\">传记第88页所引访谈</a> · <a href=\"#a04-source-3m\">Zeromist 原始出处</a> · <a href=\"#a04-source-ecf\">电化学氟化与调聚的路线比较</a> · <a href=\"#a04-source-1979-p315\">含醚调聚原刊"
+    },
+    {
+      "old": " 1：",
+      "new": "解：图 1 "
+    },
+    {
+      "old": "，醚氧位于氟碳链中",
+      "new": "（与图1的 <span class=\"a04-formula\">CF₃CF₂(CF₂CF₂)₂OCF₂CF₂SO₃K</span> 等价）"
+    },
+    {
+      "old": "<a href=\"#a04-book-design\">分子设计回忆",
+      "new": "后来用于替代 PFOA 的 ADONA 和 HFPO-DA 属于含氟醚羧酸及其盐，也采用了在氟碳链中引入醚氧的结构设计。含氯长链产品 F-53B 的持久性另有环境实测。<a href=\"#a04-book-design\">分子设计回忆</a> · <a href=\"#a04-source-fluoroether-alternatives\">含氟醚羧酸资料</a> · <a href=\"#a04-historical-perspective\">F-53B 的环境研究"
+    },
+    {
+      "old": "据陈庆云回忆，链末换氯意在降低成本。原刊第319页记载可定量回收一氯化碘或三氯化碘",
+      "new": "链末换氯将碳–碘键变为碳–氯键，保留另一端可用于水解的磺酰氟。原刊第319页记载可定量回收一氯化碘或三氯化碘。陈庆云回忆，换氯意在降低成本，回收的一氯化碘可用于前段反应"
+    },
+    {
+      "old": "  <p id=\"a04-yield-check\">原刊记投料29克（0.04 mol）、分离产物23克、收率81.4%及色谱纯度100%。按所列氯代产物的摩尔质量约634.6 g/mol和1:1物质的量关系换算，理论产物约25.4克，23克相当于约90.6%，与原刊数值相差约9.2个百分点。原刊未说明81.4%的计算口径，差异原因待核。<a href=\"#a04-source-1979-p323\">原刊实验记载</a></p>\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "  <details class=\"a04-audit-note\">\n    <summary>实验数据与原刊口径考辨</summary>\n    <p id=\"a04-yield-check\">原刊记投料29克（0.04 mol）、分离产物23克、收率81.4%及色谱纯度100%。按所列氯代产物的摩尔质量约634.6 g/mol和1:1物质的量关系换算，理论产物约25.4克，23克相当于约90.6%，与原刊数值相差约9.2个百分点。原刊未说明81.4%的计算口径，差异原因待核。<a href=\"#a04-source-1979-p323\">原刊实验记载</a></p>\n    <p>已对照印刷第320页（PDF第6页）。原刊表4的表头为「水溶液浓度（%）」，表面张力单位为「达因/厘米」，测定温度为24.5 °C。<a href=\"#a04-source-1979-table4\">原刊表4出处</a></p>\n  </details>\n"
+    },
+    {
+      "old": "从实验室样品到工厂试制",
+      "new": "四氟乙烯管道进釜与厂所扩试"
+    },
+    {
+      "old": "p id=\"a04-authorship\">上海有机所档案著录1977年论文的三家合作单位，传记第116页年表亦记三单位合作。1979年原刊引用这篇论文时署为「中国科学院上海有机化学研究所全氟磺酸组」。1977年原刊首页署名待核。<a href=\"#a04-source-1977\">机构档案著录</a> · <a href=\"#a04-source-1979-p323\">1979年原刊引文与致谢</a></p",
+      "new": "details class=\"a04-audit-note\" id=\"a04-authorship\">\n    <summary>1977年原刊署名考辨</summary>\n    <p>上海有机所档案著录1977年论文的三家合作单位，传记第116页年表亦记三单位合作。1979年原刊引用这篇论文时署为「中国科学院上海有机化学研究所全氟磺酸组」。1977年原刊首页署名待核。<a href=\"#a04-source-1977\">机构档案著录</a> · <a href=\"#a04-source-1979-p323\">1979年原刊引文与致谢</a></p>\n  </details"
+    },
+    {
+      "old": "近千个单位采用 F-53",
+      "new": "强氧化镀槽应用与千家推广"
+    },
+    {
+      "old": "span class=\"a04-anchor-alias\" id=\"a04-award-attribution\" aria-hidden=\"true\"></span>\n  <p id=\"a04-award-cas-record\">传记第53页和图5-3作「抑铬雾剂F-53及其制备」，第116页年表作「抑铬雾剂F-53的研制」，两处均记1982年10月。<a href=\"#a04-source-national-award\">证书与授奖公告</a></p>\n  <p><strong>另见中国科学院奖项记录。</strong>《黄维垣院士90华诞志庆集》成果表记「新型铬雾抑制剂F-53」获1980年中国科学院重大科技成果一等奖。陈庆云2001年回顾提及「中国科学院科技进步一等奖」，该奖的年份、正式奖名及完成人仍需核对原始授奖档案。<a href=\"#a04-source-cas-award-variant\">两处记录与出处</a></p",
+      "new": "details class=\"a04-audit-note\" id=\"a04-award-attribution\">\n    <summary>项目名称与中国科学院奖项记录考辨</summary>\n    <p>传记第53页和图5-3作「抑铬雾剂F-53及其制备」，第116页年表作「抑铬雾剂F-53的研制」，两处均记1982年10月。<a href=\"#a04-source-national-award\">证书与授奖公告</a></p>\n    <p id=\"a04-award-cas-record\"><strong>中国科学院奖项记录。</strong>《黄维垣院士90华诞志庆集》成果表记「新型铬雾抑制剂F-53」获1980年中国科学院重大科技成果一等奖。陈庆云2001年回顾提及「中国科学院科技进步一等奖」，该奖的年份、正式奖名及完成人仍需核对原始授奖档案。<a href=\"#a04-source-cas-award-variant\">两处记录与出处</a></p>\n  </details"
+    },
+    {
+      "old": "在镀槽内降低镀液表面张力，减少飞沫逸出。<a href=\"#a04-book-field\">《氟缘笃志：陈庆云传》图注和年表</a>记载，陈庆云于1981年在上海光明电镀厂参加现场测试。同一张现场照片在<a href=\"#a04-source-cas-field\">传记与中国科学院转载报道</a>中标作1981年，在<a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/sgjy/tnull_6866349.html\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所「时光剪影」</a>中标作1982年秋，拍摄年份待进一步核对。<a href=\"#a04-source-cas-field\">《中国科学报》后来回顾</a>，1982年上海电镀厂使用F-53的镀槽液面浮起一层微小泡沫。</p>\n  <p id=\"a04-1982-reported-figures\">1982年《人民日报》报道称，采用F-53可使铬雾逸出量“降低一千倍”、铬酸用量节约20%以上，并提到当时工厂的净化装置变化。报道未列具体工况。后来项目奖励审批材料也记录了工人劳动条件的改善。<a href=\"#a04-source-1982\">同期报道的铬雾段落</a></p>\n  <p id=\"a04-clip-caption\"><strong>同期报道的节能测算。</strong> 按每使用1吨F-53计，报道估算可节电1,800万度，电费和铬酸费合计节约344万元。报道未列测定工况。</p",
+      "new": " 在镀槽内降低镀液表面张力，减少飞沫逸出。<a href=\"#a04-book-field\">《氟缘笃志：陈庆云传》图注和年表</a>记载，陈庆云于1981年在上海光明电镀厂参加现场测试。<a href=\"#a04-source-cas-field\">《中国科学报》后来回顾</a>，1982年上海电镀厂使用 F-53 的镀槽液面浮起一层微小泡沫。项目奖励审批材料也记录了工人劳动条件的改善。</p>\n  <details class=\"a04-audit-note\">\n    <summary>现场照片的拍摄年份考辨</summary>\n    <p>同一张现场照片在<a href=\"#a04-source-cas-field\">传记与中国科学院转载报道</a>中标作1981年，在<a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/sgjy/tnull_6866349.html\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所「时光剪影」</a>中标作1982年秋，拍摄年份待进一步核对。</p>\n  </details>\n  <p>同期报道记载了抑雾和节约原料的效果，未列具体工况。</p>\n  <details class=\"a04-audit-note\">\n    <summary>1982年报道的抑雾与节能测算口径</summary>\n    <p id=\"a04-1982-reported-figures\">1982年《人民日报》报道称，采用F-53可使铬雾逸出量“降低一千倍”、铬酸用量节约20%以上，并提到当时工厂的净化装置变化。报道未列具体工况。<a href=\"#a04-source-1982\">同期报道的铬雾段落</a></p>\n    <p id=\"a04-clip-caption\"><strong>同期报道的节能测算。</strong> 按每使用1吨F-53计，报道估算可节电1,800万度，电费和铬酸费合计节约344万元。报道未列测定工况。</p>\n  </details"
+    },
+    {
+      "old": "合成新方法带动基础",
+      "new": "工业路线带动“上海氟”"
+    },
+    {
+      "old": " 2：",
+      "new": "解：图 2 "
+    },
+    {
+      "old": "",
+      "new": "    <li><strong>制冷剂与水相氟化研究。</strong> 研制 F-53 所得的含碘副产物用于制备 F-115，团队再将 F-115 与 F-22 配成 F-502。F-53 试制积累的液相经验也为 HFC-134a 工艺探索及后续高温水介质研究提供了线索。<a href=\"#a04-refrigerant-connections\">两条联系及史料</a> · <a href=\"../refrigerants/index.html#a05-research-continuity\">制冷剂专题</a></li>\n"
+    },
+    {
+      "old": "陈庆云随中国氟化学代表团参加美国化学会第四次冬季氟化学会议，并到杜邦、3M等单位介绍 F-53 研究",
+      "new": "1979年中美建交伊始，陈庆云随中国氟化学代表团赴美，参加美国化学会第四次冬季氟化学会议。访问期间，他在杜邦、3M 等单位介绍中国自主研制的含醚抑雾剂。报告介绍的含醚调聚路线，与 3M 制备全氟磺酸盐前体的电化学氟化路线有别"
+    },
+    {
+      "old": "Wang等在温州电镀园区废水及瓯江排口附近地表水中检出含氯 F-53B，受测样品在28天筛查中未达到易生物降解判据。论文所测八碳结构与<a href=\"#a04-table4-chlorinated\">1979年原刊表4第二行</a>相同。后续文献转引了<a href=\"#a04-source-1976\">1976年《材料保护》的 F-53 研制与应用题录</a>，当时试用批次的结构仍需查原刊和生产档案。<a href=\"#ref-cq-r12\">2013年环境研究</a></p>\n  <p>2015年，Ruan",
+      "new": "清华大学环境学院黄俊团队（第一作者 Siwen Wang）与挪威水研究所在温州电镀园区废水及瓯江排口附近地表水中检出含氯 F-53B，受测样品在28天筛查中未达到易生物降解判据。论文所测八碳结构与<a href=\"#a04-table4-chlorinated\">1979年原刊表4第二行</a>相同。后续文献转引了<a href=\"#a04-source-1976\">1976年《材料保护》的 F-53 研制与应用题录</a>，当时试用批次的结构仍需查原刊和生产档案。<a href=\"#ref-cq-r12\">2013年环境研究</a></p>\n  <p>2015年，中国科学院生态环境研究中心阮挺、江桂斌"
+    },
+    {
+      "old": "ref-cq-r12\">Siwen Wang等。<a href=\"https://hero.epa.gov/reference/2850951/\" target=\"_blank\" rel=\"noopener noreferrer\">2013年F-53B环境研究摘要（美国环保署文献库）</a>。<i>Environmental Science &amp; Technology</i>，47(18)：10163–10170。结构见第10164页表1，商品化回顾见第10163页，温州采样与降解筛查见第10167–10169页。DOI 10.1021/es401525n。</li>\n    <li id=\"a04-source-niva-2017\">挪威水研究所（NIVA）。<a href=\"https://www.niva.no/en/news/chinese-pfos-alternative-overlooked-for-30-years\" target=\"_blank\" rel=\"noopener noreferrer\">First Report of a Chinese PFOS Alternative Overlooked for 30 Years</a>。2017年12月22日。报道所涉对象为含氯F-53B，原研究见<a href=\"#ref-cq-r12\">Wang等2013年论文</a>。</li>\n    <li id=\"a04-source-ruan-2015\">Ting Ruan",
+      "new": "a04-source-ecf\">Robert C. Buck 等。<a href=\"https://onlinelibrary.wiley.com/doi/10.1002/ieam.258\" target=\"_blank\" rel=\"noopener noreferrer\"><i lang=\"en\">Perfluoroalkyl and polyfluoroalkyl substances in the environment: Terminology, classification, and origins</i></a>。<i>Integr. Environ. Assess. Manag.</i> 2011，7(4)：513–541。「Manufacturing Processes」一节比较电化学氟化与调聚。DOI 10.1002/ieam.258。</li>\n    <li id=\"a04-source-plating-bath\">北欧部长理事会报告。<a href=\"https://backend.orbit.dtu.dk/ws/files/56198991/Per%20and%20polyfluorinated%20substances%20in%20the%20Nordic%20Countries.pdf#page=37\" target=\"_blank\" rel=\"noopener noreferrer\"><i lang=\"en\">Per- and polyfluorinated substances in the Nordic Countries</i> 第6.4.2节（PDF第37页）</a>，2013年，说明硬铬镀液的氧化性及 PFOS 类抑雾剂的耐受性。</li>\n    <li id=\"a04-source-fluoroether-alternatives\">美国环保署。<a href=\"https://www.epa.gov/system/files/documents/2021-09/multi-industry-pfas-study_preliminary-2021-report_508_2021.09.08.pdf#page=21\" target=\"_blank\" rel=\"noopener noreferrer\"><i lang=\"en\">Multi-Industry Per- and Polyfluoroalkyl Substances (PFAS) Study</i>（PDF第21页）</a>，2021年，说明 HFPO-DA 和 ADONA 用于替代氟聚合物生产中的 PFOA。</li>\n    <li id=\"ref-cq-r12\">Siwen Wang, Jun Huang* 等。<a href=\"https://hero.epa.gov/reference/2850951/\" target=\"_blank\" rel=\"noopener noreferrer\">2013年F-53B环境研究摘要（美国环保署文献库）</a>。<i>Environmental Science &amp; Technology</i>，47(18)：10163–10170。结构见第10164页表1，商品化回顾见第10163页，温州采样与降解筛查见第10167–10169页。DOI 10.1021/es401525n。</li>\n    <li id=\"a04-source-niva-2017\">挪威水研究所（NIVA）。<a href=\"https://www.niva.no/en/news/chinese-pfos-alternative-overlooked-for-30-years\" target=\"_blank\" rel=\"noopener noreferrer\">First Report of a Chinese PFOS Alternative Overlooked for 30 Years</a>。2017年12月22日。报道所涉对象为含氯 F-53B，原研究见<a href=\"#ref-cq-r12\">2013年环境研究论文</a>。</li>\n    <li id=\"a04-source-ruan-2015\">Ting Ruan "
+    },
+    {
+      "old": "",
+      "new": "  function revealA04AuditNote() {\n    const target = document.getElementById(location.hash.slice(1));\n    const note = target?.closest('details.a04-audit-note');\n    if (note && !note.open) {\n      note.open = true;\n      target.scrollIntoView();\n    }\n  }\n  window.addEventListener('hashchange', revealA04AuditNote);\n  revealA04AuditNote();\n\n"
+    },
+    {
+      "old": "",
+      "new": "import f53_workorder_completion_publication as f53_workorder_completion\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_workorder_completion, f53_workorder_completion.V208_ADDITIONS)"
+    }
+  ]
+}
