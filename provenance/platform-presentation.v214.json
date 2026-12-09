@@ -1,0 +1,358 @@
+{
+  "schema_version": "214.0",
+  "presentation_id": "PLATFORM-SET-TOPIC-REFINEMENT-20261209-v214",
+  "publication_kind": "set_topic_refinement",
+  "previous_presentation_commit": "50de3825fd818b46b128f381eeecc98b331da65a",
+  "changed_html_paths": [
+    "index.html",
+    "topics/single-electron-transfer/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v213.json",
+    "sha256": "b740a4e29ae7a2e92967a9ff172899954410bb19d190a79120fbfd5f041753c5",
+    "presentation_id": "PLATFORM-CHEN-REAGENT-IMPACT-EVIDENCE-20261209-v213"
+  },
+  "change_reason": "将单电子转移的原刊对照、光化学引证与后续应用归入四章，精简首页文字卡与专题导航并保留旧锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "cdc7a1a82527b0ae2e470ef57f7321bed79ce215bfff1ba16f5f27f2e6acba5a",
+      "old_bytes": 353139,
+      "new_sha256": "675d8294d8c7766d772b351d8c16e18c54252c465aa657d8f05a02ac706ebd43",
+      "new_bytes": 352349,
+      "edits": [
+        {
+          "old_offset": 62274,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "445b79e424100233b993ee6777e561bdb10d9b340fd6dccf564e7a7cbc5f82d8",
+      "old_bytes": 43025,
+      "new_sha256": "25d3503524320a6e9e6d79b73ea65cb4b76577e2d48ec70e60ea85fa417de6cc",
+      "new_bytes": 43214,
+      "edits": [
+        {
+          "old_offset": 146,
+          "replacement": 1
+        },
+        {
+          "old_offset": 6364,
+          "replacement": 2
+        },
+        {
+          "old_offset": 6657,
+          "replacement": 3
+        },
+        {
+          "old_offset": 6966,
+          "replacement": 4
+        },
+        {
+          "old_offset": 8696,
+          "replacement": 5
+        },
+        {
+          "old_offset": 8952,
+          "replacement": 6
+        },
+        {
+          "old_offset": 9212,
+          "replacement": 7
+        },
+        {
+          "old_offset": 9391,
+          "replacement": 8
+        },
+        {
+          "old_offset": 9635,
+          "replacement": 9
+        },
+        {
+          "old_offset": 10385,
+          "replacement": 10
+        },
+        {
+          "old_offset": 10798,
+          "replacement": 11
+        },
+        {
+          "old_offset": 11149,
+          "replacement": 12
+        },
+        {
+          "old_offset": 11551,
+          "replacement": 13
+        },
+        {
+          "old_offset": 12513,
+          "replacement": 14
+        },
+        {
+          "old_offset": 13140,
+          "replacement": 15
+        },
+        {
+          "old_offset": 13593,
+          "replacement": 16
+        },
+        {
+          "old_offset": 15125,
+          "replacement": 17
+        },
+        {
+          "old_offset": 15756,
+          "replacement": 18
+        },
+        {
+          "old_offset": 15903,
+          "replacement": 19
+        },
+        {
+          "old_offset": 17407,
+          "replacement": 20
+        },
+        {
+          "old_offset": 18835,
+          "replacement": 21
+        },
+        {
+          "old_offset": 19641,
+          "replacement": 22
+        },
+        {
+          "old_offset": 20589,
+          "replacement": 23
+        },
+        {
+          "old_offset": 21099,
+          "replacement": 24
+        },
+        {
+          "old_offset": 21417,
+          "replacement": 25
+        },
+        {
+          "old_offset": 22258,
+          "replacement": 26
+        },
+        {
+          "old_offset": 23231,
+          "replacement": 27
+        },
+        {
+          "old_offset": 24377,
+          "replacement": 28
+        },
+        {
+          "old_offset": 25713,
+          "replacement": 29
+        },
+        {
+          "old_offset": 29819,
+          "replacement": 30
+        },
+        {
+          "old_offset": 31583,
+          "replacement": 31
+        },
+        {
+          "old_offset": 33078,
+          "replacement": 32
+        },
+        {
+          "old_offset": 36317,
+          "replacement": 33
+        },
+        {
+          "old_offset": 40367,
+          "replacement": 34
+        },
+        {
+          "old_offset": 40623,
+          "replacement": 35
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "231d78ba21c1dafe0e1256c06c85d553420b39d654cd599efb74fcd69f1c14f2",
+      "old_bytes": 31967,
+      "new_sha256": "29944490c8d2b84066549fc4c0f1977290ddea75ffce6b1390aeae9705ee99ab",
+      "new_bytes": 32109,
+      "edits": [
+        {
+          "old_offset": 10949,
+          "replacement": 36
+        },
+        {
+          "old_offset": 26983,
+          "replacement": 37
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "        <p><strong>成键拓展。</strong>1999 年，龙正宇、陈庆云用连二亚硫酸钠与二甲基亚砜，使特定全氟或多氟烷基氯代物与烯烃、炔烃成键。2001 年，黄小庭、陈庆云报道零价镍催化体系，适用对象包括部分缺电子烯烃。</p>\n        <ul class=\"major-achievement-links\">\n          <li><a href=\"topics/single-electron-transfer/index.html#ref-a07-acta1984-906\">溶剂效应</a></li>\n          <li><a href=\"topics/single-electron-transfer/index.html#ref-cq-r06\">C–Cl 键活化</a></li>\n          <li><a href=\"topics/single-electron-transfer/index.html#ref-heritage-s07\">零价镍体系</a></li>\n          <li><a href=\"achievements/citations/awards/index.html#award-set-national-1989\">1989 年度获奖</a></li>\n        </ul>\n",
+      "new": ""
+    },
+    {
+      "old": "A07（单电子转移与 C–Cl 键活化）：单电子转移反应与氟烷基化方法｜陈庆云院士的科研成就与学术传承</title",
+      "new": "单电子转移反应与 C–Cl 键活化｜陈庆云院士的科研成就与学术传承</title>\n<meta name=\"description\" content=\"陈庆云与合作者从碘苯氟烷基化的溶剂效应出发，用对照实验研究单电子转移，发展含氟氯代物的 C–Cl 键活化与选择性转化。\""
+    },
+    {
+      "old": " A07（单电子转移与 C–Cl 键活化）</a> <span aria-hidden=\"true\">·</span> <a href=\"../../topics",
+      "new": "：单电子转移与 C–Cl 键活化</a> · <a href=\".."
+    },
+    {
+      "old": "span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"../../achievements/index.html#heritage-inventory\">九条成果线</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span",
+      "new": "a class=\"cq-journey-link\" href=\"../../index.html#achievement-lines-preview\">完整科研脉络</a"
+    },
+    {
+      "old": "span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#topic-single-electron-transfer\">从溶剂效应追问反应途径</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a07-initiation-systems\">用不同引发方式发展氟烷基化</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a07-representative-study\">让特定含氟氯代物参与成键</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#record-ccl-activation\">含氟氯代原料的选择性转化</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a07-deep-reading\">原刊精读</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a07-recent-citations\">历史贡献与研究延续</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a07-ai-collation\">AI辅助资料整理",
+      "new": "a class=\"cq-journey-link\" href=\"#topic-single-electron-transfer\">溶剂效应与机理</a>\n  <a class=\"cq-journey-link\" href=\"#a07-initiation-systems\">引发体系与成键</a>\n  <a class=\"cq-journey-link\" href=\"#a07-representative-study\">C–Cl 键活化</a>\n  <a class=\"cq-journey-link\" href=\"#record-ccl-activation\">含氟氯代原料转化</a>\n  <a class=\"cq-journey-link\" href=\"#public-references\">参考资料"
+    },
+    {
+      "old": "",
+      "new": ".a07-anchor-alias, "
+    },
+    {
+      "old": "min-width: 36rem",
+      "new": "table-layout: fixed"
+    },
+    {
+      "old": "",
+      "new": ".a07-table tr > :first-child { width: 22%; }\n"
+    },
+    {
+      "old": "",
+      "new": ".a07-context-note { margin: .85rem 0; padding: .6rem .75rem; border: 1px solid var(--line); border-radius: 6px; background: #f6f8f4; }\n.a07-context-note summary { color: var(--accent); font-weight: 600; cursor: pointer; }\nheader .cq-journey-nav { gap: .5rem; }\nheader .cq-journey-link { padding: .35rem .55rem; border: 1px solid #769994; border-radius: 6px; }\n@media (max-width: 600px) {\n  .a07-table table { font-size: .9rem; }\n  .a07-table th, .a07-table td { padding: .45rem; overflow-wrap: anywhere; }\n  .a07-table tr > :first-child { width: 36%; }\n}\n"
+    },
+    {
+      "old": "当经典亲核取代难以把氟烷基接到目标分子上，能否先让含氟卤代物接受一个电子，再由生成的自由基成键？陈庆云与合作者从更换溶剂后产物发生变化的现象出发，系统探索了这条思路。他们比较不同引发条件与实验现象，把对反应起点的研究变成了多种氟烷基化方法。陈庆云主持的“氟化学中单电子转移反应的研究”获1989年度国家自然科学奖二等奖。后续工作把原料范围扩展到一些原本难以参与成键的含氟氯代物",
+      "new": "更换溶剂后，同一类含氟底物为什么会给出不同产物？陈庆云与合作者从这一疑问出发，用抑制、自由基关环及金属价态对照研究氟烷基如何成键，并把低价金属、亲核试剂、氧化剂和光照用于不同反应。这项研究获 1989 年度国家自然科学奖二等奖。后续工作进一步让部分反应较困难的含氟氯代物直接参与成键"
+    },
+    {
+      "old": "陈亚雄发现换溶剂会改变反应结果。陈庆云让他先重复实验，再一起追查原因。两人与黄维垣于1984年发表溶剂效应研究。</p>\n      <p class=\"cq-achievement-note\">用溶剂和对照实验研究成键从何开始",
+      "new": "1984 年报道碘苯氟烷基化的溶剂效应。随后在铜参与的反应中，用抑制和捕获实验区分不同溶剂下的反应线索"
+    },
+    {
+      "old": "开辟烯烃加成途径，亲核试剂用于制备含硫取代产物，光照使全氟烷基可以接到吡啶环上。</p>\n      <p class=\"cq-achievement-note\">四类引发体系的产物、对照和作者解释",
+      "new": "促成烯烃加成，亲核试剂用于构建 C–S 键，光照使全氟烷基可以接到氨基吡啶环上"
+    },
+    {
+      "old": "龙正宇与陈庆云把连二亚硫酸钠体系用于烯烃、炔烃和富电子芳环。黄小庭与陈庆云发展的零价镍体系扩大了可参与反应的烯烃范围。</p>\n      <p class=\"cq-achievement-note\">溶剂对照、产物谱图和后续催化方法",
+      "new": "在特定含氟氯代物上，连二亚硫酸钠体系实现与烯烃、炔烃和富电子芳烃成键，零价镍体系又扩展到部分缺电子烯烃"
+    },
+    {
+      "old": "唐小军与陈庆云让同一种氢氯氟烃在镍、铜体系中生成不同产物。陈庆云与曹海萍则以较易取得的全氟氯代物为起点，制备后续合成所需的全氟烷基碘。</p>\n      <p class=\"cq-achievement-note\">受控原料的实验转化、专利路线与含氟稠环",
+      "new": "同一种氢氯氟烃可在镍、铜体系中走向不同产物。全氟氯代物还可转化为后续合成所需的全氟烷基碘"
+    },
+    {
+      "old": "年，陈庆云、陈亚雄和黄维垣共同发表了溶剂对碘苯氟烷基化的影响。这个发现使溶剂成为解释产物如何生成的一个实验变量。<a href=\"#ref-a07-acta1984-906\">1984年论文",
+      "new": " 年，陈庆云、陈亚雄和黄维垣发表碘苯氟烷基化的溶剂效应研究。产物随溶剂变化，为检验反应途径提供了对照。<a href=\"#ref-a07-acta1984-906\">1984 年原刊题录</a> · <a href=\"#a07-source-book\">传记记述"
+    },
+    {
+      "old": "年，陈庆云与杨震宇报告，在乙酸酐体系中观察到符合自由基途径的捕获反应和苯乙烯聚合现象。改用二甲基亚砜（DMSO）时，作者提出反应可能经过氟烷基铜中间体。同一研究中的介质对照显示，解释反应路径要与具体条件和实验现象对应。<a href=\"#ref-a07-acta1985-1073\">1985年",
+      "new": " 年，陈庆云与杨震宇在铜参与的加成实验中发现，乙酸酐等介质下自由基抑制剂明显阻碍反应，二烯丙基醚可关环。换成二甲基亚砜（DMSO）后，抑制剂影响减弱，研究者用碘苯捕获得到支持氟烷基铜中间体的线索。同期芳烃研究也观察到溶剂差异。两类证据帮助作者按条件判断反应途径。<a href=\"#ref-a07-solvent-olefin1985\">烯烃加成对照</a> · <a href=\"#ref-a07-acta1985-1073\">芳烃反应"
+    },
+    {
+      "old": "研究积累的含氟原料为后续基础研究提供了材料。黄维垣小组发展脱卤亚磺化，即把含氟卤代物转成相应的亚磺酸盐。<a href=\"#ref-a07-deiodosulfination1981\">1981年论文</a>署名为黄炳南、黄维垣和胡昌明。胡昌明小组还研究了氧化还原引发。陈庆云小组从低价金属切入，进而将亲核试剂、氧化剂和光照列入研究。他们用产物、捕获和抑制等实验寻找反应如何启动的证据，也由此拓展了氟烷基化能构建的化学键。",
+      "new": " 研制积累的含氟原料为几条基础研究路线提供了材料。黄炳南、黄维垣与胡昌明于 1981 年报道脱碘亚磺化，胡昌明团队另有氧化还原引发研究。陈庆云团队从低价金属切入，再考察亲核试剂、氧化剂和光照。<a href=\"#ref-a07-deiodosulfination1981\">1981 年论文</a> · <a href=\"#ref-cq-r04\">陈庆云 2001 年回顾</a>"
+    },
+    {
+      "old": "年，陈庆云与杨震宇得到氟烷基碘与乙烯基三甲基硅烷的加成物，进一步制得反式含氟烯烃。铜体系中加入自由基抑制剂后反应受抑，用碘苯也未捕获到氟烷基铜中间体。作者据此提出可能由单电子转移引发自由基链反应。<a href=\"#ref-a07-acta1986-265\">1986",
+      "new": " 年，陈庆云与杨震宇先得到氟烷基碘与乙烯基三甲基硅烷的加成物，再将加成物转化为反式含氟烯烃。乙腈中的铜体系受到抑制剂影响，碘苯捕获也未检出氟烷基铜。作者据此提出可能由单电子转移启动自由基链式反应。<a href=\"#ref-a07-acta1986-265\">1986 "
+    },
+    {
+      "old": "结果与对照</th><th scope=\"col\">原作者的机理",
+      "new": "观察与作者"
+    },
+    {
+      "old": "金属（零价钯）</a></th><td>1988年，陈庆云、杨震宇、赵成学与裘再明以零价钯促成氟烷基碘对烯烃的加成。在同样条件下，所试二价钯络合物未能引发该反应。用二烯丙基醚作探针时观察到关环产物。</td><td>提出零价钯可能向碘代物转移电子，进而引发自由基链反应。</td></tr>\n        <tr><th scope=\"row\"><a href=\"#ref-a07-nucleophile1986\">亲核试剂</a></th><td>1986年，苏德宝、陈庆云与朱蓉仙用苯硫酚钠与所试含氟碘代物、溴代物反应，得到单取代或双取代产物，由此构建碳硫键。</td><td>按底物和产物的差异讨论自由基链式亲核取代。</td></tr>\n        <tr><th scope=\"row\"><a href=\"#ref-a07-oxidant1988\">氧化剂</a></th><td>1988年，陈庆云与陈建国发现两种铅(IV)氧化剂也能引发所研究的烯烃加成。用二烯丙基醚作探针观察到四氢呋喃衍生物。</td><td>将探针的关环产物作为讨论自由基中间体的线索。</td></tr>\n        <tr><th scope=\"row\"><a href=\"#ref-a07-light1992\">光照</a></th><td>1992年，陈庆云与黎占亭把全氟烷基从碘代物引入氨基吡啶的吡啶环，提供了芳杂环成键的实例。</td><td>",
+      "new": "零价钯</a></th><td>1988 年，陈庆云、杨震宇、赵成学与裘再明报道烯烃加成的价态和探针对照。所试二价钯络合物在同条件下未引发反应，二烯丙基醚给出关环产物。作者提出零价钯转移电子后引发自由基链。</td></tr>\n        <tr><th scope=\"row\"><a href=\"#ref-a07-nucleophile1986\">亲核试剂</a></th><td>1986 年，苏德宝、陈庆云与朱蓉仙用苯硫酚钠与所试含氟碘代物、溴代物形成碳硫键，得到单取代或双取代产物。作者依底物和产物差异讨论自由基链式亲核取代。</td></tr>\n        <tr><th scope=\"row\"><a href=\"#ref-a07-oxidant1988\">氧化剂</a></th><td>1988 年，陈庆云与陈建国用四乙酸铅或二氧化铅引发烯烃加成。二烯丙基醚探针给出四氢呋喃衍生物，作者将其视作自由基中间体的线索。</td></tr>\n        <tr><th scope=\"row\"><a href=\"#ref-a07-light1992\">光照</a></th><td>1992 年，陈庆云与黎占亭用全氟烷基碘在氨基吡啶的吡啶环上成键，并"
+    },
+    {
+      "old": "",
+      "new": "  <span id=\"a07-recent-citations\" class=\"a07-anchor-alias\" aria-hidden=\"true\"></span>\n  <h3 id=\"a07-recent-citations-title\">光致电子转移的后续研究</h3>\n  <p>继 1992 年氨基吡啶的研究之后，陈庆云、黎占亭与 C.-M. Zhou 于 1993 年继续考察全氟烷基碘与苯胺、哌嗪等电子给体的络合和光致电子转移。2026 年，Sarker、Hardin 与 Rosokha 在溴代化合物与卤离子的光化学研究中，将这两篇列为早期相关工作。<a href=\"#ref-a07-light1993\">1993 年论文</a> · <a href=\"#ref-a07-sarker2026\">2026 年论文引言与引文 17、18</a></p>\n  <p>2019 年，Zhaoben Su、郭勇、陈庆云等通过可见光反应制备 β-三氟甲基醇。作者根据氟核磁观察提出三氟碘甲烷与叔胺存在卤键相互作用，并用它解释光致电子转移的可能性。<a href=\"#ref-a07-su2019-hydroxytrifluoromethylation\">2019 年原刊摘要与勘误</a></p>\n  <details id=\"a07-late-radical-studies\" class=\"a07-context-note\">\n    <summary>另两项含氟自由基合作研究</summary>\n    <p>2018 年，陈庆云与 Wengui Wang 等用含氟叔溴代物与异腈进行可见光环化，构建带三氟甲基的季碳中心。2020 年，他与 Bin He 等用钴催化三氟乙基碘与苯乙烯反应，引入三氟乙基。<a href=\"#ref-a07-wang2018-cyclization\">可见光环化论文</a> · <a href=\"#ref-a07-he2020-hydrotrifluoroethylation\">钴催化论文</a></p>\n  </details>\n"
+    },
+    {
+      "old": "年：改变溶剂，让氯代物与烯烃和炔烃加成</h3>\n  <p>据传记第71页，龙正宇与陈庆云先研究三氟乙基碘代物和溴代物，随后用二甲基亚砜（DMSO）作溶剂，在 <strong>70–80 °C</strong> 下实现了全氟烷基氯代物的脱卤亚磺化。<a href=\"#a07-source-book\">早期研究记载",
+      "new": " 年 · 用溶剂对照打开氯代物成键路线</h3>\n  <p>龙正宇与陈庆云先研究三氟乙基碘代物和溴代物的成键。传记和陈庆云参与撰写的回顾记载，更换溶剂并提高温度后，原先难以反应的氯代物也能发生脱卤亚磺化，团队随后考察了更多全氟和多氟烷基氯代物。<a href=\"#ref-a07-long1998\">1998 年论文</a> · <a href=\"#ref-a07-sulfinate2012\">2012 年回顾</a> · <a href=\"#a07-source-book\">传记第 71 页"
+    },
+    {
+      "old": "年：把成键对象扩展到富电子芳烃",
+      "new": "–2001 年 · 直接在富电子芳环上成键"
+    },
+    {
+      "old": "年：用零价镍体系扩大",
+      "new": " 年 · 用零价镍体系扩展"
+    },
+    {
+      "old": "h3 id=\"a07-solvent-followup\">2004年：",
+      "new": "span id=\"a07-deep-reading\" class=\"a07-anchor-alias\" aria-hidden=\"true\"></span>\n  <h3 id=\"a07-deep-reading-title\">从原刊看两种活化体系</h3>\n  <span id=\"a07-deep-reading-figure-caption\" class=\"a07-anchor-alias\" aria-hidden=\"true\"></span>\n  <div class=\"a07-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a07-deep-reading-table-caption\">\n    <table>\n      <caption id=\"a07-deep-reading-table-caption\">1999 年与 2001 年的代表性实验</caption>\n      <thead><tr><th scope=\"col\">原文与体系</th><th scope=\"col\">对照、结果与谱图</th></tr></thead>\n      <tbody>\n        <tr><th scope=\"row\"><a href=\"#ref-cq-r06\">1999 年<br>连二亚硫酸钠</a></th><td>原刊表 4 中，底物 1a 与 2b 在 DMSO 中的转化率为 100%（氟核磁），加成产物一栏为 80%。乙腈／水对照的两项均为 0%。另一组产物 <a href=\"https://ndownloader.figshare.com/files/5809158\">3bc 的氢谱、氟谱</a>见支持信息第 1–2 页。</td></tr>\n        <tr><th scope=\"row\"><a href=\"#ref-heritage-s07\">2001 年<br>零价镍</a></th><td>原刊第 4654 页报告烯烃加成产物 3aa 的分离收率为 72%。<a href=\"https://ndownloader.figshare.com/files/5779449\">3aa 的谱图</a>见支持信息第 1–2 页。</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <p>两篇原作都用抑制实验和二烯丙基醚关环讨论自由基的参与。1999 年作者提出由二氧化硫自由基阴离子转移电子，2001 年则提出由零价镍络合物转移电子。两项实验所用底物和收率口径各异，表中数字分别按原刊著录。<a href=\"#ref-cq-r06\">1999 年机理讨论</a> · <a href=\"#ref-heritage-s07\">2001 年机理讨论</a></p>\n  <h3 id=\"a07-solvent-followup\">2004 年 · "
+    },
+    {
+      "old": "的2004年论文摘要分别报告了两组观察。在全氟己基氯与1-辛烯的实验中，二甲基亚砜在所比较的溶剂中最合适，氯代物的转化对温度敏感。另一组全氟烷基碘的实验中，使用二甲基亚砜时，反应温度可比乙腈／水体系 <strong>低 20 °C</strong>，达到相近收率。<a href=\"#ref-a07-wu2004\">2004年论文与作者摘要</a> · <a href=\"#a07-deep-reading\">查看1999年与2001年的实验对照",
+      "new": "报告，在全氟己基氯与 1-辛烯这一组底物中，DMSO 在所比较的溶剂中表现最好，氯代物的转化对温度敏感。另一组底物是全氟烷基碘，在 DMSO 中可用比乙腈／水低 20 °C 的温度取得相近收率。<a href=\"#ref-a07-wu2004\">2004 年论文与作者摘要</a></p>\n  <h3 id=\"a07-intramolecular-cyclization\">2006 年 · 从分子间成键走向分子内环化</h3>\n  <p>曹海萍、肖吉昌与陈庆云在 2006 年论文中指出，卟啉侧链的意外环化启发了这项小分子研究。他们让末端带氯的氟烷基苯衍生物分子内关环，获得含氟稠合六元环。Baguia 与 Evano 的 2022 年综述在图式 16 连列芳环氟烷基化、卟啉侧链环化及这项小分子环化。<a href=\"#ref-a07-cyclization2006\">2006 年原文</a> · <a href=\"#ref-a07-baguia2022\">综述图式 16</a> · <a href=\"../fluoroporphyrins/index.html#a08-porphyrin-cyclization\">卟啉侧链环化"
+    },
+    {
+      "old": "年，唐小军与陈庆云用两套体系转化HCFC-133a。零价镍体系得到1,1,1-三氟乙烷（HFC-143a），零价铜体系得到偏二氟乙烯，这是制备含氟聚合物的一种单体。作者提出，铜体系得到烯烃，可能是碳–氯键断裂生成的自由基再从一价铜中间体接受一个电子，随后发生消除反应。<a href=\"#ref-a07-hcfc133a\">HCFC-133a论文</a></p>\n  <p>在另一项研究中，两人用铜介导HCFC-123与苯酚或苯硫酚类化合物偶联，分别构建碳–氧键或碳–硫键。作者发现二乙胺兼作活化剂与铜配体，并提出两种可能的自由基途径。<a href=\"#ref-a07-hcfc123\">HCFC-123论文",
+      "new": " 年，唐小军与陈庆云用两套体系转化 HCFC-133a。零价镍体系得到 1,1,1-三氟乙烷（HFC-143a），零价铜体系得到可供含氟聚合物合成的单体偏二氟乙烯。作者认为，铜体系的产物可能来自自由基再次接受电子后发生消除。两人有关从 HCFC-133a 液相制备 HFC-143a 的专利于 2010 年公开、2013 年获授权。<a href=\"#ref-a07-hcfc133a\">2012 年原刊</a> · <a href=\"#ref-a07-hfc143a-patent\">专利公开与授权</a></p>\n  <h3>从 HCFC-123 构建碳–氧键和碳–硫键</h3>\n  <p>2012 年，两人用铜介导 HCFC-123 与酚或硫酚偶联，分别得到含碳–氧键或碳–硫键的产物。2015 年的另一项研究采用连二亚硫酸钠引发 HCFC-123 与硫醇盐反应，作者结合实验与计算，提出含氟自由基同硫醇盐偶联生成的自由基阴离子是关键中间体。<a href=\"#ref-a07-hcfc123\">2012 年偶联论文</a> · <a href=\"#ref-a07-hcfc123-2015\">2015 年实验与计算"
+    },
+    {
+      "old": "专利说明书所述较易取得、价格较低的全氟烷基氯为起点制备相应碘代物。所列氯代物或溴代物先转成亚磺酸盐，再用碘和氧化剂制得碘代产物。这条路线避开了专利所比较的元素氟起始工艺。上海有机所于2005年申请专利，2006年公开，2007年获授权。授权说明书实例4报告，从全氟辛基氯制得7.2克全氟辛基碘，产率为66%。<a href=\"#a07-source-patent\">专利公开与授权记录</a>曹海萍与陈庆云于2007年发表论文，报道在同一容器中先制亚磺酸盐、再得到相应的碘代物，并将方法用于制备两端带碘的全氟烷烃。<a href=\"#ref-a07-cao2007\">2007",
+      "new": "易取得的全氟烷基氯为起点，先经亚磺酸盐转化，再制得后续合成所需的全氟烷基碘。上海有机所于 2005 年申请专利，2006 年公开，2007 年获授权。实例 4 从全氟辛基氯制得 7.2 克全氟辛基碘，产率 66%。同年论文报道了在同一容器完成两步转化，也制得两端带碘的全氟烷烃。<a href=\"#a07-source-patent\">专利实例 4</a> · <a href=\"#ref-a07-cao2007\">2007 "
+    },
+    {
+      "old": "h3>受控原料的转化与环境评价</h3>\n  <p>HCFC-123和HCFC-133a属于《蒙特利尔议定书》管控的氢氯氟烃。上述实验展示了这些受控原料可以转化为不同的含氟产物。实际工业成本与环境效益仍需结合放大运行、原料和试剂消耗、排放与产物用途评估。镍体系所得的HFC-143a也列入该议定书的附件F。<a href=\"#ref-a07-montreal\">议定书原文与物质清单</a></p>\n  <h3 id=\"a07-intramolecular-cyclization\">从卟啉中的环化发现走向小分子合成</h3>\n  <p>曹海萍、肖吉昌和陈庆云在2006年论文中指出，氟烷基卟啉的意外分子内环化启发了他们研究较简单的芳香分子。他们使带末端氯的氟烷基苯衍生物关环，得到含氟稠合六元环。这项工作在 Baguia 与 Evano 的综述图式16中列为第3式。<a href=\"#ref-a07-cyclization2006\">2006年小分子环化论文</a> · <a href=\"#ref-a07-baguia2022\">2022年综述图式16</a> · <a href=\"../fluoroporphyrins/index.html#a08-porphyrin-cyclization\">阅读A08（交叉研究与晚年拓展）中的卟啉侧链环化</a></p",
+      "new": "details class=\"a07-context-note\">\n    <summary>原料与产物的环境口径</summary>\n    <p>HCFC-123、HCFC-133a 及镍体系所得 HFC-143a 都在《蒙特利尔议定书》的有关清单中。论文实验和专利实例记录所试条件下的转化。判断工艺的整体环境影响还需要放大运行、排放和用途数据。<a href=\"#ref-a07-montreal\">议定书原文与物质清单</a></p>\n  </details"
+    },
+    {
+      "old": "<section class=\"a07-chapter\" id=\"a07-deep-reading\" aria-labelledby=\"a07-deep-reading-title\">\n  <h2 id=\"a07-deep-reading-title\">延伸阅读 · 原刊精读</h2>\n  <span id=\"a07-deep-reading-figure-caption\" class=\"a07-anchor-alias\" aria-hidden=\"true\"></span>\n  <div class=\"a07-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a07-deep-reading-table-caption\">\n    <table>\n      <caption id=\"a07-deep-reading-table-caption\">1999年与2001年论文中各自的代表性实验</caption>\n      <thead><tr><th scope=\"col\">论文与体系</th><th scope=\"col\">实验结果</th><th scope=\"col\">产物表征</th></tr></thead>\n      <tbody>\n        <tr><th scope=\"row\"><a href=\"#ref-cq-r06\">1999年，连二亚硫酸钠体系</a></th><td>表4同组底物（1a与2b）在DMSO中转化率为100%（<sup>19</sup>F核磁），表列加成产物为80%。乙腈／水对照中两项均为0%。</td><td>另一组实验的产物3bc为1,1,2,2,3,3,4,4-八氟十二烷，支持信息保留了氢谱和氟谱。</td></tr>\n        <tr><th scope=\"row\"><a href=\"#ref-heritage-s07\">2001年，零价镍体系</a></th><td>第4654页的代表性烯烃加成实验报告产物3aa的分离收率为72%。</td><td>支持信息第1–2页保留了3aa的核磁谱图。</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <h3>作者怎样解释氯代物开始反应</h3>\n  <p>两篇论文各自报告了抑制实验和二烯丙基醚的关环结果，作者据此提出全氟烷基自由基参与反应。1999年论文提出由二氧化硫自由基阴离子给出电子，当时仍有待解释溶剂为何影响反应性。2001年论文则提出由零价镍络合物给出电子。这些解释分别对应各自实验体系。<a href=\"#a07-solvent-followup\">继续阅读2004年的溶剂效应研究</a></p>\n  <p class=\"a07-return\"><a href=\"#a07-contributions\"><span aria-hidden=\"true\">↑ </span>返回本页概览</a></p>\n</section>\n\n<section class=\"a07-chapter\" id=\"a07-recent-citations\" aria-labelledby=\"a07-recent-citations-title\">\n  <h2 id=\"a07-recent-citations-title\">历史贡献与今天的认识</h2>\n  <h3 id=\"a07-late-radical-studies\">晚年的含氟自由基合作研究</h3>\n  <ul>\n    <li><strong>2018年，可见光自由基环化。</strong>Wengui Wang等与陈庆云用含三氟甲基的叔溴化物和异腈进行环化，在产物中构建带三氟甲基的季碳中心。<a href=\"#ref-a07-wang2018-cyclization\">环化论文</a></li>\n    <li><strong>2019年，烯烃羟基三氟甲基化。</strong>Zhaoben Su等与陈庆云报告可见光下用三氟碘甲烷把苯乙烯等烯烃转化为β-三氟甲基醇。作者根据氟谱观察提出存在卤键相互作用，并认为光照可能促进单电子转移。<a href=\"#ref-a07-su2019-hydroxytrifluoromethylation\">原刊摘要与勘误</a></li>\n    <li><strong>2020年，钴催化氢三氟乙基化。</strong>Bin He等与陈庆云用三氟乙基碘和苯乙烯进行自由基反应，在产物中引入三氟乙基（–CH₂CF₃）。<a href=\"#ref-a07-he2020-hydrotrifluoroethylation\">钴催化论文</a></li>\n  </ul>\n  <h3>国外同行对早期光化学的回顾</h3>\n  <p>2026年，Sarker、Hardin与Rosokha在研究卤键复合物的光化学时，回顾了较早的光致电子转移实验。他们在引言中引用陈庆云与黎占亭1992年的论文，以及陈庆云、黎占亭与C.-M. Zhou 1993年的论文，说明早期研究已报道全氟烷基碘与含氮化合物的光致电子转移。<a href=\"#ref-a07-sarker2026\">2026年论文引言与参考文献17、18</a></p>\n  <p class=\"a07-return\"><a href=\"#a07-contributions\"><span aria-hidden=\"true\">↑ </span>返回本页概览</a></p>\n</section>\n\n<section id=\"a07-ai-collation\" class=\"cq-display-ai\" aria-labelledby=\"a07-ai-title\">\n  <h2 id=\"a07-ai-title\">AI辅助资料整理</h2>\n  <p>平台借助AI整理原论文、对照实验和产物谱图，并逐步核对出处，方便读者从实验观察追溯原作者提出的解释。</p>\n  <p><a href=\"../../research/index.html#ai-a07\">查看AI辅助整理与研究 →</a></p>\n</section>\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "<span id=\"a07-ai-collation\" class=\"a07-anchor-alias\" aria-hidden=\"true\"></span>\n<span id=\"a07-ai-title\" class=\"a07-anchor-alias\" aria-hidden=\"true\"></span>\n"
+    },
+    {
+      "old": "",
+      "new": "<li id=\"ref-a07-solvent-olefin1985\">陈庆云、杨震宇。<a href=\"https://hero.epa.gov/reference/11554842/\">铜参与的全氟烷基碘与烯烃反应及溶剂对照</a>。<em>Journal of Fluorine Chemistry</em>，1985，28(4)：399–411。DOI 10.1016/S0022-1139(00)81130-6。美国环保署文献库收录作者摘要。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "<li id=\"ref-a07-light1993\">Qing-Yun Chen、Zhan-Ting Li、Cheng-Min Zhou。<a href=\"https://doi.org/10.1039/P19930002457\">全氟烷基碘与含氮电子给体的络合和光致电子转移</a>。<em>J. Chem. Soc., Perkin Trans. 1</em>，1993(20)：2457–2462。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "<li id=\"ref-a07-long1998\">龙正宇、陈庆云。<a href=\"https://doi.org/10.1016/S0040-4039(98)01906-6\">经脱卤亚磺化引发的三氟乙基化</a>。<em>Tetrahedron Letters</em>，1998，39(46)：8487–8490。</li>\n<li id=\"ref-a07-sulfinate2012\">Cheng-Pan Zhang、Qing-Yun Chen、Yong Guo、Ji-Chang Xiao、Yu-Cheng Gu。<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf\">脱卤亚磺化引发的氟烷基化综述（机构存档）</a>。<em>Chemical Society Reviews</em>，2012，41(12)：4536–4559。参见第 2.4、3.1 节。DOI 10.1039/C2CS15352A。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "<li id=\"ref-a07-hfc143a-patent\">发明人陈庆云、唐小军。通过液相法由 1,1,1-三氟-2-氯乙烷制备 1,1,1-三氟乙烷。<a href=\"https://patents.google.com/patent/CN101921170A/zh\">2010 年 12 月 22 日公开</a> · <a href=\"https://patents.google.com/patent/CN101921170B/zh\">2013 年 4 月 10 日授权公告</a>。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "<li id=\"ref-a07-hcfc123-2015\">唐小军、陈庆云。<a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0022113914003108\">连二亚硫酸钠引发 HCFC-123 与硫醇盐反应的实验和理论研究</a>。<em>Journal of Fluorine Chemistry</em>，2015，169：1–5。DOI 10.1016/j.jfluchem.2014.10.006。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "import set_topic_refinement_publication as set_topic_refinement\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (set_topic_refinement, set_topic_refinement.V213_ADDITIONS)"
+    }
+  ]
+}
