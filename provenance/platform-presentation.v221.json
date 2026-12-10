@@ -1,0 +1,102 @@
+{
+  "schema_version": "221.0",
+  "presentation_id": "PLATFORM-MAJOR-TOPICS-NAV-STYLE-20261210-v221",
+  "publication_kind": "major_topics_nav_style",
+  "previous_presentation_commit": "fb99cd53d599126afacf7a678c30c4be2c69df5c",
+  "changed_html_paths": [
+    "topics/single-electron-transfer/index.html",
+    "topics/fluoroporphyrins/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v220.json",
+    "sha256": "1b3dfebf2deb480770b3ad0c84c0064c57db0a579975b197fa9bae3d085a8e46",
+    "presentation_id": "PLATFORM-MAJOR-TOPICS-LINK-REVIEW-20261210-v220"
+  },
+  "change_reason": "统一四个主要成就专题的页首导航按钮与成果线链接样式。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "8f354e76b5c863d3034f648d195ced749c15e4d1bffefc5c33e4856926ffa016",
+      "old_bytes": 53144,
+      "new_sha256": "485a957b527b7a780d940d4cb4cd5b695081311c59e0400bdd02768238c4df52",
+      "new_bytes": 53212,
+      "edits": [
+        {
+          "old_offset": 6397,
+          "replacement": 0
+        },
+        {
+          "old_offset": 8988,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoroporphyrins/index.html",
+      "old_sha256": "c90df90080b3944bf01b245b6e7b97ca886733dc140077b9643ca5a5dd759de5",
+      "old_bytes": 46124,
+      "new_sha256": "b39dd8bb5ffb657012529682e02d3226f1b4c4da1173abc8ed24211a29509674",
+      "new_bytes": 46111,
+      "edits": [
+        {
+          "old_offset": 6254,
+          "replacement": 2
+        },
+        {
+          "old_offset": 8668,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "4704de4e1255d24dd5eb78bff7c345eb0e0cf0dc5d85b4804c03f540fa52e189",
+      "old_bytes": 32957,
+      "new_sha256": "252f0bb922a5dfa4fc120db94bde3417388da57c361ebc2ae67e99b72942ba9e",
+      "new_bytes": 33107,
+      "edits": [
+        {
+          "old_offset": 11395,
+          "replacement": 4
+        },
+        {
+          "old_offset": 27973,
+          "replacement": 5
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": " style=\"font-size:.9rem;line-height:1.8;margin:12px 0\"",
+      "new": ""
+    },
+    {
+      "old": "cq-journey-nav { gap: .5rem; }\nheader .cq-journey-link { padding: .35rem .55rem; border: 1px solid #769994",
+      "new": "reader-breadcrumbs { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 12px 0; font-size: .9rem; }\nheader .cq-reader-nav { gap: .35rem .55rem; }\nheader .cq-reader-nav a { padding: .24rem .55rem; border: 1px solid #71938b"
+    },
+    {
+      "old": " style=\"font-size:.9rem;line-height:1.8;margin:12px 0\"",
+      "new": ""
+    },
+    {
+      "old": "}\nheader .cq-journey-nav { gap: .5rem; }\nheader .cq-journey-link { padding: .35rem .55rem; border: 1px solid #769994",
+      "new": "margin: 12px 0; font-size: .9rem; }\nheader .cq-reader-nav { gap: .35rem .55rem; }\nheader .cq-reader-nav a { padding: .24rem .55rem; border: 1px solid #71938b"
+    },
+    {
+      "old": "",
+      "new": "import major_topics_nav_style_publication as major_topics_nav_style\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (major_topics_nav_style, major_topics_nav_style.V220_ADDITIONS)"
+    }
+  ]
+}
