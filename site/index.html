@@ -511,6 +511,7 @@
 .hero-portrait{width:100%;max-width:290px;margin:0 auto;padding:10px;border:1px solid #729689;background:#183d39;box-sizing:border-box}.hero-portrait-image{width:100%;aspect-ratio:861/1135;overflow:hidden;background:#edf2e8}.hero-portrait-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}.hero-portrait figcaption{padding:13px 4px 3px;text-align:center;font:18px var(--serif);color:#edf2e8;line-height:1.65;letter-spacing:.08em}.hero-portrait figcaption .portrait-lifespan{font-size:13px;line-height:1.6;margin:3px 0 5px;color:#edf2e8;white-space:nowrap}.hero-portrait figcaption small{display:block;font:11px var(--sans);letter-spacing:0;color:#bad0c0}.hero-portrait figcaption a{color:inherit;text-decoration:underline;text-underline-offset:3px}@media(max-width:720px){.hero-portrait{max-width:245px;margin:36px auto 0}}
 </style>
 <link rel="stylesheet" href="achievements/citations/record-archive.css?v=172">
+<link rel="stylesheet" href="assets/people-schemes.css">
 </head>
 <body>
 <a class="skip" href="#main">跳至正文</a>
@@ -947,6 +948,13 @@
   <div class="wrap home-biography-panel">
     <h2 id="home-biography-title">走近陈先生：生平、研究历程与学术传承</h2>
     <p class="home-biography-lede">陈庆云是我国有机氟化学的开拓者之一。他从六氟丙酮反应起步，参与含氟材料研制，又从生产和实验中提出新的化学问题。这种从观察出发、用实验追问的研究方法，也贯穿于他对学生的指导。</p>
+    <figure class="people-scheme" id="home-people-scheme1">
+  <a class="people-scheme-preview" href="assets/people_scheme1_life_and_research_arc.svg" data-title="图 1　陈庆云的生平与科研历程" aria-label="放大图解：图 1 陈庆云的生平与科研历程">
+    <img src="assets/people_scheme1_life_and_research_arc.svg" width="1120" height="560" loading="lazy" alt="按求学、留苏、上海攻关和卟啉研究四个阶段梳理陈庆云的生平，并列出主要荣誉。">
+    <span class="people-scheme-action" aria-hidden="true">放大图解</span>
+  </a>
+  <figcaption><strong>图 1　陈庆云的生平与科研历程。</strong> 四个阶段的详细年份和专题入口见<a href="#biography">下方年表</a>，授奖记录见<a href="people/index.html#a09-awards">奖励与荣誉</a>。</figcaption>
+</figure>
     <!-- HERITAGE_LIFE_BEGIN -->
     <section id="biography" class="home-biography-chronicle" aria-label="生平与研究历程">
       <span id="timeline-heading" class="home-line-alias" aria-hidden="true"></span>
@@ -1085,17 +1093,20 @@
       <div class="home-heritage-grid">
         <article class="home-heritage-card">
           <h4>人才培养与学术传承</h4>
-          <p>1984年1月获批为博士生导师，曾获中国科学院优秀研究生导师称号。他鼓励学生自主选题、讨论谱图、独立撰稿，亲自改稿，并请高年级同学带教。伯顿来信肯定了几位学生的机理理解和谱图分析训练。</p>
+          <p>1984年获批为博士生导师，曾获中国科学院优秀研究生导师称号。郭勇回忆，陈先生曾用春节的一周修改他的第二篇文稿。71岁起，陈先生与郭灿城等研究含氟卟啉，也和学生一起研读文献、讨论实验。</p>
           <p class="home-heritage-action"><a href="people/index.html#a09-representative-study">进入育人与学术传承专题 →</a></p>
         </article>
         <article class="home-heritage-card">
           <h4>学科建设与国际交流</h4>
-          <p>1993年起任《有机化学》主编，曾任 IUPAC 有机化学命名委员会中国国家代表。1979年与黄维垣、冯允恭赴美介绍 F-53 相关研究，2005年担任上海第17届国际氟化学会议主席之一。</p>
+          <p>1993年起任《有机化学》主编，曾任 IUPAC 有机化学命名委员会中国国家代表。2005年与黄维垣、蒋锡夔共同担任第17届国际氟化学会议主席。2006年，<a href="people/index.html#a09-cen-2006"><em lang="en">C&amp;EN</em> 封面专题</a>具名介绍了他和合作者的研究。</p>
           <p class="home-heritage-action"><a href="people/index.html#a09-service">进入学科服务与国际交流 →</a></p>
         </article>
       </div>
-      <nav class="home-biography-nav" aria-label="学术传承延伸阅读">
+      <nav class="home-biography-nav people-story-bar" aria-label="人物与合作故事">
         <a id="heritage-stories" href="people/stories/index.html"><strong>阅读全部人物与合作故事 →</strong></a>
+        <a href="people/stories/index.html#stories-st17">留苏师门</a>
+        <a href="people/stories/index.html#stories-st20">赴美报告 F-53</a>
+        <a href="people/stories/index.html#stories-st24">宇根山健治的贺信</a>
       </nav>
     </section>
   </div>
@@ -4306,4 +4317,13 @@
     card.append(wrap);
   });
 })();
-</script><script>(function(){function revealReading(){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch(e){return}const target=document.getElementById(id);if(!target)return;let node=target;while(node){if(node.tagName==='DETAILS')node.open=true;node=node.parentElement}if(target.matches('details.supporting-record'))target.scrollIntoView()}window.addEventListener('hashchange',revealReading);revealReading()})();</script></body></html>
+</script><script>(function(){function revealReading(){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch(e){return}const target=document.getElementById(id);if(!target)return;let node=target;while(node){if(node.tagName==='DETAILS')node.open=true;node=node.parentElement}if(target.matches('details.supporting-record'))target.scrollIntoView()}window.addEventListener('hashchange',revealReading);revealReading()})();</script><dialog class="people-scheme-dialog" id="people-scheme-modal" aria-labelledby="people-scheme-modal-title">
+  <div class="people-scheme-heading">
+    <h2 id="people-scheme-modal-title">放大的图解</h2>
+    <form method="dialog"><button class="people-scheme-close" type="submit" autofocus>关闭图解</button></form>
+  </div>
+  <p class="people-scheme-hint">左右滑动查看全图</p>
+  <div class="people-scheme-view" role="region" aria-labelledby="people-scheme-modal-title" tabindex="0"></div>
+</dialog>
+<script defer src="assets/people-schemes.js"></script>
+</body></html>

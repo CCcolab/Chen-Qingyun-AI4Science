@@ -1,0 +1,135 @@
+.people-scheme {
+  max-width: 1120px;
+  margin: 1rem auto 1.4rem;
+  overflow-wrap: anywhere;
+  border: 1px solid #d6e0d9;
+  border-radius: 8px;
+  background: #fffefa;
+}
+
+.people-scheme-preview {
+  display: block;
+  padding: .5rem;
+  text-align: right;
+}
+
+.people-scheme img,
+.people-scheme-view img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.people-scheme figcaption {
+  padding: .5rem .75rem;
+  border-top: 1px solid #d6e0d9;
+  color: #506660;
+  font-size: .9rem;
+}
+
+.people-scheme-action,
+.people-scheme-close {
+  display: inline-block;
+  padding: .25rem .75rem;
+  border: 1px solid #b9cfc4;
+  border-radius: 1rem;
+  background: #fffefa;
+  color: #155d55;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 650;
+}
+
+.people-scheme-action { margin-top: .35rem; }
+.people-scheme-close { cursor: pointer; }
+
+.people-scheme-preview:hover .people-scheme-action,
+.people-scheme-close:hover { background: #edf4ee; }
+
+.people-scheme-dialog {
+  box-sizing: border-box;
+  width: min(74rem, calc(100% - 1.5rem));
+  max-height: calc(100% - 1.5rem);
+  padding: .75rem;
+  overflow-wrap: anywhere;
+  border: 1px solid #cfe0d4;
+  border-radius: 12px;
+  background: #fffefa;
+  color: #172b29;
+}
+
+.people-scheme-dialog::backdrop { background: #102f30b8; }
+
+.people-scheme-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .4rem .75rem;
+}
+
+.people-scheme-heading h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.4;
+}
+
+.people-scheme-view {
+  overflow: auto;
+  max-height: 72dvh;
+  overscroll-behavior: contain;
+}
+
+.people-scheme-view img { min-width: 1120px; }
+
+.people-scheme-view:focus-visible,
+.people-scheme-close:focus-visible {
+  outline: 2px solid #176e62;
+  outline-offset: -2px;
+}
+
+.people-scheme-hint {
+  display: none;
+  margin: .35rem 0;
+  color: #506660;
+  font-size: .85rem;
+}
+
+@media (max-width: 74rem) {
+  .people-scheme-hint { display: block; }
+}
+
+.people-story-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: .75rem;
+}
+
+.people-story-card {
+  min-width: 0;
+  padding: .65rem .8rem;
+  border: 1px solid #d6e0d9;
+  border-radius: 8px;
+  background: #edf4ee;
+}
+
+.people-story-card h4,
+.people-story-card ul { margin: 0; }
+
+.people-story-card ul { padding-left: 1.15rem; }
+
+#people .home-biography-nav.people-story-bar {
+  align-items: center;
+  gap: .45rem 1rem;
+  padding: .65rem .8rem;
+  border: 1px solid #d6e0d9;
+  border-radius: 8px;
+  background: #edf4ee;
+}
+
+.people-story-bar > a:first-child {
+  padding: .25rem .65rem;
+  border-radius: 6px;
+  background: #155d55;
+  color: #fffefa;
+}
