@@ -1,7 +1,7 @@
 """Register earlier low-priority SVG loading and the unnumbered homepage caption."""
 
 MANIFEST = 'provenance/platform-presentation.v225.json'
-MANIFEST_SHA256 = '23b09d72501886d3111d645d90e910a7a7a4664197d2b89cf488aa080ecd07c4'
+MANIFEST_SHA256 = '14b0715e5f3dbfc0d9b220f0c4ba10947794900929263d8f3fda18f4318b7c02'
 PREDECESSOR = '0d68d4ed551e622caaa5bdad09659192b5915111'
 PRESENTATION_ID = 'PLATFORM-DIAGRAM-LOADING-20261210-v225'
 HTML_PATHS = ('index.html', 'people/index.html', 'topics/f53/index.html', 'topics/chen-reagent/index.html', 'topics/single-electron-transfer/index.html', 'topics/fluoroporphyrins/index.html')
