@@ -178,6 +178,7 @@ import major_topics_link_review_publication as major_topics_link_review
 import major_topics_nav_style_publication as major_topics_nav_style
 import people_biography_publication as people_biography
 import people_life_sources_publication as people_life_sources
+import home_biography_details_publication as home_biography_details
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -415,7 +416,8 @@ def _previous(root):
                  (major_topics_link_review, major_topics_link_review.V219_ADDITIONS),
                  (major_topics_nav_style, major_topics_nav_style.V220_ADDITIONS),
                  (people_biography, people_biography.V221_ADDITIONS),
-                 (people_life_sources, people_life_sources.V222_ADDITIONS))
+                 (people_life_sources, people_life_sources.V222_ADDITIONS),
+                 (home_biography_details, home_biography_details.V223_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

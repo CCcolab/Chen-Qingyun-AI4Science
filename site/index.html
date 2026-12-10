@@ -413,6 +413,10 @@
 .home-biography-event>strong,.home-biography-event a>strong{font-weight:700}
 .home-biography-event .home-biography-phrase{white-space:nowrap}
 .home-biography-source{margin:.8rem 0 0;color:#506660;font-size:.84rem;line-height:1.65}
+.home-biography-details{margin-top:.85rem;border:1px solid #cedbd0;border-radius:8px;background:#fcfbf5}
+.home-biography-details>summary{padding:.65rem .9rem;color:#155d55;font-weight:650;cursor:pointer}
+.home-biography-details[open]>summary{border-bottom:1px solid #cedbd0}
+.home-biography-details>.people-scheme{margin:clamp(.55rem,2vw,1rem) auto;width:calc(100% - clamp(1.1rem,4vw,2rem));box-sizing:border-box}
 @media(max-width:720px){
   .home-biography-phase{grid-template-columns:minmax(0,1fr)}
   .home-biography-phase-heading{padding:.55rem .75rem}
@@ -950,13 +954,6 @@
   <div class="wrap home-biography-panel">
     <h2 id="home-biography-title">走近陈先生：生平、研究历程与学术传承</h2>
     <p class="home-biography-lede">陈庆云是我国有机氟化学的开拓者之一。他从六氟丙酮反应起步，参与含氟材料研制，又从生产和实验中提出新的化学问题。这种从观察出发、用实验追问的研究方法，也贯穿于他对学生的指导。</p>
-    <figure class="people-scheme" id="home-people-scheme1">
-  <a class="people-scheme-preview" href="assets/people_scheme1_life_and_research_arc.svg" data-title="图 1　陈庆云的生平与科研历程" aria-label="放大图解：图 1 陈庆云的生平与科研历程">
-    <img src="assets/people_scheme1_life_and_research_arc.svg" width="1120" height="560" loading="lazy" alt="按求学、留苏、上海攻关和卟啉研究四个阶段梳理陈庆云的生平，并列出主要荣誉。">
-    <span class="people-scheme-action" aria-hidden="true">放大图解</span>
-  </a>
-  <figcaption><strong>图 1　陈庆云的生平与科研历程。</strong> 四个阶段的详细年份和专题入口见<a href="#biography">下方年表</a>，授奖记录见<a href="people/index.html#a09-awards">奖励与荣誉</a>。</figcaption>
-</figure>
     <!-- HERITAGE_LIFE_BEGIN -->
     <section id="biography" class="home-biography-chronicle" aria-label="生平与研究历程">
       <span id="timeline-heading" class="home-line-alias" aria-hidden="true"></span>
@@ -1094,6 +1091,16 @@
     </script>
     <!-- HERITAGE_LIFE_END -->
     <p class="home-biography-source">注：生平与大事年份据<a href="#source-cq-h01">《氟缘笃志：陈庆云传》</a>年表及各专题原刊整理。</p>
+    <details class="home-biography-details">
+      <summary>生平与科研历程详述</summary>
+      <figure class="people-scheme" id="home-people-scheme1">
+        <a class="people-scheme-preview" href="assets/people_scheme1_life_and_research_arc.svg" data-title="图 1　陈庆云的生平与科研历程" aria-label="放大图解：图 1 陈庆云的生平与科研历程">
+          <img src="assets/people_scheme1_life_and_research_arc.svg" width="1120" height="560" loading="lazy" alt="按求学、留苏、上海攻关和卟啉研究四个阶段梳理陈庆云的生平，并列出主要荣誉。">
+          <span class="people-scheme-action" aria-hidden="true">放大图解</span>
+        </a>
+        <figcaption><strong>图 1　陈庆云的生平与科研历程。</strong> 四个阶段的详细年份和专题入口见<a href="#biography">分章年表</a>，授奖记录见<a href="people/index.html#a09-awards">奖励与荣誉</a>。</figcaption>
+      </figure>
+    </details>
     <section class="home-biography-heritage" aria-labelledby="home-biography-heritage-title">
       <h3 id="home-biography-heritage-title">学术传承与学科服务</h3>
       <p class="home-heritage-mentors"><strong>师承</strong>　<a href="people/index.html#a09-mentors">陈庆云在九十华诞致谢中回顾</a>，北大时期受曾昭抡、邢其毅、唐敖庆、徐光宪、蒋明谦等先生培养，留苏时得到克鲁扬茨和甘巴里扬指导。</p>

@@ -1,0 +1,84 @@
+{
+  "schema_version": "224.0",
+  "presentation_id": "PLATFORM-HOME-BIOGRAPHY-DETAILS-20261210-v224",
+  "publication_kind": "home_biography_details",
+  "previous_presentation_commit": "18670a916bd66b9a10e816b9a504366b0f115863",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v223.json",
+    "sha256": "302ffd0745eff03db5ebd99e404da3c76cba88d8f03260f4fd5babcb8660d5d0",
+    "presentation_id": "PLATFORM-PEOPLE-LIFE-SOURCES-20261210-v223"
+  },
+  "change_reason": "首页优先展示四阶段年表，将生平图解移到年表后的可展开详述。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "47a953914ae8cfaf32e7ef32c28ff8f2d22028821aa65f5777030e8fa8caa25b",
+      "old_bytes": 355047,
+      "new_sha256": "bcd2ec10f9a0951d36cf3a89ad541af2c021162ac24be3c79c6141455ae45a6b",
+      "new_bytes": 355612,
+      "edits": [
+        {
+          "old_offset": 21874,
+          "replacement": 0
+        },
+        {
+          "old_offset": 102936,
+          "replacement": 1
+        },
+        {
+          "old_offset": 118648,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "0cae002b153c22e00aab322c37bee48fb46aaf28eb9ae49d125174968f8fa2e4",
+      "old_bytes": 33371,
+      "new_sha256": "ffd8c3ef4c10f456cb24c29b3579a80c8cce40db9566c8edecaa61aef3535f0d",
+      "new_bytes": 33521,
+      "edits": [
+        {
+          "old_offset": 11581,
+          "replacement": 3
+        },
+        {
+          "old_offset": 28387,
+          "replacement": 4
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": ".home-biography-details{margin-top:.85rem;border:1px solid #cedbd0;border-radius:8px;background:#fcfbf5}\n.home-biography-details>summary{padding:.65rem .9rem;color:#155d55;font-weight:650;cursor:pointer}\n.home-biography-details[open]>summary{border-bottom:1px solid #cedbd0}\n.home-biography-details>.people-scheme{margin:clamp(.55rem,2vw,1rem) auto;width:calc(100% - clamp(1.1rem,4vw,2rem));box-sizing:border-box}\n"
+    },
+    {
+      "old": "    <figure class=\"people-scheme\" id=\"home-people-scheme1\">\n  <a class=\"people-scheme-preview\" href=\"assets/people_scheme1_life_and_research_arc.svg\" data-title=\"图 1　陈庆云的生平与科研历程\" aria-label=\"放大图解：图 1 陈庆云的生平与科研历程\">\n    <img src=\"assets/people_scheme1_life_and_research_arc.svg\" width=\"1120\" height=\"560\" loading=\"lazy\" alt=\"按求学、留苏、上海攻关和卟啉研究四个阶段梳理陈庆云的生平，并列出主要荣誉。\">\n    <span class=\"people-scheme-action\" aria-hidden=\"true\">放大图解</span>\n  </a>\n  <figcaption><strong>图 1　陈庆云的生平与科研历程。</strong> 四个阶段的详细年份和专题入口见<a href=\"#biography\">下方年表</a>，授奖记录见<a href=\"people/index.html#a09-awards\">奖励与荣誉</a>。</figcaption>\n</figure>\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "    <details class=\"home-biography-details\">\n      <summary>生平与科研历程详述</summary>\n      <figure class=\"people-scheme\" id=\"home-people-scheme1\">\n        <a class=\"people-scheme-preview\" href=\"assets/people_scheme1_life_and_research_arc.svg\" data-title=\"图 1　陈庆云的生平与科研历程\" aria-label=\"放大图解：图 1 陈庆云的生平与科研历程\">\n          <img src=\"assets/people_scheme1_life_and_research_arc.svg\" width=\"1120\" height=\"560\" loading=\"lazy\" alt=\"按求学、留苏、上海攻关和卟啉研究四个阶段梳理陈庆云的生平，并列出主要荣誉。\">\n          <span class=\"people-scheme-action\" aria-hidden=\"true\">放大图解</span>\n        </a>\n        <figcaption><strong>图 1　陈庆云的生平与科研历程。</strong> 四个阶段的详细年份和专题入口见<a href=\"#biography\">分章年表</a>，授奖记录见<a href=\"people/index.html#a09-awards\">奖励与荣誉</a>。</figcaption>\n      </figure>\n    </details>\n"
+    },
+    {
+      "old": "",
+      "new": "import home_biography_details_publication as home_biography_details\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_biography_details, home_biography_details.V223_ADDITIONS)"
+    }
+  ]
+}
