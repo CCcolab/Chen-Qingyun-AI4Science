@@ -1,0 +1,206 @@
+{
+  "schema_version": "225.0",
+  "presentation_id": "PLATFORM-DIAGRAM-LOADING-20261210-v225",
+  "publication_kind": "diagram_loading",
+  "previous_presentation_commit": "0d68d4ed551e622caaa5bdad09659192b5915111",
+  "changed_html_paths": [
+    "index.html",
+    "people/index.html",
+    "topics/f53/index.html",
+    "topics/chen-reagent/index.html",
+    "topics/single-electron-transfer/index.html",
+    "topics/fluoroporphyrins/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v224.json",
+    "sha256": "dd53e490d1ce22e7951fe7c626420f60393814e870a235467f51cfaf8c55456b",
+    "presentation_id": "PLATFORM-HOME-BIOGRAPHY-DETAILS-20261210-v224"
+  },
+  "change_reason": "提前以低优先级请求生平及四个专题的外链 SVG，并移除首页单张生平图解的编号。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "bcd2ec10f9a0951d36cf3a89ad541af2c021162ac24be3c79c6141455ae45a6b",
+      "old_bytes": 355612,
+      "new_sha256": "3267f8c912f168a4bfcbd364138dfb83ba0e9db40452dab53ea29755ec17fd0b",
+      "new_bytes": 355611,
+      "edits": [
+        {
+          "old_offset": 118487,
+          "replacement": 0
+        },
+        {
+          "old_offset": 118953,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "6c736165cfc87a458c9585185277dd121c007b259ecd921bd539cfd8aa5c8ce3",
+      "old_bytes": 47437,
+      "new_sha256": "de5568d0cdc6591324217c51b379ba12e5605c8b0368fea67cb6c68ebfccb269",
+      "new_bytes": 47479,
+      "edits": [
+        {
+          "old_offset": 7272,
+          "replacement": 2
+        },
+        {
+          "old_offset": 15274,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "31db3be68dcdc5c5b0367e4b312411c170783537ba3e1caaf549ecf5f867fccb",
+      "old_bytes": 62736,
+      "new_sha256": "65428bf35ad1418902f29f09d33c23cc7ab51fe9b7f26cec3712e875a2673b54",
+      "new_bytes": 62778,
+      "edits": [
+        {
+          "old_offset": 16180,
+          "replacement": 4
+        },
+        {
+          "old_offset": 31110,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "cb7b4aa10e8d9eda58ee95817c36490649a820ac1027dd50df40d359e43b5c1a",
+      "old_bytes": 61264,
+      "new_sha256": "ce6070b989d19c02c1505713e4f30263555a3c0720203e5635e299cb003b2ffc",
+      "new_bytes": 61306,
+      "edits": [
+        {
+          "old_offset": 18462,
+          "replacement": 6
+        },
+        {
+          "old_offset": 21001,
+          "replacement": 7
+        }
+      ]
+    },
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "485a957b527b7a780d940d4cb4cd5b695081311c59e0400bdd02768238c4df52",
+      "old_bytes": 53212,
+      "new_sha256": "e8d10723eed810e41220ab48c99e00eb186c4c5d5fe9f04ef2aa14f8da6c2004",
+      "new_bytes": 53254,
+      "edits": [
+        {
+          "old_offset": 17413,
+          "replacement": 8
+        },
+        {
+          "old_offset": 28058,
+          "replacement": 9
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoroporphyrins/index.html",
+      "old_sha256": "b39dd8bb5ffb657012529682e02d3226f1b4c4da1173abc8ed24211a29509674",
+      "old_bytes": 46111,
+      "new_sha256": "97cbab30780f00916e4fee45483f68c72202af08e2b986707d8d814834b98b58",
+      "new_bytes": 46153,
+      "edits": [
+        {
+          "old_offset": 17690,
+          "replacement": 10
+        },
+        {
+          "old_offset": 22677,
+          "replacement": 11
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "ffd8c3ef4c10f456cb24c29b3579a80c8cce40db9566c8edecaa61aef3535f0d",
+      "old_bytes": 33521,
+      "new_sha256": "1296ac6968a22eee8ee55dd996a87e2100c6a74efcf9c2ba05d7cc3c5d6d4389",
+      "new_bytes": 33643,
+      "edits": [
+        {
+          "old_offset": 11649,
+          "replacement": 12
+        },
+        {
+          "old_offset": 28537,
+          "replacement": 13
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "图 1　陈庆云的生平与科研历程\" aria-label=\"放大图解：图 1 陈庆云的生平与科研历程\">\n          <img src=\"assets/people_scheme1_life_and_research_arc.svg\" width=\"1120\" height=\"560\" loading=\"lazy",
+      "new": "陈庆云的生平与科研历程\" aria-label=\"放大图解：陈庆云的生平与科研历程\">\n          <img src=\"assets/people_scheme1_life_and_research_arc.svg\" width=\"1120\" height=\"560\" loading=\"eager\" fetchpriority=\"low"
+    },
+    {
+      "old": "图 1　",
+      "new": ""
+    },
+    {
+      "old": "lazy",
+      "new": "eager\" fetchpriority=\"low"
+    },
+    {
+      "old": "lazy",
+      "new": "eager\" fetchpriority=\"low"
+    },
+    {
+      "old": "lazy",
+      "new": "eager\" fetchpriority=\"low"
+    },
+    {
+      "old": "lazy",
+      "new": "eager\" fetchpriority=\"low"
+    },
+    {
+      "old": "lazy",
+      "new": "eager\" fetchpriority=\"low"
+    },
+    {
+      "old": "lazy",
+      "new": "eager\" fetchpriority=\"low"
+    },
+    {
+      "old": "lazy",
+      "new": "eager\" fetchpriority=\"low"
+    },
+    {
+      "old": "lazy",
+      "new": "eager\" fetchpriority=\"low"
+    },
+    {
+      "old": "lazy",
+      "new": "eager\" fetchpriority=\"low"
+    },
+    {
+      "old": "lazy",
+      "new": "eager\" fetchpriority=\"low"
+    },
+    {
+      "old": "",
+      "new": "import diagram_loading_publication as diagram_loading\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (diagram_loading, diagram_loading.V224_ADDITIONS)"
+    }
+  ]
+}
