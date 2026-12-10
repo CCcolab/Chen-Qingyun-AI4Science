@@ -211,7 +211,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                         or destination(site, name, belonging) != ('index.html', 'line-'+owner.lower())):
                     raise ValueError('Topic ownership must match source registry '+owner)
                 index_label, index_target = '专题索引', (DIRECTORY, '')
-                if name == 'topics/f53/index.html' and any(a.text() == '完整科研脉络' for a in anchors):
+                if any(a.text() == '返回完整科研脉络' for a in anchors):
                     index_label, index_target = '完整科研脉络', ('index.html', 'achievement-lines-preview')
                 indexes = [a for a in anchors if index_label in a.text()]
                 if len(indexes) < 2 or not any(a.text().startswith('返回'+index_label) for a in indexes):

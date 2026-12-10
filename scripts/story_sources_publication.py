@@ -174,6 +174,7 @@ import set_schemes_publication as set_schemes
 import chen_reagent_reception_publication as chen_reagent_reception
 import fluoroporphyrin_focus_publication as fluoroporphyrin_focus
 import fluoroporphyrin_schemes_publication as fluoroporphyrin_schemes
+import major_topics_link_review_publication as major_topics_link_review
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -407,7 +408,8 @@ def _previous(root):
                  (set_schemes, set_schemes.V215_ADDITIONS),
                  (chen_reagent_reception, chen_reagent_reception.V216_ADDITIONS),
                  (fluoroporphyrin_focus, fluoroporphyrin_focus.V217_ADDITIONS),
-                 (fluoroporphyrin_schemes, fluoroporphyrin_schemes.V218_ADDITIONS))
+                 (fluoroporphyrin_schemes, fluoroporphyrin_schemes.V218_ADDITIONS),
+                 (major_topics_link_review, major_topics_link_review.V219_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
