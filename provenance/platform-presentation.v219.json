@@ -1,0 +1,191 @@
+{
+  "schema_version": "219.0",
+  "presentation_id": "PLATFORM-FLUOROPORPHYRIN-SCHEMES-20261210-v219",
+  "publication_kind": "fluoroporphyrin_schemes",
+  "previous_presentation_commit": "971c47220af48a313998a529889156df217a94cf",
+  "changed_html_paths": [
+    "topics/fluoroporphyrins/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v218.json",
+    "sha256": "833696a5d9d1e296f32fbc17f54941f8246b94276098544157d424f49ba03ec4",
+    "presentation_id": "PLATFORM-FLUOROPORPHYRIN-FOCUS-20261209-v218"
+  },
+  "change_reason": "嵌入两张氟烷基卟啉矢量图，核准说明文字，增加放大预览、移动端表格提示和页面摘要。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "assets/porphyrin_scheme1_synthesis_to_20pi_isophlorin.svg",
+      "sha256": "0c62224413505b64915234b5297451ed4737d44a10136972761d2c685e873293",
+      "bytes": 24779
+    },
+    {
+      "path": "assets/porphyrin_scheme2_macrocycle_extensions.svg",
+      "sha256": "2c2cedb45d82e2583eb4ef86ecb577e761bdc0281ef1920c1a3e68d5cc181060",
+      "bytes": 19025
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/fluoroporphyrins/index.html",
+      "old_sha256": "b0770217436377d119cef76fc311edb0e6413b2fca7fbf99294366d18b41dd6b",
+      "old_bytes": 39876,
+      "new_sha256": "1caccb6d648f8876d84ea3f7a6b2e04640ac8c7638479b2d9990de604595b68b",
+      "new_bytes": 46143,
+      "edits": [
+        {
+          "old_offset": 139,
+          "replacement": 0
+        },
+        {
+          "old_offset": 6179,
+          "replacement": 1
+        },
+        {
+          "old_offset": 6421,
+          "replacement": 2
+        },
+        {
+          "old_offset": 6737,
+          "replacement": 3
+        },
+        {
+          "old_offset": 7240,
+          "replacement": 4
+        },
+        {
+          "old_offset": 7391,
+          "replacement": 5
+        },
+        {
+          "old_offset": 8210,
+          "replacement": 6
+        },
+        {
+          "old_offset": 8839,
+          "replacement": 7
+        },
+        {
+          "old_offset": 13303,
+          "replacement": 8
+        },
+        {
+          "old_offset": 15140,
+          "replacement": 9
+        },
+        {
+          "old_offset": 18242,
+          "replacement": 10
+        },
+        {
+          "old_offset": 19080,
+          "replacement": 11
+        },
+        {
+          "old_offset": 23884,
+          "replacement": 12
+        },
+        {
+          "old_offset": 36362,
+          "replacement": 13
+        },
+        {
+          "old_offset": 39782,
+          "replacement": 14
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "fcd64f1a6b652e4d245e9a19dbe5b4af638ed3e68f3c9d4f6902b8f18659356c",
+      "old_bytes": 32645,
+      "new_sha256": "afca7486192ec2528d7379328e282569f969e28c85b4342192ddcad27a04a16d",
+      "new_bytes": 32799,
+      "edits": [
+        {
+          "old_offset": 11253,
+          "replacement": 15
+        },
+        {
+          "old_offset": 27661,
+          "replacement": 16
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "<meta name=\"description\" content=\"陈庆云与合作者在已成环卟啉上发展直接氟烷基化和定点三氟甲基化，分离并表征20π非芳香异卟啉，并拓展到稠合卟啉和18π含三键大环。\">\r\n"
+    },
+    {
+      "old": "span aria-hidden=\"true\">·</span> <",
+      "new": ""
+    },
+    {
+      "old": "span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"../../achievements/index.html#heritage-inventory\">完整科研脉络</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span",
+      "new": "a class=\"cq-journey-link\" href=\"../../index.html#achievement-lines-preview\">完整科研脉络</a"
+    },
+    {
+      "old": "span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#topic-fluoroporphyrins\">卟啉的直接氟烷基化与定点取代</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a08-representative-study\">分离并表征20π非芳香异卟啉</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span",
+      "new": "a class=\"cq-journey-link\" href=\"#topic-fluoroporphyrins\">直接氟烷基化与定点取代</a>\n  <a class=\"cq-journey-link\" href=\"#a08-representative-study\">20π 非芳香异卟啉</a"
+    },
+    {
+      "old": "  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n",
+      "new": ""
+    },
+    {
+      "old": "  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "overscroll-behavior-x: contain; "
+    },
+    {
+      "old": "",
+      "new": "header .reader-breadcrumbs { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }\nheader .cq-journey-nav { gap: .5rem; }\nheader .cq-journey-link { padding: .35rem .55rem; border: 1px solid #769994; border-radius: 6px; }\n.a08-scheme { margin: 1rem 0; border: 1px solid var(--line); border-radius: 8px; }\n.a08-scheme-preview { display: block; padding: .5rem; text-align: right; }\n.a08-scheme img, .a08-scheme-dialog img { display: block; width: 100%; height: auto; }\n.a08-scheme figcaption { padding: .5rem .75rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; overflow-wrap: anywhere; }\n.a08-scheme-preview span, .a08-scheme-close { display: inline-block; padding: .25rem .75rem; border: 1px solid #b9cfc4; border-radius: 1rem; background: #fffefa; color: var(--accent); font: inherit; font-size: .9rem; font-weight: 600; }\n.a08-scheme-preview span { margin-top: .35rem; }\n.a08-scheme-close { cursor: pointer; }\n.a08-scheme-preview:hover span, .a08-scheme-close:hover { background: #edf4ee; }\n.a08-scheme-dialog { width: min(74rem, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem); padding: .75rem; border: 1px solid #cfe0d4; border-radius: 12px; background: #fffefa; color: var(--ink); }\n.a08-scheme-dialog::backdrop { background: #102f30b8; }\n.a08-scheme-dialog-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .75rem; }\n.a08-scheme-dialog-heading h2 { margin: 0; font-size: 1.05rem; line-height: 1.4; }\n.a08-scheme-dialog-view { overflow: auto; max-height: 72dvh; overscroll-behavior: contain; }\n.a08-scheme-dialog-view img { min-width: 1120px; }\n.a08-scheme-dialog-hint { display: none; margin: .35rem 0; color: var(--muted); font-size: .85rem; }\n.a08-scheme-dialog-view:focus-visible, .a08-scheme-close:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }\n@media (max-width: 74rem) { .a08-scheme-dialog-hint { display: block; } }\n.a08-chapter .a08-table-hint { display: none; margin: .85rem 0 .25rem; color: var(--muted); font-size: .85rem; }\n@media (max-width: 740px) {\n  .a08-chapter .a08-table-hint { display: block; }\n  .a08-table { margin-top: .25rem; }\n  .a08-table th, .a08-table td { padding: .45rem .6rem; }\n}\n"
+    },
+    {
+      "old": "div class=\"a08-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a08-strategy-caption",
+      "new": "p class=\"a08-table-hint\" id=\"a08-strategy-scroll-hint\">左右滑动查看完整表格</p>\n  <div class=\"a08-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a08-strategy-caption\" aria-describedby=\"a08-strategy-scroll-hint"
+    },
+    {
+      "old": "",
+      "new": "  <figure class=\"a08-scheme\" id=\"a08-scheme1\">\n    <a class=\"a08-scheme-preview\" href=\"../../assets/porphyrin_scheme1_synthesis_to_20pi_isophlorin.svg\" data-title=\"图 1　从卟啉定点取代到分离20π非芳香异卟啉\" aria-label=\"放大图解：图 1 从卟啉定点取代到分离20π非芳香异卟啉\">\n      <img src=\"../../assets/porphyrin_scheme1_synthesis_to_20pi_isophlorin.svg\" width=\"1120\" height=\"564\" loading=\"lazy\" alt=\"四溴代铜卟啉的四个β位引入三氟甲基，经锌还原得到无中心金属的20π非芳香异卟啉。图中另列2003年方法、2007年表征和后续文献。\">\n      <span aria-hidden=\"true\">放大图解</span>\n    </a>\n    <figcaption><strong>图 1　从卟啉定点取代到分离20π非芳香异卟啉。</strong> 2005年论文的Cu7与2007年论文的Cu1为同一结构。2007年支持信息采用2005年文献的锌粉活化方法，并记录无中心金属异卟啉的分离和表征。<a href=\"#ref-cq-h19\">2005年原刊</a> · <a href=\"#ref-cq-r10\">2007年原刊及支持信息</a></figcaption>\n  </figure>\n"
+    },
+    {
+      "old": "Sugimura 团队研究的是四个β位带氰基的另一组大环，",
+      "new": "该团队研究的大环在四个β位带氰基，外围芳基有含氟和无氟两种实例。"
+    },
+    {
+      "old": "",
+      "new": "  <figure class=\"a08-scheme\" id=\"a08-scheme2\">\n    <a class=\"a08-scheme-preview\" href=\"../../assets/porphyrin_scheme2_macrocycle_extensions.svg\" data-title=\"图 2　从侧链环化到含三键大环\" aria-label=\"放大图解：图 2 从侧链环化到含三键大环\">\n      <img src=\"../../assets/porphyrin_scheme2_macrocycle_extensions.svg\" width=\"1120\" height=\"536\" loading=\"lazy\" alt=\"比较含氟侧链环化、内侧碳修饰和新型骨架，区分2007年20π非芳香异卟啉、2022年20π反芳香异卟啉及2022年无氟18π大环Pyne1。\">\n      <span aria-hidden=\"true\">放大图解</span>\n    </a>\n    <figcaption><strong>图 2　从侧链环化到含三键大环。</strong> 上排概括侧链环化、内侧碳取代和骨架重构，四氟苯并部分及三键为局部示意。下排对照三项大环研究。大阪大学的四氰基异卟啉有含氟与无氟两种外围芳基取代例，Pyne1为无氟18π大环。<a href=\"#ref-a08-joc2006\">四氟苯并卟啉原文</a> · <a href=\"#ref-a08-sugimura2022\">大阪大学研究</a> · <a href=\"#ref-cq-h20\">Pyne1原文</a></figcaption>\n  </figure>\n"
+    },
+    {
+      "old": "div class=\"a08-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a08-authorship-caption",
+      "new": "p class=\"a08-table-hint\" id=\"a08-authorship-scroll-hint\">左右滑动查看完整表格</p>\n  <div class=\"a08-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a08-authorship-caption\" aria-describedby=\"a08-authorship-scroll-hint"
+    },
+    {
+      "old": "与文献3、4。作者公开预印本：<a href=\"https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/62abd3d5eb1f0cc5588bbe49/original/20-antiaromatic-isophlorins-without-metallation-or-core-modification.pdf#page=1\">图1（PDF第1页",
+      "new": "、图式1与文献3、4。作者公开预印本：<a href=\"https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/62abd3d5eb1f0cc5588bbe49/original/20-antiaromatic-isophlorins-without-metallation-or-core-modification.pdf#page=1\">图1（PDF第1页）</a> · <a href=\"https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/62abd3d5eb1f0cc5588bbe49/original/20-antiaromatic-isophlorins-without-metallation-or-core-modification.pdf#page=2\">含氟与无氟结构（PDF第2页图式1"
+    },
+    {
+      "old": "",
+      "new": "<dialog class=\"a08-scheme-dialog\" id=\"a08-scheme-modal\" aria-labelledby=\"a08-scheme-modal-title\">\n  <div class=\"a08-scheme-dialog-heading\">\n    <h2 id=\"a08-scheme-modal-title\">放大的图解</h2>\n    <form method=\"dialog\"><button class=\"a08-scheme-close\" type=\"submit\" autofocus>关闭图解</button></form>\n  </div>\n  <p class=\"a08-scheme-dialog-hint\">左右滑动查看全图</p>\n  <div class=\"a08-scheme-dialog-view\" role=\"region\" aria-labelledby=\"a08-scheme-modal-title\" tabindex=\"0\"></div>\n</dialog>\n<script>\n  (() => {\n    const modal = document.getElementById('a08-scheme-modal');\n    if (typeof modal.showModal !== 'function') return;\n    const title = document.getElementById('a08-scheme-modal-title');\n    const viewport = modal.querySelector('.a08-scheme-dialog-view');\n    let opener;\n\n    for (const preview of document.querySelectorAll('.a08-scheme-preview')) {\n      preview.setAttribute('aria-haspopup', 'dialog');\n      preview.setAttribute('aria-controls', modal.id);\n      preview.addEventListener('click', event => {\n        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;\n        event.preventDefault();\n        opener = preview;\n        title.textContent = preview.dataset.title;\n        const image = preview.querySelector('img').cloneNode();\n        image.removeAttribute('loading');\n        viewport.replaceChildren(image);\n        modal.showModal();\n        viewport.scrollTo(0, 0);\n      });\n    }\n    modal.addEventListener('close', () => opener.focus({preventScroll: true}));\n  })();\n</script>\n"
+    },
+    {
+      "old": "",
+      "new": "import fluoroporphyrin_schemes_publication as fluoroporphyrin_schemes\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (fluoroporphyrin_schemes, fluoroporphyrin_schemes.V218_ADDITIONS)"
+    }
+  ]
+}
