@@ -1,0 +1,182 @@
+{
+  "schema_version": "223.0",
+  "presentation_id": "PLATFORM-PEOPLE-LIFE-SOURCES-20261210-v223",
+  "publication_kind": "people_life_sources",
+  "previous_presentation_commit": "b25e303f39dfdbc9127801461188654fafdb3947",
+  "changed_html_paths": [
+    "index.html",
+    "people/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v222.json",
+    "sha256": "550b3b685304f482049a59c1b89997d33f710ff187d88097185f2794c34e83d9",
+    "presentation_id": "PLATFORM-PEOPLE-BIOGRAPHY-20261210-v222"
+  },
+  "change_reason": "据传记、证书馆藏及机构报道补充四阶段人物细节、师承和育人经历，保留原年表与档案。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "a5efecef25b3bb4d44a0a4eecab1ad6d45cfadb9735fb397fab9dc6710c8e39d",
+      "old_bytes": 353315,
+      "new_sha256": "47a953914ae8cfaf32e7ef32c28ff8f2d22028821aa65f5777030e8fa8caa25b",
+      "new_bytes": 355047,
+      "edits": [
+        {
+          "old_offset": 20649,
+          "replacement": 0
+        },
+        {
+          "old_offset": 105223,
+          "replacement": 1
+        },
+        {
+          "old_offset": 106633,
+          "replacement": 2
+        },
+        {
+          "old_offset": 108339,
+          "replacement": 3
+        },
+        {
+          "old_offset": 111985,
+          "replacement": 4
+        },
+        {
+          "old_offset": 117550,
+          "replacement": 5
+        },
+        {
+          "old_offset": 117725,
+          "replacement": 6
+        },
+        {
+          "old_offset": 118230,
+          "replacement": 7
+        }
+      ]
+    },
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "fda83b895f2a0086f29dc8530f7bed9413d3dab05d579ed084fef8688ae935e4",
+      "old_bytes": 42527,
+      "new_sha256": "6c736165cfc87a458c9585185277dd121c007b259ecd921bd539cfd8aa5c8ce3",
+      "new_bytes": 47437,
+      "edits": [
+        {
+          "old_offset": 7812,
+          "replacement": 8
+        },
+        {
+          "old_offset": 13086,
+          "replacement": 9
+        },
+        {
+          "old_offset": 14490,
+          "replacement": 10
+        },
+        {
+          "old_offset": 19466,
+          "replacement": 11
+        },
+        {
+          "old_offset": 34567,
+          "replacement": 12
+        },
+        {
+          "old_offset": 40374,
+          "replacement": 13
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "5f21797daf681e9ef121b4a3ae441165613622c6f0af9a56d65dd8ad8fde1df6",
+      "old_bytes": 33233,
+      "new_sha256": "0cae002b153c22e00aab322c37bee48fb46aaf28eb9ae49d125174968f8fa2e4",
+      "new_bytes": 33371,
+      "edits": [
+        {
+          "old_offset": 11519,
+          "replacement": 14
+        },
+        {
+          "old_offset": 28249,
+          "replacement": 15
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": ".home-biography-phase-heading .home-biography-phase-note{margin:.55rem 0 0;color:#344e48;font-size:.88rem;line-height:1.7;text-wrap:pretty}\n.home-biography-heritage .home-heritage-mentors{margin:0 0 .9rem;color:#344e48;font-size:.92rem;line-height:1.7}\n"
+    },
+    {
+      "old": "",
+      "new": "            <p class=\"home-biography-phase-note\">1937年入私塾，后转入南县益智乡中心小学。小学毕业时，校长汤菱次勉励他“切不要见异思迁”。1945年秋<a href=\"people/index.html#a09-early-education\">考入湖南省立第一中学</a>。</p>\n"
+    },
+    {
+      "old": "",
+      "new": "            <p class=\"home-biography-phase-note\">1959年6月，因含氟酮研究获<a href=\"people/index.html#a09-soviet-keepsake\">青年专家会议荣誉证书</a>。回国前，同事赠给他一块聚四氟乙烯板，他把它留作纪念。</p>\n"
+    },
+    {
+      "old": "",
+      "new": "            <p class=\"home-biography-phase-note\">1979年赴美参加冬季氟化学会议。回国后，他在<a href=\"people/index.html#a09-exchange\">《自然杂志》撰文介绍会议</a>。</p>\n"
+    },
+    {
+      "old": "",
+      "new": "            <p class=\"home-biography-phase-note\">2008年在湖南大学作<a href=\"people/index.html#a09-hunan-talk-2008\">《卟啉的合成化学》</a>报告。2019年九十华诞致谢时，他说<a href=\"people/index.html#a09-continuity\">“有机所永远是我的家”</a>。</p>\n"
+    },
+    {
+      "old": "",
+      "new": "      <p class=\"home-heritage-mentors\"><strong>师承</strong>　<a href=\"people/index.html#a09-mentors\">陈庆云在九十华诞致谢中回顾</a>，北大时期受曾昭抡、邢其毅、唐敖庆、徐光宪、蒋明谦等先生培养，留苏时得到克鲁扬茨和甘巴里扬指导。</p>\n"
+    },
+    {
+      "old": "，曾获中国科学院优秀研究生导师称号。郭勇回忆，陈先生曾用春节的一周修改他的第二篇文稿。71岁起，陈先生与郭灿城等研究含氟卟啉，也和学生一起研读",
+      "new": "。他主张“培养研究者，而不是操作工”。学生起步时从严指导，随后逐步放手，让他们独立选题和写作。郭勇回忆，陈先生曾用春节的一周修改郭勇的第二篇文稿。七旬后，陈先生仍和学生一起研读卟啉"
+    },
+    {
+      "old": "93年起任《有机化学》主编，曾任 IUPAC 有机化学命名委员会中国国家代表。2005年与黄维垣、蒋锡夔共同担任第17届国际氟化学会议",
+      "new": "79年与黄维垣、冯允恭赴美参加冬季氟化学会议。1993年起任《有机化学》主编，1990年代任 IUPAC 有机化学命名委员会中国国家代表。2005年，第17届国际氟化学会议首次在中国召开，他与黄维垣、蒋锡夔共同担任"
+    },
+    {
+      "old": "",
+      "new": "<section class=\"cq-display-section\" aria-labelledby=\"people-education-title\">\n  <h2 id=\"people-education-title\">早年求学与留苏</h2>\n  <p id=\"a09-early-education\">1937年，陈庆云在沅江县入私塾，随后转入湖南南县益智乡中心小学。毕业时，校长汤菱次题字勉励他“切不要见异思迁”。1945年秋，他考入湖南省立第一中学，开始对化学产生浓厚兴趣。<a href=\"#a09-source-heritage-s01\">《氟缘笃志：陈庆云传》</a>第6–7、9、112–113页与<a href=\"#a09-source-museum-education\">中国科学家博物馆报道</a>均有记载。</p>\n  <p id=\"a09-soviet-keepsake\">1959年6月，陈庆云因含氟酮研究获苏联科学院元素有机化合物研究所青年专家会议荣誉证书。同年，他与合作者另获双酚 AF 制备方法的<a href=\"../topics/early-fluoroketones/index.html#record-inventor-certificate\">发明人证书</a>。1960年6月离苏前，同事送给他一块聚四氟乙烯板和一根棒。据传记记载，当时国内尚无生产这种材料的条件。他留下板材，将棒转赠他人做实验。<a href=\"#a09-source-heritage-s01\">《氟缘笃志：陈庆云传》</a>第31–32、114页与<a href=\"#a09-source-youth-certificate\">荣誉证书馆藏</a>、<a href=\"#a09-source-museum-soviet\">留苏专题报道</a>可对照查阅。</p>\n</section>\n"
+    },
+    {
+      "old": "2019年报告会：学生、同仁与新问题同场接续",
+      "new": "在湖南大学与上海有机所的两次报告会"
+    },
+    {
+      "old": ">陈庆云把培养独立研究能力作为指导目标",
+      "new": " id=\"a09-mentors\"><strong>师承</strong>　2019年九十华诞致谢时，陈庆云回顾北大时期受曾昭抡、邢其毅、唐敖庆、徐光宪、蒋明谦等先生培养，留苏时得到克鲁扬茨和甘巴里扬指导。<a href=\"#a09-source-heritage-s10\">上海有机所同期报道</a>中的“曾昭伦”据<a href=\"#a09-source-pku-zeng\">北京大学校史资料</a>写作“曾昭抡”。</p>\n<p>陈庆云把培养独立研究能力作为指导目标。<a href=\"#a09-source-museum-education\">中国科学家博物馆的报道</a>记载，他主张“培养研究者，而不是操作工”"
+    },
+    {
+      "old": "与Dolbier等同行的往来后来延续为合作研究和学术讨论。</p><p><a href=\"../topics/chen-reagent/index.html#a06-tfda-cooperation\">TFDA：与Dolbier团队的合作研究 →</a></p></article><article id=\"a09-service\" class=\"cq-display-section\"><h2>以研究生教育、期刊和会议服务学科</h2><p>陈庆云参与研究生教育考评，担任过《有机化学》主编，并主持在上海举办的国际氟化学会议。各项工作见下文<a href=\"#a09-timeline\">学科服务与交流年表</a>。<em>Molecules</em> 的<a href=\"#a09-molecules-2006\">编委名册</a>将他列为顾问编委，单位为中国科学院上海有机化学研究所。</p><p id=\"a09-cen-2006\">2006年6月5日，Ann M. Thayer 在美国化学会 <em lang=\"en\">Chemical &amp; Engineering News</em> 的封面专题 <em lang=\"en\">Fabulous Fluorine</em> 中具名介绍上海有机所陈庆云的工作，提到他和合作者研究的氟磺酰二氟乙酸酯可在铜催化下提供三氟甲基。<a href=\"#a09-source-cen2006\">报道原文与卷期页码</a> · <a href=\"../topics/chen-reagent/index.html#ref-cq-r05\">1989年论文题录</a></p><p id=\"a09-yjhx-2009\">2009年，《有机化学》编辑部为陈庆云八十华诞撰写贺文，回顾他自1993年任主编以来的办刊工作，并记载该刊于1999年被 SCI-E 收录。<a href=\"#a09-source-yjhx-2009\">编辑部贺文原页</a></p><p id=\"a09-journal-tributes\">2009年，<em>Chinese Journal of Chemistry</em> 第27卷第1期刊出肖吉昌撰写的人物序言。同一期，Xuyi Yue、邱小龙与卿凤翎合著的论文题献陈庆云八十华诞。<a href=\"#a09-cjc-2009\">当期目录</a> · <a href=\"#a09-cjc-preface-2009\">人物序言</a> · <a href=\"#a09-cjc-dedication-2009\">论文献辞</a></p><p>2024年，刘超、郭勇、肖吉昌在 <em>Chem</em> 回顾陈庆云的研究生涯，追溯了电镀抑雾剂研制所得含氟中间体怎样成为后续基础研究的原料。<a href=\"#a09-chem-2024\">英文人物回顾</a> · <a href=\"../topics/f53/index.html#a04-science\">F-53 如何带动基础研究</a></p></article><article id=\"a09-continuity\" class=\"cq-display-section\"><h2>2019年报告会：学生、同仁与新问题共同接续</h2><p>2019年1月25日，上海有机所举行陈庆云九十华诞学术报告会。杨国英作为学生代表分享从师经历，Dolbier、肖吉昌、吴生文分别作学术报告。</p><p>陈庆云在致谢中回顾教师培养，以及与黄耀曾、黄维垣、蒋锡夔等同仁和研究生共同工作的经历，把成绩归于有机所集体",
+      "new": "回国后，陈庆云在《自然杂志》介绍美国化学会第四次冬季氟化学会议。多年后，他在黄维垣纪念册中回顾了沿途与美国同行交流、介绍 F-53 的经历。<a href=\"../topics/f53/index.html#a04-source-1979-visit\">陈庆云的同期文章</a> · <a href=\"../topics/f53/index.html#a04-source-huang-anniversary\">纪念册回忆</a> · <a href=\"#a09-source-cen1979\">美国化学会会前短讯题录</a></p>\n<p>与Dolbier等同行的往来后来延续为合作研究和学术讨论。</p><p><a href=\"../topics/chen-reagent/index.html#a06-tfda-cooperation\">TFDA：与Dolbier团队的合作研究 →</a></p></article><article id=\"a09-service\" class=\"cq-display-section\"><h2>以研究生教育、期刊和会议服务学科</h2><p>陈庆云参与研究生教育考评，担任过《有机化学》主编，并主持在上海举办的国际氟化学会议。各项工作见下文<a href=\"#a09-timeline\">学科服务与交流年表</a>。<em>Molecules</em> 的<a href=\"#a09-molecules-2006\">编委名册</a>将他列为顾问编委，单位为中国科学院上海有机化学研究所。</p><p>2005年7月24–29日，第17届国际氟化学会议由上海有机所主办，在上海举行。这是该会议<a href=\"#a09-source-isfc-first-china\">首次在中国召开</a>。陈庆云与黄维垣、蒋锡夔<a href=\"#a09-conference-2005\">共同担任主席</a>。</p>\n<p id=\"a09-cen-2006\">2006年6月5日，Ann M. Thayer 在美国化学会 <em lang=\"en\">Chemical &amp; Engineering News</em> 的封面专题 <em lang=\"en\">Fabulous Fluorine</em> 中具名介绍上海有机所陈庆云的工作，提到他和合作者研究的氟磺酰二氟乙酸酯可在铜催化下提供三氟甲基。<a href=\"#a09-source-cen2006\">报道原文与卷期页码</a> · <a href=\"../topics/chen-reagent/index.html#ref-cq-r05\">1989年论文题录</a></p><p id=\"a09-yjhx-2009\">2009年，《有机化学》编辑部为陈庆云八十华诞撰写贺文，回顾他自1993年任主编以来的办刊工作，并记载该刊于1999年被 SCI-E 收录。<a href=\"#a09-source-yjhx-2009\">编辑部贺文原页</a></p><p id=\"a09-journal-tributes\">2009年，<em>Chinese Journal of Chemistry</em> 第27卷第1期刊出肖吉昌撰写的人物序言。同一期，Xuyi Yue、邱小龙与卿凤翎合著的论文题献陈庆云八十华诞。<a href=\"#a09-cjc-2009\">当期目录</a> · <a href=\"#a09-cjc-preface-2009\">人物序言</a> · <a href=\"#a09-cjc-dedication-2009\">论文献辞</a></p><p>2024年，刘超、郭勇、肖吉昌在 <em>Chem</em> 回顾陈庆云的研究生涯，追溯了电镀抑雾剂研制所得含氟中间体怎样成为后续基础研究的原料。<a href=\"#a09-chem-2024\">英文人物回顾</a> · <a href=\"../topics/f53/index.html#a04-science\">F-53 如何带动基础研究</a></p></article><article id=\"a09-continuity\" class=\"cq-display-section\"><h2>在湖南大学与上海有机所的两次报告会</h2>\n<p id=\"a09-hunan-talk-2008\">2008年11月12日，陈庆云在湖南大学作《卟啉的合成化学》报告，介绍团队的阶段性成果。<a href=\"#a09-awards-hnu\">湖南大学同期报道</a>记载，他致谢时谈到，自己做研究靠的是坚持，有了想法就动手实践。</p>\n<p>2019年1月25日，上海有机所举行陈庆云九十华诞学术报告会。杨国英作为学生代表分享从师经历，Dolbier、肖吉昌、吴生文分别作学术报告。</p><p>陈庆云在致谢中回顾教师培养，以及与黄耀曾、黄维垣、蒋锡夔等同仁和研究生共同工作的经历，把成绩归于有机所集体。他说“有机所永远是我的家”"
+    },
+    {
+      "old": "",
+      "new": "<li id=\"a09-source-museum-education\">中国科学家博物馆。<a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/bd0292/art/2023/art_e2d76717639749c0a6713c2b08a9971a.html\">陈庆云：六十余年研究一种化学元素</a>，2021年10月29日。记载求学经历和育人方法。</li>\n<li id=\"a09-source-youth-certificate\">中国科学家博物馆。<a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zgsl4918/art/2023/art_e57427f0e6b84772afb168c598d7750a.html\">陈庆云在青年专家会议上获得的荣誉证书</a>，1959年馆藏原件。</li>\n<li id=\"a09-source-museum-soviet\">中国科学家博物馆。<a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/bd0292/art/2023/art_2512e25d46904a6f9b56acdd713d45b8.html\">陈庆云留苏专题报道</a>，记载离苏前同事所赠的聚四氟乙烯板和棒。</li>\n<li id=\"a09-source-pku-zeng\">北京大学校史馆。<a href=\"https://www.xsg.pku.edu.cn/detail/1225.html\">曾昭抡</a>。</li>\n<li id=\"a09-source-cen1979\"><a href=\"https://doi.org/10.1021/cen-v057n005.p008a\" lang=\"en\">Chinese scientists to attend ACS meeting</a>。<em lang=\"en\">Chemical &amp; Engineering News</em>，1979年1月29日，57(5)，8。已核对 <a href=\"https://api.crossref.org/works/10.1021/cen-v057n005.p008a\">Crossref 题录</a>，短讯正文待核。</li>\n<li id=\"a09-source-isfc-first-china\">中国科学院上海有机化学研究所。<a href=\"https://sioc.cas.cn/hzjl/gjhy/202401/t20240110_6953516.html\">第24届国际氟化学会议介绍</a>，回顾2005年第17届会议首次在中国召开。会期见<a href=\"https://communities.acs.org/jweok24376/attachments/jweok24376/fluorine-divisiontkb-board/21/1/News2004Fall.pdf#page=7\">美国化学会氟化学分会会讯</a>（2004年秋，第7页）及<a href=\"https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&amp;itemId=info%3Andljp%2Fpid%2F3947848#page=68\">冈山大学工学部研究年报</a>（第19集，第192号报告记录）。</li>\n"
+    },
+    {
+      "old": "sioc.cas.cn/xwzx/tpxw/201901/t20190128_5236051",
+      "new": "www.sioc.ac.cn/news/zhxw/201901/t20190128_6769732"
+    },
+    {
+      "old": "",
+      "new": "import people_life_sources_publication as people_life_sources\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (people_life_sources, people_life_sources.V222_ADDITIONS)"
+    }
+  ]
+}
