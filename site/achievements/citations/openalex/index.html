@@ -146,8 +146,8 @@ const pageSize = 25;
 let matchedRecords = [];
 let shownCount = 0;
 
-const lineNames = {A01: "A01 · 全氟酮化学", A06: "A06 · 含氟试剂", A07: "A07 · 单电子转移", A08: "A08 · 交叉研究"};
-for (const line of data.metadata.lines) lineFilter.add(new Option(lineNames[line] ?? line, line));
+const lineNames = {A01: "全氟酮化学", A06: "含氟试剂", A07: "单电子转移", A08: "交叉研究"};
+for (const line of data.metadata.lines) lineFilter.add(new Option(lineNames[line] ?? "其他成果线", line));
 for (const year of [...data.metadata.years].sort((earlier, later) => earlier - later)) yearFilter.add(new Option(year, year));
 for (const {id, name} of data.metadata.verified_venue_groups) journalFilter.add(new Option(name, id));
 for (const type of data.metadata.types) typeFilter.add(new Option(typeLabels[type] ?? type, type));
@@ -157,7 +157,7 @@ function showNextPage() {
     const item = document.createElement("li");
     const reviewed = reviewedPublications.get(record.id);
     const year = reviewed ? `${record.year}（OpenAlex 样本年份）` : record.year;
-    const meta = makeElement("p", `${year} · ${typeLabels[record.type] ?? record.type} · ${record.lines.join("、")}`);
+    const meta = makeElement("p", `${year} · ${typeLabels[record.type] ?? record.type} · ${record.lines.map(line => lineNames[line] ?? "其他成果线").join("、")}`);
     if (record.venue) meta.append(" · ", venueNames.get(record.venue));
     meta.className = "muted";
     const seeds = makeElement("p", "被引原作：");

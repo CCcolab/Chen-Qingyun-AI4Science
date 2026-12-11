@@ -161,7 +161,10 @@ def inspect_navigation(root: Path = ROOT) -> dict:
             report['errors'].append(name+': '+str(error))
 
     try:
-        labels = json.loads((root/LABEL_PATH).read_bytes()).get('current_labels', {})
+        labels = {**LABELS, **json.loads((root/LABEL_PATH).read_bytes()).get('current_labels', {})}
+
+        def line_label(text, number, names_only):
+            return text.startswith(labels[number]) if names_only else bool(re.match(number+r'\b', text))
         registry = json.loads((site/'data/achievement-lines.json').read_text('utf-8'))['lines']
         if [line['id'] for line in registry] != LINES:
             raise ValueError('The source registry must retain A01 through A09 in order')
@@ -178,17 +181,19 @@ def inspect_navigation(root: Path = ROOT) -> dict:
         def directory_check():
             directory = page(DIRECTORY)
             groups = [n for n in directory.nodes() if n.attrs.get('id', '').startswith('topic-line-')]
+            names_only = any(n.attrs.get('data-line-labels') == 'names' for n in directory.nodes())
             if [n.attrs['id'] for n in groups] != ['topic-line-'+n.lower() for n in LINES]:
                 raise ValueError('The topic directory must contain nine ordered groups A01 through A09')
             for line, group in zip(registry, groups):
                 number = line['id']
                 heading = one((n for n in group.nodes() if n.tag == 'h2'), number+' directory heading')
                 if number in {'A06', 'A08'} and use_topic_groups:
-                    if heading.text() != display_text(number) or links(heading):
+                    heading_label = labels[number] if names_only else display_text(number)
+                    if heading.text() != heading_label or links(heading):
                         raise ValueError(number+' directory heading must identify the whole line')
                 else:
                     link = one(links(heading), number+' heading link')
-                    if not re.match(number+r'\b', link.text()) or destination(site, DIRECTORY, link) != ('index.html', 'line-'+number.lower()):
+                    if not line_label(link.text(), number, names_only) or destination(site, DIRECTORY, link) != ('index.html', 'line-'+number.lower()):
                         raise ValueError(number+' directory heading must link to its own homepage line')
                 targets = {destination(site, DIRECTORY, a) for a in links(group)}
                 for route in line['routes']:
@@ -224,7 +229,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
         for name in ('index.html', 'achievements/index.html'):
             def overview_check(name=name):
                 overview = page(name)
-                names_only = name == 'index.html' and any(
+                names_only = any(
                     n.attrs.get('id') == 'achievement-detail' and n.attrs.get('data-line-labels') == 'names'
                     for n in overview.nodes())
                 result = inspect_line_numbering(site/name, label_location='names' if names_only else 'auto')
@@ -237,7 +242,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                     actual = [destination(site, name, link) for link in legacy_links]
                     if len(legacy_links) != len(LINES) or actual != expected:
                         raise ValueError('Legacy topic navigation must retain the ordered A01–A09 directory links')
-                    if any(not re.match(number+r'\b', link.text())
+                    if any(not line_label(link.text(), number, names_only)
                            for number, link in zip(LINES, legacy_links)):
                         raise ValueError('Legacy topic navigation labels must retain the ordered A01–A09 entries')
                     result.update({'directory_layout': 'legacy-nine-line',
@@ -254,11 +259,11 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                     return result
                 nav = one((n for n in science.nodes() if n.tag == 'nav' and n.attrs.get('aria-label') == '八条科研成果线主要贡献'), 'Eight-line achievement navigation')
                 anchors = links(nav)
-                if len(anchors) != 8 or any(not re.match(number+r'\b', a.text()) for number, a in zip(LINES[:8], anchors)):
+                if len(anchors) != 8 or any(not line_label(a.text(), number, names_only) for number, a in zip(LINES[:8], anchors)):
                     raise ValueError('Achievement preview must retain the ordered A01–A08 entries')
                 community = one((n for n in science.nodes() if n.attrs.get('id') == 'group-community'), 'A09 heritage entry')
                 community_link = one(links(community), 'A09 heritage link')
-                if not re.match(r'A09\b', community_link.text()) or destination(site, name, community_link) != (name, 'line-a09'):
+                if not line_label(community_link.text(), 'A09', names_only) or destination(site, name, community_link) != (name, 'line-a09'):
                     raise ValueError('Achievement preview must retain the A09 heritage entry')
                 directory_link = one((a for a in links(science) if a.text() == '打开完整专题目录'), 'Complete topic-directory link')
                 if destination(site, name, directory_link) != (DIRECTORY, ''):
