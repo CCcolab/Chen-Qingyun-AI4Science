@@ -182,6 +182,7 @@ import home_biography_details_publication as home_biography_details
 import diagram_loading_publication as diagram_loading
 import fluoroketone_reader_publication as fluoroketone_reader
 import fluoromonomer_reader_publication as fluoromonomer_reader
+import pftb_reader_publication as pftb_reader
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -423,7 +424,8 @@ def _previous(root):
                  (home_biography_details, home_biography_details.V223_ADDITIONS),
                  (diagram_loading, diagram_loading.V224_ADDITIONS),
                  (fluoroketone_reader, fluoroketone_reader.V225_ADDITIONS),
-                 (fluoromonomer_reader, fluoromonomer_reader.V226_ADDITIONS))
+                 (fluoromonomer_reader, fluoromonomer_reader.V226_ADDITIONS),
+                 (pftb_reader, pftb_reader.V227_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

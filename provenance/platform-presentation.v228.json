@@ -1,0 +1,372 @@
+{
+  "schema_version": "228.0",
+  "presentation_id": "PLATFORM-PFTB-READER-20261212-v228",
+  "publication_kind": "pftb_reader",
+  "previous_presentation_commit": "c73970649cc5279ebfe9419c27107ea8acfa8efc",
+  "changed_html_paths": [
+    "pftb/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v227.json",
+    "sha256": "906b9cb0df22072a3a26f6f1bf85ee4def8bd5acd0b718747fe2f4743a5cf3d8",
+    "presentation_id": "PLATFORM-FLUOROMONOMER-READER-20261212-v227"
+  },
+  "change_reason": "据原刊和后续文献整理全氟叔丁基化学的原料、卤化物、反应产物与紫外光谱证据，保留既有论证状态及引用入口。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/pftb/index.html",
+      "old_sha256": "1cdc5e68aeb46b5a93701214df47fa49783523eb642cc698e65f9ac2f3c9e778",
+      "old_bytes": 132167,
+      "new_sha256": "babbb2ab1a0683e592c5a0041ec8565ff16a602aa0aac6aba9a50a764953aafc",
+      "new_bytes": 133050,
+      "edits": [
+        {
+          "old_offset": 265,
+          "replacement": 0
+        },
+        {
+          "old_offset": 23558,
+          "replacement": 1
+        },
+        {
+          "old_offset": 25346,
+          "replacement": 2
+        },
+        {
+          "old_offset": 26801,
+          "replacement": 3
+        },
+        {
+          "old_offset": 28949,
+          "replacement": 4
+        },
+        {
+          "old_offset": 29095,
+          "replacement": 5
+        },
+        {
+          "old_offset": 32465,
+          "replacement": 6
+        },
+        {
+          "old_offset": 33287,
+          "replacement": 7
+        },
+        {
+          "old_offset": 33653,
+          "replacement": 8
+        },
+        {
+          "old_offset": 33810,
+          "replacement": 9
+        },
+        {
+          "old_offset": 35056,
+          "replacement": 10
+        },
+        {
+          "old_offset": 37100,
+          "replacement": 11
+        },
+        {
+          "old_offset": 37475,
+          "replacement": 12
+        },
+        {
+          "old_offset": 40587,
+          "replacement": 13
+        },
+        {
+          "old_offset": 67490,
+          "replacement": 14
+        },
+        {
+          "old_offset": 67711,
+          "replacement": 15
+        },
+        {
+          "old_offset": 68820,
+          "replacement": 16
+        },
+        {
+          "old_offset": 74612,
+          "replacement": 17
+        },
+        {
+          "old_offset": 75905,
+          "replacement": 18
+        },
+        {
+          "old_offset": 76241,
+          "replacement": 19
+        },
+        {
+          "old_offset": 77702,
+          "replacement": 20
+        },
+        {
+          "old_offset": 78041,
+          "replacement": 21
+        },
+        {
+          "old_offset": 80029,
+          "replacement": 22
+        },
+        {
+          "old_offset": 82288,
+          "replacement": 23
+        },
+        {
+          "old_offset": 85277,
+          "replacement": 24
+        },
+        {
+          "old_offset": 87283,
+          "replacement": 25
+        },
+        {
+          "old_offset": 87490,
+          "replacement": 26
+        },
+        {
+          "old_offset": 91189,
+          "replacement": 27
+        },
+        {
+          "old_offset": 92660,
+          "replacement": 28
+        },
+        {
+          "old_offset": 93076,
+          "replacement": 29
+        },
+        {
+          "old_offset": 93804,
+          "replacement": 30
+        },
+        {
+          "old_offset": 95157,
+          "replacement": 31
+        },
+        {
+          "old_offset": 100321,
+          "replacement": 32
+        },
+        {
+          "old_offset": 101760,
+          "replacement": 33
+        },
+        {
+          "old_offset": 114042,
+          "replacement": 34
+        },
+        {
+          "old_offset": 119721,
+          "replacement": 35
+        },
+        {
+          "old_offset": 122402,
+          "replacement": 36
+        },
+        {
+          "old_offset": 122590,
+          "replacement": 37
+        },
+        {
+          "old_offset": 122959,
+          "replacement": 38
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "33f351b29272f4cec643ce7d0ce95e7fe898cfed02c1a87844a728fabfefc845",
+      "old_bytes": 33923,
+      "new_sha256": "34e2cc6b46dd6e07d27c5a2682cf73948f53374269e02bc33ff4f2d8d08b319b",
+      "new_bytes": 34029,
+      "edits": [
+        {
+          "old_offset": 11829,
+          "replacement": 39
+        },
+        {
+          "old_offset": 28939,
+          "replacement": 40
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "介绍陈庆云与合作者对全氟叔丁基碘和溴化物的制备、结构、反应与电子效应研究，依据1966年原论文呈现观察、解释及适用条件，并提供后续引文和平台AI整理入口",
+      "new": "依据1966年原刊、陈庆云传和后续论文，梳理全氟叔丁基研究的原料来源、碘溴卤化物制备、反应产物和紫外光谱证据"
+    },
+    {
+      "old": "\" style=\"font-size:.9rem;line-height:1.8;margin:12px 0\"><a href=\"../index.html#line-a03\">所属成果线：全氟叔丁基（PFtB）化学</a> · <a href=\"../topics/index.html\">专题索引</a></p><nav class=\"cq-reader-nav cq-journey-nav\" aria-label=\"本专题阅读导航\">\n  <a class=\"cq-journey-link\" href=\"../index.html\">平台首页</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"../achievements/index.html#heritage-inventory\">九条成果线</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a03-contributions\">成就概览</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a03-representative-study\">从副产物研究全氟叔丁基卤化物</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a03-reaction-evidence\">从两条反应路线辨认产物</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a03-deep-reading\">用紫外光谱比较吸电子效应</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#reception\">学术回响（1966—2022）</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#a03-representative-study-story\">合作与育人</a>\n  <span class=\"cq-journey-separator\" aria-hidden=\"true\">·</span>\n  <a class=\"cq-journey-link\" href=\"#questions\">AI辅助资料整理",
+      "new": " pftb-breadcrumbs\"><a href=\"../index.html#line-a03\">所属成果线：全氟叔丁基（PFtB）化学</a><a href=\"../topics/index.html\">专题索引</a></p>\n<nav class=\"cq-reader-nav cq-journey-nav pftb-navigation\" aria-label=\"本专题阅读导航\">\n  <a href=\"../index.html\">平台首页</a>\n  <a href=\"../index.html#achievement-lines-preview\">完整科研脉络</a>\n  <a href=\"#a03-contributions\">成就概览</a>\n  <a href=\"#pftb-feedstock\">原料来源与合作</a>\n  <a href=\"#a03-representative-study\">碘、溴化物的制备与鉴定</a>\n  <a href=\"#a03-reaction-evidence\">反应产物与亲卤解释</a>\n  <a href=\"#a03-deep-reading\">紫外光谱与吸电子效应</a>\n  <a href=\"#reception\">后续研究与引证</a>\n  <a href=\"#public-references\">参考资料"
+    },
+    {
+      "old": "发现新的反应问题</h2>\n<p>六氟丙烯制取中的副产物全氟异丁烯，引出了全氟叔丁基卤化物研究。陈庆云和合作者把两种卤化物的制备、产物对照与光谱测量放到同一项研究中，追问取代反应从分子的哪一端开始、全氟烷基怎样影响电子分布。1966年，陈庆云、蒋锡夔、陈秉启与实习生梁梦兰共同发表这项成果。</p>\n<nav class=\"a03-overview-cards\" aria-label=\"全氟叔丁基化学的研究成果\">\n  <div class=\"a03-overview-card\"><h3><a href=\"#a03-representative-study\">从副产物研究全氟叔丁基卤化物</a></h3><p>陈庆云、陈秉启等沿用已有方法获得碘化物，再把方法拓展到溴化物，并用分析和化学转化辨认结构。</p></div>\n  <div class=\"a03-overview-card\"><h3><a href=\"#a03-reaction-evidence\">从两条反应路线辨认产物</a></h3><p>两条路线得到了相同的产物，原作者据此提出亲核试剂可能先作用于卤素。</p></div>\n  <div class=\"a03-overview-card\"><h3><a href=\"#a03-deep-reading\">用紫外光谱比较吸电子效应</a></h3><p>把三种完整碘代物放到相同的溶剂对照中，用紫外吸收峰的位移比较电子效应。</p></div>\n  <div class=\"a03-overview-card\"><h3><a href=\"#reception\">学术回响（1966—2022）</a></h3><p>从1967年的海外文献通讯到后续综述和合成论文，追踪成果怎样被著录、讨论和引用",
+      "new": "到全氟叔丁基化学</h2>\n<p>制取六氟丙烯时产生的少量全氟异丁烯，让陈庆云与合作者有了研究全氟叔丁基卤化物的起点。团队制备并鉴定了碘、溴两种卤化物，从产物追问亲核试剂进攻的位置，再用紫外光谱考察结构与吸电子效应的关系。</p>\n<p>陈庆云、蒋锡夔、陈秉启、梁梦兰的论文于1964年9月7日收稿，刊于1966年2月《化学学报》第32卷第1期，第18–25页。</p>\n<nav class=\"a03-overview-cards\" aria-label=\"四个阅读入口\">\n  <div class=\"a03-overview-card\"><h3><a href=\"#pftb-feedstock\">原料来源与合作</a></h3><p>从制取六氟丙烯的副产物追到研究课题，分清材料来源、合作分工和原刊署名。</p></div>\n  <div class=\"a03-overview-card\"><h3><a href=\"#a03-representative-study\">碘、溴化物的制备与鉴定</a></h3><p>碘化物沿用 Krespan 法，原作者将方法拓展至溴化物，并用分析和光谱核对结构。</p></div>\n  <div class=\"a03-overview-card\"><h3><a href=\"#a03-reaction-evidence\">反应产物与亲卤解释</a></h3><p>比较二乙胺和乙醇–氢氧化钾体系所得的产物，区分产物证据与机理推断。</p></div>\n  <div class=\"a03-overview-card\"><h3><a href=\"#a03-deep-reading\">紫外光谱与吸电子效应</a></h3><p>按 1966 年表 1 比较三种碘代物的蓝移，再读作者提出的四基团顺序"
+    },
+    {
+      "old": "><a href=\"#public-references\">参考资料",
+      "new": " class=\"pftb-reading-links\"><a href=\"#ref-a03-1966\">1966年原刊与页码</a><a href=\"#reception\">后续研究与引证"
+    },
+    {
+      "old": "",
+      "new": "<section class=\"cq-study\" id=\"pftb-feedstock\" aria-labelledby=\"pftb-feedstock-title\">\n<h2 id=\"pftb-feedstock-title\">原料来源与合作</h2>\n<p>《氟缘笃志：陈庆云传》第42–45页把研究起点追溯到中国科学院化学研究所时期。制取六氟丙烯获得的少量副产物全氟异丁烯，为陈庆云、陈秉启研究全氟叔丁基碘提供了原料线索。团队1963年迁沪后延续这项研究。原刊记录所用化合物，供料单位和批次仍待同期档案确认。</p>\n<p>蒋锡夔关注位阻和含氟结构怎样改变亲核反应，并与陈庆云等讨论把全氟叔丁基碘用作检验这一问题的对象。陈庆云与陈秉启开展制备与实验，梁梦兰作为实习生参与小课题。原刊第18页按陈庆云、蒋锡夔、陈秉启、梁梦兰署名，第24页并致谢本所元素分析室和物理化学室对元素分析、红外、紫外及核磁测定的支持。</p>\n<aside class=\"cq-study-story\" aria-labelledby=\"a03-representative-study-story\">\n<h3 id=\"a03-representative-study-story\">从实习课题到共同署名</h3>\n<p>传记记载梁梦兰参与了这项小课题。原刊首页脚注标明她是中国科学技术大学1964年应届毕业生。现有资料可确认合作角色，各项测量的个人分工仍无逐项记录。</p>\n</aside>\n<p class=\"pftb-reading-links\"><a href=\"#a03-biography-ref-HERITAGE-S01\">传记第42–45页</a><a href=\"#ref-a03-1966\">原刊首页与致谢</a><a href=\"../topics/fluoromonomers/index.html#a02-monomers\">六氟丙烯的制取与低温分离</a></p>\n</section>\n\n"
+    },
+    {
+      "old": "从副产物研究全氟叔丁基卤化物</h2>\n<h3>科学问题</h3><p>在一种常见的取代反应中，试剂要从卤素对面靠近与它相连的碳。全氟叔丁基碘的这个碳周围挤着三个三氟甲基，卤素这一端却仍然可接近。蒋锡夔想知道，在这样一个分子里，反应会从哪一端开始？</p>\n<h3>研究过程</h3><ol class=\"cq-study-process\">\n<li><h4>把副产物变成可研究的化合物</h4><p>六氟丙烯制备中的少量全氟异丁烯，成为基础研究的起点。陈庆云、陈秉启等采用Krespan既有方法获得全氟叔丁基碘，进一步研究相应溴化物；团队结合元素分析、红外、氟核磁、物性与化学转化支持结构归属。</p></li>\n<li><h4 id=\"a03-reaction-evidence\">从两条反应路线辨认产物</h4><p>研究者把卤化物与二乙胺反应所得的产物，与全氟异丁烯直接反应的产物作比较，还考察了烯胺VII水解后得到的酰胺VIII。两条路线的产物关系，使作者提出一种解释：亲核试剂先作用于卤素，剩下的含氟部分再发生转化。论文也讨论了这些变化能否在一步中发生。</p></li>\n<li><h4>用可比较的光谱量追问电子效应</h4><p>作者测量三种全氟烷基碘代物在C₆H₁₄、乙醇和乙醚中的紫外峰位，用给体溶剂引起的蓝移比较其差别，并在Haszeldine经验关系继续成立的假设下讨论基团效应。这使化合物制备、反应比较与光谱证据形成同一项研究的论证链。</p></li>\n</ol><h3>关键结果</h3>\n<h4>碘原子和溴原子所处的位置</h4><p>同一个碳连着三个三氟甲基，同时还连着碘或溴。作者先用元素分析、红外和氟核磁数据支持这两种结构，再比较它们与二乙胺等试剂反应时的产物。这样就能在碳骨架相同的情况下，考察换掉卤素后是否仍表现出相似的反应行为。</p",
+      "new": "碘、溴化物的制备与鉴定</h2>\n<p>原刊注明碘化物 I 采用文献[6]中 C. G. Krespan 1962年报道的方法。作者将碘化步骤拓展到溴，得到相应溴化物 II，并把 II 与已报道的同一化合物对照。两种卤化物保持相同的支化碳骨架，为随后比较卤素端的反应提供了样品。</p>\n<p class=\"pftb-table-hint\">左右滑动查看完整表格</p>\n<div class=\"cq-study-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"pftb-halides-caption\"><table>\n<caption id=\"pftb-halides-caption\">1966年原刊的结构鉴定证据</caption>\n<thead><tr><th scope=\"col\">原刊对象</th><th scope=\"col\">核对要点</th><th scope=\"col\">原刊页码</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">碘化物 I · (CF₃)₃CI</th><td>沿用已有制备路线。元素分析、红外、¹⁹F NMR 和气相色谱记录共同支持结构归属，原刊还报告了含汞衍生物的分析。</td><td>18–19、21–22</td></tr>\n<tr><th scope=\"row\">溴化物 II · (CF₃)₃CBr</th><td>以溴拓展同一类制备方法。以元素分析、红外、¹⁹F NMR 和已报道物质的对照核定产物身份。</td><td>19、22</td></tr>\n</tbody></table></div"
+    },
+    {
+      "old": "自绘示意（非计算结构，不代表键长、键角或能量）：全氟叔丁基碘 (CF<sub>3</sub>)<sub>3</sub>C–I，三条 –CF<sub>3</sub> 支链构成 PFtB 视觉识别",
+      "new": "全氟叔丁基碘的二维连接示意。中心碳连接三个三氟甲基和一个碘原子"
+    },
+    {
+      "old": "纯文本：(CF3)3C–I，1966论文研究对象之一；不得与阴离子混同",
+      "new": "1966年论文研究的中性碘化物"
+    },
+    {
+      "old": "纯文本：(CF3)3C−，原文讨论中的推断对象；1966年没有直接观测到游离阴离子",
+      "new": "原文用于解释反应的推断中间体"
+    },
+    {
+      "old": "<h4>为什么要连同参照溶剂一起读表</h4><p>直链和支链的两种C₃F₇I在乙醇中的吸收峰都在250.0 nm，仅看这一列，两者相同。但它们在C₆H₁₄中的峰位分别为270.0和274.0 nm，原表所列的蓝移因此分别是20.0和24.0 nm。在同样的比较中，全氟叔丁基碘的蓝移为27.5 nm。作者用这种随溶剂而变的差别讨论基团吸引电子的作用。</p>\n<div class=\"cq-study-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a03-representative-study-results-caption\"><table><caption id=\"a03-representative-study-results-caption\">1966年表1选列：三种完整碘代物的紫外峰位与原表位移（nm）</caption><thead><tr><th scope=\"col\">完整分子</th><th scope=\"col\">C₆H₁₄中λmax</th><th scope=\"col\">乙醇中λmax</th><th scope=\"col\">乙醚中λmax</th><th scope=\"col\">原表位移：乙醇／乙醚</th></tr></thead><tbody><tr><th scope=\"row\">n-C₃F₇I</th><td>270.0</td><td>250.0</td><td>256.0</td><td>20.0／14.0</td></tr><tr><th scope=\"row\">i-C₃F₇I</th><td>274.0</td><td>250.0</td><td>257.0</td><td>24.0／17.0</td></tr><tr><th scope=\"row\">t-C₄F₉I</th><td>288.0</td><td>260.5</td><td>264.0</td><td>27.5／24.0</td></tr></tbody></table></div>\n",
+      "new": ""
+    },
+    {
+      "old": ">蓝移量按原表表示；H为原记C₆H₁₄，B分别为乙醇或乙醚。它们是原作者实测记录，不是本平台新光谱。</p>\n<h3>合作分工</h3>\n<h4>陈庆云、蒋锡夔、陈秉启、梁梦兰</h4><p>陈庆云、蒋锡夔、陈秉启、梁梦兰共同署名1966年论文；作者次序不表示可量化的贡献比例。</p>\n<h4>讨论与实验的配合</h4><p>蒋锡夔一直在寻找能检验含氟卤代物取代行为的具体例子。得知陈庆云与陈秉启已取得全氟叔丁基碘后，他把这个分子的空间结构与原来的疑问联系起来。陈庆云、陈秉启及实习生梁梦兰参与了这项小课题。</p>\n<aside class=\"cq-study-story\" aria-labelledby=\"a03-representative-study-story\"><h3 id=\"a03-representative-study-story\">育人与学风故事：一个基础小课题中的实习生</h3><p>实习生梁梦兰参与了陈庆云、陈秉启开展的这一基础小课题，并成为1966年论文共同作者。青年在具体的结构与反应问题中参与研究，成果署名也保存了这段合作。</p></aside>\n<div class=\"cq-study-meaning\"><h3>学术意义</h3><p>这项工作留下了两个可以追问的结果。反应产物使研究者有理由考虑试剂作用于卤素的路径，陈庆云将这种反应概括为“亲卤反应”。三种碘代物的光谱则给出了比较电子效应的实验尺度。作者说明，当时还缺少CF₃I与CF₃CF₂I的相应数据，向更广基团顺序的推论有赖于经验关系。</p></div>\n<details class=\"cq-journey-fold\"><summary>本例的阅读范围</summary>\n<h3>阅读范围</h3><div class=\"cq-study-scope\"><p>亲核试剂进攻卤素是原作根据产物关系讨论的解释，原文也列一阶段等备选路径；本平台不把中间体图式当成直接观测或机理认证，也不裁定国际优先权。</p><p>表1比较三种完整分子及特定溶剂，不能直接给出孤立基团在任意反应中的普适效应常数；平台数值重放与原作者光谱实验分开。</p></div>\n</details",
+      "new": " class=\"pftb-reading-links\"><a href=\"#ref-a03-1966\">原刊第18–19、21–22页</a><a href=\"#ref-pftb-krespan-1962\">Krespan 1962年书目</a><a href=\"#a03-biography-contribution-1\">结构论证与引文对照</a></p>\n</section"
+    },
+    {
+      "old": "nav class=\"cq-study-nav cq-journey-nav\" aria-label=\"代表成果阅读导航\"><a class=\"cq-journey-link\" href=\"#a03-deep-reading\">接着读：原文图解</a> · <a class=\"cq-journey-link\" href=\"#a03-representative-study-story\">合作与育人</a> · <a class=\"cq-journey-link\" href=\"#ref-a03-1966\">1966年原论文</a></nav>",
+      "new": "section class=\"cq-study\" id=\"a03-reaction-evidence\" aria-labelledby=\"pftb-reactions-title\">\n<h2 id=\"pftb-reactions-title\">反应产物与亲卤解释</h2>\n<p>在通常的亲核取代图景中，试剂进攻与卤素相连的碳。全氟叔丁基碘的中心碳周围有三个三氟甲基。作者比较卤化物与全氟异丁烯各自的反应产物，并据此提出试剂可能从卤素端进攻。</p>\n<p class=\"pftb-table-hint\">左右滑动查看完整表格</p>\n<div class=\"cq-study-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"pftb-reactions-caption\"><table>\n<caption id=\"pftb-reactions-caption\">由底物、分离物与对照读懂原文</caption>\n<thead><tr><th scope=\"col\">原刊比较</th><th scope=\"col\">实际分离或观察的结果</th><th scope=\"col\">原刊页码</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">碘化物 I、溴化物 II 分别与二乙胺作用</th><td>均分离到烯胺 VII · (CF₃)₂C=CF–N(Et)₂。烯胺水解得到酰胺 VIII · (CF₃)₂CH–CON(Et)₂，与全氟异丁烯路线所得样品对照。</td><td>19–20、22–23</td></tr>\n<tr><th scope=\"row\">碘化物 I 在乙醇–氢氧化钾体系中的实验</th><td>分离出饱和醚 IX · (CF₃)₂CH–CF₂OEt 和少量烯醚 X · (CF₃)₂C=CF–OEt。无碱乙醇对照中未见反应。原刊的这一分离实验记在 I 下。</td><td>20、23</td></tr>\n<tr><th scope=\"row\">碘化物 I 的过量碱对照</th><td>水相检出氟离子，原报数量相当于底物全部 C–F 键的 65%。少量油状物的结构未获鉴定。</td><td>23–24</td></tr>\n</tbody></table></div>\n<p>原文式（3）、（3′）及页脚讨论了经中间体的路径和一步完成的可能。分离产物为亲卤解释提供依据，游离全氟叔丁基阴离子及各步顺序仍属推断。这里的烯胺、酰胺和醚都改变了原卤化物骨架，产物结构与后来的全氟叔丁基转移研究各有区别。</p>\n<p class=\"pftb-reading-links\"><a href=\"#ref-a03-1966\">原刊式（3）、（3′）及实验部分</a><a href=\"#a03-biography-contribution-2\">机制论证与引文对照</a><a href=\"#reception\">1992年综述中的二乙胺反应</a></p>\n"
+    },
+    {
+      "old": "!-- DEEP_READING_ENTRY_A03:BEGIN -->\n<style id=\"a03-deep-reading-entry-style\">.cq-deep-entry{box-sizing:border-box;max-width:1120px;margin:20px auto;padding:12px 18px;background:#eef7f7;border-left:4px solid #177c80;line-height:1.8}.cq-deep-entry a{color:#086878;text-decoration:underline}@media(max-width:620px){.cq-deep-entry{margin:14px 10px}}</style><p class=\"cq-deep-entry cq-journey-bridge\">上文表1保留了原作者的峰位与位移。下面先辨认三种完整碘代物的连接关系，再对照原表的列名、空白和解释前提，读懂电子效应论证的范围。 <a class=\"cq-journey-link\" href=\"#a03-deep-reading\">进入原文图解：先看完整分子，再读1966年表1 →</a></p>\n<!-- DEEP_READING_ENTRY_A03:END --",
+      "new": "style id=\"a03-deep-reading-entry-style\">\n.pftb-navigation,.pftb-reading-links{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem}\n.pftb-navigation a{padding:.28rem .7rem;border:1px solid #c8d8cd;border-radius:7px;line-height:1.65;text-decoration:none}\nheader .pftb-navigation a{border-color:#73958c}\n.pftb-navigation a:hover{text-decoration:underline}\n.pftb-breadcrumbs{font-size:.92rem}\n.pftb-breadcrumbs a+a{margin-inline-start:.9rem}\n.pftb-table-hint{display:none;color:var(--muted);font-size:.87rem}\n.cq-study-table,.a03-biography-table{max-width:100%;overscroll-behavior-inline:contain}\n#pftb-feedstock,#a03-reaction-evidence,#a03-deep-reading,#a03-representative-study{scroll-margin-top:24px}\n@media(max-width:620px){.pftb-table-hint{display:block}.pftb-navigation a{font-size:.9rem}}\n@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}\n</style"
+    },
+    {
+      "old": "p class=\"cq-deep-label\">全氟叔丁基（PFtB）化学 · 深入原文</p>\n<h2 id=\"a03-deep-reading-title\">用紫外光谱比较吸电子效应</h2>\n<p><a href=\"#ref-a03-1966\">1966年原论文第21页表1</a>记录了三种全氟烷基碘代物换用溶剂时的峰位和位移。</p>\n<p>三种碘代物的结构怎样不同，原表的峰位又该怎样读？",
+      "new": "h2 id=\"a03-deep-reading-title\">紫外光谱与吸电子效应</h2>\n<p><a href=\"#ref-a03-1966\">1966年原刊第21页表1</a>以 C₆H₁₄ 中的紫外峰位为参照，比较同一分子换用乙醇或乙醚后的蓝移。两种 C₃F₇I 在乙醇中的峰位同为 250.0 nm，参照峰位分别为 270.0 和 274.0 nm，蓝移因此不同。</p>\n<p class=\"pftb-table-hint\">左右滑动查看完整表格</p>\n<div class=\"cq-study-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a03-representative-study-results-caption\"><table><caption id=\"a03-representative-study-results-caption\">1966年表1选列：三种完整碘代物的紫外峰位与原表位移（nm）</caption><thead><tr><th scope=\"col\">完整分子</th><th scope=\"col\">C₆H₁₄中λmax</th><th scope=\"col\">乙醇中λmax</th><th scope=\"col\">乙醚中λmax</th><th scope=\"col\">原表位移：乙醇／乙醚</th></tr></thead><tbody><tr><th scope=\"row\">n-C₃F₇I</th><td>270.0</td><td>250.0</td><td>256.0</td><td>20.0／14.0</td></tr><tr><th scope=\"row\">i-C₃F₇I</th><td>274.0</td><td>250.0</td><td>257.0</td><td>24.0／17.0</td></tr><tr><th scope=\"row\">t-C₄F₉I</th><td>288.0</td><td>260.5</td><td>264.0</td><td>27.5／24.0</td></tr></tbody></table></div>\n<p>以乙醇为例，直链、支链和全氟叔丁基碘的蓝移依次为 20.0、24.0、27.5 nm。乙醚对照给出相同的实测先后。作者借用 Haszeldine 的经验关系，把这项观察同其他化学论据结合，在式（10）提出 –C(CF₃)₃ &gt; –CF(CF₃)₂ &gt; –CF₂CF₃ &gt; –CF₃ 的诱导效应顺序。表1只实测三种完整碘代物，缺少 CF₃CF₂I 和 CF₃I 的对应数据，完整顺序含外推。"
+    },
+    {
+      "old": "下",
+      "new": "上"
+    },
+    {
+      "old": "个化合物下面并列λ高峰和ε，不能把ε当成第二个峰位。读溶剂位移时，先在同一分子的λ列比较C₆H₁₄与乙醇或乙醚，再看表末直接列出的δ值。这里沿用原表数字作读图，不重算已完成的六项位移，也不把原记C₆H₁₄自行指定为某一异构体",
+      "new": "种化合物均并列峰位 λ 和吸收系数 ε。原页未另列 ε 的单位。读溶剂位移时，先在同一分子的λ列比较C₆H₁₄与乙醇或乙醚，再看表末直接列出的δ值。这里沿用原表数字作读图，原记 C₆H₁₄ 的具体异构体未另作指定"
+    },
+    {
+      "old": "h3>共同研究与学术接续</h3>\n<p>1966年原作由陈庆云、蒋锡夔、陈秉启、梁梦兰共同署名；原表光谱数据属于原研究团队，未逐项对应到个人测量分工。</p>\n\n<h3>怎样理解这项工作</h3>\n<p>这项工作将新化合物的结构、特殊反应行为与光谱比较连成论证链，使全氟烷基电子效应成为能够由具体实验追问的问题。</p>\n<details class=\"cq-deep-scope\"><summary>图解与论断的适用范围</summary><p>只重绘原文三种完整分子并复用原表，不新增未测对象、光谱数据或算术结果。</p><p>原作者的经验解释及其限制分别保留；不由三行数据授予普适基团常数、反应势垒或机理资格。</p><p>Krespan为原作使用的既有制备方法来源；本图不是首次制备或独立实验复现的声明。</p></details>\n\n\n<p class=\"cq-journey-link\"><a class=\"cq-journey-link\" href=\"#arguments\">继续读：原始论证与引文对照</a> · <a class=\"cq-journey-link\" href=\"#reception\">后续文献怎样采用与评议</a></p>\n<nav class=\"cq-deep-nav cq-journey-nav\" aria-label=\"原文图解阅读导航\"><a class=\"cq-journey-link\" href=\"#a03-representative-study\">返回代表成果</a> · <a class=\"cq-journey-link\" href=\"#a03-representative-study-story\">合作与育人</a> · <a class=\"cq-journey-link\" href=\"../achievements/index.html#line-a03\">本线概览</a></nav>",
+      "new": "p class=\"pftb-reading-links\"><a href=\"#ref-a03-1966\">原刊第20–21页与式（10）</a><a href=\"#a03-biography-contribution-3\">电子效应论证与限制</a><a href=\"#reception\">后续文献的采用与评议</a></p>\n"
+    },
+    {
+      "old": "../index.html#source-pf01",
+      "new": "#ref-a03-1966"
+    },
+    {
+      "old": "下方“学术回响”",
+      "new": "<a href=\"#reception\">后续研究与引证</a>"
+    },
+    {
+      "old": "../index.html#source-pf01",
+      "new": "#ref-a03-1966"
+    },
+    {
+      "old": "下方“学术回响”",
+      "new": "<a href=\"#reception\">后续研究与引证</a>"
+    },
+    {
+      "old": "../index.html#source-pf01",
+      "new": "#ref-a03-1966"
+    },
+    {
+      "old": "下方“学术回响”",
+      "new": "<a href=\"#reception\">后续研究与引证</a>"
+    },
+    {
+      "old": "下方“学术回响”",
+      "new": "<a href=\"#reception\">后续研究与引证</a>"
+    },
+    {
+      "old": "学术回响（1966—2022）</h2>\n      <p>时间线先回答“引用了哪一项命题”，并按原始研究、书目传播、直接引文、引证附录区分。国际期刊发表、境外题录收录与境外作者评议不混作单一的“国际认可”",
+      "new": "后续研究与引证</h2>\n      <p>原论文后来进入综述，也被新的全氟叔丁基化方法引用。各条注明它是题录传播、团队后续实验，还是其他作者引用了具体结果"
+    },
+    {
+      "old": "",
+      "new": "          <span class=\"tl-year\">1979</span><span class=\"tl-type\">相关实验</span>\n          <h3>Tedder、Walton 与 Vertommen 研究自由基加成</h3>\n          <p>期刊摘要记载三位作者以全氟叔丁基碘为自由基前体，考察全氟叔丁基自由基对乙烯和四种含氟乙烯的加成位置。该研究可与1980年调聚论文对照，也可见到同一种碘化物如何用于与1966年亲核反应不同的研究问题。</p>\n          <p><a href=\"#ref-pftb-tedder-1979\">期刊题录及摘要</a></p>\n        </div>\n      </li>\n\n      <li class=\"tl-node\" id=\"team-follow-up-1980\">\n        <div class=\"tl-card\">\n          <span class=\"tl-year\">1980</span><span class=\"tl-type\">团队后续研究</span>\n          <h3>全氟叔丁基碘用于偏氟乙烯调聚</h3>\n          <p>陈庆云、马振中、蒋锡夔、张元发、贾世茂研究偏氟乙烯的自由基调聚，第179页记全氟叔丁基碘形成的单加成与二加成物，第183页文献[7]回引1966年成果。同一碘化物在这里用于研究加成、链长及端基转化。</p>\n          <p><a href=\"../topics/fluoromonomers/index.html#a02-deep-reading\">1980年偏氟乙烯调聚论文与原刊入口</a></p>\n        </div>\n      </li>\n\n      <li class=\"tl-node\">\n        <div class=\"tl-card\">\n"
+    },
+    {
+      "old": "三处语境共用同一篇文献身份；俄文原刊与英译刊不重复计数",
+      "new": "英译刊第42页将1966年研究列入制备背景，第44页讨论反应路径，第48页描述碘化物与二乙胺的反应。三处都可经文献[84]回查"
+    },
+    {
+      "old": "论文在 PFtB 比 CF<sub>3</sub> 具有更强吸电子性质的论述中直接",
+      "new": "Qian Wang、Quan Tao、Hui Dong、Chuanfa Ni、Xiaoming Xie、Jinbo Hu 报道新的亲核全氟叔丁基化方法。第27318页在比较 PFtB 与 CF<sub>3</sub> 的吸电子性质时，以文献[5a]"
+    },
+    {
+      "old": "边界：不据此将2022年芳炔方法归属于陈先生，也不称其全面验证1966年全部理论",
+      "new": "魏志强等研究芳炔的区域选择性全氟叔丁基化，成果归该论文作者。引文[7a]对应1966年的历史背景"
+    },
+    {
+      "old": "后续文献的四篇直接引文是本页所列材料的下限，其中2005年成组引文作为附录；1992年综述的三处引用仍属于一篇。题录传播与科研引用分别理解",
+      "new": "本页列出其他团队直接引用1966年研究的文献共四篇，其中1992年为同一综述的三处语境，2005年为成组引文。1979年相关实验和1980年团队后续另列"
+    },
+    {
+      "old": "\n<section id=\"team-follow-up-1980\"><div class=\"wrap\"><div class=\"sec-head\"><h2>团队后续研究：1980 年偏氟乙烯调聚</h2><p>同一碘化物，不同的反应问题</p></div><p>1980年，陈庆云、马振中、蒋锡夔、张元发、贾世茂将全氟叔丁基碘用于偏氟乙烯自由基调聚，并考察四氯化碳体系，比较产物结构和加成位置。具体产物与转化见含氟单体、氟橡胶与氟油专题。</p><p>这是同一化合物上的团队后续研究。1966年的反应解释与1980年的自由基调聚各有对象和条件，后者不构成对前者机理或光谱数据的独立验证。</p><p><a href=\"../topics/fluoromonomers/index.html#a02-vdf-1980\">含氟单体、氟橡胶与氟油：后续调聚研究</a></p></div></section>\n",
+      "new": ""
+    },
+    {
+      "old": "Y1966/V32/I1/18\">全氟和多氟型有机化合物的化学特性——全氟叔丁基碘以及全氟烷基的诱导效应顺序</a>。《化学学报》1966，32(1)：18–25。第18–19页列作者、制备及结构证据。第19–20页式（3）、（3′）及页脚讨论反应路径。紫外光谱表见印刷第21页表1，基团顺序见式（10）。 <button type=\"button\" class=\"mini-btn js-only\" data-copy-source=\"PF01\">复制完整书目信息</button></li>",
+      "new": "abstract/abstract342642.shtml\">全氟和多氟型有机化合物的化学特性——全氟叔丁基碘以及全氟烷基的诱导效应顺序</a>。《化学学报》1966，32(1)，18–25页。1964年9月7日收稿，1966年2月刊载。第18–19、21–22页记制备与鉴定，第19–20、22–24页记反应解释与实验，第21页表1记录紫外光谱，第24页列致谢。 <a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=342642\">期刊原刊 PDF（18–25页）</a> <button type=\"button\" class=\"mini-btn js-only\" data-copy-source=\"PF01\">复制完整书目信息</button></li>\n<li id=\"ref-pftb-krespan-1962\">C. G. Krespan。<a href=\"https://pubs.acs.org/doi/10.1021/jo01052a080\"><em>Synthesis of Fluoroalkyl Iodides</em></a>。<em>Journal of Organic Chemistry</em>，1962，27(5)，1813–1814页。为1966年原刊引用的方法来源，链接为出版社书目。</li>\n<li id=\"ref-pftb-tedder-1979\">J. M. Tedder、J. C. Walton、L. L. T. Vertommen。<a href=\"https://pubs.rsc.org/en/content/articlelanding/1979/f1/f19797501040\"><em>Free radical addition to olefins. Part 25.—Addition of perfluoro-t-butyl radicals to fluoro-olefins</em></a>。<em>J. Chem. Soc., Faraday Trans. 1</em>，1979，75，1040–1049页。链接为期刊题录与摘要。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "          <a class=\"src-link\" href=\"https://www.sioc.cas.cn/hjbktz/lwfb/202201/P020220114352683106497.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所存档原文（PDF第1页）</a>\n"
+    },
+    {
+      "old": "aria-label=\"全氟叔丁基（PFtB）化学页末返回\" style=\"display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:16px\"><a href=\"../index.html\">返回平台首页</a><a href=\"../achievements/index.html#line-a03\">返回成果汇总",
+      "new": "class=\"pftb-navigation\" aria-label=\"全氟叔丁基（PFtB）化学页末返回\"><a href=\"../index.html\">返回平台首页</a><a href=\"../index.html#achievement-lines-preview\">返回完整科研脉络"
+    },
+    {
+      "old": "Y1966/V32/I1/18",
+      "new": "abstract/abstract342642.shtml"
+    },
+    {
+      "old": "",
+      "new": "window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':"
+    },
+    {
+      "old": "",
+      "new": "  function revealAnchor(id){\n    var node = document.getElementById(id).parentElement;\n    while(node){\n      if(node.tagName==='DETAILS') node.open = true;\n      node = node.parentElement;\n    }\n    requestAnimationFrame(function(){ scrollToId(id); });\n  }\n"
+    },
+    {
+      "old": "questAnimationFrame(function(){ scrollToId(id); }",
+      "new": "vealAnchor(id"
+    },
+    {
+      "old": "questAnimationFrame(function(){ scrollToId(initialAnchor); }",
+      "new": "vealAnchor(initialAnchor"
+    },
+    {
+      "old": "",
+      "new": "import pftb_reader_publication as pftb_reader\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (pftb_reader, pftb_reader.V227_ADDITIONS)"
+    }
+  ]
+}
