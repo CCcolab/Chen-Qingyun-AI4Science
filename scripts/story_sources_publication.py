@@ -192,6 +192,7 @@ import doklady_holdings_publication as doklady_holdings
 import topic_structure_publication as topic_structure
 import vdf_paper_fold_publication as vdf_paper_fold
 import vdf_paper_source_publication as vdf_paper_source
+import topic_evidence_folds_publication as topic_evidence_folds
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -443,7 +444,8 @@ def _previous(root):
                  (doklady_holdings, doklady_holdings.V233_ADDITIONS),
                  (topic_structure, topic_structure.V234_ADDITIONS),
                  (vdf_paper_fold, vdf_paper_fold.V235_ADDITIONS),
-                 (vdf_paper_source, vdf_paper_source.V236_ADDITIONS))
+                 (vdf_paper_source, vdf_paper_source.V236_ADDITIONS),
+                 (topic_evidence_folds, topic_evidence_folds.V237_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
