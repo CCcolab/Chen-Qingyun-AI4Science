@@ -1,0 +1,84 @@
+{
+  "schema_version": "240.0",
+  "presentation_id": "PLATFORM-HOME-LINEAGE-DESTINATIONS-20261213-v240",
+  "publication_kind": "home_lineage_destinations",
+  "previous_presentation_commit": "e29dc945cbd5d5b07732cc135696fc68d84fd99a",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v239.json",
+    "sha256": "7749342ff4f99ff0a1e59f791772f17497695659fe536736bbad85cc3ca3f29e",
+    "presentation_id": "PLATFORM-HOME-HERITAGE-CONSOLIDATION-20261213-v239"
+  },
+  "change_reason": "校正首页学术传承线的师承、育人与人物故事入口，精简与年表及出版报道重复的描述，保留旧锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "25a3951837aa56323f36364c5e20de46b1ed0814adb7b9bdbefef3ff163e55f4",
+      "old_bytes": 353689,
+      "new_sha256": "550a0c302c20ed265b0b3559aabe9c91e5766471e8596e31fcef4318aeddc0db",
+      "new_bytes": 353530,
+      "edits": [
+        {
+          "old_offset": 160286,
+          "replacement": 0
+        },
+        {
+          "old_offset": 161169,
+          "replacement": 1
+        },
+        {
+          "old_offset": 162198,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "bb9a4aa4fe40ed9e2d6e2efccb44b15068f46f89abbdab4b96cef1dcbfb13af1",
+      "old_bytes": 35479,
+      "new_sha256": "48cc4d153c24bc33491d7fb9390947f4ac29316c2e7d6de827593e8dda70fdf7",
+      "new_bytes": 35641,
+      "edits": [
+        {
+          "old_offset": 12523,
+          "replacement": 3
+        },
+        {
+          "old_offset": 30495,
+          "replacement": 4
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "<a href=\"people/index.html#a09-mentors\">师承与育人</a></strong>　陈庆云在九十华诞致谢中回顾了北大和留苏时期的师承。1984 年获批为博士生导师，鼓励学生自主选题、讨论谱图和独立写作，由高年级同学参与带教。七旬后仍与学生共读卟啉文献、讨论实验。</p>\n              <p><strong>学科服务与国际交流</strong>　1979 年与黄维垣、冯允恭赴美参会，1993 年起任《有机化学》主编，1990 年代任 IUPAC 有机化学命名委员会中国国家代表。2005 年与黄维垣、蒋锡夔共同担任第 17 届国际氟化学会议主席。2006 年，<a href=\"people/index.html#a09-cen-2006\"><em lang=\"en\">C&amp;EN</em> 封面专题</a>具名报道了他和合作者的研究",
+      "new": "师承与育人</strong>　陈庆云在九十华诞致谢中回顾了北大和留苏时期的师承。1984 年获批为博士生导师，鼓励学生自主选题、讨论谱图和独立写作，由高年级同学参与带教。七旬后仍与学生共读卟啉文献、讨论实验。</p>\n              <p><strong>学科服务</strong>　1993 年起任《有机化学》主编，1990 年代任 IUPAC 有机化学命名委员会中国国家代表。2005 年与黄维垣、蒋锡夔共同担任第 17 届国际氟化学会议主席"
+    },
+    {
+      "old": "representative-study\">选题、写作与带教</a></li>\n                <li><a href=\"people/index.html#a09-service\">期刊",
+      "new": "mentors\">师承</a></li>\n                <li><a href=\"people/index.html#a09-independent\">选题、写作与带教</a></li>\n                <li><a href=\"people/index.html#a09-service\">学科服务"
+    },
+    {
+      "old": "",
+      "new": "#story-index"
+    },
+    {
+      "old": "",
+      "new": "import home_lineage_destinations_publication as home_lineage_destinations\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_lineage_destinations, home_lineage_destinations.V239_ADDITIONS)"
+    }
+  ]
+}
