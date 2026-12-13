@@ -1,0 +1,68 @@
+{
+  "schema_version": "234.0",
+  "presentation_id": "PLATFORM-DOKLADY-HOLDINGS-20261213-v234",
+  "publication_kind": "doklady_holdings",
+  "previous_presentation_commit": "08a25e8c6610f3b8b83b55c3d320babb487db7cd",
+  "changed_html_paths": [
+    "topics/early-fluoroketones/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v233.json",
+    "sha256": "103d491432b910aacea86307f96e195d1eb3aa8223ad6852a1eb8811350b4b69",
+    "presentation_id": "PLATFORM-MATHNET-CATALOGUE-20261213-v233"
+  },
+  "change_reason": "在两篇俄文原刊的官方题录旁补充印第安纳大学纸本馆藏入口和两卷索书号。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/early-fluoroketones/index.html",
+      "old_sha256": "41df19edc2c3c5f801a4e74b6a9976b3fa847f6c637644b6b6ccb020455de891",
+      "old_bytes": 256324,
+      "new_sha256": "aa9e63aa7a16b608a9df07f5da4be4833f50533e2c9ac09ae3d9db90d6d5ad15",
+      "new_bytes": 256651,
+      "edits": [
+        {
+          "old_offset": 252144,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "6e8a1981f17fa0650427ee8bf92edfd29651964b853b5d2acd3e5a00c230b9a1",
+      "old_bytes": 34675,
+      "new_sha256": "a7fb0f1ccf3302503eaad264d2afcb8f8a871d0af55303974571d90875c97d4a",
+      "new_bytes": 34801,
+      "edits": [
+        {
+          "old_offset": 12163,
+          "replacement": 1
+        },
+        {
+          "old_offset": 29691,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "p>两卷纸本均藏于印第安纳大学布卢明顿分校。第 133 卷索书号 <span lang=\"en\">AS262.A3 D6 v.133 1960</span>，第 134 卷索书号 <span lang=\"en\">AS262.A3 D6 v.134 1960</span>。<a href=\"https://iucat.iu.edu/iuc/2127146\" target=\"_blank\" rel=\"noopener noreferrer\">查看印第安纳大学馆藏</a>。</p><"
+    },
+    {
+      "old": "",
+      "new": "import doklady_holdings_publication as doklady_holdings\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (doklady_holdings, doklady_holdings.V233_ADDITIONS)"
+    }
+  ]
+}
