@@ -1,0 +1,92 @@
+{
+  "schema_version": "233.0",
+  "presentation_id": "PLATFORM-MATHNET-CATALOGUE-20261213-v233",
+  "publication_kind": "mathnet_catalogue",
+  "previous_presentation_commit": "d7a34b826a5f13f896a63c1d5df7db537eb12296",
+  "changed_html_paths": [
+    "topics/early-fluoroketones/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v232.json",
+    "sha256": "7a7456cfa2497ed1a18ee9a2f19f9ff5d66d9efaaa8291744e0e8d9f1295cf9d",
+    "presentation_id": "PLATFORM-TOPIC-EDITORIAL-20261213-v232"
+  },
+  "change_reason": "将两篇俄文原刊的不稳定 PDF 直达入口换为 Math-Net.Ru 官方题录，标明卷期、印刷页码和平台全文入口，按第134卷表1订正苯硫酚对照。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/early-fluoroketones/index.html",
+      "old_sha256": "cb04ed1cde88481a3e4d0f31d1fb917183ab69d03203c6a862de03ddce41e204",
+      "old_bytes": 256316,
+      "new_sha256": "41df19edc2c3c5f801a4e74b6a9976b3fa847f6c637644b6b6ccb020455de891",
+      "new_bytes": 256324,
+      "edits": [
+        {
+          "old_offset": 27346,
+          "replacement": 0
+        },
+        {
+          "old_offset": 68563,
+          "replacement": 1
+        },
+        {
+          "old_offset": 69433,
+          "replacement": 2
+        },
+        {
+          "old_offset": 250982,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "d84efbd5bfff2665961a8ee19b58edd653626cf1bce1afd8e633578e133738b8",
+      "old_bytes": 34545,
+      "new_sha256": "6e8a1981f17fa0650427ee8bf92edfd29651964b853b5d2acd3e5a00c230b9a1",
+      "new_bytes": 34675,
+      "edits": [
+        {
+          "old_offset": 12105,
+          "replacement": 4
+        },
+        {
+          "old_offset": 29561,
+          "replacement": 5
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "分别列出 IV 与水、醇、氨及胺的开环产物。其中水、过量氨、苯胺和甘氨酸乙酯四项有星号对照，",
+      "new": "列出 IV 的亲核开环产物。水、过量氨、苯胺和苯硫酚四项带有单星号，脚注记载"
+    },
+    {
+      "old": "php/getFT.phtml?jrnid=dan&option_lang=rus&paperid=23922&what=fullt",
+      "new": "rus/dan23922"
+    },
+    {
+      "old": "php/getFT.phtml?jrnid=dan&option_lang=rus&paperid=24193&what=fullt",
+      "new": "rus/dan24193"
+    },
+    {
+      "old": "a href=\"https://www.mathnet.ru/php/getFT.phtml?jrnid=dan&amp;option_lang=rus&amp;paperid=23922&amp;what=fullt\">Сопряжение связей в 1,1-бис-(трифторметил)-2-нитроэтилене и гексафторизопропилиденмалоновом эфире</a>。Доклады Академии наук СССР，1960，133(5)：1113–1116。<a href=\"https://www.mathnet.ru/rus/dan23922\">Math-Net.Ru 俄文原刊及 PDF</a>。</li><li><span id=\"a01-deep-reading-source-cq-r01\" class=\"cq-display-anchor\" aria-hidden=\"true\"></span><span id=\"a01-hist-source-cq-r01\" class=\"cq-display-anchor\" aria-hidden=\"true\"></span><span id=\"ref-cq-r01\" class=\"cq-display-anchor\" aria-hidden=\"true\"></span>E. M. Rokhlin、N. P. Gambaryan、陈庆云、I. L. Knuniants：<a href=\"https://www.mathnet.ru/php/getFT.phtml?jrnid=dan&amp;option_lang=rus&amp;paperid=24193&amp;what=fullt\">2-Фенил-4-гексафторизопропилиденоксазолон-5</a>。Доклады Академии наук СССР，1960，134(6)：1367–1370。<a href=\"https://www.mathnet.ru/rus/dan24193\">Math-Net.Ru 俄文原刊及 PDF</a>",
+      "new": "span lang=\"ru\">Сопряжение связей в 1,1-бис-(трифторметил)-2-нитроэтилене и гексафторизопропилиденмалоновом эфире</span>。<em lang=\"ru\">Доклады Академии наук СССР</em>，1960 年，第 133 卷第 5 期，1113–1116 页。<a href=\"https://www.mathnet.ru/rus/dan23922\">Math-Net.Ru 官方题录（第 133 卷）</a>。在题录页点击 <span lang=\"ru\">PDF полного текста</span>，可查阅 4 页俄文扫描全文。</li><li><span id=\"a01-deep-reading-source-cq-r01\" class=\"cq-display-anchor\" aria-hidden=\"true\"></span><span id=\"a01-hist-source-cq-r01\" class=\"cq-display-anchor\" aria-hidden=\"true\"></span><span id=\"ref-cq-r01\" class=\"cq-display-anchor\" aria-hidden=\"true\"></span>E. M. Rokhlin、N. P. Gambaryan、陈庆云、I. L. Knuniants：<span lang=\"ru\">2-Фенил-4-гексафторизопропилиденоксазолон-5</span>。<em lang=\"ru\">Доклады Академии наук СССР</em>，1960 年，第 134 卷第 6 期，1367–1370 页。<a href=\"https://www.mathnet.ru/rus/dan24193\">Math-Net.Ru 官方题录（第 134 卷）</a>。在题录页点击 <span lang=\"ru\">PDF полного текста</span>，可查阅 4 页俄文扫描全文"
+    },
+    {
+      "old": "",
+      "new": "import mathnet_catalogue_publication as mathnet_catalogue\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (mathnet_catalogue, mathnet_catalogue.V232_ADDITIONS)"
+    }
+  ]
+}
