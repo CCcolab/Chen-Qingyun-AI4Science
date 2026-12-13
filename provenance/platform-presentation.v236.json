@@ -1,0 +1,164 @@
+{
+  "schema_version": "236.0",
+  "presentation_id": "PLATFORM-VDF-PAPER-FOLD-20261213-v236",
+  "publication_kind": "vdf_paper_fold",
+  "previous_presentation_commit": "a7ba79a2a871095f5914c99dcaf877182123190b",
+  "changed_html_paths": [
+    "topics/fluoromonomers/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v235.json",
+    "sha256": "527fd9dd08bdb5a669e82854d9bb3378f97d1f61df88acda00178660002b45ca",
+    "presentation_id": "PLATFORM-TOPIC-STRUCTURE-20261213-v235"
+  },
+  "change_reason": "将1980年偏氟乙烯调聚论文并入氟溴油章节的相关研究小节，正文保留一段概述，原刊、图解、数据和考辨归入一个默认折叠入口。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/fluoromonomers/index.html",
+      "old_sha256": "97fa62c41d8cd17776c03818e2ef95d578c64a2af91250a1738a2d8c6a7bd3d1",
+      "old_bytes": 35520,
+      "new_sha256": "56111a3eb14e8f8dcef3d4a1c52e3d198379c73e4d00c8803193336b59aada02",
+      "new_bytes": 34418,
+      "edits": [
+        {
+          "old_offset": 7603,
+          "replacement": 0
+        },
+        {
+          "old_offset": 16819,
+          "replacement": 1
+        },
+        {
+          "old_offset": 17267,
+          "replacement": 2
+        },
+        {
+          "old_offset": 19000,
+          "replacement": 3
+        },
+        {
+          "old_offset": 19116,
+          "replacement": 4
+        },
+        {
+          "old_offset": 24431,
+          "replacement": 5
+        },
+        {
+          "old_offset": 24729,
+          "replacement": 6
+        },
+        {
+          "old_offset": 25305,
+          "replacement": 7
+        },
+        {
+          "old_offset": 25661,
+          "replacement": 8
+        },
+        {
+          "old_offset": 28085,
+          "replacement": 9
+        },
+        {
+          "old_offset": 28287,
+          "replacement": 10
+        },
+        {
+          "old_offset": 28328,
+          "replacement": 11
+        },
+        {
+          "old_offset": 34997,
+          "replacement": 12
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "b3fafab689185d245a49798ea7ad8321ff93020e6e3e24baf3e4226fd8bdc1ca",
+      "old_bytes": 34923,
+      "new_sha256": "fe83f948580a3008860c1fd9a562bb997987f611672bed4c9d5dc6a03afb65d9",
+      "new_bytes": 35041,
+      "edits": [
+        {
+          "old_offset": 12273,
+          "replacement": 13
+        },
+        {
+          "old_offset": 29939,
+          "replacement": 14
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "<p>1980年，陈庆云等发表偏氟乙烯调聚研究，鉴定了不同链长的产物，并考察了如何把端基转化为烯烃、酰胺或羧酸。</p>\n",
+      "new": ""
+    },
+    {
+      "old": "出处与偏氟乙烯调聚</summary>\n<p>传记第39页脚注②引《中国科学院》（当代中国出版社，2009年）第291页，原页和卷次仍待核查。1980年发表的另一项研究以偏氟乙烯为烯烃，考察调聚物结构和端基转化",
+      "new": "传记出处</summary>\n<p>传记第39页脚注②引《中国科学院》（当代中国出版社，2009年）第291页，原页和卷次仍待核查"
+    },
+    {
+      "old": "1980年调聚原刊",
+      "new": "偏氟乙烯调聚研究"
+    },
+    {
+      "old": "</section>\n<!-- REPRESENTATIVE_STUDY_A02:END -->\n",
+      "new": ""
+    },
+    {
+      "old": ".cq-deep{box-sizing:border-box;max-width:1120px;margin:28px auto;padding:clamp(20px,4vw,40px);border:1px solid #c7d9df;border-top:4px solid #177c80;border-radius:14px;background:#fff;color:#172b3a;line-height:1.85;overflow-wrap:anywhere}.cq-deep h2{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.5;margin:.4em 0 1em}.cq-deep h3{font-size:1.15rem;margin:1.6em 0 .6em}.cq-deep h4{margin:.5em 0}.cq-deep p{max-width:78ch}.cq-deep-label{font-size:.9rem;color:#25636d}.cq-deep-identity,.cq-deep-cite{font-size:.86rem;color:#496471}.cq-deep-cite{margin-top:.25em}.cq-deep a{color:#087080;text-decoration:underline;text-underline-offset:.15em}.cq-deep-flow,.cq-deep-molecules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin:1.2em 0;padding:0;list-style:none}.cq-deep-flow>li,.cq-deep-molecule{border:1px solid #cfdee3;border-radius:10px;padding:16px;background:#f5fafb;min-width:0}.cq-deep-step{display:block;color:#177c80;font-size:.82rem;font-weight:700}.cq-deep-flow>li p,.cq-deep-molecule p{margin:.6em 0}.cq-deep svg{display:block;max-width:100%;width:100%;height:auto;background:#fff}.cq-deep figure{margin:1.4em 0}.cq-deep figcaption{font-weight:600;margin:.8em 0}.cq-deep-note,.cq-deep-scope{font-size:.9rem;color:#3c5360;background:#f5f8fa;border-left:3px solid #c0d1d9;padding:12px 16px}.cq-deep-table{overflow-x:auto;margin:1.4em 0}.cq-deep table{width:100%;min-width:540px;border-collapse:collapse;font-size:.92rem}.cq-deep th,.cq-deep td{border:1px solid #cfdbe1;padding:10px 12px;text-align:left;vertical-align:top}.cq-deep thead{background:#edf5f7}.cq-deep caption{text-align:left;font-weight:600;margin-bottom:10px}.cq-deep-nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px}.cq-deep-sources{font-size:.9rem;padding-left:1.4em}.cq-deep-entry{box-sizing:border-box;max-width:1120px;margin:20px auto;padding:12px 18px;background:#eef7f7;border-left:4px solid #177c80;line-height:1.8}.cq-deep-entry a{color:#086878;text-decoration:underline}@media(max-width:620px){.cq-deep{margin:18px 10px;padding:20px 16px}.cq-deep-flow,.cq-deep-molecules{grid-template-columns:1fr}.cq-deep-entry{margin:14px 10px}.cq-deep h2{font-size:1.35rem}}</style>\n<section class=\"cq-deep\" id=\"a02-deep-reading\" aria-labelledby=\"a02-deep-reading-title\">\n<h2 id=\"a02-deep-reading-title\">1980年偏氟乙烯调聚论文</h2",
+      "new": "\n#a02-deep-reading{margin-top:1.5rem;padding-top:.7rem;border-top:1px solid var(--line)}\n#a02-deep-reading figure{margin:1.4rem 0}\n#a02-deep-reading figcaption{font-weight:600;margin:.8em 0}\n.cq-deep-flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin:1.2em 0;padding:0;list-style:none}\n.cq-deep-flow>li{border:1px solid #cfdee3;border-radius:10px;padding:16px;background:#f5fafb;min-width:0}\n.cq-deep-step{display:block;color:#177c80;font-size:.82rem;font-weight:700}\n.cq-deep-flow>li h4,.cq-deep-flow>li p{margin:.6em 0}\n.cq-deep-note{font-size:.9rem;color:#3c5360;background:#f5f8fa;border-left:3px solid #c0d1d9;padding:12px 16px}\n.cq-deep-table{overflow-x:auto;margin:1.4em 0}\n.cq-deep-table table{width:100%;min-width:540px;border-collapse:collapse;font-size:.92rem}\n.cq-deep-table th,.cq-deep-table td{border:1px solid #cfdbe1;padding:10px 12px;text-align:left;vertical-align:top}\n.cq-deep-table thead{background:#edf5f7}\n.cq-deep-table caption{text-align:left;font-weight:600;margin-bottom:10px}\n@media(max-width:620px){.cq-deep-flow{grid-template-columns:1fr}}\n</style>\n<section id=\"a02-deep-reading\" aria-labelledby=\"a02-deep-reading-title\">\n<h3 id=\"a02-deep-reading-title\">相关研究 · 偏氟乙烯调聚</h3>\n<p>1980年，陈庆云与合作者比较了偏氟乙烯与四氯化碳、全氟叔丁基碘的调聚反应，分离鉴定不同链长的产物，据此判断自由基的主要加成方向。论文还提出，部分含氟羧酸的碱金属盐可用作含氟烯烃聚合的乳化剂。</p>\n<details class=\"cq-journey-fold\">\n<summary>1980年原刊与实验数据</summary"
+    },
+    {
+      "old": "\n<details class=\"cq-journey-fold\"><summary>产物系列、加成方向与端基转化</summary>\n<h3>两种调聚剂所得产物</h3",
+      "new": "<h4>两种调聚剂所得产物</h4"
+    },
+    {
+      "old": "3>判断单加成物的连接方式</h3",
+      "new": "4>判断单加成物的连接方式</h4"
+    },
+    {
+      "old": "3>单加成物3的两条转化支路</h3",
+      "new": "4>单加成物3的两条转化支路</h4"
+    },
+    {
+      "old": "/details>\n<div id=\"a02-vdf-1980\"><details class=\"cq-journey-fold\"><summary>原刊数据与产物判定</summary",
+      "new": "div id=\"a02-vdf-1980\"><h4>原刊数据与产物判定</h4"
+    },
+    {
+      "old": "etails></div>\n",
+      "new": "iv>"
+    },
+    {
+      "old": "",
+      "new": "</details>\n"
+    },
+    {
+      "old": "",
+      "new": "</section>\n<!-- REPRESENTATIVE_STUDY_A02:END -->\n"
+    },
+    {
+      "old": "",
+      "new": " || anchor.id === \"a02-deep-reading\""
+    },
+    {
+      "old": "",
+      "new": "import vdf_paper_fold_publication as vdf_paper_fold\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (vdf_paper_fold, vdf_paper_fold.V235_ADDITIONS)"
+    }
+  ]
+}
