@@ -1,0 +1,68 @@
+{
+  "schema_version": "231.0",
+  "presentation_id": "PLATFORM-TONGJI-CATALOGUE-20261213-v231",
+  "publication_kind": "tongji_catalogue",
+  "previous_presentation_commit": "9ec8da2e002ff8ae086f3ee8c130f63610752f87",
+  "changed_html_paths": [
+    "topics/refrigerants/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v230.json",
+    "sha256": "34b75266c6c915267fa9c4fcb83e0239f74b74a6231dc83cc9bb64034a707050",
+    "presentation_id": "PLATFORM-CHAPTER-NAVIGATION-20261212-v230"
+  },
+  "change_reason": "将制冷剂专题的同济旧馆藏详情链接替换为官方书目检索入口，注明合订本期次、索书号及条码。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/refrigerants/index.html",
+      "old_sha256": "1a175a6b852c32460e86eb358210dc30eb63c4f35bed9825fe7813719c6fc194",
+      "old_bytes": 29392,
+      "new_sha256": "4411e9b12552421766ee86d261042831e827d7a33ad6333d54fab5f1f4a29140",
+      "new_bytes": 29438,
+      "edits": [
+        {
+          "old_offset": 25128,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "bd60e6c8cc2c0add85c935fe67c09370a3c2fbe7360bfc70ee479843b211485a",
+      "old_bytes": 34297,
+      "new_sha256": "f9e816d6ba9a000ac158802a319fe39e459ec20ffb76bbe343f52b297a76afe1",
+      "new_bytes": 34423,
+      "edits": [
+        {
+          "old_offset": 11995,
+          "replacement": 1
+        },
+        {
+          "old_offset": 29313,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "<a href=\"https://webpac.tongji.edu.cn/opac/item.php?marc_no=5161384931616a514b33644136574c626d624a5153413d3d\">同济大学图书馆馆藏</a>登记该刊 1996 年第 1–6 期合订本，索书号 TQ/QZ003",
+      "new": "可从<a href=\"https://webpac.tongji.edu.cn/#/Home\">同济大学图书馆书目检索</a>查找《上海化工》（ISSN 1004-017X）。嘉定期刊过刊库藏 1996 年第 1–6 期合订本，含第 1 期，索书号 TQ/QZ003，馆藏条码 50013344"
+    },
+    {
+      "old": "",
+      "new": "import tongji_catalogue_publication as tongji_catalogue\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (tongji_catalogue, tongji_catalogue.V230_ADDITIONS)"
+    }
+  ]
+}

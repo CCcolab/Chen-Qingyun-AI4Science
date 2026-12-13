@@ -185,6 +185,7 @@ import fluoromonomer_reader_publication as fluoromonomer_reader
 import pftb_reader_publication as pftb_reader
 import refrigerant_reader_publication as refrigerant_reader
 import chapter_navigation_publication as chapter_navigation
+import tongji_catalogue_publication as tongji_catalogue
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -429,7 +430,8 @@ def _previous(root):
                  (fluoromonomer_reader, fluoromonomer_reader.V226_ADDITIONS),
                  (pftb_reader, pftb_reader.V227_ADDITIONS),
                  (refrigerant_reader, refrigerant_reader.V228_ADDITIONS),
-                 (chapter_navigation, chapter_navigation.V229_ADDITIONS))
+                 (chapter_navigation, chapter_navigation.V229_ADDITIONS),
+                 (tongji_catalogue, tongji_catalogue.V230_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
