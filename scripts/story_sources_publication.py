@@ -189,6 +189,7 @@ import tongji_catalogue_publication as tongji_catalogue
 import topic_editorial_publication as topic_editorial
 import mathnet_catalogue_publication as mathnet_catalogue
 import doklady_holdings_publication as doklady_holdings
+import topic_structure_publication as topic_structure
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -437,7 +438,8 @@ def _previous(root):
                  (tongji_catalogue, tongji_catalogue.V230_ADDITIONS),
                  (topic_editorial, topic_editorial.V231_ADDITIONS),
                  (mathnet_catalogue, mathnet_catalogue.V232_ADDITIONS),
-                 (doklady_holdings, doklady_holdings.V233_ADDITIONS))
+                 (doklady_holdings, doklady_holdings.V233_ADDITIONS),
+                 (topic_structure, topic_structure.V234_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
