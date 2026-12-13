@@ -1,0 +1,76 @@
+{
+  "schema_version": "237.0",
+  "presentation_id": "PLATFORM-VDF-PAPER-SOURCE-20261213-v237",
+  "publication_kind": "vdf_paper_source",
+  "previous_presentation_commit": "3e59db71d8f288e0b5e13bd2abb2389891755967",
+  "changed_html_paths": [
+    "topics/fluoromonomers/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v236.json",
+    "sha256": "f4b92bf7913177bb149e13405e40d794262b3616695a65bb33f06be67520ae27",
+    "presentation_id": "PLATFORM-VDF-PAPER-FOLD-20261213-v236"
+  },
+  "change_reason": "修复1980年偏氟乙烯调聚论文自本站访问原刊PDF时的下载问题。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/fluoromonomers/index.html",
+      "old_sha256": "56111a3eb14e8f8dcef3d4a1c52e3d198379c73e4d00c8803193336b59aada02",
+      "old_bytes": 34418,
+      "new_sha256": "e345e0a72d42e6a8275f1d72f094c45fb6b42755bdb3f1627887e718c57f1dbe",
+      "new_bytes": 34476,
+      "edits": [
+        {
+          "old_offset": 21252,
+          "replacement": 0
+        },
+        {
+          "old_offset": 31849,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "fe83f948580a3008860c1fd9a562bb997987f611672bed4c9d5dc6a03afb65d9",
+      "old_bytes": 35041,
+      "new_sha256": "a6a51f4d828cebce47f32cc8a3137bee8b814c0ebc515e8dd177113350e7d850",
+      "new_bytes": 35167,
+      "edits": [
+        {
+          "old_offset": 12325,
+          "replacement": 2
+        },
+        {
+          "old_offset": 30057,
+          "replacement": 3
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": " referrerpolicy=\"no-referrer\""
+    },
+    {
+      "old": "",
+      "new": " referrerpolicy=\"no-referrer\""
+    },
+    {
+      "old": "",
+      "new": "import vdf_paper_source_publication as vdf_paper_source\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (vdf_paper_source, vdf_paper_source.V236_ADDITIONS)"
+    }
+  ]
+}
