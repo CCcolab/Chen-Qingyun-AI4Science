@@ -193,6 +193,7 @@ import topic_structure_publication as topic_structure
 import vdf_paper_fold_publication as vdf_paper_fold
 import vdf_paper_source_publication as vdf_paper_source
 import topic_evidence_folds_publication as topic_evidence_folds
+import home_heritage_consolidation_publication as home_heritage_consolidation
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -445,7 +446,8 @@ def _previous(root):
                  (topic_structure, topic_structure.V234_ADDITIONS),
                  (vdf_paper_fold, vdf_paper_fold.V235_ADDITIONS),
                  (vdf_paper_source, vdf_paper_source.V236_ADDITIONS),
-                 (topic_evidence_folds, topic_evidence_folds.V237_ADDITIONS))
+                 (topic_evidence_folds, topic_evidence_folds.V237_ADDITIONS),
+                 (home_heritage_consolidation, home_heritage_consolidation.V238_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

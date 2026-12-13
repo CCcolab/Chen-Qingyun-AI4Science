@@ -225,8 +225,8 @@
 :is(.major-achievements-panel,.home-biography-panel,.home-research-lines-panel){padding:clamp(18px,4vw,38px);background:#fffefa;border:1px solid #d6e0d9;border-top:4px solid #176e62;border-radius:12px}
 :is(.major-achievements,.home-biography,.home-research-lines) :is(h2,h3){font-family:inherit;line-height:1.35}
 :is(.major-achievements,.home-biography,.home-research-lines) h2{margin:0 0 .65em;font-size:var(--home-section-title-size)}
-.major-achievement-grid,.home-heritage-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.major-achievement-card,.home-heritage-card,.home-line-card{min-width:0;padding:12px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;overflow-wrap:anywhere}
+.major-achievement-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.major-achievement-card,.home-line-card{min-width:0;padding:12px 16px;background:#edf4ee;border:1px solid #d6e3d8;border-left:3px solid #176e62;border-radius:8px;overflow-wrap:anywhere}
 .major-achievement-card,.home-line-card,.home-line-body{display:flex;flex-direction:column;margin:0}
 .home-line-body{flex:1}
 .major-achievement-card h3{margin:0 0 .35em;font-size:var(--home-card-title-size)}
@@ -403,8 +403,6 @@
 .home-biography h3,.home-research-lines :where(h3){margin:0 0 .45em;font-size:var(--home-card-title-size)}
 .home-biography-phase-heading h3{margin:0;text-wrap:balance}
 .home-biography-phase-heading .home-biography-phase-note{margin:.55rem 0 0;color:#344e48;font-size:.88rem;line-height:1.7;text-wrap:pretty}
-.home-biography-heritage .home-heritage-mentors{margin:0 0 .9rem;color:#344e48;font-size:.92rem;line-height:1.7}
-.home-heritage-grid p{margin:0}
 .home-biography-milestones{display:grid;align-content:start;gap:.58rem;list-style:none;min-width:0;margin:.1rem 0 0;padding:0 0 0 1.08rem;border-left:1px solid #b8c9bd;font-size:.9rem;line-height:1.62}
 .home-biography-milestones>li{position:relative;display:grid;grid-template-columns:6.3rem minmax(0,1fr);gap:.58rem;min-width:0;overflow-wrap:anywhere}
 .home-biography-milestones>li::before{position:absolute;inset-inline-start:-1.29rem;top:.5em;width:.38rem;height:.38rem;border:1px solid #4b7969;border-radius:50%;background:#fcfbf5;content:""}
@@ -443,8 +441,6 @@
 .home-story-label{font-weight:600;margin-inline-end:.15rem}
 .home-story-links a,#heritage-stories{scroll-margin-top:24px}
 .home-biography :is(#biography,#timeline){scroll-margin-top:24px}
-.home-biography-heritage{margin-top:1.25rem;padding-top:1rem;border-top:1px solid #d6e0d9}
-.home-biography-heritage>h3{font-size:1.28rem;margin-bottom:.7rem}
 .home-echo-publications,.home-achievement-echo-grid>.home-echo-openalex{grid-column:1/-1}
 .home-echo-publications>h3{margin:.3rem 0 .65rem;font-size:var(--archive-card-size);line-height:1.35}
 .home-echo-publications-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:.75rem;align-items:stretch}
@@ -466,19 +462,15 @@
 .home-book-feature .home-book-meta{font-size:.88rem;color:#344e48}
 .home-book-feature .home-book-description{margin-top:.4rem}
 @media(max-width:480px){.home-book-feature{column-gap:.75rem}.home-book-content{display:contents}.home-book-heading{align-self:center}.home-book-copy{grid-column:1/-1}}
-.home-heritage-grid{align-items:stretch}
-.home-heritage-card{display:flex;flex-direction:column;height:100%;padding-block:14px}
-.home-heritage-card .home-heritage-action{margin-top:auto;padding-top:.65rem}
 .home-heritage-story{display:inline-flex;gap:.4rem;white-space:nowrap}
-.home-heritage-grid h4{margin:0 0 .45em;font:700 var(--home-card-title-size)/1.35 var(--home-section-font)}
 .home-biography a{color:#155d55;text-underline-offset:.18em}
-.home-biography-nav,.home-lines-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin:1rem 0 0;font-size:.9rem}
+.home-lines-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin:1rem 0 0;font-size:.9rem}
 .home-line-alias{display:block;scroll-margin-top:24px}
 .home-diagram-sources { margin-top: .75rem; padding: .55rem 0 0; font-size: .9rem; }
 .home-diagram-sources ul { margin: .55rem 0 0; padding-inline-start: 1.3rem; }
 .home-diagram-sources li + li { margin-top: .55rem; }
 .home-lines-grid{align-items:stretch}
-@media(max-width:640px){.major-achievement-grid,.home-heritage-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.major-achievement-grid{grid-template-columns:minmax(0,1fr)}}
 
 @media(min-width:721px) and (max-width:1100px){.site-header .header-inner{flex-wrap:wrap;gap:8px 24px;padding:14px 0}.site-header .nav{flex-wrap:wrap;gap:8px 16px}}
 
@@ -953,7 +945,7 @@
 <section class="home-biography" id="people" aria-labelledby="home-biography-title">
   <div class="wrap home-biography-panel">
     <h2 id="home-biography-title">走近陈先生：生平与研究历程</h2>
-    <p class="home-biography-lede">陈庆云是我国有机氟化学的开拓者之一。他从六氟丙酮反应起步，参与含氟材料研制，又从生产和实验中提出新的化学问题。这种从观察出发、用实验追问的研究方法，也贯穿于他对学生的指导。</p>
+    <p class="home-biography-lede">陈庆云是我国有机氟化学的开拓者之一。他从六氟丙酮反应起步，参与含氟材料研制，又从生产和实验中提出新的化学问题。</p>
     <!-- HERITAGE_LIFE_BEGIN -->
     <section id="biography" class="home-biography-chronicle" aria-label="生平与研究历程">
       <span id="timeline-heading" class="home-line-alias" aria-hidden="true"></span>
@@ -1101,28 +1093,6 @@
         <figcaption><strong>图　陈庆云的生平与科研历程。</strong> 四个阶段的详细年份和专题入口见<a href="#biography">分章年表</a>，授奖记录见<a href="people/index.html#a09-awards">奖励与荣誉</a>。</figcaption>
       </figure>
     </details>
-    <section class="home-biography-heritage" aria-labelledby="home-biography-heritage-title">
-      <h3 id="home-biography-heritage-title">学术传承与学科服务</h3>
-      <p class="home-heritage-mentors"><strong>师承</strong>　<a href="people/index.html#a09-mentors">陈庆云在九十华诞致谢中回顾</a>，北大时期受曾昭抡、邢其毅、唐敖庆、徐光宪、蒋明谦等先生培养，留苏时得到克鲁扬茨和甘巴里扬指导。</p>
-      <div class="home-heritage-grid">
-        <article class="home-heritage-card">
-          <h4>人才培养与学术传承</h4>
-          <p>1984年获批为博士生导师。他主张“培养研究者，而不是操作工”。学生起步时从严指导，随后逐步放手，让他们独立选题和写作。郭勇回忆，陈先生曾用春节的一周修改郭勇的第二篇文稿。七旬后，陈先生仍和学生一起研读卟啉文献、讨论实验。</p>
-          <p class="home-heritage-action"><a href="people/index.html#a09-representative-study">进入育人与学术传承专题 →</a></p>
-        </article>
-        <article class="home-heritage-card">
-          <h4>学科建设与国际交流</h4>
-          <p>1979年与黄维垣、冯允恭赴美参加冬季氟化学会议。1993年起任《有机化学》主编，1990年代任 IUPAC 有机化学命名委员会中国国家代表。2005年，第17届国际氟化学会议首次在中国召开，他与黄维垣、蒋锡夔共同担任主席。2006年，<a href="people/index.html#a09-cen-2006"><em lang="en">C&amp;EN</em> 封面专题</a>具名介绍了他和合作者的研究。</p>
-          <p class="home-heritage-action"><a href="people/index.html#a09-service">进入学科服务与国际交流 →</a></p>
-        </article>
-      </div>
-      <nav class="home-biography-nav people-story-bar" aria-label="人物与合作故事">
-        <a id="heritage-stories" href="people/stories/index.html"><strong>阅读全部人物与合作故事 →</strong></a>
-        <a href="people/stories/index.html#stories-st17">留苏师门</a>
-        <a href="people/stories/index.html#stories-st20">赴美报告 F-53</a>
-        <a href="people/stories/index.html#stories-st24">宇根山健治的贺信</a>
-      </nav>
-    </section>
   </div>
 </section>
 
@@ -1454,10 +1424,10 @@
 
               <rect class="heritage-inner" x="242" y="411" width="844" height="56" rx="7"/>
               <text class="heritage-label" x="260" y="433">治学育人</text>
-              <text class="heritage-text" x="322" y="433">鼓励自主选题  ·  共同讨论谱图  ·  指导独立写作  ·  高年级同学参与带教</text>
+              <text class="heritage-text" x="322" y="433">北大与留苏师承  ·  自主选题、讨论谱图与独立写作  ·  高年级同学参与带教</text>
 
               <text class="heritage-label" x="260" y="456">学科服务</text>
-              <text class="heritage-text" x="322" y="456">《有机化学》主编  ·  IUPAC 有机化学命名委员会中国国家代表  ·  2005 年第 17 届国际氟化学会议主席之一</text>
+              <text class="heritage-text" x="322" y="456">《有机化学》主编  ·  IUPAC 有机化学命名委员会中国国家代表  ·  2005 年与黄维垣、蒋锡夔共同担任第 17 届国际氟化学会议主席</text>
             </g>
           </a>
 
@@ -1647,10 +1617,11 @@
           <span class="home-line-alias" id="heritage-story-st07" aria-hidden="true"></span>
           <p class="case-side home-line-category">学术传承线</p>
           <div class="case-main home-line-body">
-            <h3 id="heritage-line-feature-title"><a href="people/index.html">学科建设与人才培养</a></h3>
+            <h3 id="heritage-line-feature-title"><a href="people/index.html"><span id="home-biography-heritage-title">学科建设与人才培养</span></a></h3>
             <details class="home-line-fold" open>
               <summary aria-label="学科建设与人才培养的简介与链接"><span class="home-line-more">展开</span><span class="home-line-less">收起</span></summary>
-              <p>鼓励学生自主选题、讨论谱图、独立写作，由高年级同学参与带教。曾任《有机化学》主编、IUPAC 有机化学命名委员会中国国家代表及第17届国际氟化学会议主席。</p>
+              <p><strong><a href="people/index.html#a09-mentors">师承与育人</a></strong>　陈庆云在九十华诞致谢中回顾了北大和留苏时期的师承。1984 年获批为博士生导师，鼓励学生自主选题、讨论谱图和独立写作，由高年级同学参与带教。七旬后仍与学生共读卟啉文献、讨论实验。</p>
+              <p><strong>学科服务与国际交流</strong>　1979 年与黄维垣、冯允恭赴美参会，1993 年起任《有机化学》主编，1990 年代任 IUPAC 有机化学命名委员会中国国家代表。2005 年与黄维垣、蒋锡夔共同担任第 17 届国际氟化学会议主席。2006 年，<a href="people/index.html#a09-cen-2006"><em lang="en">C&amp;EN</em> 封面专题</a>具名报道了他和合作者的研究。</p>
               <ul class="major-achievement-links">
                 <li><a href="people/index.html#a09-representative-study">选题、写作与带教</a></li>
                 <li><a href="people/index.html#a09-service">期刊与国际交流</a></li>
@@ -1661,6 +1632,7 @@
                 <a id="heritage-story-st05" href="people/stories/index.html#stories-st05">自主选题</a>
                 <span class="home-heritage-story"><span aria-hidden="true">·</span> <a id="heritage-story-st14" href="people/stories/index.html#stories-st14">春节改稿</a></span>
                 <span class="home-heritage-story"><span aria-hidden="true">·</span> <a id="heritage-story-st22" href="people/stories/index.html#stories-st22">伯顿来信</a></span>
+                <span class="home-heritage-story"><span aria-hidden="true">·</span> <a id="heritage-stories" href="people/stories/index.html">全部人物与合作故事</a></span>
               </p>
             </details>
           </div>

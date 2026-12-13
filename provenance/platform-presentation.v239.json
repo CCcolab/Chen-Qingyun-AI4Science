@@ -1,0 +1,172 @@
+{
+  "schema_version": "239.0",
+  "presentation_id": "PLATFORM-HOME-HERITAGE-CONSOLIDATION-20261213-v239",
+  "publication_kind": "home_heritage_consolidation",
+  "previous_presentation_commit": "fac1d478329d5cd6880442ac1faec74cfea8ec57",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v238.json",
+    "sha256": "f032f85df06ac8c5f705482ad8a4334ca6df4596a997e8ef0a4bd8d6e19ba41d",
+    "presentation_id": "PLATFORM-TOPIC-EVIDENCE-FOLDS-20261213-v238"
+  },
+  "change_reason": "移除首页生平栏目下的学术传承与学科服务版面，将师承、育人、学科服务和人物故事入口并入完整科研脉络，保留旧锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "8305d10b878ea2f99067362e8951e2c7fd2eb17775393f253fef8639ea3734a8",
+      "old_bytes": 355926,
+      "new_sha256": "25a3951837aa56323f36364c5e20de46b1ed0814adb7b9bdbefef3ff163e55f4",
+      "new_bytes": 353689,
+      "edits": [
+        {
+          "old_offset": 11374,
+          "replacement": 0
+        },
+        {
+          "old_offset": 20789,
+          "replacement": 1
+        },
+        {
+          "old_offset": 23910,
+          "replacement": 2
+        },
+        {
+          "old_offset": 26018,
+          "replacement": 3
+        },
+        {
+          "old_offset": 26295,
+          "replacement": 4
+        },
+        {
+          "old_offset": 26470,
+          "replacement": 5
+        },
+        {
+          "old_offset": 26936,
+          "replacement": 6
+        },
+        {
+          "old_offset": 103240,
+          "replacement": 7
+        },
+        {
+          "old_offset": 119215,
+          "replacement": 8
+        },
+        {
+          "old_offset": 147589,
+          "replacement": 9
+        },
+        {
+          "old_offset": 147929,
+          "replacement": 10
+        },
+        {
+          "old_offset": 162985,
+          "replacement": 11
+        },
+        {
+          "old_offset": 163266,
+          "replacement": 12
+        },
+        {
+          "old_offset": 164476,
+          "replacement": 13
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "ec9a9e9daaa942a5c83e2decf61089fdb8bfdb970164da1096bee83b6c72097e",
+      "old_bytes": 35309,
+      "new_sha256": "bb9a4aa4fe40ed9e2d6e2efccb44b15068f46f89abbdab4b96cef1dcbfb13af1",
+      "new_bytes": 35479,
+      "edits": [
+        {
+          "old_offset": 12445,
+          "replacement": 14
+        },
+        {
+          "old_offset": 30325,
+          "replacement": 15
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "heritage-grid,.home-lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.major-achievement-card,.home-heritage",
+      "new": "lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}\n.major-achievement"
+    },
+    {
+      "old": ".home-biography-heritage .home-heritage-mentors{margin:0 0 .9rem;color:#344e48;font-size:.92rem;line-height:1.7}\n.home-heritage-grid p{margin:0}\n",
+      "new": ""
+    },
+    {
+      "old": ".home-biography-heritage{margin-top:1.25rem;padding-top:1rem;border-top:1px solid #d6e0d9}\n.home-biography-heritage>h3{font-size:1.28rem;margin-bottom:.7rem}\n",
+      "new": ""
+    },
+    {
+      "old": ".home-heritage-grid{align-items:stretch}\n.home-heritage-card{display:flex;flex-direction:column;height:100%;padding-block:14px}\n.home-heritage-card .home-heritage-action{margin-top:auto;padding-top:.65rem}\n",
+      "new": ""
+    },
+    {
+      "old": ".home-heritage-grid h4{margin:0 0 .45em;font:700 var(--home-card-title-size)/1.35 var(--home-section-font)}\n",
+      "new": ""
+    },
+    {
+      "old": "biography-nav,.home-",
+      "new": ""
+    },
+    {
+      "old": ",.home-heritage-grid",
+      "new": ""
+    },
+    {
+      "old": "这种从观察出发、用实验追问的研究方法，也贯穿于他对学生的指导。",
+      "new": ""
+    },
+    {
+      "old": "    <section class=\"home-biography-heritage\" aria-labelledby=\"home-biography-heritage-title\">\n      <h3 id=\"home-biography-heritage-title\">学术传承与学科服务</h3>\n      <p class=\"home-heritage-mentors\"><strong>师承</strong>　<a href=\"people/index.html#a09-mentors\">陈庆云在九十华诞致谢中回顾</a>，北大时期受曾昭抡、邢其毅、唐敖庆、徐光宪、蒋明谦等先生培养，留苏时得到克鲁扬茨和甘巴里扬指导。</p>\n      <div class=\"home-heritage-grid\">\n        <article class=\"home-heritage-card\">\n          <h4>人才培养与学术传承</h4>\n          <p>1984年获批为博士生导师。他主张“培养研究者，而不是操作工”。学生起步时从严指导，随后逐步放手，让他们独立选题和写作。郭勇回忆，陈先生曾用春节的一周修改郭勇的第二篇文稿。七旬后，陈先生仍和学生一起研读卟啉文献、讨论实验。</p>\n          <p class=\"home-heritage-action\"><a href=\"people/index.html#a09-representative-study\">进入育人与学术传承专题 →</a></p>\n        </article>\n        <article class=\"home-heritage-card\">\n          <h4>学科建设与国际交流</h4>\n          <p>1979年与黄维垣、冯允恭赴美参加冬季氟化学会议。1993年起任《有机化学》主编，1990年代任 IUPAC 有机化学命名委员会中国国家代表。2005年，第17届国际氟化学会议首次在中国召开，他与黄维垣、蒋锡夔共同担任主席。2006年，<a href=\"people/index.html#a09-cen-2006\"><em lang=\"en\">C&amp;EN</em> 封面专题</a>具名介绍了他和合作者的研究。</p>\n          <p class=\"home-heritage-action\"><a href=\"people/index.html#a09-service\">进入学科服务与国际交流 →</a></p>\n        </article>\n      </div>\n      <nav class=\"home-biography-nav people-story-bar\" aria-label=\"人物与合作故事\">\n        <a id=\"heritage-stories\" href=\"people/stories/index.html\"><strong>阅读全部人物与合作故事 →</strong></a>\n        <a href=\"people/stories/index.html#stories-st17\">留苏师门</a>\n        <a href=\"people/stories/index.html#stories-st20\">赴美报告 F-53</a>\n        <a href=\"people/stories/index.html#stories-st24\">宇根山健治的贺信</a>\n      </nav>\n    </section>\n",
+      "new": ""
+    },
+    {
+      "old": "鼓励自主选题  ·  共同讨论谱图  ·  指导",
+      "new": "北大与留苏师承  ·  自主选题、讨论谱图与"
+    },
+    {
+      "old": "第 17 届国际氟化学会议主席之一",
+      "new": "与黄维垣、蒋锡夔共同担任第 17 届国际氟化学会议主席"
+    },
+    {
+      "old": "学科建设与人才培养",
+      "new": "<span id=\"home-biography-heritage-title\">学科建设与人才培养</span>"
+    },
+    {
+      "old": "鼓励学生自主选题、讨论谱图、独立写作，由高年级同学参与带教。曾任《有机化学》主编、IUPAC 有机化学命名委员会中国国家代表及第17届国际氟化学会议主席",
+      "new": "<strong><a href=\"people/index.html#a09-mentors\">师承与育人</a></strong>　陈庆云在九十华诞致谢中回顾了北大和留苏时期的师承。1984 年获批为博士生导师，鼓励学生自主选题、讨论谱图和独立写作，由高年级同学参与带教。七旬后仍与学生共读卟啉文献、讨论实验。</p>\n              <p><strong>学科服务与国际交流</strong>　1979 年与黄维垣、冯允恭赴美参会，1993 年起任《有机化学》主编，1990 年代任 IUPAC 有机化学命名委员会中国国家代表。2005 年与黄维垣、蒋锡夔共同担任第 17 届国际氟化学会议主席。2006 年，<a href=\"people/index.html#a09-cen-2006\"><em lang=\"en\">C&amp;EN</em> 封面专题</a>具名报道了他和合作者的研究"
+    },
+    {
+      "old": "",
+      "new": "                <span class=\"home-heritage-story\"><span aria-hidden=\"true\">·</span> <a id=\"heritage-stories\" href=\"people/stories/index.html\">全部人物与合作故事</a></span>\n"
+    },
+    {
+      "old": "",
+      "new": "import home_heritage_consolidation_publication as home_heritage_consolidation\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_heritage_consolidation, home_heritage_consolidation.V238_ADDITIONS)"
+    }
+  ]
+}
