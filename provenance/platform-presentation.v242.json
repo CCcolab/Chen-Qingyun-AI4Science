@@ -1,0 +1,68 @@
+{
+  "schema_version": "242.0",
+  "presentation_id": "PLATFORM-PEOPLE-TABLE-REFLOW-20261214-v242",
+  "publication_kind": "people_table_reflow",
+  "previous_presentation_commit": "09656e6b126d2ea9d1a982795e610e966118f648",
+  "changed_html_paths": [
+    "people/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v241.json",
+    "sha256": "29b919029ec2590c1ae9289d7c30bae8be688c15834c15510d2eaacc924afdf3",
+    "presentation_id": "PLATFORM-PEOPLE-STORY-ROUTES-20261214-v241"
+  },
+  "change_reason": "调整人物名录和交流年表的窄屏列宽，确保从互访故事返回 1989 年记录时能完整阅读链接。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "74e7e2cb658146ba8d51a633f4f157d4c7e8235a3c4e373e4ad54e25f7baaca8",
+      "old_bytes": 48687,
+      "new_sha256": "b96ea3e3fe3680fbbe0aa4476a9d918116df20cfd35af695aca39c774dd6eb89",
+      "new_bytes": 49008,
+      "edits": [
+        {
+          "old_offset": 5737,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "e9c4eea90ae5458f8a8bab57dad17bc892a5b041008a0433d6158ac5c20d1c41",
+      "old_bytes": 35779,
+      "new_sha256": "d7181e87da1031b795cb996beccfe2f867b3d8ad7402a356e0de1c774122dc1c",
+      "new_bytes": 35917,
+      "edits": [
+        {
+          "old_offset": 12659,
+          "replacement": 1
+        },
+        {
+          "old_offset": 30795,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "@media (max-width: 840px) {\n  :is(#a09-people, #a09-timeline) table { min-width: 0; table-layout: fixed; }\n  :is(#a09-people, #a09-timeline) :is(th, td) { padding: .5rem; overflow-wrap: anywhere; }\n  :is(#a09-people, #a09-timeline) thead th:first-child { width: 32%; }\n}\n#a09-exchange-1989 { scroll-margin-top: 1.5rem; }\n"
+    },
+    {
+      "old": "",
+      "new": "import people_table_reflow_publication as people_table_reflow\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (people_table_reflow, people_table_reflow.V241_ADDITIONS)"
+    }
+  ]
+}

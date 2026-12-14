@@ -20,6 +20,12 @@ header .reader-breadcrumbs { display: flex; flex-wrap: wrap; gap: .25rem 1rem; m
 header .cq-reader-nav, .people-footer-nav { gap: .35rem .55rem; }
 header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 1px solid #71938b; border-radius: 6px; }
 .people-footer-nav a { border-color: #b9cfc4; background: #fffefa; }
+@media (max-width: 840px) {
+  :is(#a09-people, #a09-timeline) table { min-width: 0; table-layout: fixed; }
+  :is(#a09-people, #a09-timeline) :is(th, td) { padding: .5rem; overflow-wrap: anywhere; }
+  :is(#a09-people, #a09-timeline) thead th:first-child { width: 32%; }
+}
+#a09-exchange-1989 { scroll-margin-top: 1.5rem; }
 </style>
 </head><body>
 <a class="skip" href="#main">跳至人物与传承正文</a><header id="top"><div class="wrap"><div class="eyebrow">有机氟化学研究</div><h1>学科建设与人才培养</h1><p class="reader-breadcrumbs"><a href="../index.html#line-a09">所属脉络：学科建设与人才培养</a></p><nav class="cq-reader-nav cq-journey-nav" aria-label="本专题阅读导航">
