@@ -59,7 +59,7 @@
       <span aria-current="page">OpenAlex 施引样本</span>
     </nav>
     <h1 id="archive-title">OpenAlex 施引样本</h1>
-    <p class="archive-intro">检索所选 12 篇代表性原作的部分施引记录，查看施引文献和被引原作的链接。</p>
+    <p class="archive-intro">本站从 OpenAlex 整理了 12 篇代表性原作的 695 条施引样本。另列 3 篇人工核验的相关文献，单独计数，不写入原始 CSV。</p>
     <nav class="chapter-nav" aria-label="成就荣誉与学术回响栏目">
       <a class="archive-nav-link" href="../index.html">总览</a>
       <a class="archive-nav-link" href="../awards/index.html">科技奖励与荣誉</a>
@@ -72,7 +72,7 @@
       <h2 id="sample-search-title">检索施引文献</h2>
       <details class="sample-method">
         <summary>样本范围与整理口径</summary>
-        <p class="muted archive-intro">本页仅供查找施引线索和复核 CSV。样本整理于 2026 年 12 月 2 日，按出版年升序显示。按 DOI 后缀、年份和被引原作合并《德国应用化学》德英对应版本，机构稿与期刊版可能分别收录。期刊筛选依据可识别的 DOI，未分类记录可在「全部期刊」下检索。</p>
+        <p class="muted archive-intro">样本整理于 2026 年 12 月 2 日，按出版年升序显示。按 DOI 后缀、年份和被引原作合并《德国应用化学》德英对应版本，机构稿与期刊版可能分别收录。期刊筛选依据可识别的 DOI，未分类记录可在「全部期刊」下检索。</p>
       </details>
       <p><a class="sample-download" href="../citing-works.csv" download="citing-works.csv">下载原始 OpenAlex 样本（CSV）</a></p>
       <div class="filters sample-filters" role="group" aria-label="筛选施引样本">
@@ -80,12 +80,36 @@
         <label>出版年 <select id="year-filter"><option value="">全部年份</option></select></label>
         <label>期刊 <select id="journal-filter"><option value="">全部期刊</option></select></label>
         <label>文献类型 <select id="type-filter"><option value="">全部类型</option></select></label>
-        <label class="sample-query">题名或 DOI <input id="query-filter" type="search" placeholder="例如 isophlorin 或 10.1039"></label>
+        <label class="sample-query">关键词或 DOI <input id="query-filter" type="search" aria-describedby="query-help" placeholder="例如 高兵 2015、卤键、MDFSA"></label>
       </div>
+      <p class="muted" id="query-help">输入题名或 DOI，多个词用空格分隔。可用作者名查找两篇附注释的样本及三篇补充文献。选择上方筛选项时只查原始样本，出版年按样本记录。</p>
       <div class="filters sample-actions">
         <p id="filter-results" class="muted" role="status"></p>
         <button type="button" id="reset-filters" hidden>清空筛选</button>
       </div>
+      <details id="supplement" class="sample-method">
+        <summary>样本外相关文献（3 篇）</summary>
+        <ol id="supplement-records" class="records" role="list">
+          <li data-keywords="陈试剂 氟磺酰二氟乙酸甲酯 MFSDA MDFSA TMS-MDFSA 铜集流体 电解液 能源材料 Molecular design on p–π conjugation regulation of electrolyte additives for stable low-temperature performance in lithium-ion batteries">
+            <p class="record-meta">2026 · 试剂与化合物应用</p>
+            <h3><a href="../extensions/index.html#wang-low-temperature-2026">低温锂离子电池中甲酯与硅酯添加剂的比较</a></h3>
+            <p>按化合物用途收录，尚未核实对陈庆云原作的直接引用。</p>
+            <p>Zhongsheng Wang 等，<i>Journal of Energy Chemistry 123, 626–634</i>。<a href="https://doi.org/10.1016/j.jechem.2026.08.038" target="_blank" rel="noopener noreferrer">DOI 10.1016/j.jechem.2026.08.038 ↗</a></p>
+          </li>
+          <li data-keywords="陈试剂 游离酸 FDA MFD MFSDA MDFSA 电池 界面膜 能源材料 Composite solid electrolyte interphase formation on a cleaned lithium metal surface by fluorosulfonyl difluoroacetic acid">
+            <p class="record-meta">2026 · 试剂与化合物应用</p>
+            <h3><a href="../extensions/index.html#qu-lithium-2026">用氟磺酰二氟乙酸处理锂金属表面，与甲酯处理比较</a></h3>
+            <p>按化合物用途收录，尚未核实对陈庆云原作的直接引用。</p>
+            <p>Xianglin Qu 等，<i>Sustainable Materials and Technologies 48, e01963</i>。<a href="https://doi.org/10.1016/j.susmat.2026.e01963" target="_blank" rel="noopener noreferrer">DOI 10.1016/j.susmat.2026.e01963 ↗</a></p>
+          </li>
+          <li data-keywords="单电子转移 光诱导 光化学 2018 图式 12 文献 36 10.1039/C7QO00946A Shining light on halogen-bonding complexes: a catalyst-free activation mode of carbon–halogen bonds for the generation of carbon-centered radicals">
+            <p class="record-meta">2023 · 学术综述</p>
+            <h3><a href="../international/index.html#piedra-2023">卤键复合物的光活化与苯乙烯羟基全氟烷基化</a></h3>
+            <p>图式 12 和文献 36 回顾了 2018 年原作，该原作不在样本所选 12 篇之内。</p>
+            <p>Helena F. Piedra、Carlos Valdés、Manuel Plaza，<i>Chemical Science 14(21), 5545–5568</i>。<a href="https://doi.org/10.1039/D3SC01724A" target="_blank" rel="noopener noreferrer">DOI 10.1039/D3SC01724A ↗</a></p>
+          </li>
+        </ol>
+      </details>
       <ol id="archive-records" class="records" role="list"></ol>
       <div class="filters sample-pages">
         <button type="button" id="show-more" hidden>显示更多记录</button>
@@ -108,6 +132,21 @@ const recordsByYear = [...data.records].sort((earlier, later) => earlier.year - 
 const reviewedPublications = new Map(data.selected.history
   .filter(record => record.verified_citation)
   .map(record => [record.archive_id, record]));
+// 以样本 ID 关联人工核验的释文，原始记录、年份和合并版本均保持原样。
+const annotations = new Map([
+  ["https://doi.org/10.1002/anie.201409705", {
+    keywords: "Bing Gao Yanchuan Zhao Jinbo Hu AgF 氟化银 烯烃交叉偶联 陈试剂 MFSDA 三氟甲基 陈庆云 吴生文 1991 正文引证",
+    note: "高兵、赵延川、胡金波的论文于 2014 年在线发表，正式刊于 2015 年第 54 卷第 2 期。引言回顾陈试剂，实验采用氟化银。",
+    label: "查看第 638 页引言及文献 5(a–c)",
+    href: "../extensions/index.html#gao-zhao-hu-2015"
+  }],
+  ["https://doi.org/10.1021/acs.accounts.3c00719", {
+    keywords: "Qiqiang Xie Jinbo Hu 陈试剂 MFSDA TFDA Accounts of Chemical Research TMSCF2X 硅基试剂",
+    note: "谢奇强、胡金波在 2024 年综述中比较了甲酯、游离酸与硅酯 TFDA 三种二氟卡宾前体。",
+    label: "查看图 1 及文献 42、43",
+    href: "../international/index.html#xie-hu-2024"
+  }]
+]);
 const typeLabels = {
   article: "期刊文章",
   review: "综述",
@@ -142,6 +181,8 @@ const selectFilters = [lineFilter, yearFilter, journalFilter, typeFilter];
 const archiveList = document.querySelector("#archive-records");
 const resultStatus = document.querySelector("#filter-results");
 const showMore = document.querySelector("#show-more");
+const supplement = document.querySelector("#supplement");
+const extraItems = [...document.querySelectorAll("#supplement-records li")];
 const pageSize = 25;
 let matchedRecords = [];
 let shownCount = 0;
@@ -156,7 +197,8 @@ function showNextPage() {
   for (const record of matchedRecords.slice(shownCount, shownCount + pageSize)) {
     const item = document.createElement("li");
     const reviewed = reviewedPublications.get(record.id);
-    const year = reviewed ? `${record.year}（OpenAlex 样本年份）` : record.year;
+    const annotation = annotations.get(record.id);
+    const year = reviewed || annotation ? `${record.year}（OpenAlex 样本年份）` : record.year;
     const meta = makeElement("p", `${year} · ${typeLabels[record.type] ?? record.type} · ${record.lines.map(line => lineNames[line] ?? "其他成果线").join("、")}`);
     if (record.venue) meta.append(" · ", venueNames.get(record.venue));
     meta.className = "muted";
@@ -174,6 +216,13 @@ function showNextPage() {
       });
       item.append(makeElement("p", reviewed.verified_citation), access);
     }
+    if (annotation) {
+      const detail = makeElement("p", annotation.note + " ");
+      const link = makeElement("a", annotation.label);
+      link.href = annotation.href;
+      detail.append(link);
+      item.append(detail);
+    }
     item.append(seeds);
     if (record.editions.length > 1) {
       const editions = makeElement("p", "合并版本：");
@@ -188,7 +237,9 @@ function showNextPage() {
   shownCount = archiveList.children.length;
   showMore.hidden = shownCount >= matchedRecords.length;
   if (!matchedRecords.length) {
-    resultStatus.textContent = "没有符合条件的样本记录。";
+    resultStatus.textContent = supplement.hidden
+      ? "没有符合条件的样本记录。"
+      : "原始样本中没有匹配记录，相关文献单列在下方。";
     return;
   }
   const filtersApplied = selectFilters.some(filter => filter.value) || queryFilter.value.trim();
@@ -197,15 +248,33 @@ function showNextPage() {
     : `已显示 ${shownCount} 条样本记录。`;
 }
 
+const normalize = text => text.normalize("NFKC").toLowerCase().replace(/[‐‑–—−]/g, "-").trim();
+const searchText = new Map(recordsByYear.map(record => {
+  const extra = annotations.get(record.id);
+  const text = [record.title, record.year, ...record.editions.map(({url}) => url),
+    ...record.cited_works.flatMap(({title, url}) => [title, url]),
+    extra?.keywords, extra?.note, extra?.label, reviewedPublications.get(record.id)?.verified_citation];
+  return [record.id, normalize(text.join(" "))];
+}));
+
 function applyFilters() {
-  const query = queryFilter.value.trim().toLowerCase();
+  const terms = normalize(queryFilter.value).split(/\s+/).filter(Boolean);
+  const matches = text => terms.every(term => text.includes(term));
+  const onlySample = selectFilters.some(filter => filter.value);
+  let count = 0;
+  for (const item of extraItems) {
+    item.hidden = onlySample || !matches(normalize(item.textContent + " " + item.dataset.keywords));
+    if (!item.hidden) count++;
+  }
+  supplement.hidden = !count;
+  supplement.open = count > 0 && terms.length > 0;
+  supplement.querySelector("summary").textContent = "样本外相关文献（" + count + " 篇）";
   matchedRecords = recordsByYear.filter(record =>
     (!lineFilter.value || record.lines.includes(lineFilter.value))
     && (!yearFilter.value || String(record.year) === yearFilter.value)
     && (!journalFilter.value || record.venue === journalFilter.value)
     && (!typeFilter.value || record.type === typeFilter.value)
-    && (!query || [record.title, ...record.editions.map(({ url }) => url), ...record.cited_works.map(({ url }) => url)]
-      .some(value => value.toLowerCase().includes(query)))
+    && matches(searchText.get(record.id))
   );
   shownCount = 0;
   archiveList.replaceChildren();
