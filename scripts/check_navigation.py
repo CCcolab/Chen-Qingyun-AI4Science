@@ -106,6 +106,7 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, major_ent
              'home-line-card' in n.attrs.get('class', '').split()]
     if [n.attrs.get('id') for n in cards] != ['line-'+number.lower() for number in LINES]:
         raise ValueError('Consolidated cards must be ordered A01–A09')
+    card_targets = []
     for number, card, line in zip(LINES, cards, registry):
         if card.parent is not grid:
             raise ValueError(number+' must appear in the shared homepage grid')
@@ -115,6 +116,7 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, major_ent
         heading = one((n for n in card.nodes() if n.tag == 'h3'), number+' card heading')
         entry = one(links(heading), number+' card heading link')
         path, fragment = destination(site, 'index.html', entry)
+        card_targets.append((path, fragment))
         routes = {route['path'] for route in line['routes']} - {DIRECTORY}
         if number in major_entries:
             valid = (path, fragment) == major_entries[number]
@@ -134,8 +136,12 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, major_ent
         for ident, owner in LEGACY_ARCHIVES.items():
             if owner == number:
                 one((n for n in card.nodes() if n.attrs.get('id') == ident), ident+' compatibility anchor')
-    one((a for a in links(science) if destination(site, 'index.html', a) == (DIRECTORY, '')),
-        'Complete topic-directory link')
+    diagram = one((n for n in science.nodes() if n.attrs.get('id') == 'cq-lines-svg'),
+                  'Research line diagram')
+    diagram_targets = [destination(site, 'index.html', a) for a in links(diagram)
+                       if 'card-link' in a.attrs.get('class', '').split()]
+    if diagram_targets != card_targets:
+        raise ValueError('Research diagram links must match the nine topic cards in order')
     return {'achievement_preview_lines': LINES[:8], 'heritage_entry': 'A09',
             'compatibility_anchors': ['topic-preview', 'overview', 'group-community', *LEGACY_ARCHIVES],
             'directory_layout': 'consolidated-homepage-cards'}

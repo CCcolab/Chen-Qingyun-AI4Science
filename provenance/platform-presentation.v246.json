@@ -1,0 +1,109 @@
+{
+  "schema_version": "246.0",
+  "presentation_id": "PLATFORM-HOME-SECTION-FOOTERS-20261214-v246",
+  "publication_kind": "home_section_footers",
+  "previous_presentation_commit": "0c53a55c935f05d537b1fce2282e72c2ee614325",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v245.json",
+    "sha256": "d323cdbffb4a7db6c8db17a2e3f7e46251b95d221b75adf34a7cb60615b50724",
+    "presentation_id": "PLATFORM-ACADEMIC-HERITAGE-LANDING-20261214-v245"
+  },
+  "change_reason": "删除首页总览按钮和科研脉络图下方的两个汇总链接，核对图解与目录的九个专题落点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "2503d99933e9698f98c70c297d51d9e9d51195775ff835209879f5506d9f9872",
+      "old_bytes": 351358,
+      "new_sha256": "f6b91d4e78591f4749d600db0f96e053a8560bae603945008ceea89bde18adef",
+      "new_bytes": 350990,
+      "edits": [
+        {
+          "old_offset": 101681,
+          "replacement": 0
+        },
+        {
+          "old_offset": 162018,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "a1b4d83f077f3e3c9c39917ea7925b53515f26bd159d077f5a90e8dbb01a52d3",
+      "old_bytes": 36403,
+      "new_sha256": "c0441a75a02630b1ae9b59409db3b35caa49db6f3a3bdd4d15e7bd9105a02002",
+      "new_bytes": 36545,
+      "edits": [
+        {
+          "old_offset": 12943,
+          "replacement": 2
+        },
+        {
+          "old_offset": 31419,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "0f139295698eeace85c772530cca53ae98596bba2e9cbc6ed79773a7969cd9a6",
+      "old_bytes": 17471,
+      "new_sha256": "5e4b10ce09194180bb975e8a333a4201fe37d524a9ff40fb99f35ac86821cee7",
+      "new_bytes": 17823,
+      "edits": [
+        {
+          "old_offset": 3787,
+          "replacement": 4
+        },
+        {
+          "old_offset": 4347,
+          "replacement": 5
+        },
+        {
+          "old_offset": 5580,
+          "replacement": 6
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "    <p class=\"home-achievement-echo-all\"><a class=\"archive-nav-link\" href=\"achievements/citations/index.html\">查看成就荣誉与学术回响总览 →</a></p>\n",
+      "new": ""
+    },
+    {
+      "old": "    <nav class=\"home-lines-nav\" aria-label=\"成果线延伸阅读\">\n      <a href=\"achievements/index.html#heritage-inventory\">成果汇总</a>\n      <a href=\"topics/index.html\">全部专题</a>\n    </nav>\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "import home_section_footers_publication as home_section_footers\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_section_footers, home_section_footers.V245_ADDITIONS)"
+    },
+    {
+      "old": "",
+      "new": "    card_targets = []\n"
+    },
+    {
+      "old": "",
+      "new": "        card_targets.append((path, fragment))\n"
+    },
+    {
+      "old": "one((a for a in links(science) if destination(site, 'index.html', a) == (DIRECTORY, '')),\n        'Complete topic-directory link",
+      "new": "diagram = one((n for n in science.nodes() if n.attrs.get('id') == 'cq-lines-svg'),\n                  'Research line diagram')\n    diagram_targets = [destination(site, 'index.html', a) for a in links(diagram)\n                       if 'card-link' in a.attrs.get('class', '').split()]\n    if diagram_targets != card_targets:\n        raise ValueError('Research diagram links must match the nine topic cards in order"
+    }
+  ]
+}
