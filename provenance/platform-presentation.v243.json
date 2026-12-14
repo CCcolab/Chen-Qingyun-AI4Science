@@ -1,0 +1,166 @@
+{
+  "schema_version": "243.0",
+  "presentation_id": "PLATFORM-VERIFIED-CITATION-CONTEXTS-20261214-v243",
+  "publication_kind": "verified_citation_contexts",
+  "previous_presentation_commit": "619febbdebe1e39029c5cd18c804483d928dc46c",
+  "changed_html_paths": [
+    "achievements/citations/extensions/index.html",
+    "achievements/citations/index.html",
+    "achievements/index.html",
+    "index.html",
+    "topics/fluoroporphyrins/index.html",
+    "topics/single-electron-transfer/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v242.json",
+    "sha256": "d0dadc72135221304a99722305f6a6427229f727a73b8ccc4bc92d35cfb691d5",
+    "presentation_id": "PLATFORM-PEOPLE-TABLE-REFLOW-20261214-v242"
+  },
+  "change_reason": "补入全氟己基辛烷合成路线与卟啉芳香性讨论两则正文引证，同步计数和双向出处链接。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/achievements/citations/extensions/index.html",
+      "old_sha256": "210414b67851463fa0e2d03c0d609f15d4dd5b63b4fb0bfd60b04ab9ca70e63a",
+      "old_bytes": 37726,
+      "new_sha256": "7c94603828e6212513ab7c8134fbe6b41acf3a63d6ea5a6d36f4061cc85d9fee",
+      "new_bytes": 40732,
+      "edits": [
+        {
+          "old_offset": 1953,
+          "replacement": 0
+        },
+        {
+          "old_offset": 37248,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/index.html",
+      "old_sha256": "48c32a91943ee1cf0c1728830fb857ce6ea263f6b6b4a36734c8e7ac309d0ca7",
+      "old_bytes": 8848,
+      "new_sha256": "952ebef0cd4d41db1672a0829b95071fe6388d0fc014860850ccc990eead6619",
+      "new_bytes": 8848,
+      "edits": [
+        {
+          "old_offset": 2008,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "30340cd77cb9bd408f7190b09487e9953afa59965c607f59f65c2d9675d459ce",
+      "old_bytes": 68054,
+      "new_sha256": "40353df7ce37ca639ba193f286a03d6ba97156f2cc2597a608bac39930b95c5e",
+      "new_bytes": 68054,
+      "edits": [
+        {
+          "old_offset": 21082,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "550a0c302c20ed265b0b3559aabe9c91e5766471e8596e31fcef4318aeddc0db",
+      "old_bytes": 353530,
+      "new_sha256": "87721393bab9cb445efc71c64316881980df38fe6963d19b4fa3f9814598e1af",
+      "new_bytes": 353530,
+      "edits": [
+        {
+          "old_offset": 68042,
+          "replacement": 4
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoroporphyrins/index.html",
+      "old_sha256": "97cbab30780f00916e4fee45483f68c72202af08e2b986707d8d814834b98b58",
+      "old_bytes": 46153,
+      "new_sha256": "20c1a400c14ef91d8d44d24302cda3913fcf36369882fc2729a40469d6625cb1",
+      "new_bytes": 46400,
+      "edits": [
+        {
+          "old_offset": 21813,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "e8d10723eed810e41220ab48c99e00eb186c4c5d5fe9f04ef2aa14f8da6c2004",
+      "old_bytes": 53254,
+      "new_sha256": "2d12e8a4fa76e02ac1f7ed8eb4a9f68fad83c4008376300d08fc80d252d295ae",
+      "new_bytes": 53526,
+      "edits": [
+        {
+          "old_offset": 27416,
+          "replacement": 6
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "d7181e87da1031b795cb996beccfe2f867b3d8ad7402a356e0de1c774122dc1c",
+      "old_bytes": 35917,
+      "new_sha256": "0152562656f7bc02e7d1d031091b275acc4392805ed54f650fec3b58f0c2192a",
+      "new_bytes": 36083,
+      "edits": [
+        {
+          "old_offset": 12721,
+          "replacement": 7
+        },
+        {
+          "old_offset": 30933,
+          "replacement": 8
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "6 篇</h2>\n      <p><strong>正文引证 12",
+      "new": "8 篇</h2>\n      <p><strong>正文引证 14"
+    },
+    {
+      "old": "",
+      "new": "        <li id=\"yao-bjoc-2026\" data-kind=\"context\" data-topics=\"methods\">\n          <p class=\"record-meta\">2026 · 正文引证 · 化学方法</p>\n          <h3>Yao 等 · 全氟己基辛烷合成中的镍催化先例</h3>\n          <p class=\"muted\">Beilstein Journal of Organic Chemistry 22, 1122–1150</p>\n          <p><strong>与原作的关系</strong>　Yao 等比较了全氟己基辛烷的四条合成路线。在介绍图 6 的路线 c 时，作者引用了黄小庭、陈庆云 2001 年发表的零价镍催化氟烷基化研究（文献 36）。</p>\n          <p><strong>后续研究</strong>　按综述作者的解释，全氟己基氯经单电子转移生成全氟己基自由基，随后与 1-辛烯加成。文献 36 为这一步提供了方法先例。</p>\n          <p class=\"evidence\">综述第 1.1.5 节，图 6 路线 c 及其正文说明，文献 36</p>\n          <div class=\"source-links\">\n            <a href=\"https://www.beilstein-journals.org/bjoc/articles/22/91#1860-5397-22-91-6\" target=\"_blank\" rel=\"noopener noreferrer\">综述全文与图 6 ↗</a>\n            <a href=\"https://doi.org/10.3762/bjoc.22.91\" target=\"_blank\" rel=\"noopener noreferrer\">综述 DOI ↗</a>\n            <a href=\"https://doi.org/10.1021/jo010178j\" target=\"_blank\" rel=\"noopener noreferrer\">2001 年原作 ↗</a>\n            <a href=\"../../../topics/single-electron-transfer/index.html#ref-heritage-s07\">单电子转移反应 · 原作出处</a>\n          </div>\n        </li>\n        <li id=\"sola-cavallo-2026\" data-kind=\"context\" data-topics=\"macrocycles\">\n          <p class=\"record-meta\">2026 · 正文引证 · 大环化学</p>\n          <h3>Solà 与 Cavallo · 卟啉芳香性讨论中的异卟啉研究</h3>\n          <p class=\"muted\">Chemistry 8(1), 7</p>\n          <p><strong>与原作的关系</strong>　Solà 与 Cavallo 在评论第 4.3 节讨论卟啉的共轭路径与芳香性，并列引用文献 57–63。第 57 条是刘超、沈冬梅、陈庆云 2007 年发表的异卟啉论文。</p>\n          <p><strong>后续研究</strong>　评论用这组文献举例说明具有 4n 个 π 电子的共轭大环，未逐一判定各个分子的芳香性。2007 年原作将分离得到的化合物 2 归为 20π 非芳香异卟啉。</p>\n          <p class=\"evidence\">评论第 7 页第 4.3 节「Porphyrins」，第 10 页文献 57</p>\n          <div class=\"source-links\">\n            <a href=\"https://mdpi-res.com/d_attachment/chemistry/chemistry-08-00007/article_deploy/chemistry-08-00007.pdf#page=7\" target=\"_blank\" rel=\"noopener noreferrer\">下载评论 PDF（见第 7 页）↗</a>\n            <a href=\"https://doi.org/10.3390/chemistry8010007\" target=\"_blank\" rel=\"noopener noreferrer\">评论 DOI ↗</a>\n            <a href=\"https://doi.org/10.1021/ja070855c\" target=\"_blank\" rel=\"noopener noreferrer\">2007 年原作 ↗</a>\n            <a href=\"../../../topics/fluoroporphyrins/index.html#ref-cq-r10\">氟烷基卟啉 · 原作与晶体资料</a>\n          </div>\n        </li>\n"
+    },
+    {
+      "old": "6",
+      "new": "8"
+    },
+    {
+      "old": "6",
+      "new": "8"
+    },
+    {
+      "old": "6",
+      "new": "8"
+    },
+    {
+      "old": "",
+      "new": "  <p>2026年，Solà 与 Cavallo 在讨论卟啉芳香性时，将2007年的异卟啉研究与另外六篇论文并列引用。<a href=\"../../achievements/citations/extensions/index.html#sola-cavallo-2026\">查看评论第4.3节与文献57</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "  <p>2026 年，Yao 等在比较全氟己基辛烷的合成路线时，引用这项镍催化研究说明全氟己基氯与 1-辛烯的成键反应。<a href=\"../../achievements/citations/extensions/index.html#yao-bjoc-2026\">查看图 6 路线 c 的引文与原作</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "import verified_citation_contexts_publication as verified_citation_contexts\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (verified_citation_contexts, verified_citation_contexts.V242_ADDITIONS)"
+    }
+  ]
+}
