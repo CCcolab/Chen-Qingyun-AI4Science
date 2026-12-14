@@ -203,6 +203,7 @@ import academic_heritage_landing_publication as academic_heritage_landing
 import home_section_footers_publication as home_section_footers
 import people_teaching_service_publication as people_teaching_service
 import review_battery_evidence_publication as review_battery_evidence
+import xie_hu_access_publication as xie_hu_access
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -465,7 +466,8 @@ def _previous(root):
                  (academic_heritage_landing, academic_heritage_landing.V244_ADDITIONS),
                  (home_section_footers, home_section_footers.V245_ADDITIONS),
                  (people_teaching_service, people_teaching_service.V246_ADDITIONS),
-                 (review_battery_evidence, review_battery_evidence.V247_ADDITIONS))
+                 (review_battery_evidence, review_battery_evidence.V247_ADDITIONS),
+                 (xie_hu_access, xie_hu_access.V248_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
