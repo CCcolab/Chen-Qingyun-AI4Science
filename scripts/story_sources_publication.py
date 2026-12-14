@@ -195,6 +195,7 @@ import vdf_paper_source_publication as vdf_paper_source
 import topic_evidence_folds_publication as topic_evidence_folds
 import home_heritage_consolidation_publication as home_heritage_consolidation
 import home_lineage_destinations_publication as home_lineage_destinations
+import people_story_routes_publication as people_story_routes
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -449,7 +450,8 @@ def _previous(root):
                  (vdf_paper_source, vdf_paper_source.V236_ADDITIONS),
                  (topic_evidence_folds, topic_evidence_folds.V237_ADDITIONS),
                  (home_heritage_consolidation, home_heritage_consolidation.V238_ADDITIONS),
-                 (home_lineage_destinations, home_lineage_destinations.V239_ADDITIONS))
+                 (home_lineage_destinations, home_lineage_destinations.V239_ADDITIONS),
+                 (people_story_routes, people_story_routes.V240_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
