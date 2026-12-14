@@ -198,6 +198,7 @@ import home_lineage_destinations_publication as home_lineage_destinations
 import people_story_routes_publication as people_story_routes
 import people_table_reflow_publication as people_table_reflow
 import verified_citation_contexts_publication as verified_citation_contexts
+import home_citation_highlights_publication as home_citation_highlights
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -455,7 +456,8 @@ def _previous(root):
                  (home_lineage_destinations, home_lineage_destinations.V239_ADDITIONS),
                  (people_story_routes, people_story_routes.V240_ADDITIONS),
                  (people_table_reflow, people_table_reflow.V241_ADDITIONS),
-                 (verified_citation_contexts, verified_citation_contexts.V242_ADDITIONS))
+                 (verified_citation_contexts, verified_citation_contexts.V242_ADDITIONS),
+                 (home_citation_highlights, home_citation_highlights.V243_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

@@ -1,0 +1,102 @@
+{
+  "schema_version": "244.0",
+  "presentation_id": "PLATFORM-HOME-CITATION-HIGHLIGHTS-20261214-v244",
+  "publication_kind": "home_citation_highlights",
+  "previous_presentation_commit": "2d662c11efc094146f7169a1d8762f5cda30296e",
+  "changed_html_paths": [
+    "achievements/index.html",
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v243.json",
+    "sha256": "3d3e510ecb15d4d3d606b748eeba663d33d06b868dddea84fe0feb1f0d6ee37b",
+    "presentation_id": "PLATFORM-VERIFIED-CITATION-CONTEXTS-20261214-v243"
+  },
+  "change_reason": "首页与成果页的国际评述和当代引证各选四条代表性记录，按年份从近到远展示，保留分类总数。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "40353df7ce37ca639ba193f286a03d6ba97156f2cc2597a608bac39930b95c5e",
+      "old_bytes": 68054,
+      "new_sha256": "ad46a201011429f02115ee2bd6b5157ca02b44be9b31a79bd5aa66ae1a78b8fe",
+      "new_bytes": 67998,
+      "edits": [
+        {
+          "old_offset": 18802,
+          "replacement": 0
+        },
+        {
+          "old_offset": 20114,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "87721393bab9cb445efc71c64316881980df38fe6963d19b4fa3f9814598e1af",
+      "old_bytes": 353530,
+      "new_sha256": "9357591b667669270b34b026fe2027acec50a2ca0c7731895b264d756516fa56",
+      "new_bytes": 353474,
+      "edits": [
+        {
+          "old_offset": 65619,
+          "replacement": 2
+        },
+        {
+          "old_offset": 67009,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "0152562656f7bc02e7d1d031091b275acc4392805ed54f650fec3b58f0c2192a",
+      "old_bytes": 36083,
+      "new_sha256": "044f4d7450be1a3f766bd16debc2aab3a43687f5605617096c0eadfc5158b42f",
+      "new_bytes": 36241,
+      "edits": [
+        {
+          "old_offset": 12797,
+          "replacement": 4
+        },
+        {
+          "old_offset": 31099,
+          "replacement": 5
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "<em lang=\"en\">Organic Syntheses</em> 于 <a href=\"citations/international/index.html#orgsyn\">2003 年复核 TFDA 的制备与环丙烷化</a>，于 <a href=\"citations/international/index.html#orgsyn-steroids-2010\">2010 年复核 MFSDA 的甾体三氟甲基化</a>。</li>\n          <li>2011 年，Tomashenko 与 Grushin 在 <em lang=\"en\">Chemical Reviews</em> 评述陈庆云与吴生文的<a href=\"citations/international/index.html#chem-rev-2011\">陈试剂的铜催化三氟甲基化方法</a>。</li>\n          <li>2017 年，Reddy 等在 <em lang=\"en\">Chemical Reviews</em> 的<a href=\"citations/international/index.html#reddy-anand-2017\">异卟啉专题综述</a>中讨论陈庆云及合作者表征的 20π 非芳香异卟啉。</li>\n          <li>2022 年，Baguia 与 Evano 在 <a href=\"citations/international/index.html#baguia-evano-2022\"><em lang=\"en\">Chem.&nbsp;Eur.&nbsp;J.</em></a> 回顾芳环全氟烷基化、卟啉含氟侧链环化及氟烷基芳烃环化",
+      "new": "2026 年，Yamaguchi 与 Yajima 回顾陈庆云等人报道的<a href=\"citations/international/index.html#yamaguchi-yajima-2026\">可见光诱导苯乙烯羟基全氟烷基化反应</a>。</li>\n          <li>2022 年，Baguia 与 Evano 在图式 16 中回顾<a href=\"citations/international/index.html#baguia-evano-2022\">芳环氟烷基化、卟啉含氟侧链环化与氟烷基芳烃环化</a>。</li>\n          <li>2021 年，<em lang=\"en\">Nature Reviews Methods Primers</em> 介绍<a href=\"citations/international/index.html#nature-primers-2021\">陈试剂在铜介导三氟甲基化中的应用</a>。</li>\n          <li>2010 年，<em lang=\"en\">Organic Syntheses</em> 独立复核<a href=\"citations/international/index.html#orgsyn-steroids-2010\">陈试剂用于甾体三氟甲基化的实例</a>。该刊于 <a href=\"citations/international/index.html#orgsyn\">2003 年复核 TFDA 的制备与应用</a>"
+    },
+    {
+      "old": "2 年，大阪大学团队以陈庆云等人的 <a href=\"citations/extensions/index.html#sugimura-2022\">20π 非芳香异卟啉</a>为对照，研究新制备的氰基化反芳香异卟啉。</li>\n          <li>2024 年，基因泰克团队在 <a href=\"citations/extensions/index.html#shen-divarasib-2024\">Divarasib 中间体首代工艺</a>中使用陈试剂。后续放大采用改进的三步路线。</li>\n          <li>2025 年，首尔大学 Song 等用<a href=\"citations/extensions/index.html#nucleoside\">陈试剂修饰核苷糖环</a>，并在文献 26(a) 引用 1989 年原作。</li>\n          <li>2026 年，Sarker 等研究<a href=\"citations/extensions/index.html#sarker-2026\">卤键复合物的光致电子转移</a>，在引言回顾陈庆云团队 1992、1993 年的光反应工作",
+      "new": "6 年，Yao 等比较全氟己基辛烷的四条合成路线，引用黄小庭、陈庆云的<a href=\"citations/extensions/index.html#yao-bjoc-2026\">零价镍催化氟烷基化方法</a>。</li>\n          <li>2026 年，Solà 与 Cavallo 讨论卟啉的芳香性时，引用刘超、沈冬梅、陈庆云的 <a href=\"citations/extensions/index.html#sola-cavallo-2026\">20π 非芳香异卟啉研究</a>。</li>\n          <li>2025 年，首尔大学 Song 等用<a href=\"citations/extensions/index.html#nucleoside\">陈试剂在核苷糖环上引入三氟甲基</a>，并引用陈庆云与吴生文的原作。</li>\n          <li>2024 年，基因泰克团队在 <a href=\"citations/extensions/index.html#shen-divarasib-2024\">Divarasib 中间体首代工艺</a>中使用陈试剂，放大时改用新的三步路线"
+    },
+    {
+      "old": "<em lang=\"en\">Organic Syntheses</em> 于 <a href=\"achievements/citations/international/index.html#orgsyn\">2003 年复核 TFDA 的制备与环丙烷化</a>，于 <a href=\"achievements/citations/international/index.html#orgsyn-steroids-2010\">2010 年复核 MFSDA 的甾体三氟甲基化</a>。</li>\n          <li>2011 年，Tomashenko 与 Grushin 在 <em lang=\"en\">Chemical Reviews</em> 评述陈庆云与吴生文的<a href=\"achievements/citations/international/index.html#chem-rev-2011\">陈试剂的铜催化三氟甲基化方法</a>。</li>\n          <li>2017 年，Reddy 等在 <em lang=\"en\">Chemical Reviews</em> 的<a href=\"achievements/citations/international/index.html#reddy-anand-2017\">异卟啉专题综述</a>中讨论陈庆云及合作者表征的 20π 非芳香异卟啉。</li>\n          <li>2022 年，Baguia 与 Evano 在 <a href=\"achievements/citations/international/index.html#baguia-evano-2022\"><em lang=\"en\">Chem.&nbsp;Eur.&nbsp;J.</em></a> 回顾芳环全氟烷基化、卟啉含氟侧链环化及氟烷基芳烃环化",
+      "new": "2026 年，Yamaguchi 与 Yajima 回顾陈庆云等人报道的<a href=\"achievements/citations/international/index.html#yamaguchi-yajima-2026\">可见光诱导苯乙烯羟基全氟烷基化反应</a>。</li>\n          <li>2022 年，Baguia 与 Evano 在图式 16 中回顾<a href=\"achievements/citations/international/index.html#baguia-evano-2022\">芳环氟烷基化、卟啉含氟侧链环化与氟烷基芳烃环化</a>。</li>\n          <li>2021 年，<em lang=\"en\">Nature Reviews Methods Primers</em> 介绍<a href=\"achievements/citations/international/index.html#nature-primers-2021\">陈试剂在铜介导三氟甲基化中的应用</a>。</li>\n          <li>2010 年，<em lang=\"en\">Organic Syntheses</em> 独立复核<a href=\"achievements/citations/international/index.html#orgsyn-steroids-2010\">陈试剂用于甾体三氟甲基化的实例</a>。该刊于 <a href=\"achievements/citations/international/index.html#orgsyn\">2003 年复核 TFDA 的制备与应用</a>"
+    },
+    {
+      "old": "2 年，大阪大学团队以陈庆云等人的 <a href=\"achievements/citations/extensions/index.html#sugimura-2022\">20π 非芳香异卟啉</a>为对照，研究新制备的氰基化反芳香异卟啉。</li>\n          <li>2024 年，基因泰克团队在 <a href=\"achievements/citations/extensions/index.html#shen-divarasib-2024\">Divarasib 中间体首代工艺</a>中使用陈试剂。后续放大采用改进的三步路线。</li>\n          <li>2025 年，首尔大学 Song 等用<a href=\"achievements/citations/extensions/index.html#nucleoside\">陈试剂修饰核苷糖环</a>，并在文献 26(a) 引用 1989 年原作。</li>\n          <li>2026 年，Sarker 等研究<a href=\"achievements/citations/extensions/index.html#sarker-2026\">卤键复合物的光致电子转移</a>，在引言回顾陈庆云团队 1992、1993 年的光反应工作",
+      "new": "6 年，Yao 等比较全氟己基辛烷的四条合成路线，引用黄小庭、陈庆云的<a href=\"achievements/citations/extensions/index.html#yao-bjoc-2026\">零价镍催化氟烷基化方法</a>。</li>\n          <li>2026 年，Solà 与 Cavallo 讨论卟啉的芳香性时，引用刘超、沈冬梅、陈庆云的 <a href=\"achievements/citations/extensions/index.html#sola-cavallo-2026\">20π 非芳香异卟啉研究</a>。</li>\n          <li>2025 年，首尔大学 Song 等用<a href=\"achievements/citations/extensions/index.html#nucleoside\">陈试剂在核苷糖环上引入三氟甲基</a>，并引用陈庆云与吴生文的原作。</li>\n          <li>2024 年，基因泰克团队在 <a href=\"achievements/citations/extensions/index.html#shen-divarasib-2024\">Divarasib 中间体首代工艺</a>中使用陈试剂，放大时改用新的三步路线"
+    },
+    {
+      "old": "",
+      "new": "import home_citation_highlights_publication as home_citation_highlights\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (home_citation_highlights, home_citation_highlights.V243_ADDITIONS)"
+    }
+  ]
+}
