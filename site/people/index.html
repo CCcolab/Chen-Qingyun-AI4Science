@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="从陈庆云的生平与科研历程出发，结合师生回忆、期刊与会议档案，介绍他在人才培养、学科建设和国际交流中的实践。"><title>学科建设与人才培养｜陈庆云院士的科研成就与学术传承</title><style>:root{color-scheme:light;--ink:#172b29;--muted:#506660;--accent:#176e62;--paper:#f6f5ef;--line:#d6e0d9}
+<meta name="description" content="从北大与留苏师承到实验室带教，读陈庆云指导学生选题、解读谱图和撰写论文的故事，查阅他主编《有机化学》、参与国际命名和主持学术会议的记录。"><title>学科建设与人才培养｜陈庆云院士的科研成就与学术传承</title><style>:root{color-scheme:light;--ink:#172b29;--muted:#506660;--accent:#176e62;--paper:#f6f5ef;--line:#d6e0d9}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif;line-height:1.85}
 a{color:#155d55;text-underline-offset:.18em}a:focus-visible{outline:3px solid #c97932;outline-offset:3px}.wrap{max-width:1120px;margin:auto;padding:0 28px}
 header{background:#173b37;color:#f2f4eb;padding:42px 0;line-height:1.8}header a{color:#c9e7d8}header h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.22;margin:.3em 0}header p{max-width:760px;margin:.5em 0}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;color:#bcd7c9}
@@ -16,7 +16,25 @@ article{background:#fff;border:1px solid var(--line);border-radius:12px;margin:2
 <!-- ACHIEVEMENT_DISPLAY_STYLE:END -->
 <link rel="stylesheet" href="../assets/people-schemes.css">
 <style>
-header .reader-breadcrumbs { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 12px 0; font-size: .9rem; }
+header .eyebrow a { color: inherit; }
+.people-overview { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; margin: 24px 0 16px; }
+.people-overview a { display: block; padding: 15px 16px; background: #edf4ee; color: var(--ink); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; text-decoration: none; line-height: 1.65; }
+.people-overview a:hover, .people-overview a:focus-visible { background: #e1eee5; border-color: var(--accent); }
+.people-overview strong { display: flex; justify-content: space-between; align-items: baseline; color: #155d55; font-size: 1.15rem; margin-bottom: .25em; }
+.people-overview span { font-size: .95rem; }
+.people-overview strong::after { content: "↓"; font-weight: 400; }
+@media (max-width: 980px) {
+  .people-overview { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+  .people-overview a { padding: 12px; }
+}
+@media (max-width: 600px) {
+  header { padding: 22px 0; }
+  header h1 { font-size: clamp(1.6rem,7.4vw,2rem); }
+  header .cq-reader-nav { margin: .75rem 0 0; padding: 0; }
+  .people-overview { margin: 16px 0; gap: 8px; }
+  .people-overview strong { font-size: 1rem; }
+  .people-overview span { font-size: .9rem; }
+}
 header .cq-reader-nav, .people-footer-nav { gap: .35rem .55rem; }
 header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 1px solid #71938b; border-radius: 6px; }
 .people-footer-nav a { border-color: #b9cfc4; background: #fffefa; }
@@ -28,33 +46,22 @@ header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 
 #a09-exchange-1989 { scroll-margin-top: 1.5rem; }
 </style>
 </head><body>
-<a class="skip" href="#main">跳至人物与传承正文</a><header id="top"><div class="wrap"><div class="eyebrow">有机氟化学研究</div><h1>学科建设与人才培养</h1><p class="reader-breadcrumbs"><a href="../index.html#line-a09">所属脉络：学科建设与人才培养</a></p><nav class="cq-reader-nav cq-journey-nav" aria-label="本专题阅读导航">
+<a class="skip" href="#main">跳至人物与传承正文</a><header id="top"><div class="wrap"><div class="eyebrow"><a href="../index.html#line-a09">返回首页学术传承线</a></div><h1>学科建设与人才培养</h1><nav class="cq-reader-nav cq-journey-nav" aria-label="本专题阅读导航">
   <a href="../index.html">平台首页</a>
   <a href="../index.html#people">生平与研究历程</a>
   <a href="../index.html#achievement-lines-preview">完整科研脉络</a>
-  <a href="#a09-representative-study">师承与育人</a>
-  <a href="#a09-service">学科服务与国际交流</a>
-  <a href="#a09-story-links">故事选读</a>
+  <a href="#a09-discipline">学科建设</a>
+  <a href="#a09-exchange">国际交流</a>
   <a href="#a09-awards">奖励与荣誉</a>
   <a href="#public-references">参考资料</a>
 </nav></div></header>
 <main class="wrap" id="main">
-<p>在实验室里，陈庆云让学生带着谱图讲清自己的判断，也让高年级学生带新生做实验。在实验室外，他从 1993 年起担任《有机化学》主编，参与国际化学命名工作，2005 年与黄维垣、蒋锡夔共同担任第 17 届国际氟化学会议主席。</p>
-<section class="cq-display-section" aria-labelledby="people-education-title">
-  <h2 id="people-education-title">早年求学与留苏</h2>
-  <p id="a09-early-education">1937年，陈庆云在沅江县入私塾，随后转入湖南南县益智乡中心小学。毕业时，校长汤菱次题字勉励他“切不要见异思迁”。1945年秋，他考入湖南省立第一中学，开始对化学产生浓厚兴趣。<a href="#a09-source-heritage-s01">《氟缘笃志：陈庆云传》</a>第6–7、9、112–113页与<a href="#a09-source-museum-education">中国科学家博物馆报道</a>均有记载。</p>
-  <p id="a09-soviet-keepsake">1959年6月，陈庆云因含氟酮研究获苏联科学院元素有机化合物研究所青年专家会议荣誉证书。同年，他与合作者另获双酚 AF 制备方法的<a href="../topics/early-fluoroketones/index.html#record-inventor-certificate">发明人证书</a>。1960年6月离苏前，同事送给他一块聚四氟乙烯板和一根棒。据传记记载，当时国内尚无生产这种材料的条件。他留下板材，将棒转赠他人做实验。<a href="#a09-source-heritage-s01">《氟缘笃志：陈庆云传》</a>第31–32、114页与<a href="#a09-source-youth-certificate">荣誉证书馆藏</a>、<a href="#a09-source-museum-soviet">留苏专题报道</a>可对照查阅。</p>
-<details class="cq-journey-fold">
-  <summary>生平与科研历程图解</summary>
-<figure class="people-scheme" id="people-life-scheme">
-  <a class="people-scheme-preview" href="../assets/people_scheme1_life_and_research_arc.svg" data-title="图 1　陈庆云的生平与科研历程" aria-label="放大图解：图 1 陈庆云的生平与科研历程">
-    <img src="../assets/people_scheme1_life_and_research_arc.svg" width="1120" height="560" loading="lazy" fetchpriority="low" alt="按求学、留苏、上海攻关和卟啉研究四个阶段梳理陈庆云的生平，并列出主要荣誉。">
-    <span class="people-scheme-action" aria-hidden="true">放大图解</span>
-  </a>
-  <figcaption><strong>图 1　陈庆云的生平与科研历程。</strong> 生平节点据<a href="#a09-source-heritage-s01">《氟缘笃志：陈庆云传》</a>和专题原刊整理。<a href="../index.html#timeline">查看首页完整年表</a> · <a href="#a09-awards">查阅奖励及来源差异</a></figcaption>
-</figure>
-</details>
-</section>
+<nav class="people-overview" aria-label="学科建设与人才培养专题入口">
+  <a href="#a09-mentors"><strong>师承</strong><span>在北大求学，赴莫斯科学习有机氟化学</span></a>
+  <a href="#a09-independent"><strong>人才培养</strong><span>自主选题、讨论谱图与高年级学生带教</span></a>
+  <a href="#a09-service"><strong>学科服务</strong><span>主编《有机化学》，参与国际命名和学术会议</span></a>
+  <a href="#a09-story-links"><strong>人物故事</strong><span>留苏时的论文署名、厂所协作与海外来信</span></a>
+</nav>
 <style id="a09-representative-study-style">.cq-study{box-sizing:border-box;max-width:1120px;margin:28px auto;padding:clamp(22px,4vw,42px);border:1px solid #c8d8cd;border-top:4px solid #176e62;border-radius:10px;background:#fffefa;color:#182f2b;line-height:1.85;scroll-margin-top:24px}.cq-study *{box-sizing:border-box}.cq-study h2{font-size:clamp(25px,3.5vw,36px);line-height:1.45;margin:.3em 0 .7em}.cq-study h3{font-size:1.25rem;line-height:1.5;margin:1.6em 0 .7em;color:#155d55}.cq-study h4{font-size:1rem;line-height:1.6;margin:.8em 0 .3em}.cq-study p{max-width:84ch;margin:.65em 0}.cq-study a{color:#155d55;text-underline-offset:.2em}.cq-study a:focus-visible,.cq-study [tabindex]:focus-visible{outline:3px solid #aa7545;outline-offset:3px}.cq-study-label{font-size:.85rem;color:#155d55;font-weight:700}.cq-study-locator{font-size:.83rem;color:#51685e;overflow-wrap:anywhere}.cq-study-process{padding-left:1.5em}.cq-study-process>li{padding-left:.3em;margin:1.1em 0}.cq-study-table{overflow-x:auto;width:100%;margin:18px 0;border:1px solid #d6e0d9}.cq-study-table table{border-collapse:collapse;min-width:580px;width:100%;font-size:.91rem}.cq-study-table caption{text-align:left;font-weight:700;padding:12px;background:#edf3ee}.cq-study-table th,.cq-study-table td{padding:12px;border-top:1px solid #d6e0d9;text-align:left;vertical-align:top;overflow-wrap:anywhere}.cq-study-story{margin:24px 0;padding:18px 22px;background:#edf3ee;border-left:3px solid #aa7545}.cq-study-story h3{margin-top:0}.cq-study-meaning{padding:12px 18px;border-left:3px solid #176e62;background:#f5f3e9}.cq-study-references{padding-left:1.4em;font-size:.86rem;overflow-wrap:anywhere}.cq-study-references>li{margin:.9em 0;scroll-margin-top:24px}.cq-study-scope{font-size:.87rem;color:#51685e}.cq-study-nav{display:flex;flex-wrap:wrap;gap:10px 20px;border-top:1px solid #d6e0d9;padding-top:16px;margin-top:24px}@media(max-width:620px){.cq-study{margin:20px 0;padding:20px 16px;border-radius:6px}.cq-study-story{padding:14px 16px}.cq-study h2{font-size:25px}}</style>
 <style id="a09-deep-reading-entry-style">.cq-deep-entry{box-sizing:border-box;max-width:1120px;margin:20px auto;padding:12px 18px;background:#eef7f7;border-left:4px solid #177c80;line-height:1.8}.cq-deep-entry a{color:#086878;text-decoration:underline}@media(max-width:620px){.cq-deep-entry{margin:14px 10px}}</style>
 <style id="a09-deep-reading-style">.cq-deep{box-sizing:border-box;max-width:1120px;margin:28px auto;padding:clamp(20px,4vw,40px);border:1px solid #c7d9df;border-top:4px solid #177c80;border-radius:14px;background:#fff;color:#172b3a;line-height:1.85;overflow-wrap:anywhere}.cq-deep h2{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.5;margin:.4em 0 1em}.cq-deep h3{font-size:1.15rem;margin:1.6em 0 .6em}.cq-deep h4{margin:.5em 0}.cq-deep p{max-width:78ch}.cq-deep-label{font-size:.9rem;color:#25636d}.cq-deep-identity,.cq-deep-cite{font-size:.86rem;color:#496471}.cq-deep-cite{margin-top:.25em}.cq-deep a{color:#087080;text-decoration:underline;text-underline-offset:.15em}.cq-deep-flow,.cq-deep-molecules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin:1.2em 0;padding:0;list-style:none}.cq-deep-flow>li,.cq-deep-molecule{border:1px solid #cfdee3;border-radius:10px;padding:16px;background:#f5fafb;min-width:0}.cq-deep-step{display:block;color:#177c80;font-size:.82rem;font-weight:700}.cq-deep-flow>li p,.cq-deep-molecule p{margin:.6em 0}.cq-deep svg{display:block;max-width:100%;width:100%;height:auto;background:#fff}.cq-deep figure{margin:1.4em 0}.cq-deep figcaption{font-weight:600;margin:.8em 0}.cq-deep-note,.cq-deep-scope{font-size:.9rem;color:#3c5360;background:#f5f8fa;border-left:3px solid #c0d1d9;padding:12px 16px}.cq-deep-table{overflow-x:auto;margin:1.4em 0}.cq-deep table{width:100%;min-width:540px;border-collapse:collapse;font-size:.92rem}.cq-deep th,.cq-deep td{border:1px solid #cfdbe1;padding:10px 12px;text-align:left;vertical-align:top}.cq-deep thead{background:#edf5f7}.cq-deep caption{text-align:left;font-weight:600;margin-bottom:10px}.cq-deep-nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px}.cq-deep-sources{font-size:.9rem;padding-left:1.4em}.cq-deep-entry{box-sizing:border-box;max-width:1120px;margin:20px auto;padding:12px 18px;background:#eef7f7;border-left:4px solid #177c80;line-height:1.8}.cq-deep-entry a{color:#086878;text-decoration:underline}@media(max-width:620px){.cq-deep{margin:18px 10px;padding:20px 16px}.cq-deep-flow,.cq-deep-molecules{grid-template-columns:1fr}.cq-deep-entry{margin:14px 10px}.cq-deep h2{font-size:1.35rem}}</style>
@@ -67,9 +74,9 @@ header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 
     <li><a href="#a09-team">高年级带新生与出国指导</a></li>
     <li><a href="#a09-story-links">人物与合作故事选读</a></li>
     <li><a href="#a09-people">学生、同事与合作者</a></li>
-    <li><a href="#a09-discipline">从应用课题到有机氟化学研究</a></li>
+    <li><a href="#a09-discipline">学科建设与有机氟化学研究</a></li>
     <li><a href="#a09-exchange">1979 年赴美参会与后续合作</a></li>
-    <li><a href="#a09-service">教育考评、期刊与学术会议</a></li>
+    <li><a href="#a09-service">学科服务与国际交流</a></li>
     <li><a href="#a09-timeline">学科服务与交流年表</a></li>
     <li><a href="#a09-continuity">在湖南大学与上海有机所的两次报告会</a></li>
     <li><a href="#a09-awards">奖励与荣誉</a></li>
@@ -79,6 +86,18 @@ header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 
 </details>
 <section class="cq-study cq-display-feature" id="a09-representative-study" aria-labelledby="a09-representative-study-title"><h2 id="a09-representative-study-title">师承、选题与研究训练</h2>
 <p id="a09-mentors"><strong>师承</strong>　2019年九十华诞致谢时，陈庆云回顾北大时期受曾昭抡、邢其毅、唐敖庆、徐光宪、蒋明谦等先生培养，留苏时得到<a href="stories/index.html#stories-st17">克鲁扬茨和甘巴里扬的指导</a>。<a href="#a09-source-heritage-s10">上海有机所同期报道</a>中的“曾昭伦”据<a href="#a09-source-pku-zeng">北京大学校史资料</a>写作“曾昭抡”。</p>
+<details class="cq-journey-fold">
+  <summary id="people-education-title">早年求学与留苏史料、生平图解</summary>
+  <p id="a09-early-education">1937年，陈庆云在沅江县入私塾，随后转入湖南南县益智乡中心小学。毕业时，校长汤菱次题字勉励他“切不要见异思迁”。1945年秋，他考入湖南省立第一中学，开始对化学产生浓厚兴趣。<a href="#a09-source-heritage-s01">《氟缘笃志：陈庆云传》</a>第6–7、9、112–113页与<a href="#a09-source-museum-education">中国科学家博物馆报道</a>均有记载。</p>
+  <p id="a09-soviet-keepsake">1959年6月，陈庆云因含氟酮研究获苏联科学院元素有机化合物研究所青年专家会议荣誉证书。同年，他与合作者另获双酚 AF 制备方法的<a href="../topics/early-fluoroketones/index.html#record-inventor-certificate">发明人证书</a>。1960年6月离苏前，同事送给他一块聚四氟乙烯板和一根棒。据传记记载，当时国内尚无生产这种材料的条件。他留下板材，将棒转赠他人做实验。<a href="#a09-source-heritage-s01">《氟缘笃志：陈庆云传》</a>第31–32、114页与<a href="#a09-source-youth-certificate">荣誉证书馆藏</a>、<a href="#a09-source-museum-soviet">留苏专题报道</a>可对照查阅。</p>
+<figure class="people-scheme" id="people-life-scheme">
+  <a class="people-scheme-preview" href="../assets/people_scheme1_life_and_research_arc.svg" data-title="图 1　陈庆云的生平与科研历程" aria-label="放大图解：图 1 陈庆云的生平与科研历程">
+    <img src="../assets/people_scheme1_life_and_research_arc.svg" width="1120" height="560" loading="lazy" fetchpriority="low" alt="按求学、留苏、上海攻关和卟啉研究四个阶段梳理陈庆云的生平，并列出主要荣誉。">
+    <span class="people-scheme-action" aria-hidden="true">放大图解</span>
+  </a>
+  <figcaption><strong>图 1　陈庆云的生平与科研历程。</strong> 生平节点据<a href="#a09-source-heritage-s01">《氟缘笃志：陈庆云传》</a>和专题原刊整理。<a href="../index.html#timeline">查看首页完整年表</a> · <a href="#a09-awards">查阅奖励及来源差异</a></figcaption>
+</figure>
+</details>
 <p><a href="#a09-source-museum-education">中国科学家博物馆的报道</a>记载，陈庆云主张把学生培养成能独立提出问题的研究者。学生初入组时，他常看实验、核对数据。等学生掌握基本方法，他通过讨论和抽查实验记录了解进展，逐步把选题和判断交还给学生。</p>
 <section id="a09-independent"><h3>学生怎样选题</h3><p>陈庆云让学生先了解组内已有的研究，再提出自己想做的问题。杨国英回忆，自己提出新想法时得到了陈先生的鼓励。</p><section id="a09-deep-reading" aria-labelledby="a09-deep-reading-title"><h4 id="a09-deep-reading-title">刘超的卟啉课题</h4><p>刘超选定含氟卟啉后，陈庆云介绍他向湖南大学的同行请教。师生一起研读文献，讨论实验方案。<a href="stories/index.html#stories-st05">读刘超选题与共学的回忆</a>。</p>
 <details class="cq-journey-fold">
@@ -133,8 +152,8 @@ header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 
   <summary>学生、同事与合作者</summary>
 <div class="cq-display-table" role="region" tabindex="0" aria-labelledby="a09-people-caption"><table><caption id="a09-people-caption">各处史料所记的人物与经历</caption><thead><tr><th scope="col">人物或群体</th><th scope="col">所述角色与贡献</th></tr></thead><tbody><tr><th scope="row">陈庆云</th><td>提供方向与文献，分阶段指导，要求学生自行研究、写作和解释数据；参与团队与学术共同体建设。</td></tr><tr><th scope="row">刘超</th><td>选定含氟卟啉课题，回忆陈庆云与他共同学习以及组内高年级带新生的经历。</td></tr><tr><th scope="row">郭勇</th><td>回忆独立研究和论文写作训练。</td></tr><tr><th scope="row">郭彩云</th><td>组会、组内经验帮助及出国前指导的具名回忆者。</td></tr><tr><th scope="row">杨国英</th><td>回忆自主选题获得鼓励；2019年九十华诞学术报告会的学生代表。</td></tr><tr><th scope="row">郭灿城</th><td>湖南大学卟啉方向的合作学者。</td></tr><tr><th scope="row">胡金波</th><td>关于人才层次衔接与长期规划的具名回忆者。</td></tr><tr><th scope="row">黄维垣、冯允恭</th><td>1979年共同出访参会的同仁。</td></tr><tr><th scope="row">Dolbier、肖吉昌、吴生文</th><td>2019年学术报告人；具体合作与研究归相应原作。</td></tr><tr><th scope="row">高年级研究生与同组同学</th><td>参与带新生、传递实验经验及相互帮助，作为培养过程中的共同参与者。</td></tr></tbody></table></div>
 </details>
-</section><article id="a09-discipline" class="cq-display-section"><h2>从应用课题到有机氟化学研究</h2><p>陈庆云与同事在 F-53 研制中积累了含氟中间体，由此展开含氟磺酸酯断键、二氟卡宾等研究。他与黄维垣、胡昌明等分别推进有机氟化学课题。胡金波回忆，陈庆云也关心研究方向的长期规划，以及不同年龄层次研究人员的接续。</p></article><article id="a09-exchange" class="cq-display-section"><h2>1979 年赴美参会与后续合作</h2><p>1979 年，陈庆云与黄维垣、冯允恭赴美参加美国化学会第四次冬季氟化学会议，与 Tamborski、Burton 等同行交流。陈庆云回国后在《自然杂志》介绍了这次会议，后来又为黄维垣纪念册写下<a href="stories/index.html#stories-st20">向美国同行介绍 F-53 的经历</a>。</p><p><a href="../topics/f53/index.html#a04-source-1979-visit">陈庆云的同期文章</a> · <a href="../topics/f53/index.html#a04-source-huang-anniversary">纪念册回忆</a> · <a href="#a09-source-cen1979">美国化学会会前短讯题录</a></p>
-<p>2000 年，陈庆云与 Dolbier 团队合作发表硅酯 TFDA 用于二氟卡宾环丙烷化的论文。</p><p><a href="../topics/chen-reagent/index.html#a06-tfda-cooperation">TFDA：与Dolbier团队的合作研究 →</a></p></article><article id="a09-service" class="cq-display-section"><h2>教育考评、期刊与学术会议</h2><p>1984 年，陈庆云获批为博士生导师，次年参与国务院研究生教育考评。20 世纪 90 年代，他担任 IUPAC 有机化学命名委员会中国国家代表。任期的不同记载见<a href="#a09-timeline">学科服务与交流年表</a>。<em>Molecules</em> 的<a href="#a09-molecules-2006">编委名册</a>将他列为顾问编委，单位为中国科学院上海有机化学研究所。</p><p>2005年7月24–29日，第17届国际氟化学会议由上海有机所主办，在上海举行。这是该会议<a href="#a09-source-isfc-first-china">首次在中国召开</a>。陈庆云与黄维垣、蒋锡夔<a href="#a09-conference-2005">共同担任主席</a>。</p>
+</section><article id="a09-discipline" class="cq-display-section"><h2>学科建设与有机氟化学研究</h2><p>陈庆云与同事在 F-53 研制中积累了含氟中间体，由此展开含氟磺酸酯断键、二氟卡宾等研究。他与黄维垣、胡昌明等分别推进有机氟化学课题。胡金波回忆，陈庆云也关心研究方向的长期规划，以及不同年龄层次研究人员的接续。</p></article><article id="a09-exchange" class="cq-display-section"><h2>1979 年赴美参会与后续合作</h2><p>1979 年，陈庆云与黄维垣、冯允恭赴美参加美国化学会第四次冬季氟化学会议，与 Tamborski、Burton 等同行交流。陈庆云回国后在《自然杂志》介绍了这次会议，后来又为黄维垣纪念册写下<a href="stories/index.html#stories-st20">向美国同行介绍 F-53 的经历</a>。</p><p><a href="../topics/f53/index.html#a04-source-1979-visit">陈庆云的同期文章</a> · <a href="../topics/f53/index.html#a04-source-huang-anniversary">纪念册回忆</a> · <a href="#a09-source-cen1979">美国化学会会前短讯题录</a></p>
+<p>2000 年，陈庆云与 Dolbier 团队合作发表硅酯 TFDA 用于二氟卡宾环丙烷化的论文。</p><p><a href="../topics/chen-reagent/index.html#a06-tfda-cooperation">TFDA：与Dolbier团队的合作研究 →</a></p></article><article id="a09-service" class="cq-display-section"><h2>学科服务与国际交流</h2><p>1984 年，陈庆云获批为博士生导师，次年参与国务院研究生教育考评。1993 年起，他担任<a href="#a09-yjhx-2009">《有机化学》主编</a>。20 世纪 90 年代，他担任 IUPAC 有机化学命名委员会中国国家代表。任期的不同记载见<a href="#a09-timeline">学科服务与交流年表</a>。<em>Molecules</em> 的<a href="#a09-molecules-2006">编委名册</a>将他列为顾问编委，单位为中国科学院上海有机化学研究所。</p><p>2005年7月24–29日，第17届国际氟化学会议由上海有机所主办，在上海举行。这是该会议<a href="#a09-source-isfc-first-china">首次在中国召开</a>。陈庆云与黄维垣、蒋锡夔<a href="#a09-conference-2005">共同担任主席</a>。</p>
 <p id="a09-cen-2006">2006年6月5日，Ann M. Thayer 在美国化学会 <em lang="en">Chemical &amp; Engineering News</em> 的封面专题 <em lang="en">Fabulous Fluorine</em> 中具名介绍上海有机所陈庆云的工作，提到他和合作者研究的氟磺酰二氟乙酸酯可在铜催化下提供三氟甲基。<a href="#a09-source-cen2006">报道原文与卷期页码</a> · <a href="../topics/chen-reagent/index.html#ref-cq-r05">1989年论文题录</a></p>
 <details class="cq-journey-fold">
   <summary>期刊贺文与学术回顾</summary>

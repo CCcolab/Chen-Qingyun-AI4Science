@@ -466,9 +466,6 @@
 .home-biography a{color:#155d55;text-underline-offset:.18em}
 .home-lines-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin:1rem 0 0;font-size:.9rem}
 .home-line-alias{display:block;scroll-margin-top:24px}
-.home-diagram-sources { margin-top: .75rem; padding: .55rem 0 0; font-size: .9rem; }
-.home-diagram-sources ul { margin: .55rem 0 0; padding-inline-start: 1.3rem; }
-.home-diagram-sources li + li { margin-top: .55rem; }
 .home-lines-grid{align-items:stretch}
 @media(max-width:640px){.major-achievement-grid{grid-template-columns:minmax(0,1fr)}}
 
@@ -1103,6 +1100,7 @@
 <!-- READER_NAVIGATION:BEGIN -->
 <section class="home-research-lines" id="achievement-lines-preview" aria-labelledby="science-lines-heading" data-diagram-switcher>
   <div class="wrap home-research-lines-panel" id="achievement-detail" data-line-labels="names">
+    <span class="home-line-alias" id="research-diagram-sources" aria-hidden="true"></span>
     <span class="home-line-alias" id="topic-preview" aria-hidden="true"></span>
     <span class="home-line-alias" id="overview" aria-hidden="true"></span>
     <span class="home-line-alias" id="details" aria-hidden="true"></span>
@@ -1414,7 +1412,8 @@
           <!-- =========================================================
                BOTTOM FOUNDATIONAL AXIS: ACADEMIC HERITAGE LINE
                ========================================================= -->
-          <a class="card-link" href="people/index.html" aria-label="学术传承线：学科建设与人才培养（贯穿全程）">
+          <a class="card-link" href="people/index.html" aria-label="学科建设与人才培养">
+            <title>学科建设与人才培养</title>
             <g>
               <rect class="heritage-box" x="16" y="400" width="1088" height="78" rx="10"/>
               <rect class="heritage-accent" x="16" y="400" width="5" height="78" clip-path="url(#cq-clip-l9)"/>
@@ -1640,15 +1639,6 @@
         </article>
       </div>
     </div>
-    <details id="research-diagram-sources" class="home-diagram-sources">
-      <summary>图解年份与箭头依据</summary>
-      <ul>
-        <li><strong>双酚 AF 与六氟丙酮第一报。</strong>双酚 AF 制备方法于 1958 年申请、1959 年获证，六氟丙酮第一报发表于 1960 年，见《氟缘笃志》第 28–29 页及附录。<a href="topics/early-fluoroketones/index.html#record-inventor-certificate">第 117491 号证书</a> · <a href="topics/early-fluoroketones/index.html#a01-first-report">六氟丙酮第一报</a></li>
-        <li><strong>从六氟丙烯制取到全氟叔丁基化学。</strong>研究组利用制取六氟丙烯所得的副产物全氟异丁烯研究全氟叔丁基卤化物。1966 年原刊提出先攻卤假说，见传记第 42–43 页及原刊第 19–21 页。<a href="pftb/index.html#a03-representative-study">1966 年原刊与反应对照</a></li>
-        <li><strong>F-53 与陈试剂共用原料。</strong>四氟乙烷-β-磺内酯是 F-53 合成路线的原料，也是甲酯 MFSDA 与硅酯 TFDA 的前体。1958 年专利已记载甲酯制备，陈庆云与吴生文于 1989 年报告其三氟甲基化用途。见传记第 49、65、67–68、75、88 页。<a href="topics/f53/index.html#a04-design">F-53 制备路线</a> · <a href="https://patents.google.com/patent/US2852554A/en#description">1958 年专利实例 IV</a> · <a href="topics/chen-reagent/index.html#ref-cq-r05">1989 年甲酯论文</a></li>
-        <li><strong>两条氟烷基化方法接入卟啉研究。</strong>2003 年，团队把改进的脱卤亚磺化用于全氟烷基碘和卟啉，实现直接全氟烷基化。2005 年，刘超与陈庆云在 MFSDA/CuI 体系中引入钯催化偶联，对溴代卟啉实施定点三氟甲基化。见传记第 79–81 页。<a href="topics/fluoroporphyrins/index.html#ref-cq-h09">2003 年论文</a> · <a href="topics/fluoroporphyrins/index.html#ref-cq-h19">2005 年论文第 3680–3681 页</a></li>
-      </ul>
-    </details>
     <nav class="home-lines-nav" aria-label="成果线延伸阅读">
       <a href="achievements/index.html#heritage-inventory">成果汇总</a>
       <a href="topics/index.html">全部专题</a>
