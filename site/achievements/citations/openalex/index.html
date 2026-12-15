@@ -82,7 +82,7 @@
         <label>文献类型 <select id="type-filter"><option value="">全部类型</option></select></label>
         <label class="sample-query">关键词或 DOI <input id="query-filter" type="search" aria-describedby="query-help" placeholder="例如 高兵 2015、卤键、MDFSA"></label>
       </div>
-      <p class="muted" id="query-help">输入题名或 DOI，多个词用空格分隔。可用作者名查找两篇附注释的样本及三篇补充文献。选择上方筛选项时只查原始样本，出版年按样本记录。</p>
+      <p class="muted" id="query-help">可输入题名、DOI 或完整 DOI 链接。五篇人工核验文献也可按作者查找。下拉筛选只查原始样本，年份按样本记录。</p>
       <div class="filters sample-actions">
         <p id="filter-results" class="muted" role="status"></p>
         <button type="button" id="reset-filters" hidden>清空筛选</button>
@@ -249,16 +249,25 @@ function showNextPage() {
 }
 
 const normalize = text => text.normalize("NFKC").toLowerCase().replace(/[‐‑–—−]/g, "-").trim();
+function normalizeQuery(value) {
+  // DOI 链接可能带查询参数，DOI 后缀中的括号、斜线等仍属于标识符。
+  return normalize(value).replace(/(^|\s)(?:doi\s*:\s*)?(?:(?:https?:\/\/)?(?:dx\.)?doi\.org\/)?(10\.\d{4,9}(?:\/|%2f)\S+)/g,
+    (_, space, raw) => {
+      let doi = raw.split(/[?#]/, 1)[0];
+      try { doi = decodeURIComponent(doi); } catch { /* 保留未编码的百分号 */ }
+      return space + normalize(doi).replace(/[.,;。]+$/, "");
+    });
+}
 const searchText = new Map(recordsByYear.map(record => {
   const extra = annotations.get(record.id);
-  const text = [record.title, record.year, ...record.editions.map(({url}) => url),
+  const text = [record.title, record.year, venueNames.get(record.venue), ...record.editions.map(({url}) => url),
     ...record.cited_works.flatMap(({title, url}) => [title, url]),
     extra?.keywords, extra?.note, extra?.label, reviewedPublications.get(record.id)?.verified_citation];
   return [record.id, normalize(text.join(" "))];
 }));
 
 function applyFilters() {
-  const terms = normalize(queryFilter.value).split(/\s+/).filter(Boolean);
+  const terms = normalizeQuery(queryFilter.value).split(/\s+/).filter(Boolean);
   const matches = text => terms.every(term => text.includes(term));
   const onlySample = selectFilters.some(filter => filter.value);
   let count = 0;
@@ -281,15 +290,30 @@ function applyFilters() {
   showNextPage();
 }
 
+// 从首页书目直达同一 DOI。仅用作本页检索词，不改变样本或下载内容。
+const initialDoi = new URLSearchParams(location.search).get("doi");
+if (initialDoi && !queryFilter.value) queryFilter.value = initialDoi;
+function clearInitialDoi() {
+  if (!initialDoi) return;
+  const url = new URL(location.href);
+  if (!url.searchParams.has("doi")) return;
+  url.searchParams.delete("doi");
+  history.replaceState(history.state, "", url);
+}
 for (const filter of selectFilters) filter.addEventListener("change", applyFilters);
-queryFilter.addEventListener("input", applyFilters);
+queryFilter.addEventListener("input", () => {
+  clearInitialDoi();
+  applyFilters();
+});
 showMore.addEventListener("click", showNextPage);
 const resetFilters = document.querySelector("#reset-filters");
 resetFilters.hidden = false;
 resetFilters.addEventListener("click", () => {
   for (const filter of selectFilters) filter.value = "";
   queryFilter.value = "";
+  clearInitialDoi();
   applyFilters();
+  queryFilter.focus();
 });
 applyFilters();
 </script>

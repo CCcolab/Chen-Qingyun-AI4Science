@@ -1,0 +1,250 @@
+{
+  "schema_version": "251.0",
+  "presentation_id": "PLATFORM-DOI-LOOKUP-20261215-v251",
+  "publication_kind": "doi_lookup",
+  "previous_presentation_commit": "42fa84d0c996a698e8e09973d9d3d01993d42c41",
+  "changed_html_paths": [
+    "achievements/citations/extensions/index.html",
+    "achievements/citations/openalex/index.html",
+    "index.html",
+    "topics/chen-reagent/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v250.json",
+    "sha256": "604d3ac23e50559a2cdeb5a594d9e3ee1077dcc305b9f8556092c790f669f6aa",
+    "presentation_id": "PLATFORM-REVIEWED-SEARCH-20261214-v250"
+  },
+  "change_reason": "统一首页与施引页的 DOI 链接检索，五篇书目直达对应结果，区分高兵等文献 5(a–c) 的试剂和原作，保留样本。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/achievements/citations/extensions/index.html",
+      "old_sha256": "b36534ddaaa0a060df06ef97ea9990368aabc26988b616a3e55a43b9076cb2c0",
+      "old_bytes": 45436,
+      "new_sha256": "3a8bc7c494a59113fec1cd48bf71ae144058fab0a49ca76a0ed706afea989d86",
+      "new_bytes": 45672,
+      "edits": [
+        {
+          "old_offset": 7067,
+          "replacement": 0
+        },
+        {
+          "old_offset": 7424,
+          "replacement": 1
+        },
+        {
+          "old_offset": 7760,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/openalex/index.html",
+      "old_sha256": "9304da0f3ded8510f3ca2aa13cbd4f6f6a3255f04d11c00b13e4456d15a8d993",
+      "old_bytes": 395315,
+      "new_sha256": "80abcd41231ed9fd9a6298bcd927b93bbef466c2a195a583b9a576bc05eedf74",
+      "new_bytes": 396330,
+      "edits": [
+        {
+          "old_offset": 4548,
+          "replacement": 3
+        },
+        {
+          "old_offset": 393387,
+          "replacement": 4
+        },
+        {
+          "old_offset": 393531,
+          "replacement": 5
+        },
+        {
+          "old_offset": 393849,
+          "replacement": 6
+        },
+        {
+          "old_offset": 394841,
+          "replacement": 7
+        },
+        {
+          "old_offset": 394964,
+          "replacement": 8
+        },
+        {
+          "old_offset": 395251,
+          "replacement": 9
+        },
+        {
+          "old_offset": 395269,
+          "replacement": 10
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "1e26ffbc629d2b6266bda940b43f059e3bef20a9cd29dc7daefe6c9b9a90343d",
+      "old_bytes": 357265,
+      "new_sha256": "1eeb18944ec6b1b9452803d3fa418a6a37e31c09c84e5db3ff6434f23654a10d",
+      "new_bytes": 358438,
+      "edits": [
+        {
+          "old_offset": 173928,
+          "replacement": 11
+        },
+        {
+          "old_offset": 176553,
+          "replacement": 12
+        },
+        {
+          "old_offset": 181007,
+          "replacement": 13
+        },
+        {
+          "old_offset": 185170,
+          "replacement": 14
+        },
+        {
+          "old_offset": 201011,
+          "replacement": 15
+        },
+        {
+          "old_offset": 299978,
+          "replacement": 16
+        },
+        {
+          "old_offset": 300386,
+          "replacement": 17
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "4c44fb0e81113ecd3c73a34d3b8ec8db970d4cdfb1ae79c4b7a171dd47d325fc",
+      "old_bytes": 64392,
+      "new_sha256": "5a10a7638704d781836a30863f5b0dfd9e8e2dd9cec68c51c758f706933654bf",
+      "new_bytes": 64931,
+      "edits": [
+        {
+          "old_offset": 43016,
+          "replacement": 18
+        },
+        {
+          "old_offset": 43717,
+          "replacement": 19
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "e900ed174ee263610436b3deec61b9ff4c73df104f9faa76e74a9a9646eb57fc",
+      "old_bytes": 37089,
+      "new_sha256": "a6b1535a06e70802ae7b756aa977177aa4f2d0405244de223f9afcc0cec479d0",
+      "new_bytes": 37191,
+      "edits": [
+        {
+          "old_offset": 13251,
+          "replacement": 20
+        },
+        {
+          "old_offset": 32105,
+          "replacement": 21
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "5(a) 为陈庆云、吴生文 1989 年原作，5(b) 和 5(c) 分别为 1991 年发表于 <i>Journal of Fluorine Chemistry</i> 和 <i>Tetrahedron Letters</i> 的两篇论文",
+      "new": "<a href=\"../../../topics/chen-reagent/index.html#ref-cq-r05\">5(a) 为陈庆云、吴生文 1989 年原作</a>。两篇 1991 年论文使用的试剂不同。<a href=\"../../../topics/chen-reagent/index.html#ref-a06-copper1991\">5(b) 研究陈试剂甲酯与铜粉的反应</a>，<a href=\"../../../topics/chen-reagent/index.html#ref-a06-chloro1991\">5(c) 使用氯二氟乙酸甲酯</a>"
+    },
+    {
+      "old": "",
+      "new": "上海"
+    },
+    {
+      "old": " ",
+      "new": "（可能需验证）"
+    },
+    {
+      "old": "输入题名或 DOI，多个词用空格分隔。可用作者名查找两篇附注释的样本及三篇补充文献。选择上方筛选项时只查原始样本，出版年",
+      "new": "可输入题名、DOI 或完整 DOI 链接。五篇人工核验文献也可按作者查找。下拉筛选只查原始样本，年份"
+    },
+    {
+      "old": "",
+      "new": "function normalizeQuery(value) {\n  // DOI 链接可能带查询参数，DOI 后缀中的括号、斜线等仍属于标识符。\n  return normalize(value).replace(/(^|\\s)(?:doi\\s*:\\s*)?(?:(?:https?:\\/\\/)?(?:dx\\.)?doi\\.org\\/)?(10\\.\\d{4,9}(?:\\/|%2f)\\S+)/g,\n    (_, space, raw) => {\n      let doi = raw.split(/[?#]/, 1)[0];\n      try { doi = decodeURIComponent(doi); } catch { /* 保留未编码的百分号 */ }\n      return space + normalize(doi).replace(/[.,;。]+$/, \"\");\n    });\n}\n"
+    },
+    {
+      "old": "",
+      "new": "venueNames.get(record.venue), "
+    },
+    {
+      "old": "",
+      "new": "Query"
+    },
+    {
+      "old": "",
+      "new": "// 从首页书目直达同一 DOI。仅用作本页检索词，不改变样本或下载内容。\nconst initialDoi = new URLSearchParams(location.search).get(\"doi\");\nif (initialDoi && !queryFilter.value) queryFilter.value = initialDoi;\nfunction clearInitialDoi() {\n  if (!initialDoi) return;\n  const url = new URL(location.href);\n  if (!url.searchParams.has(\"doi\")) return;\n  url.searchParams.delete(\"doi\");\n  history.replaceState(history.state, \"\", url);\n}\n"
+    },
+    {
+      "old": "applyFilters",
+      "new": "() => {\n  clearInitialDoi();\n  applyFilters();\n}"
+    },
+    {
+      "old": "",
+      "new": "  clearInitialDoi();\n"
+    },
+    {
+      "old": "",
+      "new": "  queryFilter.focus();\n"
+    },
+    {
+      "old": "、关键词或 DOI 查找，",
+      "new": "或关键词查找，也可粘贴 DOI 或完整 DOI 链接。"
+    },
+    {
+      "old": "</p></article>\n<article id=\"source-wang-low-temperature-2026\" data-source-group=\"research\" data-source-year=\"2026\"><code class=\"cq-display-search-key\" hidden aria-hidden=\"true\">陈试剂 氟磺酰二氟乙酸甲酯 MFSDA MDFSA TMS-MDFSA 铜集流体 电解液 能源材料 Molecular design on p–π conjugation regulation of electrolyte additives for stable low-temperature performance in lithium-ion batteries</code><span class=\"source-kind reference-line-label\">试剂与化合物应用</span><h3><a href=\"achievements/citations/extensions/index.html#wang-low-temperature-2026\">低温锂离子电池中甲酯与硅酯添加剂的比较</a></h3><p>Zhongsheng Wang 等，2026，<i>Journal of Energy Chemistry 123, 626–634</i>。<a href=\"https://doi.org/10.1016/j.jechem.2026.08.038\" target=\"_blank\" rel=\"noopener noreferrer\">DOI 10.1016/j.jechem.2026.08.038",
+      "new": " · <a href=\"achievements/citations/openalex/index.html?doi=10.1016/j.susmat.2026.e01963#query-filter\">查看样本外收录说明</a></p></article>\n<article id=\"source-wang-low-temperature-2026\" data-source-group=\"research\" data-source-year=\"2026\"><code class=\"cq-display-search-key\" hidden aria-hidden=\"true\">陈试剂 氟磺酰二氟乙酸甲酯 MFSDA MDFSA TMS-MDFSA 铜集流体 电解液 能源材料 Molecular design on p–π conjugation regulation of electrolyte additives for stable low-temperature performance in lithium-ion batteries</code><span class=\"source-kind reference-line-label\">试剂与化合物应用</span><h3><a href=\"achievements/citations/extensions/index.html#wang-low-temperature-2026\">低温锂离子电池中甲酯与硅酯添加剂的比较</a></h3><p>Zhongsheng Wang 等，2026，<i>Journal of Energy Chemistry 123, 626–634</i>。<a href=\"https://doi.org/10.1016/j.jechem.2026.08.038\" target=\"_blank\" rel=\"noopener noreferrer\">DOI 10.1016/j.jechem.2026.08.038</a> · <a href=\"achievements/citations/openalex/index.html?doi=10.1016/j.jechem.2026.08.038#query-filter\">查看样本外收录说明"
+    },
+    {
+      "old": "",
+      "new": " · <a href=\"achievements/citations/openalex/index.html?doi=10.1021/acs.accounts.3c00719#query-filter\">查看施引样本</a>"
+    },
+    {
+      "old": "",
+      "new": " · <a href=\"achievements/citations/openalex/index.html?doi=10.1039/D3SC01724A#query-filter\">查看样本外收录说明</a>"
+    },
+    {
+      "old": "",
+      "new": " · <a href=\"achievements/citations/openalex/index.html?doi=10.1002/anie.201409705#query-filter\">查看施引样本</a>"
+    },
+    {
+      "old": "",
+      "new": "  function normalizeQuery(value) {\n    // DOI 链接可能带查询参数，DOI 后缀中的括号、斜线等仍属于标识符。\n    return normalize(value).replace(/(^|\\s)(?:doi\\s*:\\s*)?(?:(?:https?:\\/\\/)?(?:dx\\.)?doi\\.org\\/)?(10\\.\\d{4,9}(?:\\/|%2f)\\S+)/g,\n      (_, space, raw) => {\n        let doi = raw.split(/[?#]/, 1)[0];\n        try { doi = decodeURIComponent(doi); } catch { /* 保留未编码的百分号 */ }\n        return space + normalize(doi).replace(/[.,;。]+$/, \"\");\n      });\n  }\n"
+    },
+    {
+      "old": "",
+      "new": "Query"
+    },
+    {
+      "old": "苏德宝等 1991 年论文（DOI 10.1016/0040-4039(91)80566-O），第 17 条为陈庆云、吴生文 1989 年原作",
+      "new": "<a href=\"#ref-a06-chloro1991\">苏德宝等 1991 年论文</a>，第 17 条为<a href=\"#ref-cq-r05\">陈庆云、吴生文 1989 年原作</a>"
+    },
+    {
+      "old": "",
+      "new": "    <li id=\"ref-a06-chloro1991\">D.-B. Su、J.-X. Duan、Q.-Y. Chen。<a href=\"https://doi.org/10.1016/0040-4039(91)80566-O\" target=\"_blank\" rel=\"noopener noreferrer\">Methyl chlorodifluoroacetate a convenient trifluoromethylating agent</a>。<i>Tetrahedron Letters</i>，1991，32(52)，7689–7690。DOI 10.1016/0040-4039(91)80566-O。该文使用氯二氟乙酸甲酯（ClCF₂CO₂Me）。<a href=\"../../achievements/citations/extensions/index.html#gao-zhao-hu-2015\">高兵等 2015 年论文的文献 5(c)</a></li>\n"
+    },
+    {
+      "old": "",
+      "new": "import doi_lookup_publication as doi_lookup\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (doi_lookup, doi_lookup.V250_ADDITIONS)"
+    }
+  ]
+}

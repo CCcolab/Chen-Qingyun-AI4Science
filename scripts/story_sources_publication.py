@@ -205,6 +205,7 @@ import people_teaching_service_publication as people_teaching_service
 import review_battery_evidence_publication as review_battery_evidence
 import xie_hu_access_publication as xie_hu_access
 import reviewed_search_publication as reviewed_search
+import doi_lookup_publication as doi_lookup
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -469,7 +470,8 @@ def _previous(root):
                  (people_teaching_service, people_teaching_service.V246_ADDITIONS),
                  (review_battery_evidence, review_battery_evidence.V247_ADDITIONS),
                  (xie_hu_access, xie_hu_access.V248_ADDITIONS),
-                 (reviewed_search, reviewed_search.V249_ADDITIONS))
+                 (reviewed_search, reviewed_search.V249_ADDITIONS),
+                 (doi_lookup, doi_lookup.V250_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
