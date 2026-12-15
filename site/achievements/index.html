@@ -424,12 +424,15 @@
 
 <script>
 (function () {
-  const index = document.getElementById('achievement-reference-links');
   function openReference() {
     let target;
     try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch { return; }
-    if (!target || !index.contains(target) || target === index) return;
-    index.open = true;
+    if (!target) return;
+    const fold = target.parentElement?.closest('details');
+    if (!fold) return;
+    for (let parent = fold; parent; parent = parent.parentElement.closest('details')) {
+      parent.open = true;
+    }
     target.scrollIntoView();
   }
   window.addEventListener('hashchange', openReference);

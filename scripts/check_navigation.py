@@ -155,13 +155,24 @@ def inspect_home_diagram(site, science, registry, major_entries):
                                      for n in science.nodes()):
         raise ValueError('The homepage must display the diagram without a second directory')
     diagram = one((n for n in panel.nodes() if n.attrs.get('id') == 'cq-lines-svg'), 'Research diagram')
-    entries = links(diagram)
+    groups = [n for n in diagram.nodes() if n.attrs.get('class') == 'line-group']
+    entries = [one((a for a in links(group) if a.attrs.get('class') == 'card-link'),
+                   'Main link in each research line') for group in groups]
     if [n.attrs.get('id') for n in entries] != ['line-'+n.lower() for n in LINES]:
         raise ValueError('The diagram must retain all nine line anchors in order')
     aliases = {**LEGACY_ARCHIVES, 'group-community': 'A09', 'record-publication-index': 'A09',
                'record-fluorinated-ionic-liquids': 'A08'}
     titles = []
-    for entry, line in zip(entries, registry):
+    materials = {
+        '含氟小环': 'topics/fluorinated-small-rings/index.html#record-small-rings',
+        '脱氧氟化': 'topics/deoxyfluorination/index.html#topic-deoxyfluorination',
+        '氟磺酰化': 'topics/sulfonyl-fluoride/index.html#record-late-functional-groups',
+        '表面活性剂': 'topics/sulfonyl-fluoride/index.html#a08-surfactants',
+        '含氟离子液体': 'achievements/index.html#record-fluorinated-ionic-liquids',
+        '内侧碳氟烷基化': 'topics/fluoroporphyrins/index.html#a08-inner-carbon',
+    }
+    subtopics = set()
+    for group, entry, line in zip(groups, entries, registry):
         number = line['id']
         title = one((n for n in entry.nodes() if n.attrs.get('class') in
                      {'card-title', 'card-title-lg', 'heritage-title'}), number+' diagram title')
@@ -169,7 +180,7 @@ def inspect_home_diagram(site, science, registry, major_entries):
                       {'card-kicker', 'heritage-kicker'}), number+' diagram chronology')
         label = entry.attrs.get('aria-label', '')
         if (not title.text() or not period.text() or not label.startswith(title.text())
-                or re.search(r'\bA0[1-9]\b', entry.text()+' '+label)):
+                or re.search(r'\bA0[1-9]\b', group.text()+' '+label)):
             raise ValueError(number+' must have a named diagram link without visible numbering')
         titles.append(title.text())
         path, fragment = destination(site, 'index.html', entry)
@@ -185,11 +196,27 @@ def inspect_home_diagram(site, science, registry, major_entries):
             raise ValueError(number+' diagram link must open its own topic')
         for ident, owner in aliases.items():
             if owner == number:
-                one((n for n in entry.nodes() if n.attrs.get('id') == ident), ident+' compatibility anchor')
+                one((n for n in (group, *group.nodes()) if n.attrs.get('id') == ident), ident+' compatibility anchor')
+        children = [a for a in links(group) if a is not entry]
+        if not children or any(links(a) for a in links(group)):
+            raise ValueError(number+' requires independent, non-nested subtopic links')
+        if number == 'A08':
+            chips = [a for a in children if 'material-link' in a.attrs.get('class', '').split()]
+            if [(a.text(), a.attrs['href']) for a in chips] != list(materials.items()):
+                raise ValueError('Each of the six late-career research links must match its specific subject')
+            routes.add('achievements/index.html')
+        if number == 'A09':
+            routes = {'people/index.html'}
+        for link in children:
+            page, anchor = destination(site, 'index.html', link)
+            if (not link.text() or not anchor or page not in routes | {'people/stories/index.html'}
+                    or (page, anchor) in subtopics):
+                raise ValueError(number+' has an incorrect or duplicate entry: '+link.text())
+            subtopics.add((page, anchor))
     return {'primary_line_labels': titles, 'label_location': 'names', 'supplemental_archives_nested': True,
             'achievement_preview_lines': LINES[:8], 'heritage_entry': 'A09',
             'compatibility_anchors': ['topic-preview', 'overview', *aliases],
-            'directory_layout': 'interactive-diagram'}
+            'directory_layout': 'interactive-diagram', 'subtopic_links': len(subtopics)}
 
 
 def inspect_navigation(root: Path = ROOT) -> dict:
