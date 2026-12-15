@@ -381,66 +381,31 @@
 .major-achievement-card a,.home-research-lines a{color:#155d55;text-underline-offset:.18em}
 .major-achievement-links,.home-line-links{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:auto 0 0;padding:0;list-style:none;color:#506660;font-size:.88rem}
 .home-biography-lede{max-width:66em;margin:0 0 1.2rem}
-.home-biography-chronicle{border:1px solid #cedbd0;border-radius:12px;background:#fcfbf5}
-.home-biography-controls{padding:.7rem clamp(.7rem,2vw,1.35rem) .48rem;border-radius:11px 11px 0 0;background:#153b37;color:#fffefa}
-.home-biography-controls[hidden],.home-biography-phase[hidden]{display:none}
-.home-biography-chapters{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.35rem}
-.home-biography-chapters::before{position:absolute;inset-inline:12.5%;bottom:.62rem;height:1px;background:#87a79b;content:""}
-.home-biography-chapters button{position:relative;display:grid;justify-items:center;gap:.08rem;min-width:0;min-height:64px;padding:.5rem .25rem 0;border:0;border-radius:6px;background:transparent;color:#e4eee8;cursor:pointer;line-height:1.4}
-.home-biography-chapters button:hover,.home-biography-chapters button[aria-pressed="true"]{background:linear-gradient(#26504a 0 calc(100% - 1.05rem),transparent calc(100% - 1.05rem));color:#fffefa}
-.home-biography-chapters button::after{width:.62rem;height:.62rem;margin:.38rem 0 .31rem;border:2px solid #bad0c4;border-radius:50%;background:#153b37;content:""}
-.home-biography-chapters button[aria-pressed="true"]::after{border-color:#f2cf9b;background:#f2cf9b;box-shadow:0 0 0 3px #374a3e}
-.home-biography-chapters .home-biography-range{font:700 clamp(1.04rem,2.1vw,1.57rem)/1.3 var(--serif);font-variant-numeric:tabular-nums;white-space:nowrap}
-.home-biography-chapters .home-biography-short-title{font-size:.82rem;font-weight:600}
-.home-biography-all{display:block;min-height:44px;margin:.13rem 0 0 auto;padding:.2rem .42rem;border:0;background:transparent;color:#f2cf9b;cursor:pointer;font-size:.84rem;text-decoration:underline;text-underline-offset:.23em}
-.home-biography-all:hover{color:#fffefa}
-.home-biography-grid{margin:0;padding:0;list-style:none}
-.home-biography-phase{display:grid;grid-template-columns:minmax(11rem,1fr) minmax(0,3fr);gap:clamp(.8rem,2.8vw,2rem);min-width:0;padding:clamp(.8rem,2.65vw,1.8rem);scroll-margin-top:24px}
-.home-biography-phase:not([hidden]) ~ .home-biography-phase:not([hidden]){border-top:1px solid #cedbd0}
-.home-biography-phase-heading{align-self:start;padding:.85rem .8rem .9rem clamp(.7rem,2vw,1.1rem);border-left:3px solid #aa7545;background:#eaf0e6}
-.home-biography-phase .home-biography-period{margin:0 0 .48rem;color:#155d55;font:700 clamp(1.4rem,2.7vw,2rem)/1.15 var(--serif);font-variant-numeric:tabular-nums;letter-spacing:-.05em}
 .home-line-card .home-line-category{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}
 .home-biography h3,.home-research-lines :where(h3){margin:0 0 .45em;font-size:var(--home-card-title-size)}
-.home-biography-phase-heading h3{margin:0;text-wrap:balance}
-.home-biography-phase-heading .home-biography-phase-note{margin:.55rem 0 0;color:#344e48;font-size:.88rem;line-height:1.7;text-wrap:pretty}
-.home-biography-milestones{display:grid;align-content:start;gap:.58rem;list-style:none;min-width:0;margin:.1rem 0 0;padding:0 0 0 1.08rem;border-left:1px solid #b8c9bd;font-size:.9rem;line-height:1.62}
-.home-biography-milestones>li{position:relative;display:grid;grid-template-columns:6.3rem minmax(0,1fr);gap:.58rem;min-width:0;overflow-wrap:anywhere}
-.home-biography-milestones>li::before{position:absolute;inset-inline-start:-1.29rem;top:.5em;width:.38rem;height:.38rem;border:1px solid #4b7969;border-radius:50%;background:#fcfbf5;content:""}
-.home-biography-date{color:#344e48;font-size:.86rem;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
-.home-biography-event{text-wrap:pretty}
-.home-biography-event>strong,.home-biography-event a>strong{font-weight:700}
-.home-biography-event .home-biography-phrase{white-space:nowrap}
-.home-biography-source{margin:.8rem 0 0;color:#506660;font-size:.84rem;line-height:1.65}
-.home-biography-details{margin-top:.85rem;border:1px solid #cedbd0;border-radius:8px;background:#fcfbf5}
-.home-biography-details>summary{padding:.65rem .9rem;color:#155d55;font-weight:650;cursor:pointer}
-.home-biography-details[open]>summary{border-bottom:1px solid #cedbd0}
-.home-biography-details>.people-scheme{margin:clamp(.55rem,2vw,1rem) auto;width:calc(100% - clamp(1.1rem,4vw,2rem));box-sizing:border-box}
-@media(max-width:720px){
-  .home-biography-phase{grid-template-columns:minmax(0,1fr)}
-  .home-biography-phase-heading{padding:.55rem .75rem}
-  .home-biography-phase .home-biography-period{margin-bottom:.22rem}
+.home-biography .home-biography-panel{position:relative;padding:0;border:0;background:transparent}
+.home-biography .life-index{position:absolute;inset:0 auto auto 0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);scroll-margin-top:24px}
+.home-biography .people-scheme{display:grid;grid-template-columns:minmax(0,1fr) 6.5rem;grid-template-rows:auto minmax(44px,auto);max-width:none;margin:0;border:0;background:transparent;scroll-margin-top:24px}
+.home-biography .people-scheme-preview{grid-area:1/1/3/3;display:grid;grid-template-rows:auto 44px;align-items:center;justify-items:end;padding:0;cursor:zoom-in;text-decoration:none}
+.home-biography .people-scheme-action{margin:0 .5rem 0 0}
+.home-biography .people-scheme figcaption{grid-area:2/1;z-index:1;align-self:center;justify-self:start;border:0;padding:.3rem .5rem;display:flex;flex-wrap:wrap;gap:.2rem 1rem;font-size:.88rem}
+.home-biography .life-short-label{display:none}
+@media(max-width:29rem){
+  .home-biography .life-short-label{display:inline}
+  .home-biography .life-book-title{display:none}
+  .home-biography .people-scheme figcaption{gap:.15rem .7rem}
 }
-@media(max-width:520px){
-  .home-biography-chapters{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .home-biography-chapters::before{display:none}
-  .home-biography-chapters button{justify-items:start;min-height:56px;padding:.38rem .52rem;border:1px solid #577c70}
-  .home-biography-chapters button::after{position:absolute;inset-inline-end:.5rem;bottom:.5rem;margin:0}
-  .home-biography-chapters button:hover,.home-biography-chapters button[aria-pressed="true"]{background:#26504a}
-  .home-biography-chapters button[aria-pressed="true"]{border-color:#f2cf9b}
-  .home-biography-milestones>li{grid-template-columns:minmax(0,1fr);gap:.08rem}
+#people-scheme-modal{width:min(96vw,96rem)}
+@media(min-width:74rem){
+  #people-scheme-modal .people-scheme-view img{min-width:1400px}
 }
-@media(max-width:360px){.home-biography-chapters .home-biography-range{font-size:.94rem}}
-@media print{
-  .home-biography-controls{display:none !important}
-  .home-biography-phase[hidden]{display:grid !important}
-  .home-biography-phase-heading{break-after:avoid}
-  .home-biography-milestones>li{break-inside:avoid}
+@media(min-width:74rem) and (max-width:94rem){
+  #people-scheme-modal .people-scheme-hint{display:block}
 }
 .home-story-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:.16rem .65rem;padding-top:.5rem;border-top:1px solid #d6e0d9;color:#506660;font-size:.86rem;line-height:1.55}
-:is(.home-biography-phase,.home-line-body) .home-story-links{margin:.65rem 0 0}
+.home-line-body .home-story-links{margin:.65rem 0 0}
 .home-story-label{font-weight:600;margin-inline-end:.15rem}
 .home-story-links a,#heritage-stories{scroll-margin-top:24px}
-.home-biography :is(#biography,#timeline){scroll-margin-top:24px}
 .home-echo-publications,.home-achievement-echo-grid>.home-echo-openalex{grid-column:1/-1}
 .home-echo-publications>h3{margin:.3rem 0 .65rem;font-size:var(--archive-card-size);line-height:1.35}
 .home-echo-publications-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:.75rem;align-items:stretch}
@@ -940,155 +905,25 @@
 
 <section class="home-biography" id="people" aria-labelledby="home-biography-title">
   <div class="wrap home-biography-panel">
-    <h2 id="home-biography-title">走近陈先生：生平与研究历程</h2>
-    <p class="home-biography-lede">陈庆云是我国有机氟化学的开拓者之一。他从六氟丙酮反应起步，参与含氟材料研制，又从生产和实验中提出新的化学问题。</p>
-    <!-- HERITAGE_LIFE_BEGIN -->
-    <section id="biography" class="home-biography-chronicle" aria-label="生平与研究历程">
-      <span id="timeline-heading" class="home-line-alias" aria-hidden="true"></span>
-      <div class="home-biography-controls" hidden>
-        <div class="home-biography-chapters" role="group" aria-label="选择生平阶段">
-          <button type="button" aria-controls="biography-1929" aria-pressed="false"><span class="home-biography-range">1929–1955</span><span class="home-biography-short-title">求学与启程</span></button>
-          <button type="button" aria-controls="biography-1956" aria-pressed="false"><span class="home-biography-range">1956–1963</span><span class="home-biography-short-title">留苏与回国</span></button>
-          <button type="button" aria-controls="biography-1963" aria-pressed="false"><span class="home-biography-range">1963–1999</span><span class="home-biography-short-title">上海攻关</span></button>
-          <button type="button" aria-controls="biography-2000" aria-pressed="false"><span class="home-biography-range">2000–2023</span><span class="home-biography-short-title">卟啉与拓展</span></button>
-        </div>
-        <button type="button" class="home-biography-all" aria-controls="timeline" aria-expanded="false">查看完整年表</button>
-      </div>
-      <ol id="timeline" class="home-biography-grid" role="list" aria-label="生平阶段与科研节点">
-        <li id="biography-1929" class="home-biography-phase">
-          <header class="home-biography-phase-heading">
-            <p class="home-biography-period">1929–1955年</p>
-            <h3>从湖南沅江到北大化学系</h3>
-            <p class="home-biography-phase-note">1937年入私塾，后转入南县益智乡中心小学。小学毕业时，校长汤菱次勉励他“切不要见异思迁”。1945年秋<a href="people/index.html#a09-early-education">考入湖南省立第一中学</a>。</p>
-          </header>
-          <ul class="home-biography-milestones" role="list">
-            <li><time class="home-biography-date" datetime="1929-01-25">1929年</time><span class="home-biography-event"><strong>1月25日出生于湖南沅江</strong>。</span></li>
-            <li><time class="home-biography-date" datetime="1948-10">1948年</time><span class="home-biography-event"><strong>入读北京大学</strong>西方语文学系。</span></li>
-            <li><time class="home-biography-date" datetime="1949-07">1949年</time><span class="home-biography-event"><strong>转入北大化学系</strong>，常向邢其毅请教有机化学。</span></li>
-            <li><time class="home-biography-date" datetime="1952">1952年</time><span class="home-biography-event"><strong>毕业后入中科院仪器馆</strong>，参与光学玻璃分析与<span class="home-biography-phrase">标准电池试制</span>。</span></li>
-            <li><time class="home-biography-date" datetime="1955">1955年</time><span class="home-biography-event"><strong>获留苏资格</strong>，进入北京俄语学院预备部学习。</span></li>
-          </ul>
-        </li>
-        <li id="biography-1956" class="home-biography-phase">
-          <header class="home-biography-phase-heading">
-            <p class="home-biography-period">1956–1963年</p>
-            <h3>留苏研究，回国参加氟材料研制</h3>
-            <p class="home-biography-phase-note">1959年6月，因含氟酮研究获<a href="people/index.html#a09-soviet-keepsake">青年专家会议荣誉证书</a>。回国前，同事赠给他一块聚四氟乙烯板，他把它留作纪念。</p>
-          </header>
-          <ul class="home-biography-milestones" role="list">
-            <li><span class="home-biography-date">1956–1957年</span><span class="home-biography-event"><strong>赴莫斯科留学</strong>，师从克鲁扬茨、甘巴里扬，次年开始研究<strong>六氟丙酮</strong>。</span></li>
-            <li><span class="home-biography-date">1958–1959年</span><span class="home-biography-event">7月19日提交<a href="topics/early-fluoroketones/index.html#record-inventor-certificate"><strong>双酚 AF 制备方法</strong></a>申请，次年获苏联发明人证书。</span></li>
-            <li><time class="home-biography-date" datetime="1960-04">1960年4月</time><span class="home-biography-event"><a href="topics/early-fluoroketones/index.html#a01-first-report"><strong>六氟丙酮第一报</strong></a>刊于俄文原刊第4期（与克鲁扬茨、甘巴里扬合著）。</span></li>
-            <li><time class="home-biography-date" datetime="1960-06">1960年6月</time><span class="home-biography-event"><strong>通过副博士答辩并启程回国</strong>，10月加入蒋锡夔课题组。</span></li>
-            <li><span class="home-biography-date">1960–1963年</span><span class="home-biography-event">参与<a href="topics/fluoromonomers/index.html#a02-representative-study"><strong>六氟丙烯制取与低温分离</strong></a>，支撑氟橡胶2、3号研制。</span></li>
-          </ul>
-        </li>
-        <li id="biography-1963" class="home-biography-phase">
-          <header class="home-biography-phase-heading">
-            <p class="home-biography-period">1963–1999年</p>
-            <h3>在上海开展应用与基础研究</h3>
-            <p class="home-biography-phase-note">1979年赴美参加冬季氟化学会议。回国后，他在<a href="people/index.html#a09-exchange">《自然杂志》撰文介绍会议</a>。</p>
-          </header>
-          <ul class="home-biography-milestones" role="list">
-            <li><time class="home-biography-date" datetime="1963-07">1963年</time><span class="home-biography-event"><strong>随氟橡胶课题组调入上海有机所</strong>。</span></li>
-            <li><time class="home-biography-date" datetime="1966">1966年</time><span class="home-biography-event">发表<a href="pftb/index.html#a03-representative-study"><strong>全氟叔丁基的反应与电子效应</strong></a>研究（与蒋锡夔等合著）。</span></li>
-            <li><time class="home-biography-date" datetime="1975">1975年</time><span class="home-biography-event">启动<a href="topics/f53/index.html#a04-design"><strong>铬雾抑制剂研制</strong></a>，随后与工厂协作试制和推广 F-53。</span></li>
-            <li><time class="home-biography-date" datetime="1980-02">1980年</time><span class="home-biography-event"><a href="topics/refrigerants/index.html#a05-chronology"><strong>F-115 研制获上海市重大科研成果奖三等奖</strong></a>。</span></li>
-            <li><time class="home-biography-date" datetime="1982-10">1982年</time><span class="home-biography-event"><a href="topics/f53/index.html#a04-awards"><strong>F-53</strong></a> 获国家发明奖三等奖、上海市重大科研成果奖一等奖。</span></li>
-            <li><span class="home-biography-date">1982–1985年</span><span class="home-biography-event">合作研究<a href="topics/perfluorosulfonates/index.html#a06-deep-reading"><strong>含氟磺酸酯断键</strong></a>与<a href="topics/chen-reagent/index.html#a06-evolution">二氟卡宾前体</a>。</span></li>
-            <li><time class="home-biography-date" datetime="1984">1984年</time><span class="home-biography-event">报道<a href="topics/single-electron-transfer/index.html#a07-solvent-discovery"><strong>氟烷基化中的溶剂效应</strong></a>（与陈亚雄、黄维垣合著）。</span></li>
-            <li><time class="home-biography-date" datetime="1989">1989年</time><span class="home-biography-event">报道<a href="topics/chen-reagent/index.html#a06-representative-study"><strong>陈试剂用于三氟甲基化</strong></a>（与吴生文合著）。</span></li>
-            <li><time class="home-biography-date" datetime="1990-08">1990年</time><span class="home-biography-event">主持的单电子转移研究获<a href="topics/single-electron-transfer/index.html#a07-awards"><strong>1989年度国家自然科学奖二等奖</strong></a>。</span></li>
-            <li><time class="home-biography-date" datetime="1992-12">1992年</time><span class="home-biography-event">与嘉兴冰箱厂合作，在<a href="topics/refrigerants/index.html#refrigerant-fridge-trial"><strong>50台冰箱上试用 HFC-134a 与配套冷冻机油</strong></a>。</span></li>
-            <li><time class="home-biography-date" datetime="1993-11">1993年</time><span class="home-biography-event"><a href="people/index.html#a09-distinction-awards"><strong>当选中国科学院院士</strong></a>。</span></li>
-            <li><time class="home-biography-date" datetime="1999">1999年</time><span class="home-biography-event">报道<a href="topics/single-electron-transfer/index.html#a07-representative-study"><strong>特定含氟氯代物的碳—氯键活化</strong></a>（与龙正宇合著）。</span></li>
-          </ul>
-        </li>
-        <li id="biography-2000" class="home-biography-phase">
-          <header class="home-biography-phase-heading">
-            <p class="home-biography-period">2000–2023年</p>
-            <h3>把有机氟方法带入卟啉研究</h3>
-            <p class="home-biography-phase-note">2008年在湖南大学作<a href="people/index.html#a09-hunan-talk-2008">《卟啉的合成化学》</a>报告。2019年九十华诞致谢时，他说<a href="people/index.html#a09-continuity">“有机所永远是我的家”</a>。</p>
-          </header>
-          <ul class="home-biography-milestones" role="list">
-            <li><time class="home-biography-date" datetime="2000">2000年</time><span class="home-biography-event"><strong>受聘湖南大学特聘教授</strong>，同郭灿城等<a href="topics/fluoroporphyrins/index.html#a08-cooperation">研究氟烷基卟啉</a>。</span></li>
-            <li><time class="home-biography-date" datetime="2000">2000年</time><span class="home-biography-event">报道用<a href="topics/chen-reagent/index.html#a06-tfda-cooperation"><strong>硅酯 TFDA 合成偕二氟环丙烷</strong></a>（与多比尔团队合作）。</span></li>
-            <li><time class="home-biography-date" datetime="2003">2003年</time><span class="home-biography-event">合作发表<a href="topics/fluoroporphyrins/index.html#a08-fluoroalkylation-title"><strong>卟啉直接氟烷基化研究</strong></a>。</span></li>
-            <li><time class="home-biography-date" datetime="2004">2004年</time><span class="home-biography-event">获<a href="people/index.html#a09-personal-awards"><strong>何梁何利基金科学与技术进步奖（化学奖）</strong></a>。</span></li>
-            <li><time class="home-biography-date" datetime="2005-07">2005年</time><span class="home-biography-event">担任上海<a href="people/index.html#a09-conference-2005"><strong>第17届国际氟化学会议主席之一</strong></a>。</span></li>
-            <li><time class="home-biography-date" datetime="2007">2007年</time><span class="home-biography-event"><a href="topics/fluoroporphyrins/index.html#a08-isophlorin"><strong>分离并表征 20π 非芳香异卟啉</strong></a>（与刘超、沈冬梅合著）。</span></li>
-            <li><time class="home-biography-date" datetime="2010">2010年</time><span class="home-biography-event"><a href="topics/chen-reagent/index.html#ref-cq-h18"><strong>MFSDA 甾体三氟甲基化</strong></a>经 <i lang="en">Organic Syntheses</i> 独立复核。</span></li>
-            <li><time class="home-biography-date" datetime="2012-10">2012年</time><span class="home-biography-event">获<a href="people/index.html#a09-personal-awards"><strong>首届中国化学会黄维垣氟化学奖</strong></a>。</span></li>
-            <li><time class="home-biography-date" datetime="2019-01-25">2019年</time><span class="home-biography-event">上海有机所举办<a href="people/index.html#a09-continuity"><strong>陈庆云九十华诞学术报告会</strong></a>。</span></li>
-            <li><time class="home-biography-date" datetime="2020">2020年</time><span class="home-biography-event">合作报道<a href="topics/deoxyfluorination/index.html#topic-deoxyfluorination"><strong>醇的脱氧氟化</strong></a>和<a href="topics/sulfonyl-fluoride/index.html#topic-sulfonyl-fluoride"><strong>芳基重氮盐的氟磺酰化</strong></a>方法。</span></li>
-            <li><time class="home-biography-date" datetime="2022">2022年</time><span class="home-biography-event">合作报道<a href="topics/fluoroporphyrins/index.html#a08-porphyriynes"><strong>环内含碳碳三键的 18π 大环</strong></a>。</span></li>
-            <li><time class="home-biography-date" datetime="2023-03-02">2023年</time><span class="home-biography-event"><strong>3月2日在上海逝世</strong>。</span></li>
-          </ul>
-        </li>
-      </ol>
-    </section>
-    <script>
-    (() => {
-      const chronicle = document.getElementById('biography');
-      const controls = chronicle.querySelector('.home-biography-controls');
-      const chapters = [...controls.querySelectorAll('.home-biography-chapters button')];
-      const panels = chapters.map(chapter => document.getElementById(chapter.getAttribute('aria-controls')));
-      const allButton = controls.querySelector('.home-biography-all');
-      let activeChapter = 0;
-      let showAll = false;
-
-      function updateView() {
-        panels.forEach((panel, index) => {
-          const active = index === activeChapter;
-          panel.hidden = !showAll && !active;
-          chapters[index].setAttribute('aria-pressed', String(!showAll && active));
-        });
-        allButton.setAttribute('aria-expanded', String(showAll));
-        allButton.textContent = showAll ? '返回按章浏览' : '查看完整年表';
-      }
-
-      function selectChapter(index) {
-        activeChapter = index;
-        showAll = false;
-        updateView();
-      }
-
-      function openLinkedView() {
-        const hash = location.hash;
-        if (hash === '#timeline' || hash === '#timeline-heading') {
-          showAll = true;
-          updateView();
-          return;
-        }
-        const linkedChapter = panels.findIndex(panel => hash === '#' + panel.id);
-        if (linkedChapter !== -1) selectChapter(linkedChapter);
-      }
-
-      chapters.forEach((chapter, index) => {
-        chapter.addEventListener('click', () => selectChapter(index));
-      });
-      allButton.addEventListener('click', () => {
-        showAll = !showAll;
-        updateView();
-      });
-      window.addEventListener('hashchange', openLinkedView);
-      updateView();
-      openLinkedView();
-      controls.hidden = false;
-    })();
-    </script>
-    <!-- HERITAGE_LIFE_END -->
-    <p class="home-biography-source">注：生平与大事年份据<a href="#source-cq-h01">《氟缘笃志：陈庆云传》</a>年表及各专题原刊整理。</p>
-    <details class="home-biography-details">
-      <summary>生平与科研历程详述</summary>
-      <figure class="people-scheme" id="home-people-scheme1">
-        <a class="people-scheme-preview" href="assets/people_scheme1_life_and_research_arc.svg" data-title="陈庆云的生平与科研历程" aria-label="放大图解：陈庆云的生平与科研历程">
-          <img src="assets/people_scheme1_life_and_research_arc.svg" width="1120" height="560" loading="eager" fetchpriority="low" alt="按求学、留苏、上海攻关和卟啉研究四个阶段梳理陈庆云的生平，并列出主要荣誉。">
-          <span class="people-scheme-action" aria-hidden="true">放大图解</span>
-        </a>
-        <figcaption><strong>图　陈庆云的生平与科研历程。</strong> 四个阶段的详细年份和专题入口见<a href="#biography">分章年表</a>，授奖记录见<a href="people/index.html#a09-awards">奖励与荣誉</a>。</figcaption>
-      </figure>
-    </details>
+    <!-- 图内已有标题，保留文档标题层级和原年表书签。 -->
+    <h2 id="home-biography-title" class="life-index">走近陈先生：生平与研究历程</h2>
+    <span id="biography" class="life-index" aria-hidden="true"></span>
+    <span id="timeline-heading" class="life-index" aria-hidden="true"></span>
+    <span id="timeline" class="life-index" aria-hidden="true"></span>
+    <span id="biography-1929" class="life-index" aria-hidden="true"></span>
+    <span id="biography-1956" class="life-index" aria-hidden="true"></span>
+    <span id="biography-1963" class="life-index" aria-hidden="true"></span>
+    <span id="biography-2000" class="life-index" aria-hidden="true"></span>
+    <figure class="people-scheme" id="home-people-scheme1">
+      <a class="people-scheme-preview" href="assets/people_scheme1_life_and_research_arc.svg?v=81c5b20c" data-title="走近陈先生：生平与研究历程" aria-label="放大图解：走近陈先生：生平与研究历程">
+        <img src="assets/people_scheme1_life_and_research_arc.svg?v=81c5b20c" width="1120" height="560" loading="eager" alt="陈庆云（1929–2023）的四个阶段，依次为求学与启程、留苏与回国、上海攻关、卟啉与拓展。下方列出主要奖励和荣誉。">
+        <span class="people-scheme-action" aria-hidden="true">放大图解</span>
+      </a>
+      <figcaption>
+        <a href="#source-cq-h01"><span class="life-short-label">传记书目</span><span class="life-book-title">《氟缘笃志：陈庆云传》</span></a>
+        <a href="people/index.html#a09-awards">奖励与荣誉</a>
+      </figcaption>
+    </figure>
   </div>
 </section>
 
