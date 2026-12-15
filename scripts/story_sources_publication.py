@@ -213,6 +213,7 @@ import mentorship_records_publication as mentorship_records
 import mentorship_revision_publication as mentorship_revision
 import mentorship_sources_publication as mentorship_sources
 import diagram_topics_publication as diagram_topics
+import quzhou_exchange_publication as quzhou_exchange
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -485,7 +486,8 @@ def _previous(root):
                  (mentorship_records, mentorship_records.V254_ADDITIONS),
                  (mentorship_revision, mentorship_revision.V255_ADDITIONS),
                  (mentorship_sources, mentorship_sources.V256_ADDITIONS),
-                 (diagram_topics, diagram_topics.V257_ADDITIONS))
+                 (diagram_topics, diagram_topics.V257_ADDITIONS),
+                 (quzhou_exchange, quzhou_exchange.V258_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
