@@ -209,6 +209,7 @@ import doi_lookup_publication as doi_lookup
 import life_graphic_publication as life_graphic
 import life_graphic_revision_publication as life_graphic_revision
 import mentorship_graphic_publication as mentorship_graphic
+import mentorship_records_publication as mentorship_records
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -477,7 +478,8 @@ def _previous(root):
                  (doi_lookup, doi_lookup.V250_ADDITIONS),
                  (life_graphic, life_graphic.V251_ADDITIONS),
                  (life_graphic_revision, life_graphic_revision.V252_ADDITIONS),
-                 (mentorship_graphic, mentorship_graphic.V253_ADDITIONS))
+                 (mentorship_graphic, mentorship_graphic.V253_ADDITIONS),
+                 (mentorship_records, mentorship_records.V254_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
