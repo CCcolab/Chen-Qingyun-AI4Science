@@ -147,6 +147,51 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, major_ent
             'directory_layout': 'consolidated-homepage-cards'}
 
 
+def inspect_home_diagram(site, science, registry, major_entries):
+    """Check the nine SVG links and former directory targets on the diagram-only homepage."""
+    panel = one((n for n in science.nodes() if n.attrs.get('id') == 'lines-diagram-panel'),
+                'Research diagram panel')
+    if 'hidden' in panel.attrs or any(n.tag == 'article' or 'data-achievement-view' in n.attrs
+                                     for n in science.nodes()):
+        raise ValueError('The homepage must display the diagram without a second directory')
+    diagram = one((n for n in panel.nodes() if n.attrs.get('id') == 'cq-lines-svg'), 'Research diagram')
+    entries = links(diagram)
+    if [n.attrs.get('id') for n in entries] != ['line-'+n.lower() for n in LINES]:
+        raise ValueError('The diagram must retain all nine line anchors in order')
+    aliases = {**LEGACY_ARCHIVES, 'group-community': 'A09', 'record-publication-index': 'A09',
+               'record-fluorinated-ionic-liquids': 'A08'}
+    titles = []
+    for entry, line in zip(entries, registry):
+        number = line['id']
+        title = one((n for n in entry.nodes() if n.attrs.get('class') in
+                     {'card-title', 'card-title-lg', 'heritage-title'}), number+' diagram title')
+        period = one((n for n in entry.nodes() if n.attrs.get('class') in
+                      {'card-kicker', 'heritage-kicker'}), number+' diagram chronology')
+        label = entry.attrs.get('aria-label', '')
+        if (not title.text() or not period.text() or not label.startswith(title.text())
+                or re.search(r'\bA0[1-9]\b', entry.text()+' '+label)):
+            raise ValueError(number+' must have a named diagram link without visible numbering')
+        titles.append(title.text())
+        path, fragment = destination(site, 'index.html', entry)
+        routes = {route['path'] for route in line['routes']} - {DIRECTORY}
+        if number in major_entries:
+            valid = (path, fragment) == major_entries[number]
+        elif number == 'A09':
+            valid = (path, fragment) == ('people/index.html', '')
+        else:
+            expected = number.lower()+'-contributions' if number in {'A04', 'A07'} else ''
+            valid = path in routes and fragment == expected
+        if not valid:
+            raise ValueError(number+' diagram link must open its own topic')
+        for ident, owner in aliases.items():
+            if owner == number:
+                one((n for n in entry.nodes() if n.attrs.get('id') == ident), ident+' compatibility anchor')
+    return {'primary_line_labels': titles, 'label_location': 'names', 'supplemental_archives_nested': True,
+            'achievement_preview_lines': LINES[:8], 'heritage_entry': 'A09',
+            'compatibility_anchors': ['topic-preview', 'overview', *aliases],
+            'directory_layout': 'interactive-diagram'}
+
+
 def inspect_navigation(root: Path = ROOT) -> dict:
     report = {'status': 'failed', 'scope': 'Nine-line ownership, directory links and supplemental archive hierarchy only',
               'errors': [], 'page_checks': [], 'network_calls': 0, 'new_quantum_calls': 0,
@@ -238,7 +283,11 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                 names_only = any(
                     n.attrs.get('id') == 'achievement-detail' and n.attrs.get('data-line-labels') == 'names'
                     for n in overview.nodes())
-                result = inspect_line_numbering(site/name, label_location='names' if names_only else 'auto')
+                diagram_only = name == 'index.html' and any(
+                    n.attrs.get('id') == 'achievement-lines-preview' and 'data-diagram-only' in n.attrs
+                    for n in overview.nodes())
+                result = {} if diagram_only else inspect_line_numbering(
+                    site/name, label_location='names' if names_only else 'auto')
                 legacy_navs = [n for n in overview.nodes() if n.tag == 'nav'
                                and n.attrs.get('aria-label') == '按九条成果线查阅专题']
                 if legacy_navs:
@@ -260,6 +309,8 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                     if science not in set(anchor.ancestors()):
                         raise ValueError(ident+' must remain inside the retained achievement-line preview')
                 if name == 'index.html' and 'home-research-lines' in science.attrs.get('class', '').split():
+                    if diagram_only:
+                        return inspect_home_diagram(site, science, registry, major_entries)
                     result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries,
                                                           label_location=result['label_location']))
                     return result
