@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" role="img" aria-labelledby="p2-title p2-desc">
   <title id="p2-title">学科建设与人才培养</title>
-  <desc id="p2-desc">左侧呈现陈庆云院士培养研究生独立科研能力的五个育人环节与具名回忆，右侧呈现办刊、IUPAC命名、国际氟化学会议与跨代学术回响，底部串联北大与留苏师承至人才梯队的四重传承脉络。</desc>
+  <desc id="p2-desc">左栏据师生回忆介绍自主选题、实验训练、结构鉴定、独立写作与共同带教。右栏按年份列出陈庆云参与研究生教育、期刊编辑、国际化学命名和学术交流的经历。底栏分列师承、同事、合作者与学生。</desc>
 
   <defs>
     <style>
@@ -8,8 +8,8 @@
       .outer-card { fill: #fffefa; stroke: #cfe0d4; stroke-width: 1.5; }
       .hdr-band { fill: #123f39; }
       .hdr-title { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 21px; font-weight: 700; fill: #fffefa; letter-spacing: 0.5px; }
-      .hdr-sub { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; fill: #d5e6de; }
-      .hdr-sub-gold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; font-weight: 600; fill: #f4d8b3; }
+      .hdr-sub { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.6px; fill: #d5e6de; }
+      .hdr-sub-gold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.6px; font-weight: 600; fill: #f4d8b3; }
 
       .panel-teal { fill: #f7faf8; stroke: #c5d9ce; stroke-width: 1.3; }
       .panel-gold { fill: #fcf9f3; stroke: #decab1; stroke-width: 1.3; }
@@ -27,26 +27,25 @@
       .step-num { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #fffefa; }
       .step-title { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #123f39; }
       .step-desc { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.3px; fill: #354c49; }
-      .step-bold { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.3px; font-weight: 700; fill: #135c55; }
-      .step-arrow { fill: #82aa9c; }
-      .panel-foot { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.3px; font-weight: 600; fill: #135c55; }
+      .panel-foot { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.2px; font-weight: 600; fill: #135c55; }
 
       .sub-card { fill: #fffefa; stroke: #dfd0bc; stroke-width: 1.1; }
       .sub-head-teal { fill: #eaf3ee; }
       .sub-head-gold { fill: #f6ead9; }
       .sub-title { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 11.6px; font-weight: 700; fill: #123f39; }
       .sub-title-gold { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 11.6px; font-weight: 700; fill: #7a4b21; }
-      .item-yr { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 10.2px; font-weight: 700; fill: #135c55; }
-      .item-yr-g { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 10.2px; font-weight: 700; fill: #946030; }
-      .item-txt { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.2px; fill: #263b38; }
+      .item-yr { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 10px; font-weight: 700; fill: #135c55; }
+      .item-yr-g { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 10px; font-weight: 700; fill: #946030; }
+      .item-txt { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10px; fill: #263b38; }
+      .item-yr-sm { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 9.8px; font-weight: 700; fill: #135c55; }
+      .item-txt-sm { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.8px; fill: #263b38; }
 
       .lineage-box { fill: #f3f8f5; stroke: #bcd2c7; stroke-width: 1.2; }
       .lineage-lead { fill: #135c55; }
       .lineage-lead-txt { font-family: "Noto Serif SC", "Microsoft YaHei", serif; font-size: 12.5px; font-weight: 700; fill: #fffefa; }
       .lineage-card { fill: #fffefa; stroke: #c9ddd3; stroke-width: 1; }
       .lineage-h { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 11px; font-weight: 700; fill: #123f39; }
-      .lineage-p { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.8px; fill: #46625f; }
-      .lineage-arr { fill: #aa7545; }
+      .lineage-p { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.6px; fill: #46625f; }
 
       .footer-note { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10px; fill: #556a66; }
     </style>
@@ -54,7 +53,7 @@
     <clipPath id="p2-outer-clip"><rect x="10" y="10" width="1100" height="540" rx="14"/></clipPath>
     <clipPath id="p2-sa-clip"><rect x="584" y="131" width="494" height="94" rx="8"/></clipPath>
     <clipPath id="p2-sb-clip"><rect x="584" y="234" width="494" height="106" rx="8"/></clipPath>
-    <clipPath id="p2-sc-clip"><rect x="584" y="349" width="494" height="86" rx="8"/></clipPath>
+    <clipPath id="p2-sc-clip"><rect x="584" y="349" width="494" height="88" rx="8"/></clipPath>
     <clipPath id="p2-lin-clip"><rect x="28" y="458" width="1064" height="64" rx="10"/></clipPath>
   </defs>
 
@@ -62,156 +61,149 @@
   <rect class="bg-canvas" x="0" y="0" width="1120" height="560"/>
   <rect class="outer-card" x="10" y="10" width="1100" height="540" rx="14"/>
 
-  <!-- Top Header Band (Centered to leave >300px clearance on both top-left and top-right corners) -->
+  <!-- Top Header Band -->
   <g clip-path="url(#p2-outer-clip)">
     <rect class="hdr-band" x="10" y="10" width="1100" height="66"/>
     <rect x="10" y="73" width="1100" height="3" fill="#aa7545"/>
   </g>
   <text class="hdr-title" x="560" y="40" text-anchor="middle">学科建设与人才培养</text>
-  <text class="hdr-sub" x="560" y="61" text-anchor="middle">治学育人五步培养闭环（左） · 办刊、命名、国际交流与跨代回响（右） · <tspan class="hdr-sub-gold">1984 博导 · 中科院优秀研究生导师</tspan></text>
+  <text class="hdr-sub" x="560" y="61" text-anchor="middle">从指导学生独立研究到参与学科建设　·　<tspan class="hdr-sub-gold">1984 年获批为博士生导师</tspan>　·　曾获评中国科学院优秀研究生导师</text>
 
-  <!-- ==================== LEFT PANEL: 5-STEP MENTORSHIP ==================== -->
-  <g aria-label="治学育人五步培养闭环">
+  <!-- ==================== LEFT PANEL: 5 PARALLEL MENTORSHIP PRACTICES ==================== -->
+  <g aria-label="治学育人：五种育人做法">
     <rect class="panel-teal" x="28" y="91" width="522" height="355" rx="10"/>
     <text class="panel-title-teal" x="44" y="116">治学育人：从会做实验到提出问题</text>
-    <rect class="pill-teal" x="414" y="100" width="122" height="22" rx="11"/>
-    <text class="pill-teal-txt" x="475" y="114.5" text-anchor="middle">独立科研五步闭环</text>
+    <rect class="pill-teal" x="424" y="100" width="112" height="22" rx="11"/>
+    <text class="pill-teal-txt" x="480" y="114.5" text-anchor="middle">五种育人做法</text>
 
-    <!-- Step 1 -->
+    <!-- Card 01 -->
     <rect class="step-card" x="42" y="131" width="494" height="48" rx="8"/>
     <circle class="step-circle" cx="64" cy="155" r="13"/>
     <text class="step-num" x="64" y="159" text-anchor="middle">01</text>
-    <text class="step-title" x="86" y="149">自主选题 · 从阅读文献起步</text>
-    <text class="step-desc" x="86" y="168">先交付资料阅读，再问所感兴趣的问题（<tspan class="step-bold">刘超</tspan>选含氟卟啉；<tspan class="step-bold">杨国英</tspan>提新意获鼓励）</text>
-    <polygon class="step-arrow" points="59,181 69,181 64,188"/>
+    <text class="step-title" x="86" y="149">自主选题 · 先读文献，再谈兴趣</text>
+    <text class="step-desc" x="86" y="168">刘超查阅资料后自选含氟卟啉。杨国英提出新想法，也得到陈先生鼓励。</text>
 
-    <!-- Step 2 -->
+    <!-- Card 02 -->
     <rect class="step-card" x="42" y="190" width="494" height="48" rx="8"/>
     <circle class="step-circle" cx="64" cy="214" r="13"/>
     <text class="step-num" x="64" y="218" text-anchor="middle">02</text>
-    <text class="step-title" x="86" y="208">规范起步 · 追问实验与反常现象</text>
-    <text class="step-desc" x="86" y="227">初期看实验与数据建规范，循留苏学风鼓励试新想法、回实验寻找问题答案</text>
-    <polygon class="step-arrow" points="59,240 69,240 64,247"/>
+    <text class="step-title" x="86" y="208">实验训练 · 追问反常结果</text>
+    <text class="step-desc" x="86" y="227">陈亚雄换了溶剂，结果与文献不同。陈庆云请他重复实验，确认溶剂的影响。</text>
 
-    <!-- Step 3 -->
+    <!-- Card 03 -->
     <rect class="step-card" x="42" y="249" width="494" height="48" rx="8"/>
     <circle class="step-circle" cx="64" cy="273" r="13"/>
     <text class="step-num" x="64" y="277" text-anchor="middle">03</text>
-    <text class="step-title" x="86" y="267">谱图论证 · 当面检验学术判断</text>
-    <text class="step-desc" x="86" y="286">讨论新产物须带齐谱图并说明依据（1985/1990 讨论照；<tspan class="step-bold">伯顿</tspan>来信谈学生训练）</text>
-    <polygon class="step-arrow" points="59,299 69,299 64,306"/>
+    <text class="step-title" x="86" y="267">结构鉴定 · 拿着谱图当面讲</text>
+    <text class="step-desc" x="86" y="286">学生要用谱图说明产物结构。伯顿来信称赞几位学生的机理与谱图分析能力。</text>
 
-    <!-- Step 4 (Gold highlight: Spring Festival revision) -->
+    <!-- Card 04 (Warm gold accent preserved) -->
     <rect class="step-card-hi" x="42" y="308" width="494" height="48" rx="8"/>
     <circle class="step-circle-gold" cx="64" cy="332" r="13"/>
     <text class="step-num" x="64" y="336" text-anchor="middle">04</text>
-    <text class="step-title" x="86" y="326" style="fill:#7a4b21;">独立撰稿 · 亲自细改论文初稿</text>
-    <text class="step-desc" x="86" y="345">要求学生独立写初稿检验论证；<tspan class="step-bold" style="fill:#8a5628;">郭勇</tspan>回忆第二篇赶上春节，陈先生用一周帮改稿</text>
-    <polygon class="step-arrow" points="59,358 69,358 64,365"/>
+    <text class="step-title" x="86" y="326" style="fill:#7a4b21;">独立写作 · 从初稿中发现问题</text>
+    <text class="step-desc" x="86" y="345">郭勇回忆，读书时写第二篇论文赶上春节，陈先生花了整整一周帮他改稿。</text>
 
-    <!-- Step 5 -->
+    <!-- Card 05 -->
     <rect class="step-card" x="42" y="367" width="494" height="48" rx="8"/>
     <circle class="step-circle" cx="64" cy="391" r="13"/>
     <text class="step-num" x="64" y="395" text-anchor="middle">05</text>
-    <text class="step-title" x="86" y="385">共同带教 · 组会交流与跨校共学</text>
-    <text class="step-desc" x="86" y="404">高年级带新生、每周两次组会（<tspan class="step-bold">刘超、郭彩云</tspan>回忆）；逐页批注文献，向郭灿城等请教</text>
+    <text class="step-title" x="86" y="385">共同带教 · 在组里互相学习</text>
+    <text class="step-desc" x="86" y="404">刘超记得高年级同学带新生做实验。郭彩云回忆，当时每周开两次组会。</text>
 
-    <!-- Bottom principle note -->
-    <text class="panel-foot" x="289" y="434" text-anchor="middle">指导节奏：起步重规范 → 组会抽查与讨论 → 逐步放手独立 · 遇难随时共议</text>
+    <!-- Bottom pace line (arrows preserved per self-reported mentorship progression) -->
+    <text class="panel-foot" x="289" y="434" text-anchor="middle">入门一起看实验和数据 → 第二年讨论进展，偶查实验记录本 → 第三年起逐步放手</text>
   </g>
 
-  <!-- ==================== RIGHT PANEL: DISCIPLINE & GLOBAL COMMUNITY ==================== -->
-  <g aria-label="学科服务、国际交流与共同体回响">
+  <!-- ==================== RIGHT PANEL: DISCIPLINE SERVICE & GLOBAL EXCHANGE ==================== -->
+  <g aria-label="学科服务与国际交流">
     <rect class="panel-gold" x="570" y="91" width="522" height="355" rx="10"/>
-    <text class="panel-title-gold" x="586" y="116">学科服务、国际交流与共同体回响</text>
+    <text class="panel-title-gold" x="586" y="116">学科服务与国际交流</text>
     <rect class="pill-gold" x="954" y="100" width="124" height="22" rx="11"/>
     <text class="pill-gold-txt" x="1016" y="114.5" text-anchor="middle">办刊 · 命名 · 会议</text>
 
-    <!-- Sub-card A: Journals & Institutions -->
+    <!-- Group 1: Graduate Education, Journals & Nomenclature -->
     <rect class="sub-card" x="584" y="131" width="494" height="94" rx="8"/>
     <g clip-path="url(#p2-sa-clip)">
       <rect class="sub-head-teal" x="584" y="131" width="494" height="25"/>
     </g>
-    <text class="sub-title" x="596" y="147.5">办刊服务、国际命名标准与学科平台建设</text>
+    <text class="sub-title" x="596" y="147.5">研究生教育、办刊与化学命名</text>
 
-    <text class="item-yr" x="596" y="173">1984–2002</text>
-    <text class="item-txt" x="668" y="173">博导（1984）、国务院考评（1985）；2002 任有机氟重点实验室学委会主任</text>
+    <text class="item-yr" x="596" y="173">1985、2002</text>
+    <text class="item-txt" x="668" y="173">任国务院研究生教育考评专家，后任中科院有机氟化学重点实验室学术委员会主任</text>
 
-    <text class="item-yr" x="596" y="193">1987→1993</text>
-    <text class="item-txt" x="668" y="193">任《有机化学》副主编至主编（1999 获 SCI-E 收录）；1997 任 <tspan font-style="italic">Molecules</tspan> 编委</text>
+    <text class="item-yr" x="596" y="193">期刊工作</text>
+    <text class="item-txt" x="668" y="193">1987 年任《有机化学》副主编，1993 年任主编。1997 年任 <tspan font-style="italic">Molecules</tspan> 编委</text>
 
-    <text class="item-yr" x="596" y="213">1990年代</text>
-    <text class="item-txt" x="668" y="213">任 <tspan font-weight="700">IUPAC 有机化学命名委员会</tspan>中国国家代表（1992 起编新版《蓝皮书》）</text>
+    <text class="item-yr" x="596" y="213">1990 年代</text>
+    <text class="item-txt" x="668" y="213">任 IUPAC 有机化学命名委员会中国国家代表，列名《蓝皮书》委员会名录</text>
 
-    <!-- Sub-card B: Global Exchange 1979-2005 -->
+    <!-- Group 2: International Exchange 1979-2005 -->
     <rect class="sub-card" x="584" y="234" width="494" height="106" rx="8"/>
     <g clip-path="url(#p2-sb-clip)">
       <rect class="sub-head-gold" x="584" y="234" width="494" height="25"/>
     </g>
-    <text class="sub-title-gold" x="596" y="250.5">1979 赴美交流至 2005 首次在华召开国际氟化学会议</text>
+    <text class="sub-title-gold" x="596" y="250.5">从赴美介绍 F-53 到在上海主持国际会议</text>
 
     <text class="item-yr-g" x="596" y="275">1979</text>
-    <text class="item-txt" x="668" y="275">与黄维垣、冯允恭赴美参会，介绍 F-53，与 Tamborski、Burton 等同行交流</text>
+    <text class="item-txt" x="668" y="275">与黄维垣、冯允恭赴美介绍 F-53，与 Burton、Tamborski 等交流</text>
 
     <text class="item-yr-g" x="596" y="294">1989–1990</text>
-    <text class="item-txt" x="668" y="294">互访苏联新西伯利亚有机所；在上海全国及中日双边氟化学会议作报告</text>
+    <text class="item-txt" x="668" y="294">与新西伯利亚有机所互访，次年在上海的全国及中日双边氟化学会议上作报告</text>
 
     <text class="item-yr-g" x="596" y="313">1996–2000</text>
-    <text class="item-txt" x="668" y="313">筑波（邀请报告）→ 柏林第12届欧洲氟化学会（大会报告）→ 达勒姆国际会议</text>
+    <text class="item-txt" x="668" y="313">筑波国际有机硫化学大会邀请报告，柏林、达勒姆氟化学会议大会报告</text>
 
-    <text class="item-yr-g" x="596" y="332">2005.07</text>
-    <text class="item-txt" x="668" y="332">首次在华举办第17届国际氟化学会议：与<tspan font-weight="700">黄维垣、蒋锡夔</tspan>共任主席（300余人）</text>
+    <text class="item-yr-g" x="596" y="332">2005 年 7 月</text>
+    <text class="item-txt" x="668" y="332">第 17 届国际氟化学会议首次来华，黄维垣、蒋锡夔、陈庆云共任主席</text>
 
-    <!-- Sub-card C: International Media & Legacy 2006-2025 -->
-    <rect class="sub-card" x="584" y="349" width="494" height="86" rx="8"/>
+    <!-- Group 3: Reports, Letters & Academic Commemoration (4 rows) -->
+    <rect class="sub-card" x="584" y="349" width="494" height="88" rx="8"/>
     <g clip-path="url(#p2-sc-clip)">
-      <rect class="sub-head-teal" x="584" y="349" width="494" height="25"/>
+      <rect class="sub-head-teal" x="584" y="349" width="494" height="23"/>
     </g>
-    <text class="sub-title" x="596" y="365.5">国际化学界报道与跨代学术纪念（2006–2025）</text>
+    <text class="sub-title" x="596" y="365.5">报道、贺信与学术纪念</text>
 
-    <text class="item-yr" x="596" y="390">2006·2009</text>
-    <text class="item-txt" x="668" y="390">ACS <tspan font-style="italic">C&amp;EN</tspan> 封面专题具名介绍；八十华诞获 <tspan font-style="italic">CJC</tspan> 序言献辞，宇根山与大须贺致贺</text>
+    <text class="item-yr-sm" x="596" y="386">2006–2007</text>
+    <text class="item-txt-sm" x="668" y="386"><tspan font-style="italic">C&amp;EN</tspan> 介绍三氟甲基化试剂。2007 年异卟啉论文发表后，大须贺笃弘致贺</text>
 
-    <text class="item-yr" x="596" y="409">2019</text>
-    <text class="item-txt" x="668" y="409">九十华诞报告会（Dolbier 等报告、杨国英代表学生发言；“有机所永远是我的家”）</text>
+    <text class="item-yr-sm" x="596" y="400">2009</text>
+    <text class="item-txt-sm" x="668" y="400">宇根山健治祝贺八十华诞。《中国化学》刊肖吉昌序言，另有论文题献</text>
 
-    <text class="item-yr" x="596" y="428">2024–2025</text>
-    <text class="item-txt" x="668" y="428"><tspan font-style="italic">Chem</tspan> 人物回顾（刘超、郭勇、肖吉昌）；《氟缘笃志：陈庆云传》与《陈庆云传》出版</text>
+    <text class="item-yr-sm" x="596" y="414">2019</text>
+    <text class="item-txt-sm" x="668" y="414">九十华诞报告会，杨国英代表学生发言。陈庆云说“有机所永远是我的家”</text>
+
+    <text class="item-yr-sm" x="596" y="428">2024–2025</text>
+    <text class="item-txt-sm" x="668" y="428">刘超、郭勇、肖吉昌在 <tspan font-style="italic">Chem</tspan> 回顾陈庆云的研究。两部传记先后出版</text>
   </g>
 
-  <!-- ==================== BOTTOM CONTINUITY RIBBON ==================== -->
-  <g aria-label="四重学术传承脉络">
+  <!-- ==================== BOTTOM RIBBON: 4 PARALLEL GROUPS (NO ARROWS) ==================== -->
+  <g aria-label="学术传承：师友与学生">
     <rect class="lineage-box" x="28" y="458" width="1064" height="64" rx="10"/>
     <g clip-path="url(#p2-lin-clip)">
       <rect class="lineage-lead" x="28" y="458" width="132" height="64"/>
     </g>
-    <text class="lineage-lead-txt" x="94" y="486" text-anchor="middle">学术共同体</text>
-    <text class="lineage-lead-txt" x="94" y="505" text-anchor="middle">四重接续脉络</text>
+    <text class="lineage-lead-txt" x="94" y="486" text-anchor="middle">学术传承</text>
+    <text class="lineage-lead-txt" x="94" y="505" text-anchor="middle">师友与学生</text>
 
-    <!-- 4 Lineage Cards: width=212, gap=20, x=174, 406, 638, 870 (end=1082) -->
+    <!-- 4 Parallel Cards: width=212, gap=20, x=174, 406, 638, 870 (centers 280, 512, 744, 976) -->
     <rect class="lineage-card" x="174" y="468" width="212" height="44" rx="7"/>
     <text class="lineage-h" x="280" y="486" text-anchor="middle">北大与留苏师承</text>
-    <text class="lineage-p" x="280" y="503" text-anchor="middle">曾昭抡 · 邢其毅 · 克鲁扬茨 · 甘巴里扬</text>
-
-    <polygon class="lineage-arr" points="392,485 401,490 392,495"/>
+    <text class="lineage-p" x="280" y="503" text-anchor="middle">曾昭抡、邢其毅 · 克鲁扬茨、甘巴里扬</text>
 
     <rect class="lineage-card" x="406" y="468" width="212" height="44" rx="7"/>
-    <text class="lineage-h" x="512" y="486" text-anchor="middle">有机所同仁共筑“上海氟”</text>
-    <text class="lineage-p" x="512" y="503" text-anchor="middle">黄耀曾 · 黄维垣 · 蒋锡夔 · 胡昌明</text>
-
-    <polygon class="lineage-arr" points="624,485 633,490 624,495"/>
+    <text class="lineage-h" x="512" y="486" text-anchor="middle">上海有机所的氟化学同仁</text>
+    <text class="lineage-p" x="512" y="503" text-anchor="middle">黄耀曾、黄维垣、蒋锡夔、胡昌明</text>
 
     <rect class="lineage-card" x="638" y="468" width="212" height="44" rx="7"/>
-    <text class="lineage-h" x="744" y="486" text-anchor="middle">跨校与国际合作网络</text>
-    <text class="lineage-p" x="744" y="503" text-anchor="middle">湖南大学郭灿城 · 美国 Dolbier 等</text>
-
-    <polygon class="lineage-arr" points="856,485 865,490 856,495"/>
+    <text class="lineage-h" x="744" y="486" text-anchor="middle">跨校与国际合作</text>
+    <text class="lineage-p" x="744" y="503" text-anchor="middle">郭灿城与卟啉 · Dolbier 与 TFDA</text>
 
     <rect class="lineage-card" x="870" y="468" width="212" height="44" rx="7"/>
-    <text class="lineage-h" x="976" y="486" text-anchor="middle">人才梯队与学术传承</text>
-    <text class="lineage-p" x="976" y="503" text-anchor="middle">刘超 · 郭勇 · 肖吉昌 · 胡金波等回顾</text>
+    <text class="lineage-h" x="976" y="486" text-anchor="middle">学生与同事的回忆</text>
+    <text class="lineage-p" x="976" y="503" text-anchor="middle">学生刘超、郭勇、肖吉昌 · 同事胡金波</text>
   </g>
 
   <!-- Footer Note -->
-  <text class="footer-note" x="28" y="541">注：据本页专题及原始档案整理；IUPAC 任期三源并列（1991–2001 / 1992–2001 / 1991–1998），<tspan font-style="italic">Molecules</tspan> 截至 2006 年名册列为顾问编委。</text>
+  <text class="footer-note" x="28" y="541">IUPAC 任期记载有别。《蓝皮书》载 1991–2001 年，届别名册载 1992–2001 年，上海有机所载 1991–1998 年。<tspan font-style="italic">Molecules</tspan> 截至 2006 年底的名册列陈庆云为顾问编委。</text>
 </svg>
