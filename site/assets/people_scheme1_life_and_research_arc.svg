@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" role="img" aria-labelledby="p1-title p1-desc">
   <title id="p1-title">走近陈先生：生平与研究历程</title>
-  <desc id="p1-desc">按求学与启程、留苏与回国、上海攻关、卟啉与拓展四个历史阶段，对照呈现陈庆云院士的生平迁徙、师承脉络、科研历程与国家级及学科荣誉坐标。</desc>
+  <desc id="p1-desc">按求学与启程、留苏与回国、上海攻关、卟啉与拓展四个阶段，对照呈现陈庆云院士的生平迁徙、师承脉络、科研历程、国家级与学科荣誉及纪念出版。</desc>
 
   <defs>
     <style>
@@ -27,10 +27,10 @@
       .era-loc { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.4px; font-weight: 600; fill: #46625f; }
       .era-loc-inv { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.4px; font-weight: 600; fill: #d9ece4; }
 
-      .yr { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 10.5px; font-weight: 700; fill: #135c55; }
-      .yr-gold { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 10.5px; font-weight: 700; fill: #946030; }
-      .body { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 10.5px; fill: #1f3330; }
-      .body-bold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 10.5px; font-weight: 700; fill: #123f39; }
+      .yr { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 10.4px; font-weight: 700; fill: #135c55; }
+      .yr-gold { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 10.4px; font-weight: 700; fill: #946030; }
+      .body { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 10.4px; fill: #1f3330; }
+      .body-bold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 10.4px; font-weight: 700; fill: #123f39; }
 
       .tag-bg { fill: #eef5f1; stroke: #c5d8cd; stroke-width: 1; }
       .tag-bg-hero { fill: #e3f0ea; stroke: #8fb8a8; stroke-width: 1; }
@@ -40,13 +40,13 @@
 
       .ribbon-box { fill: #fcf7ee; stroke: #d9bd9b; stroke-width: 1.3; }
       .ribbon-lead { fill: #aa7545; }
-      .ribbon-lead-text { font-family: "Noto Serif SC", "Microsoft YaHei", serif; font-size: 13px; font-weight: 700; fill: #fffefa; }
-      .ribbon-sub-text { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10px; fill: #f9ead8; }
+      .ribbon-lead-text { font-family: "Noto Serif SC", "Microsoft YaHei", serif; font-size: 12.8px; font-weight: 700; fill: #fffefa; }
+      .ribbon-sub-text { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.8px; fill: #f9ead8; }
       .tile-bg { fill: #fffefa; stroke: #e3cfb6; stroke-width: 1; }
       .tile-yr { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 10.8px; font-weight: 700; fill: #9a6330; }
-      .tile-txt { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.2px; font-weight: 600; fill: #1c312e; }
-      .tile-txt-sm { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.7px; font-weight: 600; fill: #1c312e; }
-      .tile-sub { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.6px; fill: #4d6460; }
+      .tile-txt { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.1px; font-weight: 600; fill: #1c312e; }
+      .tile-txt-sm { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.5px; font-weight: 600; fill: #1c312e; }
+      .tile-sub { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.4px; fill: #4d6460; }
 
       .footer-note { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10px; fill: #556a66; }
     </style>
@@ -65,13 +65,13 @@
   <rect class="bg-canvas" x="0" y="0" width="1120" height="560"/>
   <rect class="outer-card" x="10" y="10" width="1100" height="540" rx="14"/>
 
-  <!-- Top Header Band (Centered to leave generous left/right clearance for browser hover icons) -->
+  <!-- Top Header Band (Centered to leave >300px clearance on both top-left and top-right corners) -->
   <g clip-path="url(#p1-outer-clip)">
     <rect class="hdr-band" x="10" y="10" width="1100" height="66"/>
     <rect x="10" y="73" width="1100" height="3" fill="#aa7545"/>
   </g>
   <text class="hdr-title" x="560" y="40" text-anchor="middle">走近陈先生：生平与研究历程</text>
-  <text class="hdr-sub" x="560" y="61" text-anchor="middle">1929–2023 · 地理迁徙、师承脉络、科研转折与荣誉坐标全景 · <tspan class="hdr-sub-gold">迎接诞辰百年（1929–2029）</tspan></text>
+  <text class="hdr-sub" x="560" y="61" text-anchor="middle">1929–2023 · 求学迁徙、师承脉络、科研转折与主要荣誉 · <tspan class="hdr-sub-gold">迎接诞辰百年（1929–2029）</tspan></text>
 
   <!-- Horizontal Timeline Spine & 4 Era Nodes -->
   <line class="spine-line" x1="155" y1="97" x2="965" y2="97"/>
@@ -104,7 +104,7 @@
 
     <text class="yr" x="42" y="207">1937–45</text>
     <text class="body" x="96" y="207">入私塾及南县小学，1945年秋</text>
-    <text class="body" x="96" y="222">考入湖南省立第一中学</text>
+    <text class="body" x="96" y="222">考入湖南省立一中，始爱化学</text>
 
     <text class="yr" x="42" y="247">1948</text>
     <text class="body" x="96" y="247">入读北京大学西方语文学系</text>
@@ -118,8 +118,8 @@
     <text class="body" x="96" y="327">光学玻璃分析与标准电池试制</text>
 
     <text class="yr" x="42" y="352">1955</text>
-    <text class="body" x="96" y="352">获留苏资格，进入北京俄语</text>
-    <text class="body" x="96" y="367">学院预备部学习</text>
+    <text class="body" x="96" y="352">获留苏资格，入留苏预备部</text>
+    <text class="body" x="96" y="367">学习俄语</text>
 
     <rect class="tag-bg" x="42" y="397" width="226" height="22" rx="6"/>
     <text class="tag-text" x="155" y="412" text-anchor="middle">从湖南沅江到北大化学系</text>
@@ -132,28 +132,28 @@
       <rect class="era-head" x="298" y="116" width="254" height="45"/>
     </g>
     <text class="era-years" x="312" y="136">1956–1963 · 留苏与回国</text>
-    <text class="era-loc" x="312" y="153">莫斯科留学 → 归国入蒋锡夔组</text>
+    <text class="era-loc" x="312" y="153">莫斯科留学 → 中科院化学所</text>
 
     <!-- Entries -->
     <text class="yr" x="312" y="182">1956–57</text>
-    <text class="body" x="364" y="182">师从<tspan class="body-bold">克鲁扬茨、甘巴里扬</tspan>，</text>
-    <text class="body" x="364" y="197">次年开始研究六氟丙酮</text>
+    <text class="body" x="366" y="182">师从<tspan class="body-bold">克鲁扬茨、甘巴里扬</tspan>，</text>
+    <text class="body" x="366" y="197">次年开始研究六氟丙酮反应</text>
 
     <text class="yr" x="312" y="226">1958–59</text>
-    <text class="body" x="364" y="226">申报双酚 AF 制备，次年获</text>
-    <text class="body" x="364" y="241">苏联发明人证书</text>
+    <text class="body" x="366" y="226">双酚 AF 获苏联发明人证书；</text>
+    <text class="body" x="366" y="241">1959.06 获所内青年专家证书</text>
 
     <text class="yr" x="312" y="270">1960.04</text>
-    <text class="body" x="364" y="270">六氟丙酮第一报刊出</text>
-    <text class="body" x="364" y="285">1966年 <tspan font-style="italic">Angew. Chem.</tspan> 综述引用</text>
+    <text class="body" x="366" y="270">六氟丙酮第一报刊出</text>
+    <text class="body" x="366" y="285">1966年 <tspan font-style="italic">Angew. Chem.</tspan> 综述引用</text>
 
     <text class="yr" x="312" y="314">1960.06</text>
-    <text class="body" x="364" y="314">通过副博士答辩回国，10月</text>
-    <text class="body" x="364" y="329">加入<tspan class="body-bold">蒋锡夔</tspan>课题组</text>
+    <text class="body" x="366" y="314">获副博士学位回国，10月入</text>
+    <text class="body" x="366" y="329">中科院化学所<tspan class="body-bold">蒋锡夔</tspan>课题组</text>
 
     <text class="yr" x="312" y="358">1960–63</text>
-    <text class="body" x="364" y="358">六氟丙烯制取与低温分离，</text>
-    <text class="body" x="364" y="373">支撑氟橡胶 2、3 号研制</text>
+    <text class="body" x="366" y="358">六氟丙烯制取与低温分离，</text>
+    <text class="body" x="366" y="373">支撑氟橡胶 2、3 号研制</text>
 
     <rect class="tag-bg" x="312" y="397" width="226" height="22" rx="6"/>
     <text class="tag-text" x="425" y="412" text-anchor="middle">留苏研究 · 回国参研氟材料</text>
@@ -170,27 +170,28 @@
     <text class="era-loc-inv" x="582" y="153">上海有机所 · 调入后多线开拓</text>
 
     <!-- Entries -->
-    <text class="yr-gold" x="582" y="182">1963</text>
-    <text class="body" x="634" y="182">随氟橡胶组调入上海有机所</text>
+    <text class="yr-gold" x="582" y="180">1963</text>
+    <text class="body" x="636" y="180">随氟橡胶组调入上海有机所</text>
 
-    <text class="yr-gold" x="582" y="206">1966</text>
-    <text class="body" x="634" y="206">全氟叔丁基电子效应（1967</text>
-    <text class="body" x="634" y="221">列入美国核磁共振通讯书目）</text>
+    <text class="yr-gold" x="582" y="203">1966</text>
+    <text class="body" x="636" y="203">全氟叔丁基反应与电子效应</text>
+    <text class="body" x="636" y="218">（1967 列入美 NMR 通讯书目）</text>
 
-    <text class="yr-gold" x="582" y="246">1975–82</text>
-    <text class="body" x="634" y="246">厂所协作研制 <tspan class="body-bold">F-53</tspan>、F-115，</text>
-    <text class="body" x="634" y="261">F-53 中间体带动卡宾等研究</text>
+    <text class="yr-gold" x="582" y="242">1975–82</text>
+    <text class="body" x="636" y="242">厂所协作研制 <tspan class="body-bold">F-53</tspan>，衍生 F-115；</text>
+    <text class="body" x="636" y="257">中间体带动磺酸酯与卡宾研究</text>
 
-    <text class="yr-gold" x="582" y="286">1984–99</text>
-    <text class="body" x="634" y="286">溶剂效应 → <tspan class="body-bold">单电子转移</tspan> →</text>
-    <text class="body" x="634" y="301">特定含氟氯代物 C–Cl 键活化</text>
+    <text class="yr-gold" x="582" y="281">1984–99</text>
+    <text class="body" x="636" y="281">由溶剂效应系统研究<tspan class="body-bold">单电子转移</tspan>，</text>
+    <text class="body" x="636" y="296">拓展至特定含氟 C–Cl 键活化</text>
 
-    <text class="yr-gold" x="582" y="326">1989</text>
-    <text class="body" x="634" y="326">与吴生文首报<tspan class="body-bold">陈试剂</tspan>三氟甲基化</text>
+    <text class="yr-gold" x="582" y="320">1989</text>
+    <text class="body" x="636" y="320">与吴生文报道<tspan class="body-bold">陈试剂（MFSDA）</tspan></text>
+    <text class="body" x="636" y="335">铜催化三氟甲基化新用途</text>
 
-    <text class="yr-gold" x="582" y="352">1992</text>
-    <text class="body" x="634" y="352">联同嘉兴冰箱厂试用 <tspan class="body-bold">HFC-134a</tspan></text>
-    <text class="body" x="634" y="367">与配套冷冻机油（50台）</text>
+    <text class="yr-gold" x="582" y="359">1992</text>
+    <text class="body" x="636" y="359">联同嘉兴冰箱厂试用 <tspan class="body-bold">HFC-134a</tspan></text>
+    <text class="body" x="636" y="374">与配套冷冻机油（50台）</text>
 
     <rect class="tag-bg-hero" x="582" y="397" width="226" height="22" rx="6"/>
     <text class="tag-text" x="695" y="412" text-anchor="middle">在上海开展应用与基础研究</text>
@@ -205,7 +206,7 @@
     <text class="era-years" x="852" y="136" style="fill:#6c421c;">2000–2023 · 卟啉与拓展</text>
     <text class="era-loc" x="852" y="153" style="fill:#7d5430;">上海有机所与湖南大学合作</text>
 
-    <!-- Entries (strictly aligned with Homepage #people 2000-2023) -->
+    <!-- Entries (strictly aligned with Homepage #people 2000-2023 & verification rules) -->
     <text class="yr-gold" x="852" y="177">2000</text>
     <text class="body" x="904" y="177">受聘湖南大学特聘教授，</text>
     <text class="body" x="904" y="191">同<tspan class="body-bold">郭灿城</tspan>等研究氟烷基卟啉</text>
@@ -221,8 +222,8 @@
     <text class="body" x="904" y="262">上海第17届国际氟化学会议主席之一</text>
 
     <text class="yr-gold" x="852" y="281">2007</text>
-    <text class="body" x="904" y="281">与刘超、沈冬梅分离并表征</text>
-    <text class="body" x="904" y="295"><tspan class="body-bold">20π 非芳香异卟啉</tspan></text>
+    <text class="body" x="904" y="281">与刘超、沈冬梅分离并单晶表征</text>
+    <text class="body" x="904" y="295"><tspan class="body-bold">无金属 20π 非芳香异卟啉</tspan></text>
 
     <text class="yr-gold" x="852" y="314">2010</text>
     <text class="body" x="904" y="314">MFSDA 甾体三氟甲基化经</text>
@@ -239,14 +240,14 @@
     <text class="tag-text-gold" x="965" y="412" text-anchor="middle">把有机氟方法带入卟啉研究</text>
   </g>
 
-  <!-- ==================== BOTTOM GOLD HONOR RIBBON ==================== -->
-  <g aria-label="国家与学科荣誉坐标">
+  <!-- ==================== BOTTOM GOLD HONOR & PUBLICATION RIBBON ==================== -->
+  <g aria-label="主要荣誉与纪念出版">
     <rect class="ribbon-box" x="28" y="440" width="1064" height="82" rx="10"/>
     <g clip-path="url(#p1-rib-clip)">
       <rect class="ribbon-lead" x="28" y="440" width="118" height="82"/>
     </g>
-    <text class="ribbon-lead-text" x="87" y="473" text-anchor="middle">国家与学科</text>
-    <text class="ribbon-lead-text" x="87" y="493" text-anchor="middle">荣誉坐标</text>
+    <text class="ribbon-lead-text" x="87" y="473" text-anchor="middle">主要荣誉与</text>
+    <text class="ribbon-lead-text" x="87" y="492" text-anchor="middle">纪念出版</text>
     <text class="ribbon-sub-text" x="87" y="510" text-anchor="middle">省部级以上 8 次</text>
 
     <!-- 6 Tiles: width=148, gap=7, start x=156 -->
@@ -260,7 +261,7 @@
     <rect class="tile-bg" x="311" y="449" width="148" height="64" rx="7"/>
     <text class="tile-yr" x="385" y="466" text-anchor="middle">1989 年度</text>
     <text class="tile-txt" x="385" y="484" text-anchor="middle">国家自然科学奖二等奖</text>
-    <text class="tile-sub" x="385" y="501" text-anchor="middle">第一完成人 · SET 研究</text>
+    <text class="tile-sub" x="385" y="501" text-anchor="middle">排名第一 · 单电子转移研究</text>
 
     <!-- Tile 3 -->
     <rect class="tile-bg" x="466" y="449" width="148" height="64" rx="7"/>
@@ -271,20 +272,20 @@
     <!-- Tile 4 -->
     <rect class="tile-bg" x="621" y="449" width="148" height="64" rx="7"/>
     <text class="tile-yr" x="695" y="466" text-anchor="middle">2004 年度</text>
-    <text class="tile-txt" x="695" y="484" text-anchor="middle">何梁何利化学奖</text>
-    <text class="tile-sub" x="695" y="501" text-anchor="middle">科学与技术进步奖</text>
+    <text class="tile-txt-sm" x="695" y="484" text-anchor="middle">何梁何利基金</text>
+    <text class="tile-sub" x="695" y="501" text-anchor="middle">科学与技术进步奖（化学奖）</text>
 
     <!-- Tile 5 -->
     <rect class="tile-bg" x="776" y="449" width="148" height="64" rx="7"/>
     <text class="tile-yr" x="850" y="466" text-anchor="middle">2012 年 10 月</text>
-    <text class="tile-txt" x="850" y="484" text-anchor="middle">首届黄维垣氟化学奖</text>
-    <text class="tile-sub" x="850" y="501" text-anchor="middle">中国化学会颁发</text>
+    <text class="tile-txt" x="850" y="484" text-anchor="middle">首届中国化学会</text>
+    <text class="tile-sub" x="850" y="501" text-anchor="middle">黄维垣氟化学奖</text>
 
-    <!-- Tile 6 -->
+    <!-- Tile 6: 纪念与出版 -->
     <rect class="tile-bg" x="931" y="449" width="148" height="64" rx="7"/>
-    <text class="tile-yr" x="1005" y="466" text-anchor="middle">2019–2029</text>
-    <text class="tile-txt" x="1005" y="484" text-anchor="middle">九十华诞 · <tspan font-style="italic">Chem</tspan> 回顾</text>
-    <text class="tile-sub" x="1005" y="501" text-anchor="middle">《陈庆云传》与百年传承</text>
+    <text class="tile-yr" x="1005" y="466" text-anchor="middle">纪念与出版</text>
+    <text class="tile-txt-sm" x="1005" y="484" text-anchor="middle">九十华诞 · 2024 <tspan font-style="italic">Chem</tspan> 回顾</text>
+    <text class="tile-sub" x="1005" y="501" text-anchor="middle">2024/2025 两部人物传记</text>
   </g>
 
   <!-- Footer Note -->

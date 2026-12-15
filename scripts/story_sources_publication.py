@@ -207,6 +207,7 @@ import xie_hu_access_publication as xie_hu_access
 import reviewed_search_publication as reviewed_search
 import doi_lookup_publication as doi_lookup
 import life_graphic_publication as life_graphic
+import life_graphic_revision_publication as life_graphic_revision
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -473,7 +474,8 @@ def _previous(root):
                  (xie_hu_access, xie_hu_access.V248_ADDITIONS),
                  (reviewed_search, reviewed_search.V249_ADDITIONS),
                  (doi_lookup, doi_lookup.V250_ADDITIONS),
-                 (life_graphic, life_graphic.V251_ADDITIONS))
+                 (life_graphic, life_graphic.V251_ADDITIONS),
+                 (life_graphic_revision, life_graphic_revision.V252_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

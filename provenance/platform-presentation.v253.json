@@ -1,0 +1,338 @@
+{
+  "schema_version": "253.0",
+  "presentation_id": "PLATFORM-LIFE-GRAPHIC-REVISION-20261215-v253",
+  "publication_kind": "life_graphic_revision",
+  "previous_presentation_commit": "0a194d72e9d0069b26382840bfb4e5fda894e607",
+  "changed_html_paths": [
+    "index.html",
+    "people/index.html"
+  ],
+  "changed_document_paths": [
+    "assets/people_scheme1_life_and_research_arc.svg"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v252.json",
+    "sha256": "0390aeb8297517ded85a98fbfb7fddd2b4a9103ad39d359222c19881ece83d98",
+    "presentation_id": "PLATFORM-LIFE-GRAPHIC-20261215-v252"
+  },
+  "change_reason": "替换首页与人物专题共用的生平图原件，同步预览版本和替代文字。人物专题图注说明 F-115 原料来源及异卟啉实验与论文发表年份。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "54aefcd369f8c885b3771d0e615a9078469f6ef801c5cfc0e7bd3549f78167ad",
+      "old_bytes": 340005,
+      "new_sha256": "ada78e4e0657d1eb25e3bf46f5f62e1470afc533bf5eff3d78ce81cf40aa4ff1",
+      "new_bytes": 340011,
+      "edits": [
+        {
+          "old_offset": 98798,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "f349e8a06d51a63e9e53c836782bc46792162ca627120f25dc79988c7ab26832",
+      "old_bytes": 53190,
+      "new_sha256": "a4faaa5edf5a65cb7d6746094666cb8ae158885c15f25f62659f19891ac90d2c",
+      "new_bytes": 53480,
+      "edits": [
+        {
+          "old_offset": 18676,
+          "replacement": 1
+        },
+        {
+          "old_offset": 19275,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "site/assets/people_scheme1_life_and_research_arc.svg",
+      "old_sha256": "81c5b20cd3da6796c2eaef1abc83778b160c8b3325ce9f574992b5c864a91783",
+      "old_bytes": 18036,
+      "new_sha256": "6e2c43c1b058dba668f5907cb192217e26a14edecbd17d3c334127a16d282ed1",
+      "new_bytes": 18258,
+      "edits": [
+        {
+          "old_offset": 303,
+          "replacement": 3
+        },
+        {
+          "old_offset": 2294,
+          "replacement": 4
+        },
+        {
+          "old_offset": 3421,
+          "replacement": 5
+        },
+        {
+          "old_offset": 3867,
+          "replacement": 6
+        },
+        {
+          "old_offset": 5114,
+          "replacement": 7
+        },
+        {
+          "old_offset": 5535,
+          "replacement": 8
+        },
+        {
+          "old_offset": 7397,
+          "replacement": 9
+        },
+        {
+          "old_offset": 8103,
+          "replacement": 10
+        },
+        {
+          "old_offset": 8852,
+          "replacement": 11
+        },
+        {
+          "old_offset": 8985,
+          "replacement": 12
+        },
+        {
+          "old_offset": 9233,
+          "replacement": 13
+        },
+        {
+          "old_offset": 9435,
+          "replacement": 14
+        },
+        {
+          "old_offset": 9677,
+          "replacement": 15
+        },
+        {
+          "old_offset": 9918,
+          "replacement": 16
+        },
+        {
+          "old_offset": 10888,
+          "replacement": 17
+        },
+        {
+          "old_offset": 11026,
+          "replacement": 18
+        },
+        {
+          "old_offset": 11248,
+          "replacement": 19
+        },
+        {
+          "old_offset": 11504,
+          "replacement": 20
+        },
+        {
+          "old_offset": 11765,
+          "replacement": 21
+        },
+        {
+          "old_offset": 11942,
+          "replacement": 22
+        },
+        {
+          "old_offset": 12957,
+          "replacement": 23
+        },
+        {
+          "old_offset": 13871,
+          "replacement": 24
+        },
+        {
+          "old_offset": 14839,
+          "replacement": 25
+        },
+        {
+          "old_offset": 15188,
+          "replacement": 26
+        },
+        {
+          "old_offset": 16187,
+          "replacement": 27
+        },
+        {
+          "old_offset": 16806,
+          "replacement": 28
+        },
+        {
+          "old_offset": 17222,
+          "replacement": 29
+        },
+        {
+          "old_offset": 17360,
+          "replacement": 30
+        },
+        {
+          "old_offset": 17504,
+          "replacement": 31
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "d430495cc5d8edea8a0ae3639489ac5929f00f103eba9dd8f10445706a6e0002",
+      "old_bytes": 37301,
+      "new_sha256": "522a3c94caf0e9cae071f35c299894e7ece6b6350c62475e3ba04d3374785bca",
+      "new_bytes": 37447,
+      "edits": [
+        {
+          "old_offset": 13343,
+          "replacement": 32
+        },
+        {
+          "old_offset": 32317,
+          "replacement": 33
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "81c5b20c\" data-title=\"走近陈先生：生平与研究历程\" aria-label=\"放大图解：走近陈先生：生平与研究历程\">\n        <img src=\"assets/people_scheme1_life_and_research_arc.svg?v=81c5b20c\" width=\"1120\" height=\"560\" loading=\"eager\" alt=\"陈庆云（1929–2023）的四个阶段，依次为求学与启程、留苏与回国、上海攻关、卟啉与拓展。下方列出主要奖励和荣誉",
+      "new": "6e2c43c1\" data-title=\"走近陈先生：生平与研究历程\" aria-label=\"放大图解：走近陈先生：生平与研究历程\">\n        <img src=\"assets/people_scheme1_life_and_research_arc.svg?v=6e2c43c1\" width=\"1120\" height=\"560\" loading=\"eager\" alt=\"陈庆云（1929–2023）的四个阶段，依次为求学与启程、留苏与回国、上海攻关、卟啉与拓展。下方列出主要荣誉与纪念出版"
+    },
+    {
+      "old": "81c5b20c\" data-title=\"图 1　陈庆云的生平与科研历程\" aria-label=\"放大图解：图 1 陈庆云的生平与科研历程\">\n    <img src=\"../assets/people_scheme1_life_and_research_arc.svg?v=81c5b20c\" width=\"1120\" height=\"560\" loading=\"lazy\" fetchpriority=\"low\" alt=\"陈庆云（1929–2023）的四个阶段，依次为求学与启程、留苏与回国、上海攻关、卟啉与拓展。下方列出主要奖励和荣誉",
+      "new": "6e2c43c1\" data-title=\"图 1　陈庆云的生平与科研历程\" aria-label=\"放大图解：图 1 陈庆云的生平与科研历程\">\n    <img src=\"../assets/people_scheme1_life_and_research_arc.svg?v=6e2c43c1\" width=\"1120\" height=\"560\" loading=\"lazy\" fetchpriority=\"low\" alt=\"陈庆云（1929–2023）的四个阶段，依次为求学与启程、留苏与回国、上海攻关、卟啉与拓展。下方列出主要荣誉与纪念出版"
+    },
+    {
+      "old": "生平节点据<a href=\"#a09-source-heritage-s01\">《氟缘笃志：陈庆云传》</a>和专题原刊整理",
+      "new": "据<a href=\"#a09-source-heritage-s01\">《氟缘笃志：陈庆云传》</a>第 55、81 页，研究组利用 F-53 研制中的含碘副产物<a href=\"../topics/refrigerants/index.html#topic-refrigerants\">制备 F-115</a>。<a href=\"../topics/fluoroporphyrins/index.html#a08-representative-study\">20π 非芳香异卟啉</a>的分离与谱图表征完成于 2006 年，论文发表于 2007 年"
+    },
+    {
+      "old": "历史阶段，对照呈现陈庆云院士的生平迁徙、师承脉络、科研历程与国家级及学科荣誉坐标",
+      "new": "阶段，对照呈现陈庆云院士的生平迁徙、师承脉络、科研历程、国家级与学科荣誉及纪念出版"
+    },
+    {
+      "old": "5px; font-weight: 700; fill: #135c55; }\n      .yr-gold { font-family: \"Segoe UI\", \"Microsoft YaHei\", sans-serif; font-size: 10.5px; font-weight: 700; fill: #946030; }\n      .body { font-family: \"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif; font-size: 10.5px; fill: #1f3330; }\n      .body-bold { font-family: \"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif; font-size: 10.5",
+      "new": "4px; font-weight: 700; fill: #135c55; }\n      .yr-gold { font-family: \"Segoe UI\", \"Microsoft YaHei\", sans-serif; font-size: 10.4px; font-weight: 700; fill: #946030; }\n      .body { font-family: \"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif; font-size: 10.4px; fill: #1f3330; }\n      .body-bold { font-family: \"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif; font-size: 10.4"
+    },
+    {
+      "old": "3px; font-weight: 700; fill: #fffefa; }\n      .ribbon-sub-text { font-family: \"Noto Sans SC\", \"Microsoft YaHei\", sans-serif; font-size: 10",
+      "new": "2.8px; font-weight: 700; fill: #fffefa; }\n      .ribbon-sub-text { font-family: \"Noto Sans SC\", \"Microsoft YaHei\", sans-serif; font-size: 9.8"
+    },
+    {
+      "old": "2px; font-weight: 600; fill: #1c312e; }\n      .tile-txt-sm { font-family: \"Noto Sans SC\", \"Microsoft YaHei\", sans-serif; font-size: 9.7px; font-weight: 600; fill: #1c312e; }\n      .tile-sub { font-family: \"Noto Sans SC\", \"Microsoft YaHei\", sans-serif; font-size: 9.6",
+      "new": "1px; font-weight: 600; fill: #1c312e; }\n      .tile-txt-sm { font-family: \"Noto Sans SC\", \"Microsoft YaHei\", sans-serif; font-size: 9.5px; font-weight: 600; fill: #1c312e; }\n      .tile-sub { font-family: \"Noto Sans SC\", \"Microsoft YaHei\", sans-serif; font-size: 9.4"
+    },
+    {
+      "old": "generous left/right clearance for browser hover icon",
+      "new": ">300px clearance on both top-left and top-right corner"
+    },
+    {
+      "old": "地理迁徙、师承脉络、科研转折与荣誉坐标全景",
+      "new": "求学迁徙、师承脉络、科研转折与主要荣誉"
+    },
+    {
+      "old": "第一中",
+      "new": "一中，始爱化"
+    },
+    {
+      "old": "进入北京俄语</text>\n    <text class=\"body\" x=\"96\" y=\"367\">学院预备部学习",
+      "new": "入留苏预备部</text>\n    <text class=\"body\" x=\"96\" y=\"367\">学习俄语"
+    },
+    {
+      "old": "归国入蒋锡夔组",
+      "new": "中科院化学所"
+    },
+    {
+      "old": "4\" y=\"182\">师从<tspan class=\"body-bold\">克鲁扬茨、甘巴里扬</tspan>，</text>\n    <text class=\"body\" x=\"364\" y=\"197\">次年开始研究六氟丙酮",
+      "new": "6\" y=\"182\">师从<tspan class=\"body-bold\">克鲁扬茨、甘巴里扬</tspan>，</text>\n    <text class=\"body\" x=\"366\" y=\"197\">次年开始研究六氟丙酮反应"
+    },
+    {
+      "old": "4\" y=\"226\">申报双酚 AF 制备，次年获</text>\n    <text class=\"body\" x=\"364\" y=\"241\">苏联发明人",
+      "new": "6\" y=\"226\">双酚 AF 获苏联发明人证书；</text>\n    <text class=\"body\" x=\"366\" y=\"241\">1959.06 获所内青年专家"
+    },
+    {
+      "old": "4\" y=\"270\">六氟丙酮第一报刊出</text>\n    <text class=\"body\" x=\"364",
+      "new": "6\" y=\"270\">六氟丙酮第一报刊出</text>\n    <text class=\"body\" x=\"366"
+    },
+    {
+      "old": "4\" y=\"314\">通过副博士答辩回国，10月</text>\n    <text class=\"body\" x=\"364\" y=\"329\">加入",
+      "new": "6\" y=\"314\">获副博士学位回国，10月入</text>\n    <text class=\"body\" x=\"366\" y=\"329\">中科院化学所"
+    },
+    {
+      "old": "4\" y=\"358\">六氟丙烯制取与低温分离，</text>\n    <text class=\"body\" x=\"364",
+      "new": "6\" y=\"358\">六氟丙烯制取与低温分离，</text>\n    <text class=\"body\" x=\"366"
+    },
+    {
+      "old": "2\">1963</text>\n    <text class=\"body\" x=\"634\" y=\"182",
+      "new": "0\">1963</text>\n    <text class=\"body\" x=\"636\" y=\"180"
+    },
+    {
+      "old": "6\">1966</text>\n    <text class=\"body\" x=\"634\" y=\"206\">全氟叔丁基电子效应（1967</text>\n    <text class=\"body\" x=\"634\" y=\"221\">列入美国核磁共振",
+      "new": "3\">1966</text>\n    <text class=\"body\" x=\"636\" y=\"203\">全氟叔丁基反应与电子效应</text>\n    <text class=\"body\" x=\"636\" y=\"218\">（1967 列入美 NMR "
+    },
+    {
+      "old": "6\">1975–82</text>\n    <text class=\"body\" x=\"634\" y=\"246\">厂所协作研制 <tspan class=\"body-bold\">F-53</tspan>、F-115，</text>\n    <text class=\"body\" x=\"634\" y=\"261\">F-53 中间体带动卡宾等",
+      "new": "2\">1975–82</text>\n    <text class=\"body\" x=\"636\" y=\"242\">厂所协作研制 <tspan class=\"body-bold\">F-53</tspan>，衍生 F-115；</text>\n    <text class=\"body\" x=\"636\" y=\"257\">中间体带动磺酸酯与卡宾"
+    },
+    {
+      "old": "6\">1984–99</text>\n    <text class=\"body\" x=\"634\" y=\"286\">溶剂效应 → <tspan class=\"body-bold\">单电子转移</tspan> →</text>\n    <text class=\"body\" x=\"634\" y=\"301\">特定含氟氯代物",
+      "new": "1\">1984–99</text>\n    <text class=\"body\" x=\"636\" y=\"281\">由溶剂效应系统研究<tspan class=\"body-bold\">单电子转移</tspan>，</text>\n    <text class=\"body\" x=\"636\" y=\"296\">拓展至特定含氟"
+    },
+    {
+      "old": "6\">1989</text>\n    <text class=\"body\" x=\"634\" y=\"326\">与吴生文首报<tspan class=\"body-bold\">陈试剂</tspan>三氟甲基化",
+      "new": "0\">1989</text>\n    <text class=\"body\" x=\"636\" y=\"320\">与吴生文报道<tspan class=\"body-bold\">陈试剂（MFSDA）</tspan></text>\n    <text class=\"body\" x=\"636\" y=\"335\">铜催化三氟甲基化新用途"
+    },
+    {
+      "old": "2\">1992</text>\n    <text class=\"body\" x=\"634\" y=\"352\">联同嘉兴冰箱厂试用 <tspan class=\"body-bold\">HFC-134a</tspan></text>\n    <text class=\"body\" x=\"634\" y=\"367",
+      "new": "9\">1992</text>\n    <text class=\"body\" x=\"636\" y=\"359\">联同嘉兴冰箱厂试用 <tspan class=\"body-bold\">HFC-134a</tspan></text>\n    <text class=\"body\" x=\"636\" y=\"374"
+    },
+    {
+      "old": "",
+      "new": " & verification rules"
+    },
+    {
+      "old": "表征</text>\n    <text class=\"body\" x=\"904\" y=\"295\"><tspan class=\"body-bold\">",
+      "new": "单晶表征</text>\n    <text class=\"body\" x=\"904\" y=\"295\"><tspan class=\"body-bold\">无金属 "
+    },
+    {
+      "old": "RIBBON ==================== -->\n  <g aria-label=\"国家与学科荣誉坐标",
+      "new": "& PUBLICATION RIBBON ==================== -->\n  <g aria-label=\"主要荣誉与纪念出版"
+    },
+    {
+      "old": "国家与学科</text>\n    <text class=\"ribbon-lead-text\" x=\"87\" y=\"493\" text-anchor=\"middle\">荣誉坐标",
+      "new": "主要荣誉与</text>\n    <text class=\"ribbon-lead-text\" x=\"87\" y=\"492\" text-anchor=\"middle\">纪念出版"
+    },
+    {
+      "old": "第一完成人 · SET ",
+      "new": "排名第一 · 单电子转移"
+    },
+    {
+      "old": "\" x=\"695\" y=\"484\" text-anchor=\"middle\">何梁何利化学奖</text>\n    <text class=\"tile-sub\" x=\"695\" y=\"501\" text-anchor=\"middle\">科学与技术进步奖",
+      "new": "-sm\" x=\"695\" y=\"484\" text-anchor=\"middle\">何梁何利基金</text>\n    <text class=\"tile-sub\" x=\"695\" y=\"501\" text-anchor=\"middle\">科学与技术进步奖（化学奖）"
+    },
+    {
+      "old": "黄维垣氟化学奖</text>\n    <text class=\"tile-sub\" x=\"850\" y=\"501\" text-anchor=\"middle\">中国化学会颁发",
+      "new": "中国化学会</text>\n    <text class=\"tile-sub\" x=\"850\" y=\"501\" text-anchor=\"middle\">黄维垣氟化学奖"
+    },
+    {
+      "old": "",
+      "new": ": 纪念与出版"
+    },
+    {
+      "old": "2019–2029</text>\n    <text class=\"tile-txt\" x=\"1005\" y=\"484\" text-anchor=\"middle\">九十华诞 · <tspan font-style=\"italic\">Chem</tspan> 回顾</text>\n    <text class=\"tile-sub\" x=\"1005\" y=\"501\" text-anchor=\"middle\">《陈庆云传》与百年传承",
+      "new": "纪念与出版</text>\n    <text class=\"tile-txt-sm\" x=\"1005\" y=\"484\" text-anchor=\"middle\">九十华诞 · 2024 <tspan font-style=\"italic\">Chem</tspan> 回顾</text>\n    <text class=\"tile-sub\" x=\"1005\" y=\"501\" text-anchor=\"middle\">2024/2025 两部人物传记"
+    },
+    {
+      "old": "",
+      "new": "import life_graphic_revision_publication as life_graphic_revision\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (life_graphic_revision, life_graphic_revision.V252_ADDITIONS)"
+    }
+  ]
+}
