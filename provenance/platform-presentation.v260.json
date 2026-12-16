@@ -1,0 +1,77 @@
+{
+  "schema_version": "260.0",
+  "presentation_id": "PLATFORM-QUZHOU-FILING-20261216-v260",
+  "publication_kind": "quzhou_filing",
+  "previous_presentation_commit": "14712399730ff906a6a1b691fa6a893b291275f9",
+  "changed_html_paths": [
+    "people/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v259.json",
+    "sha256": "f097167aeec8ed0887a9e9ed3f958810e9b19b3f8673246360a3bf8a2664b9d7",
+    "presentation_id": "PLATFORM-QUZHOU-EXCHANGE-20261215-v259"
+  },
+  "change_reason": "补入上交所巨化集团公司债券申报稿、反馈回复稿及官方检索入口，标明衢州氟硅技术研究院获拨记录在两版中的页码。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "2a49d21007759d87aa85d420c08d67745610bce8cdac19af3e68e3dab2605dfb",
+      "old_bytes": 68444,
+      "new_sha256": "d46c4792cc062ee139641b07113700d3e0ff55c8ab8b035ff57d95944e180607",
+      "new_bytes": 69618,
+      "edits": [
+        {
+          "old_offset": 29619,
+          "replacement": 0
+        },
+        {
+          "old_offset": 31227,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "d7467a4e38a9aed8208dd47204944374d2fd5553a02d7f3acbb4e02e04022364",
+      "old_bytes": 38227,
+      "new_sha256": "430b8ab87be663bc8fa7d2d98c475313bf89527c10c13bb64e25922790b12246",
+      "new_bytes": 38341,
+      "edits": [
+        {
+          "old_offset": 13757,
+          "replacement": 2
+        },
+        {
+          "old_offset": 33243,
+          "replacement": 3
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "2012 年，巨化集团将无偿获拨的衢州氟硅技术研究院纳入合并报表。衢州市此后的建站单位名单将这家研究院",
+      "new": "据巨化集团的<a href=\"#quzhou-filing\">募集说明书</a>，衢州氟硅技术研究院于 2012 年因“无偿获拨”纳入集团合并报表。衢州市后来的建站单位名单将其"
+    },
+    {
+      "old": "p><strong>纳入集团的时间。</strong>巨化集团公司《公开发行公司债券募集说明书》（申报稿）第 108 页“2012 年度合并报表范围变化情况”表列明，衢州氟硅技术研究院因“无偿获拨”新增。衢州市 2021 年度绩效评价通知附件 1 列出建站单位，未列陈庆云团队的具体产业化项目。</p",
+      "new": "div id=\"quzhou-filing\">\n            <p><strong>合并报表原表。</strong>巨化集团公司<a href=\"https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/201512/001338_20151223_F68V.pdf#page=109\">《公开发行公司债券募集说明书》第 108 页（PDF 第 109 页）</a>下半页是“2012 年度合并报表范围变化情况”表。“新增”项下第二行列出衢州氟硅技术研究院，“变动原因”一栏为“无偿获拨”。</p>\n            <p><strong>两个版本的页码。</strong>在<a href=\"https://bond.sse.com.cn/bridge/information/index_detail.shtml?bound_id=1338\">上交所“巨化集团公司2015年公司债券”项目页</a>的“募集说明书”一行，选择“反馈回复稿”栏的 2015-12-23。该版封面仍标“申报稿”。在<a href=\"https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/201511/001338_20151116_IZ2E.pdf#page=108\">11 月 16 日申报稿</a>中，同一张表见第 107 页（PDF 第 108 页）。若未自动跳页，可在文件内搜索“无偿获拨”。</p>\n            <p>也可打开<a href=\"https://bond.sse.com.cn/bridge/information/index.shtml?type=3\">上交所公募项目检索</a>，展开“更多条件”，在“发行人”栏输入“巨化集团公司”，选择“巨化集团公司2015年公司债券”。</p>\n            <p>衢州市 2021 年度绩效评价通知附件 1 列出建站单位，未列陈庆云团队的具体产业化项目。</p>\n          </div"
+    },
+    {
+      "old": "",
+      "new": "import quzhou_filing_publication as quzhou_filing\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (quzhou_filing, quzhou_filing.V259_ADDITIONS)"
+    }
+  ]
+}
