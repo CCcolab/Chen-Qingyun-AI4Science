@@ -47,15 +47,37 @@ header .cq-reader-nav, .people-footer-nav { gap: .35rem .55rem; }
 header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 1px solid #71938b; border-radius: 6px; }
 .people-footer-nav a { border-color: #b9cfc4; background: #fffefa; }
 @media (max-width: 840px) {
-  :is(#a09-people, #a09-timeline) table { min-width: 0; table-layout: fixed; }
-  :is(#a09-people, #a09-timeline) :is(th, td) { padding: .5rem; overflow-wrap: anywhere; }
-  :is(#a09-people, #a09-timeline) thead th:first-child { width: 32%; }
+  #a09-timeline table { min-width: 0; table-layout: fixed; }
+  #a09-timeline :is(th, td) { padding: .5rem; overflow-wrap: anywhere; }
+  #a09-timeline thead th:first-child { width: 32%; }
 }
 #people-archive { background: transparent; }
 #people-archive p { max-width: none; }
 #people-archive .filters { padding: 0; }
-#people-archive #filter-count:empty { margin: 0; }
-#people-archive [data-people-group], #a09-story-links { margin-block: 1.35rem 1rem; }
+#people-archive .filters[hidden] { display: none; }
+#people-archive .filters button { min-height: 44px; }
+#people-archive #filter-count {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  margin: 0;
+}
+#people-archive [data-people-group] { margin: 1rem 0; }
+#people-archive [data-people-group] > h2 {
+  display: flex;
+  gap: .6rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+#people-archive .group-count {
+  font-size: var(--archive-small-size);
+  color: var(--muted);
+  font-weight: 500;
+  white-space: nowrap;
+}
 #people-archive h3 { color: var(--ink); }
 #people-archive .source-links { align-items: baseline; }
 #people-archive p:last-child { margin-bottom: 0; }
@@ -70,13 +92,14 @@ header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 
 #people-archive summary { color: var(--green); }
 #people-archive .cq-journey-fold h3 { margin-top: .9rem; }
 #people-archive .cq-display-alias { display: block; }
-#people-archive .people-story-card { border-left: .2rem solid var(--green); background: var(--wash); padding: .8rem 1rem; }
-#people-archive .people-story-grid { margin-bottom: .65rem; }
-#people-archive .people-story-card h3 { font-size: var(--archive-card-size); }
-#people-archive .people-story-card li + li { margin-top: .3rem; }
 #people-archive .people-footer-nav { margin-block: 1rem 0; padding-bottom: 0; }
 #people-archive .records > li:target { outline: 2px solid var(--green); outline-offset: 2px; }
-#public-references { margin-top: 1.25rem; padding-top: 1rem; }
+#people-archive #public-references { margin-top: 1.1rem; }
+#public-references > nav { margin: .45rem 0 1rem; }
+#public-references h3 { margin: 1rem 0 .45rem; }
+#public-references section, #public-references a[id] { scroll-margin-top: 1rem; }
+#public-references :is(section, a[id]):target { outline: 2px solid var(--green); outline-offset: 3px; }
+#public-references .cq-display-table { margin: .5rem 0; }
 #public-references ol { padding-inline-start: 1.5rem; }
 #public-references :is(li, p)[id] { scroll-margin-top: 1.25rem; }
 #public-references :is(li, p):target, #public-references li:has(> span:target) { background: var(--wash); outline: 2px solid var(--green); outline-offset: 3px; }
@@ -110,7 +133,7 @@ header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 
   </a>
   <figcaption>
     <span>2007 年异卟啉论文发表后，<a href="stories/index.html#stories-st23">大须贺笃弘</a>致贺。<a href="stories/index.html#stories-st24">宇根山健治</a>则为陈庆云 2009 年八十华诞致贺。</span>
-    <span class="mentorship-sources"><a href="#a09-mentors">师承</a><a href="#a09-independent">选题与研究训练</a><a href="#a09-timeline">学科服务年表</a><a href="#a09-iupac-records">IUPAC 任期记载</a><a href="#a09-source-cen2006">2006 年报道出处</a><a href="#a09-story-links">人物故事</a></span>
+    <span class="mentorship-sources"><a href="#a09-mentors">师承</a><a href="#a09-independent">选题与研究训练</a><a href="#a09-timeline">学科服务年表</a><a href="#a09-iupac-records">IUPAC 任期记载</a><a href="#a09-source-cen2006">2006 年报道出处</a><a href="stories/index.html#story-index">人物与合作的故事</a></span>
   </figcaption>
 </figure>
 <style id="a09-representative-study-style">.cq-study{box-sizing:border-box;max-width:1120px;margin:28px auto;padding:clamp(22px,4vw,42px);border:1px solid #c8d8cd;border-top:4px solid #176e62;border-radius:10px;background:#fffefa;color:#182f2b;line-height:1.85;scroll-margin-top:24px}.cq-study *{box-sizing:border-box}.cq-study h2{font-size:clamp(25px,3.5vw,36px);line-height:1.45;margin:.3em 0 .7em}.cq-study h3{font-size:1.25rem;line-height:1.5;margin:1.6em 0 .7em;color:#155d55}.cq-study h4{font-size:1rem;line-height:1.6;margin:.8em 0 .3em}.cq-study p{max-width:84ch;margin:.65em 0}.cq-study a{color:#155d55;text-underline-offset:.2em}.cq-study a:focus-visible,.cq-study [tabindex]:focus-visible{outline:3px solid #aa7545;outline-offset:3px}.cq-study-label{font-size:.85rem;color:#155d55;font-weight:700}.cq-study-locator{font-size:.83rem;color:#51685e;overflow-wrap:anywhere}.cq-study-process{padding-left:1.5em}.cq-study-process>li{padding-left:.3em;margin:1.1em 0}.cq-study-table{overflow-x:auto;width:100%;margin:18px 0;border:1px solid #d6e0d9}.cq-study-table table{border-collapse:collapse;min-width:580px;width:100%;font-size:.91rem}.cq-study-table caption{text-align:left;font-weight:700;padding:12px;background:#edf3ee}.cq-study-table th,.cq-study-table td{padding:12px;border-top:1px solid #d6e0d9;text-align:left;vertical-align:top;overflow-wrap:anywhere}.cq-study-story{margin:24px 0;padding:18px 22px;background:#edf3ee;border-left:3px solid #aa7545}.cq-study-story h3{margin-top:0}.cq-study-meaning{padding:12px 18px;border-left:3px solid #176e62;background:#f5f3e9}.cq-study-references{padding-left:1.4em;font-size:.86rem;overflow-wrap:anywhere}.cq-study-references>li{margin:.9em 0;scroll-margin-top:24px}.cq-study-scope{font-size:.87rem;color:#51685e}.cq-study-nav{display:flex;flex-wrap:wrap;gap:10px 20px;border-top:1px solid #d6e0d9;padding-top:16px;margin-top:24px}@media(max-width:620px){.cq-study{margin:20px 0;padding:20px 16px;border-radius:6px}.cq-study-story{padding:14px 16px}.cq-study h2{font-size:25px}}</style>
@@ -126,15 +149,15 @@ header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 
     <button type="button" data-filter="exchange" aria-pressed="false">国际交流</button>
     <button type="button" data-filter="tributes" aria-pressed="false">报道与纪念</button>
   </div>
-  <p id="filter-count" class="muted" role="status"></p>
+  <p id="filter-count" role="status" aria-atomic="true"></p>
   <section id="a09-representative-study" aria-labelledby="a09-representative-study-title" data-people-group>
-    <h2 id="a09-representative-study-title">师承与育人</h2>
+    <h2 id="a09-representative-study-title">师承与人才培养</h2>
     <ol class="records" role="list">
       <li id="a09-mentors" data-kind="teachers">
         <p class="record-meta">北京大学 · 苏联科学院元素有机化合物研究所</p>
         <h3>从北大的课堂到莫斯科的实验室</h3>
         <p>在北大，陈庆云跟随曾昭抡学习普通化学。二年级时，他担任有机化学课代表，课后常找任课教师邢其毅讨论问题。在莫斯科，甘巴里扬带他做六氟丙酮实验。导师克鲁扬茨每周二、周四上午到实验室，逐一询问进展，鼓励他试自己的想法。</p>
-        <p class="source-links"><a href="#bio-mentors">传记第 15–17、25–30 页</a><a href="#a09-source-museum-education">北大求学经历</a><a href="stories/index.html#stories-st17">留苏师门故事</a><a href="#moscow-memoir">陈庆云回忆原页</a><a href="#a09-source-heritage-s10">九十华诞致谢</a></p>
+        <p class="source-links"><a href="#bio-mentors">传记第 15–17、25–30 页</a><a href="#a09-source-museum-education">北大求学经历</a><a href="stories/index.html#stories-st17">留苏师门故事</a><a href="stories/index.html#stories-st18">论文署名的选择</a><a href="#moscow-memoir">陈庆云回忆原页</a><a href="#a09-source-heritage-s10">九十华诞致谢</a></p>
         <details class="cq-journey-fold">
   <summary id="people-education-title">师承回忆与生平图解</summary>
   <p id="a09-early-education">1937年，陈庆云在沅江县入私塾，随后转入湖南南县益智乡中心小学。毕业时，校长汤菱次题字勉励他“切不要见异思迁”。1945年秋，他考入湖南省立第一中学，开始对化学产生浓厚兴趣。<a href="#a09-source-heritage-s01">《氟缘笃志：陈庆云传》</a>第6–7、9、112–113页与<a href="#a09-source-museum-education">中国科学家博物馆报道</a>均有记载。</p>
@@ -189,14 +212,14 @@ header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 
     </ol>
   </section>
   <section id="a09-service" aria-labelledby="service-title" data-people-group>
-    <h2 id="service-title">学科服务与交流</h2>
+    <h2 id="service-title">学科服务、交流与纪念</h2>
     <ol class="records" role="list">
       <li data-kind="service" id="a09-discipline">
         <p class="record-meta">1984、1985、2002 年 · 研究生教育与实验室建设</p>
         <h3>指导博士生，参与研究生教育考评</h3>
         <p>1984 年 1 月，陈庆云破格获批为博士研究生导师。1985 年 7 月，他担任国务院研究生教育考评专家，赴北京、南京、杭州、上海等地考评。2002 年，他受聘担任中国科学院有机氟化学重点实验室学术委员会主任。</p>
         <p>丁奎岭在传记序言中记载，陈庆云曾获评中国科学院优秀研究生导师。同事胡金波回忆，陈庆云既关心研究方向如何长期发展，也关心不同年龄的研究人员能否接续工作。</p>
-        <p class="source-links"><a href="#bio-service">传记《序一》及第 102–103、117、120 页</a><a href="#a09-awards-sioc">上海有机所生平</a><a href="#lab-committee">首届学术委员会名录</a><a href="#a09-people">学生、同事与合作者</a></p>
+        <p class="source-links"><a href="#bio-service">传记《序一》及第 102–103、117、120 页</a><a href="#a09-awards-sioc">上海有机所生平</a><a href="#lab-committee">首届学术委员会名录</a></p>
         <details class="cq-journey-fold"><summary>上海有机所的氟化学研究团队</summary>
           <p>陈庆云随蒋锡夔课题组调入上海有机所时，黄耀曾、黄维垣负责有机氟研究室的工作。后来，黄维垣、胡昌明、陈庆云等分别率组开展研究。陈庆云小组从研制 F-53 时积累的含氟原料和中间体入手，研究含氟磺酸酯的断键方式和二氟卡宾前体。传记第 38–39、60、62–64、73、87–88 页记述了这段“上海氟化学”的历史。</p>
         </details>
@@ -233,7 +256,7 @@ header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 
         <h3>从赴美介绍 F-53 到合作研究二氟卡宾</h3>
         <p>1979 年，陈庆云与黄维垣、冯允恭赴美参加美国化学会第四次冬季氟化学会议。他在会上介绍了 F-53，会议期间与伯顿（Burton）交流，会后又同 Tamborski 讨论。回国后，他在《自然杂志》撰文介绍这次会议。</p>
         <p>2000 年，陈庆云与美国佛罗里达大学 Dolbier 团队合作报道了硅酯 TFDA 用于二氟卡宾环丙烷化的研究。</p>
-        <p class="source-links"><a href="stories/index.html#stories-st20">赴美参会与访问</a><a href="../topics/f53/index.html#a04-source-1979-visit">《自然杂志》原页</a><a href="../topics/f53/index.html#a04-source-huang-anniversary">纪念册原文</a><a href="#bio-exchange">传记照片与合作记录</a><a href="../topics/chen-reagent/index.html#ref-cq-r07">2000 年 TFDA 合作论文</a></p>
+        <p class="source-links"><a href="stories/index.html#stories-st20">赴美参会与访问</a><a href="stories/index.html#stories-st21">向杜邦同行请教制冷剂工艺</a><a href="../topics/f53/index.html#a04-source-1979-visit">《自然杂志》原页</a><a href="../topics/f53/index.html#a04-source-huang-anniversary">纪念册原文</a><a href="#bio-exchange">传记照片与合作记录</a><a href="../topics/chen-reagent/index.html#ref-cq-r07">2000 年 TFDA 合作论文</a></p>
       </li>
       <li data-kind="exchange" id="shanghai-isfc">
         <p class="record-meta">2005 年 7 月 · 上海</p>
@@ -255,9 +278,17 @@ header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 
       </li>
     </ol>
   </section>
-  <details class="cq-journey-fold" id="a09-timeline">
-  <summary>学科服务与交流年表</summary>
-<div class="cq-display-table" role="region" tabindex="0" aria-labelledby="a09-timeline-caption"><table><caption id="a09-timeline-caption">学科服务与交流节点</caption><thead><tr><th scope="col">时间</th><th scope="col">工作或事件</th></tr></thead><tbody><tr><th scope="row">1979</th><td>与黄维垣、冯允恭共同赴美参会、访问交流。</td></tr><tr><th scope="row">1984、1985</th><td>1984 年 1 月获批为博士研究生导师，1985 年 7 月任国务院研究生教育考评专家组专家。</td></tr>
+  <details id="public-references" class="cq-journey-fold">
+    <summary>年表与参考资料</summary>
+    <span id="a09-ai-collation" class="cq-display-alias" aria-hidden="true"></span>
+    <nav class="source-links" aria-label="资料索引">
+      <a href="#a09-timeline">学科服务年表</a>
+      <a href="#a09-academic-archive">论著目录</a>
+      <a href="#a09-awards">奖励与出版</a>
+      <a href="#people-sources">传记、访谈与原始文献</a>
+    </nav>
+    <section id="a09-timeline">
+<div class="cq-display-table" role="region" tabindex="0" aria-labelledby="a09-timeline-caption"><table><caption id="a09-timeline-caption">学科服务与交流年表</caption><thead><tr><th scope="col">时间</th><th scope="col">工作或事件</th></tr></thead><tbody><tr><th scope="row">1979</th><td>与黄维垣、冯允恭共同赴美参会、访问交流。</td></tr><tr><th scope="row">1984、1985</th><td>1984 年 1 月获批为博士研究生导师，1985 年 7 月任国务院研究生教育考评专家组专家。</td></tr>
 <tr><th scope="row">1987</th><td>任《有机化学》副主编。<a href="#journal-minutes">编委会纪要</a></td></tr>
 <tr id="a09-exchange-1989"><th scope="row">1989年9—10月</th><td><a href="stories/index.html#stories-novosibirsk-1989">与苏联新西伯利亚有机化学研究所同行互访</a>。</td></tr>
 <tr id="a09-conference-shanghai-1990"><th scope="row">1990年6月</th><td>在上海举行的第四次全国氟化学会议及第三次中日双边氟化学会议上作报告。<a href="https://www.sioc.ac.cn/kxj/ml/cqy/sgjy/tnull_6866352.html">馆藏图注</a></td></tr>
@@ -271,95 +302,24 @@ header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 
 <tr><th scope="row">2002</th><td>中国科学院有机氟化学重点实验室成立，受聘为<a href="#lab-committee">首届学术委员会主任</a>。</td></tr><tr id="a09-conference-2005"><th scope="row">2005</th><td><a href="#isfc-dates">7 月 24–29 日</a>，上海有机所主办第 17 届国际氟化学会议。<a href="#a09-source-isfc-first-china">黄维垣、蒋锡夔和陈庆云共同担任主席，卿凤翎任秘书长</a>。</td></tr>
 <tr><th scope="row">2011、2015</th><td><a href="#quzhou-workstation">在衢州签订院士专家工作站合作协议</a>，后在上海有机所、上海应用技术学院与巨化集团合办的<a href="https://sioc.cas.cn/ydhz/hzdt/201512/t20151214_4493428.html">首届绿色氟化工技术协同创新论坛</a>上致辞。</td></tr>
 <tr><th scope="row">2019</th><td>九十华诞学术报告会，学生代表与同行报告人共同交流。</td></tr></tbody></table></div><p>1990、1996、1998、2000年的参会与报告记载，另见<a href="#a09-source-heritage-s01">《氟缘笃志：陈庆云传》第118–120页</a>。柏林会议会期另见经合组织文件 ENV/JM/MONO(99)19/PART3 第250页。</p>
-</details>
-  <details class="cq-journey-fold" id="a09-people">
-  <summary>学生、同事与合作者</summary>
-<div class="cq-display-table" role="region" tabindex="0" aria-labelledby="a09-people-caption"><table><caption id="a09-people-caption">各处史料所记的人物与经历</caption><thead><tr><th scope="col">人物或群体</th><th scope="col">所述角色与贡献</th></tr></thead><tbody><tr><th scope="row">陈庆云</th><td>指导学生选题、解释数据、独立写作。</td></tr><tr><th scope="row">刘超</th><td>选定含氟卟啉课题，回忆陈庆云与他共同学习以及组内高年级带新生的经历。</td></tr><tr><th scope="row">郭勇</th><td>回忆独立研究和论文写作训练。</td></tr><tr><th scope="row">郭彩云</th><td>回忆组会交流与出国前的指导。</td></tr><tr><th scope="row">杨国英</th><td>2019 年在九十华诞学术报告会上代表学生发言。</td></tr><tr><th scope="row">郭灿城</th><td>湖南大学卟啉方向的合作学者。</td></tr><tr><th scope="row">胡金波</th><td>上海有机所同事，回忆陈庆云对研究方向和人才培养的长期规划。</td></tr><tr><th scope="row">黄维垣、冯允恭</th><td>1979年共同出访参会的同仁。</td></tr><tr><th scope="row">Dolbier、肖吉昌、吴生文</th><td>2019 年九十华诞学术报告会的报告人。</td></tr><tr><th scope="row">高年级研究生与同组同学</th><td>参与带新生、传递实验经验及相互帮助，作为培养过程中的共同参与者。</td></tr></tbody></table></div>
-</details>
-  <nav id="a09-story-links" aria-labelledby="people-story-groups-title">
-  <h2 id="people-story-groups-title">人物与合作故事选读</h2>
-  <div class="people-story-grid">
-    <section class="people-story-card">
-      <h3>师承与育人</h3>
-      <ul>
-        <li><a href="stories/index.html#stories-st18">一次校样中的署名选择</a></li>
-        <li><a href="stories/index.html#stories-st19">丹娘的帮助与陈庆云的回馈</a></li>
-        <li><a href="stories/index.html#stories-st22">伯顿来信谈学生的研究训练</a></li>
-      </ul>
     </section>
-    <section class="people-story-card">
-      <h3>合作攻关</h3>
-      <ul>
-        <li><a href="stories/index.html#stories-st03">与顾子恺共同试制 F-53</a></li>
-        <li><a href="stories/index.html#stories-st10">冷冻机油与冰箱整机试用</a></li>
-        <li><a href="stories/index.html#stories-st25">与企业合作转化含氟副产物</a></li>
-      </ul>
+    <section id="a09-academic-archive">
+      <h3>论著目录与年度收录记录</h3>
+      <p><a href="#a09-awards-biography">《氟缘笃志：陈庆云传》</a>的主要论著目录包括多种文献和合作成果，末条编号为 327。据<a href="#a09-source-cq-h06">1989 年《人民日报》报道</a>，1987 年的科技论文索引收录了陈庆云署名的论文 9 篇。</p>
     </section>
-    <section class="people-story-card">
-      <h3>国际交流</h3>
-      <ul>
-        <li><a href="stories/index.html#stories-st21">向杜邦同行请教制冷剂工艺</a></li>
-        <li><a href="stories/index.html#stories-st23">大須賀篤弘与卟啉论文册</a></li>
-        <li><a href="stories/index.html#stories-st24">宇根山健治的八十华诞贺信</a></li>
-      </ul>
+    <section id="a09-awards">
+      <h3 id="a09-awards-title"><a href="../achievements/citations/awards/index.html">科技奖励与荣誉</a></h3>
+      <p>据<a href="#a09-awards-sioc-profile">上海有机所院士简历</a>，陈庆云获省部级以上奖励 8 次，其中 3 次为国家级奖励。1982 年两项国家级奖励均排名第二，1989 年度国家自然科学奖二等奖排名第一。<a href="#a09-awards-hnu">湖南大学报道</a>对获奖次数及排名有不同记载。</p>
+      <p class="source-links">
+        <a id="a09-project-awards" href="../achievements/citations/awards/index.html#a09-project-awards">科研项目授奖</a>
+        <a id="a09-personal-awards" href="../achievements/citations/awards/index.html#a09-personal-awards">个人学术奖励</a>
+        <a id="a09-distinction-awards" href="../achievements/citations/awards/index.html#a09-distinction-awards">荣誉称号与院士当选</a>
+        <a id="a09-awards-records" href="../achievements/citations/awards/index.html#a09-awards-records">资料口径说明</a>
+        <a id="a09-commemorative-publication" href="../achievements/citations/publications/index.html#book-chen-qingyun-2025">2025 年《陈庆云传》出版记录</a>
+      </p>
     </section>
-  </div>
-  <p><a href="stories/index.html#story-index">查看全部故事目录 →</a></p>
-</nav>
-<section class="cq-display-references" id="public-references"><h2>参考资料</h2>
-<span id="a09-ai-collation" class="cq-display-alias" aria-hidden="true"></span>
-<details class="cq-journey-fold" id="a09-academic-archive">
-  <summary>论著目录与年度收录记录</summary>
-<p>《氟缘笃志：陈庆云传》的主要论著目录编至第 327 号，涵盖不同类型的文献和合作成果。327 是目录编号的末号。</p><p>据<a href="#a09-source-cq-h06">1989 年《人民日报》报道</a>，1987 年的科技论文索引收录陈庆云署名论文 9 篇。</p><p id="a09-sioc-lab-photo">上海有机所另保存了一张<a href="https://www.sioc.ac.cn/kxj/ml/cqy/sgjy/tnull_6866350.html">陈庆云在所内做实验的照片</a>，图注未注明拍摄年份。</p>
-</details>
-<details class="cq-journey-fold" id="a09-awards">
-  <summary><span id="a09-awards-title">奖励、荣誉与纪念出版</span></summary>
-<p>上海有机所院士简历记载，陈庆云获省部级以上奖励<strong>8次，含3项国家级奖励</strong>。陈庆云在 1982 年的两项国家级奖励中均排名第二，在 1989 年度国家自然科学奖二等奖项目中排名第一。1993年当选中国科学院院士。<a href="#a09-awards-sioc-profile">上海有机所院士简历</a></p>
-<p>现有资料可具名核对5项科研成果的7次授奖，其中F-53和单电子转移研究各获两项奖励。其余一次的项目和年份待档案对应。</p>
-<h3 id="a09-project-awards">科研项目获奖</h3>
-<div class="table-scroll" role="region" aria-labelledby="a09-project-awards" tabindex="0">
-<table>
-  <thead><tr><th scope="col">时间</th><th scope="col">项目和奖项</th><th scope="col">陈庆云的贡献及署名</th><th scope="col">记录出处</th></tr></thead>
-  <tbody>
-    <tr><th scope="row">1980年2月</th><td>新型制冷剂 F-502 组分 F-115 的合成<br>上海市重大科研成果奖三等奖</td><td>陈庆云主持。</td><td><a href="#a09-awards-biography">传记第55页图5-5、第116页年表</a> · <a href="../topics/refrigerants/index.html#a05-chronology">项目专题</a></td></tr>
-    <tr><th scope="row">1982年7月</th><td>有机氟化学和自由基化学的研究<br><strong>国家自然科学奖三等奖</strong></td><td>蒋锡夔主持，陈庆云排名第二。授奖公告依次列蒋锡夔、陈庆云等。</td><td><a href="#a09-awards-1982">授奖公告与传记第46页证书书影</a></td></tr>
-    <tr><th scope="row">1982年10月</th><td>抑铬雾剂F-53及其制备<br><strong>国家发明奖三等奖</strong><br>上海市重大科研成果奖一等奖</td><td>陈庆云所在研究组与工厂协作研制。国家发明奖证书发明者栏署上海有机所黄维垣等。上海有机所院士简历记陈庆云排名第二。</td><td><a href="#a09-awards-sioc-profile">上海有机所院士简历</a> · <a href="../topics/f53/index.html#a04-awards">两项奖励与合作署名</a></td></tr>
-    <tr><th scope="row">1986年12月</th><td>全氟和多氟烷基磺酸<br>中国科学院科学技术进步奖三等奖</td><td>陈庆云主持。</td><td><a href="#a09-awards-biography">传记第63页图6-1、第117页年表</a> · <a href="../topics/perfluorosulfonates/index.html#record-sulfonate-cleavage">相关研究</a></td></tr>
-    <tr><th scope="row">1988年度</th><td>氟化学中单电子转移反应的研究<br>中国科学院科学技术进步奖二等奖</td><td>院级名录列完成单位为上海有机所。陈庆云主持同名研究，见传记所载国家奖项目。</td><td><a href="https://files.sciengine.com/pdfs/1000-3045/C63B4CCD307F45AB89ECF51EE36AC70D.pdf#page=7">《中国科学院院刊》第64页</a></td></tr>
-    <tr><th scope="row">1989年度</th><td>氟化学中单电子转移反应的研究<br><strong>国家自然科学奖二等奖</strong></td><td>陈庆云主持，排名第一。传记年表在1990年8月条目记载这项1989年度奖。</td><td><a href="../topics/single-electron-transfer/index.html#a07-awards">项目与获奖记录</a> · <a href="#a09-awards-sioc-profile">上海有机所院士简历</a></td></tr>
-  </tbody>
-</table>
-</div>
-<h3 id="a09-personal-awards">个人学术奖励</h3>
-<div class="table-scroll" role="region" aria-labelledby="a09-personal-awards" tabindex="0">
-<table>
-  <thead><tr><th scope="col">时间</th><th scope="col">奖项</th><th scope="col">记录出处</th></tr></thead>
-  <tbody>
-    <tr><th scope="row">2004年度</th><td>何梁何利基金科学与技术进步奖（化学奖）</td><td><a href="#a09-awards-hlhl">基金获奖名录</a></td></tr>
-    <tr><th scope="row">2012年10月</th><td>首届中国化学会黄维垣氟化学奖</td><td>第十二届全国氟化学会议开幕式颁发。<a href="#a09-awards-huang">上海有机所颁奖报道</a></td></tr>
-  </tbody>
-</table>
-</div>
-<h3 id="a09-distinction-awards">荣誉称号与院士当选</h3>
-<div class="table-scroll" role="region" aria-labelledby="a09-distinction-awards" tabindex="0">
-<table>
-  <thead><tr><th scope="col">时间</th><th scope="col">荣誉</th><th scope="col">记录出处</th></tr></thead>
-  <tbody>
-    <tr><th scope="row">1991年</th><td>上海市优秀共产党员</td><td><a href="#a09-awards-biography">传记第119页年表</a></td></tr>
-    <tr><th scope="row">1993年11月</th><td>当选中国科学院院士（学部委员）</td><td><a href="#a09-awards-biography">传记第119页年表</a> · <a href="#a09-awards-casad">中国科学院学部介绍</a></td></tr>
-    <tr><th scope="row">1994年5月</th><td>上海市劳动模范</td><td><a href="#a09-awards-biography">传记第119页年表</a></td></tr>
-    <tr><th scope="row">年份未载</th><td>中国科学院先进工作者、中国科学院优秀研究生导师</td><td><a href="#a09-awards-sioc">上海有机所生平</a></td></tr>
-  </tbody>
-</table>
-</div>
-<h3 id="a09-awards-records">资料说明</h3>
-<p>三项国家级奖励及个人排名按上海有机所院士简历列示。<a href="#a09-awards-hnu">湖南大学2008年报道</a>记国家自然科学奖三等奖三次，并将国家发明奖三等奖的个人排名列为第一。两份材料的记载有差异。<a href="#a09-awards-1982">1982年国家自然科学奖授奖公告</a>另列有参与者姓名及顺序。表中传记页码为书内印刷页码。</p>
-<h3 id="a09-commemorative-publication">主题出版与纪念</h3>
-<p>2025年，中国科学技术出版社出版朱晶所著<a href="../achievements/citations/publications/index.html#book-chen-qingyun-2025">《陈庆云传》</a>，收入「中国因他们而改变」科学家系列丛书第一辑。</p>
-<nav class="cq-journey-nav" aria-label="获奖与荣誉阅读导航"><a href="../achievements/citations/awards/index.html">科技奖励与荣誉</a><a href="../index.html#achievements-honors-impact">返回成就荣誉与学术回响</a><a href="#a09-service">查看学科服务与交流</a></nav>
-</details>
-<details class="cq-journey-fold" id="people-sources">
-  <summary>传记、访谈与原始文献</summary>
+    <section id="people-sources">
+      <h3>传记、访谈与原始文献</h3>
 <span id="a09-deep-reading-sources" class="cq-display-alias"></span><span id="a09-study-sources" class="cq-display-alias"></span><span id="refs" class="cq-display-alias"></span><ol><li id="a09-awards-biography"><span id="a09-study-source-heritage-s01" class="cq-display-alias"></span><span id="a09-deep-reading-source-heritage-s01" class="cq-display-alias"></span><span id="a09-source-heritage-s01" class="cq-display-alias"></span>朱晶、刘超：《氟缘笃志：陈庆云传》。中国科学技术出版社，2024年6月第1版。ISBN 978-7-5236-0741-1。
   <p id="bio-mentors"><strong>师承</strong>　第 15–17 页记曾昭抡、邢其毅授课和课后答疑，第 25–30 页记甘巴里扬与克鲁扬茨的指导。第 30 页记实验台上放玻璃瓶一事。</p>
   <p id="bio-choice"><strong>自主选题</strong>　第 91 页注③，杨国英谈提出新想法时得到的鼓励。第 92 页注①，刘超回忆与陈先生商量后查阅文献、选择含氟卟啉课题的经过。</p>
@@ -390,14 +350,14 @@ header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 
 <li id="a09-awards-1982">国家科委自然科学奖励委员会第一号公告。《人民日报》1982年11月2日第4版，三等奖「有机氟化学和自由基化学的研究」条。<a href="https://cn.govopendata.com/renminribao/1982/11/02/4/">公告的公开转录</a>。传记第46页图4-4及第116页年表也载该项获奖。</li>
 <li id="a09-awards-hlhl">何梁何利基金。<a href="https://xxgk.nwnu.edu.cn/_upload/article/files/2b/0e/5cabc16e420bac37193c730296b0/d7368689-b8ea-468b-a966-8651ff5041db.pdf#page=43">2004年度获奖人员名单</a>，印刷第32页（西北师范大学公开存档PDF第43页），化学奖陈庆云条。另见<a href="#a09-source-heritage-s09">上海有机所八十华诞报道</a>及传记第120页年表。</li>
 <li id="a09-awards-huang">中国科学院上海有机化学研究所。<a href="https://sioc.cas.cn/xwzx/tpxw/201210/t20121018_3660697.html">陈庆云院士获首届“中国化学会黄维垣氟化学奖”</a>，2012年10月18日。传记第73页图6-6与第121页年表亦载。</li>
-<li><span id="a09-source-heritage-s08" class="cq-display-alias"></span>中国科学院上海有机化学研究所：<a href="https://sioc.cas.cn/dncqy/sptj/#:~:text=1985年与研究生讨论工作的照片">生平图集 · 1985 年与研究生讨论工作</a>。照片记录师生讨论的场景，谱图训练见传记第 111 页。</li><li><span id="a09-source-heritage-s09" class="cq-display-alias"></span>中国科学院上海有机化学研究所：<a href="https://sioc.cas.cn/cxwh/whhd/200902/t20090220_1747976.html">有机所庆贺陈庆云院士八十华诞</a>，2009年2月20日。</li><li id="a09-cjc-2009"><em>Chinese Journal of Chemistry</em>，2009，27(1)。<a href="https://onlinelibrary.wiley.com/toc/16147065/2009/27/1">当期目录</a>。目录和下列两篇文章的 Wiley 入口可能要求浏览器验证。</li><li id="a09-cjc-preface-2009">肖吉昌。<a href="https://onlinelibrary.wiley.com/doi/10.1002/cjoc.200990035">Preface – Professor Qingyun Chen</a>。该期人物序言，2009年2月17日上线。<a href="https://api.crossref.org/works/10.1002/cjoc.200990035">Crossref 题录</a>。</li><li id="a09-cjc-dedication-2009">Xuyi Yue、Xiaolong Qiu、Fengling Qing。<a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/cjoc.200990007">Metal-mediated gem-Difluoroallylation of N-Acylhydrazones: Highly Efficient Synthesis of α,α-Difluorohomoallylic Amines</a>。<em>Chinese Journal of Chemistry</em>，2009，27(1)：141–150。原刊题名旁的 † 注明献给陈庆云八十华诞。<a href="https://api.crossref.org/works/10.1002/cjoc.200990007">Crossref 题录</a>仅供核对作者和卷页。</li><li id="a09-chem-2024">刘超、郭勇、肖吉昌。<em lang="en">The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry</em>。《Chem》，2024，10(1)：7–18。DOI 10.1016/j.chempr.2023.12.002。图书馆摘要可直接阅读。F-53 及后续试剂见出版商预览中介绍抑铬雾剂研制的小节。全文尚未核实可直达。<a href="https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html#:~:text=The%20legacy%20of%20Prof." target="_blank" rel="noopener noreferrer">上海有机所图书馆摘要</a> · <a href="https://www.sciencedirect.com/science/article/pii/S2451929423005739" target="_blank" rel="noopener noreferrer">出版商入口（可能需验证）</a></li><li id="a09-source-cen2006">Ann M. Thayer。<em lang="en">Fabulous Fluorine</em>。<em lang="en">Chemical &amp; Engineering News</em>，2006年6月5日，84(23)：15–24。<a href="https://pubsapp.acs.org/email/cen/html/060606071341.html#:~:text=developed%20by%20Qing%2Dyun%20Chen%20at%20SIOC" target="_blank" rel="noopener noreferrer">C&amp;EN 原报道（定位陈庆云段落）</a> · <a href="https://doi.org/10.1021/cen-v084n023.p015" target="_blank" rel="noopener noreferrer">DOI 入口（可能需验证）</a> · <a href="https://api.crossref.org/works/10.1021/cen-v084n023.p015">Crossref 题录</a>。</li><li id="a09-molecules-2006"><em>Molecules</em>。<a href="https://www.mdpi.org/molecules/editors-2006.htm#advisors">Editors and Editorial Board of Molecules (up to end 2006)</a>，顾问编委（Advisory Board）一栏 Qing-Yun Chen 条目。1997年的任职记录见<a href="#bio-journals">传记第119页年表</a>。</li><li id="a09-iupac-records">IUPAC 有机化学命名委员会中国国家代表。<a href="https://iupac.qmul.ac.uk/BlueBook/P0.html#:~:text=Q.-Y.%20Chen%20%28China%201991%2D2001%29">IUPAC《蓝皮书》委员会名录</a>在国家代表栏列 Q.-Y. Chen（中国），任期为1991–2001年，<a href="https://publications.iupac.org/divisions/III/members00.html">IUPAC 2000–2001届名册（III.1，可能需浏览器验证）</a>列1992–2001年，<a href="#a09-source-heritage-s09">上海有机所2009年回顾</a>列1991–1998年。委员会对修订工作的指导见《蓝皮书》2013 年版前言。</li><li id="a09-source-yjhx-2009">《有机化学》编辑部。<a href="https://sioc.cas.cn/kxj/ml/cqy/xsff/201608/t20160826_6866370.html">《恭贺陈庆云院士八十华诞》</a>，2009年。上海有机所保存的<a href="https://sioc.cas.cn/kxj/ml/cqy/xsff/201608/W020230825543094630525.jpg">贺文扫描件</a>倒数第二段记载该刊于 1999 年被 SCI-E 收录。</li><li><span id="a09-source-heritage-s10" class="cq-display-alias"></span>中国科学院上海有机化学研究所：<a href="https://sioc.cas.cn/xwzx/tpxw/201901/t20190128_5236051.html">上海有机所举办陈庆云院士九十华诞学术报告会</a>，2019年1月28日。</li><li><span id="a09-source-cq-h06" class="cq-display-alias"></span>新华社：<a href="https://cn.govopendata.com/renminribao/1989/02/11/3/">国内科技论文谁家最多</a>。1989，人民日报，1989-02-11，第 3 版。</li><li><span id="a09-deep-reading-source-cq-r10" class="cq-display-alias"></span>Chao Liu、Dong-Mei Shen、Qing-Yun Chen：<a href="https://pubs.acs.org/doi/10.1021/ja070855c">Synthesis and Reactions of 20 π-Electron β-Tetrakis(trifluoromethyl)-meso-tetraphenylporphyrins</a>。2007，J. Am. Chem. Soc. 129(18),5814–5815。 DOI 10.1021/ja070855c。支持信息S1–S2记载作者、起始卟啉文献与还原实验。</li><li>Chao Liu、Qing-Yun Chen：<a href="https://doi.org/10.1002/ejoc.200500027">Fluoroalkylation of Porphyrins: A Facile Synthesis of Trifluoromethylated Porphyrins by a Palladium-Catalyzed Cross-Coupling Reaction</a>。2005，European Journal of Organic Chemistry 2005(17), 3680–3686。 DOI 10.1002/ejoc.200500027。</li></ol>
-</details>
-</section>
+<li><span id="a09-source-heritage-s08" class="cq-display-alias"></span>中国科学院上海有机化学研究所：<a href="https://sioc.cas.cn/dncqy/sptj/#:~:text=1985年与研究生讨论工作的照片">生平图集 · 1985 年与研究生讨论工作</a>。照片记录师生讨论的场景，谱图训练见传记第 111 页。</li><li><span id="a09-source-heritage-s09" class="cq-display-alias"></span>中国科学院上海有机化学研究所：<a href="https://sioc.cas.cn/cxwh/whhd/200902/t20090220_1747976.html">有机所庆贺陈庆云院士八十华诞</a>，2009年2月20日。</li><li id="a09-cjc-2009"><em>Chinese Journal of Chemistry</em>，2009，27(1)。<a href="https://onlinelibrary.wiley.com/toc/16147065/2009/27/1">当期目录</a>。目录和下列两篇文章的 Wiley 入口可能要求浏览器验证。</li><li id="a09-cjc-preface-2009">肖吉昌。<a href="https://onlinelibrary.wiley.com/doi/10.1002/cjoc.200990035">Preface – Professor Qingyun Chen</a>。该期人物序言，2009年2月17日上线。<a href="https://api.crossref.org/works/10.1002/cjoc.200990035">Crossref 题录</a>。</li><li id="a09-cjc-dedication-2009">Xuyi Yue、Xiaolong Qiu、Fengling Qing。<a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/cjoc.200990007">Metal-mediated gem-Difluoroallylation of N-Acylhydrazones: Highly Efficient Synthesis of α,α-Difluorohomoallylic Amines</a>。<em>Chinese Journal of Chemistry</em>，2009，27(1)：141–150。原刊题名旁的 † 注明献给陈庆云八十华诞。<a href="https://api.crossref.org/works/10.1002/cjoc.200990007">Crossref 题录</a>仅供核对作者和卷页。</li><li id="a09-chem-2024">刘超、郭勇、肖吉昌。<em lang="en">The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry</em>。《Chem》，2024，10(1)：7–18。DOI 10.1016/j.chempr.2023.12.002。图书馆摘要可直接阅读。F-53 及后续试剂见出版商预览中介绍抑铬雾剂研制的小节。全文尚未核实可直达。<a href="https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html#:~:text=The%20legacy%20of%20Prof." target="_blank" rel="noopener noreferrer">上海有机所图书馆摘要</a> · <a href="https://www.sciencedirect.com/science/article/pii/S2451929423005739" target="_blank" rel="noopener noreferrer">出版商入口（可能需验证）</a></li><li id="a09-source-cen2006">Ann M. Thayer。<em lang="en">Fabulous Fluorine</em>。<em lang="en">Chemical &amp; Engineering News</em>，2006年6月5日，84(23)：15–24。<a href="https://pubsapp.acs.org/email/cen/html/060606071341.html#:~:text=developed%20by%20Qing%2Dyun%20Chen%20at%20SIOC" target="_blank" rel="noopener noreferrer">C&amp;EN 原报道（定位陈庆云段落）</a> · <a href="https://doi.org/10.1021/cen-v084n023.p015" target="_blank" rel="noopener noreferrer">DOI 入口（可能需验证）</a> · <a href="https://api.crossref.org/works/10.1021/cen-v084n023.p015">Crossref 题录</a>。</li><li id="a09-molecules-2006"><em>Molecules</em>。<a href="https://www.mdpi.org/molecules/editors-2006.htm#advisors">Editors and Editorial Board of Molecules (up to end 2006)</a>，顾问编委（Advisory Board）一栏 Qing-Yun Chen 条目。1997年的任职记录见<a href="#bio-journals">传记第119页年表</a>。</li><li id="a09-iupac-records">IUPAC 有机化学命名委员会中国国家代表。<a href="https://iupac.qmul.ac.uk/BlueBook/P0.html#:~:text=Q.-Y.%20Chen%20%28China%201991%2D2001%29">IUPAC《蓝皮书》委员会名录</a>在国家代表栏列 Q.-Y. Chen（中国），任期为1991–2001年，<a href="https://publications.iupac.org/divisions/III/members00.html">IUPAC 2000–2001届名册（III.1，可能需浏览器验证）</a>列1992–2001年，<a href="#a09-source-heritage-s09">上海有机所2009年回顾</a>列1991–1998年。委员会对修订工作的指导见《蓝皮书》2013 年版前言。</li><li id="a09-source-yjhx-2009">《有机化学》编辑部。<a href="https://sioc.cas.cn/kxj/ml/cqy/xsff/201608/t20160826_6866370.html">《恭贺陈庆云院士八十华诞》</a>，2009年。上海有机所保存的<a href="https://sioc.cas.cn/kxj/ml/cqy/xsff/201608/W020230825543094630525.jpg">贺文扫描件</a>倒数第二段记载该刊于 1999 年被 SCI-E 收录。</li><li><span id="a09-source-heritage-s10" class="cq-display-alias"></span>中国科学院上海有机化学研究所：<a href="https://sioc.cas.cn/xwzx/tpxw/201901/t20190128_5236051.html">上海有机所举办陈庆云院士九十华诞学术报告会</a>，2019年1月28日。</li><li><span id="a09-source-cq-h06" class="cq-display-alias"></span>新华社：<a href="https://cn.govopendata.com/renminribao/1989/02/11/3/">国内科技论文谁家最多</a>。1989，人民日报，1989-02-11，第 3 版。</li><li><span id="a09-deep-reading-source-cq-r10" class="cq-display-alias"></span>Chao Liu、Dong-Mei Shen、Qing-Yun Chen：<a href="https://pubs.acs.org/doi/10.1021/ja070855c">Synthesis and Reactions of 20 π-Electron β-Tetrakis(trifluoromethyl)-meso-tetraphenylporphyrins</a>。2007，J. Am. Chem. Soc. 129(18),5814–5815。 DOI 10.1021/ja070855c。支持信息S1–S2记载作者、起始卟啉文献与还原实验。</li><li>Chao Liu、Qing-Yun Chen：<a href="https://doi.org/10.1002/ejoc.200500027">Fluoroalkylation of Porphyrins: A Facile Synthesis of Trifluoromethylated Porphyrins by a Palladium-Catalyzed Cross-Coupling Reaction</a>。2005，European Journal of Organic Chemistry 2005(17), 3680–3686。 DOI 10.1002/ejoc.200500027。</li><li id="a09-sioc-lab-photo">上海有机所另保存了一张<a href="https://www.sioc.ac.cn/kxj/ml/cqy/sgjy/tnull_6866350.html">陈庆云在所内做实验的照片</a>，图注未注明拍摄年份。</li></ol>
+    </section>
+  </details>
 <nav class="cq-journey-nav people-footer-nav" aria-label="页末阅读导航">
   <a href="#top">返回本页页首</a>
   <a href="../index.html#people">返回生平与研究历程</a>
   <a href="../index.html#achievement-lines-preview">返回完整科研脉络</a>
-  <a href="stories/index.html#story-index">人物与合作的故事</a>
+  <span id="a09-people"><span id="a09-people-caption"><a id="a09-story-links" href="stories/index.html#story-index"><span id="people-story-groups-title">人物与合作的故事</span></a></span></span>
 </nav>
 </div>
 </div>
@@ -418,23 +378,37 @@ header .cq-reader-nav a, .people-footer-nav a { padding: .24rem .55rem; border: 
   const groups = document.querySelectorAll("[data-people-group]");
   const records = document.querySelectorAll("[data-people-group] .records > li");
   const count = document.getElementById("filter-count");
+  const headings = Array.from(groups, group => {
+    const heading = group.querySelector("h2");
+    const label = heading.textContent;
+    const number = document.createElement("span");
+    number.className = "group-count";
+    return {group, heading, label, number};
+  });
   function selectTopic(topic) {
+    const selected = filters.querySelector('[data-filter="' + topic + '"]').textContent;
     let visible = 0;
     for (const record of records) {
       record.hidden = topic !== "all" && record.dataset.kind !== topic;
       if (!record.hidden) visible++;
     }
-    for (const group of groups) {
-      group.hidden = !group.querySelector(".records > li:not([hidden])");
+    for (const {group, heading, label, number} of headings) {
+      const total = group.querySelectorAll(".records > li:not([hidden])").length;
+      group.hidden = total === 0;
+      if (total) {
+        number.textContent = total + " 条";
+        heading.replaceChildren(topic === "all" ? label : selected, number);
+      }
     }
     for (const button of buttons) {
       button.setAttribute("aria-pressed", String(button.dataset.filter === topic));
     }
-    count.textContent = topic === "all" ? "" : "显示 " + visible + " 条纪事。";
+    count.textContent = selected + "，共 " + visible + " 条";
   }
   for (const button of buttons) {
     button.addEventListener("click", () => selectTopic(button.dataset.filter));
   }
+  selectTopic("all");
   filters.hidden = false;
 
   function revealTarget() {

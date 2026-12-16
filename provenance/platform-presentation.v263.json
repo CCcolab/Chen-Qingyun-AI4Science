@@ -1,0 +1,313 @@
+{
+  "schema_version": "263.0",
+  "presentation_id": "PLATFORM-MENTORSHIP-NAVIGATION-20261216-v263",
+  "publication_kind": "mentorship_navigation",
+  "previous_presentation_commit": "6cc2ca7fdc8269429226d335b68f7c2bcc3c81bc",
+  "changed_html_paths": [
+    "people/index.html",
+    "people/stories/index.html",
+    "topics/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v262.json",
+    "sha256": "37bc28146f3851dae09b7a46c84bef44e89a41ad674a5a89bfcb3f0558ff5e27",
+    "presentation_id": "PLATFORM-BIOGRAPHY-AWARD-LINKS-20261216-v262"
+  },
+  "change_reason": "删去不完整的人物名单与重复的故事、奖项列表，合并年表和出处，分类标题和计数随筛选同步。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "e49bea5414d5aad69e49572de053ed0edf9bc3b1fc722c00cd76454389c422c3",
+      "old_bytes": 67448,
+      "new_sha256": "c37bb4bee4d26b9b22a09b23d9d13268235de0ad512f04ea0aa200364c34e833",
+      "new_bytes": 60978,
+      "edits": [
+        {
+          "old_offset": 7063,
+          "replacement": 0
+        },
+        {
+          "old_offset": 7445,
+          "replacement": 1
+        },
+        {
+          "old_offset": 8070,
+          "replacement": 2
+        },
+        {
+          "old_offset": 8578,
+          "replacement": 3
+        },
+        {
+          "old_offset": 11437,
+          "replacement": 4
+        },
+        {
+          "old_offset": 16861,
+          "replacement": 5
+        },
+        {
+          "old_offset": 17056,
+          "replacement": 6
+        },
+        {
+          "old_offset": 17869,
+          "replacement": 7
+        },
+        {
+          "old_offset": 25978,
+          "replacement": 8
+        },
+        {
+          "old_offset": 26990,
+          "replacement": 9
+        },
+        {
+          "old_offset": 32052,
+          "replacement": 10
+        },
+        {
+          "old_offset": 35911,
+          "replacement": 11
+        },
+        {
+          "old_offset": 39721,
+          "replacement": 12
+        },
+        {
+          "old_offset": 41892,
+          "replacement": 13
+        },
+        {
+          "old_offset": 42288,
+          "replacement": 14
+        },
+        {
+          "old_offset": 42680,
+          "replacement": 15
+        },
+        {
+          "old_offset": 64304,
+          "replacement": 16
+        },
+        {
+          "old_offset": 64599,
+          "replacement": 17
+        },
+        {
+          "old_offset": 65606,
+          "replacement": 18
+        },
+        {
+          "old_offset": 65638,
+          "replacement": 19
+        },
+        {
+          "old_offset": 65825,
+          "replacement": 20
+        },
+        {
+          "old_offset": 66074,
+          "replacement": 21
+        },
+        {
+          "old_offset": 66258,
+          "replacement": 22
+        }
+      ]
+    },
+    {
+      "path": "site/people/stories/index.html",
+      "old_sha256": "588f416a9985fa79ba003ba812cf139806086a404c2d92d1cfeeb588e4245058",
+      "old_bytes": 29021,
+      "new_sha256": "208225e8c5b7a89b8380ace78f2d3a70ee0cef0404b77cdac6ec1caaf48c0ab2",
+      "new_bytes": 28844,
+      "edits": [
+        {
+          "old_offset": 8454,
+          "replacement": 23
+        },
+        {
+          "old_offset": 9550,
+          "replacement": 24
+        },
+        {
+          "old_offset": 16550,
+          "replacement": 25
+        },
+        {
+          "old_offset": 21467,
+          "replacement": 26
+        },
+        {
+          "old_offset": 28698,
+          "replacement": 27
+        }
+      ]
+    },
+    {
+      "path": "site/topics/index.html",
+      "old_sha256": "215870c4c3df9f1b4018c0d91723234112502358c9a448fa6e4fa10270f6e15e",
+      "old_bytes": 9438,
+      "new_sha256": "1971e86cfe5bd0a3e559b0d7bc3d9d9a16e0f5f14f03dfe927aa19120d00de33",
+      "new_bytes": 9356,
+      "edits": [
+        {
+          "old_offset": 9151,
+          "replacement": 28
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "ff928789a7008bcf47e04397976aae1861daa3e9531034a250a769a51f4bf607",
+      "old_bytes": 38609,
+      "new_sha256": "ff15b081296d71b67c90810efc711855f762464b93a4917d2ca1e1ac21e1d8d4",
+      "new_bytes": 38755,
+      "edits": [
+        {
+          "old_offset": 13927,
+          "replacement": 29
+        },
+        {
+          "old_offset": 33625,
+          "replacement": 30
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": ":is(#a09-people, #a09-timeline) table { min-width: 0; table-layout: fixed; }\n  :is(#a09-people, #a09-timeline) :is(th, td) { padding: .5rem; overflow-wrap: anywhere; }\n  :is(#a09-people, #a09-timeline)",
+      "new": "#a09-timeline table { min-width: 0; table-layout: fixed; }\n  #a09-timeline :is(th, td) { padding: .5rem; overflow-wrap: anywhere; }\n  #a09-timeline"
+    },
+    {
+      "old": "#filter-count:empty { margin: 0; }\n#people-archive [data-people-group], #a09-story-links { margin-block: 1.35rem 1rem; ",
+      "new": ".filters[hidden] { display: none; }\n#people-archive .filters button { min-height: 44px; }\n#people-archive #filter-count {\n  position: absolute;\n  width: 1px;\n  height: 1px;\n  overflow: hidden;\n  clip-path: inset(50%);\n  white-space: nowrap;\n  margin: 0;\n}\n#people-archive [data-people-group] { margin: 1rem 0; }\n#people-archive [data-people-group] > h2 {\n  display: flex;\n  gap: .6rem;\n  align-items: baseline;\n  flex-wrap: wrap;\n}\n#people-archive .group-count {\n  font-size: var(--archive-small-size);\n  color: var(--muted);\n  font-weight: 500;\n  white-space: nowrap;\n"
+    },
+    {
+      "old": "#people-archive .people-story-card { border-left: .2rem solid var(--green); background: var(--wash); padding: .8rem 1rem; }\n#people-archive .people-story-grid { margin-bottom: .65rem; }\n#people-archive .people-story-card h3 { font-size: var(--archive-card-size); }\n#people-archive .people-story-card li + li { margin-top: .3rem; }\n",
+      "new": ""
+    },
+    {
+      "old": "ublic-references { margin-top: 1.25rem; padding-top: 1rem",
+      "new": "eople-archive #public-references { margin-top: 1.1rem; }\n#public-references > nav { margin: .45rem 0 1rem; }\n#public-references h3 { margin: 1rem 0 .45rem; }\n#public-references section, #public-references a[id] { scroll-margin-top: 1rem; }\n#public-references :is(section, a[id]):target { outline: 2px solid var(--green); outline-offset: 3px; }\n#public-references .cq-display-table { margin: .5rem 0"
+    },
+    {
+      "old": "#a09-story-links\">人物",
+      "new": "stories/index.html#story-index\">人物与合作的"
+    },
+    {
+      "old": "class=\"muted\" role=\"status",
+      "new": "role=\"status\" aria-atomic=\"true"
+    },
+    {
+      "old": "育人",
+      "new": "人才培养"
+    },
+    {
+      "old": "",
+      "new": "stories/index.html#stories-st18\">论文署名的选择</a><a href=\""
+    },
+    {
+      "old": "与交流",
+      "new": "、交流与纪念"
+    },
+    {
+      "old": "a href=\"#a09-people\">学生、同事与合作者</a><",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "stories/index.html#stories-st21\">向杜邦同行请教制冷剂工艺</a><a href=\""
+    },
+    {
+      "old": "class=\"cq-journey-fold\" id=\"a09-timeline\">\n  <summary>学科服务与交流年表</summary>\n<div class=\"cq-display-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a09-timeline-caption\"><table><caption id=\"a09-timeline-caption\">学科服务与交流节点",
+      "new": "id=\"public-references\" class=\"cq-journey-fold\">\n    <summary>年表与参考资料</summary>\n    <span id=\"a09-ai-collation\" class=\"cq-display-alias\" aria-hidden=\"true\"></span>\n    <nav class=\"source-links\" aria-label=\"资料索引\">\n      <a href=\"#a09-timeline\">学科服务年表</a>\n      <a href=\"#a09-academic-archive\">论著目录</a>\n      <a href=\"#a09-awards\">奖励与出版</a>\n      <a href=\"#people-sources\">传记、访谈与原始文献</a>\n    </nav>\n    <section id=\"a09-timeline\">\n<div class=\"cq-display-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a09-timeline-caption\"><table><caption id=\"a09-timeline-caption\">学科服务与交流年表"
+    },
+    {
+      "old": "</details>\n  <details class=\"cq-journey-fold\" id=\"a09-people\">\n  <summary>学生、同事与合作者</summary>\n<div class=\"cq-display-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a09-people-caption\"><table><caption id=\"a09-people-caption\">各处史料所记的人物与经历</caption><thead><tr><th scope=\"col\">人物或群体</th><th scope=\"col\">所述角色与贡献</th></tr></thead><tbody><tr><th scope=\"row\">陈庆云</th><td>指导学生选题、解释数据、独立写作。</td></tr><tr><th scope=\"row\">刘超</th><td>选定含氟卟啉课题，回忆陈庆云与他共同学习以及组内高年级带新生的经历。</td></tr><tr><th scope=\"row\">郭勇</th><td>回忆独立研究和论文写作训练。</td></tr><tr><th scope=\"row\">郭彩云</th><td>回忆组会交流与出国前的指导。</td></tr><tr><th scope=\"row\">杨国英</th><td>2019 年在九十华诞学术报告会上代表学生发言。</td></tr><tr><th scope=\"row\">郭灿城</th><td>湖南大学卟啉方向的合作学者。</td></tr><tr><th scope=\"row\">胡金波</th><td>上海有机所同事，回忆陈庆云对研究方向和人才培养的长期规划。</td></tr><tr><th scope=\"row\">黄维垣、冯允恭</th><td>1979年共同出访参会的同仁。</td></tr><tr><th scope=\"row\">Dolbier、肖吉昌、吴生文</th><td>2019 年九十华诞学术报告会的报告人。</td></tr><tr><th scope=\"row\">高年级研究生与同组同学</th><td>参与带新生、传递实验经验及相互帮助，作为培养过程中的共同参与者。</td></tr></tbody></table></div>\n</details>\n  <nav id=\"a09-story-links\" aria-labelledby=\"people-story-groups-title\">\n  <h2 id=\"people-story-groups-title\">人物与合作故事选读</h2>\n  <div class=\"people-story-grid\">\n    <section class=\"people-story-card\">\n      <h3>师承与育人</h3>\n      <ul>\n        <li><a href=\"stories/index.html#stories-st18\">一次校样中的署名选择</a></li>\n        <li><a href=\"stories/index.html#stories-st19\">丹娘的帮助与陈庆云的回馈</a></li>\n        <li><a href=\"stories/index.html#stories-st22\">伯顿来信谈学生的研究训练</a></li>\n      </ul>\n",
+      "new": ""
+    },
+    {
+      "old": "class=\"people-story-card\">\n      <h3>合作攻关</h3>\n      <ul>\n        <li><a href=\"stories/index.html#stories-st03\">与顾子恺共同试制 F-53</a></li>\n        <li><a href=\"stories/index.html#stories-st10\">冷冻机油与冰箱整机试用</a></li>\n        <li><a href=\"stories/index.html#stories-st25\">与企业合作转化含氟副产物</a></li>\n      </ul",
+      "new": "id=\"a09-academic-archive\">\n      <h3>论著目录与年度收录记录</h3>\n      <p><a href=\"#a09-awards-biography\">《氟缘笃志：陈庆云传》</a>的主要论著目录包括多种文献和合作成果，末条编号为 327。据<a href=\"#a09-source-cq-h06\">1989 年《人民日报》报道</a>，1987 年的科技论文索引收录了陈庆云署名的论文 9 篇。</p"
+    },
+    {
+      "old": "class=\"people-story-card\">\n      <h3>国际交流</h3>\n      <ul>\n        <li><a href=\"stories/index.html#stories-st21\">向杜邦同行请教制冷剂工艺</a></li>\n        <li><a href=\"stories/index.html#stories-st23\">大須賀篤弘与卟啉论文册</a></li>\n        <li><a href=\"stories/index.html#stories-st24\">宇根山健治的八十华诞贺信</a></li>\n      </ul",
+      "new": "id=\"a09-awards\">\n      <h3 id=\"a09-awards-title\"><a href=\"../achievements/citations/awards/index.html\">科技奖励与荣誉</a></h3>\n      <p>据<a href=\"#a09-awards-sioc-profile\">上海有机所院士简历</a>，陈庆云获省部级以上奖励 8 次，其中 3 次为国家级奖励。1982 年两项国家级奖励均排名第二，1989 年度国家自然科学奖二等奖排名第一。<a href=\"#a09-awards-hnu\">湖南大学报道</a>对获奖次数及排名有不同记载。</p>\n      <p class=\"source-links\">\n        <a id=\"a09-project-awards\" href=\"../achievements/citations/awards/index.html#a09-project-awards\">科研项目授奖</a>\n        <a id=\"a09-personal-awards\" href=\"../achievements/citations/awards/index.html#a09-personal-awards\">个人学术奖励</a>\n        <a id=\"a09-distinction-awards\" href=\"../achievements/citations/awards/index.html#a09-distinction-awards\">荣誉称号与院士当选</a>\n        <a id=\"a09-awards-records\" href=\"../achievements/citations/awards/index.html#a09-awards-records\">资料口径说明</a>\n        <a id=\"a09-commemorative-publication\" href=\"../achievements/citations/publications/index.html#book-chen-qingyun-2025\">2025 年《陈庆云传》出版记录</a>\n      </p"
+    },
+    {
+      "old": "</div>\n  <p><a href=\"stories/index.html#story-index\">查看全部故事目录 →</a></p>\n</nav>\n<section class=\"cq-display-references\" id=\"public-references\"><h2>参考资料</h2>\n<span id=\"a09-ai-collation\" class=\"cq-display-alias\" aria-hidden=\"true\"></span>\n<details class=\"cq-journey-fold\" id=\"a09-academic-archive\">\n  <summary>论著目录与年度收录记录</summary>\n<p>《氟缘笃志：陈庆云传》的主要论著目录编至第 327 号，涵盖不同类型的文献和合作成果。327 是目录编号的末号。</p><p>据<a href=\"#a09-source-cq-h06\">1989 年《人民日报》报道</a>，1987 年的科技论文索引收录陈庆云署名论文 9 篇。</p><p id=\"a09-sioc-lab-photo\">上海有机所另保存了一张<a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/sgjy/tnull_6866350.html\">陈庆云在所内做实验的照片</a>，图注未注明拍摄年份。</p>\n</details>\n<details class=\"cq-journey-fold\" id=\"a09-awards\">\n  <summary><span id=\"a09-awards-title\">奖励、荣誉与纪念出版</span></summary>\n<p>上海有机所院士简历记载，陈庆云获省部级以上奖励<strong>8次，含3项国家级奖励</strong>。陈庆云在 1982 年的两项国家级奖励中均排名第二，在 1989 年度国家自然科学奖二等奖项目中排名第一。1993年当选中国科学院院士。<a href=\"#a09-awards-sioc-profile\">上海有机所院士简历</a></p>\n<p>现有资料可具名核对5项科研成果的7次授奖，其中F-53和单电子转移研究各获两项奖励。其余一次的项目和年份待档案对应。</p>\n<h3 id=\"a09-project-awards\">科研项目获奖</h3>\n<div class=\"table-scroll\" role=\"region\" aria-labelledby=\"a09-project-awards\" tabindex=\"0\">\n<table>\n  <thead><tr><th scope=\"col\">时间</th><th scope=\"col\">项目和奖项</th><th scope=\"col\">陈庆云的贡献及署名</th><th scope=\"col\">记录出处</th></tr></thead>\n  <tbody>\n    <tr><th scope=\"row\">1980年2月</th><td>新型制冷剂 F-502 组分 F-115 的合成<br>上海市重大科研成果奖三等奖</td><td>陈庆云主持。</td><td><a href=\"#a09-awards-biography\">传记第55页图5-5、第116页年表</a> · <a href=\"../topics/refrigerants/index.html#a05-chronology\">项目专题</a></td></tr>\n    <tr><th scope=\"row\">1982年7月</th><td>有机氟化学和自由基化学的研究<br><strong>国家自然科学奖三等奖</strong></td><td>蒋锡夔主持，陈庆云排名第二。授奖公告依次列蒋锡夔、陈庆云等。</td><td><a href=\"#a09-awards-1982\">授奖公告与传记第46页证书书影</a></td></tr>\n    <tr><th scope=\"row\">1982年10月</th><td>抑铬雾剂F-53及其制备<br><strong>国家发明奖三等奖</strong><br>上海市重大科研成果奖一等奖</td><td>陈庆云所在研究组与工厂协作研制。国家发明奖证书发明者栏署上海有机所黄维垣等。上海有机所院士简历记陈庆云排名第二。</td><td><a href=\"#a09-awards-sioc-profile\">上海有机所院士简历</a> · <a href=\"../topics/f53/index.html#a04-awards\">两项奖励与合作署名</a></td></tr>\n    <tr><th scope=\"row\">1986年12月</th><td>全氟和多氟烷基磺酸<br>中国科学院科学技术进步奖三等奖</td><td>陈庆云主持。</td><td><a href=\"#a09-awards-biography\">传记第63页图6-1、第117页年表</a> · <a href=\"../topics/perfluorosulfonates/index.html#record-sulfonate-cleavage\">相关研究</a></td></tr>\n    <tr><th scope=\"row\">1988年度</th><td>氟化学中单电子转移反应的研究<br>中国科学院科学技术进步奖二等奖</td><td>院级名录列完成单位为上海有机所。陈庆云主持同名研究，见传记所载国家奖项目。</td><td><a href=\"https://files.sciengine.com/pdfs/1000-3045/C63B4CCD307F45AB89ECF51EE36AC70D.pdf#page=7\">《中国科学院院刊》第64页</a></td></tr>\n    <tr><th scope=\"row\">1989年度</th><td>氟化学中单电子转移反应的研究<br><strong>国家自然科学奖二等奖</strong></td><td>陈庆云主持，排名第一。传记年表在1990年8月条目记载这项1989年度奖。</td><td><a href=\"../topics/single-electron-transfer/index.html#a07-awards\">项目与获奖记录</a> · <a href=\"#a09-awards-sioc-profile\">上海有机所院士简历</a></td></tr>\n  </tbody>\n</table>\n</div>\n<h3 id=\"a09-personal-awards\">个人学术奖励</h3>\n<div class=\"table-scroll\" role=\"region\" aria-labelledby=\"a09-personal-awards\" tabindex=\"0\">\n<table>\n  <thead><tr><th scope=\"col\">时间</th><th scope=\"col\">奖项</th><th scope=\"col\">记录出处</th></tr></thead>\n  <tbody>\n    <tr><th scope=\"row\">2004年度</th><td>何梁何利基金科学与技术进步奖（化学奖）</td><td><a href=\"#a09-awards-hlhl\">基金获奖名录</a></td></tr>\n    <tr><th scope=\"row\">2012年10月</th><td>首届中国化学会黄维垣氟化学奖</td><td>第十二届全国氟化学会议开幕式颁发。<a href=\"#a09-awards-huang\">上海有机所颁奖报道</a></td></tr>\n  </tbody>\n</table>\n</div>\n<h3 id=\"a09-distinction-awards\">荣誉称号与院士当选</h3>\n<div class=\"table-scroll\" role=\"region\" aria-labelledby=\"a09-distinction-awards\" tabindex=\"0\">\n<table>\n  <thead><tr><th scope=\"col\">时间</th><th scope=\"col\">荣誉</th><th scope=\"col\">记录出处</th></tr></thead>\n  <tbody>\n    <tr><th scope=\"row\">1991年</th><td>上海市优秀共产党员</td><td><a href=\"#a09-awards-biography\">传记第119页年表</a></td></tr>\n    <tr><th scope=\"row\">1993年11月</th><td>当选中国科学院院士（学部委员）</td><td><a href=\"#a09-awards-biography\">传记第119页年表</a> · <a href=\"#a09-awards-casad\">中国科学院学部介绍</a></td></tr>\n    <tr><th scope=\"row\">1994年5月</th><td>上海市劳动模范</td><td><a href=\"#a09-awards-biography\">传记第119页年表</a></td></tr>\n    <tr><th scope=\"row\">年份未载</th><td>中国科学院先进工作者、中国科学院优秀研究生导师</td><td><a href=\"#a09-awards-sioc\">上海有机所生平</a></td></tr>\n  </tbody>\n</table>\n</div>\n<h3 id=\"a09-awards-records\">资料说明</h3>\n<p>三项国家级奖励及个人排名按上海有机所院士简历列示。<a href=\"#a09-awards-hnu\">湖南大学2008年报道</a>记国家自然科学奖三等奖三次，并将国家发明奖三等奖的个人排名列为第一。两份材料的记载有差异。<a href=\"#a09-awards-1982\">1982年国家自然科学奖授奖公告</a>另列有参与者姓名及顺序。表中传记页码为书内印刷页码。</p>\n<h3 id=\"a09-commemorative-publication\">主题出版与纪念</h3>\n<p>2025年，中国科学技术出版社出版朱晶所著<a href=\"../achievements/citations/publications/index.html#book-chen-qingyun-2025\">《陈庆云传》</a>，收入「中国因他们而改变」科学家系列丛书第一辑。</p>\n<nav class=\"cq-journey-nav\" aria-label=\"获奖与荣誉阅读导航\"><a href=\"../achievements/citations/awards/index.html\">科技奖励与荣誉</a><a href=\"../index.html#achievements-honors-impact\">返回成就荣誉与学术回响</a><a href=\"#a09-service\">查看学科服务与交流</a></nav>\n</details>\n<details class=\"cq-journey-fold\" id=\"people-sources\">\n  <summary>传记、访谈与原始文献</summary",
+      "new": "  <section id=\"people-sources\">\n      <h3>传记、访谈与原始文献</h3"
+    },
+    {
+      "old": "/ol>\n</details>\n</section",
+      "new": "li id=\"a09-sioc-lab-photo\">上海有机所另保存了一张<a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/sgjy/tnull_6866350.html\">陈庆云在所内做实验的照片</a>，图注未注明拍摄年份。</li></ol>\n    </section>\n  </details"
+    },
+    {
+      "old": "a href=\"stories/index.html#story-index\">人物与合作的故事</a",
+      "new": "span id=\"a09-people\"><span id=\"a09-people-caption\"><a id=\"a09-story-links\" href=\"stories/index.html#story-index\"><span id=\"people-story-groups-title\">人物与合作的故事</span></a></span></span"
+    },
+    {
+      "old": "",
+      "new": "  const headings = Array.from(groups, group => {\n    const heading = group.querySelector(\"h2\");\n    const label = heading.textContent;\n    const number = document.createElement(\"span\");\n    number.className = \"group-count\";\n    return {group, heading, label, number};\n  });\n"
+    },
+    {
+      "old": "",
+      "new": "    const selected = filters.querySelector('[data-filter=\"' + topic + '\"]').textContent;\n"
+    },
+    {
+      "old": "group of groups) {\n      group.hidden = !group.querySelector(\".records > li:not([hidden])\");",
+      "new": "{group, heading, label, number} of headings) {\n      const total = group.querySelectorAll(\".records > li:not([hidden])\").length;\n      group.hidden = total === 0;\n      if (total) {\n        number.textContent = total + \" 条\";\n        heading.replaceChildren(topic === \"all\" ? label : selected, number);\n      }"
+    },
+    {
+      "old": "topic === \"all\" ? \"\" : \"显示 \" + visible + \" 条纪事。",
+      "new": "selected + \"，共 \" + visible + \" 条"
+    },
+    {
+      "old": "",
+      "new": "  selectTopic(\"all\");\n"
+    },
+    {
+      "old": "story-links\">返回人物专题选读",
+      "new": "mentors\">留苏师承"
+    },
+    {
+      "old": "  <a href=\"../index.html#a09-story-links\">返回人物专题选读</a>\n",
+      "new": ""
+    },
+    {
+      "old": "  <a href=\"../index.html#a09-story-links\">返回人物专题选读</a>\n",
+      "new": ""
+    },
+    {
+      "old": "story-links\">返回人物专题选读",
+      "new": "exchange\">赴美交流与合作"
+    },
+    {
+      "old": "#a09-story-links\">返回人物专题选读",
+      "new": "\">学科建设与人才培养"
+    },
+    {
+      "old": "people/index.html#a09-people\">学生、同事与合作者</a></li><li><a href=\"../",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "import mentorship_navigation_publication as mentorship_navigation\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (mentorship_navigation, mentorship_navigation.V262_ADDITIONS)"
+    }
+  ]
+}
