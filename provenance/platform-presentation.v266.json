@@ -1,0 +1,132 @@
+{
+  "schema_version": "266.0",
+  "presentation_id": "PLATFORM-AI-MEDIA-PLAYBACK-20261216-v266",
+  "publication_kind": "media_playback",
+  "previous_presentation_commit": "90708a49a499f52523368bff0bc67e09f9dcabaa",
+  "changed_html_paths": [
+    "research/media/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v265.json",
+    "sha256": "459503c5f702ca01ebb3914d736ba02a3cfe608268f2c91fd15c09e59146d3f1",
+    "presentation_id": "PLATFORM-AI-MEDIA-GUIDE-20261216-v265"
+  },
+  "change_reason": "两期 AI 音视频改用轻量视频、音频和封面，按六个段落设置视频关键帧，切换模式时停止隐藏播放器的传输。保留原始文件、讲稿、同步字幕和文献链接。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "research/media/chen-cover.webp",
+      "sha256": "5289c2810f95ab386277f3829bc409191b91df192b8fe147403bb433797c1a3e",
+      "bytes": 22668
+    },
+    {
+      "path": "research/media/chen-lite.mp3",
+      "sha256": "0550ae42400ae8d81515163be0a202e239eeecf2599348229e2c46af8aefb640",
+      "bytes": 957981
+    },
+    {
+      "path": "research/media/chen-lite.mp4",
+      "sha256": "094610c116c97f4f738fc07dc0dc775c5f53bdea79b9017ddb3c81654c7b6964",
+      "bytes": 1047780
+    },
+    {
+      "path": "research/media/set-cover.webp",
+      "sha256": "b67eec68c6f7199db6749c62727bb04357ef7b06ea8f47049a350136ab742220",
+      "bytes": 14550
+    },
+    {
+      "path": "research/media/set-lite.mp3",
+      "sha256": "7f6848f84d0412ffc5d8a68063347b7303f9b1a5a326cd8b94b307e0adc6ce9e",
+      "bytes": 1008525
+    },
+    {
+      "path": "research/media/set-lite.mp4",
+      "sha256": "d69ec3c25df853d66ada2f8b680a89636504084d484f7914e3656924477b2833",
+      "bytes": 1117253
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/research/media/index.html",
+      "old_sha256": "b35d36884849a30a1bcbcea307d4d7640698baf167aeb72b15feeae2f42b01d9",
+      "old_bytes": 19801,
+      "new_sha256": "6439ec79f2715947d2f57009a7bb6e8fbc013d19b3227c81ce51767ae3357f8b",
+      "new_bytes": 20184,
+      "edits": [
+        {
+          "old_offset": 5312,
+          "replacement": 0
+        },
+        {
+          "old_offset": 7852,
+          "replacement": 1
+        },
+        {
+          "old_offset": 17474,
+          "replacement": 2
+        },
+        {
+          "old_offset": 19205,
+          "replacement": 3
+        },
+        {
+          "old_offset": 19223,
+          "replacement": 4
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "bbf7f52678b497322b9912af21075545ad65c8c4af1ba2be1f19ab0f3aaae39e",
+      "old_bytes": 38995,
+      "new_sha256": "a7db42c8b74f6b46057fde5b911e6d02fbc769d7ceca99c13cc69c44286b0950",
+      "new_bytes": 39113,
+      "edits": [
+        {
+          "old_offset": 14099,
+          "replacement": 5
+        },
+        {
+          "old_offset": 34011,
+          "replacement": 6
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": ".mp4\" width=\"1280\" height=\"720\" poster=\"chen.jpg\" aria-label=\"陈试剂视频，含中文字幕\" playsinline preload=\"none\" controls><a href=\"chen.mp4\">打开视频</a></video>\n      <audio src=\"chen",
+      "new": "-lite.mp4\" width=\"864\" height=\"486\" poster=\"chen-cover.webp\" aria-label=\"陈试剂视频，含中文字幕\" playsinline preload=\"none\" controls><a href=\"chen.mp4\">打开视频</a></video>\n      <audio src=\"chen-lite"
+    },
+    {
+      "old": ".mp4\" width=\"1280\" height=\"720\" poster=\"set.jpg\" aria-label=\"单电子转移视频，含中文字幕\" playsinline preload=\"none\" controls><a href=\"set.mp4\">打开视频</a></video>\n      <audio src=\"set",
+      "new": "-lite.mp4\" width=\"864\" height=\"486\" poster=\"set-cover.webp\" aria-label=\"单电子转移视频，含中文字幕\" playsinline preload=\"none\" controls><a href=\"set.mp4\">打开视频</a></video>\n      <audio src=\"set-lite"
+    },
+    {
+      "old": "",
+      "new": "  const sources = players.map(p => p.getAttribute('src'));\n"
+    },
+    {
+      "old": "",
+      "new": "      // Pausing alone can leave a hidden player downloading on a slow connection.\n      if (active.networkState === HTMLMediaElement.NETWORK_LOADING) {\n        active.removeAttribute('src');\n        active.load();\n      }\n"
+    },
+    {
+      "old": "",
+      "new": "      if (!p.hasAttribute('src')) p.setAttribute('src', sources[i]);\n"
+    },
+    {
+      "old": "",
+      "new": "import media_playback_publication as media_playback\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (media_playback, media_playback.V265_ADDITIONS)"
+    }
+  ]
+}

@@ -73,8 +73,8 @@ footer .wrap{padding-bottom:36px;justify-content:space-between;color:var(--muted
       <button type="button" aria-pressed="false">听音频</button>
     </div><span>02:40</span></div>
     <div class="screen">
-      <video src="chen.mp4" width="1280" height="720" poster="chen.jpg" aria-label="陈试剂视频，含中文字幕" playsinline preload="none" controls><a href="chen.mp4">打开视频</a></video>
-      <audio src="chen.mp3" aria-label="陈试剂音频" preload="none" controls><a href="chen.mp3">打开音频</a></audio>
+      <video src="chen-lite.mp4" width="864" height="486" poster="chen-cover.webp" aria-label="陈试剂视频，含中文字幕" playsinline preload="none" controls><a href="chen.mp4">打开视频</a></video>
+      <audio src="chen-lite.mp3" aria-label="陈试剂音频" preload="none" controls><a href="chen.mp3">打开音频</a></audio>
     </div>
     <p class="follow" hidden></p>
     <p class="status" role="status" hidden></p>
@@ -97,8 +97,8 @@ footer .wrap{padding-bottom:36px;justify-content:space-between;color:var(--muted
       <button type="button" aria-pressed="false">听音频</button>
     </div><span>02:48</span></div>
     <div class="screen">
-      <video src="set.mp4" width="1280" height="720" poster="set.jpg" aria-label="单电子转移视频，含中文字幕" playsinline preload="none" controls><a href="set.mp4">打开视频</a></video>
-      <audio src="set.mp3" aria-label="单电子转移音频" preload="none" controls><a href="set.mp3">打开音频</a></audio>
+      <video src="set-lite.mp4" width="864" height="486" poster="set-cover.webp" aria-label="单电子转移视频，含中文字幕" playsinline preload="none" controls><a href="set.mp4">打开视频</a></video>
+      <audio src="set-lite.mp3" aria-label="单电子转移音频" preload="none" controls><a href="set.mp3">打开音频</a></audio>
     </div>
     <p class="follow" hidden></p>
     <p class="status" role="status" hidden></p>
@@ -142,6 +142,7 @@ for (const episode of document.querySelectorAll('.episode')) {
   const modes = [...episode.querySelectorAll('.toolbar button')];
   const screen = episode.querySelector('.screen');
   const players = [...screen.querySelectorAll('video,audio')];
+  const sources = players.map(p => p.getAttribute('src'));
   const steps = [...episode.querySelectorAll('[data-at]')];
   const status = episode.querySelector('.status');
   const follow = episode.querySelector('.follow');
@@ -177,7 +178,13 @@ for (const episode of document.querySelectorAll('.episode')) {
       const time = active.ended ? 0 : active.currentTime;
       active.pause();
       active.hidden = true;
+      // Pausing alone can leave a hidden player downloading on a slow connection.
+      if (active.networkState === HTMLMediaElement.NETWORK_LOADING) {
+        active.removeAttribute('src');
+        active.load();
+      }
       active = p;
+      if (!p.hasAttribute('src')) p.setAttribute('src', sources[i]);
       p.hidden = false;
       screen.classList.toggle('listening', i === 1);
       modes.forEach((m,k) => m.setAttribute('aria-pressed', String(i === k)));

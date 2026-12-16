@@ -220,6 +220,7 @@ import biography_award_links_publication as biography_award_links
 import mentorship_navigation_publication as mentorship_navigation
 import mentorship_reading_publication as mentorship_reading
 import media_guide_publication as media_guide
+import media_playback_publication as media_playback
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -499,7 +500,8 @@ def _previous(root):
                  (biography_award_links, biography_award_links.V261_ADDITIONS),
                  (mentorship_navigation, mentorship_navigation.V262_ADDITIONS),
                  (mentorship_reading, mentorship_reading.V263_ADDITIONS),
-                 (media_guide, media_guide.V264_ADDITIONS))
+                 (media_guide, media_guide.V264_ADDITIONS),
+                 (media_playback, media_playback.V265_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
