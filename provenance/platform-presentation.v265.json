@@ -1,0 +1,105 @@
+{
+  "schema_version": "265.0",
+  "presentation_id": "PLATFORM-AI-MEDIA-GUIDE-20261216-v265",
+  "publication_kind": "media_guide",
+  "previous_presentation_commit": "500f638a785458e8e3929bd4f3fd5d9cf254ee69",
+  "changed_html_paths": [
+    "research/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v264.json",
+    "sha256": "5b039d2db55fa9688b56a7f66b0d224f1c6b35e11fd7f0e31868ebd2ae584268",
+    "presentation_id": "PLATFORM-MENTORSHIP-READING-20261216-v264"
+  },
+  "change_reason": "研究目录新增 AI 音视频入口。两段 YouMind 合成配音配以字幕、分段导航、讲稿和专题文献。保留原有科研记录与数据。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "research/media/chen.jpg",
+      "sha256": "559ba6ef278fe31c8eba9b10061dc1856d2da85d7c192c103d600d4fd1b31958",
+      "bytes": 112109
+    },
+    {
+      "path": "research/media/chen.mp3",
+      "sha256": "1b79d1f42b3d28cba5d4b7243b2bde02d363705fdeb73c9ff8ea73e5fb438a75",
+      "bytes": 2555124
+    },
+    {
+      "path": "research/media/chen.mp4",
+      "sha256": "20eaa61ce29b995f91decd14b456d5a298ee3504a7d2ab5a41736b95be79cf5b",
+      "bytes": 6884633
+    },
+    {
+      "path": "research/media/index.html",
+      "sha256": "b35d36884849a30a1bcbcea307d4d7640698baf167aeb72b15feeae2f42b01d9",
+      "bytes": 19801
+    },
+    {
+      "path": "research/media/set.jpg",
+      "sha256": "8677b5b25f01e2cc48c6a72361204766ed4b52c3df52b915def434403a4a18e1",
+      "bytes": 75218
+    },
+    {
+      "path": "research/media/set.mp3",
+      "sha256": "3a812380b4b8c60271b7a21812e55b50a4259331a582e91b3782e81f95942391",
+      "bytes": 2689908
+    },
+    {
+      "path": "research/media/set.mp4",
+      "sha256": "f54a1233a873b04e00c67e8648b3f61313ccf558ab6771ae723c0dfe7f672648",
+      "bytes": 7274471
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/research/index.html",
+      "old_sha256": "43dd1ee69a649207ee7d719ae3f19a17ecccbf20faef0fb54e862b5d315f4a35",
+      "old_bytes": 80477,
+      "new_sha256": "75820a8447df6f0e2ace9874d726ae9ac80c90ad1e17faea404ffa098221d3e7",
+      "new_bytes": 81038,
+      "edits": [
+        {
+          "old_offset": 5515,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "136e1349547ff9907565ae53bed3f0f11a71b79cceae2f7cb80b1b5ca3d74b54",
+      "old_bytes": 38889,
+      "new_sha256": "bbf7f52678b497322b9912af21075545ad65c8c4af1ba2be1f19ab0f3aaae39e",
+      "new_bytes": 38995,
+      "edits": [
+        {
+          "old_offset": 14053,
+          "replacement": 1
+        },
+        {
+          "old_offset": 33905,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "</style></head><body><a class=\"skip\" href=\"#main\">跳至研究资料正文</a><header><div class=\"wrap\"><h1>AI辅助资料整理与研究</h1><p>按成果线查阅AI辅助整理的文献对照与数值复核。每条记录提供原文入口、核对结果和它所能回答的问题。历史实验与已有理论计算按论文署名呈现。</p><nav aria-label=\"研究资料导航\"><a href=\"../index.html#research\">返回首页AI栏目</a> · <a href=\"../topics/index.html\">历史专题目录</a> · <a href=\"../achievements/index.html#heritage-inventory\">成果与传承资料</a></nav></div></header><main class=\"wrap\" data-m0-status=\"paused\" data-release-eligible=\"false\" data-review-status=\"review_required\" id=\"main\"><nav aria-label=\"八条科研成果线\" class=\"index\" id=\"research-index\"><h2>八条科研成果线的核对结果</h2>",
+      "new": ".directory-title{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}.directory-title h2{margin:0}.index .media-entry{padding:6px 16px;border-radius:30px;background:var(--accent);color:white;text-decoration:none;font-size:1rem}.media-entry span{font-size:.8em;margin-right:6px}.index .media-entry:hover{background:#103333;text-decoration:underline}\n</style></head><body><a class=\"skip\" href=\"#main\">跳至研究资料正文</a><header><div class=\"wrap\"><h1>AI辅助资料整理与研究</h1><p>按成果线查阅AI辅助整理的文献对照与数值复核。每条记录提供原文入口、核对结果和它所能回答的问题。历史实验与已有理论计算按论文署名呈现。</p><nav aria-label=\"研究资料导航\"><a href=\"../index.html#research\">返回首页AI栏目</a> · <a href=\"../topics/index.html\">历史专题目录</a> · <a href=\"../achievements/index.html#heritage-inventory\">成果与传承资料</a></nav></div></header><main class=\"wrap\" data-m0-status=\"paused\" data-release-eligible=\"false\" data-review-status=\"review_required\" id=\"main\"><nav aria-label=\"科研成果线与音视频\" class=\"index\" id=\"research-index\">\n<div class=\"directory-title\"><h2>八条科研成果线的核对结果</h2>\n<a class=\"media-entry\" href=\"media/index.html\"><span aria-hidden=\"true\">▶</span> AI 音视频 · 科研故事</a></div>\n"
+    },
+    {
+      "old": "",
+      "new": "import media_guide_publication as media_guide\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (media_guide, media_guide.V264_ADDITIONS)"
+    }
+  ]
+}
