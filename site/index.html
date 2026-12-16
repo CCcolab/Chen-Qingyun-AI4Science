@@ -348,17 +348,19 @@
 .home-biography-lede{max-width:66em;margin:0 0 1.2rem}
 .home-line-card .home-line-category{margin:0 0 .2rem;color:#506660;font-size:.88rem;font-weight:600}
 .home-biography h3,.home-research-lines :where(h3){margin:0 0 .45em;font-size:var(--home-card-title-size)}
-.home-biography .home-biography-panel{position:relative;padding:0;border:0;background:transparent}
+.home-biography{--bio-pad:clamp(1rem,3vw,2.1rem);padding:12px 0;background:#f4f3ed;color:#142928;font:1rem/1.7 "Noto Sans SC","Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+.home-biography .home-biography-panel{position:relative;padding:var(--bio-pad);background:#fffdf9;border:1px solid #cbdad2;border-top:.25rem solid #12665b;border-radius:.65rem}
+.home-biography h2{margin:0 0 .65rem;font-size:clamp(1.6rem,3vw,2.15rem);text-wrap:balance}
+.home-biography h2 span{display:inline-block}
 .home-biography .life-index{position:absolute;inset:0 auto auto 0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);scroll-margin-top:24px}
-.home-biography .people-scheme{display:grid;grid-template-columns:minmax(0,1fr) 6.5rem;grid-template-rows:auto minmax(44px,auto);max-width:none;margin:0;border:0;background:transparent;scroll-margin-top:24px}
-.home-biography .people-scheme-preview{grid-area:1/1/3/3;display:grid;grid-template-rows:auto 44px;align-items:center;justify-items:end;padding:0;cursor:zoom-in;text-decoration:none}
-.home-biography .people-scheme-action{margin:0 .5rem 0 0}
-.home-biography .people-scheme figcaption{grid-area:2/1;z-index:1;align-self:center;justify-self:start;border:0;padding:.3rem .5rem;display:flex;flex-wrap:wrap;gap:.2rem 1rem;font-size:.88rem}
-.home-biography .life-short-label{display:none}
-@media(max-width:29rem){
-  .home-biography .life-short-label{display:inline}
-  .home-biography .life-book-title{display:none}
-  .home-biography .people-scheme figcaption{gap:.15rem .7rem}
+.home-biography .people-scheme{max-width:none;margin:0;border:0;background:transparent;scroll-margin-top:24px}
+.home-biography .people-scheme-preview{padding:0;cursor:zoom-in;text-decoration:none}
+.home-biography .people-scheme-action{margin:0 0 .5rem;min-height:44px;display:inline-flex;align-items:center}
+.home-biography .people-scheme-preview:focus-visible .people-scheme-action{outline:3px solid #12665b;outline-offset:3px}
+.home-biography .home-biography-lede{max-width:none;margin:0 0 .7rem}
+@media(min-width:23.25rem){
+  .home-biography h2{padding-right:6rem;min-height:44px}
+  .home-biography .people-scheme-action{position:absolute;top:var(--bio-pad);right:var(--bio-pad);margin:0}
 }
 #people-scheme-modal{width:min(96vw,96rem)}
 @media(min-width:74rem){
@@ -789,14 +791,14 @@
     <p class="home-achievement-echo-intro">从科研获奖、国际评述与独立复核，到后续研究、传记与报道。也可检索代表性原作的施引样本。</p>
     <div class="home-achievement-echo-grid">
       <article class="home-achievement-echo-card">
-        <h3>科技奖励与荣誉</h3>
+        <h3><a href="achievements/citations/awards/index.html">科技奖励与荣誉</a></h3>
         <ul>
           <li>1982 年 10 月，<a href="achievements/citations/awards/index.html#award-f53-national-1982">F-53 合作项目获国家发明奖三等奖</a>。上海有机所院士简历记载陈庆云排名第二。</li>
           <li>1989 年度，陈庆云主持的<a href="achievements/citations/awards/index.html#award-set-national-1989">氟化学中单电子转移反应的研究</a>获国家自然科学奖二等奖，据上海有机所院士简历排名第一。</li>
           <li>1993 年 11 月，陈庆云<a href="achievements/citations/awards/index.html#honor-academician-1993">当选中国科学院院士</a>，公布名单列于化学部。</li>
           <li>2004 年度，陈庆云获<a href="achievements/citations/awards/index.html#award-hlhl-2004">何梁何利基金科学与技术进步奖（化学奖）</a>。</li>
         </ul>
-        <p class="home-achievement-echo-more"><a class="archive-nav-link" href="achievements/citations/awards/index.html">查看更多奖励与荣誉（共 14 条） →</a></p>
+        <p class="home-achievement-echo-more"><a class="archive-nav-link" href="achievements/citations/awards/index.html">查看全部科技奖励与荣誉（共 14 条） →</a></p>
       </article>
       <article class="home-achievement-echo-card">
         <h3>国际评述与方法复核</h3>
@@ -864,8 +866,8 @@
 
 <section class="home-biography" id="people" aria-labelledby="home-biography-title">
   <div class="wrap home-biography-panel">
-    <!-- 图内已有标题，保留文档标题层级和原年表书签。 -->
-    <h2 id="home-biography-title" class="life-index">走近陈先生：生平与研究历程</h2>
+    <h2 id="home-biography-title"><span>走近陈庆云先生：</span><span>生平与研究历程</span></h2>
+    <p class="home-biography-lede">留苏时，陈庆云研究六氟丙酮。回国后，他参与氟橡胶研制。七十岁后，他又与湖南大学郭灿城等人合作研究氟烷基卟啉。</p>
     <span id="biography" class="life-index" aria-hidden="true"></span>
     <span id="timeline-heading" class="life-index" aria-hidden="true"></span>
     <span id="timeline" class="life-index" aria-hidden="true"></span>
@@ -874,14 +876,10 @@
     <span id="biography-1963" class="life-index" aria-hidden="true"></span>
     <span id="biography-2000" class="life-index" aria-hidden="true"></span>
     <figure class="people-scheme" id="home-people-scheme1">
-      <a class="people-scheme-preview" href="assets/people_scheme1_life_and_research_arc.svg?v=6e2c43c1" data-title="走近陈先生：生平与研究历程" aria-label="放大图解：走近陈先生：生平与研究历程">
-        <img src="assets/people_scheme1_life_and_research_arc.svg?v=6e2c43c1" width="1120" height="560" loading="eager" alt="陈庆云（1929–2023）的四个阶段，依次为求学与启程、留苏与回国、上海攻关、卟啉与拓展。下方列出主要荣誉与纪念出版。">
+      <a class="people-scheme-preview" href="assets/people_scheme1_life_and_research_arc.svg?v=ae860cda" data-title="陈庆云院士生平年表" aria-label="放大图解：陈庆云院士生平年表">
         <span class="people-scheme-action" aria-hidden="true">放大图解</span>
+        <img src="assets/people_scheme1_life_and_research_arc.svg?v=ae860cda" width="1120" height="560" loading="eager" alt="陈庆云（1929–2023）的四个阶段，依次为求学与启程、留苏与回国、上海攻关、卟啉与拓展。下方列出主要荣誉与纪念出版。">
       </a>
-      <figcaption>
-        <a href="#source-cq-h01"><span class="life-short-label">传记书目</span><span class="life-book-title">《氟缘笃志：陈庆云传》</span></a>
-        <a href="people/index.html#a09-awards">奖励与荣誉</a>
-      </figcaption>
     </figure>
   </div>
 </section>

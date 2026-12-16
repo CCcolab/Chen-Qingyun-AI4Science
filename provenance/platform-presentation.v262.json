@@ -1,0 +1,262 @@
+{
+  "schema_version": "262.0",
+  "presentation_id": "PLATFORM-BIOGRAPHY-AWARD-LINKS-20261216-v262",
+  "publication_kind": "biography_award_links",
+  "previous_presentation_commit": "57ec6d23ea6568bcf129d25b33888e300e3b87c2",
+  "changed_html_paths": [
+    "achievements/citations/awards/index.html",
+    "achievements/index.html",
+    "index.html",
+    "people/index.html",
+    "topics/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v261.json",
+    "sha256": "430c864aceb40dae21ade49ec9653aef37d4e0f730f33e1c7ed936dde3621f65",
+    "presentation_id": "PLATFORM-QUZHOU-INDUSTRY-20261216-v261"
+  },
+  "change_reason": "为生平年表恢复栏目标题和导语，将放大入口移至图上方，移除图下注链，统一各栏目科技奖励与荣誉入口。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/achievements/citations/awards/index.html",
+      "old_sha256": "59cf6ed06516e0c7457d18cbe45d65c7befae8c749d5cac32339b3f745887566",
+      "old_bytes": 21093,
+      "new_sha256": "0446523dd39fd550b7f603fc25130e815fc69767e2772d16634daa78703b6d27",
+      "new_bytes": 20997,
+      "edits": [
+        {
+          "old_offset": 20739,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "5757d250ad7bb1659f80f0e288f628aad3584b503d006c900d7c78ef50a3fce1",
+      "old_bytes": 68046,
+      "new_sha256": "7671599c7e1b23733eac65806c9247c83468765f7759482171ee4947236247f4",
+      "new_bytes": 68096,
+      "edits": [
+        {
+          "old_offset": 17615,
+          "replacement": 1
+        },
+        {
+          "old_offset": 18569,
+          "replacement": 2
+        },
+        {
+          "old_offset": 44652,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "0219ac6358c7dab8908019f35b8662570d9270c7040db8c11ceda47641be5a2c",
+      "old_bytes": 336049,
+      "new_sha256": "0a4e3979eac83771115ebf095c2dbab3c3a27eb55fd17807399de34e1c51b991",
+      "new_bytes": 336166,
+      "edits": [
+        {
+          "old_offset": 16349,
+          "replacement": 4
+        },
+        {
+          "old_offset": 16612,
+          "replacement": 5
+        },
+        {
+          "old_offset": 58063,
+          "replacement": 6
+        },
+        {
+          "old_offset": 59082,
+          "replacement": 7
+        },
+        {
+          "old_offset": 95735,
+          "replacement": 8
+        },
+        {
+          "old_offset": 96586,
+          "replacement": 9
+        },
+        {
+          "old_offset": 97092,
+          "replacement": 10
+        },
+        {
+          "old_offset": 97103,
+          "replacement": 11
+        }
+      ]
+    },
+    {
+      "path": "site/people/index.html",
+      "old_sha256": "ee0618ebf6d3ab6f9d548e90021612849682d87d7ac4b3a1d2eb0c72f158c899",
+      "old_bytes": 67440,
+      "new_sha256": "e49bea5414d5aad69e49572de053ed0edf9bc3b1fc722c00cd76454389c422c3",
+      "new_bytes": 67448,
+      "edits": [
+        {
+          "old_offset": 19837,
+          "replacement": 12
+        },
+        {
+          "old_offset": 20824,
+          "replacement": 13
+        },
+        {
+          "old_offset": 49518,
+          "replacement": 14
+        }
+      ]
+    },
+    {
+      "path": "site/topics/index.html",
+      "old_sha256": "5bc525cd45d410d85b1e6e760d6689eee220886866d5e55ff9982b0d7f19d6ab",
+      "old_bytes": 9420,
+      "new_sha256": "215870c4c3df9f1b4018c0d91723234112502358c9a448fa6e4fa10270f6e15e",
+      "new_bytes": 9438,
+      "edits": [
+        {
+          "old_offset": 9233,
+          "replacement": 15
+        }
+      ]
+    },
+    {
+      "path": "site/assets/people_scheme1_life_and_research_arc.svg",
+      "old_sha256": "6e2c43c1b058dba668f5907cb192217e26a14edecbd17d3c334127a16d282ed1",
+      "old_bytes": 18258,
+      "new_sha256": "ae860cdae9c145910a837161e10abca4d4634889ef502cc30a2db6cb6ac2dd1d",
+      "new_bytes": 18240,
+      "edits": [
+        {
+          "old_offset": 159,
+          "replacement": 16
+        },
+        {
+          "old_offset": 5421,
+          "replacement": 17
+        },
+        {
+          "old_offset": 18114,
+          "replacement": 18
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "e7c630ea9f4fe92696cf35c9e00a034121ca8dcd09e1af5c0e6d8b15d129fceb",
+      "old_bytes": 38463,
+      "new_sha256": "ff928789a7008bcf47e04397976aae1861daa3e9531034a250a769a51f4bf607",
+      "new_bytes": 38609,
+      "edits": [
+        {
+          "old_offset": 13861,
+          "replacement": 19
+        },
+        {
+          "old_offset": 33479,
+          "replacement": 20
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "      <p><a href=\"../../../people/index.html#a09-awards\">查看人物页奖励与荣誉</a></p>\n",
+      "new": ""
+    },
+    {
+      "old": "科技奖励与荣誉",
+      "new": "<a href=\"citations/awards/index.html\">科技奖励与荣誉</a>"
+    },
+    {
+      "old": "更多",
+      "new": "全部科技"
+    },
+    {
+      "old": "../people/index.html#a09-awards\">",
+      "new": "citations/awards/index.html\">科技"
+    },
+    {
+      "old": " .home-biography-panel{position:relative;padding:0;border:0;background:transparent",
+      "new": "{--bio-pad:clamp(1rem,3vw,2.1rem);padding:12px 0;background:#f4f3ed;color:#142928;font:1rem/1.7 \"Noto Sans SC\",\"Microsoft YaHei\",\"PingFang SC\",system-ui,sans-serif}\n.home-biography .home-biography-panel{position:relative;padding:var(--bio-pad);background:#fffdf9;border:1px solid #cbdad2;border-top:.25rem solid #12665b;border-radius:.65rem}\n.home-biography h2{margin:0 0 .65rem;font-size:clamp(1.6rem,3vw,2.15rem);text-wrap:balance}\n.home-biography h2 span{display:inline-block"
+    },
+    {
+      "old": "display:grid;grid-template-columns:minmax(0,1fr) 6.5rem;grid-template-rows:auto minmax(44px,auto);max-width:none;margin:0;border:0;background:transparent;scroll-margin-top:24px}\n.home-biography .people-scheme-preview{grid-area:1/1/3/3;display:grid;grid-template-rows:auto 44px;align-items:center;justify-items:end;padding:0;cursor:zoom-in;text-decoration:none}\n.home-biography .people-scheme-action{margin:0 .5rem 0 0}\n.home-biography .people-scheme figcaption{grid-area:2/1;z-index:1;align-self:center;justify-self:start;border:0;padding:.3rem .5rem;display:flex;flex-wrap:wrap;gap:.2rem 1rem;font-size:.88rem}\n.home-biography .life-short-label{display:none}\n@media(max-width:29rem){\n  .home-biography .life-short-label{display:inline}\n  .home-biography .life-book-title{display:none}\n  .home-biography .people-scheme figcaption{gap:.15rem .7rem",
+      "new": "max-width:none;margin:0;border:0;background:transparent;scroll-margin-top:24px}\n.home-biography .people-scheme-preview{padding:0;cursor:zoom-in;text-decoration:none}\n.home-biography .people-scheme-action{margin:0 0 .5rem;min-height:44px;display:inline-flex;align-items:center}\n.home-biography .people-scheme-preview:focus-visible .people-scheme-action{outline:3px solid #12665b;outline-offset:3px}\n.home-biography .home-biography-lede{max-width:none;margin:0 0 .7rem}\n@media(min-width:23.25rem){\n  .home-biography h2{padding-right:6rem;min-height:44px}\n  .home-biography .people-scheme-action{position:absolute;top:var(--bio-pad);right:var(--bio-pad);margin:0"
+    },
+    {
+      "old": "科技奖励与荣誉",
+      "new": "<a href=\"achievements/citations/awards/index.html\">科技奖励与荣誉</a>"
+    },
+    {
+      "old": "更多",
+      "new": "全部科技"
+    },
+    {
+      "old": "!-- 图内已有标题，保留文档标题层级和原年表书签。 -->\n    <h2 id=\"home-biography-title\" class=\"life-index\">走近陈先生：生平与研究历程</h2",
+      "new": "h2 id=\"home-biography-title\"><span>走近陈庆云先生：</span><span>生平与研究历程</span></h2>\n    <p class=\"home-biography-lede\">留苏时，陈庆云研究六氟丙酮。回国后，他参与氟橡胶研制。七十岁后，他又与湖南大学郭灿城等人合作研究氟烷基卟啉。</p"
+    },
+    {
+      "old": "6e2c43c1\" data-title=\"走近陈先生：生平与研究历程\" aria-label=\"放大图解：走近陈先生：生平与研究历程\">\n        <img src=\"assets/people_scheme1_life_and_research_arc.svg?v=6e2c43c1\" width=\"1120\" height=\"560\" loading=\"eager\" alt=\"陈庆云（1929–2023）的四个阶段，依次为求学与启程、留苏与回国、上海攻关、卟啉与拓展。下方列出主要荣誉与纪念出版。",
+      "new": "ae860cda\" data-title=\"陈庆云院士生平年表\" aria-label=\"放大图解：陈庆云院士生平年表"
+    },
+    {
+      "old": "",
+      "new": "        <img src=\"assets/people_scheme1_life_and_research_arc.svg?v=ae860cda\" width=\"1120\" height=\"560\" loading=\"eager\" alt=\"陈庆云（1929–2023）的四个阶段，依次为求学与启程、留苏与回国、上海攻关、卟啉与拓展。下方列出主要荣誉与纪念出版。\">\n"
+    },
+    {
+      "old": "      <figcaption>\n        <a href=\"#source-cq-h01\"><span class=\"life-short-label\">传记书目</span><span class=\"life-book-title\">《氟缘笃志：陈庆云传》</span></a>\n        <a href=\"people/index.html#a09-awards\">奖励与荣誉</a>\n      </figcaption>\n",
+      "new": ""
+    },
+    {
+      "old": "6e2c43c1\" data-title=\"陈庆云的生平与科研历程\" aria-label=\"放大图解：陈庆云的生平与科研历程\">\n    <img src=\"../assets/people_scheme1_life_and_research_arc.svg?v=6e2c43c1",
+      "new": "ae860cda\" data-title=\"陈庆云的生平与科研历程\" aria-label=\"放大图解：陈庆云的生平与科研历程\">\n    <img src=\"../assets/people_scheme1_life_and_research_arc.svg?v=ae860cda"
+    },
+    {
+      "old": "#a09-awards\">查阅奖励及来源差异",
+      "new": "../achievements/citations/awards/index.html\">科技奖励与荣誉"
+    },
+    {
+      "old": "阅读科技奖励与荣誉完整档案",
+      "new": "科技奖励与荣誉"
+    },
+    {
+      "old": "people/index.html#a09-awards\">",
+      "new": "achievements/citations/awards/index.html\">科技"
+    },
+    {
+      "old": "走近陈先生：生平与研究历程",
+      "new": "陈庆云院士生平年表"
+    },
+    {
+      "old": "走近陈先生：生平与研究历程",
+      "new": "陈庆云院士生平年表"
+    },
+    {
+      "old": "总数与国家级奖项排名据上海有机所院士简历，湖南大学的不同记载见人物专题「",
+      "new": "获奖总数与国家级奖项排名据上海有机所院士简历，湖南大学报道的不同记载见「科技"
+    },
+    {
+      "old": "",
+      "new": "import biography_award_links_publication as biography_award_links\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (biography_award_links, biography_award_links.V261_ADDITIONS)"
+    }
+  ]
+}

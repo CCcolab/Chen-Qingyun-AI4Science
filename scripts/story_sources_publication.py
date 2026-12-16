@@ -216,6 +216,7 @@ import diagram_topics_publication as diagram_topics
 import quzhou_exchange_publication as quzhou_exchange
 import quzhou_filing_publication as quzhou_filing
 import quzhou_industry_publication as quzhou_industry
+import biography_award_links_publication as biography_award_links
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -491,7 +492,8 @@ def _previous(root):
                  (diagram_topics, diagram_topics.V257_ADDITIONS),
                  (quzhou_exchange, quzhou_exchange.V258_ADDITIONS),
                  (quzhou_filing, quzhou_filing.V259_ADDITIONS),
-                 (quzhou_industry, quzhou_industry.V260_ADDITIONS))
+                 (quzhou_industry, quzhou_industry.V260_ADDITIONS),
+                 (biography_award_links, biography_award_links.V261_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
