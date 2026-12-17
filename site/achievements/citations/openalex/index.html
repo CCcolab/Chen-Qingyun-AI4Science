@@ -59,7 +59,7 @@
       <span aria-current="page">OpenAlex 施引样本</span>
     </nav>
     <h1 id="archive-title">OpenAlex 施引样本</h1>
-    <p class="archive-intro">本站从 OpenAlex 整理了 12 篇代表性原作的 695 条施引样本。另列 3 篇人工核验的相关文献，单独计数，不写入原始 CSV。</p>
+    <p class="archive-intro">本站从 OpenAlex 整理了 12 篇代表性原作的 695 条施引样本。另列 4 篇人工核验的相关文献，单独计数，不写入原始 CSV。</p>
     <nav class="chapter-nav" aria-label="成就荣誉与学术回响栏目">
       <a class="archive-nav-link" href="../index.html">总览</a>
       <a class="archive-nav-link" href="../awards/index.html">科技奖励与荣誉</a>
@@ -82,13 +82,13 @@
         <label>文献类型 <select id="type-filter"><option value="">全部类型</option></select></label>
         <label class="sample-query">关键词或 DOI <input id="query-filter" type="search" aria-describedby="query-help" placeholder="例如 高兵 2015、卤键、MDFSA"></label>
       </div>
-      <p class="muted" id="query-help">可输入题名、DOI 或完整 DOI 链接。五篇人工核验文献也可按作者查找。下拉筛选只查原始样本，年份按样本记录。</p>
+      <p class="muted" id="query-help">可输入题名、DOI 或完整 DOI 链接。已附人工核验说明的文献也可按作者查找。下拉筛选只查原始样本，年份按样本记录。</p>
       <div class="filters sample-actions">
         <p id="filter-results" class="muted" role="status"></p>
         <button type="button" id="reset-filters" hidden>清空筛选</button>
       </div>
       <details id="supplement" class="sample-method">
-        <summary>样本外相关文献（3 篇）</summary>
+        <summary>样本外相关文献（4 篇）</summary>
         <ol id="supplement-records" class="records" role="list">
           <li data-keywords="陈试剂 氟磺酰二氟乙酸甲酯 MFSDA MDFSA TMS-MDFSA 铜集流体 电解液 能源材料 Molecular design on p–π conjugation regulation of electrolyte additives for stable low-temperature performance in lithium-ion batteries">
             <p class="record-meta">2026 · 试剂与化合物应用</p>
@@ -101,6 +101,12 @@
             <h3><a href="../extensions/index.html#qu-lithium-2026">用氟磺酰二氟乙酸处理锂金属表面，与甲酯处理比较</a></h3>
             <p>按化合物用途收录，尚未核实对陈庆云原作的直接引用。</p>
             <p>Xianglin Qu 等，<i>Sustainable Materials and Technologies 48, e01963</i>。<a href="https://doi.org/10.1016/j.susmat.2026.e01963" target="_blank" rel="noopener noreferrer">DOI 10.1016/j.susmat.2026.e01963 ↗</a></p>
+          </li>
+          <li id="supplement-epfl-2024" data-keywords="含氟小环 碘代环丙烯 3,3-二氟-1-碘代环丙烯 徐伟 Wei Xu 程战领 Zhan-Ling Cheng 陈庆云 Qing-Yun Chen 钯催化 金催化 Accessing elusive σ-type cyclopropenium cation equivalents through redox gold catalysis 10.1021/jo020431v 10.1016/j.jfluchem.2004.10.003">
+            <p class="record-meta">2024 · 正文引证</p>
+            <h3><a href="../extensions/index.html#epfl-2024">EPFL · 碘代环丙烯的钯催化偶联与金催化新方法</a></h3>
+            <p>引言文献 23、24 分别引用徐伟与陈庆云（2002）、程战领与陈庆云（2005）的<a href="../../../topics/fluorinated-small-rings/index.html#epfl-cyclopropenes">含氟小环研究</a>。两篇被引论文均不在本样本选取的 12 篇代表性原作之列。此处单列施引论文，计 1 篇。</p>
+            <p>Xiangdong Li, Matthew D. Wodrich, Jérôme Waser，<i>Nature Chemistry 16(6), 901–912</i>。<a href="https://doi.org/10.1038/s41557-024-01535-8" target="_blank" rel="noopener noreferrer">DOI 10.1038/s41557-024-01535-8 ↗</a></p>
           </li>
           <li data-keywords="单电子转移 光诱导 光化学 2018 图式 12 文献 36 10.1039/C7QO00946A Shining light on halogen-bonding complexes: a catalyst-free activation mode of carbon–halogen bonds for the generation of carbon-centered radicals">
             <p class="record-meta">2023 · 学术综述</p>
@@ -134,6 +140,12 @@ const reviewedPublications = new Map(data.selected.history
   .map(record => [record.archive_id, record]));
 // 以样本 ID 关联人工核验的释文，原始记录、年份和合并版本均保持原样。
 const annotations = new Map([
+  ["https://doi.org/10.1016/j.jfluchem.2004.10.003", {
+    keywords: "程战领 陈庆云 Zhan-Ling Cheng Qing-Yun Chen 2005 含氟小环 碘代环丙烯 Sonogashira EPFL",
+    note: "程战领与陈庆云的论文正式刊于 2005 年第 126 卷第 1 期，第 39–43 页。EPFL 团队在 2024 年论文引言中引用此文，列为文献 24。",
+    label: "查看 EPFL 正文引证",
+    href: "../extensions/index.html#epfl-2024"
+  }],
   ["https://doi.org/10.1002/anie.201409705", {
     keywords: "Bing Gao Yanchuan Zhao Jinbo Hu AgF 氟化银 烯烃交叉偶联 陈试剂 MFSDA 三氟甲基 陈庆云 吴生文 1991 正文引证",
     note: "高兵、赵延川、胡金波的论文于 2014 年在线发表，正式刊于 2015 年第 54 卷第 2 期。引言回顾陈试剂，实验采用氟化银。",
@@ -316,6 +328,7 @@ resetFilters.addEventListener("click", () => {
   queryFilter.focus();
 });
 applyFilters();
+if (location.hash === "#supplement-epfl-2024" && !supplement.hidden) supplement.open = true;
 </script>
 </body>
 </html>
