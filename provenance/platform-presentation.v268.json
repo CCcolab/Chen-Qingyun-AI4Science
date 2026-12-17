@@ -1,0 +1,179 @@
+{
+  "schema_version": "268.0",
+  "presentation_id": "PLATFORM-SMALL-RING-ACCESS-20261217-v268",
+  "publication_kind": "small_ring_access",
+  "previous_presentation_commit": "38095805d0a8c31d1689b469931131f822b593d2",
+  "changed_html_paths": [
+    "achievements/citations/extensions/index.html",
+    "achievements/citations/openalex/index.html",
+    "index.html",
+    "topics/fluorinated-small-rings/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v267.json",
+    "sha256": "f5a9cdaf346731ff15891f4a67b90b6c95f5e1cc390464dec1022a5813781c2c",
+    "presentation_id": "PLATFORM-EPFL-CITATION-20261217-v267"
+  },
+  "change_reason": "核对含氟小环 2002 年与 2005 年原作的公开查阅方式，区分 2005 年两条同题记录及 EPFL 引言所引卷页，以人工注释保留 OpenAlex 原始数据。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/achievements/citations/extensions/index.html",
+      "old_sha256": "71cc1fcb0c40ac27107993bc9741561e0780a0574fa3b5d6b3a34246544c7a9b",
+      "old_bytes": 47609,
+      "new_sha256": "a4f8f2c6253334c37a8630a9a9594ec4099f198c06fa459c57a49f31adb3a41a",
+      "new_bytes": 47880,
+      "edits": [
+        {
+          "old_offset": 29645,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/openalex/index.html",
+      "old_sha256": "d7a1c06ce0dc039997b5aee19c255496e6ae87aa8e2d6ea350e4f5adf8c851a6",
+      "old_bytes": 398005,
+      "new_sha256": "16bff8575c7bca851d000bf70f43cf6b6b6ab41c6ac1a0de4cff291567269f33",
+      "new_bytes": 398831,
+      "edits": [
+        {
+          "old_offset": 389271,
+          "replacement": 1
+        },
+        {
+          "old_offset": 389530,
+          "replacement": 2
+        },
+        {
+          "old_offset": 393251,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "site/index.html",
+      "old_sha256": "b4be3ec5b09b6791a4c83b78200918a898ed9f723d0f29a779d3621e380a0a25",
+      "old_bytes": 339145,
+      "new_sha256": "bdba029c23850db605fcc69cf8251c3f4e16a53720e81274f5f563dad74993ec",
+      "new_bytes": 339818,
+      "edits": [
+        {
+          "old_offset": 186431,
+          "replacement": 4
+        },
+        {
+          "old_offset": 188866,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluorinated-small-rings/index.html",
+      "old_sha256": "9e6c4cf4393300bd171dfc189f7345da008b09999a066c6cb8a4bf942c5a61d8",
+      "old_bytes": 11648,
+      "new_sha256": "5514ad7e440a172c98f10d5de4b966af5540e96fe25976770023483bb9b17f7f",
+      "new_bytes": 14836,
+      "edits": [
+        {
+          "old_offset": 3182,
+          "replacement": 6
+        },
+        {
+          "old_offset": 4057,
+          "replacement": 7
+        },
+        {
+          "old_offset": 4764,
+          "replacement": 8
+        },
+        {
+          "old_offset": 8148,
+          "replacement": 9
+        },
+        {
+          "old_offset": 8375,
+          "replacement": 10
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "c5dd95fbd0d418757af12705892d7f1bbbdfe1ec55278b6f05d3375b1e113dfa",
+      "old_bytes": 39227,
+      "new_sha256": "1d8e88dcbb3dd2c75aa25190414c2c0d8bc9cd2656981cb6e9d3f1dbb7cddf09",
+      "new_bytes": 39357,
+      "edits": [
+        {
+          "old_offset": 14201,
+          "replacement": 11
+        },
+        {
+          "old_offset": 34243,
+          "replacement": 12
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "            <a href=\"../../../topics/fluorinated-small-rings/index.html#ref-cq-h21\">2002 年 · 摘要与补充材料 →</a>\n            <a href=\"../../../topics/fluorinated-small-rings/index.html#ref-cheng-chen-2005\">2005 年 · 文献 24 题录与同题辨析 →</a>\n"
+    },
+    {
+      "old": "note: \"程战领与陈庆云的论文正式刊于 2005 年第 126 卷第 1 期，第 39–43 页。EPFL 团队在 2024 年论文引言中引用此文，列为文献 24",
+      "new": "bibliography_href: \"../../../topics/fluorinated-small-rings/index.html#ref-cheng-chen-2005\",\n    note: \"正式刊于 2005 年第 126 卷第 1 期，第 39–43 页（DOI 末尾 .003）。EPFL 论文引言的文献 24 引用这条记录。点击题名可核对题录，尚未核实开放全文"
+    },
+    {
+      "old": "",
+      "new": "  }],\n  [\"https://doi.org/10.1016/j.jfluchem.2004.10.012\", {\n    keywords: \"程战领 陈庆云 Zhan-Ling Cheng Qing-Yun Chen 2005 含氟小环 碘代环丙烯 Sonogashira 勘误 10.1016/j.jfluchem.2005.02.001\",\n    bibliography_href: \"../../../topics/fluorinated-small-rings/index.html#ref-cheng-chen-2005-93\",\n    note: \"正式刊于 2005 年第 126 卷第 1 期，第 93–97 页（DOI 末尾 .012）。期刊提供摘要，开放全文尚未核实。第 5 期第 853 页的勘误指向这条记录。两条同题记录按原始样本保留。\",\n    label: \"核对勘误题录\",\n    href: \"../../../topics/fluorinated-small-rings/index.html#ref-cheng-chen-erratum\"\n"
+    },
+    {
+      "old": "",
+      "new": "annotation?.bibliography_href ?? "
+    },
+    {
+      "old": "Difluorocarbene chemistry: synthesis of gem-difluorocyclopropenylalkynes and 3,3,3′,3′-tetrafluorobicyclopropyl-1,1′-dienes</code><span class=\"source-kind reference-line-label\">原始论文</span><h3><a href=\"topics/fluorinated-small-rings/index.html#cheng-chen-2005\">二氟卡宾化学 · 偕二氟环丙烯基炔烃与四氟双环丙烯的合成</a></h3><p>Zhan-Ling Cheng, Qing-Yun Chen，2005，<i>Journal of Fluorine Chemistry 126(1), 39–43</i>。<a href=\"https://doi.org/10.1016/j.jfluchem.2004.10.003\" target=\"_blank\" rel=\"noopener noreferrer\">DOI 10.1016/j.jfluchem.2004.10.003",
+      "new": "同题 勘误 93–97 10.1016/j.jfluchem.2004.10.012 10.1016/j.jfluchem.2005.02.001 Difluorocarbene chemistry: synthesis of gem-difluorocyclopropenylalkynes and 3,3,3′,3′-tetrafluorobicyclopropyl-1,1′-dienes</code><span class=\"source-kind reference-line-label\">原始论文</span><h3><a href=\"topics/fluorinated-small-rings/index.html#cheng-chen-2005\">二氟卡宾化学 · 偕二氟环丙烯基炔烃与四氟双环丙烯的合成</a></h3><p>Zhan-Ling Cheng, Qing-Yun Chen，2005，<i>Journal of Fluorine Chemistry 126(1), 39–43</i>。DOI 10.1016/j.jfluchem.2004.10.003。<a href=\"topics/fluorinated-small-rings/index.html#ref-cheng-chen-2005\">EPFL 文献 24 题录</a>（未核实开放全文）。另见<a href=\"topics/fluorinated-small-rings/index.html#ref-cheng-chen-2005-93\">第 93–97 页同题记录（.012）与勘误"
+    },
+    {
+      "old": "https://doi.org/10.1021/jo020431v\" target=\"_blank\" rel=\"noopener noreferrer\">偕二氟碘代环丙烯及其反应</a></h3><p>Wei Xu、Qing-Yun Chen；2002；Journal of Organic Chemistry 67(26), 9421–9427。 DOI：10.1021/jo020431v。",
+      "new": "topics/fluorinated-small-rings/index.html#ref-cq-h21\">偕二氟碘代环丙烯及其反应</a></h3><p>Wei Xu、Qing-Yun Chen；2002；Journal of Organic Chemistry 67(26), 9421–9427。DOI 10.1021/jo020431v。<a href=\"https://acs.figshare.com/articles/journal_contribution/3_3-Difluoro-1-iodocyclopropenes_A_Simple_Synthesis_and_Their_Reactions/3693873\" target=\"_blank\" rel=\"noopener noreferrer\">ACS 摘要与补充材料一</a> · <a href=\"https://acs.figshare.com/articles/journal_contribution/3_3-Difluoro-1-iodocyclopropenes_A_Simple_Synthesis_and_Their_Reactions/3693879\" target=\"_blank\" rel=\"noopener noreferrer\">补充材料二</a>（均非论文全文） · "
+    },
+    {
+      "old": "",
+      "new": "\n.ring-source{margin:1em 0;padding:1em 1.2em;background:#f3f7f3;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px}\n.ring-source h3{font-size:1.12rem;margin:0 0 .55em}\n.ring-source,.ring-source [id]{scroll-margin-top:20px}\n.ring-source .paper-title{font-size:.92rem;color:var(--muted);line-height:1.6}\n.ring-source p:last-child{margin-bottom:0}\n.ring-links{display:flex;flex-wrap:wrap;gap:.25rem 1.15rem;font-weight:600}\n.ring-source [id]{border-top:1px solid var(--line);padding-top:.65em;margin-top:.65em}\n.ring-source:target,.ring-source [id]:target{outline:2px solid #a77443;outline-offset:3px}\n@media(max-width:600px){.ring-source{padding:.85em}.ring-links{gap:.4rem 1rem}}\n"
+    },
+    {
+      "old": "",
+      "new": "原作查阅与"
+    },
+    {
+      "old": "在原来连碘的位置接入炔基。</strong>程战领与陈庆云将这类碘代环丙烯与末端炔烃进行 Sonogashira 偶联，得到<a href=\"#ref-cheng-chen-2005\">偕二氟环丙烯基炔烃</a>。新形成的碳–碳键把三元环与炔基连接起来，环内双键得以保留。",
+      "new": "以炔基取代碘。</strong>程战领与陈庆云将这类碘代环丙烯与末端炔烃进行 Sonogashira 偶联，得到<a href=\"#ref-cheng-chen-2005\">偕二氟环丙烯基炔烃</a>。新形成的碳–碳键把三元环与炔基连接起来，环内双键得以保留。<a href=\"#ref-cheng-chen-2005-93\">同题记录与勘误</a>"
+    },
+    {
+      "old": "参考资料</h2",
+      "new": "原作查阅与参考资料</h2>\n<p>目前尚未核实两篇原作有可直接阅读的官方全文或开放作者稿。需要全文时，可凭 DOI 向所在图书馆查询馆藏或申请文献传递。</p>\n<section id=\"ref-cq-h21\" class=\"ring-source\">\n<h3>2002 年 · 徐伟、陈庆云｜摘要与补充材料</h3>\n<p class=\"paper-title\" lang=\"en\">Wei Xu, Qing-Yun Chen. 3,3-Difluoro-1-iodocyclopropenes: A Simple Synthesis and Their Reactions. <i>J. Org. Chem.</i> 67(26), 9421–9427 (2002). DOI 10.1021/jo020431v</p>\n<p>美国化学会（ACS）公开了摘要和两份补充材料。第一份从单晶结构图开始，第二份接续核磁谱图。两份 PDF 均为论文附件，未收录正文。</p>\n<p class=\"ring-links\"><a href=\"https://acs.figshare.com/articles/journal_contribution/3_3-Difluoro-1-iodocyclopropenes_A_Simple_Synthesis_and_Their_Reactions/3693873\" target=\"_blank\" rel=\"noopener noreferrer\">ACS 摘要及补充材料一（40 页）</a><a href=\"https://acs.figshare.com/articles/journal_contribution/3_3-Difluoro-1-iodocyclopropenes_A_Simple_Synthesis_and_Their_Reactions/3693879\" target=\"_blank\" rel=\"noopener noreferrer\">ACS 摘要及补充材料二（31 页）</a><a href=\"https://www.nature.com/articles/s41557-024-01535-8#ref-CR23\" target=\"_blank\" rel=\"noopener noreferrer\">EPFL 文献 23</a></p>\n</section>\n<section id=\"ref-cheng-chen-2005\" class=\"ring-source\">\n<h3>2005 年 · 程战领、陈庆云｜两条同题记录</h3>\n<p class=\"paper-title\" lang=\"en\">Zhan-Ling Cheng, Qing-Yun Chen. Difluorocarbene chemistry: synthesis of gem-difluorocyclopropenylalkynes and 3,3,3′,3′-tetrafluorobicyclopropyl-1,1′-dienes. <i>Journal of Fluorine Chemistry</i> 126(1), January 2005.</p>\n<p><strong>第 39–43 页 · EPFL 引用的原作。</strong>文献 24 所列页码对应 DOI 10.1016/j.jfluchem.2004.10.003。可直接核对题录。</p>\n<p class=\"ring-links\"><a href=\"https://www.nature.com/articles/s41557-024-01535-8#ref-CR24\" target=\"_blank\" rel=\"noopener noreferrer\">EPFL 文献 24</a><a href=\"https://api.crossref.org/works/10.1016/j.jfluchem.2004.10.003/transform/application/vnd.crossref.unixref+xml\" target=\"_blank\" rel=\"noopener noreferrer\">第 39–43 页题录（Crossref XML）</a></p>\n<div id=\"ref-cheng-chen-2005-93\">\n<p><strong>第 93–97 页 · 同题记录。</strong>作者、题名和卷期相同，DOI 为 10.1016/j.jfluchem.2004.10.012。这条记录的期刊摘要介绍了碘代环丙烯与末端炔烃的 Sonogashira 偶联，以及产物与二氟卡宾的进一步环加成。出版社页面可能要求访问验证。</p>\n<p><a href=\"https://api.crossref.org/works/10.1016/j.jfluchem.2004.10.012/transform/application/vnd.crossref.unixref+xml\" target=\"_blank\" rel=\"noopener noreferrer\">第 93–97 页题录（Crossref XML）</a></p>\n</div>\n<div id=\"ref-cheng-chen-erratum\">\n<p><strong>第 5 期第 853 页 · 勘误。</strong>2005 年 5 月的勘误题名明确指向第 93–97 页，DOI 为 10.1016/j.jfluchem.2005.02.001。目前仅核实勘误题录，尚无法据此判定同题刊载的原因或两份正文的差异。本站按一项研究收录。</p>\n<p><a href=\"https://api.crossref.org/works/10.1016/j.jfluchem.2005.02.001/transform/application/vnd.crossref.unixref+xml\" target=\"_blank\" rel=\"noopener noreferrer\">勘误题录（Crossref XML）</a></p>\n</div></section>\n<h3>其他参考资料</h3"
+    },
+    {
+      "old": "<li id=\"ref-cq-h21\"><b>CQ-H21</b> · <a href=\"https://pubs.acs.org/doi/10.1021/jo020431v\">3,3-Difluoro-1-iodocyclopropenes: A Simple Synthesis and Their Reactions</a>；2002，J. Org. Chem. 67(26), 9421–9427；DOI 10.1021/jo020431v。<a href=\"https://www.nature.com/articles/s41557-024-01535-8#ref-CR23\" target=\"_blank\" rel=\"noopener noreferrer\">核对 EPFL 论文文献 23</a>。</li>\n<li id=\"ref-cheng-chen-2005\">Zhan-Ling Cheng, Qing-Yun Chen，<a href=\"https://doi.org/10.1016/j.jfluchem.2004.10.003\" target=\"_blank\" rel=\"noopener noreferrer\">Difluorocarbene chemistry: synthesis of gem-difluorocyclopropenylalkynes and 3,3,3′,3′-tetrafluorobicyclopropyl-1,1′-dienes</a>，2005，<i>Journal of Fluorine Chemistry 126(1), 39–43</i>。DOI 10.1016/j.jfluchem.2004.10.003。<a href=\"https://www.nature.com/articles/s41557-024-01535-8#ref-CR24\" target=\"_blank\" rel=\"noopener noreferrer\">核对 EPFL 论文文献 24</a>。</li>\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "import small_ring_access_publication as small_ring_access\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (small_ring_access, small_ring_access.V267_ADDITIONS)"
+    }
+  ]
+}

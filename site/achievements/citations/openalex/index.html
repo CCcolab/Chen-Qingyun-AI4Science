@@ -142,9 +142,17 @@ const reviewedPublications = new Map(data.selected.history
 const annotations = new Map([
   ["https://doi.org/10.1016/j.jfluchem.2004.10.003", {
     keywords: "程战领 陈庆云 Zhan-Ling Cheng Qing-Yun Chen 2005 含氟小环 碘代环丙烯 Sonogashira EPFL",
-    note: "程战领与陈庆云的论文正式刊于 2005 年第 126 卷第 1 期，第 39–43 页。EPFL 团队在 2024 年论文引言中引用此文，列为文献 24。",
+    bibliography_href: "../../../topics/fluorinated-small-rings/index.html#ref-cheng-chen-2005",
+    note: "正式刊于 2005 年第 126 卷第 1 期，第 39–43 页（DOI 末尾 .003）。EPFL 论文引言的文献 24 引用这条记录。点击题名可核对题录，尚未核实开放全文。",
     label: "查看 EPFL 正文引证",
     href: "../extensions/index.html#epfl-2024"
+  }],
+  ["https://doi.org/10.1016/j.jfluchem.2004.10.012", {
+    keywords: "程战领 陈庆云 Zhan-Ling Cheng Qing-Yun Chen 2005 含氟小环 碘代环丙烯 Sonogashira 勘误 10.1016/j.jfluchem.2005.02.001",
+    bibliography_href: "../../../topics/fluorinated-small-rings/index.html#ref-cheng-chen-2005-93",
+    note: "正式刊于 2005 年第 126 卷第 1 期，第 93–97 页（DOI 末尾 .012）。期刊提供摘要，开放全文尚未核实。第 5 期第 853 页的勘误指向这条记录。两条同题记录按原始样本保留。",
+    label: "核对勘误题录",
+    href: "../../../topics/fluorinated-small-rings/index.html#ref-cheng-chen-erratum"
   }],
   ["https://doi.org/10.1002/anie.201409705", {
     keywords: "Bing Gao Yanchuan Zhao Jinbo Hu AgF 氟化银 烯烃交叉偶联 陈试剂 MFSDA 三氟甲基 陈庆云 吴生文 1991 正文引证",
@@ -219,7 +227,7 @@ function showNextPage() {
       if (index) seeds.append(" · ");
       seeds.append(makeLink(title, url));
     });
-    item.append(makeLink(record.title, reviewed?.bibliography_href ?? record.url), meta);
+    item.append(makeLink(record.title, reviewed?.bibliography_href ?? annotation?.bibliography_href ?? record.url), meta);
     if (reviewed) {
       const access = makeElement("p", reviewed.access_note);
       reviewed.sources.forEach(({label, url}, index) => {
