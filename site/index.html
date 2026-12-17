@@ -392,6 +392,7 @@
 @media(max-width:480px){.home-book-feature{column-gap:.75rem}.home-book-content{display:contents}.home-book-heading{align-self:center}.home-book-copy{grid-column:1/-1}}
 .home-biography a{color:#155d55;text-underline-offset:.18em}
 .home-lines-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;margin:1rem 0 0;font-size:.9rem}
+#research .major-achievement-card .home-lines-nav{margin-top:auto;font-size:.88rem}
 .home-line-alias{display:block;scroll-margin-top:24px}
 @media(max-width:640px){.major-achievement-grid{grid-template-columns:minmax(0,1fr)}}
 
@@ -439,7 +440,7 @@
 <style>
 .site-header{background:var(--white);border-bottom:1px solid var(--line)}.header-inner{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;text-decoration:none}.brand-name{font:700 16px var(--serif);white-space:nowrap}.brand-name small{display:block;color:var(--soft);font:11px var(--sans);margin-top:4px}.nav{display:flex;align-items:center;gap:25px}.nav a{font-size:14px;text-decoration:none;color:var(--soft)}.nav a:hover{color:var(--teal)}.nav-label{font-size:12px;color:#66736e;border-left:1px solid var(--line);padding-left:22px}@media(max-width:720px){.header-inner{display:block;padding:15px 0}.nav{gap:20px;overflow-x:auto;padding-top:15px}.nav a{white-space:nowrap}.nav-label{margin-left:auto;white-space:nowrap}}
 </style>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="#top" aria-label="回到首页"><span class="brand-name">陈庆云纪念专题<small>科研成就与学术传承</small></span></a><nav class="nav" aria-label="主导航"><a href="#major-achievements">主要学术成就</a><a href="#achievements-honors-impact">荣誉与回响</a><a href="#people">生平与研究历程</a><a href="#achievement-lines-preview">完整科研脉络</a><a href="#research">AI辅助整理</a><a href="#references">参考资料</a></nav></div></header>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="#top" aria-label="回到首页"><span class="brand-name">陈庆云纪念专题<small>科研成就与学术传承</small></span></a><nav class="nav" aria-label="主导航"><a href="#major-achievements">主要学术成就</a><a href="#achievements-honors-impact">荣誉与回响</a><a href="#people">生平与研究历程</a><a href="#achievement-lines-preview">完整科研脉络</a><a href="#research">AI 科研拓展</a><a href="#references">参考资料</a></nav></div></header>
 <main id="main" tabindex="-1">
 
 <style>
@@ -1539,11 +1540,29 @@
 <!-- AI_RESEARCH_HOME:BEGIN -->
 <section class="home-research-lines" id="research" aria-labelledby="home-ai-research-title">
   <div class="wrap home-research-lines-panel">
-    <h2 id="home-ai-research-title">AI辅助资料整理与研究</h2>
-    <p class="home-biography-lede">沿八条科研成果线，用AI辅助对应原始文献、数据和支持信息。各线研究页展示已保存的文献对照与数值复核，标注原作者及出处。</p>
     <span class="home-line-alias" id="d05" aria-hidden="true"></span>
-    <nav class="home-lines-nav" aria-label="AI辅助研究阅读入口">
-      <a href="research/index.html#research-index">查看研究目录与核对结果 →</a>
+    <h2 id="home-ai-research-title">AI 驱动的科研成果拓展</h2>
+    <p class="home-biography-lede">用 AI 讲述陈庆云与合作者的研究故事，带读者动手复算原刊数据。</p>
+    <div class="major-achievement-grid">
+      <article class="major-achievement-card">
+        <h3><a href="research/media/index.html">AI 音视频</a></h3>
+        <p>一个副产物、一次溶剂更换，怎样引出新的研究？两期节目都可切换音频与视频，分段查阅原文。</p>
+        <nav class="home-lines-nav" aria-label="选择节目">
+          <a href="research/media/index.html#chen">从副产物到“陈试剂”</a>
+          <a href="research/media/index.html#set">追问溶剂效应</a>
+        </nav>
+      </article>
+      <article class="major-achievement-card">
+        <h3><a href="research/index.html#ai-a03">全氟叔丁基碘的紫外光谱复算</a></h3>
+        <p>切换乙醇和乙醚，比较三种碘代物的吸收峰。把波长换成波数，蓝移的大小顺序会变吗？</p>
+        <nav class="home-lines-nav" aria-label="复算项目">
+          <a href="research/index.html#ai-a03">比较蓝移</a>
+          <a href="research/index.html#ai-a01">双酚 AF 收率与衍生物摩尔折射</a>
+        </nav>
+      </article>
+    </div>
+    <nav class="home-lines-nav" aria-label="AI 科研拓展">
+      <a href="research/index.html#research-index">查看全部 AI 拓展项目 →</a>
     </nav>
   </div>
 </section>
