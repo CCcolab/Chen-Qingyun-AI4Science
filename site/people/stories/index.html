@@ -16,6 +16,10 @@
 .story-actions a:hover,footer nav a:hover{background:#edf4ee}
 .story-line{color:var(--accent);font-size:.9rem;font-weight:600}
 .story h3{scroll-margin-top:1.5rem}
+.story-actions .substory-return,
+:is(#stories-st07,#stories-st14):target ~ .story-actions .story-return{display:none}
+#stories-st07:target ~ .story-actions [href$="#heritage-story-st07"],
+#stories-st14:target ~ .story-actions [href$="#heritage-story-st14"]{display:inline-block}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -111,7 +115,9 @@
   <a href="../index.html#a09-writing">独立写作</a>
   <a href="../index.html#structure-evidence">谱图与结构鉴定</a>
   <a href="../../topics/fluoroporphyrins/index.html#a08-cooperation">卟啉研究中的师生合作</a>
-  <a href="../../index.html#heritage-story-st05">返回首页对应脉络</a>
+  <a class="story-return" href="../../index.html#heritage-story-st05">返回首页对应脉络</a>
+  <a class="substory-return" href="../../index.html#heritage-story-st07">返回首页对应脉络</a>
+  <a class="substory-return" href="../../index.html#heritage-story-st14">返回首页对应脉络</a>
   <a href="#story-index">返回故事目录 ↑</a>
 </nav>
 </article>

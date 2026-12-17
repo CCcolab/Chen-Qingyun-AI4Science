@@ -165,8 +165,8 @@ def inspect_home_diagram(site, science, registry, major_entries):
     titles = []
     materials = {
         '含氟小环': 'topics/fluorinated-small-rings/index.html#record-small-rings',
-        '脱氧氟化': 'topics/deoxyfluorination/index.html#topic-deoxyfluorination',
-        '氟磺酰化': 'topics/sulfonyl-fluoride/index.html#record-late-functional-groups',
+        '脱氧氟化': 'topics/deoxyfluorination/index.html#a08-deep-reading',
+        '氟磺酰化': 'topics/sulfonyl-fluoride/index.html#topic-sulfonyl-fluoride',
         '表面活性剂': 'topics/sulfonyl-fluoride/index.html#a08-surfactants',
         '含氟离子液体': 'achievements/index.html#record-fluorinated-ionic-liquids',
         '内侧碳氟烷基化': 'topics/fluoroporphyrins/index.html#a08-inner-carbon',
@@ -206,9 +206,12 @@ def inspect_home_diagram(site, science, registry, major_entries):
                 raise ValueError('Each of the six late-career research links must match its specific subject')
             routes.add('achievements/index.html')
         if number == 'A09':
-            routes = {'people/index.html'}
+            routes = {'people/index.html', 'people/sources/index.html'}
         for link in children:
             page, anchor = destination(site, 'index.html', link)
+            if number == 'A09' and (page == 'people/sources/index.html' or link.text() == '学术档案'):
+                if (link.text(), page, anchor) != ('学术档案', 'people/sources/index.html', 'a09-academic-archive'):
+                    raise ValueError('The academic archive must open the bibliography directly')
             if (not link.text() or not anchor or page not in routes | {'people/stories/index.html'}
                     or (page, anchor) in subtopics):
                 raise ValueError(number+' has an incorrect or duplicate entry: '+link.text())

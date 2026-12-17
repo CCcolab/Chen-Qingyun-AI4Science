@@ -224,6 +224,7 @@ import media_playback_publication as media_playback
 import epfl_citation_publication as epfl_citation
 import small_ring_access_publication as small_ring_access
 import small_ring_navigation_publication as small_ring_navigation
+import diagram_landings_publication as diagram_landings
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -507,7 +508,8 @@ def _previous(root):
                  (media_playback, media_playback.V265_ADDITIONS),
                  (epfl_citation, epfl_citation.V266_ADDITIONS),
                  (small_ring_access, small_ring_access.V267_ADDITIONS),
-                 (small_ring_navigation, small_ring_navigation.V268_ADDITIONS))
+                 (small_ring_navigation, small_ring_navigation.V268_ADDITIONS),
+                 (diagram_landings, diagram_landings.V269_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
