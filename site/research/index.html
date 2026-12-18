@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI 驱动的科研成果拓展｜陈庆云院士的科研成就与学术传承</title>
-<meta name="description" content="听陈试剂与单电子转移的 AI 音视频，切换溶剂比较全氟叔丁基碘的紫外蓝移，查阅双酚 AF 收率和六氟丙酮衍生物摩尔折射复算。">
+<meta name="description" content="通过 AI 音视频了解陈试剂和单电子转移研究，按段查阅论文。附双酚 AF 收率、摩尔折射等原文核对资料。">
 <style>
 :root{color-scheme:light;--ink:#172b29;--pine:#143c38;--accent:#12685e;--muted:#4d6560;--paper:#fffefa;--tint:#eff5ef;--line:#d1dfd6;--gold:#885524}
 *{box-sizing:border-box}
@@ -24,15 +24,15 @@ h3{font-size:1.18rem}
 header{background:var(--pine);color:var(--paper);padding:1.7rem 0 2rem}
 header p{color:#e0eee8}
 header a{color:#f6ebd7;text-decoration:none}
-nav,.links,.section-top,.controls,.axis{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1rem}
-nav,.home,.section-top>a,.time,.credit,footer,.table-note,.result-identity,#ai-collation-scope{font-size:.925rem}
+nav,.links,.section-top{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1rem}
+nav,.home,.section-top>a,.time,footer,.table-note,.result-identity,#ai-collation-scope{font-size:.925rem}
 header nav{margin-top:1.2rem;gap:.6rem}
 header nav a{padding:.28rem .88rem;border:1px solid #80a199;border-radius:2rem;color:white}
 header a:hover{color:#ffda9d}
 header nav a:hover{background:#29544e}
 main>section,main>aside{margin:1.5rem 0;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:clamp(18px,3vw,34px)}
-.section-top,.axis,.controls{justify-content:space-between}
-.lede,.credit,.episode p,.table-note,#ai-collation-scope{color:var(--muted)}
+.section-top{justify-content:space-between}
+.lede,.episode p,.table-note,#ai-collation-scope{color:var(--muted)}
 .lede{margin:.5rem 0 1.2rem}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
 .episode,.case{background:var(--tint);border:1px solid var(--line);border-radius:10px}
@@ -43,27 +43,8 @@ main>section,main>aside{margin:1.5rem 0;background:var(--paper);border:1px solid
 .episode p{font-size:.94rem;line-height:1.62}
 .time{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
 .time span{font-size:.82em}
-.experiment{border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.controls{background:var(--tint);padding:1rem 1.5rem;gap:.7rem}
-.controls[hidden]{display:none}
-.controls div{display:flex;align-items:center;gap:.4rem;font-size:.95rem}
-.controls span{margin-right:.4rem;font-weight:650}
-button{border:1px solid #9cb8aa;border-radius:2rem;padding:.35em 1em;font:inherit;color:#12554f;background:var(--paper);min-height:42px;cursor:pointer}
-button:hover{border-color:var(--accent)}
-button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent);font-weight:bold}
-.chart{padding:1.35rem 1.5rem 0;font-variant-numeric:tabular-nums}
-.axis{gap:.25rem;margin-bottom:1rem}
-.axis span,small{display:block;color:var(--muted);font-weight:400;font-size:.9rem}
-.shift-row{display:grid;grid-template-columns:10rem 1fr 6rem;align-items:center;gap:1rem;margin:.8rem 0;font-weight:650}
-.track{height:1rem;background:#e7eee9;border-radius:0 .25rem .25rem 0}
-.track i{display:block;height:100%;border-radius:inherit;background:#23786d}
-.shift-value{text-align:right;font-size:1.12rem;color:var(--accent)}
-.shift-row[data-compound="2"] .track i{background:#ae7339}
-.shift-row[data-compound="2"] .shift-value,.working{color:var(--gold)}
-.working{background:#f9f3e8;display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem 1rem;padding:.6rem 1rem;border-radius:6px;font-weight:650;margin-top:1.25rem}
-#formula{font-weight:500}
-.finding{padding:1rem 1.5rem 1.25rem}
-.credit{margin:.9rem 0 1.3rem}
+.uv-bookmark{display:none}
+.uv-bookmark:target{display:block;padding:1rem 0}
 .case{padding:1.2rem;display:flex;flex-direction:column;min-width:0}
 .case p{margin:.65rem 0 1rem}
 .case strong{color:var(--accent)}
@@ -106,15 +87,7 @@ footer{padding:.4rem 0 2.5rem}
  .episode>div{padding:.8rem}
  .episode h3{font-size:1rem}
  .time{float:right;font-size:.85rem;margin-left:.25rem}
- .case,.controls,.finding{padding:.9rem}
- .controls div{display:grid;grid-template-columns:auto 1fr 1fr;width:100%}
- button{font-size:.9rem;padding:.3em .5em;min-height:44px}
- .chart{padding:1rem .85rem 0}
- .axis{display:block}
- .axis h3{font-size:1.02rem}
- .shift-row{grid-template-columns:1fr auto;gap:.25rem;margin:1rem 0}
- .track{grid-row:2;grid-column:1/-1;height:.6rem}
- .working{padding:.65rem;font-size:.92rem}
+ .case{padding:.9rem}
  .result-evidence,.record,.history-records,.pending-work,.future-work,.evidence{padding:.7rem}
  .result-table{font-size:.9rem}
 }
@@ -126,8 +99,8 @@ footer{padding:.4rem 0 2.5rem}
   <div class="wrap">
     <a class="home" href="../index.html#research">← 返回首页</a>
     <h1>AI 驱动的科研成果拓展</h1>
-    <p>AI 将陈庆云与合作者的论文改编成音视频故事，也把原刊中的数据表变成互动图。听一段讲解，或换个角度复算一组数据。</p>
-    <nav aria-label="项目导航"><a href="#programs">AI 音视频</a><a href="#ai-a03">紫外光谱复算</a><a href="#ai-a01">收率与摩尔折射</a><a href="#records">原文核对档案</a></nav>
+    <p>从一次意外出现的副产物到一次改变反应结果的溶剂更换，听 AI 讲述陈庆云与合作者如何追问实验现象。</p>
+    <nav aria-label="项目导航"><a href="#programs">AI 音视频</a><a href="#ai-a01">收率与摩尔折射</a><a href="#records">原文核对档案</a></nav>
   </div>
 </header>
 <main class="wrap" id="main">
@@ -151,37 +124,23 @@ footer{padding:.4rem 0 2.5rem}
       </a>
     </div>
   </section>
-  <section id="ai-a03" aria-labelledby="ai-a03-title">
-    <div class="section-top"><h2 id="ai-a03-title">全氟叔丁基碘的紫外光谱复算</h2><a href="../pftb/index.html#a03-deep-reading">阅读原研究 →</a></div>
-    <p class="lede">把波长换成波数，三种碘代物的蓝移大小顺序会变吗？切换溶剂和比较尺度，用同一组吸收峰试一试。</p>
-    <div id="ai-a03-completed" class="experiment">
-      <div class="controls" hidden>
-        <div role="group" aria-label="选择溶剂"><span>溶剂</span><button type="button" data-solvent="ethanol" aria-pressed="true">乙醇</button><button type="button" data-solvent="ether" aria-pressed="false">乙醚</button></div>
-        <div role="group" aria-label="比较尺度"><span>比较</span><button type="button" data-scale="nm" aria-pressed="true">波长差</button><button type="button" data-scale="wn" aria-pressed="false">波数差</button></div>
-      </div>
-      <div class="chart" aria-live="polite" aria-atomic="true">
-        <div class="axis"><h3 id="chart-title">乙醇中的蓝移量（nm）</h3><span>参照溶剂 C₆H₁₄</span></div>
-        <div class="shift-row" data-compound="0"><div>全氟正丙基碘<small>270.0 → 250.0 nm</small></div><div class="track" aria-hidden="true"><i style="width:66.667%"></i></div><strong class="shift-value">20.0</strong></div>
-        <div class="shift-row" data-compound="1"><div>全氟异丙基碘<small>274.0 → 250.0 nm</small></div><div class="track" aria-hidden="true"><i style="width:80%"></i></div><strong class="shift-value">24.0</strong></div>
-        <div class="shift-row" data-compound="2"><div>全氟叔丁基碘<small>288.0 → 260.5 nm</small></div><div class="track" aria-hidden="true"><i style="width:91.667%"></i></div><strong class="shift-value">27.5</strong></div>
-        <p class="working">全氟叔丁基碘<span id="formula">288.0 − 260.5 = 27.5 nm</span></p>
-      </div>
-      <p class="finding">在乙醇和乙醚中，按两种尺度计算，蓝移都以全氟叔丁基碘最大，全氟异丙基碘次之，全氟正丙基碘最小。这个顺序只适用于表中三种碘代物和所比较的溶剂。</p>
-    </div>
-    <p class="credit">数据取自陈庆云、蒋锡夔、陈秉启、梁梦兰合著的 <a href="https://sioc-journal.cn/Jwk_hxxb/CN/Y1966/V32/I1/18">1966 年《化学学报》第 21 页表 1</a>。程序按原表峰位换算，原刊未给出测量不确定度。</p>
-    <details class="source"><summary>表 1 的原始波长与六项换算</summary>
-<article class="result-evidence" id="a03-shift-results"><p class="result-identity">原表数据＋平台单位重放</p><h4>三种碘代物的六项紫外溶剂位移</h4><p>陈庆云、蒋锡夔、陈秉启、梁梦兰在1966年《化学学报》论文中研究全氟叔丁基碘及相应溴化物的制备、结构与反应，并用紫外溶剂位移讨论吸电性顺序。这里直接展示印刷p.21表1的对应波长和已保存换算值。</p><p class="table-note">宽表可横向滑动，查看完整列。</p><div aria-labelledby="a03-shift-results-table-1" class="result-table" role="region" tabindex="0"><table><caption id="a03-shift-results-table-1">λ为原表吸收峰λmax；波长单位nm，蓝移单位cm⁻¹</caption><thead><tr><th scope="col">完整碘代物</th><th scope="col">给体溶剂B</th><th scope="col">λH／nm</th><th scope="col">λB／nm</th><th scope="col">原表δλ／nm</th><th scope="col">换算Δν̃／cm⁻¹</th></tr></thead><tbody><tr><th scope="row">全氟正丙基碘 n-C₃F₇I</th><td>乙醇</td><td>270.0</td><td>250.0</td><td>20.0</td><td>2962.963</td></tr><tr><th scope="row">全氟异丙基碘 i-C₃F₇I</th><td>乙醇</td><td>274.0</td><td>250.0</td><td>24.0</td><td>3503.650</td></tr><tr><th scope="row">全氟叔丁基碘 (CF₃)₃CI</th><td>乙醇</td><td>288.0</td><td>260.5</td><td>27.5</td><td>3665.494</td></tr><tr><th scope="row">全氟正丙基碘 n-C₃F₇I</th><td>乙醚</td><td>270.0</td><td>256.0</td><td>14.0</td><td>2025.463</td></tr><tr><th scope="row">全氟异丙基碘 i-C₃F₇I</th><td>乙醚</td><td>274.0</td><td>257.0</td><td>17.0</td><td>2414.155</td></tr><tr><th scope="row">全氟叔丁基碘 (CF₃)₃CI</th><td>乙醚</td><td>288.0</td><td>264.0</td><td>24.0</td><td>3156.566</td></tr></tbody></table></div><p class="table-note">H沿用原表C₆H₁₄记号，当前登记未进一步指定异构体；B是乙醇或乙醚的给体溶剂记号，不是苯。原单位毫微米的数值等于nm。</p><p class="table-note">δλ=λH−λB；Δν̃=10⁷(1/λB−1/λH)，λ以nm计。正值表示蓝移。两个尺度来自同一批波长，不是两组独立实验。</p><p class="scientific-meaning"><b>科学意义：</b>在乙醇和乙醚中，两种数值表达都保留名义顺序：全氟叔丁基碘＞全氟异丙基碘＞全氟正丙基碘。平台重放使原作者所用位移证据可逐项复核，并显示结论应保留完整分子与介质条件。</p><ul class="result-limits"><li>本表没有CF₃I或C₂F₅I的直接数值；不能把n-C₃F₇I换成C₂F₅I，也不能把三种分子的位移直接升级为四种孤立基团的普适诱导顺序。</li><li>原作者的制备、结构鉴定和反应实验依原文归属；本任务只重放表格，不由这些换算裁决亲卤反应机制、游离阴离子或材料性能。</li></ul><div class="result-sources"><b>原文与结果</b><p class="links"><a href="https://sioc-journal.cn/Jwk_hxxb/CN/Y1966/V32/I1/18">1966年原论文与PDF（21页表1，24页实验方法） →</a><a href="https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/data/pftb1966_table1.csv">原表波长转录 →</a><a href="https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/results/pftb1966-uv-replay.json">六项结果与完整比较 →</a><a href="../pftb/index.html#contribution">原作者的研究贡献与论证 →</a></p></div></article>
-</details>
-<details class="source"><summary>峰位变化对蓝移排序的影响</summary>
-<article class="result-evidence" id="a03-sensitivity-results"><p class="result-identity">平台已完成 · 假定扰动诊断</p><h4>同一名义顺序的数值裕量有多大？</h4><p>乙醇中，全氟叔丁基碘与全氟异丙基碘的波数蓝移最接近，名义差为161.844074 cm⁻¹。已保存结果采用每个相关峰位独立±u nm的有界扰动模型。</p><p class="table-note">宽表可横向滑动，查看完整列。</p><div aria-labelledby="a03-sensitivity-results-table-1" class="result-table" role="region" tabindex="0"><table><caption id="a03-sensitivity-results-table-1">同一对分子的两种比较尺度</caption><thead><tr><th scope="col">比较量</th><th scope="col">名义差</th><th scope="col">区间首次接触的峰位半宽u</th></tr></thead><tbody><tr><th scope="row">波长差δλ</th><td>3.5 nm</td><td>0.875 nm</td></tr><tr><th scope="row">波数蓝移Δν̃</th><td>161.844074 cm⁻¹</td><td>0.288427 nm</td></tr></tbody></table></div><p class="table-note">按每个峰独立±0.05 nm的显示舍入假设，保存结果中各相邻比较仍分离；真实测量不确定度未由原表提供，仍记为未知。</p><p class="scientific-meaning"><b>科学意义：</b>单位变换保留了名义顺序，却改变了比较的数值裕量。这提示后续评价要区分显示精度、真实测量不确定度与物理解释，不能把某个阈值直接当作实验显著性。</p><ul class="result-limits"><li>0.288427、0.875和±0.05 nm均属声明的数学扰动模型；不是仪器精度、实验误差、置信区间，也不构成对原论文的否定。</li></ul><div class="result-sources"><b>原文与结果</b><p class="links"><a href="https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/results/REPLAY_REPORT_zh-CN.md">重放与敏感性报告 →</a><a href="https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/protocols/pftb1966_uv.json">固定协议与单位约定 →</a></p></div></article>
-</details>
-<details class="source"><summary>原刊测量条件与不确定度说明</summary>
-<article class="result-evidence" data-release-eligible="false" data-review-status="review_required" id="a03-literature-uv-method"><h4>原表重放的测量条件与不确定度边界</h4><p><b>历史原文：</b>1966论文表1报告三种完整碘代物在所列溶剂中的紫外吸收峰和溶剂位移，用于原作者的电子效应讨论。</p><p><b>平台AI核校：</b>原刊24页注明紫外仪器为Unicam SP-500；相邻20°C文字属于核磁共振测量。对18–25页全文的此次核读未找到能明确对应表1的紫外温度、浓度和光程，因此这些条件仍不由平台补填。 原刊峰位显示精度与真实测量不确定度需分开。平台所用±0.05nm只是显示舍入诊断，不能当作仪器精度、实验误差或置信区间；六项换算继续称原表数值重放。</p><div aria-labelledby="a03-literature-uv-method-table-1" class="result-table" role="region" tabindex="0"><table><caption id="a03-literature-uv-method-table-1">1966年原刊21页表1与24页方法段</caption><thead><tr><th scope="col">信息</th><th scope="col">原文核读结果</th><th scope="col">使用范围</th></tr></thead><tbody><tr><th scope="row">紫外仪器</th><td>24页Unicam SP-500</td><td>仪器字段已明</td></tr><tr><th scope="row">20°C</th><td>24页文字属于核磁共振测量</td><td>不移作紫外温度</td></tr><tr><th scope="row">UV温度、浓度、光程</th><td>在所核18–25页未找到明确对应表1的设置</td><td>不以仪器型号或epsilon反推</td></tr><tr><th scope="row">峰位真实不确定度</th><td>未给足以恢复重复性／校准的不确定度依据</td><td>±0.05 nm只作显示舍入诊断</td></tr></tbody></table></div><p class="scientific-meaning"><b>证据的意义：</b>把可回查的仪器信息与尚不能恢复的实验设置分开，限定原表数值重放所能回答的问题。</p><ul class="result-limits"><li>六项换算仍是同一原表的数值重放，不称光谱实验复现。</li><li>不能从显示位数推定实验误差、置信区间或普适基团效应，也不据未报告的不确定度否定历史观察。</li></ul><p class="table-note">来源ID：PF01</p></article>
-</details>
-<details class="notes"><summary>原作、资料来源与待核问题</summary><div class="history-records"><h3 id="ai-a03-history">历史原文与作者</h3><details class="record-archive"><summary>查阅其他文献、保存的数据与阶段档案</summary><div class="record-grid"><div class="record"><h4>历史成果与合作脉络</h4><p>结合历史研究与1966年原论文，介绍全氟叔丁基卤化物的制备和结构研究、亲核试剂作用下的反应行为、光谱与诱导效应讨论，并分别说明陈庆云、蒋锡夔、陈秉启、梁梦兰的合作。采用Krespan方法与团队随后开展的研究分开归属；这些是原作者的成果，平台新增的是资料整理。</p><p class="links"><a href="../pftb/index.html">全氟叔丁基（PFtB）化学：成果、合作与参考资料 →</a></p></div></div></details></div><div class="pending-work" id="ai-a03-pending"><h3>证据范围与待核事项</h3><ul><li>平台保存的是原表转录及数值重放；未重新测量光谱、重建完整谱线或进行峰拟合。</li><li>温度、浓度、光程和真实测量不确定度的证据见<a href="#a03-literature-uv-method">原刊测量条件核对</a>。</li><li>完整碘代物的位移不能直接搬作普适基团常数；不补造CF₃I、C₂F₅I数据，不用六项换算认证反应机理。</li></ul></div><div class="future-work" id="ai-a03-future"><h3>后续设想（尚未开展）</h3><ul><li>若未来开展独立光谱或现代模型研究，应先限定化合物、溶剂和可区分的科学问题，比较已有工作并另定协议；目前仅为设想。</li><li>当前聚焦既有学术成果的呈现与资料整理；未启动新的计算或实验。</li></ul></div><div class="evidence"><h3>历史专题与文献</h3><p><a href="../pftb/index.html#a03-contributions">全氟叔丁基（PFtB）化学主要贡献与研究分支 →</a></p><p class="links"><a href="../pftb/index.html#arguments">全氟叔丁基（PFtB）化学：原论文论证细读 →</a></p><p class="top"><a href="#research-index">返回 AI 科研拓展 ↑</a></p></div></details>
-  </section>
+  <!-- Retain bookmarks and a no-script fallback for the relocated table. -->
+  <a class="uv-bookmark" id="ai-a03" href="../pftb/index.html#ai-a03">前往全氟叔丁基专题查看光谱数据 →</a>
+  <a class="uv-bookmark" id="ai-a03-title" href="../pftb/index.html#ai-a03-title">前往全氟叔丁基专题查看光谱数据 →</a>
+  <a class="uv-bookmark" id="ai-a03-completed" href="../pftb/index.html#ai-a03-completed">前往全氟叔丁基专题查看光谱数据 →</a>
+  <a class="uv-bookmark" id="chart-title" href="../pftb/index.html#chart-title">前往全氟叔丁基专题查看光谱数据 →</a>
+  <a class="uv-bookmark" id="formula" href="../pftb/index.html#formula">前往全氟叔丁基专题查看光谱数据 →</a>
+  <a class="uv-bookmark" id="a03-shift-results" href="../pftb/index.html#a03-shift-results">前往全氟叔丁基专题查看光谱数据 →</a>
+  <a class="uv-bookmark" id="a03-shift-results-table-1" href="../pftb/index.html#a03-shift-results-table-1">前往全氟叔丁基专题查看光谱数据 →</a>
+  <a class="uv-bookmark" id="a03-sensitivity-results" href="../pftb/index.html#a03-sensitivity-results">前往全氟叔丁基专题查看光谱数据 →</a>
+  <a class="uv-bookmark" id="a03-sensitivity-results-table-1" href="../pftb/index.html#a03-sensitivity-results-table-1">前往全氟叔丁基专题查看光谱数据 →</a>
+  <a class="uv-bookmark" id="a03-literature-uv-method" href="../pftb/index.html#a03-literature-uv-method">前往全氟叔丁基专题查看光谱数据 →</a>
+  <a class="uv-bookmark" id="a03-literature-uv-method-table-1" href="../pftb/index.html#a03-literature-uv-method-table-1">前往全氟叔丁基专题查看光谱数据 →</a>
+  <a class="uv-bookmark" id="ai-a03-history" href="../pftb/index.html#ai-a03-history">前往全氟叔丁基专题查看光谱数据 →</a>
+  <a class="uv-bookmark" id="ai-a03-pending" href="../pftb/index.html#ai-a03-pending">前往全氟叔丁基专题查看光谱数据 →</a>
+  <a class="uv-bookmark" id="ai-a03-future" href="../pftb/index.html#ai-a03-future">前往全氟叔丁基专题查看光谱数据 →</a>
   <section id="ai-a01" aria-labelledby="ai-a01-title">
-    <h2 id="ai-a01-title">收率与摩尔折射复算</h2>
+    <h2 id="ai-a01-title">原刊数据核对 · 收率与摩尔折射</h2>
     <p class="lede">从两份独立的历史文献中取数，看看哪些原报值可以重现，哪些差异还需查证。</p>
     <div id="ai-a01-completed" class="pair">
       <article class="case">
@@ -219,53 +178,20 @@ footer{padding:.4rem 0 2.5rem}
 <details class="source" id="ai-a04"><summary id="ai-a04-title">F-53 的原刊署名与推广报道</summary><div id="ai-a04-completed"><div class="record" id="a04-paper-credits"><h4>原刊、集体署名与分析协作</h4><p>已有1979年原刊315–324页核读登记，324为同篇英文摘要，署名“全氟磺酸组”；323页致谢所内质谱组及上海医药工业研究院核磁组的分析协作。将其与2001年陈庆云的回顾摘要关联，展示产品研制与基础研究的联系。合成、表征与分析协作不替代工业效果试验，也不由集体署名分派个人发明份额。</p><p class="links"><a href="../topics/f53/index.html#a04-science">合成新方法带动基础研究 →</a></p></div><div class="record" id="a04-period-report"><h4>1982年剪报的数字与使用口径</h4><p>已按已有剪报核读铬雾逸出量“降低一千倍”、节约铬酸20%以上，以及每用一吨F53节电1,800万度、电费和铬酸费合计344万元的报道测算。没有把这些数字改为年效益、具体工厂的复测结果或当前安全性结论；资料整理没有重做厂试。</p><p class="links"><a href="../topics/f53/index.html#a04-1982-reported-figures">1982年同期报道中的数据与测算 →</a></p></div>
 <details class="notes"><summary>原作、资料来源与待核问题</summary><div class="history-records"><h3 id="ai-a04-history">历史原文与作者</h3><div class="record-grid"><div class="record"><h4>历史成果与合作脉络</h4><p>1975年路线探索、工厂试用、1979年扩大试验与后续基础研究共同构成F-53成果脉络。陈庆云与研究组、黄维垣、顾子恺和工程人员、实验厂及试用电镀厂的角色分别说明；集体署名与集体获奖保留归属。</p><p class="links"><a href="../topics/f53/index.html#a04-scale-up">从实验室样品到工厂试制 →</a></p></div></div></div><div class="pending-work" id="ai-a04-pending"><h3>证据范围与待核事项</h3><ul><li>历史成果归原研究者、工程人员及合作单位；平台新增的是资料关联和引用核校，不称实验复现、厂试验证或机理确认。</li><li>剪报效益保留当年的统计口径，不补造工况或计算底表；原刊表4分别记录全氟端和末端含氯的八碳钾盐。后者与2013年 F-53B 研究对象结构相同，早期生产及推广批次的组成需据产品规格和生产记录核定。<a href="../topics/f53/index.html#a04-identity-caption">原刊与商品名的对应</a></li><li>历史工业应用不等于当前使用或全生命周期环境安全评价。原文合成研究、历史应用和后续作者研究各自标明对象。</li></ul></div><div class="future-work" id="ai-a04-future"><h3>后续设想（尚未开展）</h3><p>如比较历史产品批次与后续环境研究对象，应先取得生产配方、批次记录及可比的测量资料。</p></div><div class="evidence"><h3>历史专题与文献</h3><p><a href="../topics/f53/index.html#a04-contributions">F-53铬雾抑制剂主要贡献与研究分支 →</a></p><p class="links"><a href="../topics/f53/index.html#a04-application">F-53铬雾抑制剂：工业应用与同期剪报 →</a></p><p class="top"><a href="#research-index">返回 AI 科研拓展 ↑</a></p></div></details></div></details>
     </details>
-    <p id="ai-collation-scope">历史实验、发现与原始数据归原作者。AI 参与讲解制作和复算设计，程序按固定公式计算。复算仅检验给定条件下的数值关系，解读仍待专业审阅。</p>
+    <p id="ai-collation-scope">YouMind 合成节目讲解。本页的原刊数据核对采用文献所列数值和明确的计算公式。历史实验与发现归原作者。</p>
   </aside>
 </main>
 <footer><nav class="wrap" aria-label="相关栏目"><a href="#research-index">返回项目 ↑</a><a href="../index.html#research">返回首页</a><a href="../topics/index.html">专题索引</a><a href="../people/index.html">学科建设与人才培养</a><a href="../achievements/index.html#heritage-inventory">成果与传承资料</a><a href="https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/docs/AI_RESEARCH_zh-CN.md">研究资料说明</a></nav></footer>
 <script>
 (() => {
-  // Use the transcribed table as the single input for both comparisons.
-  const section = document.getElementById('ai-a03');
-  const controls = section.querySelector('.controls');
-  const peaks = [...document.querySelectorAll('#a03-shift-results tbody tr')].map(row => {
-    const [, solvent, h, b] = [...row.cells].map(cell => cell.textContent.trim());
-    return { solvent, h: Number(h), b: Number(b) };
-  });
-  function render() {
-    const solvent = controls.querySelector('[data-solvent][aria-pressed=true]').textContent;
-    const waveNumber = controls.querySelector('[data-scale=wn]').getAttribute('aria-pressed') === 'true';
-    const unit = waveNumber ? 'cm⁻¹' : 'nm';
-    const selected = peaks.filter(p => p.solvent === solvent);
-    document.getElementById('chart-title').textContent = solvent + '中的蓝移量（' + unit + '）';
-    section.querySelectorAll('.shift-row').forEach(row => {
-      const {h, b} = selected[Number(row.dataset.compound)];
-      const delta = waveNumber ? 1e7 * (1/b - 1/h) : h - b;
-      const result = delta.toFixed(waveNumber ? 3 : 1);
-      row.querySelector('.shift-value').textContent = result;
-      row.querySelector('small').textContent = h.toFixed(1) + ' → ' + b.toFixed(1) + ' nm';
-      row.querySelector('i').style.width = 100 * delta / (waveNumber ? 4000 : 30) + '%';
-      if (row.dataset.compound === '2') {
-        const calculation = waveNumber
-          ? '10⁷ × (1/' + b.toFixed(1) + ' − 1/' + h.toFixed(1) + ') ≈ '
-          : h.toFixed(1) + ' − ' + b.toFixed(1) + ' = ';
-        document.getElementById('formula').textContent = calculation + result + ' ' + unit;
-      }
-    });
-  }
-  controls.addEventListener('click', event => {
-    const button = event.target.closest('button');
-    if (!button) return;
-    button.parentElement.querySelectorAll('button').forEach(el => el.setAttribute('aria-pressed', String(el === button)));
-    render();
-  });
-  render();
-  controls.hidden = false;
-
   // Open every enclosing disclosure, including a bookmarked disclosure itself.
   function locate() {
     const target = document.getElementById(location.hash.slice(1));
     if (!target) return;
+    if (target.classList.contains('uv-bookmark')) {
+      location.replace(target.href);
+      return;
+    }
     for (let el = target; el; el = el.parentElement) {
       if (el.tagName === 'DETAILS') el.open = true;
     }
