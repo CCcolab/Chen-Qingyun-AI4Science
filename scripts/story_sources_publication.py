@@ -226,6 +226,7 @@ import small_ring_access_publication as small_ring_access
 import small_ring_navigation_publication as small_ring_navigation
 import diagram_landings_publication as diagram_landings
 import ai_research_formats_publication as ai_research_formats
+import stereochemistry_review_publication as stereochemistry_review
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -511,7 +512,8 @@ def _previous(root):
                  (small_ring_access, small_ring_access.V267_ADDITIONS),
                  (small_ring_navigation, small_ring_navigation.V268_ADDITIONS),
                  (diagram_landings, diagram_landings.V269_ADDITIONS),
-                 (ai_research_formats, ai_research_formats.V270_ADDITIONS))
+                 (ai_research_formats, ai_research_formats.V270_ADDITIONS),
+                 (stereochemistry_review, stereochemistry_review.V271_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

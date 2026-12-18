@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>苯乙炔加成的立体选择性反转了吗？｜陈庆云院士的科研成就与学术传承</title>
+<meta name="description" content="从龙正宇、陈庆云 1999 年论文脚注 26 出发，用小样本机器学习和量子化学计算复核 11bc、11gc 和 7bd 的 E/Z 构型，对照 2006 年复做结果。">
+<style>
+:root{--pine:#133e39;--green:#11695f;--gold:#a65e26;--line:#d0dfd5;--paper:#fffefa;--muted:#465f5b}
+*{box-sizing:border-box}
+body{margin:0;color:#182f2c;background:#f5f4ed;font:1.05rem/1.76 system-ui,-apple-system,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+.wrap{width:min(1080px,92%);margin:auto}
+a{color:var(--green);text-underline-offset:.2em}
+a:hover{color:#964717}
+:focus-visible{outline:3px solid #ca8040;outline-offset:4px}
+header{background:var(--pine);color:white;padding:1.4rem 0 2rem}
+header a,header a:hover{color:#fff1d7}
+header p{color:#deeee9;max-width:48em}
+nav,.actions,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem 1.15rem}
+nav,.meta,.note{font-size:.93rem}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.4;text-wrap:balance}
+h1{font-size:clamp(1.7rem,4.1vw,2.95rem);margin:.55em 0 .3em}
+h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin-bottom:.5em}
+h3{font-size:1.13rem;color:var(--pine)}
+section{background:var(--paper);margin:1.35rem 0;padding:clamp(16px,3vw,32px);border:1px solid var(--line);border-top:4px solid var(--green);border-radius:12px;scroll-margin-top:1rem}
+.meta{color:#ffdfad;margin-top:1rem}
+.note,figcaption{font-size:.94rem;color:var(--muted)}
+.notice{background:#ebf4ee;border-left:4px solid var(--green);padding:.8rem 1rem;border-radius:4px;margin:1rem 0}
+.options[hidden]{display:none}
+.options{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}
+button,.actions a{font:inherit;font-size:.95rem;cursor:pointer;padding:.45rem .9rem;border:1px solid #87aca2;border-radius:9px;background:white;color:var(--green)}
+button[aria-pressed="true"],.actions a:first-child{background:var(--green);border-color:var(--green);color:white;font-weight:600}
+button:hover,.actions a:hover{box-shadow:0 0 0 2px #89b6a9}
+.legend{font-size:.92rem;color:var(--muted);margin:.8rem 0}
+.legend span:before{content:"";display:inline-block;width:.8rem;height:.8rem;margin-right:.35rem;border-radius:2px;background:var(--green)}
+.legend span+span:before{background:var(--gold)}
+.row{display:grid;grid-template-columns:12em 1fr 5em;gap:1rem;align-items:center;font-variant-numeric:tabular-nums;margin:.7rem 0}
+.row b{font-size:.98rem}
+.bar{height:1.15rem;border-radius:4px;background:var(--gold);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--green)}
+.row span{text-align:right;font-weight:650}
+#diff{font-size:1.18rem;color:var(--pine)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0}
+.grid article{padding:1rem;background:#f1f6f2;border:1px solid var(--line);border-radius:9px}
+article p,section p+p{margin-top:.5rem}
+table{border-collapse:collapse;width:100%;font-size:.96rem;font-variant-numeric:tabular-nums;margin:.9rem 0}
+th,td{padding:.42rem .55rem;border-bottom:1px solid var(--line);text-align:right}
+th:first-child{text-align:left}
+thead{background:#e2eee8}
+ol{padding-left:1.35em;margin:.65rem 0}
+li{padding:.25em 0}
+footer{padding:0 0 2rem}
+@media(max-width:700px){
+.grid{grid-template-columns:1fr}
+.row{grid-template-columns:1fr auto;gap:.18rem .5rem;margin:.9rem 0}
+.bar{grid-row:2;grid-column:1/-1}
+body{font-size:1rem}
+table{font-size:.86rem}th,td{padding:.45rem .18rem}
+.actions a{text-align:center;width:100%}
+}
+</style>
+</head>
+<body>
+<header id="top"><div class="wrap">
+  <nav aria-label="上级栏目"><a href="../../index.html#research">返回首页</a><a href="../index.html#stereochemistry">AI 科研拓展</a><a href="../../topics/single-electron-transfer/index.html#chlorides-1999">单电子转移反应</a></nav>
+  <p class="meta">平台研究 · 第一阶段构型复核 · 2026 年 12 月 18 日 · 待同行复核</p>
+  <h1>苯乙炔加成的立体选择性反转了吗？</h1>
+  <p>1999 年，龙正宇与陈庆云用两种含氟氯代物与苯乙炔反应。两次都有一种产物占九成左右，论文却把它们分别归为 Z 和 E。脚注 26 追问，换了含氟基团，为什么会改变产物的空间构型？</p>
+</div></header>
+<main class="wrap">
+<section id="comparison">
+  <h2>先看两次实验的主峰属于谁</h2>
+  <p><strong>现有证据尚不能确认反转。</strong> 2006 年，Ghattas 等复做了其中的酯类反应，把主产物归为 Z。本次机器学习分析也更倾向 Z，但原刊记录的氢氢偶合常数仍有疑点。</p>
+  <figure>
+    <div class="options" role="group" aria-label="切换 1999 年 11gc 的构型归属" hidden>
+      <button type="button" aria-pressed="true" data-z="10">按原刊归属</button>
+      <button type="button" aria-pressed="false" data-z="90">假设对调 11gc 的 Z、E</button>
+    </div>
+    <div class="legend"><span>Z　同侧</span><span>E　异侧</span>各行数字为 Z ∶ E</div>
+    <div class="row"><b>1999　11bc　长链</b><div class="bar" aria-hidden="true"><i style="width:92%"></i></div><span>92 ∶ 8</span></div>
+    <div class="row" id="ester"><b>1999　11gc　酯（原刊）</b><div class="bar" aria-hidden="true"><i style="width:10%"></i></div><span>10 ∶ 90</span></div>
+    <div class="notice" aria-live="polite" aria-atomic="true"><strong id="diff">原刊两者的 Z 份额相差 82 个百分点</strong><p id="explain">92% − 10% = 82 个百分点。若仅对调 11gc 的归属，两者只差 2 个百分点。</p></div>
+    <div class="row"><b>2006　复做酯　1a、1b</b><div class="bar" aria-hidden="true"><i style="width:88%"></i></div><span>88 ∶ 12</span></div>
+    <div class="row"><b>2001　镍体系　7bd</b><div class="bar" aria-hidden="true"><i style="width:50%"></i></div><span>50 ∶ 50</span></div>
+    <figcaption>下两行来自另外两批实验，数值固定。2006 年比例取自第 8620 页实验段（75 ℃、15 小时），图式 1 所列 70 ℃、10 小时与之有出入。7bd 与 11bc 结构相同，反应条件不同。</figcaption>
+  </figure>
+</section>
+<section id="evidence">
+  <h2>用核磁数据区分 Z 与 E</h2>
+  <p>看双键两侧的苯基和含氟基团。同侧为 Z，异侧为 E。平台分别建立两种构型的分子模型，用量子化学预测峰的相对位置，再与原刊峰表对照。</p>
+  <div class="grid">
+    <article><h3>长链 · 11bc 与 7bd</h3><p>Ph–CH=CH–(CF₂)₄H</p><p>两次实验中，靠近双键的 CF₂ 两峰分别相距 5.60 和 5.85 ppm。优化后的构象交叉比较得到 2.01–7.41 ppm，均预测 Z 对应低场峰。峰的先后次序比间距更稳定。</p><p><strong>11bc 倾向 Z 为主，7bd 两种构型各半。</strong> 尚缺独立定构的长链标准样。</p></article>
+    <article><h3>酯 · 11gc</h3><p>Ph–CH=CH–CF₂–C(=O)OEt</p><p>用四对芳环不同的相关酯训练逻辑回归模型，只输入四个氢谱位移。11gc 的 Z 分类分数为 <strong>0.908</strong>。这个分数未经概率校准，不能当作构型确定的概率或混合物中 Z 的含量。</p><p><strong>四个位移倾向 Z，偶合常数留下疑问。</strong> 该模型只用于酯类。</p></article>
+  </div>
+  <h3>争议集中在 14.6 Hz</h3>
+  <table aria-label="酯的跨双键氢氢偶合常数，单位为赫兹">
+    <thead><tr><th scope="col">跨双键氢氢偶合</th><th scope="col">Z</th><th scope="col">E</th></tr></thead>
+    <tbody><tr><th scope="row">2006 年实测</th><td>13.0 Hz</td><td>16.2 Hz</td></tr>
+    <tr><th scope="row">平台量化计算</th><td>11.45 Hz</td><td>15.23 Hz</td></tr></tbody>
+  </table>
+  <p>1999 年只列出 11gc 的一组数据，两个烯氢共有的偶合常数为 14.6 Hz，恰在后来两种实测值的中点。它更接近计算的 E 值，但计算同时低估了两种构型的偶合常数。</p>
+  <p>原刊氢谱用丙酮-d₆，复做用氘代氯仿。复做单晶测的是水解后的酸。要判断当年样品的构型，仍需在两种溶剂中交叉测量已定构的对照品，并核查氟去耦后的氢谱。</p>
+  <p class="notice"><strong>复核范围</strong>　模型训练和调参排除了 1999、2001、2006 年目标数据。分析者事先知道原作结论。本轮仅作回溯计算，未重新合成样品，也未取得当年原始核磁信号。</p>
+</section>
+<section id="sources">
+  <h2>报告、复算数据与原文</h2>
+  <div class="actions"><a href="phase1.pdf">阅读研究报告（PDF，6 页）</a><a href="https://raw.githubusercontent.com/CCcolab/Chen-Qingyun-AI4Science/main/research/stereochemistry/phase1-20261218.zip">下载数据与复算程序（ZIP，627 KB）</a></div>
+  <p class="note" style="margin-top:.7rem">平台新增计算包括 20 个几何优化结构、24 次全分子磁屏蔽计算和 6 次偶合计算。复算包提供训练集、测试集、冻结模型、坐标、张量与核验脚本。</p>
+  <ol>
+    <li><a href="https://doi.org/10.1021/jo9900937">龙正宇、陈庆云（1999）</a>，第 4778 页表 3、脚注 26 和第 4781 页产物数据。</li>
+    <li><a href="https://doi.org/10.1021/jo010178j">黄小庭、陈庆云（2001）</a>，第 4653 页表 3 和第 4655 页 7bd 的核磁数据。</li>
+    <li><a href="https://doi.org/10.1021/jo061022s">Ghattas 等（2006）</a>，第 8618–8620 页。<a href="https://ndownloader.figshare.com/files/4756816#page=3">复做谱图（附件 S3、S6）</a>。</li>
+    <li><a href="https://doi.org/10.1360/TB-2024-0485">李智等（2024）</a>，支撑信息第 8–14 页的训练样本。<a href="https://www.rsc.org/suppdata/c6/cc/c6cc06284a/c6cc06284a1.pdf#page=5">Zhang 等（2016）支撑信息</a>提供部分对照。</li>
+  </ol>
+</section>
+</main>
+<footer class="wrap"><nav aria-label="返回"><a href="#top">回到页首</a><a href="../index.html#stereochemistry">返回 AI 科研拓展</a><a href="../../topics/single-electron-transfer/index.html#chlorides-1999">回到 1999 年成键研究</a><a href="../../index.html#research">返回首页</a></nav></footer>
+<script>
+const options = document.querySelector('.options');
+const ester = document.querySelector('#ester');
+options.hidden = false;
+options.addEventListener('click', event => {
+  const button = event.target.closest('button');
+  if (!button) return;
+  const z = Number(button.dataset.z);
+  const swapped = z === 90;
+  for (const item of options.querySelectorAll('button')) {
+    item.setAttribute('aria-pressed', String(item === button));
+  }
+  ester.querySelector('b').textContent = swapped ? '1999　11gc　酯（假设）' : '1999　11gc　酯（原刊）';
+  ester.querySelector('i').style.width = z + '%';
+  ester.querySelector('span').textContent = z + ' ∶ ' + (100 - z);
+  document.querySelector('#diff').textContent = (swapped ? '假设对调后' : '原刊两者的') + ' Z 份额相差 ' + (92 - z) + ' 个百分点';
+  document.querySelector('#explain').textContent = swapped
+    ? '92% − 90% = 2 个百分点。只改变 11gc 两个峰的构型名称，保留原来的主次比例。这是假设演算，未经重测。'
+    : '92% − 10% = 82 个百分点。若仅对调 11gc 的归属，两者只差 2 个百分点。';
+});
+</script>
+</body>
+</html>
