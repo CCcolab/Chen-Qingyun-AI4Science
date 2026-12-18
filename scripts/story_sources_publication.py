@@ -227,6 +227,7 @@ import small_ring_navigation_publication as small_ring_navigation
 import diagram_landings_publication as diagram_landings
 import ai_research_formats_publication as ai_research_formats
 import pftb_spectra_publication as pftb_spectra
+import biography_image_publication as biography_image
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -513,7 +514,8 @@ def _previous(root):
                  (small_ring_navigation, small_ring_navigation.V268_ADDITIONS),
                  (diagram_landings, diagram_landings.V269_ADDITIONS),
                  (ai_research_formats, ai_research_formats.V270_ADDITIONS),
-                 (pftb_spectra, pftb_spectra.V271_ADDITIONS))
+                 (pftb_spectra, pftb_spectra.V271_ADDITIONS),
+                 (biography_image, biography_image.V272_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
