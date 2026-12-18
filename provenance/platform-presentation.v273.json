@@ -1,0 +1,73 @@
+{
+  "schema_version": "273.0",
+  "presentation_id": "PLATFORM-STEREOCHEMISTRY-SOURCES-20261218-v273",
+  "publication_kind": "stereochemistry_sources",
+  "previous_presentation_commit": "ceb03c4fdfc69b69c33330c225bc218d3e443ee2",
+  "changed_html_paths": [
+    "research/stereochemistry/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v272.json",
+    "sha256": "3369deb9c30cc81f54cd494f4f830679919128f7d832060f86e20a062e479f13",
+    "presentation_id": "PLATFORM-STEREOCHEMISTRY-REVIEW-20261218-v272"
+  },
+  "change_reason": "以论文 DOI 与 PubMed 题录替换失效的英国皇家化学会补充材料链接，注明第5页3a，保留研究数据和报告原件。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "replication_archive": {
+    "path": "research/stereochemistry/phase1-20261218.zip",
+    "sha256": "489d8e3830bf1d1e3b5e717ca84e63f55e6335d52ba5c4bc7613ce3793fa9706"
+  },
+  "reversible_text_files": [
+    {
+      "path": "site/research/stereochemistry/index.html",
+      "old_sha256": "9dfb0cfe6a5d5c8e021a171f4156dc6771366087ddeb50ad5668a95897e0f09a",
+      "old_bytes": 11443,
+      "new_sha256": "4f85e377b21c8f88c6b4c2f20bb22a22f18b0a2ff64386076f720476375a4e41",
+      "new_bytes": 11873,
+      "edits": [
+        {
+          "old_offset": 9298,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "79cbe0b1ddac780280a95d11bbb11138b411f8ffa232062d7eb52ddea416369e",
+      "old_bytes": 39917,
+      "new_sha256": "286e7967b40b04cda68d1d8216ce2c66fdd52c146227c5b8abbaf6e28a62a181",
+      "new_bytes": 40071,
+      "edits": [
+        {
+          "old_offset": 14511,
+          "replacement": 1
+        },
+        {
+          "old_offset": 34933,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "/li>\n    <li><a href=\"https://doi.org/10.1021/jo010178j\">黄小庭、陈庆云（2001）</a>，第 4653 页表 3 和第 4655 页 7bd 的核磁数据。</li>\n    <li><a href=\"https://doi.org/10.1021/jo061022s\">Ghattas 等（2006）</a>，第 8618–8620 页。<a href=\"https://ndownloader.figshare.com/files/4756816#page=3\">复做谱图（附件 S3、S6）</a>。</li>\n    <li><a href=\"https://doi.org/10.1360/TB-2024-0485\">李智等（2024）</a>，支撑信息第 8–14 页的训练样本。<a href=\"https://www.rsc.org/suppdata/c6/cc/c6cc06284a/c6cc06284a1.pdf#page=5\">Zhang 等（2016）支撑信息</a>提供部分对照",
+      "new": "a href=\"https://pubmed.ncbi.nlm.nih.gov/11674551/\">PubMed 题录</a></li>\n    <li><a href=\"https://doi.org/10.1021/jo010178j\">黄小庭、陈庆云（2001）</a>，第 4653 页表 3 和第 4655 页 7bd 的核磁数据。<a href=\"https://pubmed.ncbi.nlm.nih.gov/11421787/\">PubMed 题录</a></li>\n    <li><a href=\"https://doi.org/10.1021/jo061022s\">Ghattas 等（2006）</a>，第 8618–8620 页。<a href=\"https://pubmed.ncbi.nlm.nih.gov/17064042/\">PubMed 题录</a> · <a href=\"https://ndownloader.figshare.com/files/4756816#page=3\">复做谱图（附件 S3、S6）</a>。</li>\n    <li><a href=\"https://doi.org/10.1360/TB-2024-0485\">李智等（2024）</a>，支撑信息第 8–14 页列有本次训练所用的四对异构体。</li>\n    <li><a href=\"https://doi.org/10.1039/C6CC06284A\">Zhang 等（2016）</a>，<i>Chemical Communications</i>，52，11827–11830。<a href=\"https://pubmed.ncbi.nlm.nih.gov/27722557/\">PubMed 题录</a>。报告第 4 页所引附件旧链接已失效，请从期刊页面打开补充材料，查阅 PDF 第 5 页的 3a"
+    },
+    {
+      "old": "",
+      "new": "import stereochemistry_sources_publication as stereochemistry_sources\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (stereochemistry_sources, stereochemistry_sources.V272_ADDITIONS)"
+    }
+  ]
+}
