@@ -230,6 +230,7 @@ import pftb_spectra_publication as pftb_spectra
 import biography_image_publication as biography_image
 import topic_schemes_publication as topic_schemes
 import home_diagrams_publication as home_diagrams
+import home_load_publication as home_load
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -519,7 +520,8 @@ def _previous(root):
                  (pftb_spectra, pftb_spectra.V271_ADDITIONS),
                  (biography_image, biography_image.V272_ADDITIONS),
                  (topic_schemes, topic_schemes.V273_ADDITIONS),
-                 (home_diagrams, home_diagrams.V274_ADDITIONS))
+                 (home_diagrams, home_diagrams.V274_ADDITIONS),
+                 (home_load, home_load.V275_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
