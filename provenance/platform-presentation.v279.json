@@ -1,0 +1,139 @@
+{
+  "schema_version": "279.0",
+  "presentation_id": "PLATFORM-ORGANOFLUORINE-BOOKS-20261219-v279",
+  "publication_kind": "organofluorine_books",
+  "previous_presentation_commit": "515ef72cf3f64c99d44e898c116c642858bc6774",
+  "changed_html_paths": [
+    "index.html",
+    "achievements/index.html",
+    "achievements/citations/index.html",
+    "achievements/citations/publications/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v278.json",
+    "sha256": "68602e5bb2cd62b05ccc083b7dc0eae57730de0546f23348b48d04743c76e6ae",
+    "presentation_id": "PLATFORM-HOME-DELIVERY-20261219-v278"
+  },
+  "change_reason": "在书目与纪念资料中增列 1996、1999、2026 年三部有机氟化学专著，分别说明撰写、传记引书和研究成果收录。同步各入口总数，保留首页精选和原有条目。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "43f27950799f083d8540c5743f5b7917564aa706b14c47e58a85bfafd5c3ea67",
+      "old_bytes": 284590,
+      "new_sha256": "31a398328bff524c3c4603d57b35a68b0ba2641bd62384260c073170afce2a48",
+      "new_bytes": 284590,
+      "edits": [
+        {
+          "old_offset": 59961,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/index.html",
+      "old_sha256": "c946679dbf7497fbfbb81764e462704d2a0a25c8fa3578214189763758cec2cf",
+      "old_bytes": 67362,
+      "new_sha256": "a65652a358e427923d0fe05294db57cf8d39ef892ca8ab0fca5a3bd76944a25b",
+      "new_bytes": 67362,
+      "edits": [
+        {
+          "old_offset": 22290,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/index.html",
+      "old_sha256": "48d30030759cbeb25123dcc501e970036fe0acbf7ecbbffc4298ea20c7ed40c9",
+      "old_bytes": 8848,
+      "new_sha256": "1ac29fbd8e5489822067dbf821954899e21812cd6f290d6979759f89873d8278",
+      "new_bytes": 8863,
+      "edits": [
+        {
+          "old_offset": 2334,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/publications/index.html",
+      "old_sha256": "ecd14ec268fdf52a2a64cec5b594c251f97167afc4bf2322c4ad908dd9233cd4",
+      "old_bytes": 22347,
+      "new_sha256": "c1058b62f9b12d15d9494cb46d592464e73a60cb5eeb177f4d14999f402bcf9e",
+      "new_bytes": 25626,
+      "edits": [
+        {
+          "old_offset": 1976,
+          "replacement": 3
+        },
+        {
+          "old_offset": 4993,
+          "replacement": 4
+        },
+        {
+          "old_offset": 21863,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "cc8aba275e37f2e4be3494db4ab83d4b1e2a1f2fa6f49e9600b395eda2908176",
+      "old_bytes": 40545,
+      "new_sha256": "398e7bb15b0dbfc3f6ca05b07e3cc5254fb6ffcd34f86ee8a71f334814d4158c",
+      "new_bytes": 40687,
+      "edits": [
+        {
+          "old_offset": 14783,
+          "replacement": 6
+        },
+        {
+          "old_offset": 35561,
+          "replacement": 7
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "17",
+      "new": "20"
+    },
+    {
+      "old": "17",
+      "new": "20"
+    },
+    {
+      "old": "与学术回顾，共 17",
+      "new": "、学术回顾与书目资料，共 20"
+    },
+    {
+      "old": "17 条</h2>\n      <p><strong>传记出版 2 部</strong> · <strong>新闻与机构报道 7 条</strong> · <strong>学术回顾 5 篇</strong> · <strong>书目与纪念资料 3",
+      "new": "20 条</h2>\n      <p><strong>传记出版 2 部</strong> · <strong>新闻与机构报道 7 条</strong> · <strong>学术回顾 5 篇</strong> · <strong>书目与纪念资料 6"
+    },
+    {
+      "old": "",
+      "new": "          </div>\n        </li>\n        <li id=\"organofluorine-china-1996\" data-kind=\"archive\" data-topics=\"\">\n          <p class=\"record-meta\">1996 · 书目与纪念资料</p>\n          <h3>《中国有机氟化学研究》</h3>\n          <p>黄维垣主编，上海科学技术出版社。据《氟缘笃志：陈庆云传》年表，陈庆云撰写了第 5 章《全氟碘代烷的单电子转移反应》（第 111 页起）和第 6 章《二氟甲基化和三氟甲基化》（第 153 页起）。</p>\n          <p class=\"evidence\">撰写记录见传记第 119 页。书名、章名与起页据原书目录。</p>\n          <div class=\"source-links\">\n            <a href=\"https://sioc.cas.cn/kxj/ml/hwy/xscj/201504/t20150410_6866060.html\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所收录的书序与目录 ↗</a>\n            <a href=\"#book-fluorine-biography-2024\">《氟缘笃志：陈庆云传》书目</a>\n          </div>\n        </li>\n        <li id=\"organofluorine-progress-1999\" data-kind=\"archive\" data-topics=\"\">\n          <p class=\"record-meta\">1999 · 书目与纪念资料</p>\n          <h3>《中国有机氟化学十年进展》</h3>\n          <p>黄维垣、杜灿屏、朱士正主编，高等教育出版社。《氟缘笃志：陈庆云传》回顾单电子转移研究时引用了本书第 1 页。书中第 1.1 节讨论单电子转移反应在有机氟化学中的进展，第 2.3 节从第 62 页起介绍氟烷基化反应。</p>\n          <p class=\"evidence\">引书见传记第 73 页脚注 A。节题与起页据原书目录。</p>\n          <div class=\"source-links\">\n            <a href=\"https://sioc.cas.cn/kxj/ml/hwy/xscj/201504/t20150410_6866061.html\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所收录的前言与目录 ↗</a>\n            <a href=\"#book-fluorine-biography-2024\">《氟缘笃志：陈庆云传》书目</a>\n"
+    },
+    {
+      "old": "",
+      "new": "        <li id=\"organofluorine-decade-2026\" data-kind=\"archive\" data-topics=\"\">\n          <p class=\"record-meta\">2026 · 书目与纪念资料</p>\n          <h3>《中国有机氟化学十年攀登》</h3>\n          <p>胡金波、张新刚、张艳主编，科学出版社。前言回顾了陈庆云在三氟甲基化、自由基反应和有机含氟材料方面的研究。第 82 页起介绍基于陈试剂的氟烷基化新方法，第 573 页起讨论氟烷基卟啉的合成、性能和应用。</p>\n          <p class=\"evidence\">研究贡献见前言第 iii–v 页。两处起页据第 3.1、4.7 节目录。</p>\n          <div class=\"source-links\">\n            <a href=\"https://detail.youzan.com/show/goods?alias=2ou0t1qtwg4l3c9&amp;from_source=gbox_seo\" target=\"_blank\" rel=\"noopener noreferrer\">科学出版社试读 ↗</a>\n            <a href=\"https://img01.yzcdn.cn/upload_files/2026/12/15/FgmlQoiQkFRONMcgIHQ_outtUl79.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">前言第 iv 页 ↗</a>\n            <a href=\"https://img01.yzcdn.cn/upload_files/2026/12/15/FuzpynloLh2LyJuZMtugG8mASAW5.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">陈试剂章节目录 ↗</a>\n            <a href=\"https://img01.yzcdn.cn/upload_files/2026/12/15/FkCzgikvlXjrLOusEfoVfFHgpFFU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">氟烷基卟啉章节目录 ↗</a>\n          </div>\n        </li>\n"
+    },
+    {
+      "old": "",
+      "new": "import organofluorine_books_publication as organofluorine_books\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (organofluorine_books, organofluorine_books.V278_ADDITIONS)"
+    }
+  ]
+}

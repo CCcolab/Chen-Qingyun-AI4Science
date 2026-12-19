@@ -233,6 +233,7 @@ import home_diagrams_publication as home_diagrams
 import home_load_publication as home_load
 import home_stream_publication as home_stream
 import home_delivery_publication as home_delivery
+import organofluorine_books_publication as organofluorine_books
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -525,7 +526,8 @@ def _previous(root):
                  (home_diagrams, home_diagrams.V274_ADDITIONS),
                  (home_load, home_load.V275_ADDITIONS),
                  (home_stream, home_stream.V276_ADDITIONS),
-                 (home_delivery, home_delivery.V277_ADDITIONS))
+                 (home_delivery, home_delivery.V277_ADDITIONS),
+                 (organofluorine_books, organofluorine_books.V278_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
