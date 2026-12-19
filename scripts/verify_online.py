@@ -80,7 +80,7 @@ def main() -> int:
                 raise ValueError("Local A01 progress and revision are not consistent: " + "; ".join(consistency["errors"]))
         members = publication_members(ROOT, effective)
         report["publication_allowlist"] = {"html_count": sum(row["path"].endswith(".html") for row in members),
-            "json_count": 2, "member_count_with_marker": len(members)+1,
+            "json_count": sum(entry["path"].endswith(".json") for entry in members), "member_count_with_marker": len(members)+1,
             "paths": [row["path"] for row in members]}
         json_bodies = {}
         html_bodies = {}

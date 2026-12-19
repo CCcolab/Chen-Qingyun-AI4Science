@@ -51,7 +51,7 @@ def main() -> int:
     if published != set(copied) | {".nojekyll"}:
         raise ValueError("The publish directory contains unexpected members")
     print(json.dumps({"status": "passed", "output": str(output), "html_count": html_count,
-                      "json_count": 2, "published_member_count": len(published),
+                      "json_count": sum(entry["path"].endswith(".json") for entry in members), "published_member_count": len(published),
                       "all_source_bytes_preserved": not revision["present"],
                       "original_baseline_bytes_preserved": True,
                       "explicit_website_revision": revision,
