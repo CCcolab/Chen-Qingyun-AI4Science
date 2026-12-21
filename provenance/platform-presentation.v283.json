@@ -1,0 +1,85 @@
+{
+  "schema_version": "283.0",
+  "presentation_id": "PLATFORM-ORGANOFLUORINE-REFERENCE-20261221-v283",
+  "publication_kind": "organofluorine_reference",
+  "previous_presentation_commit": "c0fb98706846aeb45d6fdaefd8b560521a78c18f",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v282.json",
+    "sha256": "3e0d3bc99de9184c61d2d58d59418db6001982c3640849b311fba8083ff305dc",
+    "presentation_id": "PLATFORM-CHEN-METHODS-20261221-v282"
+  },
+  "change_reason": "在首页可检索书目中按学术专著列入《中国有机氟化学十年攀登》，关联既有书目与陈试剂专题，保持精选卡片与机构纪念资料不变。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "81f69a9798e62055f0b8d778d15643e82426d4a88efc41935ebe1c283ce383ac",
+      "old_bytes": 286412,
+      "new_sha256": "f512be684f7b8798cf6d80d4aea19d54834a8a2fb6c5da9c5f112aa41f972c1d",
+      "new_bytes": 287253,
+      "edits": [
+        {
+          "old_offset": 170067,
+          "replacement": 0
+        },
+        {
+          "old_offset": 171998,
+          "replacement": 1
+        },
+        {
+          "old_offset": 172249,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "0947366bd86f032d39f349f8fb8d3c2fb025528bc10a61d83bc11ee3ad910a84",
+      "old_bytes": 41037,
+      "new_sha256": "ee47ef489f354007e3d6eb337b8c28fd63761ebef65fa8d78cda6645d89e2355",
+      "new_bytes": 41195,
+      "edits": [
+        {
+          "old_offset": 15001,
+          "replacement": 3
+        },
+        {
+          "old_offset": 36053,
+          "replacement": 4
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "7",
+      "new": "8"
+    },
+    {
+      "old": "7",
+      "new": "8"
+    },
+    {
+      "old": "",
+      "new": "<article id=\"source-organofluorine-decade-2026\" data-source-group=\"research\" data-source-year=\"2026\">\n  <code class=\"cq-display-search-key\" hidden aria-hidden=\"true\">9787030860613 Chen's reagent A Decade of Progress in Organofluorine Chemistry in China</code>\n  <span class=\"source-kind reference-line-label\">学术专著</span>\n  <h3><a href=\"achievements/citations/publications/index.html#organofluorine-decade-2026\">《中国有机氟化学十年攀登》</a></h3>\n  <p>胡金波、张新刚、张艳主编。科学出版社，2026 年。ISBN 978-7-03-086061-3。</p>\n  <p>前言回顾陈庆云的三氟甲基化研究。第 3.1 节介绍<a href=\"topics/chen-reagent/index.html#chen-reagent-in-decade\">基于陈试剂的氟烷基化新方法</a>（第 82 页起），第 4.7 节讨论氟烷基卟啉（第 573 页起）。</p>\n</article>\n"
+    },
+    {
+      "old": "",
+      "new": "import organofluorine_reference_publication as organofluorine_reference\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (organofluorine_reference, organofluorine_reference.V282_ADDITIONS)"
+    }
+  ]
+}
