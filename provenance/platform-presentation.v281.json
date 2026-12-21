@@ -1,0 +1,69 @@
+{
+  "schema_version": "281.0",
+  "presentation_id": "PLATFORM-PORTRAIT-CAPTION-20261221-v281",
+  "publication_kind": "portrait_caption",
+  "previous_presentation_commit": "f670ef9a4d188960d90608dbea1c44126a565918",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v280.json",
+    "sha256": "f7600a11d00b2d30a3eea60af364f94855804052de2d67985267b5f05a4459ea",
+    "presentation_id": "PLATFORM-HOME-MEMORIAL-20261221-v280"
+  },
+  "change_reason": "首页肖像下仅保留陈庆云院士姓名和生卒日期，移去照片说明及其链接。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "e4a60e1cd6625ac80fcd1a95dbe99cfdb85edfac5be5077669b1854eb0a5e2f9",
+      "old_bytes": 285865,
+      "new_sha256": "97f408b056729ffb7f3384f6f1294450d795a73ebd51dc5d0d9bf80accf2968d",
+      "new_bytes": 285749,
+      "edits": [
+        {
+          "old_offset": 24215,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "d2eaa9fd710dc2f8d8670755a63f2e07aa2d3fa55f12565604325c1bd5d74a62",
+      "old_bytes": 40801,
+      "new_sha256": "0ceda909753cbc67e431e7c2a067f6abf4a32255067ce2423427e2995f2a8a71",
+      "new_bytes": 40927,
+      "edits": [
+        {
+          "old_offset": 14897,
+          "replacement": 1
+        },
+        {
+          "old_offset": 35817,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "small>彩照由项目方提供 · <a href=\"https://sioc.cas.cn/kxj/ml/cqy/\">上海有机所院士资料</a></small><",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "import portrait_caption_publication as portrait_caption\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (portrait_caption, portrait_caption.V280_ADDITIONS)"
+    }
+  ]
+}
