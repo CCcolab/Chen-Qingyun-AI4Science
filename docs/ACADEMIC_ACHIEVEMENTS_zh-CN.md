@@ -8,7 +8,7 @@
 
 陈庆云带领研究组制得含醚键的全氟磺酸钾F-53，与电镀厂、实验厂工程人员共同推进镀槽试用与工艺放大。制备中得到的含氟中间体还为碳链反应和磺酸衍生物研究提供了原料。对应A04（F-53铬雾抑制剂），依据包括传记48–53、60–63页、1979年原刊及2001年陈庆云的回顾。[成果展示](https://cccolab.github.io/Chen-Qingyun-AI4Science/achievements/index.html#major-achievement-f53) · [原文定位与合作资料](A04_ACADEMIC_ACHIEVEMENTS_zh-CN.md)
 
-### 陈试剂与二氟卡宾试剂
+### 陈试剂、三氟甲基化与二氟卡宾化学
 
 陈庆云与吴生文开发甲酯MFSDA（FSO₂CF₂CO₂Me）的三氟甲基化用途，后称“陈试剂”。陈庆云小组与Dolbier团队共同发展的硅酯TFDA（FSO₂CF₂CO₂SiMe₃）用于提供二氟卡宾，合成偕二氟环丙烷。两种试剂的结构、反应功能与合作记录分别说明。对应A06（磺酸酯、二氟卡宾与三氟甲基化），依据包括1989年甲酯论文、2000年TFDA论文及2003年《Organic Syntheses》方法。[成果展示](https://cccolab.github.io/Chen-Qingyun-AI4Science/achievements/index.html#major-achievement-reagents) · [原文定位与合作资料](A06_ACADEMIC_ACHIEVEMENTS_zh-CN.md)
 

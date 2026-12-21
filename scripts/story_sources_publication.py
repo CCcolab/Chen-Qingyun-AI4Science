@@ -236,6 +236,7 @@ import home_delivery_publication as home_delivery
 import organofluorine_books_publication as organofluorine_books
 import home_memorial_publication as home_memorial
 import portrait_caption_publication as portrait_caption
+import chen_methods_publication as chen_methods
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -531,7 +532,8 @@ def _previous(root):
                  (home_delivery, home_delivery.V277_ADDITIONS),
                  (organofluorine_books, organofluorine_books.V278_ADDITIONS),
                  (home_memorial, home_memorial.V279_ADDITIONS),
-                 (portrait_caption, portrait_caption.V280_ADDITIONS))
+                 (portrait_caption, portrait_caption.V280_ADDITIONS),
+                 (chen_methods, chen_methods.V281_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
