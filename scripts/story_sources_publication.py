@@ -239,6 +239,7 @@ import portrait_caption_publication as portrait_caption
 import chen_methods_publication as chen_methods
 import organofluorine_reference_publication as organofluorine_reference
 import early_organofluorine_references_publication as early_organofluorine_references
+import chen_primary_evidence_publication as chen_primary_evidence
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -537,7 +538,8 @@ def _previous(root):
                  (portrait_caption, portrait_caption.V280_ADDITIONS),
                  (chen_methods, chen_methods.V281_ADDITIONS),
                  (organofluorine_reference, organofluorine_reference.V282_ADDITIONS),
-                 (early_organofluorine_references, early_organofluorine_references.V283_ADDITIONS))
+                 (early_organofluorine_references, early_organofluorine_references.V283_ADDITIONS),
+                 (chen_primary_evidence, chen_primary_evidence.V284_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

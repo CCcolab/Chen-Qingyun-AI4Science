@@ -1,0 +1,165 @@
+{
+  "schema_version": "285.0",
+  "presentation_id": "PLATFORM-CHEN-PRIMARY-EVIDENCE-20261222-v285",
+  "publication_kind": "chen_primary_evidence",
+  "previous_presentation_commit": "1320de56f8bc9999211bd64ba289befa287ea11f",
+  "changed_html_paths": [
+    "topics/chen-reagent/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v284.json",
+    "sha256": "8c254c1dbe066d2b54088437094c0bf6677f527804b32674c9dc66b4f84431cf",
+    "presentation_id": "PLATFORM-EARLY-ORGANOFLUORINE-REFERENCES-20261222-v284"
+  },
+  "change_reason": "陈试剂专题首屏恢复原料、方法与合作研究的脉络，区分甲酯和同源试剂、独立复核与学科史回顾。保留原有证据、图解和链接，专著前言与节题归入名称沿用部分。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "5c0f459c5da6806b629b13a8240c925152a0a111d5db3631772ede23059eb83f",
+      "old_bytes": 139568,
+      "new_sha256": "ec8bbfccec7b1570d4a88a0b5eed4812c7816b838c0c214b96bbdd7a87703731",
+      "new_bytes": 140642,
+      "edits": [
+        {
+          "old_offset": 6387,
+          "replacement": 0
+        },
+        {
+          "old_offset": 13514,
+          "replacement": 1
+        },
+        {
+          "old_offset": 14753,
+          "replacement": 2
+        },
+        {
+          "old_offset": 15064,
+          "replacement": 3
+        },
+        {
+          "old_offset": 15327,
+          "replacement": 4
+        },
+        {
+          "old_offset": 15571,
+          "replacement": 5
+        },
+        {
+          "old_offset": 16406,
+          "replacement": 6
+        },
+        {
+          "old_offset": 59027,
+          "replacement": 7
+        },
+        {
+          "old_offset": 60292,
+          "replacement": 8
+        },
+        {
+          "old_offset": 61128,
+          "replacement": 9
+        },
+        {
+          "old_offset": 93940,
+          "replacement": 10
+        },
+        {
+          "old_offset": 99571,
+          "replacement": 11
+        },
+        {
+          "old_offset": 105887,
+          "replacement": 12
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "d908cd6a5ace9019b925a343ab0363ccc036b2b66db1ead93f20dc578ebf99a4",
+      "old_bytes": 41381,
+      "new_sha256": "5c800c0f9c413198f821e6f3fec9f884d088ae86c3916204d24fa1d8585a7b5a",
+      "new_bytes": 41527,
+      "edits": [
+        {
+          "old_offset": 15159,
+          "replacement": 13
+        },
+        {
+          "old_offset": 36397,
+          "replacement": 14
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "从陈庆云与吴生文 1989 年的铜催化三氟甲基化，到二碘烯烃的选择性取代、硅酯 TFDA 和铜盐、银盐。结合《中国有机氟化学十年攀登》与原刊实验，追溯“陈试剂”的由来和影响",
+      "new": "陈庆云与吴生文怎样从副产物氟仿发现甲酯的三氟甲基化用途？从 1989 年铜催化反应、1998 年二碘烯烃的选择性取代到 2000 年硅酯 TFDA，追溯原刊实验、独立复核和后续应用"
+    },
+    {
+      "old": "研究二氟卡宾时，陈庆云与吴生文注意到一种副产物——氟仿（CF₃H）。起始甲酯 <span class=\"a06-formula\">FSO₂CF₂CO₂Me</span> 中没有现成的三氟甲基（–CF₃）。既然反应能生成氟仿，能否让这个基团与芳环上的碳成键？</p>\n  <p class=\"cq-achievement-lede\">1989 年，两人用催化量碘化亚铜实现了这一转化。甲酯 MFSDA 后来被称为<a href=\"#a06-historical-perspective-title\">“陈试剂”（<span lang=\"en\" class=\"a06-formula\">Chen’s reagent</span>）</a>。同一含氟骨架还衍生出硅酯 TFDA，能以二氟卡宾构建含氟三元环。</p>\n  <p class=\"cq-achievement-lede\" id=\"chen-reagent-in-decade\">《中国有机氟化学十年攀登》在<a href=\"#ref-chen-decade\">前言</a>中以陈庆云的三氟甲基化为例，介绍金属及过渡金属引发的有机氟化学反应。第 3 章首节则以<a href=\"#chen-reagent-family\">“基于陈试剂的氟烷基化新方法”</a>为题，把视野从引入一个三氟甲基扩展到一系列新试剂和新反应",
+      "new": "陈庆云和合作者利用研制 F-53 时积累的含氟原料，研究<a href=\"../perfluorosulfonates/index.html#a06-deep-reading\">磺酸酯的 S–O 与 C–O 断键</a>，进而寻找<a href=\"#a06-evolution\">二氟卡宾前体</a>。陈庆云与吴生文注意到，甲酯 <span class=\"a06-formula\">FSO₂CF₂CO₂Me</span> 中没有现成的三氟甲基（–CF₃），反应中却出现了副产物氟仿（CF₃H）。</p>\n  <p class=\"cq-achievement-lede\">这种甲酯的制法已见于<a href=\"#ref-a06-patent1958\">1958 年美国专利</a>。受氟仿启发，陈庆云与吴生文发现了甲酯的新用途。在<a href=\"#a06-trifluoromethylation-systems\">1989 年报道的反应</a>中，他们用催化量的碘化亚铜，使甲酯提供的三氟甲基与芳环上的碳成键。这种甲酯（MFSDA）后来被称为<a href=\"#a06-historical-perspective-title\">“陈试剂”（<span lang=\"en\" class=\"a06-formula\">Chen’s reagent</span>）</a>。</p>\n  <p class=\"cq-achievement-lede\">2000 年，田丰、Dolbier、陈庆云等用同源硅酯 TFDA 提供二氟卡宾，使部分缺电子烯烃也能形成含氟三元环。<em>Organic Syntheses</em> 刊载了两项独立复核记录，分别涉及<a href=\"#a06-historical-methods\">硅酯制备与环丙烷化</a>和<a href=\"#a06-steroid-check-2010\">甲酯用于甾体三氟甲基化</a>"
+    },
+    {
+      "old": "用碘化亚铜，三氟甲基接到芳环上。换用碘化钾，产物是氟仿",
+      "new": "三氟甲基取代对氯碘苯中的碘，保留氯，按甲酯计分离收率为 78%"
+    },
+    {
+      "old": "提供二氟卡宾，使丙烯酸正丁酯等缺电子烯烃发生环丙烷化。制备与应用于 2003 年获独立实验复核",
+      "new": "使丙烯酸正丁酯发生环丙烷化。2003 年的独立复核记录了硅酯的制备、产物收率和样品中的残余原料"
+    },
+    {
+      "old": "从甾体和卟啉的定点取代，到海外团队的药物中间体工艺和核苷合成，同一甲酯用于不同的复杂分子",
+      "new": "甾体 4 位的三氟甲基化在 2010 年获独立复核。甲酯还用于卟啉的定点取代、药物中间体制备和核苷合成"
+    },
+    {
+      "old": "含氟磺酸衍生物研究带来多种卡宾前体。后续研究拓展至甲酯光反应及相关铜盐、银盐的成键用途，并探讨铜催化机理",
+      "new": "甲酯在不同条件下可提供三氟甲基、二氟卡宾或保留酯基的二氟烷基自由基。1989 年的机理假说和 2024 年的计算对成键次序给出了不同解释"
+    },
+    {
+      "old": "“陈试剂”指氟磺酰基二氟乙酸甲酯（MFSDA，CAS 680-15-9）。1958 年，David C. England 的<a href=\"#ref-a06-patent1958\">美国专利实施例 IV</a>已记载它的制备。陈庆云与吴生文的贡献在于发现这种甲酯可用作铜催化反应的三氟甲基来源。<a href=\"#ref-cq-r05\">1989 年原刊</a> · ",
+      "new": "本文所说的“陈试剂”指氟磺酰基二氟乙酸甲酯（MFSDA，CAS 680-15-9）。1958 年，David C. England 的<a href=\"#ref-a06-patent1958\">美国专利实施例 IV</a>记载了它的制备。陈庆云与吴生文在<a href=\"#ref-cq-r05\">1989 年原刊</a>中报道了它作为三氟甲基来源的用途。游离酸、硅酯 TFDA、铜盐和银盐与甲酯同源，文中分别按各自的化学名称讨论。"
+    },
+    {
+      "old": "</a>中回顾了这一方法。<a href=\"#ref-a06-sioc-biography\">上海有机所的生平介绍</a>与<a href=\"#ref-a06-ni2015\">倪传法等的综述",
+      "new": "图式 40</a>中将这项工作列入金属参与的芳环三氟甲基化研究。<a href=\"#ref-a06-sioc-biography\">上海有机所的生平介绍</a>与<a href=\"#ref-a06-ni2015\">倪传法等 2015 年综述（图式 61）"
+    },
+    {
+      "old": "碘化亚铜催化下，每摩尔二碘烯烃所用的甲酯量与取代结果",
+      "new": "两种反式 1,2-二碘烯烃在碘化亚铜催化下的取代结果。甲酯当量和双取代产物的分离收率均以二碘烯烃计"
+    },
+    {
+      "old": "苯基例的单取代产物为 <span class=\"a06-formula\">Ph–C(I)=CH–CF₃</span>。氟谱中三氟甲基的信号为双峰，氢谱中烯氢的信号为四重峰，两者的耦合常数同为 7.2 Hz。作者据此把三氟甲基定位在带氢的一端。换成正丁基后，位置选择性降低。将甲酯用量增至 2.5 当量，两种底物都给出双取代产物。<a href=\"#ref-diiodo-1998\">产物 4a 的核磁数据</a>",
+      "new": "在苯基例中，作者用氟谱跟踪反应，观察到新的双峰，耦合常数约为 7 Hz。据此，他们把三氟甲基定位在带氢的一端，产物为 <span class=\"a06-formula\">Ph–C(I)=CH–CF₃</span>。<a href=\"#ref-diiodo-1998\">产物 4a 的核磁数据</a>中，三氟甲基的氟谱双峰与烯氢的氢谱四重峰具有相同的耦合常数（7.2 Hz）。</p>\n  <p>同用 1.1 当量甲酯，正丁基例的位置选择性低于苯基例。将甲酯增至 2.5 当量，两种底物都给出双取代产物。"
+    },
+    {
+      "old": "",
+      "new": "  <p id=\"chen-reagent-in-decade\">2026 年，胡金波、张新刚、张艳主编的《中国有机氟化学十年攀登》在<a href=\"#ref-chen-decade\">前言</a>中以陈庆云的三氟甲基化为例，介绍金属及过渡金属引发的有机氟化学反应。目录列出的第 3.1 节“基于陈试剂的氟烷基化新方法”（第 82 页起），与<a href=\"#ref-chen-agenda-2018\">2018 年全国氟化学会议日程</a>所列刘超的报告同题。<a href=\"#chen-reagent-family\">查看甲酯和同源试剂的反应实例</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": " id=\"a06-steroid-check-2010\""
+    },
+    {
+      "old": "“基于陈试剂的氟烷基化新方法”既是<a href=\"#ref-chen-agenda-2018\">2018 年全国氟化学会议日程</a>中刘超的报告题目，也是<a href=\"#ref-chen-decade\">《中国有机氟化学十年攀登》第 3.1 节</a>的题目。这里的“氟烷基化”比“三氟甲基化”范围更广。改变甲酯的活化方式，可以保留酯基。把同源羧酸制成金属盐，还能改变成键方式",
+      "new": "比较产物中保留的含氟片段，可以看出同一甲酯的三种用途。1989 年的铜催化反应引入 –CF₃，环丙烷化把 –CF₂– 嵌入三元环，光催化反应则保留了酯基，引入 –CF₂CO₂Me。陈庆云与合作者还研究了同源羧酸的铜盐和银盐"
+    },
+    {
+      "old": "",
+      "new": "import chen_primary_evidence_publication as chen_primary_evidence\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (chen_primary_evidence, chen_primary_evidence.V284_ADDITIONS)"
+    }
+  ]
+}
