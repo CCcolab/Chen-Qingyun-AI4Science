@@ -1154,6 +1154,7 @@
           <!-- MFSDA in the 2005 palladium coupling and the modified sulfinatodehalogenation of 2003. -->
           <g aria-hidden="true">
             <line class="flow-line" x1="822" y1="146" x2="858" y2="146" marker-end="url(#cq-lines-arrow)"/>
+            <text class="flow-label" x="842" y="109" text-anchor="middle">2005年</text>
             <text class="flow-label" x="842" y="122" text-anchor="middle">陈试剂</text>
             <text class="flow-label" x="842" y="135" text-anchor="middle">钯偶联</text>
             <path class="flow-line" d="M 822 383 H 831 Q 837 383 837 377 V 181 Q 837 175 843 175 H 858" marker-end="url(#cq-lines-arrow)"/>
@@ -1339,9 +1340,13 @@
               <text class="major-pill-text" x="785" y="94" text-anchor="middle">主要成就</text>
               <text class="card-title" x="701" y="116" text-anchor="middle">陈试剂、三氟甲基化与二氟卡宾化学</text>
             </a>
-            <a class="topic-link" href="topics/perfluorosulfonates/index.html#a06-deep-reading">
-              <rect class="chip-box" x="592" y="128" width="218" height="28" rx="5"/>
-              <text class="chip-text" x="701" y="146" text-anchor="middle">磺酸酯 S–O 与 C–O 断键对照</text>
+            <a class="topic-link" href="topics/perfluorosulfonates/index.html#a06-deep-reading" aria-label="磺酸酯断键对照（S–O 与 C–O）">
+              <rect class="chip-box" x="592" y="128" width="106" height="28" rx="5"/>
+              <text class="chip-text" x="645" y="146" text-anchor="middle">磺酸酯断键对照</text>
+            </a>
+            <a class="topic-link" id="d02" href="topics/perfluorosulfonates/index.html#a06-difluorocarbene">
+              <rect class="chip-box" x="704" y="128" width="106" height="28" rx="5"/>
+              <text class="chip-text" x="757" y="146" text-anchor="middle">二氟卡宾前体</text>
             </a>
             <a class="topic-link" href="topics/chen-reagent/index.html#a06-representative-study">
               <rect class="chip-box" x="592" y="162" width="218" height="28" rx="5"/>
@@ -1351,13 +1356,13 @@
               <rect class="chip-box" x="592" y="196" width="218" height="28" rx="5"/>
               <text class="chip-text" x="701" y="214" text-anchor="middle">2000 硅酯 TFDA 与二氟环丙烷化</text>
             </a>
-            <a class="topic-link" id="d02" href="topics/perfluorosulfonates/index.html#a06-difluorocarbene">
+            <a class="topic-link" id="d04" href="topics/chen-reagent/index.html#a06-steroid-application" aria-label="复杂分子合成与工艺应用">
               <rect class="chip-box" x="592" y="230" width="106" height="28" rx="5"/>
-              <text class="chip-text" x="645" y="248" text-anchor="middle">二氟卡宾前体</text>
+              <text class="chip-text" x="645" y="248" text-anchor="middle">合成与工艺应用</text>
             </a>
-            <a class="topic-link" id="d04" href="topics/chen-reagent/index.html#a06-steroid-application">
+            <a class="topic-link" href="topics/chen-reagent/index.html#a06-evolution">
               <rect class="chip-box" x="704" y="230" width="106" height="28" rx="5"/>
-              <text class="chip-text" x="757" y="248" text-anchor="middle">试剂的后续用途</text>
+              <text class="chip-text" x="757" y="248" text-anchor="middle">反应拓展与机理</text>
             </a>
             <a class="topic-link story-link" id="heritage-story-st24" href="people/stories/index.html#stories-st24">
               <rect class="hit-area" x="592" y="262" width="218" height="28" rx="5"/>
@@ -1563,14 +1568,28 @@
 
     // Old links to the directory now select the corresponding part of the diagram.
     function revealResearchLine() {
-      const target = document.querySelector('#cq-lines-svg :target');
+      const target = document.getElementById(location.hash.slice(1));
       const line = target?.closest('.line-group');
-      if (!line) return;
+      if (!line?.closest('#cq-lines-svg')) return;
+      // Keep both columns visible while the fragment still highlights its own link.
+      if (line.id === 'group-methods') {
+        requestAnimationFrame(() => {
+          if (target.matches(':target')) {
+            line.scrollIntoView({block: 'center', inline: 'center', behavior: 'instant'});
+          }
+        });
+        return;
+      }
       const entry = target.closest('.topic-link') || line.querySelector('.card-link');
       entry.scrollIntoView({block: 'center', inline: 'center'});
     }
     window.addEventListener('hashchange', revealResearchLine);
     document.addEventListener('DOMContentLoaded', revealResearchLine, {once: true});
+    // On a fresh visit the browser may position the fragment after DOMContentLoaded.
+    if (document.getElementById(location.hash.slice(1))?.closest('#group-methods') &&
+        performance.getEntriesByType('navigation')[0]?.type === 'navigate') {
+      window.addEventListener('load', revealResearchLine, {once: true});
+    }
   })();
 </script>
 <!-- READER_NAVIGATION:END -->

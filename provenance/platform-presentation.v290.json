@@ -1,0 +1,133 @@
+{
+  "schema_version": "290.0",
+  "presentation_id": "PLATFORM-CHEN-REAGENT-LINE-20261224-v290",
+  "publication_kind": "chen_reagent_line",
+  "previous_presentation_commit": "f0612f811a6dab2450dc96fcb20843b85b49266b",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "changed_asset_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v289.json",
+    "sha256": "ef91b11b50a1ac787a6aba2977e598efdae223cb309f22da4b8ecd170af84683",
+    "presentation_id": "PLATFORM-CHEN-REAGENT-DIAGRAMS-20261224-v289"
+  },
+  "change_reason": "首页科研脉络并列展示磺酸酯断键与二氟卡宾前体，补齐陈试剂专题四个板块的入口，在钯偶联箭头标明 2005 年，保留旧锚点和图解尺寸。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "2bd5ea4b9025caee1e8798cfff7a1edf8bfe0a499d2ddfe85c3cc175810639d5",
+      "old_bytes": 289370,
+      "new_sha256": "89f083a128d6da8ff2eae4ea92cc28c77e076f552f82349be1f9075c0803f6e9",
+      "new_bytes": 290540,
+      "edits": [
+        {
+          "old_offset": 97956,
+          "replacement": 0
+        },
+        {
+          "old_offset": 111827,
+          "replacement": 1
+        },
+        {
+          "old_offset": 112736,
+          "replacement": 2
+        },
+        {
+          "old_offset": 112966,
+          "replacement": 3
+        },
+        {
+          "old_offset": 113043,
+          "replacement": 4
+        },
+        {
+          "old_offset": 113276,
+          "replacement": 5
+        },
+        {
+          "old_offset": 128340,
+          "replacement": 6
+        },
+        {
+          "old_offset": 128446,
+          "replacement": 7
+        },
+        {
+          "old_offset": 128762,
+          "replacement": 8
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "2fae43394ae569ed339e4ce536bec02f17c4dcce8d0ba1ede2d4b1cdb11c910b",
+      "old_bytes": 42115,
+      "new_sha256": "d6d085ece2e7caabdc7dba63db243df78d0bc65232827fdda3e067f99f88f0c0",
+      "new_bytes": 42245,
+      "edits": [
+        {
+          "old_offset": 15491,
+          "replacement": 9
+        },
+        {
+          "old_offset": 37131,
+          "replacement": 10
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "            <text class=\"flow-label\" x=\"842\" y=\"109\" text-anchor=\"middle\">2005年</text>\n"
+    },
+    {
+      "old": ">\n              <rect class=\"chip-box\" x=\"592\" y=\"128\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"701\" y=\"146\" text-anchor=\"middle\">磺酸酯 S–O 与 C–O 断键对照",
+      "new": " aria-label=\"磺酸酯断键对照（S–O 与 C–O）\">\n              <rect class=\"chip-box\" x=\"592\" y=\"128\" width=\"106\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"645\" y=\"146\" text-anchor=\"middle\">磺酸酯断键对照</text>\n            </a>\n            <a class=\"topic-link\" id=\"d02\" href=\"topics/perfluorosulfonates/index.html#a06-difluorocarbene\">\n              <rect class=\"chip-box\" x=\"704\" y=\"128\" width=\"106\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"757\" y=\"146\" text-anchor=\"middle\">二氟卡宾前体"
+    },
+    {
+      "old": "2\" href=\"topics/perfluorosulfonates/index.html#a06-difluorocarbene",
+      "new": "4\" href=\"topics/chen-reagent/index.html#a06-steroid-application\" aria-label=\"复杂分子合成与工艺应用"
+    },
+    {
+      "old": "二氟卡宾前体",
+      "new": "合成与工艺应用"
+    },
+    {
+      "old": "id=\"d04\" href=\"topics/chen-reagent/index.html#a06-steroid-applica",
+      "new": "href=\"topics/chen-reagent/index.html#a06-evolu"
+    },
+    {
+      "old": "试剂的后续用途",
+      "new": "反应拓展与机理"
+    },
+    {
+      "old": "querySelector('#cq-lines-svg :target'",
+      "new": "getElementById(location.hash.slice(1)"
+    },
+    {
+      "old": ") return;",
+      "new": "?.closest('#cq-lines-svg')) return;\n      // Keep both columns visible while the fragment still highlights its own link.\n      if (line.id === 'group-methods') {\n        requestAnimationFrame(() => {\n          if (target.matches(':target')) {\n            line.scrollIntoView({block: 'center', inline: 'center', behavior: 'instant'});\n          }\n        });\n        return;\n      }"
+    },
+    {
+      "old": "",
+      "new": "    // On a fresh visit the browser may position the fragment after DOMContentLoaded.\n    if (document.getElementById(location.hash.slice(1))?.closest('#group-methods') &&\n        performance.getEntriesByType('navigation')[0]?.type === 'navigate') {\n      window.addEventListener('load', revealResearchLine, {once: true});\n    }\n"
+    },
+    {
+      "old": "",
+      "new": "import chen_reagent_line_publication as chen_reagent_line\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (chen_reagent_line, chen_reagent_line.V289_ADDITIONS)"
+    }
+  ]
+}
