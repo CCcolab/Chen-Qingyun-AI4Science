@@ -1,0 +1,189 @@
+{
+  "schema_version": "286.0",
+  "presentation_id": "PLATFORM-CHEN-REAGENT-SECTIONS-20261223-v286",
+  "publication_kind": "chen_reagent_sections",
+  "previous_presentation_commit": "8958777dc24d74db154888c159b983baf73529c3",
+  "changed_html_paths": [
+    "topics/chen-reagent/index.html"
+  ],
+  "changed_document_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v285.json",
+    "sha256": "92bf6ae6c2beb1423b6f5c5dac9aea093e621452bbe3826ded26cd66510a0683",
+    "presentation_id": "PLATFORM-CHEN-PRIMARY-EVIDENCE-20261222-v285"
+  },
+  "change_reason": "陈试剂专题四个入口分别介绍铜催化方法、硅酯合作、合成应用和机理拓展。专著前言的评价置于第一节，补入 1995 年独著及 1998 年取代位置、构型和铜盐对照。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "ec8bbfccec7b1570d4a88a0b5eed4812c7816b838c0c214b96bbdd7a87703731",
+      "old_bytes": 140642,
+      "new_sha256": "19391b77b57883529bf18cd60cd5fa31550efc2979d2087df8f08cc0ecc92ff9",
+      "new_bytes": 144280,
+      "edits": [
+        {
+          "old_offset": 15032,
+          "replacement": 0
+        },
+        {
+          "old_offset": 15347,
+          "replacement": 1
+        },
+        {
+          "old_offset": 15612,
+          "replacement": 2
+        },
+        {
+          "old_offset": 15859,
+          "replacement": 3
+        },
+        {
+          "old_offset": 16609,
+          "replacement": 4
+        },
+        {
+          "old_offset": 17216,
+          "replacement": 5
+        },
+        {
+          "old_offset": 18841,
+          "replacement": 6
+        },
+        {
+          "old_offset": 59874,
+          "replacement": 7
+        },
+        {
+          "old_offset": 60252,
+          "replacement": 8
+        },
+        {
+          "old_offset": 60478,
+          "replacement": 9
+        },
+        {
+          "old_offset": 61611,
+          "replacement": 10
+        },
+        {
+          "old_offset": 62050,
+          "replacement": 11
+        },
+        {
+          "old_offset": 94592,
+          "replacement": 12
+        },
+        {
+          "old_offset": 106545,
+          "replacement": 13
+        },
+        {
+          "old_offset": 109669,
+          "replacement": 14
+        },
+        {
+          "old_offset": 136729,
+          "replacement": 15
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "5c800c0f9c413198f821e6f3fec9f884d088ae86c3916204d24fa1d8585a7b5a",
+      "old_bytes": 41527,
+      "new_sha256": "683ce99805fab7a3408a59c08fb9e9f47130705ed93a96d4474a632ae2538e0c",
+      "new_bytes": 41673,
+      "edits": [
+        {
+          "old_offset": 15225,
+          "replacement": 16
+        },
+        {
+          "old_offset": 36543,
+          "replacement": 17
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "三氟甲基取代对氯碘苯中的碘，保留氯，按甲酯计分离收率为 78%。二碘烯烃的实验进一步揭示了取代位置与底物结构的关系。",
+      "new": "<a href=\"#chen-reagent-in-decade\">《中国有机氟化学十年攀登》</a>以陈庆云的“三氟甲基化反应”为金属引发反应的实例。三氟甲基取代对氯碘苯中的碘，保留氯，按甲酯计分离收率为 78%。<a href=\"#diiodoalkenes\">双键两端都有碘时，哪一端被取代？</a>"
+    },
+    {
+      "old": "使丙烯酸正丁酯发生环丙烷化。2003 年的独立复核记录了硅酯的制备、产物收率和样品中的残余原料",
+      "new": "提供二氟卡宾，使丙烯酸正丁酯等缺电子烯烃也能形成偕二氟环丙烷。2003 年，硅酯的制备与环丙烷化均获独立复核"
+    },
+    {
+      "old": "甾体 4 位的三氟甲基化在 2010 年获独立复核。甲酯还用于卟啉的定点取代、药物中间体制备和核苷合成",
+      "new": "陈庆云与合作者用甲酯在甾体的 4 位、卟啉的四个 β 位引入三氟甲基。甾体反应于 2010 年获独立复核。后续应用包括药物中间体的公斤级制备和核苷修饰"
+    },
+    {
+      "old": "甲酯在不同条件下可提供三氟甲基、二氟卡宾或保留酯基的二氟烷基自由基。1989 年的机理假说和 2024 年的计算对成键次序给出了不同解释。",
+      "new": "改变反应条件，甲酯可提供三氟甲基、二氟卡宾或保留酯基的二氟烷基自由基。在铜催化三氟甲基化中，二氟卡宾先与氟离子结合，还是先被铜捕获？"
+    },
+    {
+      "old": "h3 id=\"chen-reagent-contribution-title\">从已有化合物发现新用途",
+      "new": "p id=\"chen-reagent-in-decade\">胡金波、张新刚、张艳在<a href=\"#ref-chen-decade\">《中国有机氟化学十年攀登》前言（第 iii 页）</a>中回顾了上海有机所早期的三个特色研究体系。写到第二个体系“金属及过渡金属引发的有机氟化学反应”时，三位主编以<strong>陈庆云的“三氟甲基化反应”</strong>为例。书中第 3 章以<a href=\"#chen-reagent-methods-chapter\">“基于陈试剂的氟烷基化新方法”</a>开篇。</p>\n  <h3 id=\"chen-reagent-contribution-title\">从氟仿副产物到三氟甲基化"
+    },
+    {
+      "old": "条研究线始于<a href=\"../f53/index.html#a04-science\">铬雾抑制剂 F-53 的研制</a>。研究组利用积累的含氟原料，先研究<a href=\"../perfluorosulfonates/index.html#a06-deep-reading\">磺酸酯的 S–O 与 C–O 断键</a>，继而寻找<a href=\"#a06-evolution\">二氟卡宾前体</a>。胡金波在<a href=\"#ref-a06-hu-editorial2020\">《中国化学》导读</a>中称之为“任务带学科”。</p>\n  <h3 id=\"a06-trifluoromethylation-systems\">从氟仿副产物到催化成键</h3>\n  <p>早期芳环三氟甲基化已有<a href=\"#ref-a06-kobayashi1969\">碘代三氟甲烷与铜粉反应</a>的实例。<a href=\"#a06-source-book\">《陈庆云传》</a>记述，陈庆云和吴生文研究甲酯作二氟卡宾前体时，从副产物氟仿得到启发，转而考察甲酯与有机卤化物的反应。1989 年，他们用催化量碘化亚铜，使所试芳基、烯基和烷基卤化物发生三氟甲基化。</p>\n  <p><strong>同样提供碘离子，换掉铜会怎样？</strong> 用碘苯作底物，加入 12 mol% 碘化亚铜（CuI），生成三氟甲苯。在相近条件下改用碘化钾（KI），碘苯全部回收，氟仿收率为 93%。这组对照说明，仅有碘离子不足以使甲酯与碘苯偶联",
+      "new": "项发现可追溯到<a href=\"../f53/index.html#a04-science\">铬雾抑制剂 F-53 的研制</a>。研究组从<a href=\"../perfluorosulfonates/index.html#a06-deep-reading\">磺酸酯断键</a>研究转向寻找<a href=\"#a06-evolution\">二氟卡宾前体</a>，胡金波在<a href=\"#ref-a06-hu-editorial2020\">《中国化学》导读</a>中称之为“任务带学科”。据<a href=\"#a06-source-book\">《陈庆云传》</a>，陈庆云和吴生文研究甲酯产生二氟卡宾的反应时，注意到副产物氟仿，进而考察甲酯能否把三氟甲基引入有机卤化物。</p>\n  <h3 id=\"a06-trifluoromethylation-systems\">1989 年碘化亚铜与碘化钾的对照实验</h3>\n  <p>早期芳环三氟甲基化已有<a href=\"#ref-a06-kobayashi1969\">碘代三氟甲烷与铜粉反应</a>的实例，碘代三氟甲烷本身就含有 –CF₃。陈庆云与吴生文选用的甲酯含有 –CF₂–，三氟甲基在反应中形成。他们用催化量的碘化亚铜，使所试芳基、烯基和烷基卤化物发生三氟甲基化。</p>\n  <p>用碘苯作底物，加入 12 mol% 碘化亚铜（CuI），生成三氟甲苯。在相近条件下改用碘化钾（KI），碘苯全部回收，氟仿收率为 93%。这组对照说明，<strong>仅有碘离子不足以使甲酯与碘苯偶联。</strong>至于铜在哪一步参与反应，原作者的假说与后来的<a href=\"#a06-copper-mechanism\">量子化学计算</a>给出了不同解释"
+    },
+    {
+      "old": "  <p>换成带硝基的芳氯，结果又有不同。1994 年，陈庆云与合作者报道，在氟化钾和碘化亚铜存在下，所试硝基芳氯与甲酯反应，三氟甲基取代了芳环上的氯。这组实验同时改变了芳环取代基和反应条件。<a href=\"#ref-nitroaryl-1994\">1994 年论文摘要</a></p>\n",
+      "new": ""
+    },
+    {
+      "old": "接续研究与反应条件",
+      "new": "从一种甲酯到一类三氟甲基化方法"
+    },
+    {
+      "old": "",
+      "new": "  <p><strong>芳环上的氯也能被取代吗？</strong> 1994 年，段建新、苏德宝、Jian-Ping Wu 与陈庆云报道，在氟化钾和碘化亚铜存在下，陈试剂或卤代二氟乙酸甲酯可使所试硝基芳氯上的氯被三氟甲基取代。与对氯碘苯一例相比，芳环取代基和反应条件都发生了变化。<a href=\"#ref-nitroaryl-1994\">1994 年论文摘要</a></p>\n  <p id=\"a06-precursor-methods\">1995 年，陈庆云独著的<a href=\"#ref-chen-precursors-1995\">《利用二氟卡宾前体实现有机卤化物的三氟甲基化》</a>总结了多种二氟卡宾前体的共同用途。除陈试剂外，论文还列举了卤代二氟乙酸甲酯 <span class=\"a06-formula\">XCF₂CO₂Me</span>（X 为 Cl、Br 或 I）等三氟甲基来源。</p>\n  <p>陈庆云在<a href=\"#ref-chen-review-2001\">2001 年回顾第 3.2 节</a>列出七种能使卤代烷发生三氟甲基化的试剂。<a href=\"#ref-a06-sioc-biography\">上海有机所的生平介绍</a>总结其团队历年工作，记载了八种高效三氟甲基化试剂，其中应用最广的是甲酯 MFSDA，即“陈试剂”。</p>\n"
+    },
+    {
+      "old": "都连在碳碳双键上，一端的碳还连着 R 基团，另一端的碳连着氢",
+      "new": "分别连在双键两端。即使 R 为苯基，两个碘也都在侧链双键上，苯环上没有碘"
+    },
+    {
+      "old": "",
+      "new": "  <p><strong>为什么正丁基例写作约 70∶30？</strong> 两种单取代物 4c 和 6c 各有一个三氟甲基和一个烯氢。按 4c、6c 的次序，氟谱中两组信号的积分为 2.27∶1.00，氢谱中两个烯氢信号的积分为 1.06∶0.45。两组积分都与原文的产物比例相符。<a href=\"#ref-diiodo-1998\">补充谱图第 6–7 页（含封面）</a></p>\n"
+    },
+    {
+      "old": "同用 1.1 当量甲酯，正丁基例的位置选择性低于苯基例。将甲酯增至 2.5 当量，两种底物都给出双取代产物。",
+      "new": "<strong>双键构型如何确定？</strong> 作者还原 4a 中剩余的碳碘键，在乙酸和盐酸的混合溶剂中只得到 Z 式还原产物 5a。两个烯氢的耦合常数为 12.3 Hz。作者结合这项化学转化，将 4a 归为 E 式。<a href=\"#ref-diiodo-1998\">原刊第 9487–9488 页</a></p>\n  <p><strong>用量和铜盐各有什么影响？</strong> 将甲酯增至 2.5 当量，R 分别为苯基、对甲苯基、正丁基和乙氧羰基的四种底物都发生了双取代。另一次对照中，作者用溴化亚铜（CuBr）替代碘化亚铜（CuI），只观察到二碘烯烃脱碘，重新生成炔烃。<a href=\"#ref-diiodo-1998\">双取代与铜盐对照</a>"
+    },
+    {
+      "old": "in-decade\">2026 年，胡金波、张新刚、张艳主编的《中国有机氟化学十年攀登》在<a href=\"#ref-chen-decade\">前言</a>中以陈庆云的三氟甲基化为例，介绍金属及过渡金属引发的有机氟化学反应。目录列出的第 3.1 节“基于陈试剂的氟烷基化新方法”（第 82 页起），与<a href=\"#ref-chen-agenda-2018\">2018 年全国氟化学会议日程</a>所列刘超的报告同题。<a href=\"#chen-reagent-family\">查看甲酯和同源试剂的反应实例</a>",
+      "new": "methods-chapter\">2026 年《中国有机氟化学十年攀登》<a href=\"#ref-chen-decade\">第 3.1 节</a>与<a href=\"#ref-chen-agenda-2018\">2018 年全国氟化学会议日程</a>中刘超的报告同题，均为“基于陈试剂的氟烷基化新方法”。该节从第 82 页介绍陈试剂，第 84 页起讨论新试剂和新反应。“氟烷基化”涵盖的反应更广。在<a href=\"#chen-reagent-family\">铜催化与光催化的两个实例</a>中，同一种甲酯分别引入 –CF₃ 和 <span class=\"a06-formula\">–CF₂CO₂Me</span>。"
+    },
+    {
+      "old": "陈庆云在<a href=\"#ref-chen-review-2001\">2001 年回顾第 3.2 节</a>列出七种能使卤代烷发生三氟甲基化的试剂，其中包括甲酯 MFSDA。<a href=\"#ref-a06-sioc-biography\">上海有机所的生平介绍</a>概括其团队的整体工作，记载了 14 种二氟卡宾新前体和 8 种三氟甲基化试剂。<a href=\"#ref-a06-cas-memorial\">中国科学院纪念资料</a>亦",
+      "new": "<a href=\"#ref-a06-sioc-biography\">上海有机所的生平介绍</a>记载，陈庆云团队合成和发现了 14 种二氟卡宾新前体。其中一些前体还能用于<a href=\"#a06-precursor-methods\">有机卤化物的三氟甲基化</a>。<a href=\"#ref-a06-cas-memorial\">中国科学院纪念资料</a>"
+    },
+    {
+      "old": ">铜催化机理的证据层级",
+      "new": " id=\"a06-copper-mechanism\">二氟卡宾先与氟离子结合，还是先被铜捕获？"
+    },
+    {
+      "old": "diiodo-1998\">Jianxin Duan、William R. Dolbier Jr.、Qing-Yun Chen。<a href=\"https://pubs.acs.org/doi/10.1021/jo9816663\">反式 1,2-二碘烯烃的合成和选择性三氟甲基化（美国化学会）</a>。<em>Journal of Organic Chemistry</em>，1998，63(25)，9486–9489。DOI 10.1021/jo9816663。第 9487 页正文比较两种单取代结果，表 2 列双取代产物以二碘烯烃计的分离收率。第 9488 页列产物 4a 的核磁数据",
+      "new": "chen-precursors-1995\">Qing-Yun Chen。<a href=\"https://www.sciencedirect.com/science/article/abs/pii/002211399400414B\" lang=\"en\">Trifluoromethylation of organic halides with difluorocarbene precursors</a>。<em>Journal of Fluorine Chemistry</em>，1995，72(2)，241–246。DOI 10.1016/0022-1139(94)00414-B。期刊摘要列举多种二氟卡宾前体。<a href=\"https://api.crossref.org/works/10.1016/0022-1139(94)00414-B\">Crossref 题录</a> · <a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf#page=9\">谢奇强、胡金波综述第 210 页文献 8(a)</a></li>\n    <li id=\"ref-diiodo-1998\">Jianxin Duan、William R. Dolbier Jr.、Qing-Yun Chen。<a href=\"https://pubs.acs.org/doi/10.1021/jo9816663\">反式 1,2-二碘烯烃的合成和选择性三氟甲基化（美国化学会）</a>。<em>Journal of Organic Chemistry</em>，1998，63(25)，9486–9489。DOI 10.1021/jo9816663。第 9487 页正文比较单取代结果及铜盐的影响，表 2 列双取代产物以二碘烯烃计的分离收率。第 9487–9488 页讨论 4a 的取代位置、还原实验与构型归属。<a href=\"https://ndownloader.figshare.com/files/5807427\">下载美国化学会补充谱图（PDF）</a>。含封面计页，第 2–3 页为 4a，第 6–7 页依次为 4c 与 6c 混合物的氢谱和氟谱，第 10–17 页为双取代物 7a–7d"
+    },
+    {
+      "old": "",
+      "new": "import chen_reagent_sections_publication as chen_reagent_sections\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (chen_reagent_sections, chen_reagent_sections.V285_ADDITIONS)"
+    }
+  ]
+}
