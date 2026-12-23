@@ -241,6 +241,7 @@ import organofluorine_reference_publication as organofluorine_reference
 import early_organofluorine_references_publication as early_organofluorine_references
 import chen_primary_evidence_publication as chen_primary_evidence
 import chen_reagent_sections_publication as chen_reagent_sections
+import chen_reagent_catalysis_publication as chen_reagent_catalysis
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -541,7 +542,8 @@ def _previous(root):
                  (organofluorine_reference, organofluorine_reference.V282_ADDITIONS),
                  (early_organofluorine_references, early_organofluorine_references.V283_ADDITIONS),
                  (chen_primary_evidence, chen_primary_evidence.V284_ADDITIONS),
-                 (chen_reagent_sections, chen_reagent_sections.V285_ADDITIONS))
+                 (chen_reagent_sections, chen_reagent_sections.V285_ADDITIONS),
+                 (chen_reagent_catalysis, chen_reagent_catalysis.V286_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
