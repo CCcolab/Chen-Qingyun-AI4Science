@@ -246,6 +246,7 @@ import chen_reagent_evidence_publication as chen_reagent_evidence
 import chen_reagent_diagrams_publication as chen_reagent_diagrams
 import chen_reagent_line_publication as chen_reagent_line
 import chen_reagent_tfda_publication as chen_reagent_tfda
+import chen_reagent_tfda_access_publication as chen_reagent_tfda_access
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -551,7 +552,8 @@ def _previous(root):
                  (chen_reagent_evidence, chen_reagent_evidence.V287_ADDITIONS),
                  (chen_reagent_diagrams, chen_reagent_diagrams.V288_ADDITIONS),
                  (chen_reagent_line, chen_reagent_line.V289_ADDITIONS),
-                 (chen_reagent_tfda, chen_reagent_tfda.V290_ADDITIONS))
+                 (chen_reagent_tfda, chen_reagent_tfda.V290_ADDITIONS),
+                 (chen_reagent_tfda_access, chen_reagent_tfda_access.V291_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

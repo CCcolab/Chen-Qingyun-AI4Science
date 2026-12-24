@@ -1,0 +1,172 @@
+{
+  "schema_version": "292.0",
+  "presentation_id": "PLATFORM-CHEN-REAGENT-TFDA-ACCESS-20261224-v292",
+  "publication_kind": "chen_reagent_tfda_access",
+  "previous_presentation_commit": "cc5e494560d21df9ae08b5aae7bad6501e016ce8",
+  "changed_html_paths": [
+    "topics/chen-reagent/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v291.json",
+    "sha256": "f28f4c66b8351be7d4f4f1a005b48348af02a4b4d4167f35b1aaaa666a60000c",
+    "presentation_id": "PLATFORM-CHEN-REAGENT-TFDA-20261224-v291"
+  },
+  "change_reason": "为硅酯专题文献补充开放摘要、谱图和题录，按印刷页和 PDF 页提供上海有机所存档综述的图式速查，保留全部原刊链接和首页。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "ebf8e8538b384313b9c4f08395842875cd9a02668a69121e68bf5308db8815fe",
+      "old_bytes": 236638,
+      "new_sha256": "ded997445270a178483de8a506f553b62028c07e289acb0fca7aabe3e5fc5e7c",
+      "new_bytes": 240990,
+      "edits": [
+        {
+          "old_offset": 13517,
+          "replacement": 0
+        },
+        {
+          "old_offset": 136234,
+          "replacement": 1
+        },
+        {
+          "old_offset": 137580,
+          "replacement": 2
+        },
+        {
+          "old_offset": 138720,
+          "replacement": 3
+        },
+        {
+          "old_offset": 140028,
+          "replacement": 4
+        },
+        {
+          "old_offset": 141615,
+          "replacement": 5
+        },
+        {
+          "old_offset": 184966,
+          "replacement": 6
+        },
+        {
+          "old_offset": 202948,
+          "replacement": 7
+        },
+        {
+          "old_offset": 204987,
+          "replacement": 8
+        },
+        {
+          "old_offset": 206118,
+          "replacement": 9
+        },
+        {
+          "old_offset": 208044,
+          "replacement": 10
+        },
+        {
+          "old_offset": 209049,
+          "replacement": 11
+        },
+        {
+          "old_offset": 219740,
+          "replacement": 12
+        },
+        {
+          "old_offset": 226155,
+          "replacement": 13
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "9608743a6024668c2c102b7a47543dd03e64e22c184bd4a9e380d66d2ac49931",
+      "old_bytes": 42375,
+      "new_sha256": "f9f6bfd7095f996f7dfd2065eeb47059d38ef808f6a2c883ee38246baad129ae",
+      "new_bytes": 42533,
+      "edits": [
+        {
+          "old_offset": 15607,
+          "replacement": 14
+        },
+        {
+          "old_offset": 37391,
+          "replacement": 15
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": ".tfda-access, .tfda-guide { overflow-wrap: anywhere; }\n.tfda-guide { margin: .7rem 0; padding: .2rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: #f6f8f4; }\n.tfda-guide > div { padding: .65rem 0; scroll-margin-top: 1.2rem; }\n.tfda-guide > div + div { border-top: 1px solid var(--line); }\n.tfda-guide > div:target { background: #fff3da; box-shadow: -.45rem 0 #aa7545; }\n.tfda-guide a { display: inline-block; padding: .15rem 0; }\n.tfda-guide strong { color: var(--accent); }\n"
+    },
+    {
+      "old": "",
+      "new": "  <p class=\"a06-support\"><a href=\"#ref-tfda-2014\">图式与数据速查</a> · <a href=\"#ref-cq-r08\">2003 年独立复核全文</a> · <a href=\"#ref-tfda-spectra\">2002 年原作补充谱图</a></p>\n"
+    },
+    {
+      "old": "反应",
+      "new": "综述"
+    },
+    {
+      "old": "ref-tfda-2014",
+      "new": "tfda-guide-36"
+    },
+    {
+      "old": "ref-tfda-2014",
+      "new": "tfda-guide-38"
+    },
+    {
+      "old": "ref-tfda-2014",
+      "new": "tfda-guide-40"
+    },
+    {
+      "old": "ref-tfda-2014",
+      "new": "tfda-guide-45"
+    },
+    {
+      "old": "",
+      "new": "\n      <p class=\"tfda-access\"><a href=\"https://api.crossref.org/works/10.1002/047084289X.rn00530\">Crossref 题录</a> · 词条按 DOI 检索。硅酯的制备与防潮另见<a href=\"#ref-cq-r08\">2003 年独立复核全文 A 段及附注 5</a>。</p>\n    "
+    },
+    {
+      "old": "",
+      "new": "\n      <p class=\"tfda-access\"><a href=\"https://www.ncbi.nlm.nih.gov/research/pubtator3/publication/22612642\">NCBI 摘要</a> · <a href=\"https://acs.figshare.com/articles/journal_contribution/Methyl_2_2_Difluoro_2_fluorosulfonyl_acetate_a_Difluorocarbene_Reagent_with_Reactivity_Comparable_to_That_of_Trimethylsilyl_2_2_Difluoro_2_fluorosulfonyl_acetate_TFDA_/2513341\">ACS 摘要与补充材料</a> · <a href=\"https://ndownloader.figshare.com/files/4156270#page=3\">2b 的氢谱（PDF 第 3 页）</a>。76% 为原刊表 1 所列核磁收率。</p>\n    "
+    },
+    {
+      "old": "</li>\n    <li id=\"ref-tfda-2014\">Cheng-Pan Zhang、Qing-Yun Chen、Yong Guo、Ji-Chang Xiao、Yu-Cheng Gu。<a href=\"https://doi.org/10.1016/j.ccr.2013.11.010\">含氟试剂综述</a>。<em>Coordination Chemistry Reviews</em>，2014，261，28–72。上海有机所存档全文可按图式查阅。<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2014/202407/P020240725476507186393.pdf#page=17\">第 44 页，图式 36 与两组丙烯酸酯实验</a> · <a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2014/202407/P020240725476507186393.pdf#page=18\">第 45 页，图式 38 竞争实验</a> · <a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2014/202407/P020240725476507186393.pdf#page=19\">第 46 页，图式 40 除酸对照</a> · <a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2014/202407/P020240725476507186393.pdf#page=20\">第 47 页，图式 45、46 碘代环丙烯的合成与转化</a>。图式 45 中的 94b 对应原作的 4b，成环收率为 74%。</li>\n    <li id=\"ref-tfda-xu2002\">徐伟、陈庆云。<a href=\"https://pubs.acs.org/doi/10.1021/jo020431v\">3,3-Difluoro-1-iodocyclopropenes: A Simple Synthesis and Their Reactions</a>。<em>Journal of Organic Chemistry</em>，2002，67，9421–9427。<a href=\"https://pubmed.ncbi.nlm.nih.gov/12492348/\">原文摘要与成环条件</a> · <a href=\"#a06-scheme4\">返回图 4</a>\n      <p id=\"ref-tfda-spectra\"><strong>ACS 补充材料，¹⁹F 核磁谱。</strong> <a href=\"https://ndownloader.figshare.com/files/5784234#page=8\">4b，第一册第 8 页</a> · <a href=\"https://ndownloader.figshare.com/files/5784240#page=15\">7b，第二册第 15 页（印刷第 55 页）</a>。若浏览器直接下载文件，打开后按各册的 PDF 页码查阅。谱图用于核对结构变化，两步收率分别见<a href=\"#ref-tfda-2014\">图式 45</a>和<a href=\"#ref-a06-roy2011\">表 3</a",
+      "new": "\n      <p class=\"tfda-access\"><a href=\"https://api.crossref.org/works/10.1016/S0022-1139(00)82749-9\">Crossref 题录</a> · 通过馆藏检索原题 <em>Silver (fluorosulfonyl)difluoroacetate – A new route to fluorosulfonyl esters</em"
+    },
+    {
+      "old": "xu2003\">徐伟、陈庆云。<a href=\"https://doi.org/10.1039/B212232D\">不饱和醛酮的羰基保护与二氟卡宾加成</a>。<em>Organic &amp; Biomolecular Chemistry</em>，2003，1，1151–1156。<a href=\"https://pubmed.ncbi.nlm.nih.gov/12926389/\">原文摘要</a>",
+      "new": "2014\">Cheng-Pan Zhang、Qing-Yun Chen、Yong Guo、Ji-Chang Xiao、Yu-Cheng Gu。<a href=\"https://doi.org/10.1016/j.ccr.2013.11.010\">含氟试剂综述</a>。<em>Coordination Chemistry Reviews</em>，2014，261，28–72。<a href=\"https://hero.epa.gov/reference/7002424/\">美国环保署 HERO 题录</a>\n      <p><strong>图式与数据速查</strong>　以下为本站按原刊页码整理的要点。上海有机所存档全文约 6.3 MB，共 45 页。打开一次即可在阅读器中输入 PDF 页码连续查阅。</p>\n      <div class=\"tfda-guide\">\n        <div id=\"tfda-guide-36\"><strong>图式 36 与同页正文</strong><br>丙烯酸正丁酯成环收率为 73%。另一次以 5 克底物在甲苯中反应，蒸馏得 6.1 克产物，收率为 89%。<br><a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2014/202407/P020240725476507186393.pdf#page=17\">原刊第 44 页（PDF 第 17 页）</a></div>\n        <div id=\"tfda-guide-38\"><strong>图式 38 · 竞争实验</strong><br>按 1-辛烯、丙烯酸正丁酯的顺序，两种加成物之比为 3.3∶1（TFDA，120 ℃）和 1.4∶1（氯二氟乙酸钠，190 ℃）。<br><a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2014/202407/P020240725476507186393.pdf#page=18\">原刊第 45 页（PDF 第 18 页）</a></div>\n        <div id=\"tfda-guide-40\"><strong>图式 40 · 除酸对照</strong><br>以叔戊基乙烯基醚为底物，硅酯含微量残酸时未检出目标三元环，除酸后收率为 45%。<br><a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2014/202407/P020240725476507186393.pdf#page=19\">原刊第 46 页（PDF 第 19 页）</a></div>\n        <div id=\"tfda-guide-45\"><strong>图式 45、46 · 碘代环丙烯</strong><br>图式 45 的 94b 对应原作的 4b，成环收率为 74%。图式 46 列出后续转化，第二步对甲氧基苯基实例的 71% 见<a href=\"#ref-a06-roy2011\">2011 年综述表 3 第 1 项</a>。<br><a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2014/202407/P020240725476507186393.pdf#page=20\">原刊第 47 页（PDF 第 20 页）</a></div>\n      </div>\n      <a href=\"#a06-tfda-acrylate\">返回成环实验</a> · <a href=\"#a06-scheme4\">返回图 4</a>\n    </li>\n    <li id=\"ref-tfda-xu2002\">徐伟、陈庆云。<a href=\"https://pubs.acs.org/doi/10.1021/jo020431v\">3,3-Difluoro-1-iodocyclopropenes: A Simple Synthesis and Their Reactions</a>。<em>Journal of Organic Chemistry</em>，2002，67，9421–9427。<a href=\"https://pubmed.ncbi.nlm.nih.gov/12492348/\">PubMed 摘要与成环条件</a> · <a href=\"#a06-scheme4\">返回图 4</a>\n      <p class=\"tfda-access\"><a href=\"https://www.ncbi.nlm.nih.gov/research/pubtator3/publication/12492348\">NCBI 摘要</a> · ACS 补充材料网页 <a href=\"https://acs.figshare.com/articles/journal_contribution/3_3-Difluoro-1-iodocyclopropenes_A_Simple_Synthesis_and_Their_Reactions/3693873\">第一册</a>、<a href=\"https://acs.figshare.com/articles/journal_contribution/3_3-Difluoro-1-iodocyclopropenes_A_Simple_Synthesis_and_Their_Reactions/3693879\">第二册</a>（含论文摘要）</p>\n      <p id=\"ref-tfda-spectra\"><strong>ACS 补充材料，¹⁹F 核磁谱。</strong> <a href=\"https://ndownloader.figshare.com/files/5784234#page=8\">4b，第一册第 8 页</a> · <a href=\"https://ndownloader.figshare.com/files/5784240#page=15\">7b，第二册第 15 页（印刷第 55 页）</a>。若浏览器直接下载文件，打开后按各册的 PDF 页码查阅。谱图用于核对结构变化，两步收率分别见<a href=\"#tfda-guide-45\">图式 45</a>和<a href=\"#ref-a06-roy2011\">表 3</a>。</p>\n    </li>\n    <li id=\"ref-tfda-xu2003\">徐伟、陈庆云。<a href=\"https://doi.org/10.1039/B212232D\">不饱和醛酮的羰基保护与二氟卡宾加成</a>。<em>Organic &amp; Biomolecular Chemistry</em>，2003，1，1151–1156。<a href=\"https://pubmed.ncbi.nlm.nih.gov/12926389/\">PubMed 摘要</a>\n      <p class=\"tfda-access\"><a href=\"https://www.ncbi.nlm.nih.gov/research/pubtator3/publication/12926389\">NCBI 摘要</a>可查阅羰基保护、成环及水解产物的说明。</p>\n    "
+    },
+    {
+      "old": "ref-tfda-2014\">综述第 44 页</a>。",
+      "new": "tfda-guide-36\">综述第 44 页</a>。\n      <p class=\"tfda-access\"><a href=\"https://www.ncbi.nlm.nih.gov/research/pubtator3/publication/10814377\">NCBI 摘要</a> · <a href=\"https://hero.epa.gov/reference/13099873/\">美国环保署 HERO 摘要</a> · <a href=\"#tfda-guide-36\">核对两组实验</a></p>\n    "
+    },
+    {
+      "old": "",
+      "new": "\n      <p class=\"tfda-access\"><a href=\"#tfda-guide-38\">综述图式 38 · 竞争实验</a> · <a href=\"#tfda-guide-40\">图式 40 · 除酸对照</a></p>\n    "
+    },
+    {
+      "old": "",
+      "new": "\n      <p class=\"tfda-access\"><a href=\"https://api.crossref.org/works/10.1016/j.tet.2011.01.002\">Crossref 题录</a> · <a href=\"#tfda-guide-45\">对读 2014 年综述图式 45、46</a> · <a href=\"#ref-tfda-spectra\">原作 4b、7b 谱图</a></p>\n    "
+    },
+    {
+      "old": "",
+      "new": "import chen_reagent_tfda_access_publication as chen_reagent_tfda_access\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (chen_reagent_tfda_access, chen_reagent_tfda_access.V291_ADDITIONS)"
+    }
+  ]
+}
