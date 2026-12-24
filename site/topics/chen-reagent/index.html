@@ -53,6 +53,11 @@ header .cq-reader-nav a { padding: .24rem .55rem; border: 1px solid #71938b; bor
   line-height: inherit;
 }
 .cq-achievement-grid p { margin: 0; }
+#a06-video { margin: 1.5rem auto 0; max-width: 48rem; scroll-margin-top: 1rem; }
+#a06-video h3 { margin: 0 0 .5rem; font-size: 1.15rem; }
+#a06-video video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; background: #123f39; border-radius: 9px; }
+#a06-video figcaption { font-size: .94rem; margin-top: .65rem; }
+#a06-video .film-links { display: flex; flex-wrap: wrap; gap: .2rem 1rem; margin-top: .5rem; color: var(--muted); }
 .cq-achievement-references {
   max-width: 78ch;
   margin: .6em 0;
@@ -76,6 +81,7 @@ header .cq-reader-nav a { padding: .24rem .55rem; border: 1px solid #71938b; bor
   <a class="cq-journey-link" href="../../index.html">平台首页</a>
   <a class="cq-journey-link" href="../../index.html#achievement-lines-preview">完整科研脉络</a>
   <a class="cq-journey-link" href="#a06-contributions">成就概览</a>
+  <a class="cq-journey-link" href="#a06-video">科研短片</a>
   <a class="cq-journey-link" href="#a06-representative-study">陈试剂与铜催化三氟甲基化</a>
   <a class="cq-journey-link" href="#a06-tfda-cooperation">硅酯与二氟卡宾环丙烷化</a>
   <a class="cq-journey-link" href="#a06-steroid-application">复杂分子合成与工艺应用</a>
@@ -197,6 +203,13 @@ header .cq-reader-nav a { padding: .24rem .55rem; border: 1px solid #71938b; bor
       <p>改变反应条件，同一种甲酯可以引入 –CF₃，也可以保留酯基，引入 <span class="a06-formula">–CF₂CO₂Me</span>。生成三氟甲基铜时，<a href="#a06-copper-mechanism">二氟卡宾先结合氟离子，还是先被铜捕获？</a></p>
     </article>
   </nav>
+  <figure id="a06-video" aria-labelledby="a06-video-title">
+    <h3 id="a06-video-title">从氟仿线索到“陈试剂”</h3>
+    <video controls playsinline preload="none" width="960" height="540" aria-labelledby="a06-video-title" poster="../../research/media/chen-fluoroform-cover.webp" src="../../research/media/chen-fluoroform.mp4"><a href="../../research/media/chen-fluoroform-hd.mp4">打开视频</a></video>
+    <figcaption>陈庆云与吴生文从副产物氟仿得到启发，尝试用甲酯向有机分子中引入三氟甲基。这种甲酯后来被称为“陈试剂”。（氟仿即三氟甲烷 CF₃H）
+      <div class="film-links"><span>AI 讲解 · 02:20</span><a href="../../research/media/index.html#chen">分段播放与出处</a><a href="../../research/media/index.html#text-chen">阅读讲稿</a><a href="../../research/media/chen-fluoroform-hd.mp4">高清原片</a></div>
+    </figcaption>
+  </figure>
 </section>
 
 <section class="a06-chapter" id="a06-representative-study" aria-labelledby="a06-representative-study-title">

@@ -1,0 +1,239 @@
+{
+  "schema_version": "295.0",
+  "presentation_id": "PLATFORM-CHEN-REAGENT-FLUOROFORM-VIDEO-20261224-v295",
+  "publication_kind": "chen_fluoroform_video",
+  "previous_presentation_commit": "930d57ce01dbc60145d6f35df7231a037d2f7e39",
+  "changed_html_paths": [
+    "index.html",
+    "research/index.html",
+    "research/media/index.html",
+    "topics/chen-reagent/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v294.json",
+    "sha256": "8de0302318aae045a9ca2edd08dc35915c6df4cf18734e9af7ff1973f2fc8617",
+    "presentation_id": "PLATFORM-CHEN-REAGENT-APPLICATIONS-ACCESS-20261224-v294"
+  },
+  "change_reason": "采用新版《从氟仿线索到“陈试剂”》，同步第一期视频、音轨、分段出处及逐句讲稿，更新首页与 AI 音视频入口，在专题概览嵌入短片并解释氟仿。保留原有研究内容与旧锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "research/media/chen-fluoroform-cover.webp",
+      "sha256": "1c00b58fb39d9109e17486b4385b50471c39ef5503af55c4615ae57451fc98e8",
+      "bytes": 27410
+    },
+    {
+      "path": "research/media/chen-fluoroform-hd.mp4",
+      "sha256": "945f53fd0b30045062d96fb0f231a662acb9f589eb74d6ef30538e4c3e5335db",
+      "bytes": 39289922
+    },
+    {
+      "path": "research/media/chen-fluoroform.mp3",
+      "sha256": "cf9048c4a0a769b42a37f965ecb77edf65d6de588ad3b65c4f539e59efc08ce4",
+      "bytes": 981628
+    },
+    {
+      "path": "research/media/chen-fluoroform.mp4",
+      "sha256": "2edc3dd4cc8be04800479b002bf729afc0bbbffe963e592fc9352a52ac07208a",
+      "bytes": 6177303
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "a227a8fc50a4117648d665812f2494e3265403524e5d5252b632b8005356ffc7",
+      "old_bytes": 290540,
+      "new_sha256": "ef1713e80d8b2d5485358964c6d10ffc4ffe2011ebc0f2c5bc3a71c61c836f99",
+      "new_bytes": 290535,
+      "edits": [
+        {
+          "old_offset": 162331,
+          "replacement": 0
+        },
+        {
+          "old_offset": 162627,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/research/index.html",
+      "old_sha256": "6de9d0a7c943753ac9f73f1cc299f90a0c248fcdb191c039e6eafefed4b52acd",
+      "old_bytes": 69584,
+      "new_sha256": "33aef4e475d673a654acdb26b89a40843eb59f30c870f63fa72c75f86b760110",
+      "new_bytes": 69632,
+      "edits": [
+        {
+          "old_offset": 5336,
+          "replacement": 2
+        },
+        {
+          "old_offset": 5897,
+          "replacement": 3
+        },
+        {
+          "old_offset": 6116,
+          "replacement": 4
+        },
+        {
+          "old_offset": 68368,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "site/research/media/index.html",
+      "old_sha256": "1b16299456180dbc2b4763759f9f122688812cbe17dec166b01064e4cac35487",
+      "old_bytes": 20207,
+      "new_sha256": "49e0be6b7dca7b85feb9d3ade0299e2b0ec33c9c70c6dcc527b93264af6c8175",
+      "new_bytes": 20986,
+      "edits": [
+        {
+          "old_offset": 4503,
+          "replacement": 6
+        },
+        {
+          "old_offset": 4874,
+          "replacement": 7
+        },
+        {
+          "old_offset": 5250,
+          "replacement": 8
+        },
+        {
+          "old_offset": 5314,
+          "replacement": 9
+        },
+        {
+          "old_offset": 5793,
+          "replacement": 10
+        },
+        {
+          "old_offset": 6059,
+          "replacement": 11
+        },
+        {
+          "old_offset": 10156,
+          "replacement": 12
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "8d7208e5e98045999fc6ea7b96652cabcb44a66c57798747c4b049bd489b93d4",
+      "old_bytes": 312106,
+      "new_sha256": "d55b39842a7a331c54bf6f5460a3ea76c58e409616104fdc36debf289bada75a",
+      "new_bytes": 313543,
+      "edits": [
+        {
+          "old_offset": 7833,
+          "replacement": 13
+        },
+        {
+          "old_offset": 8842,
+          "replacement": 14
+        },
+        {
+          "old_offset": 19456,
+          "replacement": 15
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "5aae22f459202e10bcf57872bb2b9f21801bcb93d3acd920d9d40724304d9112",
+      "old_bytes": 42885,
+      "new_sha256": "62bcc1e0f4c7e482fa1dde3b886d54ddc38cb84e5cdcef6eec9133ebbf9103cf",
+      "new_bytes": 43031,
+      "edits": [
+        {
+          "old_offset": 15841,
+          "replacement": 16
+        },
+        {
+          "old_offset": 37901,
+          "replacement": 17
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "YouMind 将陈庆云与合作者的研究故事制成两期 AI 音视频。可按章节听讲解、看同步字幕，回到原论文核对实验",
+      "new": "听 AI 讲述陈庆云与合作者的研究故事。两期节目均可切换音频和视频，按章节查看同步字幕与原始文献"
+    },
+    {
+      "old": "副产物",
+      "new": "氟仿线索"
+    },
+    {
+      "old": "从一次意外出现的副产物到一次改变反应结果的溶剂更换，听 AI 讲述陈庆云与合作者如何追问实验现象",
+      "new": "一次观察到副产物氟仿，一次发现更换溶剂改变了产物。听 AI 讲述陈庆云与合作者如何追查这两条线索"
+    },
+    {
+      "old": "YouMind 合成普通话讲解，",
+      "new": "普通话讲解"
+    },
+    {
+      "old": "cover.webp\" width=\"800\" height=\"450\" alt=\"\">\n        <div><span class=\"time\"><span aria-hidden=\"true\">▶</span> 02:40</span>\n          <h3>从副产物到“陈试剂”</h3>\n          <p>一种早已制得的甲酯，为什么在 31 年后有了新用途",
+      "new": "fluoroform-cover.webp\" width=\"960\" height=\"540\" alt=\"\">\n        <div><span class=\"time\"><span aria-hidden=\"true\">▶</span> 02:20</span>\n          <h3>从氟仿线索到“陈试剂”</h3>\n          <p>氟仿中的三个氟都连在同一个碳上。这一观察怎样启发了陈庆云与吴生文"
+    },
+    {
+      "old": "YouMind 合成节目",
+      "new": "《追问溶剂效应》由 YouMind 合成"
+    },
+    {
+      "old": "YouMind 普通话合成配音",
+      "new": "AI 普通话讲解"
+    },
+    {
+      "old": "副产物到“陈试剂”</h2>\n    <p class=\"lead\">一种早已制得的甲酯，为什么在三十一年后有了新的用途",
+      "new": "氟仿线索到“陈试剂”</h2>\n    <p class=\"lead\">一种不含三氟甲基的甲酯，怎样成了引入三氟甲基的“陈试剂”"
+    },
+    {
+      "old": "4",
+      "new": "2"
+    },
+    {
+      "old": "lite.mp4\" width=\"864\" height=\"486\" poster=\"chen-cover.webp\" aria-label=\"陈试剂视频，含中文字幕\" playsinline preload=\"none\" controls><a href=\"chen.mp4\">打开视频</a></video>\n      <audio src=\"chen-lite.mp3\" aria-label=\"陈试剂音频\" preload=\"none\" controls><a href=\"chen",
+      "new": "fluoroform.mp4\" width=\"960\" height=\"540\" poster=\"chen-fluoroform-cover.webp\" aria-labelledby=\"chen-title\" playsinline preload=\"none\" controls><a href=\"chen-fluoroform-hd.mp4\">打开视频</a></video>\n      <audio src=\"chen-fluoroform.mp3\" aria-label=\"从氟仿线索到“陈试剂”，音频\" preload=\"none\" controls><a href=\"chen-fluoroform"
+    },
+    {
+      "old": "",
+      "new": "chen-fluoroform-hd.mp4\">高清原片</a><a href=\""
+    },
+    {
+      "old": "电镀车间提出的问题</button><a href=\"../../topics/f53/index.html#a04-science\">F-53 专题</a></li>\n      <li><button type=\"button\" data-at=\"19\" disabled><span>00:19</span>甲酯的新用途</button><a href=\"../../topics/chen-reagent/index.html#chen-reagent-evidence\">专利与原刊</a></li>\n      <li><button type=\"button\" data-at=\"53.8\" disabled><span>00:53</span>两种试剂，两次复核</button><a href=\"../../achievements/citations/international/index.html#orgsyn\">硅酯复核</a></li>\n      <li><button type=\"button\" data-at=\"94\" disabled><span>01:34</span>综述中的三种前体</button><a href=\"../../achievements/citations/international/index.html#nature-chemistry-2022\">综述图 5B</a></li>\n      <li><button type=\"button\" data-at=\"119\" disabled><span>01:59</span>工艺与核苷合成</button><a href=\"../../topics/chen-reagent/index.html#a06-chen-reagent-applications\">应用实例</a></li>\n      <li><button type=\"button\" data-at=\"141.75\" disabled><span>02:21</span>从线索回到证据</button><a href=\"../../achievements/citations/international/index.html#xie-hu-2024\">前体对照",
+      "new": "氟仿带来的启发</button><a href=\"../../topics/chen-reagent/index.html#a06-contributions\">发现经过</a></li>\n      <li><button type=\"button\" data-at=\"21.1\" disabled><span>00:21</span>甲酯的制法与新用途</button><a href=\"../../topics/chen-reagent/index.html#chen-reagent-evidence\">专利与原刊</a></li>\n      <li><button type=\"button\" data-at=\"36.2\" disabled><span>00:36</span>加铜和省去铜</button><a href=\"../../topics/chen-reagent/index.html#a06-copper-table-label\">对照实验</a></li>\n      <li><button type=\"button\" data-at=\"49.3\" disabled><span>00:49</span>换成碘化钾</button><a href=\"../../topics/chen-reagent/index.html#ref-cq-r05\">1989 年原刊</a></li>\n      <li><button type=\"button\" data-at=\"64.7\" disabled><span>01:04</span>芳环上取代哪个卤素</button><a href=\"../../topics/chen-reagent/index.html#a06-halogen-selectivity\">芳氯数据</a></li>\n      <li><button type=\"button\" data-at=\"79.8\" disabled><span>01:19</span>两个碘能否只换一个</button><a href=\"../../topics/chen-reagent/index.html#diiodoalkenes\">构型鉴定</a></li>\n      <li><button type=\"button\" data-at=\"93.1\" disabled><span>01:33</span>甾体实验怎样复核</button><a href=\"../../topics/chen-reagent/index.html#a06-steroid-check-2010\">独立复核</a></li>\n      <li><button type=\"button\" data-at=\"106.33\" disabled><span>01:46</span>计算解释了哪一步</button><a href=\"../../topics/chen-reagent/index.html#a06-copper-mechanism\">机理对照</a></li>\n      <li><button type=\"button\" data-at=\"123.3\" disabled><span>02:03</span>从甲酯到同源硅酯</button><a href=\"../../topics/chen-reagent/index.html#a06-tfda-cooperation\">硅酯成环"
+    },
+    {
+      "old": "副产物到“陈试剂”</h2>\n    <p><span data-caption=\"0\">一种电镀抑雾剂的研制，怎么会与有机合成中的试剂研究相连？</span><span data-caption=\"6.3\">F-53 的含氟中间体与副产物，为研究者带来了新的问题。</span><span data-caption=\"12.3\">但这是一条研究线索，而不是说某一种副产物就等于后来的陈试剂。</span></p><p><span data-caption=\"19\">一个重要区别是，制备一种分子，与发现它的新用途，并不是同一件事。</span><span data-caption=\"26\">1958 年美国专利已经记载氟磺酰二氟乙酸甲酯的制备。</span><span data-caption=\"32.2\">1989 年，陈庆云与吴生文报道，这种后来称为陈试剂的甲酯 MFSDA，</span><span data-caption=\"42\">可以在催化量碘化亚铜条件下用于三氟甲基化。</span><span data-caption=\"47.7\">贡献在于新用途，而不是 1989 年首次合成该分子。</span></p><p><span data-caption=\"53.8\">2000 年，陈庆云与美国多尔比尔团队合作报道硅酯 TFDA，</span><span data-caption=\"61.4\">作为二氟卡宾前体用于烯烃环加成。</span><span data-caption=\"65.9\">它的制备使用三甲基氯硅烷。硅酯、甲酯和相关游离酸是不同物质。</span><span data-caption=\"74.6\">怎样知道另一组实验者也能用这套方法？</span><span data-caption=\"78.6\">2003 年，《有机合成》独立复核了硅酯的制备与应用。</span><span data-caption=\"84.2\">2010 年独立复核的是甲酯用于甾体三氟甲基化的方法。</span><span data-caption=\"90.6\">两次复核，不能混作同一项。</span></p><p><span data-caption=\"94\">后来的综述不断回看这些工作，2011 年和 2017 年评述了甲酯的三氟甲基化。</span><span data-caption=\"102.1\">2021 年，加拿大、英国与上海有机所团队联合发表的综述介绍了陈试剂。</span><span data-caption=\"109.8\">2022 年的综述则把相关游离酸、甲酯和硅酯放在一起，</span><span data-caption=\"116\">比较它们作为二氟卡宾前体的用途。</span></p><p><span data-caption=\"119\">应用同样需要辨认试剂身份。</span><span data-caption=\"122.1\">2024 年辉瑞工艺论文引用了陈、吴的游离酸论文。</span><span data-caption=\"128.6\">2025 年首尔大学研究则直接使用陈试剂，在核苷糖环引入三氟甲基，</span><span data-caption=\"137.8\">并引用了 1989 年的甲酯论文。</span></p><p><span data-caption=\"141.75\">从生产线索到试剂用途，从提出方法到独立实验复核，</span><span data-caption=\"148.2\">这段研究史提醒我们，留意现象，也要分清证据。</span><span data-caption=\"154\">更多研究故事与文献，可在陈庆云专题网站查阅。</span></p>\n    <aside>2000 年的硅酯工作由田丰、多尔比尔、陈庆云等共同发表。另见<a href=\"../../achievements/citations/international/index.html#orgsyn-steroids-2010\">2010 年甲酯复核</a>、<a href=\"../../achievements/citations/extensions/index.html#cabrera-2024\">辉瑞游离酸工艺</a>与<a href=\"../../achievements/citations/extensions/index.html#nucleoside\">首尔大学核苷",
+      "new": "氟仿线索到“陈试剂”</h2>\n    <p><span data-caption=\"0\">一种本身不含三氟甲基的甲酯，怎样成为同行沿用的陈试剂？</span><span data-caption=\"6.03\">故事要从一个副产物说起。</span><span data-caption=\"9.1\">F-53 研制积累的含氟原料，为后续研究提供了线索。</span><span data-caption=\"14.2\">真正启发研究者的，是甲酯反应中出现的氟仿。</span><span data-caption=\"18.4\">三个氟都连在同一个碳上。</span></p>\n    <p><span data-caption=\"21.1\">必须分清，甲酯的制法，1958 年已见于美国专利。</span><span data-caption=\"27.27\">1989 年，陈庆云与吴生文报道它的新用途，</span><span data-caption=\"32.67\">用碘化亚铜催化三氟甲基化。</span></p>\n    <p><span data-caption=\"36.2\">以碘苯为底物，加入 12 mol% CuI，</span><span data-caption=\"40.8\">三氟甲苯的分离收率为 84%，按甲酯计。</span><span data-caption=\"45.63\">省去碘化亚铜，碘苯不与甲酯反应。</span></p>\n    <p><span data-caption=\"49.3\">若改用 KI，碘苯全部回收，氟仿 CF₃H 收率为 93%。</span><span data-caption=\"55.7\">两种收率属于不同产物。碘离子可启动甲酯转化，</span><span data-caption=\"61.1\">形成芳环碳碳键仍需要铜参与。</span></p>\n    <p><span data-caption=\"64.7\">对氯碘苯只取代 I、保留 Cl，收率 78%。</span><span data-caption=\"70.2\">1994 年，硝基芳氯也在催化量 CuI 下转化。</span><span data-caption=\"75.73\">吸电子基团不同，转化率明显不同。</span></p>\n    <p><span data-caption=\"79.8\">反式二碘烯烃还提出另一个问题。两个碘，能否只换一个？</span><span data-caption=\"85.43\">控制甲酯用量，可分别得到单取代和双取代产物。</span><span data-caption=\"90.23\">还原与核磁用于确认构型。</span></p>\n    <p><span data-caption=\"93.1\">2010 年，《有机合成》独立复核甾体三氟甲基化，</span><span data-caption=\"98.53\">使用 1.2 当量 CuI，并更换溶剂以减少副产物。</span><span data-caption=\"103.8\">铜用量不能一概而论。</span></p>\n    <p><span data-caption=\"106.33\">机理也在更新。</span><span data-caption=\"108.4\">1989 年的假说与 2024 年的计算并不相同。计算支持碘离子启动，</span><span data-caption=\"115.47\">亚铜络合物先捕获二氟卡宾，再结合氟离子，</span><span data-caption=\"120.1\">范围止于三氟甲基铜的形成。</span></p>\n    <p><span data-caption=\"123.3\">从制备与用途之分，到对照实验、选择性和独立复核，</span><span data-caption=\"128.67\">陈试剂的生命力仍在延续。</span><span data-caption=\"131.53\">同源硅酯则把二氟卡宾带向更多成环反应。</span><span data-caption=\"135.8\">更多原始论文与数据，可在专题网站核对。</span></p>\n    <aside>氟仿是启发研究的副产物，“陈试剂”指实验所用的甲酯 MFSDA。（氟仿即三氟甲烷 CF₃H）对照阅读<a href=\"../../topics/chen-reagent/index.html#ref-cq-r05\">1989 年原刊</a>、<a href=\"../../achievements/citations/international/index.html#orgsyn-steroids-2010\">2010 年甾体复核</a>和<a href=\"../../topics/chen-reagent/index.html#ref-cq-r21\">2024 年理论"
+    },
+    {
+      "old": "",
+      "new": "#a06-video { margin: 1.5rem auto 0; max-width: 48rem; scroll-margin-top: 1rem; }\n#a06-video h3 { margin: 0 0 .5rem; font-size: 1.15rem; }\n#a06-video video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; background: #123f39; border-radius: 9px; }\n#a06-video figcaption { font-size: .94rem; margin-top: .65rem; }\n#a06-video .film-links { display: flex; flex-wrap: wrap; gap: .2rem 1rem; margin-top: .5rem; color: var(--muted); }\n"
+    },
+    {
+      "old": "",
+      "new": "  <a class=\"cq-journey-link\" href=\"#a06-video\">科研短片</a>\n"
+    },
+    {
+      "old": "",
+      "new": "  <figure id=\"a06-video\" aria-labelledby=\"a06-video-title\">\n    <h3 id=\"a06-video-title\">从氟仿线索到“陈试剂”</h3>\n    <video controls playsinline preload=\"none\" width=\"960\" height=\"540\" aria-labelledby=\"a06-video-title\" poster=\"../../research/media/chen-fluoroform-cover.webp\" src=\"../../research/media/chen-fluoroform.mp4\"><a href=\"../../research/media/chen-fluoroform-hd.mp4\">打开视频</a></video>\n    <figcaption>陈庆云与吴生文从副产物氟仿得到启发，尝试用甲酯向有机分子中引入三氟甲基。这种甲酯后来被称为“陈试剂”。（氟仿即三氟甲烷 CF₃H）\n      <div class=\"film-links\"><span>AI 讲解 · 02:20</span><a href=\"../../research/media/index.html#chen\">分段播放与出处</a><a href=\"../../research/media/index.html#text-chen\">阅读讲稿</a><a href=\"../../research/media/chen-fluoroform-hd.mp4\">高清原片</a></div>\n    </figcaption>\n  </figure>\n"
+    },
+    {
+      "old": "",
+      "new": "import chen_fluoroform_video_publication as chen_fluoroform_video\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (chen_fluoroform_video, chen_fluoroform_video.V294_ADDITIONS)"
+    }
+  ]
+}
