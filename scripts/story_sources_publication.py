@@ -250,6 +250,7 @@ import chen_reagent_tfda_access_publication as chen_reagent_tfda_access
 import chen_reagent_applications_publication as chen_reagent_applications
 import chen_reagent_applications_access_publication as chen_reagent_applications_access
 import chen_fluoroform_video_publication as chen_fluoroform_video
+import chen_indazole_sodium_publication as chen_indazole_sodium
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -559,7 +560,8 @@ def _previous(root):
                  (chen_reagent_tfda_access, chen_reagent_tfda_access.V291_ADDITIONS),
                  (chen_reagent_applications, chen_reagent_applications.V292_ADDITIONS),
                  (chen_reagent_applications_access, chen_reagent_applications_access.V293_ADDITIONS),
-                 (chen_fluoroform_video, chen_fluoroform_video.V294_ADDITIONS))
+                 (chen_fluoroform_video, chen_fluoroform_video.V294_ADDITIONS),
+                 (chen_indazole_sodium, chen_indazole_sodium.V295_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
