@@ -1,0 +1,132 @@
+{
+  "schema_version": "294.0",
+  "presentation_id": "PLATFORM-CHEN-REAGENT-APPLICATIONS-ACCESS-20261224-v294",
+  "publication_kind": "chen_reagent_applications_access",
+  "previous_presentation_commit": "cbb870fc5736b628c20ec7b2050e1d4350a1f340",
+  "changed_html_paths": [
+    "topics/chen-reagent/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v293.json",
+    "sha256": "089b4485e6d0f9488ae81ca322cb3db3b79ff2fbdcba89e196ec62fad1d93668",
+    "presentation_id": "PLATFORM-CHEN-REAGENT-APPLICATIONS-20261224-v293"
+  },
+  "change_reason": "为陈试剂专题第三板块增补可读的公开摘要、实验及谱图入口，用站内图式索引减少查阅时对两份外部综述 PDF 的依赖。保留原刊网址、印刷页、全部旧锚点和首页。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "23be75c9911c447c240d0ed2b89b4a2d0e4d23a1a6b40d3edb60a79c9e638278",
+      "old_bytes": 306384,
+      "new_sha256": "8d7208e5e98045999fc6ea7b96652cabcb44a66c57798747c4b049bd489b93d4",
+      "new_bytes": 312106,
+      "edits": [
+        {
+          "old_offset": 14016,
+          "replacement": 0
+        },
+        {
+          "old_offset": 243253,
+          "replacement": 1
+        },
+        {
+          "old_offset": 263540,
+          "replacement": 2
+        },
+        {
+          "old_offset": 265470,
+          "replacement": 3
+        },
+        {
+          "old_offset": 269537,
+          "replacement": 4
+        },
+        {
+          "old_offset": 277023,
+          "replacement": 5
+        },
+        {
+          "old_offset": 280485,
+          "replacement": 6
+        },
+        {
+          "old_offset": 282149,
+          "replacement": 7
+        },
+        {
+          "old_offset": 284304,
+          "replacement": 8
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "b4fa6b5ffaf2b31f1e3a24a92f4ddff1d5a6685394068d68b06828f7a8816221",
+      "old_bytes": 42695,
+      "new_sha256": "5aae22f459202e10bcf57872bb2b9f21801bcb93d3acd920d9d40724304d9112",
+      "new_bytes": 42885,
+      "edits": [
+        {
+          "old_offset": 15753,
+          "replacement": 9
+        },
+        {
+          "old_offset": 37711,
+          "replacement": 10
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": ".app-access { margin: .45rem 0 .2rem; padding-left: .75rem; border-left: 3px solid var(--line); overflow-wrap: anywhere; }\n.app-sources a { display: inline-block; max-width: 100%; padding-block: .16rem; }\n.app-sources { margin: .75rem 0; color: var(--accent); }\n.app-sources a { margin-right: .85rem; }\n.app-access:target, #apps-steroid-guide:target, #apps-xie205:target { background: #fff3da; border-color: #aa7545; }\n.app-access, .app-sources, #apps-steroid-guide { scroll-margin-top: 1.2rem; }\n"
+    },
+    {
+      "old": "",
+      "new": "  <nav class=\"app-sources\" aria-label=\"第三板块文献速查\"><strong>文献速查　</strong><a href=\"#apps-steroid-guide\">两类甾体的收率</a><a href=\"#apps-gsk-guide\">葛兰素史克的投料量</a><a href=\"#apps-msd-guide\">默沙东的分离量</a></nav>\n"
+    },
+    {
+      "old": "",
+      "new": "\n      <p class=\"app-access\"><a href=\"https://api.crossref.org/works/10.1039/C39890000705\">Crossref 题录</a> · <a href=\"#a06-copper-table-label\">第 706 页铜盐对照实验</a></p>\n    "
+    },
+    {
+      "old": "另见<a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf#page=5\">公开综述第 206 页图式 15（PDF 第 5 页）</a>。</li>\n    <li id=\"ref-a06-merck2014\">Matthew L. Maddess、Jeremy P. Scott 等（默沙东）。<a href=\"https://pubs.acs.org/doi/abs/10.1021/op5000489\">选择性雌激素受体 β 激动剂候选物的工艺论文</a>。<em>Organic Process Research &amp; Development</em>，2014，18(4)：528–538。第 534 页图式 11 及实验部分记录碘代物 56（35.6 千克）→ 中间体 57（25.6 千克），对应综述中的 28 → 29。<a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf#page=6\">公开综述第 207 页图式 16 下半部（PDF 第 6 页）</a>。DOI 10.1021/op5000489。</li>\n    <li id=\"ref-a06-divarasib2024\">Shen、White、Tian、Sirois、Zhang 与 Gosselin。<a href=\"https://doi.org/10.1021/acs.oprd.3c00366\">Divarasib 吡啶中间体的制备工艺</a>。<em>Organic Process Research &amp; Development</em>，2024，28(1)，92–101。<a href=\"https://pubs.acs.org/oprdfk/article/28/1/92/975730/Manufacturing-Process-for-6-Bromo-N-N-bis-4\">ACS 摘要</a>比较了制备中间体 1 的两代路线。</li>\n    <li id=\"ref-a06-divarasib2026\">Nicholas F. Endres 等。<a href=\"https://doi.org/10.1021/acs.jmedchem.5c02272\">Divarasib 的发现与表征</a>。<em>Journal of Medicinal Chemistry</em>，2026，69(5)，5147–5165。<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12990036/\">开放全文</a>的图式 1 第 v 步及化合物 18 的实验段记录了 17 → 18。用甲酯和碘化亚铜，在 N,N-二甲基乙酰胺中于 90 ℃ 反应 18 小时。</li>\n    <li id=\"ref-a06-boehringer2013\"><a href=\"https://pubs.acs.org/doi/10.1021/op400061w\">勃林格殷格翰工艺原刊</a>。<em>Organic Process Research &amp; Development</em>，2013，17(6)：940–945。<a href=\"https://api.crossref.org/works/10.1021/op400061w\">Crossref 出版者引文记录</a>第 12 条为<a href=\"#ref-a06-chloro1991\">苏德宝等 1991 年论文</a>，第 17 条为<a href=\"#ref-cq-r05\">陈庆云、吴生文 1989 年原作</a>。",
+      "new": " <a href=\"https://api.crossref.org/works/10.1016/j.tetlet.2012.09.136\">Crossref 题录</a>\n      <p class=\"app-access\" id=\"apps-gsk-guide\"><strong>图式 15 与同页放大实验。</strong>原作 5b → 1b 对应综述 23 → 24，单步收率 89%。放大实验从 300 克二酯起步，碘代物直接进入下一步，两步总收率 86%。<br><a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf#page=5\">谢奇强、胡金波综述第 206 页图式 15（PDF 第 5 页）</a></p>\n    </li>\n    <li id=\"ref-a06-merck2014\">Matthew L. Maddess、Jeremy P. Scott 等（默沙东）。<a href=\"https://pubs.acs.org/doi/abs/10.1021/op5000489\">选择性雌激素受体 β 激动剂候选物的工艺论文</a>。<em>Organic Process Research &amp; Development</em>，2014，18(4)：528–538。DOI 10.1021/op5000489。<a href=\"https://api.crossref.org/works/10.1021/op5000489\">Crossref 题录</a>\n      <p class=\"app-access\" id=\"apps-msd-guide\"><strong>图式 16 下半部。</strong>原作第 534 页图式 11 及实验部分的 56 → 57 对应综述 28 → 29。碘代物投料 35.6 千克，单批分离出 25.6 千克中间体，收率 77%。<br><a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf#page=6\">谢奇强、胡金波综述第 207 页图式 16（PDF 第 6 页）</a></p>\n    </li>\n    <li id=\"ref-a06-divarasib2024\">Shen、White、Tian、Sirois、Zhang 与 Gosselin。<a href=\"https://doi.org/10.1021/acs.oprd.3c00366\">Divarasib 吡啶中间体的制备工艺</a>。<em>Organic Process Research &amp; Development</em>，2024，28(1)，92–101。<a href=\"https://pubs.acs.org/oprdfk/article/28/1/92/975730/Manufacturing-Process-for-6-Bromo-N-N-bis-4\">ACS 摘要</a>比较了制备中间体 1 的两代路线。\n      <p class=\"app-access\"><a href=\"https://acs.figshare.com/articles/journal_contribution/Manufacturing_Process_for_6_Bromo_i_N_i_i_N_i_bis_4-methoxybenzyl_-4-methyl-5-_trifluoromethyl_pyridin-2-amine_a_Key_Intermediate_in_the_Synthesis_of_KRAS_G12C_Inhibitor_Divarasib/24919538\">ACS 摘要与补充材料</a>比较九步与三步路线。<a href=\"https://ndownloader.figshare.com/files/43852913#page=2\">补充材料 S2 上图</a>为中间体 1 的氢谱。</p>\n    </li>\n    <li id=\"ref-a06-divarasib2026\">Nicholas F. Endres 等。<a href=\"https://doi.org/10.1021/acs.jmedchem.5c02272\">Divarasib 的发现与表征</a>。<em>Journal of Medicinal Chemistry</em>，2026，69(5)，5147–5165。<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12990036/\">开放全文</a>的图式 1 第 v 步及化合物 18 的实验段记录了 17 → 18。用甲酯和碘化亚铜，在 N,N-二甲基乙酰胺中于 90 ℃ 反应 18 小时。\n      <p class=\"app-access\">PubMed Central 全文直达　<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12990036/#sch1\">图式 1，第 v 步</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12990036/#sec5.1.5\">化合物 18 的实验段（17 → 18）</a></p>\n    </li>\n    <li id=\"ref-a06-boehringer2013\"><a href=\"https://pubs.acs.org/doi/10.1021/op400061w\">勃林格殷格翰工艺原刊</a>。<em>Organic Process Research &amp; Development</em>，2013，17(6)：940–945。<a href=\"https://api.crossref.org/works/10.1021/op400061w\">Crossref 出版者引文记录</a>第 12 条为<a href=\"#ref-a06-chloro1991\">苏德宝等 1991 年论文</a>，第 17 条为<a href=\"#ref-cq-r05\">陈庆云、吴生文 1989 年原作</a>。\n      <p class=\"app-access\"><a href=\"https://acs.figshare.com/articles/journal_contribution/Development_of_a_Safe_and_Economical_Synthesis_of_Methyl_6_Chloro_5_trifluoromethyl_nicotinate_Trifluoromethylation_on_Kilogram_Scale/2403589\">ACS 摘要与补充材料</a>说明采用氯二氟乙酸甲酯、KF 和 CuI。<a href=\"https://ndownloader.figshare.com/files/4043293#page=8\">补充材料第 8–9 页</a>为产物 1 的氢谱和碳谱。</p>\n    "
+    },
+    {
+      "old": "",
+      "new": "\n      <p class=\"app-access\"><a href=\"https://api.crossref.org/works/10.1016/0040-4039%2891%2980566-O\">Crossref 题录</a> · <a href=\"#ref-a06-boehringer2013\">2013 年同一试剂的工艺实例</a></p>\n    "
+    },
+    {
+      "old": "",
+      "new": "\n      <p class=\"app-access\">手机可直接读网页版的 B 段和 Notes。下载 PDF 后，依次查第 3、4、6、7 页，对应印刷页 127、128、130、131。</p>\n    "
+    },
+    {
+      "old": "",
+      "new": "\n      <p class=\"app-access\"><a href=\"https://www.ncbi.nlm.nih.gov/research/pubtator3/publication/34936733\">NCBI 作者摘要</a>介绍嘧啶核苷的保护、三氟甲基化和脱保护步骤。</p>\n    "
+    },
+    {
+      "old": "</li>\n    <li id=\"ref-cq-r23\">Jiyoon Song、Vikas R. Aswar、Dnyandev B. Jarhad、Lak Shin Jeong：<a href=\"https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/\">韩国团队在核苷糖环合成中使用陈试剂</a>。2025，Organic Letters 27(9),2215–2219。 DOI 10.1021/acs.orglett.5c00325。<a href=\"https://doi.org/10.1021/acs.orglett.5c00325\">期刊原作</a> · <a href=\"https://acs.figshare.com/articles/journal_contribution/Trifluoromethylation_on_a_Nucleoside_Sugar_Scaffold_Design_and_Synthesis_of_6_-Trifluoromethylcyclopentenyl-purine_and_-pyrimidine_Nucleosides/28502035\">ACS 补充材料</a> · <a href=\"https://ndownloader.figshare.com/files/52644496#page=5\">S5–S6，12 → 13（180 毫克投料，分离得 100 毫克，65%）</a> · <a href=\"https://ndownloader.figshare.com/files/52644496#page=24\">S24，13 的氟谱（δ −59.99 ppm）</a>。",
+      "new": "\n      <p class=\"app-access\"><a href=\"https://acs.figshare.com/articles/journal_contribution/Rapid_Multikilogram_Scale-Up_of_Di-_and_Trifluoromethoxy_Proline_Derivatives/25386876\">ACS 摘要与补充材料</a> · <a href=\"https://ndownloader.figshare.com/files/44981319#page=3\">补充材料第 3 页表 SI-1</a>列出游离酸（CAS 1717-59-5）。1989 年原作刊于 <em>Journal of Fluorine Chemistry</em> 第 44 卷第 433–440 页。<a href=\"https://api.crossref.org/works/10.1016/S0022-1139%2800%2982808-0\">游离酸原作题录</a> · <a href=\"#carbene-precursors\">游离酸与甲酯的区别</a></p>\n    </li>\n    <li id=\"ref-cq-r23\">Jiyoon Song、Vikas R. Aswar、Dnyandev B. Jarhad、Lak Shin Jeong：<a href=\"https://snu.elsevierpure.com/en/publications/trifluoromethylation-on-a-nucleoside-sugar-scaffold-design-and-sy-2/\">韩国团队在核苷糖环合成中使用陈试剂</a>。2025，Organic Letters 27(9),2215–2219。 DOI 10.1021/acs.orglett.5c00325。<a href=\"https://doi.org/10.1021/acs.orglett.5c00325\">期刊原作</a> · <a href=\"https://acs.figshare.com/articles/journal_contribution/Trifluoromethylation_on_a_Nucleoside_Sugar_Scaffold_Design_and_Synthesis_of_6_-Trifluoromethylcyclopentenyl-purine_and_-pyrimidine_Nucleosides/28502035\">ACS 补充材料</a> · <a href=\"https://ndownloader.figshare.com/files/52644496#page=5\">S5–S6，12 → 13（180 毫克投料，分离得 100 毫克，65%）</a> · <a href=\"https://ndownloader.figshare.com/files/52644496#page=24\">S24，13 的氟谱（δ −59.99 ppm）</a>。\n      <p class=\"app-access\"><a href=\"https://www.ncbi.nlm.nih.gov/research/pubtator3/publication/40010708\">NCBI 作者摘要</a>可核对研究对象。中间体 13 的收率和氟谱请查上方 ACS 补充材料，下载后分别翻到第 5–6、24 页。</p>\n    "
+    },
+    {
+      "old": "</li>\n    <li id=\"ref-a06-steroid1998\">Xiang-Shu Fei、Wei-Sheng Tian、Qing-Yun Chen：New, convenient route for trifluoromethylation of steroidal molecules。1998，Journal of the Chemical Society, Perkin Transactions 1, 1139–1142。 DOI 10.1039/A706552C。<a href=\"https://pubs.rsc.org/en/content/articlelanding/1998/p1/a706552c\">RSC 期刊入口</a>列出 70%–91% 的收率范围。<a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf#page=4\">谢奇强、胡金波综述第 205 页图式 8、9</a>对照两类甾体。<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2014/202407/P020240725476507186393.pdf#page=32\">2014 年综述第 59 页</a>记 3-溴代二烯甾体的收率约 30%，<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2014/202407/P020240725476507186393.pdf#page=34\">第 61 页图式 74</a>列结构式。</li>\n    <li id=\"ref-a06-porphyrins2005\">Chao Liu、Qing-Yun Chen：2005年卟啉定点三氟甲基化论文。European Journal of Organic Chemistry，2005(17)：3680–3686。第 3681 页表 2 第 2、3、5、6 项列四取代与八取代产物。反应使用 Pd₂(dba)₃·CHCl₃ 和 AsPh₃，按每个溴计，陈试剂和 CuI 各用 5 当量。第 3683 页表 3 列吸收峰，Cu7 另有 467 nm 肩峰。 DOI 10.1002/ejoc.200500027。<a href=\"https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/ejoc.200500027\">Wiley 期刊入口</a></li>\n    <li id=\"ref-a06-isophlorin2007\">刘超、沈冬梅、陈庆云。<a href=\"https://doi.org/10.1021/ja070855c\">20π 异卟啉的合成与反应</a>。<em>Journal of the American Chemical Society</em>，2007，129，5814–5815。<a href=\"https://ndownloader.figshare.com/files/4710160#page=2\">ACS 补充材料 S2</a>记以 65 毫克 Cu1 得到 50 毫克化合物 2（82%）。<a href=\"https://ndownloader.figshare.com/files/4710160#page=9\">S9–S11 单晶数据与结构图</a>。",
+      "new": "\n      <p class=\"app-access\"><a href=\"https://patents.google.com/patent/CN1161972A/zh#description\">同期中国专利全文</a>可查同一团队的甾体实例。实施例 2 使用乙酯，甲酯的实验步骤见<a href=\"#ref-cq-h18\">2010 年独立复核</a>。</p>\n    </li>\n    <li id=\"ref-a06-steroid1998\">Xiang-Shu Fei、Wei-Sheng Tian、Qing-Yun Chen：New, convenient route for trifluoromethylation of steroidal molecules。1998，Journal of the Chemical Society, Perkin Transactions 1, 1139–1142。 DOI 10.1039/A706552C。<a href=\"https://pubs.rsc.org/en/content/articlelanding/1998/p1/a706552c\">RSC 期刊入口</a> · <a href=\"https://api.crossref.org/works/10.1039/A706552C\">Crossref 题录</a>\n      <div class=\"tfda-guide\" id=\"apps-steroid-guide\">\n        <div><strong>4-溴代甾体与 3-溴代二烯甾体</strong><br>1998 年原作摘要报告前一组收率为 70%–91%。谢奇强、胡金波在图式 8 列出六个实例，图式 9 对照另一类底物，收率约 30%。<br><span id=\"apps-xie205\"><a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf#page=4\">2020 年综述第 205 页，图式 8、9（PDF 第 4 页）</a><br>该页右栏末段另述卟啉偶联（文献 30）。</span></div>\n        <div><strong>图式 74 中的两条路线</strong><br>2014 年综述第 59 页和图式 74 用 188 → 189 表示 4 位取代，用 188′ → 189′ 表示 3 位取代。上海有机所存档约 6.3 MB，可打开一次后输入 PDF 页码。<br><a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2014/202407/P020240725476507186393.pdf#page=32\">第 59 页正文（PDF 第 32 页）</a><br><a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2014/202407/P020240725476507186393.pdf#page=34\">第 61 页图式 74（PDF 第 34 页）</a></div>\n      </div>\n    </li>\n    <li id=\"ref-a06-porphyrins2005\">Chao Liu、Qing-Yun Chen：2005年卟啉定点三氟甲基化论文。European Journal of Organic Chemistry，2005(17)：3680–3686。第 3681 页表 2 第 2、3、5、6 项列四取代与八取代产物。反应使用 Pd₂(dba)₃·CHCl₃ 和 AsPh₃，按每个溴计，陈试剂和 CuI 各用 5 当量。第 3683 页表 3 列吸收峰，Cu7 另有 467 nm 肩峰。 DOI 10.1002/ejoc.200500027。<a href=\"https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/ejoc.200500027\">Wiley 期刊入口</a>\n      <p class=\"app-access\"><a href=\"https://openalex.org/works/W1971662383\">OpenAlex 题录</a> · <a href=\"#apps-xie205\">2020 年综述第 205 页右栏末段</a>引用文献 30，讨论钯的作用。具体收率见<a href=\"#a06-porphyrin-substitution\">表 2 数据对照</a>。</p>\n    </li>\n    <li id=\"ref-a06-isophlorin2007\">刘超、沈冬梅、陈庆云。<a href=\"https://doi.org/10.1021/ja070855c\">20π 异卟啉的合成与反应</a>。<em>Journal of the American Chemical Society</em>，2007，129，5814–5815。<a href=\"https://ndownloader.figshare.com/files/4710160#page=2\">ACS 补充材料 S2</a>记以 65 毫克 Cu1 得到 50 毫克化合物 2（82%）。<a href=\"https://ndownloader.figshare.com/files/4710160#page=9\">S9–S11 单晶数据与结构图</a>。\n      <p class=\"app-access\"><a href=\"https://acs.figshare.com/articles/journal_contribution/Synthesis_and_Reactions_of_20_Electron_Tetrakis_trifluoromethyl_i_meso_i_tetraphenylporphyrins/3008851\">ACS 摘要与补充材料</a>。若浏览器下载文件，打开后输入页码 2 或 9。</p>\n    "
+    },
+    {
+      "old": "",
+      "new": "import chen_reagent_applications_access_publication as chen_reagent_applications_access\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (chen_reagent_applications_access, chen_reagent_applications_access.V293_ADDITIONS)"
+    }
+  ]
+}
