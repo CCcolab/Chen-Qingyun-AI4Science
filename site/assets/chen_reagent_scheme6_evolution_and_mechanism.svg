@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 760" id="cr-scheme6-svg" width="1120" height="760" role="img" aria-labelledby="cr-s6-title cr-s6-desc">
+  <title id="cr-s6-title">陈试剂及其衍生物的反应拓展与机理探索</title>
+  <desc id="cr-s6-desc">A 区对比同一 FSO₂CF₂CO₂– 含氟骨架下不同试剂实体的四类反应转化：甲酯 MFSDA 与铜盐 Cu(O₂CCF₂SO₂F)₂（及 2024 年联吡啶配合物，空气暴露 3 天后 4g 氟谱收率 85%）引入 –CF₃；硅酯 TFDA 与甲酯/KI/Me₃SiCl 体系引入环内 –CF₂–；甲酯可见光催化引入 –CF₂CO₂Me；同源银盐 Ag(O₂CCF₂SO₂F) 与 NFSI 同时引入 –CF₃ 和 –SO₂F。B 区以 4-苯基-1-丁烯为同一底物，对照 2016 年可见光催化（78%，75.7 mg，¹⁹F NMR −105.70 ppm 对应 –CF₂–）与 2017 年银盐双官能团化（76%，64.8 mg，¹⁹F NMR +48.3 ppm 对应 –SO₂F、−63.8 ppm 对应 –CF₃）。C 区梳理 1987 至 2024 年机理探索脉络，区分 1987/1989 年实验观察与原作者假说、1991/1992–1998 年抑制实验与平衡讨论、2016/2018 年含铜物种氟谱证据，以及 2024 年 DFT 计算支持的路径（重点对比同一起点 7.2 与 35.1 kcal/mol 竞争途径，计算止于 CuCF₃ 形成）。</desc>
+
+  <defs>
+    <style>
+      #cr-scheme6-svg .bg-canvas { fill: #f6f4ee; }
+      #cr-scheme6-svg .outer-card { fill: #fffefa; stroke: #cfe0d4; stroke-width: 1.4; }
+      #cr-scheme6-svg .hdr-band { fill: #123f39; }
+      #cr-scheme6-svg .hdr-title { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 19px; font-weight: 700; fill: #fffefa; letter-spacing: 0.35px; }
+      #cr-scheme6-svg .hdr-sub { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.1px; fill: #d5e6de; }
+      #cr-scheme6-svg .hdr-sub-gold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.1px; font-weight: 600; fill: #f4d8b3; }
+
+      #cr-scheme6-svg .panel-teal { fill: #edf4ee; stroke: #cfe0d4; stroke-width: 1.2; }
+      #cr-scheme6-svg .panel-hero { fill: #f7f4ec; stroke: #d7ccb7; stroke-width: 1.25; }
+      #cr-scheme6-svg .accent-teal { fill: #176e62; }
+      #cr-scheme6-svg .accent-gold { fill: #aa7545; }
+      #cr-scheme6-svg .inner-white { fill: #fffefa; stroke: #d6e3d8; stroke-width: 1.05; }
+      #cr-scheme6-svg .inner-gold { fill: #fffefa; stroke: #dfd0b8; stroke-width: 1.05; }
+      #cr-scheme6-svg .inner-hero { fill: #fffefa; stroke: #d8d2c3; stroke-width: 1.05; }
+      #cr-scheme6-svg .card-dft { fill: #fbf5ea; stroke: #dcc8ab; stroke-width: 1.1; }
+
+      #cr-scheme6-svg .badge-teal { fill: #176e62; }
+      #cr-scheme6-svg .badge-gold { fill: #aa7545; }
+      #cr-scheme6-svg .badge-txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #fffefa; }
+      #cr-scheme6-svg .pill-teal { fill: #e3f0eb; stroke: #b8d5ca; stroke-width: 0.9; }
+      #cr-scheme6-svg .pill-gold { fill: #faf3e8; stroke: #d8bf9b; stroke-width: 0.9; }
+      #cr-scheme6-svg .pill-dark { fill: #123f39; }
+      #cr-scheme6-svg .nmr-teal { fill: #edf6f2; stroke: #bcd8ce; stroke-width: 0.9; }
+      #cr-scheme6-svg .nmr-gold { fill: #fcf4e7; stroke: #dfcaa8; stroke-width: 0.9; }
+
+      #cr-scheme6-svg .sec-title { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13.1px; font-weight: 700; fill: #123f39; }
+      #cr-scheme6-svg .sec-sub { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 10.1px; fill: #4a635f; }
+      #cr-scheme6-svg .tag-teal { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10px; font-weight: 700; fill: #135c55; }
+      #cr-scheme6-svg .tag-gold { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10px; font-weight: 700; fill: #8b5626; }
+      #cr-scheme6-svg .tag-white { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.8px; font-weight: 700; fill: #fffefa; }
+
+      #cr-scheme6-svg .card-head-t { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 11px; font-weight: 700; fill: #135c55; }
+      #cr-scheme6-svg .card-head-g { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 11px; font-weight: 700; fill: #8b5626; }
+      #cr-scheme6-svg .chem-sub { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.2px; font-weight: 700; fill: #123f39; }
+      #cr-scheme6-svg .desc-sm { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 9.8px; fill: #3c5652; }
+      #cr-scheme6-svg .desc-bold { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.1px; font-weight: 700; fill: #123f39; }
+      #cr-scheme6-svg .desc-gold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 9.8px; fill: #694e30; }
+
+      /* Substrate and Highlighted Functional Groups in Panel B */
+      #cr-scheme6-svg .bond-base { stroke: #223432; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+      #cr-scheme6-svg .bond-base-dbl { stroke: #3d5250; fill: none; stroke-width: 1.5; stroke-linecap: round; }
+      #cr-scheme6-svg .bond-teal { stroke: #135c55; fill: none; stroke-width: 2.15; stroke-linecap: round; stroke-linejoin: round; }
+      #cr-scheme6-svg .bond-gold { stroke: #aa7545; fill: none; stroke-width: 2.15; stroke-linecap: round; stroke-linejoin: round; }
+      #cr-scheme6-svg .atom-teal { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.2px; font-weight: 700; fill: #135c55; }
+      #cr-scheme6-svg .atom-gold { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.2px; font-weight: 700; fill: #aa7545; }
+
+      #cr-scheme6-svg .arr-teal { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.1px; font-weight: 700; fill: #135c55; }
+      #cr-scheme6-svg .arr-gold { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.9px; font-weight: 700; fill: #8b5626; }
+      #cr-scheme6-svg .arr-cond { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.8px; fill: #445e5a; }
+      #cr-scheme6-svg .yield-t { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 11.4px; font-weight: 700; fill: #135c55; }
+      #cr-scheme6-svg .yield-g { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 11.4px; font-weight: 700; fill: #8b5626; }
+      #cr-scheme6-svg .nmr-txt-t { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.8px; font-weight: 700; fill: #135c55; }
+      #cr-scheme6-svg .nmr-txt-g { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.8px; font-weight: 700; fill: #8b5626; }
+      #cr-scheme6-svg .dft-flow { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.5px; font-weight: 700; fill: #123f39; }
+      #cr-scheme6-svg .foot { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 9.6px; fill: #556a66; }
+    </style>
+
+    <marker id="cr6-arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#176e62"/>
+    </marker>
+    <marker id="cr6-arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#aa7545"/>
+    </marker>
+
+    <clipPath id="cr6-outer-clip"><rect x="8" y="8" width="1104" height="744" rx="12"/></clipPath>
+    <clipPath id="cr6-clip-a"><rect x="22" y="78" width="1076" height="164" rx="10"/></clipPath>
+    <clipPath id="cr6-clip-b"><rect x="22" y="252" width="1076" height="270" rx="10"/></clipPath>
+    <clipPath id="cr6-clip-c"><rect x="22" y="532" width="1076" height="196" rx="10"/></clipPath>
+  </defs>
+
+  <!-- Canvas & Warm-White Outer Card -->
+  <rect class="bg-canvas" x="0" y="0" width="1120" height="760"/>
+  <rect class="outer-card" x="8" y="8" width="1104" height="744" rx="12"/>
+
+  <!-- Unified Deep-Teal Centered Header + Bronze-Gold Bottom Rule -->
+  <g clip-path="url(#cr6-outer-clip)">
+    <rect class="hdr-band" x="8" y="8" width="1104" height="60"/>
+    <rect x="8" y="65" width="1104" height="3" fill="#aa7545"/>
+  </g>
+  <text class="hdr-title" x="560" y="34" text-anchor="middle">陈试剂及其衍生物的反应拓展与机理探索</text>
+  <text class="hdr-sub" x="560" y="53" text-anchor="middle">同一含氟骨架的四类转化 · 同一烯烃的双路径对照 · <tspan class="hdr-sub-gold">1987—2024 年实验、谱学与理论计算脉络</tspan></text>
+
+  <!-- =========================================================
+       PANEL A (TOP): FOUR TRANSFORMATIONS, STRICT ENTITY SEPARATION
+       ========================================================= -->
+  <rect class="panel-teal" x="22" y="78" width="1076" height="164" rx="10"/>
+  <rect class="accent-teal" x="22" y="78" width="4.5" height="164" clip-path="url(#cr6-clip-a)"/>
+
+  <rect class="badge-teal" x="36" y="88" width="22" height="20" rx="5"/>
+  <text class="badge-txt" x="47" y="102" text-anchor="middle">A</text>
+  <text class="sec-title" x="66" y="103">同一 FSO<tspan dy="2" font-size="9.2">2</tspan><tspan dy="-2">CF</tspan><tspan dy="2" font-size="9.2">2</tspan><tspan dy="-2">CO</tspan><tspan dy="2" font-size="9.2">2</tspan><tspan dy="-2">– 骨架的四类反应转化（严格区分不同试剂实体）</tspan></text>
+  <text class="sec-sub" x="1084" y="102" text-anchor="end">注：1989 年游离酸制二氟甲基醚另用 Na<tspan dy="1.8" font-size="7.2">2</tspan><tspan dy="-1.8">SO</tspan><tspan dy="1.8" font-size="7.2">4</tspan><tspan dy="-1.8"> 或 CuI，单列不混入</tspan></text>
+
+  <!-- Card A1: -CF3 -->
+  <rect class="inner-white" x="36" y="114" width="253" height="118" rx="8"/>
+  <rect class="pill-teal" x="46" y="122" width="106" height="19" rx="9.5"/>
+  <text class="tag-teal" x="99" y="135" text-anchor="middle">① 引入 –CF<tspan dy="2" font-size="7.5">3</tspan></text>
+  <text class="sec-sub" x="279" y="135" text-anchor="end">脱 CO<tspan dy="1.8" font-size="7.2">2</tspan><tspan dy="-1.8"> 与 SO</tspan><tspan dy="1.8" font-size="7.2">2</tspan></text>
+  <text class="chem-sub" x="46" y="156">实体：甲酯 MFSDA / 铜盐 Cu(O<tspan dy="2" font-size="7.4">2</tspan><tspan dy="-2">CCF</tspan><tspan dy="2" font-size="7.4">2</tspan><tspan dy="-2">SO</tspan><tspan dy="2" font-size="7.4">2</tspan><tspan dy="-2">F)</tspan><tspan dy="2" font-size="7.4">2</tspan></text>
+  <text class="desc-sm" x="46" y="176">• 1989 甲酯 + CuI：卤代芳烃等三氟甲基化</text>
+  <text class="desc-sm" x="46" y="194">• 2016 铜盐（25 ℃）：1-碘萘 50%→96%（加铜粉）</text>
+  <text class="desc-sm" x="46" y="212" style="font-size:9.3px;">• 2024 联吡啶铜：<tspan font-weight="700" fill="#135c55">空气暴露3天后，4g氟谱收率85%</tspan></text>
+
+  <!-- Card A2: ring -CF2- -->
+  <rect class="inner-white" x="301" y="114" width="253" height="118" rx="8"/>
+  <rect class="pill-teal" x="311" y="122" width="118" height="19" rx="9.5"/>
+  <text class="tag-teal" x="370" y="135" text-anchor="middle">② 引入环内 –CF<tspan dy="2" font-size="7.5">2</tspan><tspan dy="-2">–</tspan></text>
+  <text class="sec-sub" x="544" y="135" text-anchor="end">释放 :CF<tspan dy="1.8" font-size="7.2">2</tspan><tspan dy="-1.8"> 环加成</tspan></text>
+  <text class="chem-sub" x="311" y="156">实体：硅酯 TFDA / 甲酯 MFSDA</text>
+  <text class="desc-sm" x="311" y="176">• 2000 硅酯 TFDA + F<tspan dy="-2" font-size="7.2">–</tspan><tspan dy="2"> 催化：攻克缺电子烯烃</tspan></text>
+  <text class="desc-sm" x="311" y="194">• 2012 甲酯 + KI + Me<tspan dy="1.8" font-size="7.2">3</tspan><tspan dy="-1.8">SiCl：丙烯酸正丁酯成环</tspan></text>
+  <text class="desc-sm" x="311" y="212">• 2012 Eusterwiemann 等：<tspan font-weight="700" fill="#135c55">76% ¹⁹F NMR 收率</tspan></text>
+
+  <!-- Card A3: -CF2CO2Me -->
+  <rect class="inner-white" x="566" y="114" width="253" height="118" rx="8"/>
+  <rect class="pill-teal" x="576" y="122" width="128" height="19" rx="9.5"/>
+  <text class="tag-teal" x="640" y="135" text-anchor="middle">③ 引入 –CF<tspan dy="2" font-size="7.5">2</tspan><tspan dy="-2">CO</tspan><tspan dy="2" font-size="7.5">2</tspan><tspan dy="-2">Me</tspan></text>
+  <text class="sec-sub" x="809" y="135" text-anchor="end">断 C–S 键、留酯基</text>
+  <text class="chem-sub" x="576" y="156">实体：甲酯 MFSDA（不经脱羧路径）</text>
+  <text class="desc-sm" x="576" y="176">• 2016 Yu、Xu、卿凤翎（<tspan font-style="italic">Org. Lett.</tspan>）</text>
+  <text class="desc-sm" x="576" y="194">• 可见光氧化还原催化（<tspan font-style="italic">fac</tspan>-Ir(ppy)<tspan dy="1.8" font-size="7.2">3</tspan><tspan dy="-1.8">）</tspan></text>
+  <text class="desc-sm" x="576" y="212">• 转化为酯基保留的含氟自由基源，修饰端烯</text>
+
+  <!-- Card A4: -CF3 & -SO2F -->
+  <rect class="inner-gold" x="831" y="114" width="253" height="118" rx="8"/>
+  <rect class="pill-gold" x="841" y="122" width="142" height="19" rx="9.5"/>
+  <text class="tag-gold" x="912" y="135" text-anchor="middle">④ 引入 –CF<tspan dy="2" font-size="7.5">3</tspan><tspan dy="-2"> 与 –SO</tspan><tspan dy="2" font-size="7.5">2</tspan><tspan dy="-2">F</tspan></text>
+  <text class="sec-sub" x="1074" y="135" text-anchor="end">原位利用 SO<tspan dy="1.8" font-size="7.2">2</tspan></text>
+  <text class="chem-sub" x="841" y="156">实体：同源银盐 Ag(O<tspan dy="2" font-size="7.4">2</tspan><tspan dy="-2">CCF</tspan><tspan dy="2" font-size="7.4">2</tspan><tspan dy="-2">SO</tspan><tspan dy="2" font-size="7.4">2</tspan><tspan dy="-2">F) + NFSI</tspan></text>
+  <text class="desc-gold" x="841" y="176">• 2017 刘永安、陈庆云、刘超等（<tspan font-style="italic">Angew. Chem.</tspan>）</text>
+  <text class="desc-gold" x="841" y="194">• 将原释放的 SO<tspan dy="1.8" font-size="7.2">2</tspan><tspan dy="-1.8"> 片段重新纳入产物骨架</tspan></text>
+  <text class="desc-gold" x="841" y="212">• 一次反应于非活化烯烃两端构建两类含氟基团</text>
+
+  <!-- =========================================================
+       PANEL B (HERO CENTERPIECE): SAME ALKENE, TWO DIVERGENT ROUTES
+       ========================================================= -->
+  <rect class="panel-hero" x="22" y="252" width="1076" height="270" rx="10"/>
+  <rect class="accent-gold" x="22" y="252" width="4.5" height="270" clip-path="url(#cr6-clip-b)"/>
+
+  <rect class="badge-gold" x="36" y="262" width="22" height="20" rx="5"/>
+  <text class="badge-txt" x="47" y="276" text-anchor="middle">B</text>
+  <text class="sec-title" x="66" y="277">同一底物（4-苯基-1-丁烯）的两条反应路线：活化方式决定引入的含氟基团</text>
+  <text class="sec-sub" x="1084" y="276" text-anchor="end">底物碳骨架保持深墨原色 · 新引入基团以<tspan font-weight="700" fill="#135c55">深青色</tspan>与<tspan font-weight="700" fill="#aa7545">棕金色</tspan>突出对应氟谱</text>
+
+  <!-- Hero White Inner Stage -->
+  <rect class="inner-hero" x="36" y="290" width="1048" height="206" rx="9"/>
+
+  <!-- LEFT: Common Substrate Box (x=48..224, y=306..480) -->
+  <rect x="48" y="314" width="176" height="158" rx="8" fill="#f7f9f7" stroke="#d5e1da" stroke-width="1"/>
+  <rect class="pill-dark" x="72" y="324" width="128" height="19" rx="9.5"/>
+  <text class="tag-white" x="136" y="337" text-anchor="middle">同一非活化端烯底物</text>
+
+  <!-- 4-Phenyl-1-butene Bond-Line Structure centered around (80, 396) -->
+  <g transform="translate(80, 396)" aria-label="4-苯基-1-丁烯结构">
+    <!-- Pointy-top benzene ring center (0,4), r=18 -->
+    <polygon points="0,-14 15.6,-5 15.6,13 0,22 -15.6,13 -15.6,-5" class="bond-base"/>
+    <line x1="0" y1="-9.8" x2="11.8" y2="-3.0" class="bond-base-dbl"/>
+    <line x1="11.8" y1="10.8" x2="0" y2="17.6" class="bond-base-dbl"/>
+    <line x1="-11.8" y1="10.8" x2="-11.8" y2="-3.0" class="bond-base-dbl"/>
+    <!-- 4-carbon chain: C4(34.6,-16) - C3(53.6,-5) - C2(72.6,-16) = C1(91.6,-5) -->
+    <polyline points="15.6,-5 34.6,-16 53.6,-5 72.6,-16 91.6,-5" class="bond-base"/>
+    <!-- Terminal alkene C2=C1 double bond -->
+    <line x1="71.2" y1="-11.8" x2="88.8" y2="-1.6" class="bond-base-dbl"/>
+  </g>
+  <text class="desc-bold" x="136" y="440" text-anchor="middle">4-苯基-1-丁烯</text>
+  <text class="arr-cond" x="136" y="457" text-anchor="middle">Ph–CH<tspan dy="2" font-size="7.4">2</tspan><tspan dy="-2">–CH</tspan><tspan dy="2" font-size="7.4">2</tspan><tspan dy="-2">–CH=CH</tspan><tspan dy="2" font-size="7.4">2</tspan></text>
+
+  <!-- Bifurcating Connector from Substrate to Upper & Lower Arrows -->
+  <path d="M 224 393 L 242 393 L 242 342 L 260 342" fill="none" stroke="#176e62" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M 224 393 L 242 393 L 242 444 L 260 444" fill="none" stroke="#aa7545" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="242" cy="393" r="3.2" fill="#123f39"/>
+
+  <!-- UPPER ROUTE: 2016 Visible-Light Photoredox (y=342) -->
+  <g aria-label="2016年可见光催化反应箭头">
+    <rect class="pill-teal" x="261" y="299" width="256" height="18" rx="9"/>
+    <text class="tag-teal" x="389" y="311.5" text-anchor="middle">2016 可见光催化｜Yu、Xu、卿凤翎（<tspan font-style="italic">Org. Lett.</tspan>）</text>
+    <text class="arr-teal" x="389" y="333" text-anchor="middle">MFSDA（1.5 equiv），<tspan font-style="italic">fac</tspan>-Ir(ppy)<tspan dy="2" font-size="7.4">3</tspan><tspan dy="-2">（3 mol%）</tspan></text>
+    <line x1="260" y1="342" x2="520" y2="342" stroke="#176e62" stroke-width="2.1" marker-end="url(#cr6-arrow-teal)"/>
+    <text class="arr-cond" x="389" y="357" text-anchor="middle">NMP，N<tspan dy="1.8" font-size="7.4">2</tspan><tspan dy="-1.8">，蓝光，室温，20 h</tspan></text>
+  </g>
+
+  <!-- LOWER ROUTE: 2017 Ag Salt Difunctionalization (y=444) -->
+  <g aria-label="2017年银盐双官能团化反应箭头">
+    <rect class="pill-gold" x="261" y="401" width="256" height="18" rx="9"/>
+    <text class="tag-gold" x="389" y="413.5" text-anchor="middle">2017 银盐双官能团化｜刘永安、陈庆云、刘超等</text>
+    <text class="arr-gold" x="389" y="435" text-anchor="middle">Ag(O<tspan dy="2" font-size="7.3">2</tspan><tspan dy="-2">CCF</tspan><tspan dy="2" font-size="7.3">2</tspan><tspan dy="-2">SO</tspan><tspan dy="2" font-size="7.3">2</tspan><tspan dy="-2">F)（1.5 equiv），NFSI（1.2 equiv）</tspan></text>
+    <line x1="260" y1="444" x2="520" y2="444" stroke="#aa7545" stroke-width="2.1" marker-end="url(#cr6-arrow-gold)"/>
+    <text class="arr-cond" x="389" y="459" text-anchor="middle">MeCN，Ar，避光，0 ℃，5 h</text>
+  </g>
+
+  <!-- RIGHT TOP CARD: 2016 Product + Yield + 19F NMR (x=532..1072, y=298..388) -->
+  <rect x="532" y="298" width="540" height="90" rx="8" fill="#fbfdfb" stroke="#cce0d6" stroke-width="1.05"/>
+
+  <!-- 2016 Product Structure: Ph-(CH2)4-CF2CO2Me at (562, 349) -->
+  <g transform="translate(562, 349)" aria-label="2016年产物结构">
+    <!-- Preserved original substrate chain in dark ink -->
+    <polygon points="0,-14 15.6,-5 15.6,13 0,22 -15.6,13 -15.6,-5" class="bond-base"/>
+    <line x1="0" y1="-9.8" x2="11.8" y2="-3.0" class="bond-base-dbl"/>
+    <line x1="11.8" y1="10.8" x2="0" y2="17.6" class="bond-base-dbl"/>
+    <line x1="-11.8" y1="10.8" x2="-11.8" y2="-3.0" class="bond-base-dbl"/>
+    <polyline points="15.6,-5 34.6,-16 53.6,-5 72.6,-16 91.6,-5" class="bond-base"/>
+    <!-- Newly introduced -CF2CO2Me highlighted in deep teal -->
+    <polyline points="91.6,-5 110.6,-16 129.6,-5" class="bond-teal"/>
+    <line x1="110.6" y1="-16" x2="103.6" y2="-28" class="bond-teal"/>
+    <line x1="110.6" y1="-16" x2="117.6" y2="-28" class="bond-teal"/>
+    <text x="102.5" y="-31" class="atom-teal" text-anchor="middle">F</text>
+    <text x="118.7" y="-31" class="atom-teal" text-anchor="middle">F</text>
+    <text x="132" y="-1" class="atom-teal" text-anchor="start">CO<tspan dy="2.8" font-size="8.8" style="fill:#135c55;">2</tspan><tspan dy="-2.8" style="fill:#135c55;">Me</tspan></text>
+  </g>
+  <text class="arr-cond" x="646" y="381" text-anchor="middle">Ph–(CH<tspan dy="1.8" font-size="7.2">2</tspan><tspan dy="-1.8">)</tspan><tspan dy="1.8" font-size="7.2">4</tspan><tspan dy="-1.8">–</tspan><tspan font-weight="700" fill="#135c55">CF</tspan><tspan dy="1.8" font-size="7.2" font-weight="700" fill="#135c55">2</tspan><tspan dy="-1.8" font-weight="700" fill="#135c55">CO</tspan><tspan dy="1.8" font-size="7.2" font-weight="700" fill="#135c55">2</tspan><tspan dy="-1.8" font-weight="700" fill="#135c55">Me</tspan></text>
+
+  <!-- 2016 Product Data Box -->
+  <text class="yield-t" x="762" y="319">分离收率 78%<tspan class="arr-cond" font-weight="400">（75.7 mg · ACS 补充材料化合物 2a）</tspan></text>
+  <text class="desc-sm" x="762" y="337">端碳连接深青色 <tspan font-weight="700" fill="#135c55">–CF₂CO₂Me</tspan>（保留甲酯基团，未脱羧）</text>
+  <rect class="nmr-teal" x="762" y="346" width="298" height="32" rx="6"/>
+  <text class="nmr-txt-t" x="772" y="366">¹⁹F NMR：<tspan style="font-size:10.6px;">−105.70 ppm</tspan><tspan class="arr-cond" font-weight="400">（t, 2F, <tspan font-style="italic">J</tspan> = 18.0 Hz）</tspan>→ –CF<tspan dy="2" font-size="7.5">2</tspan><tspan dy="-2">–</tspan></text>
+
+  <!-- RIGHT BOTTOM CARD: 2017 Product + Yield + Dual 19F NMR (x=532..1072, y=396..488) -->
+  <rect x="532" y="396" width="540" height="92" rx="8" fill="#fdfbf7" stroke="#e0d0b8" stroke-width="1.05"/>
+
+  <!-- 2017 Product Structure: Ph-CH2-CH2-CH(SO2F)-CH2-CF3 at (562, 452) -->
+  <g transform="translate(562, 452)" aria-label="2017年双官能团化产物结构">
+    <!-- Preserved original substrate chain in dark ink -->
+    <polygon points="0,-14 15.6,-5 15.6,13 0,22 -15.6,13 -15.6,-5" class="bond-base"/>
+    <line x1="0" y1="-9.8" x2="11.8" y2="-3.0" class="bond-base-dbl"/>
+    <line x1="11.8" y1="10.8" x2="0" y2="17.6" class="bond-base-dbl"/>
+    <line x1="-11.8" y1="10.8" x2="-11.8" y2="-3.0" class="bond-base-dbl"/>
+    <polyline points="15.6,-5 34.6,-16 53.6,-5 72.6,-16 91.6,-5" class="bond-base"/>
+    <!-- Internal C2 -SO2F highlighted in deep teal -->
+    <line x1="72.6" y1="-16" x2="72.6" y2="-33" class="bond-teal"/>
+    <text x="72.6" y="-37" class="atom-teal" text-anchor="middle">SO<tspan dy="2.8" font-size="8.8" style="fill:#135c55;">2</tspan><tspan dy="-2.8" style="fill:#135c55;">F</tspan></text>
+    <!-- Terminal C1 -CF3 highlighted in bronze-gold -->
+    <line x1="91.6" y1="-5" x2="110.6" y2="-16" class="bond-gold"/>
+    <text x="113" y="-12" class="atom-gold" text-anchor="start">CF<tspan dy="2.8" font-size="8.8" style="fill:#aa7545;">3</tspan></text>
+  </g>
+  <text class="arr-cond" x="646" y="483" text-anchor="middle">Ph–CH<tspan dy="1.8" font-size="7.2">2</tspan><tspan dy="-1.8">–CH</tspan><tspan dy="1.8" font-size="7.2">2</tspan><tspan dy="-1.8">–CH(</tspan><tspan font-weight="700" fill="#135c55">SO</tspan><tspan dy="1.8" font-size="7.2" font-weight="700" fill="#135c55">2</tspan><tspan dy="-1.8" font-weight="700" fill="#135c55">F</tspan>)–CH<tspan dy="1.8" font-size="7.2">2</tspan><tspan dy="-1.8">–</tspan><tspan font-weight="700" fill="#aa7545">CF</tspan><tspan dy="1.8" font-size="7.2" font-weight="700" fill="#aa7545">3</tspan></text>
+
+  <!-- 2017 Product Data Box -->
+  <text class="yield-g" x="762" y="416">分离收率 76%<tspan class="arr-cond" font-weight="400">（64.8 mg · 授权专利实施例 1，产物 T-01）</tspan></text>
+  <rect class="nmr-teal" x="762" y="424" width="298" height="26" rx="5.5"/>
+  <text class="nmr-txt-t" x="772" y="441">¹⁹F NMR：<tspan style="font-size:10.5px;">+48.3 ppm</tspan><tspan class="arr-cond" font-weight="400">（s, 1F）</tspan>→ 内碳 –SO<tspan dy="2" font-size="7.5">2</tspan><tspan dy="-2">F</tspan></text>
+  <rect class="nmr-gold" x="762" y="454" width="298" height="26" rx="5.5"/>
+  <text class="nmr-txt-g" x="772" y="471">¹⁹F NMR：<tspan style="font-size:10.5px;">−63.8 ppm</tspan><tspan class="arr-cond" font-weight="400">（td, 3F）</tspan>→ 端碳 –CF<tspan dy="2" font-size="7.5">3</tspan></text>
+
+  <!-- Panel B Bottom Note -->
+  <text class="desc-sm" x="38" y="512">注：两套反应体系不同，78% 与 76% 各自表示对应实验分离收率；下路实测数据见 2017 年 <tspan font-style="italic">Angew. Chem.</tspan> 论文及配套授权专利 CN107573267B（2017 年申请，2020 年授权）实施例 1。</text>
+
+  <!-- =========================================================
+       PANEL C (BOTTOM): 1987-2024 MECHANISM EXPLORATION TIMELINE
+       ========================================================= -->
+  <rect class="panel-teal" x="22" y="532" width="1076" height="196" rx="10"/>
+  <rect class="accent-teal" x="22" y="532" width="4.5" height="196" clip-path="url(#cr6-clip-c)"/>
+
+  <rect class="badge-teal" x="36" y="542" width="22" height="20" rx="5"/>
+  <text class="badge-txt" x="47" y="556" text-anchor="middle">C</text>
+  <text class="sec-title" x="66" y="557">1987—2024 年机理探索脉络（严格区分实验观察、作者假说与理论计算）</text>
+  <text class="sec-sub" x="1084" y="556" text-anchor="end">历史实验为机理研究奠基 · 2024 年计算提供新视角</text>
+
+  <!-- Stage 1: 1987 / 1989 (x=36..284, w=248) -->
+  <rect class="inner-white" x="36" y="568" width="248" height="148" rx="8"/>
+  <rect class="pill-teal" x="46" y="576" width="144" height="19" rx="9.5"/>
+  <text class="tag-teal" x="118" y="589" text-anchor="middle">1987 / 1989｜实验与假说</text>
+  <text class="desc-bold" x="46" y="610">早期关键实验观察</text>
+  <text class="desc-sm" x="46" y="626" style="font-size:9.5px;">• 1987 LiCl 实验：0 ℃ 得 CH<tspan dy="1.8" font-size="7">3</tspan><tspan dy="-1.8">Cl（96%），10 ℃ 分解</tspan></text>
+  <text class="desc-sm" x="46" y="642" style="font-size:9.5px;">• 1987 另一组含水实验：捕得 HCF<tspan dy="1.8" font-size="7">2</tspan><tspan dy="-1.8">SO</tspan><tspan dy="1.8" font-size="7">2</tspan><tspan dy="-1.8">F（16%）</tspan></text>
+  <text class="desc-sm" x="46" y="658">• 1989 CuI 体系加 2,3-二甲基-2-丁烯，</text>
+  <text class="desc-sm" x="54" y="673">未检出相应环丙烷产物</text>
+  <rect x="46" y="681" width="228" height="27" rx="5" fill="#f3f8f5" stroke="#cfe0d6" stroke-width="0.8"/>
+  <text class="desc-sm" x="53" y="698"><tspan font-weight="700" fill="#135c55">原作者假说</tspan>：:CF<tspan dy="1.8" font-size="7.2">2</tspan><tspan dy="-1.8"> 先遇 F</tspan><tspan dy="-2" font-size="7.2">–</tspan><tspan dy="2">，再生成含铜物种</tspan></text>
+
+  <!-- Progression arrow 1->2 -->
+  <line x1="286" y1="642" x2="298" y2="642" stroke="#176e62" stroke-width="1.8" marker-end="url(#cr6-arrow-teal)"/>
+
+  <!-- Stage 2: 1991 / 1992-1998 (x=302..550, w=248) -->
+  <rect class="inner-white" x="302" y="568" width="248" height="148" rx="8"/>
+  <rect class="pill-teal" x="312" y="576" width="168" height="19" rx="9.5"/>
+  <text class="tag-teal" x="396" y="589" text-anchor="middle">1991 / 1992–1998｜对照与平衡</text>
+  <text class="desc-bold" x="312" y="611">对二硝基苯抑制实验对照</text>
+  <text class="desc-sm" x="312" y="627">• <tspan font-weight="700" fill="#123f39">1989 CuI 体系</tspan>：加与不加 20 mol% 均</text>
+  <text class="desc-sm" x="320" y="642">95% 转化、80% 收率</text>
+  <text class="desc-sm" x="312" y="658">• <tspan font-weight="700" fill="#123f39">1991 铜粉体系</tspan>：受 O<tspan dy="1.8" font-size="7.2">2</tspan><tspan dy="-1.8"> / 对二硝基苯等抑制，</tspan></text>
+  <text class="desc-sm" x="320" y="673">作者据此讨论铜诱导电子转移过程</text>
+  <rect x="312" y="681" width="228" height="27" rx="5" fill="#f3f8f5" stroke="#cfe0d6" stroke-width="0.8"/>
+  <text class="desc-sm" x="319" y="698"><tspan font-weight="700" fill="#135c55">1992/1998</tspan>：讨论 CuCF<tspan dy="1.8" font-size="7.2">3</tspan><tspan dy="-1.8"> ⇌ 二氟卡宾铜平衡</tspan></text>
+
+  <!-- Progression arrow 2->3 -->
+  <line x1="552" y1="642" x2="564" y2="642" stroke="#176e62" stroke-width="1.8" marker-end="url(#cr6-arrow-teal)"/>
+
+  <!-- Stage 3: 2016 / 2018 19F NMR (x=568..816, w=248) -->
+  <rect class="inner-white" x="568" y="568" width="248" height="148" rx="8"/>
+  <rect class="pill-teal" x="578" y="576" width="154" height="19" rx="9.5"/>
+  <text class="tag-teal" x="655" y="589" text-anchor="middle">2016 / 2018｜氟谱直接线索</text>
+  <text class="desc-bold" x="578" y="611">实测信号与原作者物种归属</text>
+  <text class="desc-sm" x="578" y="627">• <tspan font-weight="700" fill="#123f39">2016 铜盐跟踪</tspan>（<tspan font-style="italic">RSC Adv.</tspan>）：</text>
+  <text class="desc-sm" x="586" y="642" style="font-size:9.2px;">−31.3（[Cu(CF<tspan dy="1.8" font-size="6.8">3</tspan><tspan dy="-1.8">)</tspan><tspan dy="1.8" font-size="6.8">2</tspan><tspan dy="-1.8">]</tspan><tspan dy="-2" font-size="6.8">–</tspan><tspan dy="2">）→ ~−26.5 ppm（CuCF</tspan><tspan dy="1.8" font-size="6.8">3</tspan><tspan dy="-1.8">）</tspan></text>
+  <text class="desc-sm" x="578" y="658">• <tspan font-weight="700" fill="#123f39">2018 CuCl<tspan dy="1.8" font-size="7.2">2</tspan><tspan dy="-1.8"> + 甲酯</tspan></tspan>（5 min，DMF）：</text>
+  <text class="desc-sm" x="586" y="673" style="font-size:9.2px;">−28.9（CuCF<tspan dy="1.8" font-size="6.8">3</tspan><tspan dy="-1.8">）与 −34.1 ppm（[Cu(CF</tspan><tspan dy="1.8" font-size="6.8">3</tspan><tspan dy="-1.8">)</tspan><tspan dy="1.8" font-size="6.8">4</tspan><tspan dy="-1.8">]</tspan><tspan dy="-2" font-size="6.8">–</tspan><tspan dy="2">）</tspan></text>
+  <rect x="578" y="681" width="228" height="27" rx="5" fill="#f3f8f5" stroke="#cfe0d6" stroke-width="0.8"/>
+  <text class="desc-sm" x="585" y="698">配位环境影响位移；形式氧化态分别为 +1 / +3</text>
+
+  <!-- Progression arrow 3->4 -->
+  <line x1="818" y1="642" x2="830" y2="642" stroke="#aa7545" stroke-width="1.8" marker-end="url(#cr6-arrow-gold)"/>
+
+  <!-- Stage 4: 2024 DFT Computation (x=834..1084, w=250) -->
+  <rect class="card-dft" x="834" y="568" width="250" height="148" rx="8"/>
+  <rect class="pill-gold" x="844" y="576" width="160" height="19" rx="9.5"/>
+  <text class="tag-gold" x="924" y="589" text-anchor="middle">2024 DFT｜理论计算路径</text>
+  <text class="desc-bold" x="844" y="610" style="fill:#8b5626;">黄广龙、薛小松（《化学学报》，止于 CuCF<tspan dy="1.8" font-size="7.4">3</tspan><tspan dy="-1.8">）</tspan></text>
+
+  <!-- Unified DFT Chain Box -->
+  <rect x="844" y="617" width="230" height="44" rx="5.5" fill="#fffefa" stroke="#dfc8a8" stroke-width="0.9"/>
+  <text class="dft-flow" x="850" y="634" style="font-size:9.3px;">I<tspan dy="-2" font-size="6.8">–</tspan><tspan dy="2">启动脱甲基 → 脱羧 → 与亚铜配合物结合</tspan></text>
+  <text class="dft-flow" x="850" y="652" style="fill:#8b5626; font-size:9.1px;">→ 断 C–S 键形成二氟卡宾亚铜 → 氟迁移形成 <tspan style="fill:#135c55;">CuCF</tspan><tspan dy="1.8" font-size="6.8" style="fill:#135c55;">3</tspan></text>
+
+  <!-- Competing Barrier Highlight (7.2 vs 35.1 ONLY, same starting point!) -->
+  <rect x="844" y="667" width="230" height="41" rx="5.5" fill="#f7ebd8" stroke="#d9bc92" stroke-width="0.9"/>
+  <text class="desc-bold" x="850" y="683" style="fill:#8b5626; font-size:9.5px;">同一起点竞争路径 Δ<tspan font-style="italic">G</tspan><tspan dy="-2.5" font-size="7.2">‡</tspan><tspan dy="2.5">（计算值）</tspan></text>
+  <text class="desc-gold" x="850" y="700" style="font-size:9.3px;">断 C–S 路径 <tspan font-weight="700" fill="#135c55">7.2</tspan> vs 另一竞争途径 <tspan font-weight="700" fill="#8b5626">35.1 kcal/mol</tspan></text>
+
+  <!-- Outer Footnote -->
+  <text class="foot" x="24" y="744">注：C 区 2024 年路径为 DFT 理论计算支持路径（其余分步计算能垒见正文对照表）；1987 年 LiCl 实验、1989 年 KI/烯烃对照均为历史实验依据；2020 年铜盐合成酰氟详见正文。</text>
+</svg>
