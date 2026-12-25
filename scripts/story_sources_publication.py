@@ -254,6 +254,7 @@ import chen_indazole_sodium_publication as chen_indazole_sodium
 import chen_applications_references_publication as chen_applications_references
 import chen_reagent_pages_publication as chen_reagent_pages
 import chen_reagent_mechanism_publication as chen_reagent_mechanism
+import f53_pages_publication as f53_pages
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -567,7 +568,8 @@ def _previous(root):
                  (chen_indazole_sodium, chen_indazole_sodium.V295_ADDITIONS),
                  (chen_applications_references, chen_applications_references.V296_ADDITIONS),
                  (chen_reagent_pages, chen_reagent_pages.V297_ADDITIONS),
-                 (chen_reagent_mechanism, chen_reagent_mechanism.V298_ADDITIONS))
+                 (chen_reagent_mechanism, chen_reagent_mechanism.V298_ADDITIONS),
+                 (f53_pages, f53_pages.V299_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

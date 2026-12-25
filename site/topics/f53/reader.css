@@ -1,0 +1,122 @@
+/* The archive supplies the typography, colours, panel and chapter links. */
+.citation-archive { --accent: var(--green); }
+.citation-archive .panel { overflow-wrap: anywhere; }
+.product-code { white-space: nowrap; }
+.citation-archive .guide-card :is(h2, h3), #a04-contributions-title { text-wrap: balance; }
+.citation-archive .chapter-nav { gap: .45rem; }
+.chapter-nav .compact, .old-links a { display: none; }
+.old-links a:target { display: block; padding: .7rem; background: var(--wash); }
+.citation-archive .section-jumps { gap: .45rem; margin: 0 0 .85rem; }
+.citation-archive .section-jumps a {
+  display: inline-flex;
+  align-items: center;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid #9ab1a6;
+  border-radius: 999px;
+  min-height: 2.5rem;
+  padding: .3rem .75rem;
+  font-size: .9rem;
+  text-decoration: none;
+}
+.citation-archive .section-jumps a:hover { background: var(--wash); border-color: var(--green); }
+.citation-archive .section-jumps a[aria-current] { background: var(--green); border-color: var(--green); color: white; }
+.citation-archive .overview-links { margin-block-end: 1.35rem; }
+.citation-archive .cq-achievement-grid > .guide-card { grid-column: span 3; }
+.citation-archive .guide-card > p:last-child { margin-bottom: 0; }
+.citation-archive .guide-card > p + p { margin-top: .6rem; }
+.citation-archive .guide-card > h2 { font-size: 1.16rem; color: var(--green); }
+.citation-archive .chapter-sections { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.05rem; margin-block-start: 1rem; }
+.citation-archive .chapter-sections .guide-card { grid-column: auto; padding: clamp(.9rem, 2vw, 1.3rem); }
+.citation-archive .archive-footer .source-links { gap: .55rem 1.2rem; margin-bottom: 1rem; }
+.citation-archive .archive-footer .muted { font-size: .9rem; }
+.a04-chapter .guide-card li + li { margin-top: .6rem; }
+.citation-archive .records > li { font-size: .96rem; }
+.a04-scheme-pan { overflow-x: auto; overscroll-behavior-x: contain; }
+.a04-scheme-preview span { text-decoration: underline; text-underline-offset: .15em; }
+.a04-table-figure { container-type: inline-size; margin: 16px 0; border: 1px solid var(--line); }
+.a04-table-figure figcaption { padding: 10px 12px; background: #edf4ee; font-weight: 650; }
+.a04-table-figure .a04-scroll-hint { display: none; margin: 0; padding: .3rem 12px; color: var(--muted); font-size: .85rem; }
+.a04-table { overflow-x: auto; max-width: 100%; }
+.a04-table:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.a04-table table { border-collapse: collapse; min-width: 38rem; width: 100%; }
+.a04-table th, .a04-table td { border-top: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+.a04-table th:first-child { min-width: 6rem; }
+.a04-table-surface table { min-width: 45rem; }
+.a04-table-surface :is(th, td) { white-space: nowrap; }
+.a04-table .a04-formula { white-space: nowrap; overflow-wrap: normal; }
+.a04-table-surface .a04-formula { display: block; }
+@container (width < 38rem) { .a04-table-figure .a04-scroll-hint { display: block; } }
+@container (width < 45rem) { .a04-table-figure .a04-surface-scroll-hint { display: block; } }
+.a04-scheme { margin: 16px 0; border: 1px solid var(--line); border-radius: 8px; }
+.a04-scheme-preview { display: block; padding: .5rem; text-align: right; }
+.a04-scheme img, .a04-scheme-dialog img { display: block; width: 100%; height: auto; }
+.a04-scheme figcaption { padding: .5rem .75rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; overflow-wrap: anywhere; }
+.a04-scheme-preview span, .a04-scheme-close { display: inline-block; padding: .25rem .75rem; border: 1px solid #b9cfc4; border-radius: 1rem; background: #fffefa; color: var(--accent); font: inherit; font-size: .9rem; font-weight: 600; }
+.a04-scheme-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem .65rem; margin-bottom: .45rem; color: var(--green); text-align: left; }
+.a04-scheme-tools strong { font-size: .95rem; text-wrap: balance; }
+.a04-scheme-close { cursor: pointer; }
+.a04-scheme-preview:hover span, .a04-scheme-close:hover { background: #edf4ee; }
+.a04-scheme-dialog { width: min(74rem, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem); padding: .75rem; border: 1px solid #cfe0d4; border-radius: 12px; background: #fffefa; color: var(--ink); }
+.a04-scheme-dialog[open] { display: grid; grid-template-rows: auto auto minmax(0, 1fr); max-height: calc(100dvh - 1.5rem); }
+.a04-scheme-dialog::backdrop { background: #102f30b8; }
+.a04-scheme-dialog-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .75rem; }
+.a04-scheme-dialog-heading h2 { margin: 0; font-size: 1.05rem; line-height: 1.4; }
+.a04-scheme-dialog-view { overflow: auto; max-height: 72dvh; overscroll-behavior: contain; }
+.a04-scheme-dialog-view img { min-width: 1400px; }
+.a04-scheme-dialog-hint { margin: .35rem 0; color: var(--muted); font-size: .85rem; }
+.a04-scheme-dialog-view:focus-visible, .a04-scheme-close:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.a04-formula { overflow-wrap: anywhere; }
+.a04-source { color: var(--muted); font-size: .92rem; }
+.a04-audit-note { margin: .8rem 0; padding: .5rem .75rem; border: 1px solid var(--line); border-radius: 6px; background: #f6f8f4; color: var(--muted); font-size: .92rem; }
+.a04-audit-note > summary { color: var(--accent); font-weight: 600; cursor: pointer; }
+.a04-audit-note > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.a04-anchor-alias { display: block; }
+#public-references .a04-source-locators { margin: .4rem 0 .7rem; padding-inline-start: 1.25em; list-style: disc; }
+
+.citation-archive .guide-card { min-width: 0; }
+.citation-archive .guide-card h3:not(:first-child) { margin: 1.25rem 0 .4rem; color: var(--green); }
+.citation-archive .cq-achievement-grid .guide-card { display: flex; flex-direction: column; }
+.citation-archive .cq-achievement-grid .guide-card h3 { margin-top: 0; }
+.citation-archive .cq-achievement-grid .guide-card .source-links { margin-top: auto; padding-top: .65rem; }
+.citation-archive .chapter-sections .guide-card p + p { margin-top: .7rem; }
+.citation-archive .chapter-sections .guide-card :is(figure, .a04-table) { background: var(--surface); }
+.citation-archive .chapter-sections .guide-card :is(ul, ol) { padding-left: 1.35rem; }
+.citation-archive .chapter-sections .guide-card :is(p, li, h2, h3):target { background: #fff3da; box-shadow: -.3rem 0 #aa7545; }
+.citation-archive .guide-card .a04-audit-note > summary { padding-block: .25rem; }
+.citation-archive .a04-audit-note[open] > summary { margin-bottom: .5rem; }
+.citation-archive .guide-card .a04-table-figure th { white-space: normal; }
+.citation-archive .a04-table-surface th[scope="row"] { min-width: 12rem; }
+.citation-archive .a04-table-surface th[scope="col"] { white-space: nowrap; }
+.citation-archive .a04-table tr > * { font-size: .94rem; }
+.citation-archive .a04-scheme-pan img { max-width: none; min-width: 54rem; }
+.citation-archive .a04-scheme-preview { text-decoration: none; }
+.a04-scheme-close { touch-action: manipulation; }
+@media (max-width: 64rem) {
+  .a04-scheme-tools span::before { content: "左右滑动或点击"; }
+}
+@media (max-width: 40rem) {
+  .citation-archive .a04-scheme-pan img { min-width: 1120px; }
+}
+
+@media (max-width: 63rem) {
+  .chapter-nav .compact { display: inline; }
+  .chapter-nav .wide { display: none; }
+}
+@media (max-width: 53.75rem) {
+  .citation-archive .cq-achievement-grid > .guide-card { grid-column: auto; }
+  .citation-archive .chapter-nav { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .chapter-nav .archive-nav-link { padding: .5rem .2rem; text-align: center; }
+}
+@media (max-width: 30rem) {
+  .citation-archive .chapter-nav { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .citation-archive .section-jumps { gap: .35rem; }
+  .citation-archive .section-jumps a { padding: .25rem .6rem; }
+  .citation-archive .chapter-sections .guide-card { padding: .8rem .7rem; }
+  .a04-chapter .guide-card .a04-scheme { margin-inline: -.35rem; }
+  .citation-archive h1 { text-wrap: balance; }
+  .citation-archive .breadcrumb { gap: .2rem .4rem; }
+}
+@media (max-width: 30rem) {
+  .panel:not(.cq-achievement-overview) .breadcrumb span:nth-last-child(-n+2) { display: none; }
+}

@@ -1,183 +1,345 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 500" id="f53-scheme1-svg" width="1120" height="500" role="img" aria-labelledby="f53-s1-title f53-s1-desc">
-  <title id="f53-s1-title">Scheme 1：3M 电化学氟化（Zeromist）与上海有机所 F-53 / F-53B 含醚调聚及闭环工艺对照</title>
-  <desc id="f53-s1-desc">上方对比国外以 3M/Udylite Zeromist 为代表的 Simons 电化学氟化全碳链无醚氧路线；下方展示上海有机所 1975 至 1979 年独创的四氟乙烷-β-磺内酯与四氟乙烯调聚非电解路线，经双官能含醚中间体分叉制备全氟端 F-53 及末端含氯工业品 F-53B，并在选择性换氯保磺酰氟端的同时定量回收一氯化碘循环回用前段。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1004" id="f53g1-svg" width="1120" height="1004" role="img" aria-labelledby="f53g1-title f53g1-desc">
+  <title id="f53g1-title">F-53 的八碳链中，醚氧从哪里来？</title>
+  <desc id="f53g1-desc">A 区逐位对齐全氟辛烷磺酸钾示例与陈庆云 2001 年回顾所列 F-53，从与硫相连的碳数起标注 C1、C2、C3，对照 C2 与 C3 之间 C–C 与 C–O–C 的差异。B 区自四氟乙烯与三氧化硫制得四氟乙烷-β-磺内酯起，经 KF、ICl、CF2=CF2 开环加成得四碳中间体 ICF2CF2OCF2CF2SO2F（按卤素计 60.0%），再经四氟乙烯调聚分馏得到从碘端接入两个 C2F4 单元的八碳碘代物 I–(CF2CF2)2–CF2CF2–O–CF2CF2–SO2F，并分叉经换氟或换氯及 KOH 水解得到全氟端 F-53 与末端含氯八碳盐（后见于 F-53B）。C 区并列 1979 年原刊表 2 色谱峰 19（[M−I]+ m/z 299，分子离子 426）与峰 18（m/z 249）相差一个 CF2 的质谱证据，及作者基于次碘酸酯与二氟卡宾插入 O–I 键的一种推测。D 区以数值矩阵展示 1979 年表 4 三种八碳醚磺酸钾在 24.5 ℃ 水溶液中的表面张力。</desc>
 
   <defs>
     <style>
-      #f53-scheme1-svg .canvas-bg { fill: #fffefa; }
-      #f53-scheme1-svg .main-title { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; font-size: 16.5px; font-weight: 700; fill: #135c55; }
-      #f53-scheme1-svg .badge-gold-bg { fill: #faf3e8; stroke: #dccbb3; stroke-width: 1; }
-      #f53-scheme1-svg .badge-gold-text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #8b6236; }
-      #f53-scheme1-svg .badge-teal-bg { fill: #176e62; }
-      #f53-scheme1-svg .badge-teal-text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; font-size: 11px; font-weight: 600; fill: #fffefa; }
+      #f53g1-svg .canvas { fill: #fffefa; }
+      #f53g1-svg .hdr-band { fill: #123f39; }
+      #f53g1-svg .hdr-title { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 22px; font-weight: 700; fill: #fffefa; letter-spacing: 0.4px; }
+      #f53g1-svg .hdr-sub { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #d5e6de; }
+      #f53g1-svg .hdr-sub-gold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 600; fill: #f4d8b3; }
 
-      #f53-scheme1-svg .band-ref { fill: #f7f5f0; stroke: #dcd4c6; stroke-width: 1.2; }
-      #f53-scheme1-svg .band-ref-accent { fill: #8d8578; }
-      #f53-scheme1-svg .band-hero { fill: #edf4ee; stroke: #cfe0d4; stroke-width: 1.3; }
-      #f53-scheme1-svg .band-hero-accent { fill: #176e62; }
+      #f53g1-svg .panel { fill: #f4f8f4; stroke: #cfe0d4; stroke-width: 1.25; }
+      #f53g1-svg .panel-warm { fill: #f9f6ef; stroke: #dfd2bc; stroke-width: 1.25; }
+      #f53g1-svg .box-white { fill: #fffefa; stroke: #d6e3d8; stroke-width: 1.1; }
+      #f53g1-svg .box-gold { fill: #fffefa; stroke: #dfc9aa; stroke-width: 1.15; }
+      #f53g1-svg .box-soft-teal { fill: #eaf4ef; stroke: #bdd8cc; stroke-width: 1; }
+      #f53g1-svg .box-soft-gold { fill: #fcf4e7; stroke: #dfc9aa; stroke-width: 1; }
+      #f53g1-svg .accent-teal { fill: #176e62; }
+      #f53g1-svg .accent-gold { fill: #aa7545; }
 
-      #f53-scheme1-svg .inner-white { fill: #fffefa; stroke: #d6e3d8; stroke-width: 1.1; }
-      #f53-scheme1-svg .inner-ref { fill: #fffefa; stroke: #dcd4c6; stroke-width: 1; }
-      #f53-scheme1-svg .note-ref { fill: #f0ece3; stroke: #d8d0c2; stroke-width: 1; }
-      #f53-scheme1-svg .pill-inter { fill: #edf4ee; stroke: #176e62; stroke-width: 1.5; }
-      #f53-scheme1-svg .box-f53 { fill: #fffefa; stroke: #176e62; stroke-width: 1.4; }
-      #f53-scheme1-svg .box-f53b { fill: #faf3e8; stroke: #aa7545; stroke-width: 1.4; }
-      #f53-scheme1-svg .box-eng { fill: #edf4ee; stroke: #cfe0d4; stroke-width: 1; }
-      #f53-scheme1-svg .loop-pill { fill: #faf3e8; stroke: #aa7545; stroke-width: 1.25; }
+      #f53g1-svg .badge-teal { fill: #176e62; }
+      #f53g1-svg .badge-gold { fill: #aa7545; }
+      #f53g1-svg .badge-txt { font-family: Verdana, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #fffefa; }
+      #f53g1-svg .sec-title { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 16.5px; font-weight: 700; fill: #123f39; }
+      #f53g1-svg .sub-head { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 14px; font-weight: 700; fill: #135c55; }
+      #f53g1-svg .sub-head-gold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 14px; font-weight: 700; fill: #8b5626; }
 
-      #f53-scheme1-svg .band-title-ref { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #554f46; }
-      #f53-scheme1-svg .band-title-hero { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; font-size: 14.5px; font-weight: 700; fill: #135c55; }
-      #f53-scheme1-svg .chem-lg { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #123f39; }
-      #f53-scheme1-svg .chem-md { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #123f39; }
-      #f53-scheme1-svg .chem-ring { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #123f39; }
-      #f53-scheme1-svg .chem-ref { font-family: "Segoe UI", Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #3f3b35; }
+      #f53g1-svg .chem-xl { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #183632; }
+      #f53g1-svg .chem-lg { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #183632; }
+      #f53g1-svg .chem-md { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #183632; }
+      #f53g1-svg .chem-sm { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #183632; }
+      #f53g1-svg .chem-ring { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #183632; }
+      #f53g1-svg .c-ether { fill: #135c55; }
+      #f53g1-svg .c-iod { fill: #9c6228; }
+      #f53g1-svg .c-sf { fill: #3b5c77; }
 
-      #f53-scheme1-svg .cond-main { font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #135c55; }
-      #f53-scheme1-svg .cond-gold { font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #8b6236; }
-      #f53-scheme1-svg .cond-sub { font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif; font-size: 10.5px; fill: #46625f; }
-      #f53-scheme1-svg .cond-ref { font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif; font-size: 10.8px; font-weight: 600; fill: #5a554c; }
-      #f53-scheme1-svg .label-sm { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; font-size: 10.8px; font-weight: 600; fill: #46625f; }
-      #f53-scheme1-svg .label-xs { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; font-size: 10px; fill: #586c66; }
-      #f53-scheme1-svg .note-text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; font-size: 11px; fill: #5a554c; }
-      #f53-scheme1-svg .footnote { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; font-size: 10.5px; fill: #586c66; }
+      #f53g1-svg .body { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #2b4541; }
+      #f53g1-svg .body-b { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 700; fill: #123f39; }
+      #f53g1-svg .body-t { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 700; fill: #135c55; }
+      #f53g1-svg .body-g { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 700; fill: #8b5626; }
+      #f53g1-svg .note { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; fill: #4a635f; }
+      #f53g1-svg .note-b { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #123f39; }
+      #f53g1-svg .cnum { font-family: Verdana, Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #4a635f; }
+      #f53g1-svg .tbl-hdr { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 700; fill: #123f39; }
+      #f53g1-svg .tbl-num { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: #183632; }
+      #f53g1-svg .foot { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; fill: #4e6662; }
     </style>
 
-    <marker id="s1-arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <marker id="f53g1-arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
       <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#176e62"/>
     </marker>
-    <marker id="s1-arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <marker id="f53g1-arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
       <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#aa7545"/>
     </marker>
-    <marker id="s1-arrow-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7a7265"/>
-    </marker>
 
-    <clipPath id="s1-clip-ref"><rect x="16" y="56" width="1088" height="96" rx="9"/></clipPath>
-    <clipPath id="s1-clip-hero"><rect x="16" y="166" width="1088" height="296" rx="10"/></clipPath>
+    <clipPath id="f53g1-clip-a"><rect x="22" y="78" width="1076" height="172" rx="10"/></clipPath>
+    <clipPath id="f53g1-clip-b"><rect x="22" y="262" width="1076" height="266" rx="10"/></clipPath>
+    <clipPath id="f53g1-clip-c"><rect x="22" y="540" width="1076" height="202" rx="10"/></clipPath>
+    <clipPath id="f53g1-clip-d"><rect x="22" y="754" width="1076" height="216" rx="10"/></clipPath>
   </defs>
 
-  <!-- Canvas background -->
-  <rect class="canvas-bg" x="0" y="0" width="1120" height="500" rx="12"/>
-
-  <!-- Header -->
-  <text class="main-title" x="20" y="36">Scheme 1 · 合成路线与分子设计对照：国外电解氟化 vs 中国自主含醚调聚</text>
-  <rect class="badge-gold-bg" x="854" y="18" width="250" height="24" rx="12"/>
-  <text class="badge-gold-text" x="979" y="34" text-anchor="middle">绕开电解氟化 · 定域嵌醚氧 · 碘闭环</text>
-
-  <!-- =========================================================
-       BAND A: FOREIGN BASELINE (3M / UDYLITE ZEROMIST — ECF)
-       ========================================================= -->
-  <rect class="band-ref" x="16" y="56" width="1088" height="96" rx="9"/>
-  <rect class="band-ref-accent" x="16" y="56" width="4" height="96" clip-path="url(#s1-clip-ref)"/>
-
-  <text class="band-title-ref" x="32" y="79">国外既有路线（以 3M / Udylite Zeromist 为例）</text>
-
-  <!-- Starting material -->
-  <rect class="inner-ref" x="32" y="90" width="176" height="48" rx="6"/>
-  <text class="chem-ref" x="120" y="112" text-anchor="middle">C<tspan dy="3" font-size="9.5">8</tspan><tspan dy="-3">H</tspan><tspan dy="3" font-size="9.5">17</tspan><tspan dy="-3">SO</tspan><tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">F</tspan></text>
-  <text class="note-text" x="120" y="130" text-anchor="middle">辛磺酰氟前体</text>
-
-  <!-- ECF Arrow -->
-  <text class="cond-ref" x="304" y="104" text-anchor="middle">Simons 电化学氟化（ECF）</text>
-  <line x1="218" y1="114" x2="386" y2="114" stroke="#7a7265" stroke-width="1.8" marker-end="url(#s1-arrow-grey)"/>
-  <text class="note-text" x="304" y="131" text-anchor="middle">无水 HF 电解 · 水解成盐</text>
-
-  <!-- PFOS Product -->
-  <rect class="inner-ref" x="396" y="90" width="224" height="48" rx="6"/>
-  <text class="chem-ref" x="508" y="112" text-anchor="middle">CF<tspan dy="3" font-size="9.5">3</tspan><tspan dy="-3">(CF</tspan><tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">)</tspan><tspan dy="3" font-size="9.5">7</tspan><tspan dy="-3">SO</tspan><tspan dy="3" font-size="9.5">3</tspan><tspan dy="-3">K</tspan></text>
-  <text class="note-text" x="508" y="130" text-anchor="middle">八碳全氟磺酸钾（PFOS 钾盐）</text>
-
-  <!-- Limitation Callout -->
-  <rect class="note-ref" x="642" y="70" width="446" height="68" rx="7"/>
-  <text class="band-title-ref" x="658" y="91">工艺与结构特征</text>
-  <text class="note-text" x="658" y="111">• 碳链无醚氧骨架；强电流电解氟化设备严苛、易发生碳链断键</text>
-  <text class="note-text" x="658" y="128">• 产物常伴生直链与支链异构体混杂，技术路径曾由国外长期垄断</text>
+  <!-- Canvas & Header (h=66, left 140x48 reserved clear) -->
+  <rect class="canvas" x="0" y="0" width="1120" height="1004"/>
+  <rect class="hdr-band" x="0" y="0" width="1120" height="66"/>
+  <rect x="0" y="63" width="1120" height="3" fill="#aa7545"/>
+  <text class="hdr-title" x="560" y="33" text-anchor="middle">F-53 的八碳链中，醚氧从哪里来？</text>
+  <text class="hdr-sub" x="560" y="54" text-anchor="middle">八碳骨架逐位对照 · 非电解含醚调聚路线 · <tspan class="hdr-sub-gold">1979 年副产物证据与水溶液表面张力</tspan></text>
 
   <!-- =========================================================
-       BAND B: SIOC ORIGINAL ROUTE (F-53 / F-53B CLOSED LOOP)
+       PANEL A: EIGHT CARBONS ALIGNED POSITION BY POSITION (1.1)
        ========================================================= -->
-  <rect class="band-hero" x="16" y="166" width="1088" height="296" rx="10"/>
-  <rect class="band-hero-accent" x="16" y="166" width="4.5" height="296" clip-path="url(#s1-clip-hero)"/>
+  <rect class="panel" x="22" y="78" width="1076" height="172" rx="10"/>
+  <rect class="accent-teal" x="22" y="78" width="5" height="172" clip-path="url(#f53g1-clip-a)"/>
+  <rect class="badge-teal" x="38" y="88" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="104" text-anchor="middle">A</text>
+  <text class="sec-title" x="70" y="105">同为八个碳，逐位对齐</text>
+  <text class="note" x="1082" y="104" text-anchor="end">图例：<tspan font-weight="700" fill="#135c55">深青＋下括线＝醚氧</tspan>　<tspan font-weight="700" fill="#9c6228">棕金＝碘端与调聚新增链段</tspan>　<tspan font-weight="700" fill="#3b5c77">蓝灰＝磺酰氟／磺酸端</tspan></text>
 
-  <text class="band-title-hero" x="32" y="193">上海有机所独创路线（1975–1979）：四氟乙烷-β-磺内酯开环 + 四氟乙烯调聚</text>
-  <rect class="badge-teal-bg" x="896" y="176" width="192" height="23" rx="11.5"/>
-  <text class="badge-teal-text" x="992" y="191.5" text-anchor="middle">严格直链 · 3-位定域嵌醚氧</text>
+  <rect class="box-white" x="38" y="116" width="1044" height="124" rx="8"/>
 
-  <!-- White main reaction canvas -->
-  <rect class="inner-white" x="30" y="208" width="1060" height="240" rx="8"/>
+  <!-- Highlight band for C2-C3 linkage difference (NO cross-row C3-C2 label!) -->
+  <rect x="588" y="124" width="66" height="94" rx="6" fill="#edf6f2" stroke="#b6d6c9" stroke-width="1"/>
 
-  <!-- STEP 1A: 4-membered Tetrafluoroethane-beta-sultone ring -->
-  <g aria-label="四氟乙烷-β-磺内酯四元环结构">
-    <!-- Ring bonds clipped cleanly around atom labels -->
-    <g stroke="#123f39" stroke-width="1.8" stroke-linecap="round">
-      <line x1="87" y1="246" x2="117" y2="246"/>
-      <line x1="82" y1="292" x2="114" y2="292"/>
-      <line x1="70" y1="255" x2="70" y2="279"/>
-      <line x1="132" y1="255" x2="132" y2="279"/>
-    </g>
-    <!-- Top-left F2C -->
-    <text class="chem-ring" x="70" y="250" text-anchor="middle">F<tspan dy="3" font-size="8.5">2</tspan><tspan dy="-3">C</tspan></text>
-    <!-- Top-right CF2 -->
-    <text class="chem-ring" x="132" y="250" text-anchor="middle">CF<tspan dy="3" font-size="8.5">2</tspan></text>
-    <!-- Bottom-left O (gold highlight -> becomes 3-position ether oxygen!) -->
-    <text class="chem-ring" x="70" y="296" text-anchor="middle" style="fill:#aa7545;font-size:13.5px;">O</text>
-    <!-- Bottom-right SO2 -->
-    <text class="chem-ring" x="132" y="296" text-anchor="middle">SO<tspan dy="3" font-size="8.5">2</tspan></text>
-    <text class="label-sm" x="101" y="319" text-anchor="middle">四氟乙烷-β-磺内酯</text>
+  <!-- Carbon numbering from sulfur-attached carbon: C1, C2, C3 -->
+  <text class="cnum" x="556" y="137" text-anchor="middle">C3</text>
+  <text class="cnum" x="682" y="137" text-anchor="middle">C2</text>
+  <text class="cnum" x="735" y="137" text-anchor="middle">C1</text>
+
+  <!-- Row 1: Linear PFOS potassium salt reference -->
+  <rect x="50" y="142" width="190" height="30" rx="6" fill="#f2f3f0" stroke="#d4d7d2" stroke-width="1"/>
+  <text class="body-b" x="145" y="161" text-anchor="middle">电解氟化制前体，再成盐</text>
+
+  <text class="chem-xl" x="576" y="164" text-anchor="end">CF<tspan dy="3.5" font-size="12.5">3</tspan><tspan dy="-3.5">(CF</tspan><tspan dy="3.5" font-size="12.5">2</tspan><tspan dy="-3.5">)</tspan><tspan dy="3.5" font-size="12.5">4</tspan><tspan dy="-3.5">–CF</tspan><tspan dy="3.5" font-size="12.5">2</tspan></text>
+  <text class="note-b" x="621" y="150" text-anchor="middle" style="fill:#4a635f;">C–C</text>
+  <line x1="596" y1="158" x2="646" y2="158" stroke="#5b6e6a" stroke-width="2.4" stroke-linecap="round"/>
+  <text class="chem-xl" x="660" y="164" text-anchor="start">CF<tspan dy="3.5" font-size="12.5">2</tspan><tspan dy="-3.5">–CF</tspan><tspan dy="3.5" font-size="12.5">2</tspan><tspan dy="-3.5">–</tspan><tspan class="c-sf">SO</tspan><tspan dy="3.5" font-size="12.5" class="c-sf">3</tspan><tspan dy="-3.5" class="c-sf">K</tspan></text>
+
+  <text class="body" x="854" y="154"><tspan class="chem-md" style="font-size:13.5px;">CF<tspan dy="2.5" font-size="9.5">3</tspan><tspan dy="-2.5">(CF</tspan><tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">)</tspan><tspan dy="2.5" font-size="9.5">7</tspan><tspan dy="-2.5">SO</tspan><tspan dy="2.5" font-size="9.5">3</tspan><tspan dy="-2.5">K</tspan></tspan></text>
+  <text class="note" x="854" y="171">直链全氟辛烷磺酸钾示例</text>
+
+  <!-- Row 2: F-53 (2001 review) -->
+  <rect x="50" y="182" width="190" height="30" rx="6" fill="#e6f2ec" stroke="#b9d7ca" stroke-width="1"/>
+  <text class="body-t" x="145" y="201" text-anchor="middle">开环、调聚，再成盐</text>
+
+  <text class="chem-xl" x="576" y="204" text-anchor="end">CF<tspan dy="3.5" font-size="12.5">3</tspan><tspan dy="-3.5">(CF</tspan><tspan dy="3.5" font-size="12.5">2</tspan><tspan dy="-3.5">)</tspan><tspan dy="3.5" font-size="12.5">4</tspan><tspan dy="-3.5">–CF</tspan><tspan dy="3.5" font-size="12.5">2</tspan></text>
+  <text class="note-b" x="621" y="185" text-anchor="middle" style="fill:#135c55;">C–O–C</text>
+  <line x1="590" y1="198" x2="608" y2="198" stroke="#135c55" stroke-width="2.2" stroke-linecap="round"/>
+  <text class="chem-xl c-ether" x="621" y="204" text-anchor="middle">O</text>
+  <line x1="634" y1="198" x2="652" y2="198" stroke="#135c55" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 610 208 L 610 213 L 632 213 L 632 208" fill="none" stroke="#135c55" stroke-width="1.6"/>
+  <text class="chem-xl" x="660" y="204" text-anchor="start">CF<tspan dy="3.5" font-size="12.5">2</tspan><tspan dy="-3.5">–CF</tspan><tspan dy="3.5" font-size="12.5">2</tspan><tspan dy="-3.5">–</tspan><tspan class="c-sf">SO</tspan><tspan dy="3.5" font-size="12.5" class="c-sf">3</tspan><tspan dy="-3.5" class="c-sf">K</tspan></text>
+
+  <text class="body" x="854" y="194"><tspan class="chem-md" style="font-size:13.5px;">CF<tspan dy="2.5" font-size="9.5">3</tspan><tspan dy="-2.5">(CF</tspan><tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">)</tspan><tspan dy="2.5" font-size="9.5">5</tspan><tspan dy="-2.5" class="c-ether">O</tspan>CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">CF</tspan><tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5" class="c-sf">SO</tspan><tspan dy="2.5" font-size="9.5" class="c-sf">3</tspan><tspan dy="-2.5" class="c-sf">K</tspan></tspan></text>
+  <text class="note" x="854" y="211">陈庆云 2001 年回顾所列 F-53</text>
+
+  <text class="note" x="50" y="233">从与硫相连的碳数起，F-53 的醚氧位于第 2 个碳与第 3 个碳之间。</text>
+
+  <!-- =========================================================
+       PANEL B: FOUR CARBONS TO ETHER, THEN ELONGATE FROM I-END (1.2, 1.3, 1.4)
+       ========================================================= -->
+  <rect class="panel" x="22" y="262" width="1076" height="266" rx="10"/>
+  <rect class="accent-teal" x="22" y="262" width="5" height="266" clip-path="url(#f53g1-clip-b)"/>
+  <rect class="badge-teal" x="38" y="272" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="288" text-anchor="middle">B</text>
+  <text class="sec-title" x="70" y="289">四个碳先成醚，再从碘端延长</text>
+  <text class="note" x="1082" y="288" text-anchor="end">实线单箭头表示论文报告的净转化</text>
+
+  <rect class="box-white" x="38" y="300" width="1044" height="218" rx="8"/>
+
+  <!-- Row 1: Feedstocks -> beta-sultone -> C4 intermediate -> C8 iodide -->
+  <text class="chem-md" x="78" y="346" text-anchor="middle">CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">=CF</tspan><tspan dy="2.5" font-size="9.5">2</tspan></text>
+  <text class="chem-md" x="78" y="368" text-anchor="middle">+ SO<tspan dy="2.5" font-size="9.5">3</tspan></text>
+  <line x1="118" y1="352" x2="146" y2="352" stroke="#176e62" stroke-width="2" marker-end="url(#f53g1-arrow-teal)"/>
+
+  <!-- 1.2 CORRECTED Tetrafluoroethane-beta-sultone 4-membered ring: both vertical bonds point straight to C at x=-29 and x=+29! -->
+  <g transform="translate(200, 352)" aria-label="四氟乙烷-β-磺内酯四元环">
+    <!-- Ring bonds: top C-C connects C(-29) to C(+29); vertical bonds at x=-29 and x=+29 -->
+    <line x1="-20" y1="-22" x2="20" y2="-22" stroke="#183632" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="-17" y1="18" x2="17" y2="18" stroke="#183632" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="-29" y1="-11" x2="-29" y2="6" stroke="#183632" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="29" y1="-11" x2="29" y2="6" stroke="#183632" stroke-width="1.9" stroke-linecap="round"/>
+    <!-- Two exocyclic S=O double bonds -->
+    <line x1="38" y1="13" x2="49" y2="8" stroke="#3b5c77" stroke-width="1.6"/>
+    <line x1="40" y1="17" x2="51" y2="12" stroke="#3b5c77" stroke-width="1.6"/>
+    <line x1="34" y1="25" x2="40" y2="33" stroke="#3b5c77" stroke-width="1.6"/>
+    <line x1="30" y1="27" x2="36" y2="35" stroke="#3b5c77" stroke-width="1.6"/>
+    <!-- Ring vertices: C individually anchored at x=-29 and x=+29; F2 placed cleanly outside -->
+    <text class="chem-ring" x="-35" y="-17" text-anchor="end">F<tspan dy="2.5" font-size="9">2</tspan></text>
+    <text class="chem-ring" x="-29" y="-17" text-anchor="middle">C</text>
+    <text class="chem-ring" x="29" y="-17" text-anchor="middle">C</text>
+    <text class="chem-ring" x="35" y="-17" text-anchor="start">F<tspan dy="2.5" font-size="9">2</tspan></text>
+    <text class="chem-ring c-ether" x="-29" y="23" text-anchor="middle" style="font-size:14.5px;">O</text>
+    <path d="M -36 26 L -36 30 L -22 30 L -22 26" fill="none" stroke="#135c55" stroke-width="1.4"/>
+    <text class="chem-ring c-sf" x="29" y="23" text-anchor="middle" style="font-size:14px;">S</text>
+    <text class="chem-ring c-sf" x="58" y="10" text-anchor="middle" style="font-size:12px;">O</text>
+    <text class="chem-ring c-sf" x="43" y="42" text-anchor="middle" style="font-size:12px;">O</text>
   </g>
+  <text class="note-b" x="204" y="410" text-anchor="middle">四氟乙烷-β-磺内酯</text>
 
-  <!-- Plus & co-reactants -->
-  <text class="chem-lg" x="164" y="276" text-anchor="middle" style="fill:#46625f;">+</text>
-  <text class="chem-md" x="215" y="264" text-anchor="middle">CF<tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">=CF</tspan><tspan dy="3" font-size="9.5">2</tspan></text>
-  <text class="chem-md" x="215" y="287" text-anchor="middle" style="fill:#aa7545;">+ ICl</text>
-  <text class="label-xs" x="215" y="305" text-anchor="middle">四氟乙烯与一氯化碘</text>
+  <!-- Arrow 2: KF, ICl, CF2=CF2 -->
+  <text class="body-t" x="326" y="340" text-anchor="middle">KF、ICl、CF<tspan dy="2.2" font-size="9">2</tspan><tspan dy="-2.2">=CF</tspan><tspan dy="2.2" font-size="9">2</tspan></text>
+  <line x1="268" y1="352" x2="384" y2="352" stroke="#176e62" stroke-width="2" marker-end="url(#f53g1-arrow-teal)"/>
+  <text class="note-b" x="326" y="372" text-anchor="middle" style="fill:#135c55;">按卤素计 60.0%</text>
+  <text class="note" x="326" y="390" text-anchor="middle" style="font-size:11.3px;">1979 表 1（5 烯烃 11 组）</text>
 
-  <!-- Step 1 Reaction Arrow -->
-  <text class="cond-main" x="315" y="261" text-anchor="middle">KF 触发开环加成</text>
-  <line x1="262" y1="272" x2="364" y2="272" stroke="#176e62" stroke-width="2" marker-end="url(#s1-arrow-teal)"/>
-  <text class="cond-sub" x="315" y="289" text-anchor="middle">C<tspan dy="2.5" font-size="8">2</tspan><tspan dy="-2.5">F</tspan><tspan dy="2.5" font-size="8">4</tspan><tspan dy="-2.5"> 调聚延长碳链</tspan></text>
+  <!-- C4 Intermediate Box (x=392..652, w=260, generous >=16px left & right padding!) -->
+  <rect class="box-soft-teal" x="392" y="318" width="260" height="66" rx="8"/>
+  <text class="chem-md" x="498" y="347" text-anchor="end"><tspan class="c-iod">I</tspan>–CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">–CF</tspan><tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">–</tspan></text>
+  <text class="chem-md c-ether" x="505" y="347" text-anchor="middle">O</text>
+  <path d="M 498 352 L 498 357 L 512 357 L 512 352" fill="none" stroke="#135c55" stroke-width="1.6"/>
+  <text class="chem-md" x="512" y="347" text-anchor="start">–CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">–CF</tspan><tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">–</tspan><tspan class="c-sf">SO</tspan><tspan dy="2.5" font-size="9.5" class="c-sf">2</tspan><tspan dy="-2.5" class="c-sf">F</tspan></text>
+  <text class="note-b" x="522" y="375" text-anchor="middle">四碳中间体（开环加成形成 C–O–C）</text>
 
-  <!-- KEY BIFUNCTIONAL INTERMEDIATE -->
-  <rect class="pill-inter" x="376" y="241" width="254" height="62" rx="9"/>
-  <text class="chem-lg" x="503" y="268" text-anchor="middle">
-    <tspan fill="#aa7545">I</tspan>–(CF<tspan dy="3" font-size="10">2</tspan><tspan dy="-3">CF</tspan><tspan dy="3" font-size="10">2</tspan><tspan dy="-3">)</tspan><tspan dy="3" font-size="10" font-style="italic">n</tspan><tspan dy="-3" fill="#aa7545">O</tspan>CF<tspan dy="3" font-size="10">2</tspan><tspan dy="-3">CF</tspan><tspan dy="3" font-size="10">2</tspan><tspan dy="-3">SO</tspan><tspan dy="3" font-size="10">2</tspan><tspan dy="-3">F</tspan>
-  </text>
-  <text class="label-xs" x="503" y="291" text-anchor="middle" style="font-size:9.8px;">双官能含醚中间体（n = 3 为 C8，n = 4 为 C10）</text>
+  <!-- Arrow 3: TFE telomerization & fractionation -->
+  <text class="body-t" x="696" y="340" text-anchor="middle">CF<tspan dy="2.2" font-size="9">2</tspan><tspan dy="-2.2">=CF</tspan><tspan dy="2.2" font-size="9">2</tspan><tspan dy="-2.2"> 调聚</tspan></text>
+  <line x1="658" y1="352" x2="734" y2="352" stroke="#176e62" stroke-width="2" marker-end="url(#f53g1-arrow-teal)"/>
+  <text class="note" x="696" y="371" text-anchor="middle">分馏选取组分</text>
 
-  <!-- FORK ARROWS TO F-53 (UPPER) & F-53B (LOWER) -->
-  <!-- Upper Branch: I -> F + Hydrolysis -> F-53 -->
-  <path d="M 630 262 L 642 262 Q 650 262 650 254 L 650 250 Q 650 243 658 243 L 786 243" fill="none" stroke="#176e62" stroke-width="1.8" marker-end="url(#s1-arrow-teal)"/>
-  <text class="cond-main" x="722" y="235" text-anchor="middle">① 换氟 (I → F) ② 水解</text>
+  <!-- 1.3 C8 Iodide Box (x=742..1072, w=330): expanded formula with gold under-bracket ONLY under (CF2CF2)2! -->
+  <rect class="box-soft-gold" x="742" y="318" width="330" height="66" rx="8"/>
+  <text class="chem-sm" x="945" y="347" text-anchor="end"><tspan class="c-iod">I</tspan>–<tspan class="c-iod">(CF</tspan><tspan dy="2.4" font-size="9.5" class="c-iod">2</tspan><tspan dy="-2.4" class="c-iod">CF</tspan><tspan dy="2.4" font-size="9.5" class="c-iod">2</tspan><tspan dy="-2.4" class="c-iod">)</tspan><tspan dy="2.4" font-size="9.5" class="c-iod">2</tspan><tspan dy="-2.4">–CF</tspan><tspan dy="2.4" font-size="9.5">2</tspan><tspan dy="-2.4">CF</tspan><tspan dy="2.4" font-size="9.5">2</tspan><tspan dy="-2.4">–</tspan></text>
+  <text class="chem-sm c-ether" x="952" y="347" text-anchor="middle">O</text>
+  <text class="chem-sm" x="959" y="347" text-anchor="start">–CF<tspan dy="2.4" font-size="9.5">2</tspan><tspan dy="-2.4">CF</tspan><tspan dy="2.4" font-size="9.5">2</tspan><tspan dy="-2.4">–</tspan><tspan class="c-sf">SO</tspan><tspan dy="2.4" font-size="9.5" class="c-sf">2</tspan><tspan dy="-2.4" class="c-sf">F</tspan></text>
+  <!-- Gold under-bracket snapped to exact glyph bounds of newly added (CF2CF2)2 (808..876) -->
+  <path d="M 808 353 L 808 358 L 876 358 L 876 353" fill="none" stroke="#9c6228" stroke-width="1.6"/>
+  <!-- Deep-teal under-bracket strictly under ether O -->
+  <path d="M 946 353 L 946 358 L 958 358 L 958 353" fill="none" stroke="#135c55" stroke-width="1.5"/>
+  <text class="note" x="907" y="375" text-anchor="middle" style="fill:#7d4d21;">从碘端接入两个 C<tspan dy="1.8" font-size="8.5">2</tspan><tspan dy="-1.8">F</tspan><tspan dy="1.8" font-size="8.5">4</tspan><tspan dy="-1.8"> 单元，四碳链延长到八碳</tspan></text>
 
-  <rect class="box-f53" x="796" y="218" width="278" height="52" rx="7"/>
-  <text class="chem-md" x="935" y="241" text-anchor="middle">
-    CF<tspan dy="3" font-size="9.5">3</tspan><tspan dy="-3">CF</tspan><tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">(CF</tspan><tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">CF</tspan><tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">)</tspan><tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3" fill="#aa7545">O</tspan>CF<tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">CF</tspan><tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">SO</tspan><tspan dy="3" font-size="9.5">3</tspan><tspan dy="-3">K</tspan>
-  </text>
-  <text class="cond-main" x="935" y="261" text-anchor="middle">F-53（全氟端钾盐 · 2001 年回顾结构）</text>
+  <!-- Row 2: C8 Iodide forks into 2 independent endpoints -->
+  <rect class="box-soft-gold" x="52" y="428" width="218" height="44" rx="7"/>
+  <text class="chem-md" x="161" y="455" text-anchor="middle"><tspan class="c-iod">I</tspan>(CF<tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5">)</tspan><tspan dy="2.5" font-size="10">6</tspan><tspan dy="-2.5" class="c-ether">O</tspan>CF<tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5">CF</tspan><tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5" class="c-sf">SO</tspan><tspan dy="2.5" font-size="10" class="c-sf">2</tspan><tspan dy="-2.5" class="c-sf">F</tspan></text>
+  <text class="note" x="161" y="488" text-anchor="middle">八碳碘代中间体（分馏所得）</text>
 
-  <!-- Lower Branch: Cl2 Selective Chlorination + Hydrolysis -> F-53B -->
-  <path d="M 630 284 L 642 284 Q 650 284 650 292 L 650 318 Q 650 326 658 326 L 786 326" fill="none" stroke="#aa7545" stroke-width="2" marker-end="url(#s1-arrow-gold)"/>
-  <text class="cond-gold" x="723" y="317" text-anchor="middle">① Cl<tspan dy="2.5" font-size="8.5">2</tspan><tspan dy="-2.5"> 换氯（保 –SO</tspan><tspan dy="2.5" font-size="8.5">2</tspan><tspan dy="-2.5">F）</tspan></text>
-  <text class="cond-sub" x="723" y="344" text-anchor="middle">② 水解成盐（降本工艺）</text>
+  <path d="M 270 450 L 292 450 L 292 422 L 372 422" fill="none" stroke="#176e62" stroke-width="2" marker-end="url(#f53g1-arrow-teal)"/>
+  <text class="body-t" x="334" y="415" text-anchor="middle">换氟</text>
 
-  <rect class="box-f53b" x="796" y="294" width="278" height="68" rx="7"/>
-  <text class="chem-md" x="935" y="317" text-anchor="middle">
-    <tspan fill="#aa7545">Cl</tspan>CF<tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">(CF</tspan><tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">)</tspan><tspan dy="3" font-size="9.5">5</tspan><tspan dy="-3" fill="#aa7545">O</tspan>CF<tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">CF</tspan><tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">SO</tspan><tspan dy="3" font-size="9.5">3</tspan><tspan dy="-3">K</tspan>
-  </text>
-  <text class="cond-gold" x="935" y="336" text-anchor="middle">F-53B（末端含氯工业品 · 1979 原刊表 4）</text>
-  <text class="label-xs" x="935" y="353" text-anchor="middle">原刊实测：稀液表面张力与全氟端相近（C8/C10 均可用）</text>
+  <path d="M 270 450 L 292 450 L 292 474 L 372 474" fill="none" stroke="#aa7545" stroke-width="2" marker-end="url(#f53g1-arrow-gold)"/>
+  <text class="body-g" x="334" y="467" text-anchor="middle">换氯</text>
 
-  <!-- CLOSED-LOOP ICl RECYCLE ARROW -->
-  <path d="M 723 353 L 723 396 Q 723 408 711 408 L 227 408 Q 215 408 215 396 L 215 318" fill="none" stroke="#aa7545" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#s1-arrow-gold)"/>
-  <rect class="loop-pill" x="318" y="393" width="318" height="29" rx="14.5"/>
-  <text class="cond-gold" x="477" y="411.5" text-anchor="middle">定量回收 ICl / ICl<tspan dy="2.5" font-size="8.5">3</tspan><tspan dy="-2.5"> 循环回用前段 · 原子经济闭环</tspan></text>
+  <!-- Upper Branch: F-53 -->
+  <rect class="box-white" x="382" y="404" width="224" height="35" rx="6"/>
+  <text class="chem-md" x="494" y="427" text-anchor="middle">CF<tspan dy="2.5" font-size="10">3</tspan><tspan dy="-2.5">(CF</tspan><tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5">)</tspan><tspan dy="2.5" font-size="10">5</tspan><tspan dy="-2.5" class="c-ether">O</tspan>CF<tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5">CF</tspan><tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5" class="c-sf">SO</tspan><tspan dy="2.5" font-size="10" class="c-sf">2</tspan><tspan dy="-2.5" class="c-sf">F</tspan></text>
 
-  <!-- Engineering Breakthrough Mini Card (bottom-right) -->
-  <rect class="box-eng" x="796" y="374" width="278" height="62" rx="7"/>
-  <text class="cond-main" x="808" y="394">工程化里程碑（上海有机所实验厂）</text>
-  <text class="cond-sub" x="808" y="412">• 国内率先实现高危单体四氟乙烯管道进高压釜</text>
-  <text class="cond-sub" x="808" y="427" style="font-size:9.8px;">• 1979 扩试成功；1982 载年产 2 吨能力、985 单位</text>
+  <text class="note-b" x="664" y="414" text-anchor="middle" style="fill:#135c55;">KOH 水解成盐</text>
+  <line x1="612" y1="422" x2="716" y2="422" stroke="#176e62" stroke-width="2" marker-end="url(#f53g1-arrow-teal)"/>
 
-  <!-- Footer boundary note -->
-  <text class="footnote" x="20" y="484">注：调聚路线规避电化学氟化支链混杂，仍具 C8/C10 链长同系物分布；醚氧设计体现分子工程前瞻性，但长链含氟体系仍具环境持久性（2013 年起 F-53B 评估推动新一代替代研究）。</text>
+  <rect class="box-soft-teal" x="726" y="401" width="344" height="42" rx="7"/>
+  <text class="chem-md" x="898" y="421" text-anchor="middle">CF<tspan dy="2.5" font-size="10">3</tspan><tspan dy="-2.5">(CF</tspan><tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5">)</tspan><tspan dy="2.5" font-size="10">5</tspan><tspan dy="-2.5" class="c-ether">O</tspan>CF<tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5">CF</tspan><tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5" class="c-sf">SO</tspan><tspan dy="2.5" font-size="10" class="c-sf">3</tspan><tspan dy="-2.5" class="c-sf">K</tspan><tspan class="body-t">　F-53</tspan></text>
+  <text class="note" x="898" y="438" text-anchor="middle">全氟端八碳盐（2001 年回顾结构）</text>
+
+  <!-- Lower Branch: Cl-C8 salt -->
+  <rect class="box-gold" x="382" y="456" width="224" height="35" rx="6"/>
+  <text class="chem-md" x="494" y="479" text-anchor="middle"><tspan class="c-iod">Cl</tspan>(CF<tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5">)</tspan><tspan dy="2.5" font-size="10">6</tspan><tspan dy="-2.5" class="c-ether">O</tspan>CF<tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5">CF</tspan><tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5" class="c-sf">SO</tspan><tspan dy="2.5" font-size="10" class="c-sf">2</tspan><tspan dy="-2.5" class="c-sf">F</tspan></text>
+
+  <text class="note-b" x="664" y="466" text-anchor="middle" style="fill:#8b5626;">KOH 水解成盐</text>
+  <line x1="612" y1="474" x2="716" y2="474" stroke="#aa7545" stroke-width="2" marker-end="url(#f53g1-arrow-gold)"/>
+
+  <rect class="box-soft-gold" x="726" y="453" width="344" height="42" rx="7"/>
+  <text class="chem-md" x="898" y="473" text-anchor="middle"><tspan class="c-iod">Cl</tspan>(CF<tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5">)</tspan><tspan dy="2.5" font-size="10">6</tspan><tspan dy="-2.5" class="c-ether">O</tspan>CF<tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5">CF</tspan><tspan dy="2.5" font-size="10">2</tspan><tspan dy="-2.5" class="c-sf">SO</tspan><tspan dy="2.5" font-size="10" class="c-sf">3</tspan><tspan dy="-2.5" class="c-sf">K</tspan></text>
+  <text class="note" x="898" y="490" text-anchor="middle" style="fill:#7d4d21;">末端含氯八碳盐，后见于 F-53B</text>
+
+  <!-- 1.4 Reader-facing note (deleted meta-note about no arrows) -->
+  <text class="note" x="52" y="511">注：1979 年原刊记载，氟化时也会生成氯端产物。换氯时可回收 ICl 或 ICl<tspan dy="2" font-size="8.5">3</tspan><tspan dy="-2">。陈庆云回忆，ICl 可回用于前段。</tspan></text>
+
+  <!-- =========================================================
+       PANEL C: WHY DOES ANOTHER PRODUCT HAVE ONE FEWER CARBON? (1.5, 1.6)
+       ========================================================= -->
+  <rect class="panel-warm" x="22" y="540" width="1076" height="202" rx="10"/>
+  <rect class="accent-gold" x="22" y="540" width="5" height="202" clip-path="url(#f53g1-clip-c)"/>
+  <rect class="badge-gold" x="38" y="550" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="566" text-anchor="middle">C</text>
+  <text class="sec-title" x="70" y="567">为什么另一个产物少了一个碳？</text>
+  <text class="note" x="1082" y="566" text-anchor="end">区分实测质谱链长差异（左）与作者提出的机理解释（右）</text>
+
+  <!-- Left Box: w=452, x=38..490 -->
+  <rect class="box-white" x="38" y="578" width="452" height="152" rx="8"/>
+  <text class="sub-head" x="52" y="600">色谱分离与质谱证据（1979 原刊表 2）</text>
+
+  <!-- 1.5 FIXED: Both CF2 in Peak 19 use normal body ink; ONLY I is bronze-gold; neutral slate bracket marks 1-CF2 length difference -->
+  <text class="body-b" x="52" y="632">峰 19</text>
+  <text class="chem-md" x="208" y="632" text-anchor="end"><tspan class="c-iod">I</tspan>–CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">–CF</tspan><tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">–</tspan></text>
+  <text class="chem-md c-ether" x="216" y="632" text-anchor="middle">O</text>
+  <path d="M 209 636 L 209 640 L 223 640 L 223 636" fill="none" stroke="#135c55" stroke-width="1.4"/>
+  <text class="chem-md" x="224" y="632" text-anchor="start">–CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">–CF</tspan><tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">–</tspan><tspan class="c-sf">SO</tspan><tspan dy="2.5" font-size="9.5" class="c-sf">2</tspan><tspan dy="-2.5" class="c-sf">F</tspan></text>
+  <!-- Distinct slate-grey bracket snapped strictly under the single CF2 (172.5..197.0), completely clearing preceding subscript 2 (156..161.5) -->
+  <path d="M 172 637 L 172 642 L 198 642 L 198 637" fill="none" stroke="#5b726e" stroke-width="1.6"/>
+  <text class="body-b" x="478" y="632" text-anchor="end" style="fill:#135c55;">[M−I]<tspan dy="-3" font-size="9">＋</tspan><tspan dy="3"> 299</tspan></text>
+
+  <text class="body-b" x="52" y="665">峰 18</text>
+  <text class="chem-md" x="208" y="665" text-anchor="end"><tspan class="c-iod">I</tspan>–CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">–</tspan></text>
+  <text class="chem-md c-ether" x="216" y="665" text-anchor="middle">O</text>
+  <path d="M 209 669 L 209 673 L 223 673 L 223 669" fill="none" stroke="#135c55" stroke-width="1.4"/>
+  <text class="chem-md" x="224" y="665" text-anchor="start">–CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">–CF</tspan><tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">–</tspan><tspan class="c-sf">SO</tspan><tspan dy="2.5" font-size="9.5" class="c-sf">2</tspan><tspan dy="-2.5" class="c-sf">F</tspan></text>
+  <text class="body-b" x="478" y="665" text-anchor="end" style="fill:#8b5626;">[M−I]<tspan dy="-3" font-size="9">＋</tspan><tspan dy="3"> 249</tspan></text>
+
+  <rect class="box-soft-gold" x="52" y="678" width="424" height="42" rx="6"/>
+  <text class="body-g" x="62" y="696">峰 19 比峰 18 多一个 CF<tspan dy="2" font-size="9">2</tspan><tspan dy="-2">，两个失碘碎片的 m/z 相差 50</tspan></text>
+  <text class="note" x="62" y="714">299 − 249 ＝ 50；仅 19 号原表列分子离子 426，18、19 为色谱峰号。</text>
+
+  <!-- 1.6 Right Box: w=580, x=502..1082 -->
+  <rect class="box-gold" x="502" y="578" width="580" height="152" rx="8"/>
+  <text class="sub-head-gold" x="516" y="600">1979 年作者提出的一种解释（棕色虚线＝作者推测）</text>
+
+  <!-- Anion -> Hypoiodite -> Four-carbon product (Peak 19) & Three-carbon byproduct (Peak 18) -->
+  <text class="chem-sm" x="514" y="652"><tspan dy="-3.5" font-size="9.5" class="c-ether">−</tspan><tspan dy="3.5" class="c-ether">O</tspan>–CF<tspan dy="2.2" font-size="9">2</tspan><tspan dy="-2.2">CF</tspan><tspan dy="2.2" font-size="9">2</tspan><tspan dy="-2.2" class="c-sf">SO</tspan><tspan dy="2.2" font-size="9" class="c-sf">2</tspan><tspan dy="-2.2" class="c-sf">F</tspan></text>
+
+  <!-- Dashed arrow 1 -->
+  <text class="note-b" x="659" y="636" text-anchor="middle" style="fill:#8b5626;">ICl</text>
+  <line x1="636" y1="646" x2="682" y2="646" stroke="#aa7545" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#f53g1-arrow-gold)"/>
+  <text class="note" x="659" y="663" text-anchor="middle" style="fill:#8b5626;">作者推测</text>
+
+  <!-- Hypoiodite box -->
+  <rect class="box-soft-gold" x="688" y="625" width="148" height="44" rx="7"/>
+  <text class="chem-sm" x="762" y="645" text-anchor="middle"><tspan class="c-iod">I</tspan>–<tspan class="c-ether">O</tspan>–CF<tspan dy="2.2" font-size="9">2</tspan><tspan dy="-2.2">CF</tspan><tspan dy="2.2" font-size="9">2</tspan><tspan dy="-2.2" class="c-sf">SO</tspan><tspan dy="2.2" font-size="9" class="c-sf">2</tspan><tspan dy="-2.2" class="c-sf">F</tspan></text>
+  <text class="note" x="762" y="662" text-anchor="middle">次碘酸酯中间体</text>
+
+  <!-- Two dashed arrows from hypoiodite to widened product boxes -->
+  <path d="M 836 638 L 848 638 L 848 621 L 928 621" fill="none" stroke="#aa7545" stroke-width="1.9" stroke-dasharray="5 3" marker-end="url(#f53g1-arrow-gold)"/>
+  <text class="note-b" x="888" y="614" text-anchor="middle" style="fill:#8b5626; font-size:11.4px;">＋ CF<tspan dy="1.8" font-size="8">2</tspan><tspan dy="-1.8">=CF</tspan><tspan dy="1.8" font-size="8">2</tspan></text>
+  <rect class="box-soft-teal" x="934" y="606" width="138" height="29" rx="6"/>
+  <text class="body-t" x="1003" y="625" text-anchor="middle" style="font-size:12.5px;">四碳产物（峰 19）</text>
+
+  <path d="M 836 654 L 848 654 L 848 674 L 928 674" fill="none" stroke="#aa7545" stroke-width="1.9" stroke-dasharray="5 3" marker-end="url(#f53g1-arrow-gold)"/>
+  <text class="note-b" x="890" y="667" text-anchor="middle" style="fill:#8b5626; font-size:11.2px;">:CF<tspan dy="1.8" font-size="8">2</tspan><tspan dy="-1.8"> 插 O–I 键</tspan></text>
+  <rect class="box-soft-gold" x="934" y="659" width="138" height="29" rx="6"/>
+  <text class="body-g" x="1003" y="678" text-anchor="middle" style="font-size:12.5px;">三碳副产物（峰 18）</text>
+
+  <!-- 1.6 Clean reader-facing explanation (deleted drawing instruction) -->
+  <text class="note" x="516" y="707">作者推测，次碘酸酯可与四氟乙烯加成；若二氟卡宾插入 O–I 键，则生成与峰 18 对应的三碳副产物。</text>
+  <text class="note" x="516" y="723">新碳位于 I 与 O 之间（<tspan font-weight="700" fill="#9c6228">I–CF<tspan dy="1.8" font-size="8.5">2</tspan><tspan dy="-1.8">–O</tspan></tspan>）；原刊第 318–319 页亦讨论其他分解路径与卡宾来源。</text>
+
+  <!-- =========================================================
+       PANEL D: SURFACE TENSION MATRIX OF 3 C8 POTASSIUM SALTS (1.7)
+       ========================================================= -->
+  <rect class="panel" x="22" y="754" width="1076" height="216" rx="10"/>
+  <rect class="accent-teal" x="22" y="754" width="5" height="216" clip-path="url(#f53g1-clip-d)"/>
+  <rect class="badge-teal" x="38" y="764" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="780" text-anchor="middle">D</text>
+  <text class="sec-title" x="70" y="781">三种八碳钾盐在水中的表面张力</text>
+  <text class="note" x="1082" y="780" text-anchor="end">1979 年原刊表 4 · 24.5 ℃ · 环法 · 单位 mN/m（与原刊 dyn/cm 数值等同）</text>
+
+  <rect class="box-white" x="38" y="792" width="1044" height="122" rx="8"/>
+  <rect x="39" y="793" width="1042" height="28" rx="7" fill="#eaf3ee"/>
+  <line x1="39" y1="821" x2="1081" y2="821" stroke="#c8dcd1" stroke-width="1"/>
+  <line x1="39" y1="852" x2="1081" y2="852" stroke="#e2ebe5" stroke-width="1"/>
+  <line x1="39" y1="883" x2="1081" y2="883" stroke="#e2ebe5" stroke-width="1"/>
+  <rect x="850" y="822" width="230" height="60" fill="#fcf8ef" opacity="0.75"/>
+
+  <text class="tbl-hdr" x="54" y="812">结构与端基（水溶液浓度 %）</text>
+  <text class="tbl-hdr" x="560" y="812" text-anchor="end">5×10<tspan dy="-4" font-size="9">−4</tspan></text>
+  <text class="tbl-hdr" x="682" y="812" text-anchor="end">1×10<tspan dy="-4" font-size="9">−4</tspan></text>
+  <text class="tbl-hdr" x="804" y="812" text-anchor="end">5×10<tspan dy="-4" font-size="9">−5</tspan></text>
+  <text class="tbl-hdr" x="926" y="812" text-anchor="end">1×10<tspan dy="-4" font-size="9">−5</tspan></text>
+  <text class="tbl-hdr" x="1048" y="812" text-anchor="end">5×10<tspan dy="-4" font-size="9">−6</tspan></text>
+
+  <text class="body-t" x="54" y="842">全氟端　<tspan class="chem-md" style="font-size:13.5px;">CF<tspan dy="2.5" font-size="9.5">3</tspan><tspan dy="-2.5">(CF</tspan><tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">)</tspan><tspan dy="2.5" font-size="9.5">5</tspan><tspan dy="-2.5" class="c-ether">O</tspan>CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">CF</tspan><tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5" class="c-sf">SO</tspan><tspan dy="2.5" font-size="9.5" class="c-sf">3</tspan><tspan dy="-2.5" class="c-sf">K</tspan></tspan></text>
+  <text class="tbl-num" x="560" y="842" text-anchor="end">42.7</text>
+  <text class="tbl-num" x="682" y="842" text-anchor="end">52.4</text>
+  <text class="tbl-num" x="804" y="842" text-anchor="end">55.8</text>
+  <text class="tbl-num" x="926" y="842" text-anchor="end">64.2</text>
+  <text class="tbl-num" x="1048" y="842" text-anchor="end">66.4</text>
+
+  <text class="body-g" x="54" y="873">氯端　　<tspan class="chem-md" style="font-size:13.5px;"><tspan class="c-iod">Cl</tspan>(CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">)</tspan><tspan dy="2.5" font-size="9.5">6</tspan><tspan dy="-2.5" class="c-ether">O</tspan>CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">CF</tspan><tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5" class="c-sf">SO</tspan><tspan dy="2.5" font-size="9.5" class="c-sf">3</tspan><tspan dy="-2.5" class="c-sf">K</tspan></tspan></text>
+  <text class="tbl-num" x="560" y="873" text-anchor="end">44.9</text>
+  <text class="tbl-num" x="682" y="873" text-anchor="end">54.5</text>
+  <text class="tbl-num" x="804" y="873" text-anchor="end">58.0</text>
+  <text class="tbl-num" x="926" y="873" text-anchor="end" style="fill:#8b5626;">63.5</text>
+  <text class="tbl-num" x="1048" y="873" text-anchor="end" style="fill:#8b5626;">65.5</text>
+
+  <text class="body-b" x="54" y="904">双端　　<tspan class="chem-md" style="font-size:13.5px;"><tspan class="c-sf">KO</tspan><tspan dy="2.5" font-size="9.5" class="c-sf">3</tspan><tspan dy="-2.5" class="c-sf">S</tspan>(CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">)</tspan><tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5" class="c-ether">O</tspan>(CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">)</tspan><tspan dy="2.5" font-size="9.5">4</tspan><tspan dy="-2.5" class="c-ether">O</tspan>(CF<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">)</tspan><tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5" class="c-sf">SO</tspan><tspan dy="2.5" font-size="9.5" class="c-sf">3</tspan><tspan dy="-2.5" class="c-sf">K</tspan></tspan></text>
+  <text class="tbl-num" x="560" y="904" text-anchor="end">66.5</text>
+  <text class="tbl-num" x="682" y="904" text-anchor="end">68.2</text>
+  <text class="tbl-num" x="804" y="904" text-anchor="end">72.1</text>
+  <text class="tbl-num" x="926" y="904" text-anchor="end" style="fill:#7c8f8a;">—</text>
+  <text class="tbl-num" x="1048" y="904" text-anchor="end">72.4</text>
+
+  <!-- 1.7 Clear two-line table note & footer with page 323 -->
+  <text class="note" x="38" y="936">注：前三档浓度下，全氟端盐的表面张力较低；最低两档则是氯端盐较低。— 表示原表空缺。表中比较的是水溶液。</text>
+  <text class="note" x="38" y="955">双端盐经两分子四碳中间体锌偶联再水解制得（含两醚氧）；三种盐均含醚氧，仅据本表不推算镀槽抑雾率或醚氧独立贡献。</text>
+
+  <!-- Footer -->
+  <text class="foot" x="24" y="990">全氟磺酸组《化学学报》1979，316、318–320、323 页，表 1、2、4　·　陈庆云《有机化学》2001，805–806 页</text>
 </svg>
