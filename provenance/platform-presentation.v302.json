@@ -1,0 +1,148 @@
+{
+  "schema_version": "302.0",
+  "presentation_id": "PLATFORM-F53-LINE-20261226-v302",
+  "publication_kind": "f53_line",
+  "previous_presentation_commit": "a10e5cd6ebc760b608a0f5f3c6b067cce2c41c64",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v301.json",
+    "sha256": "bad87e8fe2d311cd2d3c723d5f506d2d910b0daf8e11ce928d59cdbf391b6afb",
+    "presentation_id": "PLATFORM-F53-ACCESS-20261226-v301"
+  },
+  "change_reason": "首页完整科研脉络中 F-53 保持原尺寸，四个板块分别直达正文和图解，关联箭头写明共用磺内酯。保留故事、旧锚点和首页精选，修复手机横向定位及放大视图返回。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "717ab481e74a16e112ecf7fa69251ce9c48793b33c503b2ddb63ceeae859ee6a",
+      "old_bytes": 294499,
+      "new_sha256": "1511d16624baf46cda6856d58a116143df253150d41799de7cb4015904fcbeca",
+      "new_bytes": 298935,
+      "edits": [
+        {
+          "old_offset": 92400,
+          "replacement": 0
+        },
+        {
+          "old_offset": 92536,
+          "replacement": 1
+        },
+        {
+          "old_offset": 97594,
+          "replacement": 2
+        },
+        {
+          "old_offset": 106189,
+          "replacement": 3
+        },
+        {
+          "old_offset": 106760,
+          "replacement": 4
+        },
+        {
+          "old_offset": 107035,
+          "replacement": 5
+        },
+        {
+          "old_offset": 107341,
+          "replacement": 6
+        },
+        {
+          "old_offset": 107627,
+          "replacement": 7
+        },
+        {
+          "old_offset": 128659,
+          "replacement": 8
+        },
+        {
+          "old_offset": 129036,
+          "replacement": 9
+        },
+        {
+          "old_offset": 129769,
+          "replacement": 10
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "a677ded1fd003d5d8e7e9e8996162f638156228a1bd947ee66c1221154f8cf22",
+      "old_bytes": 43831,
+      "new_sha256": "502d51729ccdad76c8a88263697a4b0f1c28af5e6d8835a489e8f757668532f9",
+      "new_bytes": 43925,
+      "edits": [
+        {
+          "old_offset": 16265,
+          "replacement": 11
+        },
+        {
+          "old_offset": 38847,
+          "replacement": 12
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "              #group-industry .figure-link .chip-box { fill: #fbf3e6; stroke: #d5b48d; }\n              #group-industry .figure-link .chip-text { fill: #80512b; }\n"
+    },
+    {
+      "old": "",
+      "new": "              #group-industry .figure-link:is(:hover, :focus-visible) .chip-box { fill: #f6e3cb; stroke: #9c7244; }\n"
+    },
+    {
+      "old": "同</text>\n            <text class=\"flow-label\" x=\"559\" y=\"135\" text-anchor=\"middle\">原料",
+      "new": "用</text>\n            <text class=\"flow-label\" x=\"559\" y=\"135\" text-anchor=\"middle\">磺内酯"
+    },
+    {
+      "old": "1975年启动，1982年获奖，主要学术成就）\"",
+      "new": "主要学术成就，1975 年启动研制，1982 年合作项目获国家发明奖三等奖，陈庆云排名第二）\">\n              <title>1975 年启动研制，1982 年合作项目获国家发明奖三等奖，陈庆云排名第二。</title"
+    },
+    {
+      "old": "index.html#a04-design\">\n              <rect class=\"chip-box\" x=\"310\" y=\"128\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"419\" y=\"146\" text-anchor=\"middle\">含醚键抑雾剂的分子设计",
+      "new": "design.html#a04-design\">\n              <rect class=\"chip-box\" x=\"310\" y=\"128\" width=\"174\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"397\" y=\"146\" text-anchor=\"middle\">含醚分子设计与非电解合成"
+    },
+    {
+      "old": "\" href=\"topics/f53/index.html#a04-scale-up\">\n              <rect class=\"chip-box\" x=\"310\" y=\"162\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"419\" y=\"180\" text-anchor=\"middle\">实验厂试制与放大",
+      "new": " figure-link\" href=\"topics/f53/design.html#a04-scheme1\" aria-label=\"图 1　含醚链的合成与结构证据\">\n              <rect class=\"chip-box\" x=\"490\" y=\"128\" width=\"38\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"509\" y=\"146\" text-anchor=\"middle\">图 1"
+    },
+    {
+      "old": "index.html#a04-application\">\n              <rect class=\"chip-box\" x=\"310\" y=\"196\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"419\" y=\"214\" text-anchor=\"middle\">电镀推广与国家发明奖三等奖",
+      "new": "application.html#a04-industrial-use\">\n              <rect class=\"chip-box\" x=\"310\" y=\"162\" width=\"174\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"397\" y=\"180\" text-anchor=\"middle\">工厂放大与镀槽应用"
+    },
+    {
+      "old": "\" href=\"topics/f53/index.html#f53-sultone-research\">\n              <rect class=\"chip-box\" x=\"310\" y=\"230\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"419\" y=\"248\" text-anchor=\"middle\">四氟乙烷-β-磺内酯与后续研究",
+      "new": " figure-link\" href=\"topics/f53/application.html#a04-scheme3\" aria-label=\"图 3　厂所协作与镀槽应用\">\n              <rect class=\"chip-box\" x=\"490\" y=\"162\" width=\"38\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"509\" y=\"180\" text-anchor=\"middle\">图 3</text>\n            </a>\n            <a class=\"topic-link\" href=\"topics/f53/legacy.html#a04-science\">\n              <rect class=\"chip-box\" x=\"310\" y=\"196\" width=\"174\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"397\" y=\"214\" text-anchor=\"middle\">双官能试剂与“上海氟化学”</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/f53/legacy.html#a04-scheme2\" aria-label=\"图 2　四碳醚与双卟啉\">\n              <rect class=\"chip-box\" x=\"490\" y=\"196\" width=\"38\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"509\" y=\"214\" text-anchor=\"middle\">图 2</text>\n            </a>\n            <a class=\"topic-link\" href=\"topics/f53/perspective.html#a04-perspective\">\n              <rect class=\"chip-box\" x=\"310\" y=\"230\" width=\"174\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"397\" y=\"248\" text-anchor=\"middle\">制冷剂研制与 F-53B 环境研究</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/f53/perspective.html#a04-scheme4\" aria-label=\"图 4　制冷剂与环境研究\">\n              <rect class=\"chip-box\" x=\"490\" y=\"230\" width=\"38\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"509\" y=\"248\" text-anchor=\"middle\">图 4"
+    },
+    {
+      "old": "",
+      "new": "    // Save the view on this history entry only. Both modes use the same SVG.\n    const industry = section.querySelector('#group-industry');\n    const viewport = industry.closest('.major-diagram-viewport');\n    const dialog = section.querySelector('#lines-diagram-modal');\n    industry.addEventListener('click', event => {\n      const link = event.target.closest('a');\n      if (!link || event.defaultPrevented || event.button !== 0 ||\n          event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;\n      const f53View = {href: link.getAttribute('href'), enlarged: dialog.open,\n                       left: viewport.scrollLeft, top: viewport.scrollTop};\n      history.replaceState({...history.state, f53View}, '');\n    });\n\n    function centerIndustry() {\n      industry.scrollIntoView({block: 'center', inline: 'center', behavior: 'instant'});\n    }\n    window.addEventListener('pageshow', event => {\n      const back = event.persisted || performance.getEntriesByType('navigation')[0]?.type === 'back_forward';\n      const view = history.state?.f53View;\n      if (back && view) {\n        const {f53View, ...otherState} = history.state;\n        history.replaceState(otherState, '');\n        // Wait for native scroll restoration before reopening the original view.\n        requestAnimationFrame(() => requestAnimationFrame(() => {\n          if (view.enlarged && !dialog.open) {\n            centerIndustry();\n            section.querySelector('#lines-diagram-panel button[aria-haspopup=\"dialog\"]').click();\n          }\n          viewport.scrollLeft = view.left;\n          viewport.scrollTop = view.top;\n          const box = industry.getBoundingClientRect();\n          const frame = viewport.getBoundingClientRect();\n          if (box.left < frame.left || box.right > frame.right ||\n              box.top < Math.max(0, frame.top) || box.bottom > Math.min(innerHeight, frame.bottom)) {\n            centerIndustry();\n          }\n          const entry = [...industry.querySelectorAll('a')].find(a => a.getAttribute('href') === view.href);\n          entry?.focus({preventScroll: true});\n        }));\n      } else if (!back && location.hash === '#' + section.id &&\n                 document.referrer.startsWith(new URL('topics/f53/', location.href).href)) {\n        requestAnimationFrame(centerIndustry);\n      }\n    });\n\n"
+    },
+    {
+      "old": "",
+      "new": "      if (line === industry) {\n        // Let a same-page fragment's native smooth scroll start before centering.\n        requestAnimationFrame(() => requestAnimationFrame(() => {\n          if (target.matches(':target')) centerIndustry();\n        }));\n        return;\n      }\n"
+    },
+    {
+      "old": "",
+      "new": ", #group-industry"
+    },
+    {
+      "old": "",
+      "new": "import f53_line_publication as f53_line\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_line, f53_line.V301_ADDITIONS)"
+    }
+  ]
+}

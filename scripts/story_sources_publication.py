@@ -256,6 +256,7 @@ import chen_reagent_pages_publication as chen_reagent_pages
 import chen_reagent_mechanism_publication as chen_reagent_mechanism
 import f53_pages_publication as f53_pages
 import f53_access_publication as f53_access
+import f53_line_publication as f53_line
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -571,7 +572,8 @@ def _previous(root):
                  (chen_reagent_pages, chen_reagent_pages.V297_ADDITIONS),
                  (chen_reagent_mechanism, chen_reagent_mechanism.V298_ADDITIONS),
                  (f53_pages, f53_pages.V299_ADDITIONS),
-                 (f53_access, f53_access.V300_ADDITIONS))
+                 (f53_access, f53_access.V300_ADDITIONS),
+                 (f53_line, f53_line.V301_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

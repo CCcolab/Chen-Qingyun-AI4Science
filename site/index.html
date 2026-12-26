@@ -1072,7 +1072,10 @@
               #cq-lines-svg .chip-box { fill: #fffefa; stroke: #ccded4; stroke-width: .9; }
               #cq-lines-svg .chip-text { fill: #155d55; font: 600 12px "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
               #cq-lines-svg .story-link .chip-text { fill: #80512b; font-size: 11.5px; }
+              #group-industry .figure-link .chip-box { fill: #fbf3e6; stroke: #d5b48d; }
+              #group-industry .figure-link .chip-text { fill: #80512b; }
               #cq-lines-svg .topic-link:is(:hover, :focus-visible, :target) rect { fill: #dceddf; stroke: #176e62; stroke-width: 1.5; }
+              #group-industry .figure-link:is(:hover, :focus-visible) .chip-box { fill: #f6e3cb; stroke: #9c7244; }
               #cq-lines-svg .story-link:is(:hover, :focus-visible, :target) rect { fill: #fbf0df; stroke: #9c7244; }
               #cq-lines-svg a:is(:hover, :focus-visible) text:not(.major-pill-text, .card-kicker, .heritage-kicker) { text-decoration: underline; }
               #cq-lines-svg a:focus-visible { outline: 2px solid #135c55; outline-offset: 1px; }
@@ -1147,8 +1150,8 @@
           <!-- F-53 preparation and MFSDA research shared a starting material. -->
           <g aria-hidden="true">
             <line class="flow-line" x1="540" y1="146" x2="576" y2="146" marker-end="url(#cq-lines-arrow)"/>
-            <text class="flow-label" x="559" y="122" text-anchor="middle">共同</text>
-            <text class="flow-label" x="559" y="135" text-anchor="middle">原料</text>
+            <text class="flow-label" x="559" y="122" text-anchor="middle">共用</text>
+            <text class="flow-label" x="559" y="135" text-anchor="middle">磺内酯</text>
           </g>
 
           <!-- MFSDA in the 2005 palladium coupling and the modified sulfinatodehalogenation of 2003. -->
@@ -1267,28 +1270,45 @@
           <g class="line-group" id="group-industry">
             <rect class="card-box" x="298" y="76" width="242" height="218" rx="9" id="case-f53"/>
             <rect class="card-accent" x="298" y="76" width="4" height="218" rx="0" clip-path="url(#cq-clip-l4)"/>
-            <a class="card-link" id="line-a04" href="topics/f53/index.html#a04-contributions" aria-label="F-53铬雾抑制剂（1975年启动，1982年获奖，主要学术成就）">
+            <a class="card-link" id="line-a04" href="topics/f53/index.html#a04-contributions" aria-label="F-53铬雾抑制剂（主要学术成就，1975 年启动研制，1982 年合作项目获国家发明奖三等奖，陈庆云排名第二）">
+              <title>1975 年启动研制，1982 年合作项目获国家发明奖三等奖，陈庆云排名第二。</title>
               <rect class="hit-area" x="303" y="78" width="234" height="45" rx="5"/>
               <text class="card-kicker" x="313" y="94">1975 启动 · 1982 获奖</text>
               <rect class="major-pill" x="476" y="82" width="54" height="17" rx="8.5"/>
               <text class="major-pill-text" x="503" y="94" text-anchor="middle">主要成就</text>
               <text class="card-title-lg" x="313" y="116">F-53铬雾抑制剂</text>
             </a>
-            <a class="topic-link" href="topics/f53/index.html#a04-design">
-              <rect class="chip-box" x="310" y="128" width="218" height="28" rx="5"/>
-              <text class="chip-text" x="419" y="146" text-anchor="middle">含醚键抑雾剂的分子设计</text>
+            <a class="topic-link" href="topics/f53/design.html#a04-design">
+              <rect class="chip-box" x="310" y="128" width="174" height="28" rx="5"/>
+              <text class="chip-text" x="397" y="146" text-anchor="middle">含醚分子设计与非电解合成</text>
             </a>
-            <a class="topic-link" href="topics/f53/index.html#a04-scale-up">
-              <rect class="chip-box" x="310" y="162" width="218" height="28" rx="5"/>
-              <text class="chip-text" x="419" y="180" text-anchor="middle">实验厂试制与放大</text>
+            <a class="topic-link figure-link" href="topics/f53/design.html#a04-scheme1" aria-label="图 1　含醚链的合成与结构证据">
+              <rect class="chip-box" x="490" y="128" width="38" height="28" rx="5"/>
+              <text class="chip-text" x="509" y="146" text-anchor="middle">图 1</text>
             </a>
-            <a class="topic-link" href="topics/f53/index.html#a04-application">
-              <rect class="chip-box" x="310" y="196" width="218" height="28" rx="5"/>
-              <text class="chip-text" x="419" y="214" text-anchor="middle">电镀推广与国家发明奖三等奖</text>
+            <a class="topic-link" href="topics/f53/application.html#a04-industrial-use">
+              <rect class="chip-box" x="310" y="162" width="174" height="28" rx="5"/>
+              <text class="chip-text" x="397" y="180" text-anchor="middle">工厂放大与镀槽应用</text>
             </a>
-            <a class="topic-link" href="topics/f53/index.html#f53-sultone-research">
-              <rect class="chip-box" x="310" y="230" width="218" height="28" rx="5"/>
-              <text class="chip-text" x="419" y="248" text-anchor="middle">四氟乙烷-β-磺内酯与后续研究</text>
+            <a class="topic-link figure-link" href="topics/f53/application.html#a04-scheme3" aria-label="图 3　厂所协作与镀槽应用">
+              <rect class="chip-box" x="490" y="162" width="38" height="28" rx="5"/>
+              <text class="chip-text" x="509" y="180" text-anchor="middle">图 3</text>
+            </a>
+            <a class="topic-link" href="topics/f53/legacy.html#a04-science">
+              <rect class="chip-box" x="310" y="196" width="174" height="28" rx="5"/>
+              <text class="chip-text" x="397" y="214" text-anchor="middle">双官能试剂与“上海氟化学”</text>
+            </a>
+            <a class="topic-link figure-link" href="topics/f53/legacy.html#a04-scheme2" aria-label="图 2　四碳醚与双卟啉">
+              <rect class="chip-box" x="490" y="196" width="38" height="28" rx="5"/>
+              <text class="chip-text" x="509" y="214" text-anchor="middle">图 2</text>
+            </a>
+            <a class="topic-link" href="topics/f53/perspective.html#a04-perspective">
+              <rect class="chip-box" x="310" y="230" width="174" height="28" rx="5"/>
+              <text class="chip-text" x="397" y="248" text-anchor="middle">制冷剂研制与 F-53B 环境研究</text>
+            </a>
+            <a class="topic-link figure-link" href="topics/f53/perspective.html#a04-scheme4" aria-label="图 4　制冷剂与环境研究">
+              <rect class="chip-box" x="490" y="230" width="38" height="28" rx="5"/>
+              <text class="chip-text" x="509" y="248" text-anchor="middle">图 4</text>
             </a>
             <a class="topic-link story-link" id="heritage-story-st03" href="people/stories/index.html#stories-st03">
               <rect class="hit-area" x="310" y="262" width="106" height="28" rx="5"/>
@@ -1566,12 +1586,64 @@
       section.scrollIntoView({block: 'start', behavior: 'instant'});
     }
 
+    // Save the view on this history entry only. Both modes use the same SVG.
+    const industry = section.querySelector('#group-industry');
+    const viewport = industry.closest('.major-diagram-viewport');
+    const dialog = section.querySelector('#lines-diagram-modal');
+    industry.addEventListener('click', event => {
+      const link = event.target.closest('a');
+      if (!link || event.defaultPrevented || event.button !== 0 ||
+          event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const f53View = {href: link.getAttribute('href'), enlarged: dialog.open,
+                       left: viewport.scrollLeft, top: viewport.scrollTop};
+      history.replaceState({...history.state, f53View}, '');
+    });
+
+    function centerIndustry() {
+      industry.scrollIntoView({block: 'center', inline: 'center', behavior: 'instant'});
+    }
+    window.addEventListener('pageshow', event => {
+      const back = event.persisted || performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
+      const view = history.state?.f53View;
+      if (back && view) {
+        const {f53View, ...otherState} = history.state;
+        history.replaceState(otherState, '');
+        // Wait for native scroll restoration before reopening the original view.
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          if (view.enlarged && !dialog.open) {
+            centerIndustry();
+            section.querySelector('#lines-diagram-panel button[aria-haspopup="dialog"]').click();
+          }
+          viewport.scrollLeft = view.left;
+          viewport.scrollTop = view.top;
+          const box = industry.getBoundingClientRect();
+          const frame = viewport.getBoundingClientRect();
+          if (box.left < frame.left || box.right > frame.right ||
+              box.top < Math.max(0, frame.top) || box.bottom > Math.min(innerHeight, frame.bottom)) {
+            centerIndustry();
+          }
+          const entry = [...industry.querySelectorAll('a')].find(a => a.getAttribute('href') === view.href);
+          entry?.focus({preventScroll: true});
+        }));
+      } else if (!back && location.hash === '#' + section.id &&
+                 document.referrer.startsWith(new URL('topics/f53/', location.href).href)) {
+        requestAnimationFrame(centerIndustry);
+      }
+    });
+
     // Old links to the directory now select the corresponding part of the diagram.
     function revealResearchLine() {
       const target = document.getElementById(location.hash.slice(1));
       const line = target?.closest('.line-group');
       if (!line?.closest('#cq-lines-svg')) return;
       // Keep both columns visible while the fragment still highlights its own link.
+      if (line === industry) {
+        // Let a same-page fragment's native smooth scroll start before centering.
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          if (target.matches(':target')) centerIndustry();
+        }));
+        return;
+      }
       if (line.id === 'group-methods') {
         requestAnimationFrame(() => {
           if (target.matches(':target')) {
@@ -1586,7 +1658,7 @@
     window.addEventListener('hashchange', revealResearchLine);
     document.addEventListener('DOMContentLoaded', revealResearchLine, {once: true});
     // On a fresh visit the browser may position the fragment after DOMContentLoaded.
-    if (document.getElementById(location.hash.slice(1))?.closest('#group-methods') &&
+    if (document.getElementById(location.hash.slice(1))?.closest('#group-methods, #group-industry') &&
         performance.getEntriesByType('navigation')[0]?.type === 'navigate') {
       window.addEventListener('load', revealResearchLine, {once: true});
     }
