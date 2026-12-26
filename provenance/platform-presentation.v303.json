@@ -1,0 +1,66 @@
+{
+  "schema_version": "303.0",
+  "presentation_id": "PLATFORM-F53-ROUTES-20261226-v303",
+  "publication_kind": "f53_routes",
+  "previous_presentation_commit": "4b1d2d8a942f36bd12c59645e356afa945bbcc0b",
+  "changed_html_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v302.json",
+    "sha256": "549c969e95bb89905466b94ae76a2a1984ad3d2697249dccbfcdf57956a70137",
+    "presentation_id": "PLATFORM-F53-LINE-20261226-v302"
+  },
+  "change_reason": "首页 F-53 四行双入口改为独立板块直达链接后，导航核验逐行比对正文、图号及锚点，同时保留旧入口、跨专题与重复目标检查。站点文件未改动。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "5ec20c671775a23e67b71c37b8df01b6e896bc9a32447c3ad00d2768bbecea8e",
+      "old_bytes": 23309,
+      "new_sha256": "6d9cb3947d4fa15feeeea2529a4364c78e14950e44678a0ba588e7c2a70349b3",
+      "new_bytes": 24438,
+      "edits": [
+        {
+          "old_offset": 9873,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "502d51729ccdad76c8a88263697a4b0f1c28af5e6d8835a489e8f757668532f9",
+      "old_bytes": 43925,
+      "new_sha256": "6908f4262ad7a0be2c897e35237a4389c58d402a1a79030f185f6ed7a86d5482",
+      "new_bytes": 44027,
+      "edits": [
+        {
+          "old_offset": 16305,
+          "replacement": 1
+        },
+        {
+          "old_offset": 38941,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "        if number == 'A04':\n            # The four chapters have independent URLs and retain publication figure numbers.\n            chapters = (\n                ('design', 'a04-design', 1),\n                ('application', 'a04-industrial-use', 3),\n                ('legacy', 'a04-science', 2),\n                ('perspective', 'a04-perspective', 4),\n            )\n            chips = [a for a in children if 'story-link' not in a.attrs.get('class', '').split()]\n            if len(chips) != 2 * len(chapters):\n                raise ValueError('F-53 requires four pairs of chapter and figure links')\n            for i, (name, section, figure) in enumerate(chapters):\n                chapter = f'topics/f53/{name}.html'\n                body, illustration = chips[2*i:2*i+2]\n                if (body.attrs['href'] != f'{chapter}#{section}'\n                        or illustration.attrs['href'] != f'{chapter}#a04-scheme{figure}'\n                        or illustration.text() != f'图 {figure}'):\n                    raise ValueError(f'F-53: {name} must link to its section and figure {figure}')\n                routes.add(chapter)\n"
+    },
+    {
+      "old": "",
+      "new": "import f53_routes_publication as f53_routes\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_routes, f53_routes.V302_ADDITIONS)"
+    }
+  ]
+}

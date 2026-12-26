@@ -200,6 +200,25 @@ def inspect_home_diagram(site, science, registry, major_entries):
         children = [a for a in links(group) if a is not entry]
         if not children or any(links(a) for a in links(group)):
             raise ValueError(number+' requires independent, non-nested subtopic links')
+        if number == 'A04':
+            # The four chapters have independent URLs and retain publication figure numbers.
+            chapters = (
+                ('design', 'a04-design', 1),
+                ('application', 'a04-industrial-use', 3),
+                ('legacy', 'a04-science', 2),
+                ('perspective', 'a04-perspective', 4),
+            )
+            chips = [a for a in children if 'story-link' not in a.attrs.get('class', '').split()]
+            if len(chips) != 2 * len(chapters):
+                raise ValueError('F-53 requires four pairs of chapter and figure links')
+            for i, (name, section, figure) in enumerate(chapters):
+                chapter = f'topics/f53/{name}.html'
+                body, illustration = chips[2*i:2*i+2]
+                if (body.attrs['href'] != f'{chapter}#{section}'
+                        or illustration.attrs['href'] != f'{chapter}#a04-scheme{figure}'
+                        or illustration.text() != f'图 {figure}'):
+                    raise ValueError(f'F-53: {name} must link to its section and figure {figure}')
+                routes.add(chapter)
         if number == 'A08':
             chips = [a for a in children if 'material-link' in a.attrs.get('class', '').split()]
             if [(a.text(), a.attrs['href']) for a in chips] != list(materials.items()):
