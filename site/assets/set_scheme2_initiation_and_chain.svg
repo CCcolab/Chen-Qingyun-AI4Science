@@ -1,0 +1,289 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 760" id="set-s2-svg" width="1120" height="760" role="img" aria-labelledby="set-s2-title set-s2-desc">
+  <title id="set-s2-title">转移一个电子以后，反应怎样继续？</title>
+  <desc id="set-s2-desc">第二板块主图（A、B、C 三区）：A 区并排展示金属、亲核试剂、氧化剂与光照四类引发；还原引发以 RF–I + e- 生成 RF• + I- 表示净过程，氧化引发的电子箭头从 RF–I 指向氧化剂并署 2001 回顾提出（[RF–I]•+ 碎裂产 RF• 与形式 I+），光照格标含氮给体供电子、光照激发。B 区左右独立绘出两条作者提出的传链循环：左为 1986 铜引发乙烯基三甲基硅烷经碘原子转移再生 RF•，右为 1986 苯硫酚钠经 [RF–SPh]•- 向 RF–I 电子转移再生 RF•，并仅在右侧标注 −40 ℃、240 min 对二硝基苯抑制对照（22.0% 对 0%）。C 区以相同视角左右对照二烯丙基醚形成的两个四氢呋喃五元环（O 为 1 位，3、4 位波线接支链）：左为 1988 年四醋酸铅产物 14（–CH2(CF2)4Cl 与 –CH2I，92.7%，顺∶反约 3∶1，虚线注夺碘据 2001 回顾），右为 1999 年连二亚硫酸钠产物 3be（–CH2(CF2)4H 与 –CH3，76%，顺∶反 2.3∶1，虚线注从 DMSO 取氢属一般解释）。</desc>
+
+  <defs>
+    <style>
+      #set-s2-svg .canvas { fill: #fffefa; }
+      #set-s2-svg .hdr-band { fill: #123f39; }
+      #set-s2-svg .hdr-title { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 22px; font-weight: 700; fill: #fffefa; letter-spacing: 0.4px; }
+      #set-s2-svg .hdr-sub { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #d5e6de; }
+
+      #set-s2-svg .panel { fill: #f4f8f4; stroke: #cfe0d4; stroke-width: 1.25; }
+      #set-s2-svg .panel-hero { fill: #f9f6ef; stroke: #d9cbb3; stroke-width: 1.3; }
+      #set-s2-svg .box-white { fill: #fffefa; stroke: #d6e3d8; stroke-width: 1.1; }
+      #set-s2-svg .box-gold { fill: #fffefa; stroke: #dfc9aa; stroke-width: 1.2; }
+      #set-s2-svg .pill-teal { fill: #eaf4ef; stroke: #b8d5ca; stroke-width: 1; }
+      #set-s2-svg .pill-gold { fill: #fcf4e7; stroke: #dfc9aa; stroke-width: 1; }
+      #set-s2-svg .pill-red { fill: #fdf1ef; stroke: #e3bdb6; stroke-width: 1; }
+      #set-s2-svg .pill-neutral { fill: #eef0ec; stroke: #cfd4ce; stroke-width: 1; }
+
+      #set-s2-svg .accent-teal { fill: #176e62; }
+      #set-s2-svg .accent-gold { fill: #aa7545; }
+      #set-s2-svg .badge-teal { fill: #176e62; }
+      #set-s2-svg .badge-gold { fill: #aa7545; }
+      #set-s2-svg .badge-txt { font-family: Verdana, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #fffefa; }
+
+      #set-s2-svg .sec-title { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 15.5px; font-weight: 700; fill: #123f39; }
+      #set-s2-svg .sub-head { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 700; fill: #135c55; }
+      #set-s2-svg .sub-head-gold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 700; fill: #8b5626; }
+
+      #set-s2-svg .chem-md { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #183632; }
+      #set-s2-svg .chem-sm { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 11.8px; font-weight: 700; fill: #183632; }
+      #set-s2-svg .chem-xs { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 10.8px; font-weight: 700; fill: #183632; }
+      #set-s2-svg .pos-lbl { font-family: Verdana, Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #3b5c77; }
+      #set-s2-svg .c-rf { fill: #135c55; }
+      #set-s2-svg .c-cl { fill: #9c6228; }
+      #set-s2-svg .c-ox { fill: #a13426; }
+
+      #set-s2-svg .body { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; fill: #2b4541; }
+      #set-s2-svg .body-b { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; font-weight: 700; fill: #123f39; }
+      #set-s2-svg .body-t { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; font-weight: 700; fill: #135c55; }
+      #set-s2-svg .body-g { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; font-weight: 700; fill: #8b5626; }
+      #set-s2-svg .body-r { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; font-weight: 700; fill: #a13426; }
+      #set-s2-svg .note { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11px; fill: #4a635f; }
+      #set-s2-svg .foot { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11px; fill: #4e6662; }
+    </style>
+
+    <marker id="s2-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#176e62"/>
+    </marker>
+    <marker id="s2-arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#aa7545"/>
+    </marker>
+    <marker id="s2-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#a13426"/>
+    </marker>
+
+    <clipPath id="s2-clip-a"><rect x="22" y="74" width="1076" height="154" rx="10"/></clipPath>
+    <clipPath id="s2-clip-b"><rect x="22" y="236" width="1076" height="248" rx="10"/></clipPath>
+    <clipPath id="s2-clip-c"><rect x="22" y="492" width="1076" height="242" rx="10"/></clipPath>
+  </defs>
+
+  <!-- Canvas & Header -->
+  <rect class="canvas" x="0" y="0" width="1120" height="760"/>
+  <rect class="hdr-band" x="0" y="0" width="1120" height="66"/>
+  <rect x="0" y="63" width="1120" height="3" fill="#aa7545"/>
+  <text class="hdr-title" x="560" y="33" text-anchor="middle">转移一个电子以后，反应怎样继续？</text>
+  <text class="hdr-sub" x="560" y="54" text-anchor="middle">四类引发的电子流向 · 两种传链再生路径 · 二烯丙基醚五元环实验对照（实线＝实测结果，虚线＝作者机理解释）</text>
+
+  <!-- =========================================================
+       PANEL A (~154 px): FOUR INITIATION MODES
+       ========================================================= -->
+  <rect class="panel" x="22" y="74" width="1076" height="154" rx="10"/>
+  <rect class="accent-teal" x="22" y="74" width="5" height="154" clip-path="url(#s2-clip-a)"/>
+  <rect class="badge-teal" x="38" y="83" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="99" text-anchor="middle">A</text>
+  <text class="sec-title" x="70" y="100">四类引发：第一颗氟烷基自由基（R<tspan dy="2.5" font-size="11">F</tspan><tspan dy="-2.5">•）怎样产生？</tspan></text>
+  <text class="note" x="1082" y="99" text-anchor="end">电子转移均标 e⁻ 方向与提出归属；钯对照与光络合物另见网页两表</text>
+
+  <!-- Card 1: Metal initiation -->
+  <rect class="box-white" x="38" y="112" width="250" height="106" rx="8"/>
+  <rect class="pill-teal" x="48" y="120" width="118" height="20" rx="10"/>
+  <text class="body-t" x="107" y="134" text-anchor="middle" style="font-size:11.2px;">① 金属引发（还原）</text>
+  <text class="note" x="278" y="134" text-anchor="end">Cu、Mg、Pd(0) 等</text>
+  <!-- e- arrow INTO RF-I -->
+  <text class="body-b" x="62" y="160" text-anchor="middle">金属</text>
+  <line x1="82" y1="156" x2="144" y2="156" stroke="#176e62" stroke-width="1.8" stroke-dasharray="4 2.5" marker-end="url(#s2-arr-teal)"/>
+  <text class="chem-xs c-rf" x="113" y="151" text-anchor="middle">e⁻</text>
+  <text class="chem-sm c-rf" x="172" y="160" text-anchor="middle">R<tspan dy="2" font-size="8.5">F</tspan><tspan dy="-2">–I</tspan></text>
+  <text class="note" x="206" y="160" text-anchor="start">（提出）</text>
+  <rect class="pill-neutral" x="48" y="172" width="230" height="36" rx="6"/>
+  <text class="chem-xs" x="163" y="188" text-anchor="middle">R<tspan dy="2" font-size="8">F</tspan><tspan dy="-2">–I ＋ e⁻ → R</tspan><tspan dy="2" font-size="8">F</tspan><tspan dy="-2">• ＋ I⁻</tspan></text>
+  <text class="note" x="163" y="203" text-anchor="middle">还原断键净过程（不含预制稳态配合物）</text>
+
+  <!-- Card 2: Nucleophile initiation -->
+  <rect class="box-white" x="298" y="112" width="250" height="106" rx="8"/>
+  <rect class="pill-teal" x="308" y="120" width="134" height="20" rx="10"/>
+  <text class="body-t" x="375" y="134" text-anchor="middle" style="font-size:11.2px;">② 亲核试剂引发（还原）</text>
+  <text class="note" x="538" y="134" text-anchor="end">PhS⁻ 等</text>
+  <!-- e- arrow INTO RF-I -->
+  <text class="chem-xs" x="328" y="160" text-anchor="middle">Nu⁻</text>
+  <line x1="348" y1="156" x2="410" y2="156" stroke="#176e62" stroke-width="1.8" stroke-dasharray="4 2.5" marker-end="url(#s2-arr-teal)"/>
+  <text class="chem-xs c-rf" x="379" y="151" text-anchor="middle">e⁻</text>
+  <text class="chem-sm c-rf" x="438" y="160" text-anchor="middle">R<tspan dy="2" font-size="8.5">F</tspan><tspan dy="-2">–I</tspan></text>
+  <text class="note" x="472" y="160" text-anchor="start">（提出）</text>
+  <rect class="pill-neutral" x="308" y="172" width="230" height="36" rx="6"/>
+  <text class="chem-xs" x="423" y="188" text-anchor="middle">R<tspan dy="2" font-size="8">F</tspan><tspan dy="-2">–I ＋ e⁻ → R</tspan><tspan dy="2" font-size="8">F</tspan><tspan dy="-2">• ＋ I⁻</tspan></text>
+  <text class="note" x="423" y="203" text-anchor="middle">避开全氟碳背面常规 S<tspan dy="1.5" font-size="8">N</tspan><tspan dy="-1.5">2 困难</tspan></text>
+
+  <!-- Card 3: Oxidant initiation (REVERSED e- arrow!) -->
+  <rect class="box-gold" x="558" y="112" width="268" height="106" rx="8"/>
+  <rect class="pill-red" x="568" y="120" width="144" height="20" rx="10"/>
+  <text class="body-r" x="640" y="134" text-anchor="middle" style="font-size:11.2px;">③ 氧化剂引发（失电子）</text>
+  <text class="note" x="816" y="134" text-anchor="end">2001 回顾提出</text>
+  <!-- REVERSED e- arrow: FROM RF-I TO Oxidant! -->
+  <text class="chem-sm c-ox" x="596" y="160" text-anchor="middle">R<tspan dy="2" font-size="8.5">F</tspan><tspan dy="-2">–I</tspan></text>
+  <line x1="622" y1="156" x2="692" y2="156" stroke="#a13426" stroke-width="2" stroke-dasharray="4 2.5" marker-end="url(#s2-arr-red)"/>
+  <text class="chem-xs c-ox" x="657" y="150" text-anchor="middle">e⁻（反向）</text>
+  <text class="body-r" x="756" y="160" text-anchor="middle">Pb(OAc)<tspan dy="2" font-size="8.5">4</tspan><tspan dy="-2"> / PbO</tspan><tspan dy="2" font-size="8.5">2</tspan></text>
+  <rect class="pill-gold" x="568" y="172" width="248" height="36" rx="6"/>
+  <text class="chem-xs" x="692" y="188" text-anchor="middle">[R<tspan dy="2" font-size="8">F</tspan><tspan dy="-2">–I]•⁺ → R</tspan><tspan dy="2" font-size="8">F</tspan><tspan dy="-2">• ＋ 形式 I⁺</tspan></text>
+  <text class="note" x="692" y="203" text-anchor="middle">可能经自由基阳离子碎裂（I⁺ 仅作形式表示）</text>
+
+  <!-- Card 4: Photo-initiation -->
+  <rect class="box-white" x="836" y="112" width="246" height="106" rx="8"/>
+  <rect class="pill-teal" x="846" y="120" width="114" height="20" rx="10"/>
+  <text class="body-t" x="903" y="134" text-anchor="middle" style="font-size:11.2px;">④ 光照引发（hν）</text>
+  <text class="note" x="1072" y="134" text-anchor="end">1992–1993</text>
+  <!-- Donor + RF-I photoinduced SET -->
+  <text class="body-b" x="876" y="160" text-anchor="middle">含氮给体</text>
+  <line x1="910" y1="156" x2="984" y2="156" stroke="#176e62" stroke-width="1.8" stroke-dasharray="4 2.5" marker-end="url(#s2-arr-teal)"/>
+  <text class="chem-xs c-rf" x="947" y="150" text-anchor="middle">hν · e⁻</text>
+  <text class="chem-sm c-rf" x="1014" y="160" text-anchor="middle">R<tspan dy="2" font-size="8.5">F</tspan><tspan dy="-2">–I</tspan></text>
+  <text class="note" x="1056" y="160" text-anchor="middle">提出</text>
+  <rect class="pill-neutral" x="846" y="172" width="226" height="36" rx="6"/>
+  <text class="body-b" x="959" y="188" text-anchor="middle" style="font-size:11.3px;">含氮给体供电子，光照激发</text>
+  <text class="note" x="959" y="203" text-anchor="middle">EPR 曾检出给体自由基阳离子 TMPD•⁺</text>
+
+  <!-- =========================================================
+       PANEL B (~248 px): TWO INDEPENDENT CHAIN PROPAGATION CYCLES
+       ========================================================= -->
+  <rect class="panel-hero" x="22" y="236" width="1076" height="248" rx="10"/>
+  <rect class="accent-gold" x="22" y="236" width="5" height="248" clip-path="url(#s2-clip-b)"/>
+  <rect class="badge-gold" x="38" y="245" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="261" text-anchor="middle">B</text>
+  <text class="sec-title" x="70" y="262">两条彼此独立的传链路径（均标“作者提出”）：下一颗 R<tspan dy="2.5" font-size="11">F</tspan><tspan dy="-2.5">• 从何而来？</tspan></text>
+  <text class="note" x="1082" y="261" text-anchor="end">左：碘原子转移传链　·　右：单电子转移传链（S<tspan dy="1.5" font-size="8.5">RN</tspan><tspan dy="-1.5">1）</tspan></text>
+
+  <!-- LEFT CYCLE: 1986 Cu / Vinyltrimethylsilane (Iodine-Atom Transfer) -->
+  <rect class="box-white" x="38" y="274" width="510" height="200" rx="8"/>
+  <rect class="pill-teal" x="50" y="284" width="222" height="22" rx="11"/>
+  <text class="body-t" x="161" y="299" text-anchor="middle" style="font-size:11.5px;">1986 铜引发 · 乙烯基三甲基硅烷</text>
+  <text class="note" x="536" y="299" text-anchor="end">《化学学报》第 IV 篇（作者提出）</text>
+
+  <!-- Cycle nodes (Left) -->
+  <!-- Node 1: RF• at (106, 344) -->
+  <rect class="pill-teal" x="62" y="328" width="76" height="30" rx="15"/>
+  <text class="chem-md c-rf" x="100" y="348" text-anchor="middle">R<tspan dy="2.5" font-size="9">F</tspan><tspan dy="-2.5">•</tspan></text>
+
+  <!-- Top dashed arrow: RF• + CH2=CHSiMe3 -> RFCH2-CH•-SiMe3 -->
+  <line x1="142" y1="343" x2="310" y2="343" stroke="#176e62" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#s2-arr-teal)"/>
+  <text class="chem-xs" x="226" y="335" text-anchor="middle">＋ CH<tspan dy="2" font-size="8">2</tspan><tspan dy="-2">=CHSiMe</tspan><tspan dy="2" font-size="8">3</tspan></text>
+  <text class="note" x="226" y="359" text-anchor="middle">自由基加成（虚线）</text>
+
+  <!-- Node 2: RFCH2-CH•-SiMe3 at (424, 343) -->
+  <rect class="box-white" x="316" y="328" width="214" height="30" rx="8" style="stroke:#176e62;"/>
+  <text class="chem-sm" x="423" y="348" text-anchor="middle">R<tspan dy="2" font-size="8.5">F</tspan><tspan dy="-2">CH</tspan><tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">–ĊH–SiMe</tspan><tspan dy="2" font-size="8.5">3</tspan></text>
+
+  <!-- Return cycle arrow along bottom: Carbon radical + RF-I via I-atom transfer regenerates RF radical + Product -->
+  <path d="M 423 358 L 423 414 L 100 414 L 100 364" fill="none" stroke="#aa7545" stroke-width="2.1" stroke-dasharray="5 3" marker-end="url(#s2-arr-gold)"/>
+  <rect class="pill-gold" x="142" y="401" width="218" height="24" rx="12"/>
+  <text class="body-g" x="251" y="417" text-anchor="middle" style="font-size:11.6px;">＋ 另一分子 R<tspan dy="2" font-size="8">F</tspan><tspan dy="-2">–I · 碘原子转移</tspan></text>
+
+  <!-- Branch out to observed product (solid arrow!) -->
+  <line x1="386" y1="414" x2="386" y2="440" stroke="#183632" stroke-width="1.8" marker-end="url(#s2-arr-teal)"/>
+  <rect class="pill-neutral" x="150" y="440" width="378" height="26" rx="6"/>
+  <text class="body-b" x="339" y="457" text-anchor="middle" style="font-size:11.5px;">产物：<tspan class="chem-xs" style="fill:#135c55;">R<tspan dy="1.5" font-size="8">F</tspan><tspan dy="-1.5">CH</tspan><tspan dy="1.5" font-size="8">2</tspan><tspan dy="-1.5">CH(I)SiMe</tspan><tspan dy="1.5" font-size="8">3</tspan></tspan>（保留可继续转化的 C–I 键）</text>
+  <text class="note" x="52" y="457">再生 R<tspan dy="1.5" font-size="8">F</tspan><tspan dy="-1.5">• 循环</tspan></text>
+
+  <!-- RIGHT CYCLE: 1986 PhSNa (SET chain propagation + -40 C control ONLY here!) -->
+  <rect class="box-white" x="564" y="274" width="518" height="200" rx="8"/>
+  <rect class="pill-gold" x="576" y="284" width="186" height="22" rx="11"/>
+  <text class="body-g" x="669" y="299" text-anchor="middle" style="font-size:11.5px;">1986 亲核试剂 · 苯硫酚钠</text>
+  <text class="note" x="1070" y="299" text-anchor="end">《有机化学》6: 113–114（作者提出）</text>
+
+  <!-- Node 1: RF• at (626, 343) -->
+  <rect class="pill-teal" x="588" y="328" width="76" height="30" rx="15"/>
+  <text class="chem-md c-rf" x="626" y="348" text-anchor="middle">R<tspan dy="2.5" font-size="9">F</tspan><tspan dy="-2.5">•</tspan></text>
+
+  <!-- Top dashed arrow: RF• + PhS- -> [RF-SPh]•- -->
+  <line x1="668" y1="343" x2="808" y2="343" stroke="#176e62" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#s2-arr-teal)"/>
+  <text class="chem-xs" x="738" y="335" text-anchor="middle">＋ PhS⁻</text>
+  <text class="note" x="738" y="359" text-anchor="middle">成键得自由基阴离子</text>
+
+  <!-- Node 2: [RF-SPh]•- -->
+  <rect class="box-gold" x="814" y="328" width="128" height="30" rx="8"/>
+  <text class="chem-sm c-cl" x="878" y="348" text-anchor="middle">[R<tspan dy="2" font-size="8.5">F</tspan><tspan dy="-2">–SPh]•⁻</tspan></text>
+
+  <!-- EXPLICIT e- arrow FROM [RF-SPh]•- TO RF-I! -->
+  <line x1="946" y1="343" x2="1008" y2="343" stroke="#a13426" stroke-width="2" stroke-dasharray="4 2.5" marker-end="url(#s2-arr-red)"/>
+  <text class="chem-xs c-ox" x="977" y="336" text-anchor="middle">e⁻</text>
+  <rect class="pill-teal" x="1014" y="328" width="56" height="30" rx="8"/>
+  <text class="chem-sm c-rf" x="1042" y="348" text-anchor="middle">R<tspan dy="2" font-size="8.5">F</tspan><tspan dy="-2">–I</tspan></text>
+
+  <!-- Return cycle arrow back to RF• + products RF-SPh + I- -->
+  <path d="M 1042 358 L 1042 406 L 626 406 L 626 364" fill="none" stroke="#a13426" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#s2-arr-red)"/>
+  <rect class="pill-red" x="688" y="393" width="292" height="24" rx="12"/>
+  <text class="body-r" x="834" y="409" text-anchor="middle" style="font-size:11.4px;">电子转移：生成 R<tspan dy="1.5" font-size="8">F</tspan><tspan dy="-1.5">–SPh ＋ I⁻，同时再生 R</tspan><tspan dy="1.5" font-size="8">F</tspan><tspan dy="-1.5">•</tspan></text>
+
+  <!-- Low-temp p-DNB control ONLY on right side -->
+  <rect class="pill-neutral" x="576" y="426" width="494" height="40" rx="6"/>
+  <text class="body-b" x="588" y="443" style="font-size:11.3px;">同温抑制对照（Cl(CF<tspan dy="1.5" font-size="8">2</tspan><tspan dy="-1.5">)</tspan><tspan dy="1.5" font-size="8">4</tspan><tspan dy="-1.5">I 与 PhSNa 各 25 mmol，DMF，−40 ℃、240 min）：</tspan></text>
+  <text class="body" x="588" y="460" style="font-size:11.3px;">未加对二硝基苯 → 硫醚 2c 产率 <tspan font-weight="700" fill="#135c55">22.0%</tspan>；加 25 mmol 对二硝基苯 → <tspan font-weight="700" fill="#a13426">0%</tspan>。</text>
+
+  <!-- =========================================================
+       PANEL C (~242 px): WHAT IS NEXT TO THE FIVE-MEMBERED RING?
+       ========================================================= -->
+  <rect class="panel" x="22" y="492" width="1076" height="242" rx="10"/>
+  <rect class="accent-teal" x="22" y="492" width="5" height="242" clip-path="url(#s2-clip-c)"/>
+  <rect class="badge-teal" x="38" y="501" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="517" text-anchor="middle">C</text>
+  <text class="sec-title" x="70" y="518">五元环旁多了什么？两个独立实验中的二烯丙基醚关环对照</text>
+  <text class="note" x="1082" y="517" text-anchor="end">共用骨架：<tspan class="chem-xs" style="fill:#123f39;">CH₂=CH–CH₂–O–CH₂–CH=CH₂</tspan>（THF 环 O 为 1 位，波线表顺反混合）</text>
+
+  <!-- LEFT EXPERIMENT: 1988 Pb(OAc)4 -> Compound 14 (-CH2(CF2)4Cl and -CH2I) -->
+  <rect class="box-white" x="38" y="530" width="510" height="194" rx="8"/>
+  <rect class="pill-gold" x="50" y="539" width="248" height="22" rx="11"/>
+  <text class="body-g" x="174" y="554" text-anchor="middle" style="font-size:11.5px;">1988 年 Pb(OAc)<tspan dy="2" font-size="8.5">4</tspan><tspan dy="-2"> 例 · Cl(CF</tspan><tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">)</tspan><tspan dy="2" font-size="8.5">4</tspan><tspan dy="-2">I → 产物 14</tspan></text>
+  <text class="body-g" x="536" y="554" text-anchor="end">产率 92.7%，顺∶反约 3∶1</text>
+
+  <!-- Identical perspective THF ring (center at 286, 614): O at top (0,-26)=1, C2(26,-8), C3(16,22), C4(-16,22), C5(-26,-8) -->
+  <g transform="translate(286, 612)" aria-label="1988年四氢呋喃产物14，O为1位，3、4位波线接支链">
+    <!-- Pentagon sides stopping short of O at (0,-26) -->
+    <polyline points="-10,-19 -26,-8 -16,22 16,22 26,-8 10,-19" fill="none" stroke="#183632" stroke-width="2" stroke-linejoin="round"/>
+    <text class="chem-md" x="0" y="-19" text-anchor="middle">O</text>
+    <text class="pos-lbl" x="0" y="-34" text-anchor="middle">1</text>
+    <text class="pos-lbl" x="-11" y="13" text-anchor="middle">4</text>
+    <text class="pos-lbl" x="11" y="13" text-anchor="middle">3</text>
+
+    <!-- Wavy bond from C4 (-16,22) going left-down to -CH2(CF2)4Cl -->
+    <path d="M -16 22 Q -23 28 -28 24 T -40 28 T -52 32" fill="none" stroke="#135c55" stroke-width="2.2" stroke-linecap="round"/>
+    <text class="chem-sm c-rf" x="-58" y="36" text-anchor="end">Cl(CF<tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">)</tspan><tspan dy="2" font-size="8.5">4</tspan><tspan dy="-2">CH</tspan><tspan dy="2" font-size="8.5">2</tspan></text>
+
+    <!-- Wavy bond from C3 (16,22) going right-down to -CH2I -->
+    <path d="M 16 22 Q 23 28 28 24 T 40 28 T 52 32" fill="none" stroke="#a13426" stroke-width="2.4" stroke-linecap="round"/>
+    <rect class="pill-red" x="56" y="19" width="66" height="25" rx="6"/>
+    <text class="chem-sm c-ox" x="89" y="36" text-anchor="middle">–CH<tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">I</tspan></text>
+    <text class="note" x="89" y="56" text-anchor="middle" style="fill:#a13426; font-weight:700;">实测环旁保留碘</text>
+  </g>
+
+  <!-- Dashed mechanistic note at bottom of left card -->
+  <rect x="50" y="676" width="486" height="38" rx="6" fill="#fcfaf5" stroke="#dfc9aa" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text class="body-g" x="62" y="693" style="font-size:11.2px;">虚线机理解释（非实测轨迹）：环化后碳自由基夺碘（据 2001 年回顾的解释）。</text>
+  <text class="note" x="62" y="708">注：1988 年《化学学报》原刊第 302 页注明具体过程待研究；转化率 100%（4 h）。</text>
+
+  <!-- RIGHT EXPERIMENT: 1999 Na2S2O4 -> Compound 3be (-CH2(CF2)4H and -CH3) -->
+  <rect class="box-white" x="564" y="530" width="518" height="194" rx="8"/>
+  <rect class="pill-teal" x="576" y="539" width="248" height="22" rx="11"/>
+  <text class="body-t" x="700" y="554" text-anchor="middle" style="font-size:11.5px;">1999 年 Na<tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">S</tspan><tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">O</tspan><tspan dy="2" font-size="8.5">4</tspan><tspan dy="-2"> 例 · H(CF</tspan><tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">)</tspan><tspan dy="2" font-size="8.5">4</tspan><tspan dy="-2">Cl → 3be</tspan></text>
+  <text class="body-t" x="1070" y="554" text-anchor="end">分离收率 76%，顺∶反 2.3∶1</text>
+
+  <!-- Identical perspective THF ring (center at 822, 612) -->
+  <g transform="translate(822, 612)" aria-label="1999年四氢呋喃产物3be，O为1位，3、4位波线接支链">
+    <polyline points="-10,-19 -26,-8 -16,22 16,22 26,-8 10,-19" fill="none" stroke="#183632" stroke-width="2" stroke-linejoin="round"/>
+    <text class="chem-md" x="0" y="-19" text-anchor="middle">O</text>
+    <text class="pos-lbl" x="0" y="-34" text-anchor="middle">1</text>
+    <text class="pos-lbl" x="-11" y="13" text-anchor="middle">4</text>
+    <text class="pos-lbl" x="11" y="13" text-anchor="middle">3</text>
+
+    <!-- Wavy bond from C4 to -CH2(CF2)4H -->
+    <path d="M -16 22 Q -23 28 -28 24 T -40 28 T -52 32" fill="none" stroke="#135c55" stroke-width="2.2" stroke-linecap="round"/>
+    <text class="chem-sm c-rf" x="-58" y="36" text-anchor="end">H(CF<tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">)</tspan><tspan dy="2" font-size="8.5">4</tspan><tspan dy="-2">CH</tspan><tspan dy="2" font-size="8.5">2</tspan></text>
+    <text class="note" x="-126" y="55" text-anchor="middle">末端 –CF₂H 随原料带入</text>
+
+    <!-- Wavy bond from C3 to -CH3 -->
+    <path d="M 16 22 Q 23 28 28 24 T 40 28 T 52 32" fill="none" stroke="#176e62" stroke-width="2.4" stroke-linecap="round"/>
+    <rect class="pill-teal" x="56" y="19" width="66" height="25" rx="6"/>
+    <text class="chem-sm c-rf" x="89" y="36" text-anchor="middle">–CH<tspan dy="2" font-size="8.5">3</tspan></text>
+    <text class="note" x="89" y="56" text-anchor="middle" style="fill:#135c55; font-weight:700;">新补的 H 在环旁甲基</text>
+  </g>
+
+  <!-- Dashed mechanistic note at bottom of right card -->
+  <rect x="576" y="676" width="494" height="38" rx="6" fill="#f7fbf9" stroke="#b8d5ca" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text class="body-t" x="588" y="693" style="font-size:11.2px;">虚线机理解释：“从 DMSO 取氢”属 1999 原刊图式 10 的一般解释，</text>
+  <text class="note" x="588" y="708">并非针对 3be 的同位素示踪实证；实验条件 70 ℃、6 h（表 1 第 7 项）。</text>
+
+  <!-- Footer -->
+  <text class="foot" x="24" y="750">依据：《化学学报》1986, 44(3): 265–268；《有机化学》1986, 6(2): 113–114；《化学学报》1988, 46(3): 301–303；J. Org. Chem. 1999, 64: 4777；《有机化学》2001, 21(11): 805–809。钯对照及光络合物见网页表一、表二。</text>
+</svg>

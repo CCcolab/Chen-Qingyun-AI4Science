@@ -1,0 +1,372 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 760" id="set-s4-svg" width="1120" height="760" role="img" aria-labelledby="set-s4-title set-s4-desc">
+  <title id="set-s4-title">一条四碳链，怎样两次接上同一个苯环？</title>
+  <desc id="set-s4-desc">第三板块关环详图：A 区展示 Cl–CF2–CF2–CF2–CF2–I 的四个 CF2（自左至右标 d、c、b、a，由原碘端向原氯端为 a、b、c、d）及原氯端、原碘端下括线，右侧单列 1984 年第 I 篇 2a（DMF 77%，氯端保留）作历史参照且不与 2006 路线连箭头。B 区展示 2006 年对苯二胺 1a 与试剂 2 经 Na2S2O4、NaHCO3 先在 20 ℃ 3 h 由碘端接 2 位得 3a（47%），再于 DMSO 100 ℃ 由氯端接 3 位闭环得稠合全氟六元环 4a（第二步 85%，保留芳香苯环与双 NH2，新环无 N 或 O），另绘独立一锅法箭头标 20%。C 区左侧仅在关环结构上标 a/d 与 b/c 等价对称面，右侧用独立中性色框列 282 MHz CDCl3 CFCl3 外标高场为正的 19F NMR 读数（3a 四组各 2F 变为 4a 两组各 4F）、芳氢 3H 变 2H 及质谱 m/z 342、344 变 306，不将未归属 δ 值绑定至特定碳。</desc>
+
+  <defs>
+    <style>
+      #set-s4-svg .canvas { fill: #fffefa; }
+      #set-s4-svg .hdr-band { fill: #123f39; }
+      #set-s4-svg .hdr-title { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 22px; font-weight: 700; fill: #fffefa; letter-spacing: 0.4px; }
+      #set-s4-svg .hdr-sub { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #d5e6de; }
+      #set-s4-svg .hdr-sub-gold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 600; fill: #f4d8b3; }
+
+      #set-s4-svg .panel { fill: #f4f8f4; stroke: #cfe0d4; stroke-width: 1.25; }
+      #set-s4-svg .panel-hero { fill: #f9f6ef; stroke: #d9cbb3; stroke-width: 1.3; }
+      #set-s4-svg .box-white { fill: #fffefa; stroke: #d6e3d8; stroke-width: 1.1; }
+      #set-s4-svg .box-gold { fill: #fffefa; stroke: #dfc9aa; stroke-width: 1.15; }
+      #set-s4-svg .box-neutral { fill: #f7f7f4; stroke: #d3d7d2; stroke-width: 1.2; }
+      #set-s4-svg .pill-teal { fill: #eaf4ef; stroke: #b8d5ca; stroke-width: 1; }
+      #set-s4-svg .pill-gold { fill: #fcf4e7; stroke: #dfc9aa; stroke-width: 1; }
+      #set-s4-svg .pill-neutral { fill: #eef0ec; stroke: #cfd4ce; stroke-width: 1; }
+
+      #set-s4-svg .accent-teal { fill: #176e62; }
+      #set-s4-svg .accent-gold { fill: #aa7545; }
+      #set-s4-svg .badge-teal { fill: #176e62; }
+      #set-s4-svg .badge-gold { fill: #aa7545; }
+      #set-s4-svg .badge-txt { font-family: Verdana, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #fffefa; }
+
+      #set-s4-svg .sec-title { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 16px; font-weight: 700; fill: #123f39; }
+      #set-s4-svg .sub-head { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13.5px; font-weight: 700; fill: #135c55; }
+      #set-s4-svg .sub-head-gold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13.5px; font-weight: 700; fill: #8b5626; }
+      #set-s4-svg .sub-head-neu { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13.5px; font-weight: 700; fill: #2c3e3b; }
+
+      #set-s4-svg .chem-xl { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #183632; }
+      #set-s4-svg .chem-md { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #183632; }
+      #set-s4-svg .chem-sm { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #183632; }
+      #set-s4-svg .chem-xs { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #183632; }
+      #set-s4-svg .pos-lbl { font-family: Verdana, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #3b5c77; }
+      #set-s4-svg .c-iod { fill: #135c55; }
+      #set-s4-svg .c-cl { fill: #9c6228; }
+      #set-s4-svg .c-sf { fill: #3b5c77; }
+
+      #set-s4-svg .body { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12.5px; fill: #2b4541; }
+      #set-s4-svg .body-b { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12.5px; font-weight: 700; fill: #123f39; }
+      #set-s4-svg .body-t { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12.5px; font-weight: 700; fill: #135c55; }
+      #set-s4-svg .body-g { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12.5px; font-weight: 700; fill: #8b5626; }
+      #set-s4-svg .note { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; fill: #4a635f; }
+      #set-s4-svg .note-neu { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; fill: #374745; }
+      #set-s4-svg .foot { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.5px; fill: #4e6662; }
+    </style>
+
+    <marker id="s4-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#176e62"/>
+    </marker>
+    <marker id="s4-arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#aa7545"/>
+    </marker>
+    <marker id="s4-arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4f6b66"/>
+    </marker>
+
+    <clipPath id="s4-clip-a"><rect x="22" y="78" width="1076" height="146" rx="10"/></clipPath>
+    <clipPath id="s4-clip-b"><rect x="22" y="236" width="1076" height="278" rx="10"/></clipPath>
+    <clipPath id="s4-clip-c"><rect x="22" y="526" width="1076" height="200" rx="10"/></clipPath>
+  </defs>
+
+  <!-- Canvas & Deep-Teal Header (sides >160 px clear) -->
+  <rect class="canvas" x="0" y="0" width="1120" height="760"/>
+  <rect class="hdr-band" x="0" y="0" width="1120" height="66"/>
+  <rect x="0" y="63" width="1120" height="3" fill="#aa7545"/>
+  <text class="hdr-title" x="560" y="33" text-anchor="middle">一条四碳链，怎样两次接上同一个苯环？</text>
+  <text class="hdr-sub" x="560" y="54" text-anchor="middle">2006 年对苯二胺与 <tspan class="hdr-sub-gold">Cl–(CF₂)₄–I</tspan> 的两次成键关环、结构对称性变化与 ¹⁹F NMR 证据</text>
+
+  <!-- =========================================================
+       PANEL A: BIFUNCTIONAL C4 CHAIN + 1984 REFERENCE
+       ========================================================= -->
+  <rect class="panel" x="22" y="78" width="1076" height="146" rx="10"/>
+  <rect class="accent-teal" x="22" y="78" width="5" height="146" clip-path="url(#s4-clip-a)"/>
+  <rect class="badge-teal" x="38" y="88" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="104" text-anchor="middle">A</text>
+  <text class="sec-title" x="70" y="105">同一条四碳链的两个端点：由原碘端向原氯端依次标记 a、b、c、d</text>
+  <text class="note" x="1082" y="104" text-anchor="end">图例：<tspan font-weight="700" fill="#135c55">深青＋括线＝原碘端（a）</tspan>　<tspan font-weight="700" fill="#9c6228">棕金＋括线＝原氯端（d）</tspan></text>
+
+  <!-- Left box: Cl-CF2(d)-CF2(c)-CF2(b)-CF2(a)-I -->
+  <rect class="box-white" x="38" y="116" width="594" height="96" rx="8"/>
+  <rect class="pill-teal" x="50" y="126" width="96" height="22" rx="11"/>
+  <text class="body-t" x="98" y="141" text-anchor="middle" style="font-size:11.5px;">2006 试剂 2</text>
+
+  <!-- Explicit centered carbon positions: d=234, c=314, b=394, a=474 -->
+  <text class="pos-lbl c-cl" x="234" y="142" text-anchor="middle">d</text>
+  <text class="pos-lbl" x="314" y="142" text-anchor="middle">c</text>
+  <text class="pos-lbl" x="394" y="142" text-anchor="middle">b</text>
+  <text class="pos-lbl c-iod" x="474" y="142" text-anchor="middle">a</text>
+
+  <text class="chem-xl c-cl" x="168" y="170" text-anchor="middle">Cl</text>
+  <text class="chem-xl" x="196" y="170" text-anchor="middle">–</text>
+  <text class="chem-xl c-cl" x="234" y="170" text-anchor="middle">CF<tspan dy="3.5" font-size="12.5">2</tspan></text>
+  <text class="chem-xl" x="274" y="170" text-anchor="middle">–</text>
+  <text class="chem-xl" x="314" y="170" text-anchor="middle">CF<tspan dy="3.5" font-size="12.5">2</tspan></text>
+  <text class="chem-xl" x="354" y="170" text-anchor="middle">–</text>
+  <text class="chem-xl" x="394" y="170" text-anchor="middle">CF<tspan dy="3.5" font-size="12.5">2</tspan></text>
+  <text class="chem-xl" x="434" y="170" text-anchor="middle">–</text>
+  <text class="chem-xl c-iod" x="474" y="170" text-anchor="middle">CF<tspan dy="3.5" font-size="12.5">2</tspan></text>
+  <text class="chem-xl" x="514" y="170" text-anchor="middle">–</text>
+  <text class="chem-xl c-iod" x="536" y="170" text-anchor="middle">I</text>
+
+  <!-- Exact centered under-brackets strictly under d-CF2 and a-CF2 -->
+  <path d="M 212 178 L 212 185 L 256 185 L 256 178" fill="none" stroke="#9c6228" stroke-width="2.2"/>
+  <text class="body-g" x="234" y="203" text-anchor="middle" style="font-size:11.8px;">原氯端（d 位）</text>
+
+  <path d="M 452 178 L 452 185 L 496 185 L 496 178" fill="none" stroke="#135c55" stroke-width="2.2"/>
+  <text class="body-t" x="474" y="203" text-anchor="middle" style="font-size:11.8px;">原碘端（a 位）</text>
+
+  <!-- Right box: 1984 2a historical reminder (NO reaction arrow to 2006!) -->
+  <rect class="box-gold" x="646" y="116" width="436" height="96" rx="8"/>
+  <text class="sub-head-gold" x="660" y="136">1984 年第 I 篇参照（2a，DMF 中 77%）：氯端曾被保留</text>
+
+  <!-- Mini benzene + flipped chain a-b-c-d-Cl -->
+  <g transform="translate(692, 174)" aria-label="1984年2a结构">
+    <polygon points="18,0 9,15.6 -9,15.6 -18,0 -9,-15.6 9,-15.6" fill="none" stroke="#183632" stroke-width="1.6" stroke-linejoin="round"/>
+    <line x1="13" y1="0" x2="6.5" y2="11.3" stroke="#183632" stroke-width="1.2"/>
+    <line x1="-6.5" y1="11.3" x2="-13" y2="0" stroke="#183632" stroke-width="1.2"/>
+    <line x1="-6.5" y1="-11.3" x2="6.5" y2="-11.3" stroke="#183632" stroke-width="1.2"/>
+    <line x1="18" y1="0" x2="34" y2="0" stroke="#135c55" stroke-width="2.1"/>
+  </g>
+  <text class="pos-lbl c-iod" x="752" y="160" text-anchor="middle" style="font-size:11px;">a</text>
+  <text class="pos-lbl" x="802" y="160" text-anchor="middle" style="font-size:11px;">b</text>
+  <text class="pos-lbl" x="852" y="160" text-anchor="middle" style="font-size:11px;">c</text>
+  <text class="pos-lbl c-cl" x="902" y="160" text-anchor="middle" style="font-size:11px;">d</text>
+
+  <text class="chem-sm c-iod" x="752" y="179" text-anchor="middle">CF<tspan dy="2.5" font-size="9">2</tspan></text>
+  <text class="chem-sm" x="777" y="179" text-anchor="middle">–</text>
+  <text class="chem-sm" x="802" y="179" text-anchor="middle">CF<tspan dy="2.5" font-size="9">2</tspan></text>
+  <text class="chem-sm" x="827" y="179" text-anchor="middle">–</text>
+  <text class="chem-sm" x="852" y="179" text-anchor="middle">CF<tspan dy="2.5" font-size="9">2</tspan></text>
+  <text class="chem-sm" x="877" y="179" text-anchor="middle">–</text>
+  <text class="chem-sm c-cl" x="902" y="179" text-anchor="middle">CF<tspan dy="2.5" font-size="9">2</tspan></text>
+  <text class="chem-sm" x="927" y="179" text-anchor="middle">–</text>
+  <text class="chem-sm c-cl" x="945" y="179" text-anchor="middle">Cl</text>
+  <text class="body-b" x="1008" y="179" text-anchor="middle">（2a）</text>
+  <text class="note" x="660" y="204">仅作历史参照，2006 年路线另从对苯二胺 1a 独立出发（两文间无转化关系）。</text>
+
+  <!-- =========================================================
+       PANEL B: HERO 2006 TWO-STEP GRAFTING & CYCLIZATION
+       ========================================================= -->
+  <rect class="panel-hero" x="22" y="236" width="1076" height="278" rx="10"/>
+  <rect class="accent-gold" x="22" y="236" width="5" height="278" clip-path="url(#s4-clip-b)"/>
+  <rect class="badge-gold" x="38" y="246" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="262" text-anchor="middle">B</text>
+  <text class="sec-title" x="70" y="263">2006 年两步路线：先由原碘端接 2 位，再由原氯端关 3 位稠合六元环</text>
+  <text class="note" x="1082" y="262" text-anchor="end">实线＝实验净转化　·　芳香苯环与双 –NH₂ 均保留</text>
+
+  <rect class="box-white" x="38" y="274" width="1044" height="228" rx="8"/>
+
+  <!-- ===== Structure 1a: p-Phenylenediamine (pointy-top benzene at 130, 366) ===== -->
+  <g transform="translate(130, 366)" aria-label="对苯二胺 1a">
+    <polygon points="0,-32 27.7,-16 27.7,16 0,32 -27.7,16 -27.7,-16" fill="none" stroke="#183632" stroke-width="1.9" stroke-linejoin="round"/>
+    <!-- Aromatic alternating double bonds -->
+    <line x1="0" y1="-25" x2="21.5" y2="-12.5" stroke="#183632" stroke-width="1.5"/>
+    <line x1="21.5" y1="12.5" x2="0" y2="25" stroke="#183632" stroke-width="1.5"/>
+    <line x1="-21.5" y1="12.5" x2="-21.5" y2="-12.5" stroke="#183632" stroke-width="1.5"/>
+    <!-- 1-NH2 (top) and 4-NH2 (bottom) -->
+    <line x1="0" y1="-32" x2="0" y2="-48" stroke="#183632" stroke-width="1.8"/>
+    <text class="chem-md" x="0" y="-54" text-anchor="middle">NH<tspan dy="3" font-size="10">2</tspan></text>
+    <line x1="0" y1="32" x2="0" y2="48" stroke="#183632" stroke-width="1.8"/>
+    <text class="chem-md" x="0" y="64" text-anchor="middle">NH<tspan dy="3" font-size="10">2</tspan></text>
+    <!-- Position labels 1, 2, 3, 4 -->
+    <text class="pos-lbl" x="-14" y="-36" text-anchor="end" style="font-size:10.5px;">1</text>
+    <text class="pos-lbl c-iod" x="36" y="-14" text-anchor="start" style="font-size:11px;">2</text>
+    <text class="pos-lbl c-cl" x="36" y="21" text-anchor="start" style="font-size:11px;">3</text>
+    <text class="pos-lbl" x="-14" y="42" text-anchor="end" style="font-size:10.5px;">4</text>
+  </g>
+  <text class="body-b" x="130" y="450" text-anchor="middle">对苯二胺 1a</text>
+
+  <!-- ===== Step 1 Arrow (x=196..366, y=366) ===== -->
+  <text class="body-t" x="281" y="336" text-anchor="middle">Cl(CF<tspan dy="2" font-size="9">2</tspan><tspan dy="-2">)</tspan><tspan dy="2" font-size="9">4</tspan><tspan dy="-2">I（试剂 2）</tspan></text>
+  <text class="note" x="281" y="355" text-anchor="middle">Na<tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">S</tspan><tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">O</tspan><tspan dy="2" font-size="8.5">4</tspan><tspan dy="-2">、NaHCO</tspan><tspan dy="2" font-size="8.5">3</tspan></text>
+  <line x1="196" y1="366" x2="362" y2="366" stroke="#176e62" stroke-width="2.4" marker-end="url(#s4-arr-teal)"/>
+  <text class="note" x="281" y="386" text-anchor="middle">20 ℃，3 h</text>
+  <text class="body-t" x="281" y="406" text-anchor="middle">第一步：碘端接 2 位</text>
+
+  <!-- ===== Structure 3a: Mono-grafted open chain (benzene centered at 444, 366) ===== -->
+  <g transform="translate(444, 366)" aria-label="侧链产物 3a">
+    <polygon points="0,-32 27.7,-16 27.7,16 0,32 -27.7,16 -27.7,-16" fill="none" stroke="#183632" stroke-width="1.9" stroke-linejoin="round"/>
+    <line x1="0" y1="-25" x2="21.5" y2="-12.5" stroke="#183632" stroke-width="1.5"/>
+    <line x1="21.5" y1="12.5" x2="0" y2="25" stroke="#183632" stroke-width="1.5"/>
+    <line x1="-21.5" y1="12.5" x2="-21.5" y2="-12.5" stroke="#183632" stroke-width="1.5"/>
+    <!-- 1-NH2, 4-NH2 -->
+    <line x1="0" y1="-32" x2="0" y2="-48" stroke="#183632" stroke-width="1.8"/>
+    <text class="chem-md" x="0" y="-54" text-anchor="middle">NH<tspan dy="3" font-size="10">2</tspan></text>
+    <line x1="0" y1="32" x2="0" y2="48" stroke="#183632" stroke-width="1.8"/>
+    <text class="chem-md" x="0" y="64" text-anchor="middle">NH<tspan dy="3" font-size="10">2</tspan></text>
+    <!-- Explicit H on 3-position (3 aromatic Hs total) -->
+    <line x1="27.7" y1="16" x2="41" y2="23" stroke="#4a635f" stroke-width="1.4"/>
+    <text class="chem-xs" x="44" y="30" text-anchor="start" style="fill:#4a635f;">H</text>
+    <text class="pos-lbl" x="15" y="-6" text-anchor="middle" style="font-size:10px; fill:#135c55;">2</text>
+    <text class="pos-lbl" x="15" y="13" text-anchor="middle" style="font-size:10px; fill:#9c6228;">3</text>
+
+    <!-- NEW Teal Bond ① at 2-position to CF2(a) -->
+    <line x1="27.7" y1="-16" x2="54" y2="-30" stroke="#135c55" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Open 4-carbon chain in clean zig-zag heading around toward C3: a(68,-33) -> b(114,-15) -> c(114,15) -> d(80,32) -> Cl -->
+    <line x1="78" y1="-26" x2="104" y2="-15" stroke="#183632" stroke-width="1.8"/>
+    <line x1="117" y1="-3" x2="117" y2="9" stroke="#183632" stroke-width="1.8"/>
+    <line x1="104" y1="22" x2="88" y2="30" stroke="#183632" stroke-width="1.8"/>
+    <line x1="82" y1="44" x2="96" y2="52" stroke="#9c6228" stroke-width="1.8"/>
+
+    <!-- Clean white halos behind vertex labels so bonds never touch glyphs -->
+    <rect x="46" y="-44" width="38" height="20" rx="4" fill="#fffefa"/>
+    <text class="chem-sm c-iod" x="65" y="-29" text-anchor="middle">CF<tspan dy="2.5" font-size="9">2</tspan></text>
+    <text class="pos-lbl c-iod" x="65" y="-47" text-anchor="middle" style="font-size:11px;">a</text>
+
+    <rect x="98" y="-24" width="38" height="20" rx="4" fill="#fffefa"/>
+    <text class="chem-sm" x="117" y="-9" text-anchor="middle">CF<tspan dy="2.5" font-size="9">2</tspan></text>
+    <text class="pos-lbl" x="142" y="-10" text-anchor="start" style="font-size:11px;">b</text>
+
+    <rect x="98" y="8" width="38" height="20" rx="4" fill="#fffefa"/>
+    <text class="chem-sm" x="117" y="23" text-anchor="middle">CF<tspan dy="2.5" font-size="9">2</tspan></text>
+    <text class="pos-lbl" x="142" y="22" text-anchor="start" style="font-size:11px;">c</text>
+
+    <rect x="58" y="26" width="38" height="20" rx="4" fill="#fffefa"/>
+    <text class="chem-sm c-cl" x="77" y="41" text-anchor="middle">CF<tspan dy="2.5" font-size="9">2</tspan></text>
+    <text class="pos-lbl c-cl" x="52" y="45" text-anchor="end" style="font-size:11px;">d</text>
+
+    <text class="chem-sm c-cl" x="108" y="62" text-anchor="middle">Cl</text>
+  </g>
+  <rect class="pill-teal" x="404" y="438" width="176" height="24" rx="12"/>
+  <text class="body-t" x="492" y="454" text-anchor="middle">3a · 47%（保留末端 Cl）</text>
+
+  <!-- ===== Step 2 Arrow (x=612..786, y=366) ===== -->
+  <text class="body-g" x="699" y="336" text-anchor="middle">Na<tspan dy="2" font-size="9">2</tspan><tspan dy="-2">S</tspan><tspan dy="2" font-size="9">2</tspan><tspan dy="-2">O</tspan><tspan dy="2" font-size="9">4</tspan><tspan dy="-2">、NaHCO</tspan><tspan dy="2" font-size="9">3</tspan></text>
+  <text class="note" x="699" y="355" text-anchor="middle">DMSO，100 ℃</text>
+  <line x1="612" y1="366" x2="782" y2="366" stroke="#aa7545" stroke-width="2.4" marker-end="url(#s4-arr-gold)"/>
+  <text class="body-g" x="699" y="388" text-anchor="middle">第二步：氯端关 3 位</text>
+  <text class="note" x="699" y="407" text-anchor="middle">原氯端形成新 C–C 键</text>
+
+  <!-- ===== Structure 4a: Fused bicyclic product (benzene centered at 876, 366) ===== -->
+  <g transform="translate(876, 366)" aria-label="稠合六元环产物 4a">
+    <!-- Aromatic benzene ring (left) -->
+    <polygon points="0,-32 27.7,-16 27.7,16 0,32 -27.7,16 -27.7,-16" fill="none" stroke="#183632" stroke-width="1.9" stroke-linejoin="round"/>
+    <line x1="0" y1="-25" x2="21.5" y2="-12.5" stroke="#183632" stroke-width="1.5"/>
+    <line x1="21.5" y1="12.5" x2="0" y2="25" stroke="#183632" stroke-width="1.5"/>
+    <line x1="-21.5" y1="12.5" x2="-21.5" y2="-12.5" stroke="#183632" stroke-width="1.5"/>
+    <!-- 1-NH2, 4-NH2 preserved -->
+    <line x1="0" y1="-32" x2="0" y2="-48" stroke="#183632" stroke-width="1.8"/>
+    <text class="chem-md" x="0" y="-54" text-anchor="middle">NH<tspan dy="3" font-size="10">2</tspan></text>
+    <line x1="0" y1="32" x2="0" y2="48" stroke="#183632" stroke-width="1.8"/>
+    <text class="chem-md" x="0" y="64" text-anchor="middle">NH<tspan dy="3" font-size="10">2</tspan></text>
+    <!-- 2 remaining equivalent Ar-H on left -->
+    <text class="chem-xs" x="-34" y="-14" text-anchor="end" style="fill:#4a635f;">H</text>
+    <text class="chem-xs" x="-34" y="21" text-anchor="end" style="fill:#4a635f;">H</text>
+    <text class="pos-lbl" x="15" y="-6" text-anchor="middle" style="font-size:10px; fill:#135c55;">2</text>
+    <text class="pos-lbl" x="15" y="13" text-anchor="middle" style="font-size:10px; fill:#9c6228;">3</text>
+
+    <!-- Fused 6-membered perfluoro ring sharing C2(27.7,-16) and C3(27.7,16) -->
+    <!-- Vertices: a(68,-34), b(114,-16), c(114,16), d(68,34) -->
+    <!-- Step 1 bond C2 -> a (Teal) -->
+    <line x1="27.7" y1="-16" x2="68" y2="-34" stroke="#135c55" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Internal CF2-CF2 bonds -->
+    <line x1="68" y1="-34" x2="114" y2="-16" stroke="#183632" stroke-width="1.9"/>
+    <line x1="114" y1="-16" x2="114" y2="16" stroke="#183632" stroke-width="1.9"/>
+    <line x1="114" y1="16" x2="68" y2="34" stroke="#183632" stroke-width="1.9"/>
+    <!-- Step 2 NEW C-C bond C3 -> d (Bronze-Gold bold!) -->
+    <line x1="27.7" y1="16" x2="68" y2="34" stroke="#b85d19" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- Clean vertex halos & CF2 labels (a, b, c, d) -->
+    <rect x="49" y="-44" width="38" height="20" rx="4" fill="#fffefa"/>
+    <text class="chem-sm c-iod" x="68" y="-29" text-anchor="middle">CF<tspan dy="2.5" font-size="9">2</tspan></text>
+    <text class="pos-lbl c-iod" x="68" y="-48" text-anchor="middle" style="font-size:11px;">a</text>
+
+    <rect x="95" y="-26" width="38" height="20" rx="4" fill="#fffefa"/>
+    <text class="chem-sm" x="114" y="-11" text-anchor="middle">CF<tspan dy="2.5" font-size="9">2</tspan></text>
+    <text class="pos-lbl" x="139" y="-12" text-anchor="start" style="font-size:11px;">b</text>
+
+    <rect x="95" y="6" width="38" height="20" rx="4" fill="#fffefa"/>
+    <text class="chem-sm" x="114" y="21" text-anchor="middle">CF<tspan dy="2.5" font-size="9">2</tspan></text>
+    <text class="pos-lbl" x="139" y="20" text-anchor="start" style="font-size:11px;">c</text>
+
+    <rect x="49" y="24" width="38" height="20" rx="4" fill="#fffefa"/>
+    <text class="chem-sm c-cl" x="68" y="39" text-anchor="middle">CF<tspan dy="2.5" font-size="9">2</tspan></text>
+    <text class="pos-lbl c-cl" x="92" y="45" text-anchor="start" style="font-size:11px;">d</text>
+
+    <!-- Callout leader + label for new C-C bond (strictly clear of CF2 and NH2) -->
+    <line x1="39" y1="23" x2="46" y2="44" stroke="#b85d19" stroke-width="1.3" stroke-dasharray="2.5 2"/>
+    <text class="body-g" x="48" y="56" text-anchor="middle" style="font-size:10.6px;">新 C–C 键</text>
+  </g>
+  <rect class="pill-gold" x="826" y="438" width="214" height="24" rx="12"/>
+  <text class="body-g" x="933" y="454" text-anchor="middle">4a · 本步 85%（稠合全氟六元环）</text>
+
+  <!-- Independent One-Pot Bypass Arrow along bottom -->
+  <path d="M 130 458 L 130 482 L 933 482 L 933 466" fill="none" stroke="#4f6b66" stroke-width="1.8" marker-end="url(#s4-arr-slate)"/>
+  <rect class="pill-neutral" x="352" y="470" width="376" height="24" rx="12"/>
+  <text class="body-b" x="540" y="486" text-anchor="middle" style="font-size:12px;">另行一锅法：对苯二胺 1a ＋ 试剂 2 直接制得 4a，产率 20%</text>
+
+  <!-- =========================================================
+       PANEL C: SYMMETRY JUMP (LEFT) + NEUTRAL 19F NMR & MS BOX (RIGHT)
+       ========================================================= -->
+  <rect class="panel" x="22" y="526" width="1076" height="200" rx="10"/>
+  <rect class="accent-teal" x="22" y="526" width="5" height="200" clip-path="url(#s4-clip-c)"/>
+  <rect class="badge-teal" x="38" y="536" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="552" text-anchor="middle">C</text>
+  <text class="sec-title" x="70" y="553">对称性跃升与原刊实测谱学证据（4 组各 2F → 2 组各 4F）</text>
+  <text class="note" x="1082" y="552" text-anchor="end">2006 年原刊第 1084–1085 页</text>
+
+  <!-- Left box: Symmetry visual ONLY (a/d, b/c equivalence; NO delta values here!) -->
+  <rect class="box-white" x="38" y="564" width="448" height="150" rx="8"/>
+  <text class="sub-head" x="52" y="584">关环前后四个 CF₂ 的对称等价关系</text>
+
+  <!-- Left mini schematic: 3a open chain with exact centered a/b/c/d alignment -->
+  <text class="body-b" x="118" y="608" text-anchor="middle">3a（开链，不对称）</text>
+  <text class="chem-xs" x="59" y="632" text-anchor="middle">Ar–</text>
+  <text class="chem-xs" x="83" y="632" text-anchor="middle">CF<tspan dy="2" font-size="8">2</tspan></text>
+  <text class="chem-xs" x="98" y="632" text-anchor="middle">–</text>
+  <text class="chem-xs" x="113" y="632" text-anchor="middle">CF<tspan dy="2" font-size="8">2</tspan></text>
+  <text class="chem-xs" x="128" y="632" text-anchor="middle">–</text>
+  <text class="chem-xs" x="143" y="632" text-anchor="middle">CF<tspan dy="2" font-size="8">2</tspan></text>
+  <text class="chem-xs" x="158" y="632" text-anchor="middle">–</text>
+  <text class="chem-xs" x="173" y="632" text-anchor="middle">CF<tspan dy="2" font-size="8">2</tspan></text>
+  <text class="chem-xs" x="188" y="632" text-anchor="middle">–</text>
+  <text class="chem-xs" x="198" y="632" text-anchor="middle">Cl</text>
+  <text class="pos-lbl c-iod" x="83" y="650" text-anchor="middle" style="font-size:11px;">a</text>
+  <text class="pos-lbl" x="113" y="650" text-anchor="middle" style="font-size:11px;">b</text>
+  <text class="pos-lbl" x="143" y="650" text-anchor="middle" style="font-size:11px;">c</text>
+  <text class="pos-lbl c-cl" x="173" y="650" text-anchor="middle" style="font-size:11px;">d</text>
+  <text class="note" x="124" y="672" text-anchor="middle">四处环境互不等价</text>
+  <rect class="pill-neutral" x="66" y="682" width="116" height="22" rx="11"/>
+  <text class="body-b" x="124" y="697" text-anchor="middle" style="font-size:11.5px;">4 组，各 2F</text>
+
+  <!-- Middle transition arrow -->
+  <line x1="208" y1="644" x2="238" y2="644" stroke="#176e62" stroke-width="2" marker-end="url(#s4-arr-teal)"/>
+
+  <!-- Right mini schematic: 4a mirror-symmetric bicyclic -->
+  <text class="body-t" x="358" y="608" text-anchor="middle">4a（闭环，呈上下对称）</text>
+  <g transform="translate(302, 650)" aria-label="4a对称面与两对等价CF2">
+    <!-- Mini bicyclic ring -->
+    <polygon points="0,-20 17.3,-10 17.3,10 0,20 -17.3,10 -17.3,-10" fill="none" stroke="#183632" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="9.5" fill="none" stroke="#183632" stroke-width="1.1"/>
+    <polyline points="17.3,-10 38,-20 58,-10 58,10 38,20 17.3,10" fill="none" stroke="#183632" stroke-width="1.6"/>
+    <!-- Horizontal mirror symmetry plane -->
+    <line x1="-28" y1="0" x2="72" y2="0" stroke="#3b5c77" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text class="note" x="-30" y="4" text-anchor="end" style="fill:#3b5c77; font-size:10.5px;">对称面</text>
+    <!-- Vertex letters a/d and b/c ONLY -->
+    <text class="pos-lbl" x="38" y="-24" text-anchor="middle" style="font-size:11.5px;">a</text>
+    <text class="pos-lbl" x="38" y="32" text-anchor="middle" style="font-size:11.5px;">d</text>
+    <text class="pos-lbl" x="67" y="-12" text-anchor="start" style="font-size:11.5px;">b</text>
+    <text class="pos-lbl" x="67" y="19" text-anchor="start" style="font-size:11.5px;">c</text>
+  </g>
+  <!-- Equivalence tags -->
+  <text class="body-b" x="430" y="638" text-anchor="middle" style="font-size:12px;">a ／ d 等价</text>
+  <text class="body-b" x="430" y="658" text-anchor="middle" style="font-size:12px;">b ／ c 等价</text>
+  <rect class="pill-teal" x="382" y="682" width="94" height="22" rx="11"/>
+  <text class="body-t" x="429" y="697" text-anchor="middle" style="font-size:11.5px;">2 组，各 4F</text>
+
+  <!-- Right box: STRICTLY NEUTRAL-COLORED Experimental Readings (NO color/line mapping to a/d or b/c!) -->
+  <rect class="box-neutral" x="500" y="564" width="582" height="150" rx="8"/>
+  <text class="sub-head-neu" x="516" y="585">¹⁹F NMR 实测读数（282 MHz，CDCl₃，CFCl₃ 外标，高场为正）</text>
+  <rect class="pill-neutral" x="928" y="570" width="140" height="22" rx="11"/>
+  <text class="body-b" x="998" y="585" text-anchor="middle" style="font-size:11.5px;">4 组各 2F → 2 组各 4F</text>
+
+  <rect x="516" y="596" width="550" height="54" rx="6" fill="#fffefa" stroke="#d4d8d3" stroke-width="1"/>
+  <text class="note-neu" x="528" y="616"><tspan font-weight="700">3a：</tspan>δ 68.25、109.07、120.26、121.57（共 4 组，各 2F）</text>
+  <text class="note-neu" x="528" y="638"><tspan font-weight="700">4a：</tspan>δ 108.05（m，4F）、135.35（m，4F）（共 2 组，各 4F）</text>
+
+  <text class="note" x="516" y="667">注：原刊保留高场正号，未作逐位归属；此处读数不与左侧 a／d、b／c 一一绑定。</text>
+
+  <!-- Bottom two neutral corroborating metrics -->
+  <rect x="516" y="676" width="218" height="28" rx="6" fill="#fffefa" stroke="#d4d8d3" stroke-width="1"/>
+  <text class="note-neu" x="625" y="695" text-anchor="middle"><tspan font-weight="700">芳环氢（¹H NMR）：</tspan>3H → 2H</text>
+  <rect x="746" y="676" width="320" height="28" rx="6" fill="#fffefa" stroke="#d4d8d3" stroke-width="1"/>
+  <text class="note-neu" x="906" y="695" text-anchor="middle"><tspan font-weight="700">质谱（EI-MS）：</tspan>m/z 342、344 → 306</text>
+
+  <!-- Footer -->
+  <text class="foot" x="24" y="746">依据：曹海萍、肖吉昌、陈庆云《J. Fluorine Chem.》2006, 127(8): 1079–1086（方案 1、表 1、表 3、第 1084–1085 页）；1984 参照见《化学学报》42(9): 907。首步溶剂与第二步时间存在原刊异文，此处略。</text>
+</svg>

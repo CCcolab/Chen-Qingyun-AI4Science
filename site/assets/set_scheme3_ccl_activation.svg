@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 810" id="set-s3-svg" width="1120" height="810" role="img" aria-labelledby="set-s3-title set-s3-desc">
+  <title id="set-s3-title">氯代物消耗了，目标产物有多少？</title>
+  <desc id="set-s3-desc">第三板块前半主图：A 区展示 1999 年 JOC 图式 1 与表 4 中 n-C4F9Cl（1a）与 1-庚烯（2b）在 Na2S2O4/NaHCO3、75 ℃、5 h 条件下的四行溶剂对照表（乙腈/水 1:1 与甲醇全为 0%；HMPA 转化率 75%、加成产物栏 50%、还原产物栏 50%；DMSO 转化率 100%、加成产物栏 80%、还原产物栏小于 10%），以字重区分转化率与加成产物栏，不画堆叠柱。B 区展示另一组底物 H(CF2)6Cl（1c）与 1-己烯（2a）在 5 h 下的三列抑制剂对照（无抑制剂 100%、20 mol% 对二硝基苯 50%、20 mol% 对苯二酚 33%），下方虚线绘出作者提出的 SO2•- 供电子、脱氯、加成及取氢路径，不混入 1.5 h 光照实验。C 区单列 2001 年低价镍体系（NiCl2 0.1、Zn 1.5、PPh3 0.4 当量，DMF，95–100 ℃，6–8 h），并以 2001 年回顾第 808 页的实验范围（加成物 62%–78%、RFH 痕量，对照早期 HMPA 加成物 15%–30%、RFH 至少 40%）说明产物分布。</desc>
+
+  <defs>
+    <style>
+      #set-s3-svg .canvas { fill: #fffefa; }
+      #set-s3-svg .hdr-band { fill: #123f39; }
+      #set-s3-svg .hdr-title { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 22px; font-weight: 700; fill: #fffefa; letter-spacing: 0.4px; }
+      #set-s3-svg .hdr-sub { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #d5e6de; }
+
+      #set-s3-svg .panel { fill: #f4f8f4; stroke: #cfe0d4; stroke-width: 1.25; }
+      #set-s3-svg .panel-hero { fill: #f9f6ef; stroke: #d9cbb3; stroke-width: 1.3; }
+      #set-s3-svg .box-white { fill: #fffefa; stroke: #d6e3d8; stroke-width: 1.1; }
+      #set-s3-svg .box-gold { fill: #fffefa; stroke: #dfc9aa; stroke-width: 1.2; }
+      #set-s3-svg .pill-teal { fill: #eaf4ef; stroke: #b8d5ca; stroke-width: 1; }
+      #set-s3-svg .pill-gold { fill: #fcf4e7; stroke: #dfc9aa; stroke-width: 1; }
+      #set-s3-svg .pill-neutral { fill: #eef0ec; stroke: #cfd4ce; stroke-width: 1; }
+
+      #set-s3-svg .accent-teal { fill: #176e62; }
+      #set-s3-svg .accent-gold { fill: #aa7545; }
+      #set-s3-svg .badge-teal { fill: #176e62; }
+      #set-s3-svg .badge-gold { fill: #aa7545; }
+      #set-s3-svg .badge-txt { font-family: Verdana, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #fffefa; }
+
+      #set-s3-svg .sec-title { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 15.5px; font-weight: 700; fill: #123f39; }
+      #set-s3-svg .sub-head { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 700; fill: #135c55; }
+      #set-s3-svg .sub-head-gold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 700; fill: #8b5626; }
+
+      #set-s3-svg .chem-md { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #183632; }
+      #set-s3-svg .chem-sm { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #183632; }
+      #set-s3-svg .chem-xs { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #183632; }
+      #set-s3-svg .c-rf { fill: #135c55; }
+      #set-s3-svg .c-cl { fill: #9c6228; }
+
+      #set-s3-svg .tbl-hdr { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; font-weight: 700; fill: #123f39; }
+      #set-s3-svg .tbl-conv { font-family: Verdana, Arial, sans-serif; font-size: 13px; font-weight: 400; fill: #4a635f; }
+      #set-s3-svg .tbl-add { font-family: Verdana, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #135c55; }
+      #set-s3-svg .tbl-red { font-family: Verdana, Arial, sans-serif; font-size: 12.5px; font-weight: 400; fill: #8b5626; }
+      #set-s3-svg .num-big { font-family: Verdana, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #123f39; }
+
+      #set-s3-svg .body { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; fill: #2b4541; }
+      #set-s3-svg .body-b { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #123f39; }
+      #set-s3-svg .body-t { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #135c55; }
+      #set-s3-svg .body-g { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #8b5626; }
+      #set-s3-svg .note { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.2px; fill: #4a635f; }
+      #set-s3-svg .foot { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11px; fill: #4e6662; }
+    </style>
+
+    <marker id="s3-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#176e62"/>
+    </marker>
+    <marker id="s3-arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#aa7545"/>
+    </marker>
+
+    <clipPath id="s3-clip-a"><rect x="22" y="76" width="1076" height="270" rx="10"/></clipPath>
+    <clipPath id="s3-clip-b"><rect x="22" y="356" width="1076" height="214" rx="10"/></clipPath>
+    <clipPath id="s3-clip-c"><rect x="22" y="580" width="1076" height="206" rx="10"/></clipPath>
+  </defs>
+
+  <!-- Canvas & Header -->
+  <rect class="canvas" x="0" y="0" width="1120" height="810"/>
+  <rect class="hdr-band" x="0" y="0" width="1120" height="66"/>
+  <rect x="0" y="63" width="1120" height="3" fill="#aa7545"/>
+  <text class="hdr-title" x="560" y="33" text-anchor="middle">氯代物消耗了，目标产物有多少？</text>
+  <text class="hdr-sub" x="560" y="54" text-anchor="middle">1999 年连二亚硫酸钠体系的溶剂筛选与抑制剂对照 · 2001 年低价镍催化体系产物分布</text>
+
+  <!-- =========================================================
+       PANEL A (~38%, h=270): 1999 SOLVENT TABLE (NO STACKED BARS!)
+       ========================================================= -->
+  <rect class="panel-hero" x="22" y="76" width="1076" height="270" rx="10"/>
+  <rect class="accent-teal" x="22" y="76" width="5" height="270" clip-path="url(#s3-clip-a)"/>
+  <rect class="badge-teal" x="38" y="86" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="102" text-anchor="middle">A</text>
+  <text class="sec-title" x="70" y="103">1999 年溶剂效应：转化率与目标加成产物须分栏核对</text>
+  <text class="note" x="1082" y="102" text-anchor="end">J. Org. Chem. 1999, 64: 第 4776 页图式 1、第 4778 页表 4</text>
+
+  <!-- Left reaction card (x=38..466) -->
+  <rect class="box-white" x="38" y="116" width="428" height="218" rx="8"/>
+  <rect class="pill-teal" x="52" y="126" width="174" height="22" rx="11"/>
+  <text class="body-t" x="139" y="141" text-anchor="middle" style="font-size:11.5px;">表 4 固定底物：1a ＋ 2b</text>
+
+  <text class="chem-md" x="252" y="176" text-anchor="middle"><tspan class="c-rf">n-C</tspan><tspan class="c-rf" dy="2.5" font-size="9.5">4</tspan><tspan class="c-rf" dy="-2.5">F</tspan><tspan class="c-rf" dy="2.5" font-size="9.5">9</tspan><tspan dy="-2.5" class="c-cl">Cl</tspan>（1a） ＋ CH<tspan dy="2.5" font-size="9.5">2</tspan><tspan dy="-2.5">=CH–n-C</tspan><tspan dy="2.5" font-size="9.5">5</tspan><tspan dy="-2.5">H</tspan><tspan dy="2.5" font-size="9.5">11</tspan><tspan dy="-2.5">（2b）</tspan></text>
+  <text class="note" x="252" y="195" text-anchor="middle">正全氟丁基氯 ＋ 1-庚烯（投料比 1∶1.5∶1.5∶1.5）</text>
+
+  <!-- Vertical reaction arrow -->
+  <line x1="252" y1="204" x2="252" y2="236" stroke="#176e62" stroke-width="2.2" marker-end="url(#s3-arr-teal)"/>
+  <text class="body-t" x="266" y="218" text-anchor="start">Na<tspan dy="1.5" font-size="8.5">2</tspan><tspan dy="-1.5">S</tspan><tspan dy="1.5" font-size="8.5">2</tspan><tspan dy="-1.5">O</tspan><tspan dy="1.5" font-size="8.5">4</tspan><tspan dy="-1.5"> / NaHCO</tspan><tspan dy="1.5" font-size="8.5">3</tspan></text>
+  <text class="note" x="266" y="234" text-anchor="start">不同溶剂，75 ℃，5 h</text>
+
+  <rect class="pill-teal" x="54" y="244" width="396" height="34" rx="7"/>
+  <text class="chem-sm" x="252" y="266" text-anchor="middle"><tspan class="c-rf">n-C</tspan><tspan class="c-rf" dy="2" font-size="8.5">4</tspan><tspan class="c-rf" dy="-2">F</tspan><tspan class="c-rf" dy="2" font-size="8.5">9</tspan><tspan dy="-2">–CH</tspan><tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">CH</tspan><tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">–n-C</tspan><tspan dy="2" font-size="8.5">5</tspan><tspan dy="-2">H</tspan><tspan dy="2" font-size="8.5">11</tspan><tspan dy="-2">（3） ＋ </tspan><tspan class="c-cl">R</tspan><tspan class="c-cl" dy="2" font-size="8.5">F</tspan><tspan class="c-cl" dy="-2">H</tspan></text>
+
+  <text class="note" x="52" y="299">读数口径：转化率由 ¹⁹F NMR 测定；后两栏照录原表，</text>
+  <text class="note" x="52" y="317">不可将三栏相加或归一化，不将 80% 写成称重分离收率。</text>
+
+  <!-- Right 4-row solvent table (x=482..1082) -->
+  <rect class="box-white" x="482" y="116" width="600" height="218" rx="8"/>
+  <!-- Table header -->
+  <rect x="483" y="117" width="598" height="38" rx="7" fill="#eaf4ef"/>
+  <line x1="482" y1="155" x2="1082" y2="155" stroke="#cfe0d4" stroke-width="1.2"/>
+  <text class="tbl-hdr" x="500" y="141">溶剂</text>
+  <text class="tbl-hdr" x="720" y="141" text-anchor="middle" style="font-weight:400; fill:#4a635f;">氯代物转化率（%）</text>
+  <text class="tbl-hdr" x="874" y="141" text-anchor="middle" style="fill:#135c55;">加成产物栏 3（%）</text>
+  <text class="tbl-hdr" x="1014" y="141" text-anchor="middle" style="font-weight:400; fill:#8b5626;">还原产物栏 R<tspan dy="2" font-size="8.5">F</tspan><tspan dy="-2">H（%）</tspan></text>
+
+  <!-- Row 1: MeCN/H2O -->
+  <text class="body" x="500" y="182">乙腈／水（1∶1）</text>
+  <text class="tbl-conv" x="720" y="182" text-anchor="middle">0</text>
+  <text class="tbl-add" x="874" y="182" text-anchor="middle" style="fill:#7c918d;">0</text>
+  <text class="tbl-red" x="1014" y="182" text-anchor="middle" style="fill:#7c918d;">0</text>
+  <line x1="494" y1="196" x2="1070" y2="196" stroke="#e4ece6" stroke-width="1"/>
+
+  <!-- Row 2: MeOH -->
+  <text class="body" x="500" y="222">甲醇（MeOH）</text>
+  <text class="tbl-conv" x="720" y="222" text-anchor="middle">0</text>
+  <text class="tbl-add" x="874" y="222" text-anchor="middle" style="fill:#7c918d;">0</text>
+  <text class="tbl-red" x="1014" y="222" text-anchor="middle" style="fill:#7c918d;">0</text>
+  <line x1="494" y1="236" x2="1070" y2="236" stroke="#e4ece6" stroke-width="1"/>
+
+  <!-- Row 3: HMPA -->
+  <text class="body" x="500" y="262">六甲基磷酰三胺（HMPA）</text>
+  <text class="tbl-conv" x="720" y="262" text-anchor="middle">75</text>
+  <text class="tbl-add" x="874" y="262" text-anchor="middle">50</text>
+  <text class="tbl-red" x="1014" y="262" text-anchor="middle">50</text>
+  <line x1="494" y1="276" x2="1070" y2="276" stroke="#e4ece6" stroke-width="1"/>
+
+  <!-- Row 4: DMSO (highlighted) -->
+  <rect x="488" y="280" width="588" height="46" rx="6" fill="#fcf4e7" stroke="#dfc9aa" stroke-width="1"/>
+  <text class="body-b" x="500" y="308">二甲基亚砜（DMSO）</text>
+  <text class="tbl-conv" x="720" y="308" text-anchor="middle" style="fill:#123f39;">100</text>
+  <text class="tbl-add" x="874" y="309" text-anchor="middle" style="font-size:16px;">80</text>
+  <text class="tbl-red" x="1014" y="308" text-anchor="middle">＜10</text>
+
+  <!-- =========================================================
+       PANEL B (~30%, h=214): 1999 INHIBITOR CONTROL (1c + 2a) + DASHED MECHANISM
+       ========================================================= -->
+  <rect class="panel" x="22" y="356" width="1076" height="214" rx="10"/>
+  <rect class="accent-gold" x="22" y="356" width="5" height="214" clip-path="url(#s3-clip-b)"/>
+  <rect class="badge-gold" x="38" y="365" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="381" text-anchor="middle">B</text>
+  <text class="sec-title" x="70" y="382">抑制剂对照（换用底物 1c ＋ 2a，5 h）与作者提出的电子转移路径</text>
+  <text class="note" x="1082" y="381" text-anchor="end">第 4778、4781–4782 页（另一次 1.5 h 光照实验不并入本组）</text>
+
+  <!-- Substrate banner -->
+  <rect class="box-white" x="38" y="394" width="1044" height="28" rx="6"/>
+  <text class="body-b" x="560" y="413" text-anchor="middle">实验条件：<tspan class="chem-xs" style="fill:#135c55;">H(CF₂)₆Cl（1c，5 mmol）＋ 1-己烯（2a，7.5 mmol）</tspan>，Na₂S₂O₄ / NaHCO₃，DMSO，75 ℃，5 h　｜　以下数值均为 <tspan fill="#8b5626">1c 的 ¹⁹F NMR 转化率</tspan></text>
+
+  <!-- Three horizontal cards (100%, 50%, 33%) -->
+  <!-- Card 1: No inhibitor -->
+  <rect class="box-white" x="38" y="429" width="336" height="66" rx="8"/>
+  <text class="body-b" x="54" y="451">无抑制剂（0 mol%）</text>
+  <text class="num-big" x="358" y="456" text-anchor="end" style="fill:#135c55;">100%</text>
+  <rect x="54" y="467" width="304" height="12" rx="6" fill="#e6efe9"/>
+  <rect x="54" y="467" width="304" height="12" rx="6" fill="#176e62"/>
+
+  <!-- Card 2: p-DNB 20 mol% -->
+  <rect class="box-white" x="392" y="429" width="336" height="66" rx="8"/>
+  <text class="body-b" x="408" y="451">对二硝基苯（20 mol%，1 mmol）</text>
+  <text class="num-big" x="712" y="456" text-anchor="end" style="fill:#aa7545;">50%</text>
+  <rect x="408" y="467" width="304" height="12" rx="6" fill="#f3ece0"/>
+  <rect x="408" y="467" width="152" height="12" rx="6" fill="#aa7545"/>
+
+  <!-- Card 3: Hydroquinone 20 mol% -->
+  <rect class="box-white" x="746" y="429" width="336" height="66" rx="8"/>
+  <text class="body-b" x="762" y="451">对苯二酚（20 mol%，1 mmol）</text>
+  <text class="num-big" x="1066" y="456" text-anchor="end" style="fill:#a13426;">33%</text>
+  <rect x="762" y="467" width="304" height="12" rx="6" fill="#f6e7e4"/>
+  <rect x="762" y="467" width="100" height="12" rx="6" fill="#a13426"/>
+
+  <!-- Bottom dashed mechanistic chain (Author proposed, 1999 Scheme 10) -->
+  <rect x="38" y="503" width="1044" height="56" rx="8" fill="#fcfaf5" stroke="#dfc9aa" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <rect class="pill-gold" x="50" y="519" width="166" height="24" rx="12"/>
+  <text class="body-g" x="133" y="535" text-anchor="middle" style="font-size:11.3px;">作者提出（1999 图式 10）</text>
+
+  <text class="chem-sm c-cl" x="252" y="535" text-anchor="middle">SO<tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">•⁻</tspan></text>
+  <line x1="286" y1="531" x2="380" y2="531" stroke="#aa7545" stroke-width="1.8" stroke-dasharray="4 2.5" marker-end="url(#s3-arr-gold)"/>
+  <text class="note" x="333" y="523" text-anchor="middle" style="fill:#8b5626; font-weight:700;">供 e⁻ 至 R<tspan dy="1.5" font-size="8">F</tspan><tspan dy="-1.5">–Cl</tspan></text>
+  <text class="note" x="333" y="547" text-anchor="middle">脱 Cl⁻ 断键</text>
+
+  <rect class="pill-teal" x="388" y="518" width="60" height="26" rx="13"/>
+  <text class="chem-sm c-rf" x="418" y="535" text-anchor="middle">R<tspan dy="2" font-size="8.5">F</tspan><tspan dy="-2">•</tspan></text>
+
+  <line x1="454" y1="531" x2="564" y2="531" stroke="#176e62" stroke-width="1.8" stroke-dasharray="4 2.5" marker-end="url(#s3-arr-teal)"/>
+  <text class="note" x="509" y="523" text-anchor="middle" style="fill:#135c55;">加成至烯烃双键</text>
+
+  <rect class="box-white" x="572" y="518" width="162" height="26" rx="6" style="stroke:#b8d5ca;"/>
+  <text class="chem-xs" x="653" y="535" text-anchor="middle">R<tspan dy="1.5" font-size="8">F</tspan><tspan dy="-1.5">–CH</tspan><tspan dy="1.5" font-size="8">2</tspan><tspan dy="-1.5">–ĊH–R</tspan></text>
+
+  <line x1="740" y1="531" x2="862" y2="531" stroke="#176e62" stroke-width="1.8" stroke-dasharray="4 2.5" marker-end="url(#s3-arr-teal)"/>
+  <text class="note" x="801" y="523" text-anchor="middle" style="fill:#135c55;">取氢（原文一般解释）</text>
+
+  <rect class="pill-teal" x="870" y="518" width="194" height="26" rx="6"/>
+  <text class="chem-xs c-rf" x="967" y="535" text-anchor="middle">R<tspan dy="1.5" font-size="8">F</tspan><tspan dy="-1.5">–CH</tspan><tspan dy="1.5" font-size="8">2</tspan><tspan dy="-1.5">–CH</tspan><tspan dy="1.5" font-size="8">2</tspan><tspan dy="-1.5">–R（加成产物）</tspan></text>
+
+  <!-- =========================================================
+       PANEL C (~32%, h=206): 2001 LOW-VALENT NICKEL SYSTEM
+       ========================================================= -->
+  <rect class="panel" x="22" y="580" width="1076" height="206" rx="10"/>
+  <rect class="accent-teal" x="22" y="580" width="5" height="206" clip-path="url(#s3-clip-c)"/>
+  <rect class="badge-teal" x="38" y="589" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="605" text-anchor="middle">C</text>
+  <text class="sec-title" x="70" y="606">2001 年低价镍催化体系：引入三苯基膦后抑制还原副产物</text>
+  <text class="note" x="1082" y="605" text-anchor="end">另一条碳–氯键活化方法（2000 芳烃对照表与 3aa 72% 见正文）</text>
+
+  <!-- Left general scheme box (x=38..598) -->
+  <rect class="box-white" x="38" y="618" width="560" height="156" rx="8"/>
+  <rect class="pill-teal" x="52" y="628" width="212" height="22" rx="11"/>
+  <text class="body-t" x="158" y="643" text-anchor="middle" style="font-size:11.5px;">2001 年 JOC 摘要通用条件</text>
+
+  <text class="chem-md" x="122" y="700" text-anchor="middle"><tspan class="c-rf">R</tspan><tspan class="c-rf" dy="2.5" font-size="9.5">F</tspan><tspan dy="-2.5" class="c-cl">–Cl</tspan></text>
+  <text class="note" x="122" y="719" text-anchor="middle">＋ 烯烃 / 炔烃 / 芳烃</text>
+
+  <!-- Solid conversion arrow -->
+  <text class="body-t" x="322" y="672" text-anchor="middle">NiCl<tspan dy="2" font-size="8.5">2</tspan><tspan dy="-2">（0.1 equiv）/ Zn（1.5 equiv）</tspan></text>
+  <text class="body-b" x="322" y="689" text-anchor="middle">PPh<tspan dy="2" font-size="8.5">3</tspan><tspan dy="-2">（0.4 equiv）</tspan></text>
+  <line x1="202" y1="698" x2="438" y2="698" stroke="#176e62" stroke-width="2.3" marker-end="url(#s3-arr-teal)"/>
+  <text class="note" x="322" y="717" text-anchor="middle">DMF，95–100 ℃，6–8 h</text>
+
+  <rect class="pill-teal" x="448" y="676" width="136" height="44" rx="8"/>
+  <text class="body-t" x="516" y="696" text-anchor="middle">氟烷基加成产物</text>
+  <text class="note" x="516" y="712" text-anchor="middle">还原产物 R<tspan dy="1.5" font-size="8">F</tspan><tspan dy="-1.5">H 痕量</tspan></text>
+
+  <text class="note" x="52" y="758">注：低价 Ni(0) 催化体系；3aa（72%）及 2026 年例（75%）不并作同一产物，另列正文。</text>
+
+  <!-- Right distribution comparison card (2001 review p. 808 range) -->
+  <rect class="box-gold" x="614" y="618" width="468" height="156" rx="8"/>
+  <text class="sub-head-gold" x="630" y="641">陈庆云 2001 年回顾第 808 页：一组实验的产物分布范围</text>
+
+  <!-- Earlier HMPA system -->
+  <rect class="pill-neutral" x="630" y="654" width="436" height="42" rx="7"/>
+  <text class="body-b" x="644" y="679">早期 HMPA 体系</text>
+  <text class="body" x="786" y="679">加成物：<tspan font-weight="700" fill="#4a635f">15%–30%</tspan></text>
+  <text class="body" x="928" y="679">R<tspan dy="1.5" font-size="8">F</tspan><tspan dy="-1.5">H：</tspan><tspan font-weight="700" fill="#a13426">≥ 40%</tspan></text>
+
+  <!-- Zn / NiCl2 / PPh3 in DMF -->
+  <rect class="pill-teal" x="630" y="704" width="436" height="44" rx="7"/>
+  <text class="body-t" x="644" y="730">Zn / NiCl<tspan dy="1.5" font-size="8">2</tspan><tspan dy="-1.5"> / PPh</tspan><tspan dy="1.5" font-size="8">3</tspan><tspan dy="-1.5"> · DMF</tspan></text>
+  <text class="body" x="802" y="730">加成物：<tspan font-weight="700" fill="#135c55" style="font-size:13.5px;">62%–78%</tspan></text>
+  <text class="body" x="954" y="730">R<tspan dy="1.5" font-size="8">F</tspan><tspan dy="-1.5">H：</tspan><tspan font-weight="700" fill="#135c55">痕量</tspan></text>
+
+  <text class="note" x="630" y="766">明示为原作者回顾的一组实验区间，不指派给单一底物。</text>
+
+  <!-- Footer -->
+  <text class="foot" x="24" y="801">依据：龙正宇、陈庆云 J. Org. Chem. 1999, 64: 4775–4782；黄小庭、陈庆云 J. Org. Chem. 2001, 66: 4651（摘要）；陈庆云《有机化学》2001, 21(11): 808。</text>
+</svg>
