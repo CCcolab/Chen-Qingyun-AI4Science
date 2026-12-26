@@ -1,0 +1,245 @@
+{
+  "schema_version": "301.0",
+  "presentation_id": "PLATFORM-F53-ACCESS-20261226-v301",
+  "publication_kind": "f53_access",
+  "previous_presentation_commit": "5431355e34ae72b2622ab91a1f2e92365ce77a0a",
+  "changed_html_paths": [
+    "topics/f53/index.html",
+    "topics/f53/application.html",
+    "topics/f53/perspective.html",
+    "topics/f53/references.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v300.json",
+    "sha256": "2685d1cf02bd38411f8a0bed922f4cef12570ef9c39de3278c2385dd395e50e2",
+    "presentation_id": "PLATFORM-F53-PAGES-20261225-v300"
+  },
+  "change_reason": "为 F-53 专题参考资料补充开放来源和页内查阅提示，区分原刊、作者摘要、相关研究和机构存档，保留原链接、页码和锚点。镀槽应用、制冷剂与环境研究分列图 3 和图 4，并保留旧图和旧链接。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "assets/f53_scheme3_plating_application.svg",
+      "sha256": "7e669fda7d418671c80419f36422042e21173c3065f68a603ad120194a4b9005",
+      "bytes": 12771
+    },
+    {
+      "path": "assets/f53_scheme4_refrigerants_and_environment.svg",
+      "sha256": "875a8686d3dc1e335017d26ff77dff59191fc607d509e1f1418a27c14094ca06",
+      "bytes": 18776
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/f53/index.html",
+      "old_sha256": "8bc1d6b8480aadd6787e075605466898bb2316aed4198adefffbe0a4223f86ac",
+      "old_bytes": 23088,
+      "new_sha256": "b627559a41349be59e41e7bbc3cc85e5be812d8a02dd98dc8ae3df5522672b57",
+      "new_bytes": 23209,
+      "edits": [
+        {
+          "old_offset": 8660,
+          "replacement": 0
+        },
+        {
+          "old_offset": 22089,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/application.html",
+      "old_sha256": "8d2b56fa382785b39284fc62cdef2a372dd85561906a080bfe074cc17af87263",
+      "old_bytes": 14927,
+      "new_sha256": "7644ef3d006aa9b5c1c58ac3591f39b8fedf4810b555a9948dcdc9862ef7198d",
+      "new_bytes": 14978,
+      "edits": [
+        {
+          "old_offset": 8143,
+          "replacement": 2
+        },
+        {
+          "old_offset": 8371,
+          "replacement": 3
+        },
+        {
+          "old_offset": 8537,
+          "replacement": 4
+        },
+        {
+          "old_offset": 8911,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/perspective.html",
+      "old_sha256": "ba789b37ffb65d0e3c040ef98db9fcf8cd6ee6dd003ee28d793ee301e2af3627",
+      "old_bytes": 11225,
+      "new_sha256": "09843516390d731c70fd147259d206d2e0dde4d629703222bd04c409c3ccdbfb",
+      "new_bytes": 11559,
+      "edits": [
+        {
+          "old_offset": 2602,
+          "replacement": 6
+        },
+        {
+          "old_offset": 6379,
+          "replacement": 7
+        },
+        {
+          "old_offset": 6699,
+          "replacement": 8
+        },
+        {
+          "old_offset": 6891,
+          "replacement": 9
+        },
+        {
+          "old_offset": 7229,
+          "replacement": 10
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/references.html",
+      "old_sha256": "8b83291944f7686da7cc02d1477586f8bae1f29ed5a6da5f5d6df87029731162",
+      "old_bytes": 29770,
+      "new_sha256": "c336c2121ec907e92935a6943f2c0aa6d447b03cd0aee58685e551bf25339222",
+      "new_bytes": 37558,
+      "edits": [
+        {
+          "old_offset": 2930,
+          "replacement": 11
+        },
+        {
+          "old_offset": 9353,
+          "replacement": 12
+        },
+        {
+          "old_offset": 14594,
+          "replacement": 13
+        },
+        {
+          "old_offset": 17542,
+          "replacement": 14
+        },
+        {
+          "old_offset": 19670,
+          "replacement": 15
+        },
+        {
+          "old_offset": 25154,
+          "replacement": 16
+        },
+        {
+          "old_offset": 28538,
+          "replacement": 17
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "d47d8e95bb032378d69b7330049b56a6c2e23d553ef3e276f39661c620d0860a",
+      "old_bytes": 43729,
+      "new_sha256": "a677ded1fd003d5d8e7e9e8996162f638156228a1bd947ee66c1221154f8cf22",
+      "new_bytes": 43831,
+      "edits": [
+        {
+          "old_offset": 16221,
+          "replacement": 18
+        },
+        {
+          "old_offset": 38745,
+          "replacement": 19
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "3-perspective\" data-chapter=\"perspective.html\" href=\"perspective.html#a04-scheme3-perspective\">前往图 3",
+      "new": "4\" data-chapter=\"perspective.html\" href=\"perspective.html#a04-scheme4\">前往图 4　制冷剂与环境 →</a>\n    <a id=\"a04-scheme3-perspective\" data-chapter=\"perspective.html\" href=\"perspective.html#a04-scheme3-perspective\">前往图 4"
+    },
+    {
+      "old": "3-perspective\">图 3",
+      "new": "4\">图 4"
+    },
+    {
+      "old": "industry_and_environment",
+      "new": "plating_application"
+    },
+    {
+      "old": "（A、B 区）",
+      "new": ""
+    },
+    {
+      "old": "industry_and_environment.svg\" width=\"1120\" height=\"1004\" alt=\"从送样、管道进釜到扩大试验。镀槽剖面对照加入 F-53 前后飞沫逸出的情形，旁列天津与上海两家工厂的节铬记录。下半图为制冷剂和环境研究",
+      "new": "plating_application.svg\" width=\"1120\" height=\"482\" alt=\"从送样、管道进釜到扩大试验。镀槽剖面对照加入 F-53 前后飞沫逸出的情形，旁列天津与上海两家工厂的节铬记录"
+    },
+    {
+      "old": "、B 区记录厂所协作与镀槽试用。1982 年展览资料记载的年产能力为 2 吨，使用单位有 985 个。天津厂按月记录节省的氧化铬，上海厂按年记录节省的铬酐。<a href=\"perspective.html#a04-refrigerant-connections\">C、D 区的",
+      "new": " 区按时间列出送样、试制和扩大试验。B 区对照加入 F-53 前后镀液微滴逸出的情形。1982 年展览资料记载的年产能力为 2 吨，使用单位有 985 个。天津厂每月节约氧化铬 10 千克，上海厂全年节约铬酐 3060 千克。<a href=\"references.html#a04-book-factories\">两厂记录</a> · <a href=\"perspective.html#a04-scheme4\">图 4　"
+    },
+    {
+      "old": "3-perspective\">图 3",
+      "new": "4\">图 4"
+    },
+    {
+      "old": "figure class=\"a04-scheme\" id=\"a04-scheme3-perspective\">\n      <a class=\"a04-scheme-preview\" href=\"../../assets/f53_scheme3_industry_and_environment.svg\" data-title=\"图 3　F-53 走进镀槽之后\" aria-label=\"放大图解　图 3　F-53 走进镀槽之后",
+      "new": "span class=\"a04-anchor-alias\" id=\"a04-scheme3-perspective\" aria-hidden=\"true\"></span>\n    <figure class=\"a04-scheme\" id=\"a04-scheme4\">\n      <a class=\"a04-scheme-preview\" href=\"../../assets/f53_scheme4_refrigerants_and_environment.svg\" data-title=\"图 4　F-53 的工艺延伸与 F-53B 环境研究\" aria-label=\"放大图解　图 4　F-53 的工艺延伸与 F-53B 环境研究"
+    },
+    {
+      "old": "3　制冷剂与环境研究（C、D 区）",
+      "new": "4　制冷剂与环境研究"
+    },
+    {
+      "old": "3_industry_and_environment.svg\" width=\"1120\" height=\"1004\" alt=\"上半图记录 F-53 的试制和应用。下半图分别示出含碘副产物制备 F-115、液相氟化制备 HFC-134a，并按磺酸钾端对齐全氟端和含氯的八碳、十碳结构",
+      "new": "4_refrigerants_and_environment.svg\" width=\"1120\" height=\"624\" alt=\"A 区展示含碘副产物用于制备 F-115，以及液相工艺用于研制 HFC-134a。B 区比较 F-53 与商品 F-53B 中两种含氯组分的结构，列出温州水样数据"
+    },
+    {
+      "old": "3　F-53 走进镀槽之后</strong> C 区区分了副产物的利用和液相工艺经验的借鉴。D 区将三种钾盐的磺酸盐端对齐，可比较链末的氟和氯，再看十碳组分多出的两个 CF₂。温州水样的浓度数据对应含氯八碳组分。<a href=\"application.html#a04-workshop\">A、B 区的镀槽现场记录",
+      "new": "4　F-53 的工艺延伸与 F-53B 环境研究</strong> A 区的两条路线分别沿用了试制副产物和液相工艺经验。1978 年论文中的氟化实验另制前体。B 区对齐三种钾盐的磺酸盐端，可比较链末的氟和氯，再看十碳组分多出的两个 CF₂。温州水样数据对应含氯八碳组分，废水以 μg/L 计，受纳地表水以 ng/L 计。<a href=\"references.html#a04-book-refrigerants\">制冷剂原刊与专利</a> · <a href=\"references.html#ref-cq-r12\">温州水样研究</a> · <a href=\"application.html#a04-scheme3\">图 3　镀槽应用"
+    },
+    {
+      "old": "",
+      "new": "  <p class=\"muted\">部分期刊要求登录或验证。可先读条目中的查阅提示，再按需打开全文、摘要或相关研究。上海有机所存档标有文件大小，若浏览器未跳到指定页，请在阅读器中输入所列的 PDF 页码。</p>\n"
+    },
+    {
+      "old": "</li>\n      <li id=\"a04-source-tetrahedron-2013\" data-chapters=\"design legacy\">张成潘、陈庆云、郭勇、肖吉昌。<i lang=\"en\">Bi-functional fluoroalkylation reagents: an introduction to halo-substituted 3-oxa-perfluoroalkanesulfonyl fluorides</i>。<i>Tetrahedron</i> 2013，69(51)：10955–10989。<a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0040402013016037\" target=\"_blank\" rel=\"noopener noreferrer\">期刊摘要与引言</a> · <a href=\"https://www.sioc.ac.cn/xiaogroup/publications/thesis/2013/202407/P020240725468832281258.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所存档（PDF第2页）</a>。引言及参考文献4(a)–(c)述及1970年代的合成。DOI 10.1016/j.tet.2013.10.058。</li>\n      <li id=\"a04-source-sulfinato-2012\" data-chapters=\"legacy\">黄炳南、黄维垣、胡昌明。<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/Y1981/V39/I5/481\" target=\"_blank\" rel=\"noopener noreferrer\">《全氟烷基碘化物的脱碘亚磺化反应和合成全氟磺酸的新方法》</a>。《化学学报》1981，39(5)：481–483。<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=342352#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">原刊第 481 页，化合物 1–3 的结构与氟谱</a>。发现经过另见张成潘、陈庆云、郭勇、肖吉昌、Yu-Cheng Gu 的综述 <i lang=\"en\">Progress in fluoroalkylation of organic compounds via sulfinatodehalogenation initiation system</i>，<i>Chem. Soc. Rev.</i> 2012，41：4536–4559。<a href=\"https://www.sioc.ac.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所存档（第4537页，PDF第2页）</a> · <a href=\"https://doi.org/10.1039/C2CS15352A\" target=\"_blank\" rel=\"noopener noreferrer\">期刊题录与摘要</a>。</li>\n      <li id=\"a04-source-pd-coupling\" data-chapters=\"legacy\">陈庆云、杨震宇，<a href=\"https://doi.org/10.1016/S0040-4039(00)84208-2\" target=\"_blank\" rel=\"noopener noreferrer\"><i>Tetrahedron Lett.</i> 1986，27(10)：1171–1174</a>（炔、烯）。陈庆云、何亚波、杨震宇，<a href=\"https://sioc-journal.cn/Jwk_yjhx/CN/abstract/abstract329932.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">《有机化学》1987，7(6)：474–476</a>（有机锡）。陈庆云、何亚波，<a href=\"https://doi.org/10.1002/cjoc.19900080511\" target=\"_blank\" rel=\"noopener noreferrer\"><i>Chin. J. Chem.</i> 1990，8(5)：451–468</a>（有机锌、锡、铝）。另见<a href=\"#ref-cq-r04-p806\">2001年回顾第806页</a>。</li>\n      <li id=\"a04-source-nsr-2017\" data-chapters=\"legacy\">Qinghe Liu、Chuanfa Ni、Jinbo Hu。<i lang=\"en\">China’s flourishing synthetic organofluorine chemistry: innovations in the new millennium</i>。<i>National Science Review</i> 2017，4(3)：303–325。<a href=\"https://www.sioc.ac.cn/hjbktz/lwfb/202109/P020210923576712142943.pdf#page=3\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所存档（第305页，PDF第3页）</a> · <a href=\"https://academic.oup.com/nsr/article/4/3/303/3888637\" target=\"_blank\" rel=\"noopener noreferrer\">期刊文章页</a>。DOI 10.1093/nsr/nwx058。",
+      "new": "\n        <div class=\"a04-audit-note\"><strong>磺内酯的形成与开环</strong>　England 的早期专利在例 I 的 A 部分记载四氟乙烯与三氧化硫成环。1972 年综述讨论这类四元环怎样开环。专利和后来的图式可核对反应，两篇原刊的题名和页码见上。<br>\n          <a href=\"https://patentimages.storage.googleapis.com/25/df/03/533c23114c92c9/US2852554.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">1958 年专利全文 · 第 1 页</a> · <a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2014/202407/P020240725476507186393.pdf#page=3\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所存档 · 2014 年综述第 30 页图式 1（PDF 第 3 页，6.32 MB）</a> · <a href=\"https://api.crossref.org/works/10.1021/ja01508a051\" target=\"_blank\" rel=\"noopener noreferrer\">1960 年题录（Crossref）</a> · <a href=\"https://api.crossref.org/works/10.1002/anie.197205831\" target=\"_blank\" rel=\"noopener noreferrer\">1972 年摘要（Crossref）</a></div>\n      </li>\n      <li id=\"a04-source-tetrahedron-2013\" data-chapters=\"design legacy\">张成潘、陈庆云、郭勇、肖吉昌。<i lang=\"en\">Bi-functional fluoroalkylation reagents: an introduction to halo-substituted 3-oxa-perfluoroalkanesulfonyl fluorides</i>。<i>Tetrahedron</i> 2013，69(51)：10955–10989。DOI 10.1016/j.tet.2013.10.058。\n        <div class=\"a04-audit-note\"><strong>第 10956 页 · 引言与合成路线</strong>　引言以文献 4(a)–(c) 追溯 20 世纪 70 年代的工作。先看四碳碘代醚 1a，再沿碘端追踪四氟乙烯调聚后生成的长链同系物。<br>\n          <a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2013/202407/P020240725468832281258.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所全文（PDF 第 2 页，2.75 MB）</a> · <a href=\"https://www.sioc.ac.cn/xiaogroup/publications/thesis/2013/202407/P020240725468832281258.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">同页备用</a> · <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0040402013016037\" target=\"_blank\" rel=\"noopener noreferrer\">原刊摘要与引言</a></div>\n      </li>\n      <li id=\"a04-source-sulfinato-2012\" data-chapters=\"legacy\">黄炳南、黄维垣、胡昌明。<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/Y1981/V39/I5/481\" target=\"_blank\" rel=\"noopener noreferrer\">《全氟烷基碘化物的脱碘亚磺化反应和合成全氟磺酸的新方法》</a>。《化学学报》1981，39(5)：481–483。<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=342352#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">原刊第 481 页，化合物 1–3 的结构与氟谱</a>。发现经过另见张成潘、陈庆云、郭勇、肖吉昌、Yu-Cheng Gu 的综述 <i lang=\"en\">Progress in fluoroalkylation of organic compounds via sulfinatodehalogenation initiation system</i>，<i>Chem. Soc. Rev.</i> 2012，41：4536–4559。\n        <div class=\"a04-audit-note\"><strong>第 4537 页 · 发现经过</strong>　2012 年综述以钠盐回顾亚磺化脱卤。核对本专题的 66% 和 90% 两组实验时，请查上列 1981 年原刊第 481 页。该页列的是亚硫酸钾和相应的亚磺酸钾。<br>\n          <a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所综述全文（PDF 第 2 页，2.81 MB）</a> · <a href=\"https://www.sioc.ac.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">同页备用</a> · <a href=\"https://doi.org/10.1039/C2CS15352A\" target=\"_blank\" rel=\"noopener noreferrer\">2012 年原刊</a></div>\n      </li>\n      <li id=\"a04-source-pd-coupling\" data-chapters=\"legacy\">陈庆云、杨震宇，<a href=\"https://doi.org/10.1016/S0040-4039(00)84208-2\" target=\"_blank\" rel=\"noopener noreferrer\"><i>Tetrahedron Lett.</i> 1986，27(10)：1171–1174</a>（炔、烯）。陈庆云、何亚波、杨震宇，<a href=\"https://sioc-journal.cn/Jwk_yjhx/CN/abstract/abstract329932.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">《有机化学》1987，7(6)：474–476</a>（有机锡）。陈庆云、何亚波，<a href=\"https://doi.org/10.1002/cjoc.19900080511\" target=\"_blank\" rel=\"noopener noreferrer\"><i>Chin. J. Chem.</i> 1990，8(5)：451–468</a>（有机锌、锡、铝）。另见<a href=\"#ref-cq-r04-p806\">2001年回顾第806页</a>。\n        <div class=\"a04-audit-note\"><strong>按偶联试剂查阅</strong>　1986 年论文讨论炔和烯。1987 年中文论文可查有机锡试剂的实例，1990 年论文把范围扩展到有机锌、锡和铝。三篇论文分别著录，样品与 F-53 试制的关系仍待核实。<br>\n          <a href=\"https://api.crossref.org/works/10.1016/S0040-4039(00)84208-2\" target=\"_blank\" rel=\"noopener noreferrer\">1986 年题录（Crossref）</a> · <a href=\"https://sioc-journal.cn/Jwk_yjhx/CN/abstract/abstract329733.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">相关研究 · 1987 年磺酸苯酯的制备，第 143–145 页</a> · <a href=\"https://api.crossref.org/works/10.1002/cjoc.19900080511\" target=\"_blank\" rel=\"noopener noreferrer\">1990 年摘要（Crossref）</a></div>\n      </li>\n      <li id=\"a04-source-nsr-2017\" data-chapters=\"legacy\">Qinghe Liu、Chuanfa Ni、Jinbo Hu。<i lang=\"en\">China’s flourishing synthetic organofluorine chemistry: innovations in the new millennium</i>。<i>National Science Review</i> 2017，4(3)：303–325。DOI 10.1093/nsr/nwx058。\n        <div class=\"a04-audit-note\"><strong>第 305 页 · Difluorocarbene</strong>　该节开头统计陈庆云等自 20 世纪 80 年代以来利用四氟乙烷-β-磺内酯报道的 18 种二氟卡宾前体，并介绍其中能在酸性条件下产生二氟卡宾的游离酸。<br>\n          <a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923576712142943.pdf#page=3\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所全文（PDF 第 3 页，2.29 MB）</a> · <a href=\"https://www.sioc.ac.cn/hjbktz/lwfb/202109/P020210923576712142943.pdf#page=3\" target=\"_blank\" rel=\"noopener noreferrer\">同页备用</a> · <a href=\"https://academic.oup.com/nsr/article/4/3/303/3888637\" target=\"_blank\" rel=\"noopener noreferrer\">原刊文章页</a></div>\n      "
+    },
+    {
+      "old": "中国科学院奖项的两处记录。上海有机所公开的<a href=\"https://www.sioc.ac.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf#page=22\" target=\"_blank\" rel=\"noopener noreferrer\">《黄维垣院士90华诞志庆集》成果表（PDF第22页）</a>记1980年「中国科学院重大科技成果一等奖」。<a href=\"#ref-cq-r04-p805\">陈庆云2001年回顾第805页</a>将「中国科学院科技进步一等奖」与上海市奖、国家发明奖并列。两处用名有别，有待原始授奖档案确认。</li>\n      <li id=\"a04-source-chem2024\" data-chapters=\"design application legacy perspective\">刘超、郭勇、肖吉昌。<em lang=\"en\">The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry</em>。《Chem》，2024，10(1)：7–18。DOI 10.1016/j.chempr.2023.12.002。<a href=\"https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html#:~:text=The%20legacy%20of%20Prof.\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所图书馆摘要可直接阅读</a> · <a href=\"https://doi.org/10.1016/j.chempr.2023.12.002\" target=\"_blank\" rel=\"noopener noreferrer\">出版商入口（DOI）</a>。<a href=\"https://www.sciencedirect.com/science/article/pii/S2451929423005739\" target=\"_blank\" rel=\"noopener noreferrer\">ScienceDirect 原文（Open archive）</a> · <a href=\"https://sercgft.sit.edu.cn/info/1111/1311.htm\" target=\"_blank\" rel=\"noopener noreferrer\">上海应用技术大学中文回顾</a>。参阅生平之后的 F-53 一节及随后关于单电子转移的讨论。</li>\n      <li id=\"a04-source-chlorides\" data-chapters=\"legacy\">龙正宇、陈庆云。含氟氯代物与烯烃、炔烃的加成。<i>J. Org. Chem.</i> 1999，64，4775–4782。<a href=\"https://doi.org/10.1021/jo9900937\" target=\"_blank\" rel=\"noopener noreferrer\">原刊</a> · <a href=\"https://pubmed.ncbi.nlm.nih.gov/11674551/\" target=\"_blank\" rel=\"noopener noreferrer\">作者摘要与分步加成实例</a>",
+      "new": "《黄维垣院士90华诞志庆集》与陈庆云的回顾文章对院级奖项的记载。\n        <div class=\"a04-audit-note\"><strong>印刷第 42–43 页 · 成果表</strong>　左页第 42 页将「新型铬雾抑制剂 F-53」列为 1980 年中国科学院重大科技成果一等奖。陈庆云在 2001 年回顾中将「中国科学院科技进步一等奖」与上海市奖、国家发明奖并列。两处用名有别，有待原始授奖档案确认。<br>\n          <a href=\"https://sioc.cas.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf#page=22\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所《志庆集》（PDF 第 22 页，8.55 MB）</a> · <a href=\"https://www.sioc.ac.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf#page=22\" target=\"_blank\" rel=\"noopener noreferrer\">同页备用</a> · <a href=\"#ref-cq-r04-p805\">2001 年回顾第 805 页</a></div>\n      </li>\n      <li id=\"a04-source-chem2024\" data-chapters=\"design application legacy perspective\">刘超、郭勇、肖吉昌。<em lang=\"en\">The legacy of Prof. Qing-Yun Chen: Organofluorine chemistry</em>。《Chem》，2024，10(1)：7–18。DOI 10.1016/j.chempr.2023.12.002。\n        <div class=\"a04-audit-note\"><strong>从 F-53 到后续研究</strong>　可先读上海有机所的英文摘要和上海应用技术大学刊载的中文回顾。查阅英文原文时，从生平之后的 F-53 一节读起，再看含醚中间体和副产物怎样引出后续的单电子转移研究。<br>\n          <a href=\"https://sioc.cas.cn/lib/inforres/paper/202403/t20240301_7008517.html#:~:text=The%20legacy%20of%20Prof.\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所图书馆摘要</a> · <a href=\"https://sercgft.sit.edu.cn/info/1111/1311.htm\" target=\"_blank\" rel=\"noopener noreferrer\">上海应用技术大学中文回顾</a> · <a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/\" target=\"_blank\" rel=\"noopener noreferrer\">肖吉昌课题组题录（第 180 条）</a> · <a href=\"https://www.sciencedirect.com/science/article/pii/S2451929423005739\" target=\"_blank\" rel=\"noopener noreferrer\">ScienceDirect 原文（Open archive）</a> · <a href=\"https://doi.org/10.1016/j.chempr.2023.12.002\" target=\"_blank\" rel=\"noopener noreferrer\">原刊 DOI</a></div>\n      </li>\n      <li id=\"a04-source-chlorides\" data-chapters=\"legacy\">龙正宇、陈庆云。含氟氯代物与烯烃、炔烃的加成。<i>J. Org. Chem.</i> 1999，64，4775–4782。\n        <div class=\"a04-audit-note\"><strong>分步加成 · 2012 年综述第 4550 页</strong>　页首讨论 I(CF₂)ₙCl（n = 2、4）的两端。碘端先与烯烃成键，保留的氯端还可与另一种烯烃反应。文献 72 指向这篇 1999 年原作。<br>\n          <a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf#page=15\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所综述全文（PDF 第 15 页，2.81 MB）</a> · <a href=\"https://www.sioc.ac.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf#page=15\" target=\"_blank\" rel=\"noopener noreferrer\">同页备用</a> · <a href=\"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:11674551%20AND%20SRC:MED&amp;resultType=core&amp;format=json\" target=\"_blank\" rel=\"noopener noreferrer\">Europe PMC 摘要数据</a> · <a href=\"https://doi.org/10.1021/jo9900937\" target=\"_blank\" rel=\"noopener noreferrer\">1999 年原刊</a> · <a href=\"https://pubmed.ncbi.nlm.nih.gov/11674551/\" target=\"_blank\" rel=\"noopener noreferrer\">PubMed 摘要</a></div>\n      "
+    },
+    {
+      "old": "<a href=\"https://doi.org/10.1021/jo061743r\" target=\"_blank\" rel=\"noopener noreferrer\">原刊</a> · <a href=\"https://pubmed.ncbi.nlm.nih.gov/17168596/\" target=\"_blank\" rel=\"noopener noreferrer\">作者摘要</a> · <a href=\"https://ndownloader.figshare.com/files/4743355#page=13\" target=\"_blank\" rel=\"noopener noreferrer\">ACS 补充材料 S13，Zn12</a> · <a href=\"https://www.sioc.ac.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf#page=17\" target=\"_blank\" rel=\"noopener noreferrer\">张成潘等 2012 年综述第 4552 页图式 71</a>",
+      "new": "\n        <div class=\"a04-audit-note\"><strong>补充材料 S13 与综述第 4552 页</strong>　在 ACS 补充材料中查找 Zn12。另见 2012 年综述图式 71，可沿着含氯侧链核对分子内关环、还原脱氟和芳构化的过程。<br>\n          <a href=\"https://ndownloader.figshare.com/files/4743355#page=13\" target=\"_blank\" rel=\"noopener noreferrer\">ACS 补充材料 S13 · Zn12</a> · <a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf#page=17\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所综述图式 71（PDF 第 17 页，2.81 MB）</a> · <a href=\"https://www.sioc.ac.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf#page=17\" target=\"_blank\" rel=\"noopener noreferrer\">同页备用</a> · <a href=\"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17168596%20AND%20SRC:MED&amp;resultType=core&amp;format=json\" target=\"_blank\" rel=\"noopener noreferrer\">Europe PMC 摘要数据</a> · <a href=\"https://doi.org/10.1021/jo061743r\" target=\"_blank\" rel=\"noopener noreferrer\">2006 年原刊</a> · <a href=\"https://pubmed.ncbi.nlm.nih.gov/17168596/\" target=\"_blank\" rel=\"noopener noreferrer\">PubMed 摘要</a></div>\n      "
+    },
+    {
+      "old": "<a href=\"https://www.sioc.ac.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf#page=28\" target=\"_blank\" rel=\"noopener noreferrer\">《黄维垣院士90华诞志庆集》（PDF第28页）</a>。对应印刷第54–55页，陈庆云《高山景行 士之楷模》记载赴美途中所作报告。",
+      "new": "陈庆云。《高山景行 士之楷模》，载《黄维垣院士90华诞志庆集》。\n        <div class=\"a04-audit-note\"><strong>印刷第 54–55 页 · 赴美报告</strong>　陈庆云回忆 1979 年随黄维垣等赴美，提到杜邦、3M 等访问单位，并将沿途所作报告记为《全氟醚基磺酸的合成和应用》。<br>\n          <a href=\"https://sioc.cas.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf#page=28\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所《志庆集》（PDF 第 28 页，8.55 MB）</a> · <a href=\"https://www.sioc.ac.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf#page=28\" target=\"_blank\" rel=\"noopener noreferrer\">同页备用</a></div>\n      "
+    },
+    {
+      "old": "：139419。<a href=\"https://hero.epa.gov/reference/11316339/\" target=\"_blank\" rel=\"noopener noreferrer\">美国环保署文献库摘要</a> · <a href=\"https://doi.org/10.1016/j.chemosphere.2023.139419\" target=\"_blank\" rel=\"noopener noreferrer\">期刊入口（采样年份见引言）</a>。",
+      "new": "，文章号 139419。\n        <div class=\"a04-audit-note\"><strong>商品样品 · 采样年份见摘要</strong>　Cheng 等分析了 2013、2015 和 2021 年采集的中国市场抑雾剂样品。作者据此判断，6:2 氟调聚磺酸盐（6:2 FTS）已成为主要替代品。<br>\n          <a href=\"https://hero.epa.gov/reference/11316339/\" target=\"_blank\" rel=\"noopener noreferrer\">美国环保署 HERO 摘要</a> · <a href=\"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37419156%20AND%20SRC:MED&amp;resultType=core&amp;format=json\" target=\"_blank\" rel=\"noopener noreferrer\">Europe PMC 摘要数据</a> · <a href=\"https://doi.org/10.1016/j.chemosphere.2023.139419\" target=\"_blank\" rel=\"noopener noreferrer\">原刊文章页</a></div>\n      "
+    },
+    {
+      "old": "",
+      "new": "\n        <div class=\"a04-audit-note\"><strong>图 4 A · 原刊与专利</strong>　致冷剂小组《五氟氯乙烷合成简法》，《化学学报》1978 年第 36 卷第 1 期，第 77–79 页。第 77 页列 F-502 的质量配比，第 78 页列另取 2.6 kg 前体、分馏得到 1.22 kg F-115 的实验，原报收率 80.3%。林永达、梁与达的专利申请公开说明书 CN1075708A 例一用十碳含氯醚磺酰氟作催化剂。后续仅用氟化钾水溶液的试验见传记第 58 页。<br>\n          <a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/Y1978/V36/I1/77\" target=\"_blank\" rel=\"noopener noreferrer\">1978 年原刊题录</a> · <a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=342568#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">第 78 页（PDF 第 2 页）</a> · <a href=\"https://patents.google.com/patent/CN1075708A/zh\" target=\"_blank\" rel=\"noopener noreferrer\">1993 年专利说明书</a> · <a href=\"https://patentimages.storage.googleapis.com/c2/49/7b/31a6ddc3ba5671/CN1075708A.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">例一（PDF 第 4 页）</a></div>"
+    },
+    {
+      "old": "",
+      "new": "import f53_access_publication as f53_access\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (f53_access, f53_access.V300_ADDITIONS)"
+    }
+  ]
+}
