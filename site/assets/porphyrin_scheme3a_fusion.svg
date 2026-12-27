@@ -1,0 +1,401 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 760" id="porph-s3a-svg" width="1120" height="760" role="img" aria-labelledby="porph-s3a-title porph-s3a-desc">
+  <title id="porph-s3a-title">三个链碳，为什么能关出五元环与八元环？</title>
+  <desc id="porph-s3a-desc">含氟侧链关环与四重稠合芳构化原子计数图解。上半部据 2012 年 Chem. Soc. Rev. 图式 70（源自 2005 EurJOC），从固定三碳含氟链拟议自由基 241（虚框）出发，分别点亮两条关环回路：3 个链碳加 2 个原有吡咯 β 碳围成稠合五元环 238（3 + 2），3 个链碳加 5 个原有骨架碳（至相邻 meso-苯基邻位）围成八元环 239（3 + 5），二者下方共用括线标明合计收率 30%（不分摊），另注开链产物 237（2%）及五碳链七元环 243（15%）。下半部据图式 71（2006 JOC）单独起图：带四条 –(CF2)4Cl 侧链的金属卟啉 244（全分子 32 个 F）经 Na2S2O4/K2CO3 在 DMSO 100 ℃ 反应 10–30 min，经示意中间体 [245] 转化为四面各稠合一个四氟苯六元环的 246（Zn/Ni/Cu 系列 8%–40%，全分子 16 个 F，32 到 16 为结构计数差值）。右侧局部放大单条四碳链（8 F）芳构化为四个芳香 C–F，并以 2006 年原作 Zn12 氟谱实测两组信号（约 −132 ppm 积分 8.22 与 −158 ppm 积分 8.10）收尾。</desc>
+
+  <defs>
+    <style>
+      #porph-s3a-svg .canvas { fill: #fffefa; }
+      #porph-s3a-svg .hdr-band { fill: #123f39; }
+      #porph-s3a-svg .hdr-title { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 23px; font-weight: 700; fill: #fffefa; letter-spacing: 0.4px; }
+      #porph-s3a-svg .hdr-sub { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #d5e6de; }
+
+      #porph-s3a-svg .panel { fill: #f4f8f4; stroke: #cfe0d4; stroke-width: 1.25; }
+      #porph-s3a-svg .panel-hero { fill: #f9f6ef; stroke: #d9cbb3; stroke-width: 1.3; }
+      #porph-s3a-svg .box-white { fill: #fffefa; stroke: #d6e3d8; stroke-width: 1.1; }
+      #porph-s3a-svg .box-gold { fill: #fffefa; stroke: #dfc9aa; stroke-width: 1.25; }
+      #porph-s3a-svg .box-dash { fill: #fffefa; stroke: #176e62; stroke-width: 1.3; stroke-dasharray: 5 3.5; }
+      #porph-s3a-svg .pill-teal { fill: #eaf4ef; stroke: #b8d5ca; stroke-width: 1; }
+      #porph-s3a-svg .pill-gold { fill: #fcf4e7; stroke: #dfc9aa; stroke-width: 1; }
+      #porph-s3a-svg .pill-neutral { fill: #eef0ec; stroke: #cfd4ce; stroke-width: 1; }
+
+      #porph-s3a-svg .accent-teal { fill: #176e62; }
+      #porph-s3a-svg .accent-gold { fill: #aa7545; }
+      #porph-s3a-svg .badge-teal { fill: #176e62; }
+      #porph-s3a-svg .badge-gold { fill: #aa7545; }
+      #porph-s3a-svg .badge-txt { font-family: Verdana, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #fffefa; }
+
+      #porph-s3a-svg .sec-title { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 16px; font-weight: 700; fill: #123f39; }
+      #porph-s3a-svg .chem-md { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #183632; }
+      #porph-s3a-svg .chem-sm { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 11.4px; font-weight: 700; fill: #183632; }
+      #porph-s3a-svg .chem-xs { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 10.2px; font-weight: 700; fill: #183632; }
+      #porph-s3a-svg .c-new { fill: #135c55; }
+      #porph-s3a-svg .c-keep { fill: #9c6228; }
+      #porph-s3a-svg .c-leave { fill: #a13426; }
+      #porph-s3a-svg .dot-num { font-family: Verdana, Arial, sans-serif; font-size: 9.2px; font-weight: 700; fill: #fffefa; }
+
+      #porph-s3a-svg .body { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; fill: #2b4541; }
+      #porph-s3a-svg .body-b { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #123f39; }
+      #porph-s3a-svg .body-t { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #135c55; }
+      #porph-s3a-svg .body-g { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #8b5626; }
+      #porph-s3a-svg .note { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.4px; fill: #4a635f; }
+      #porph-s3a-svg .axis-lbl { font-family: Verdana, Arial, sans-serif; font-size: 10.6px; fill: #4a635f; }
+      #porph-s3a-svg .foot { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.4px; fill: #4e6662; }
+    </style>
+
+    <marker id="s3a-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#176e62"/>
+    </marker>
+    <marker id="s3a-arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#aa7545"/>
+    </marker>
+
+    <clipPath id="s3a-clip-a"><rect x="22" y="76" width="1076" height="312" rx="10"/></clipPath>
+    <clipPath id="s3a-clip-b"><rect x="22" y="398" width="1076" height="320" rx="10"/></clipPath>
+
+    <!-- Reusable 20-vertex porphyrin core for lower Scheme 71 -->
+    <g id="s3a-porph-core">
+      <g stroke="#294c46" stroke-width="1.5" stroke-linecap="round">
+        <line x1="-18" y1="-38" x2="-6" y2="-28"/>
+        <line x1="18" y1="-38" x2="6" y2="-28"/>
+        <line x1="-18" y1="38" x2="-6" y2="28"/>
+        <line x1="18" y1="38" x2="6" y2="28"/>
+        <line x1="-42" y1="-17" x2="-30" y2="-7"/>
+        <line x1="-42" y1="17" x2="-30" y2="7"/>
+        <line x1="42" y1="-17" x2="30" y2="-7"/>
+        <line x1="42" y1="17" x2="30" y2="7"/>
+      </g>
+      <polygon fill="none" stroke="#183632" stroke-width="1.8" stroke-linejoin="round"
+        points="-11,-58 11,-58 18,-38 37,-33 42,-17 62,-11 62,11 42,17 37,33 18,38 11,58 -11,58 -18,38 -37,33 -42,17 -62,11 -62,-11 -42,-17 -37,-33 -18,-38"/>
+      <g stroke="#183632" stroke-width="1.4" stroke-linecap="round">
+        <line x1="57.2" y1="-9" x2="57.2" y2="9"/>
+        <line x1="38.2" y1="19.2" x2="27.8" y2="10.4"/>
+        <line x1="34.2" y1="28.6" x2="18.2" y2="33.0"/>
+        <line x1="9" y1="53.2" x2="-9" y2="53.2"/>
+        <line x1="-18.2" y1="33.0" x2="-34.2" y2="28.6"/>
+        <line x1="-38.2" y1="19.2" x2="-27.8" y2="10.4"/>
+        <line x1="-57.2" y1="9" x2="-57.2" y2="-9"/>
+        <line x1="-37.2" y1="-17.8" x2="-32.8" y2="-31.4"/>
+        <line x1="-13.6" y1="-39.5" x2="-7.8" y2="-54.8"/>
+        <line x1="7.8" y1="-54.8" x2="13.6" y2="-39.5"/>
+        <line x1="32.8" y1="-31.4" x2="37.2" y2="-17.8"/>
+      </g>
+      <!-- 4 meso Ph stubs -->
+      <g stroke="#9c6228" stroke-width="1.5"><line x1="37" y1="33" x2="48" y2="43"/><line x1="-37" y1="33" x2="-48" y2="43"/><line x1="-37" y1="-33" x2="-48" y2="-43"/><line x1="37" y1="-33" x2="48" y2="-43"/></g>
+      <text class="chem-xs c-keep" x="51" y="53" text-anchor="start">Ph</text>
+      <text class="chem-xs c-keep" x="-51" y="53" text-anchor="end">Ph</text>
+      <text class="chem-xs c-keep" x="-51" y="-46" text-anchor="end">Ph</text>
+      <text class="chem-xs c-keep" x="51" y="-46" text-anchor="start">Ph</text>
+      <text class="chem-md" x="0" y="5" text-anchor="middle" style="font-size:15px;">M</text>
+    </g>
+  </defs>
+
+  <!-- Canvas & Deep-Teal Header -->
+  <rect class="canvas" x="0" y="0" width="1120" height="760"/>
+  <rect class="hdr-band" x="0" y="0" width="1120" height="66"/>
+  <rect x="0" y="63" width="1120" height="3" fill="#aa7545"/>
+  <text class="hdr-title" x="560" y="33" text-anchor="middle">三个链碳，为什么能关出五元环与八元环？</text>
+  <text class="hdr-sub" x="560" y="54" text-anchor="middle">先沿键连线数原子：2012 综述图式 70（两条环化回路）与图式 71（四重稠合芳构化 · 32 F → 16 F）</text>
+
+  <!-- =========================================================
+       UPPER PANEL (A): SCHEME 70 - 3+2 FIVE-MEMBERED vs 3+5 EIGHT-MEMBERED
+       ========================================================= -->
+  <rect class="panel" x="22" y="76" width="1076" height="312" rx="10"/>
+  <rect class="accent-teal" x="22" y="76" width="5" height="312" clip-path="url(#s3a-clip-a)"/>
+  <rect class="badge-teal" x="38" y="85" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="101" text-anchor="middle">A</text>
+  <text class="sec-title" x="70" y="102">固定三碳链的两条关环回路（2012 综述图式 70 · 源自 2005 EurJOC）</text>
+  <text class="note" x="1082" y="101" text-anchor="end">深青圆点＝3 个新增链碳 · 赭色圆点＝原有骨架碳</text>
+
+  <!-- Left Dashed Box: Proposed radical 241 -->
+  <rect class="box-dash" x="38" y="114" width="286" height="262" rx="8"/>
+  <rect class="pill-teal" x="48" y="122" width="266" height="24" rx="6"/>
+  <text class="body-t" x="181" y="138" text-anchor="middle">拟议自由基 2012 综述 241（虚框）</text>
+
+  <!-- Structural zoom of pyrrole corner + adjacent meso-Ph + 3-carbon radical chain -->
+  <g transform="translate(56, 152)" aria-label="拟议自由基 241 局部结构与两条关环路径">
+    <!-- Pyrrole ring (left): N(26,56), C4(48,34), C3(82,42), C2(82,78), C1(48,86) -->
+    <polygon fill="#f4f8f4" stroke="#183632" stroke-width="1.9" stroke-linejoin="round"
+      points="26,60 48,34 84,42 84,78 48,86"/>
+    <!-- Double bond C2=C3 -->
+    <line x1="78.5" y1="45" x2="78.5" y2="75" stroke="#183632" stroke-width="1.5"/>
+    <!-- Macrocycle continuation stubs -->
+    <line x1="48" y1="34" x2="36" y2="14" stroke="#7a908a" stroke-width="1.5" stroke-dasharray="3 2.5"/>
+    <text class="note" x="12" y="18" style="font-size:10.5px;">大环</text>
+    <text class="chem-xs" x="18" y="64" text-anchor="middle">N</text>
+    <!-- meso carbon C5(48,116) & continuation stub -->
+    <line x1="48" y1="86" x2="48" y2="116" stroke="#183632" stroke-width="1.9"/>
+    <line x1="48" y1="116" x2="26" y2="128" stroke="#7a908a" stroke-width="1.5" stroke-dasharray="3 2.5"/>
+    <!-- meso-Phenyl ring attached to C5(48,116): C_ipso(80,128), C_ortho(110,114), (138,128), (138,158), (110,172), (80,158) -->
+    <line x1="48" y1="116" x2="80" y2="128" stroke="#183632" stroke-width="1.9"/>
+    <polygon fill="#fffefa" stroke="#183632" stroke-width="1.8" stroke-linejoin="round"
+      points="80,128 110,114 138,128 138,158 110,172 80,158"/>
+    <!-- Aromatic circle in Ph -->
+    <circle cx="109" cy="143" r="15" fill="none" stroke="#4a635f" stroke-width="1.2" stroke-dasharray="4 2.5"/>
+    <text class="note" x="109" y="147" text-anchor="middle" style="font-size:10px;">Ph</text>
+
+    <!-- 3-carbon fluoroalkyl chain attached at C2(84,78): C_a(122,78) - C_b(156,64) - C_c(184,84)• -->
+    <polyline fill="none" stroke="#176e62" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"
+      points="84,78 122,78 156,60 186,78"/>
+    <!-- Numbered 3 chain carbons in deep teal -->
+    <circle cx="122" cy="78" r="8.5" fill="#176e62"/>
+    <text class="dot-num" x="122" y="81.2" text-anchor="middle">1</text>
+    <circle cx="156" cy="60" r="8.5" fill="#176e62"/>
+    <text class="dot-num" x="156" y="63.2" text-anchor="middle">2</text>
+    <circle cx="186" cy="78" r="8.5" fill="#176e62"/>
+    <text class="dot-num" x="186" y="81.2" text-anchor="middle">3</text>
+    <!-- Radical dot & CF2 labels -->
+    <circle cx="201" cy="73" r="3" fill="#a13426"/>
+    <text class="chem-xs c-new" x="196" y="54" text-anchor="start">–(CF₂)₃•</text>
+
+    <!-- Dashed attack arrow ① to C3(84,42) -->
+    <path d="M 183,66 C 170,22 122,18 92,38" fill="none" stroke="#176e62" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#s3a-arr-teal)"/>
+    <text class="body-t" x="134" y="16" text-anchor="middle" style="font-size:11px;">① 攻邻 β 碳</text>
+
+    <!-- Dashed attack arrow ② to C_ortho(110,114) -->
+    <path d="M 183,90 C 172,115 144,120 119,115" fill="none" stroke="#aa7545" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#s3a-arr-gold)"/>
+    <text class="body-g" x="200" y="120" text-anchor="middle" style="font-size:11px;">② 攻邻位 Ph</text>
+  </g>
+  <text class="note" x="181" y="346" text-anchor="middle" style="font-size:11px;">起点：TPP ＋ I(CF₂)₃I（Na₂S₂O₄ / NaHCO₃）</text>
+  <text class="note" x="181" y="364" text-anchor="middle" style="font-size:11px;">另得开链产物 237（2%）</text>
+
+  <!-- Branching Arrows from 241 to 238 & 239 -->
+  <line x1="326" y1="226" x2="366" y2="226" stroke="#176e62" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#s3a-arr-teal)"/>
+
+  <!-- Middle Card: 238 (3 + 2 = Five-Membered Ring) -->
+  <rect class="box-white" x="372" y="114" width="346" height="214" rx="8"/>
+  <rect class="pill-teal" x="382" y="122" width="326" height="26" rx="6"/>
+  <text class="body-t" x="545" y="139" text-anchor="middle">2012 综述 238 · 3 ＋ 2 ＝ 五元环</text>
+
+  <!-- Structural zoom of 238 highlighting 3 teal chain carbons + 2 ochre pyrrole beta carbons -->
+  <g transform="translate(394, 162)" aria-label="238 吡咯稠合五元环原子计数图">
+    <!-- Pyrrole left -->
+    <polygon fill="#f4f8f4" stroke="#183632" stroke-width="1.8" stroke-linejoin="round"
+      points="18,62 44,32 88,40 88,84 44,92"/>
+    <text class="chem-xs" x="10" y="66" text-anchor="middle">N</text>
+    <!-- meso + Ph untouched below (muted) -->
+    <line x1="44" y1="92" x2="44" y2="118" stroke="#8aa09a" stroke-width="1.5"/>
+    <text class="note" x="50" y="124" style="font-size:10.5px;">meso-Ph（未参与成环）</text>
+
+    <!-- Newly formed 5-membered ring fill -->
+    <polygon fill="#eaf4ef" stroke="none" points="88,40 132,30 160,62 132,94 88,84"/>
+    <!-- Existing pyrrole C2=C3 edge in ochre (2 atoms) -->
+    <line x1="88" y1="40" x2="88" y2="84" stroke="#aa7545" stroke-width="3.2"/>
+    <line x1="82" y1="44" x2="82" y2="80" stroke="#aa7545" stroke-width="1.6"/>
+    <!-- 3 chain CF2 bonds in deep teal -->
+    <polyline fill="none" stroke="#176e62" stroke-width="3" stroke-linejoin="round"
+      points="88,84 132,94 160,62 132,30 88,40"/>
+    <!-- 2 ochre dots (existing beta carbons) -->
+    <circle cx="88" cy="40" r="8.2" fill="#aa7545"/>
+    <text class="dot-num" x="88" y="43.2" text-anchor="middle">b</text>
+    <circle cx="88" cy="84" r="8.2" fill="#aa7545"/>
+    <text class="dot-num" x="88" y="87.2" text-anchor="middle">a</text>
+    <!-- 3 teal dots (chain CF2 carbons) -->
+    <circle cx="132" cy="94" r="8.2" fill="#176e62"/>
+    <text class="dot-num" x="132" y="97.2" text-anchor="middle">1</text>
+    <circle cx="160" cy="62" r="8.2" fill="#176e62"/>
+    <text class="dot-num" x="160" y="65.2" text-anchor="middle">2</text>
+    <circle cx="132" cy="30" r="8.2" fill="#176e62"/>
+    <text class="dot-num" x="132" y="33.2" text-anchor="middle">3</text>
+    <text class="body-t" x="122" y="66" text-anchor="middle" style="font-size:13px;">5元</text>
+    <!-- Explanation on right of mini-diagram -->
+    <text class="body-b" x="184" y="34">沿环数碳：</text>
+    <text class="body-t" x="184" y="54">• 3 个链碳（CF₂）</text>
+    <text class="body-g" x="184" y="74">• 2 个邻 β 碳（a, b）</text>
+    <text class="note" x="184" y="96">新键闭合于同一</text>
+    <text class="note" x="184" y="112">吡咯的相邻 β 位</text>
+  </g>
+
+  <!-- Right Card: 239 (3 + 5 = Eight-Membered Ring) -->
+  <rect class="box-white" x="730" y="114" width="352" height="214" rx="8"/>
+  <rect class="pill-gold" x="740" y="122" width="332" height="26" rx="6"/>
+  <text class="body-g" x="906" y="139" text-anchor="middle">2012 综述 239 · 3 ＋ 5 ＝ 八元环</text>
+
+  <!-- Structural zoom of 239 highlighting 3 teal chain carbons + 5 ochre skeleton carbons -->
+  <g transform="translate(744, 152)" aria-label="239 跨接邻苯环邻位八元环原子计数图">
+    <!-- Shaded 8-membered ring polygon: a(74,64) - b(46,74) - c(46,104) - d(76,118) - e(108,108) - 3(154,96) - 2(160,64) - 1(122,52) -->
+    <polygon fill="#fcf4e7" stroke="none"
+      points="74,64 46,74 46,104 76,118 108,108 154,96 160,64 122,52"/>
+    <!-- Pyrrole -->
+    <polygon fill="#f4f8f4" stroke="#183632" stroke-width="1.7" stroke-linejoin="round"
+      points="22,50 46,24 74,32 74,64 46,74"/>
+    <line x1="68.5" y1="35" x2="68.5" y2="61" stroke="#183632" stroke-width="1.4"/>
+    <text class="chem-xs" x="14" y="54" text-anchor="middle">N</text>
+    <!-- Phenyl ring attached at d(76,118) with e(108,108) as ortho carbon -->
+    <polygon fill="#fffefa" stroke="#183632" stroke-width="1.7" stroke-linejoin="round"
+      points="76,118 108,108 130,126 122,154 90,162 68,144"/>
+    <circle cx="99" cy="135" r="13" fill="none" stroke="#4a635f" stroke-width="1.1" stroke-dasharray="3.5 2.5"/>
+    <!-- 5 existing skeleton bonds in ochre: a(74,64)-b(46,74)-c(46,104)-d(76,118)-e(108,108) -->
+    <polyline fill="none" stroke="#aa7545" stroke-width="3.2" stroke-linejoin="round"
+      points="74,64 46,74 46,104 76,118 108,108"/>
+    <!-- 3 chain CF2 bonds in deep teal: a(74,64)-1(122,52)-2(160,64)-3(154,96)-e(108,108) -->
+    <polyline fill="none" stroke="#176e62" stroke-width="3" stroke-linejoin="round"
+      points="74,64 122,52 160,64 154,96 108,108"/>
+    <!-- 5 ochre numbered dots -->
+    <circle cx="74" cy="64" r="7.8" fill="#aa7545"/><text class="dot-num" x="74" y="67.2" text-anchor="middle">a</text>
+    <circle cx="46" cy="74" r="7.8" fill="#aa7545"/><text class="dot-num" x="46" y="77.2" text-anchor="middle">b</text>
+    <circle cx="46" cy="104" r="7.8" fill="#aa7545"/><text class="dot-num" x="46" y="107.2" text-anchor="middle">c</text>
+    <circle cx="76" cy="118" r="7.8" fill="#aa7545"/><text class="dot-num" x="76" y="121.2" text-anchor="middle">d</text>
+    <circle cx="108" cy="108" r="7.8" fill="#aa7545"/><text class="dot-num" x="108" y="111.2" text-anchor="middle">e</text>
+    <!-- 3 teal numbered dots -->
+    <circle cx="122" cy="52" r="7.8" fill="#176e62"/><text class="dot-num" x="122" y="55.2" text-anchor="middle">1</text>
+    <circle cx="160" cy="64" r="7.8" fill="#176e62"/><text class="dot-num" x="160" y="67.2" text-anchor="middle">2</text>
+    <circle cx="154" cy="96" r="7.8" fill="#176e62"/><text class="dot-num" x="154" y="99.2" text-anchor="middle">3</text>
+    <text class="body-g" x="102" y="88" text-anchor="middle" style="font-size:13px;">8元</text>
+    <!-- Explanation on right -->
+    <text class="body-b" x="182" y="42">沿环数碳：</text>
+    <text class="body-t" x="182" y="62">• 3 个链碳（CF₂）</text>
+    <text class="body-g" x="182" y="82">• 5 个原有碳（a–e）</text>
+    <text class="note" x="182" y="104">跨越 β-C、α-C、meso</text>
+    <text class="note" x="182" y="120">直至邻近 Ph 的邻位碳</text>
+    <text class="note" x="182" y="144" style="font-size:10.6px;">另：五碳链给 242(2%)</text>
+    <text class="note" x="182" y="159" style="font-size:10.6px;">与七元环 243(15%)</text>
+  </g>
+
+  <!-- SHARED UNDER-BRACKET FOR 238 + 239 (Combined 30%!) -->
+  <path d="M 412,334 L 412,344 L 1044,344 L 1044,334 M 728,344 L 728,351" fill="none" stroke="#176e62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect class="pill-teal" x="486" y="351" width="484" height="26" rx="6"/>
+  <text class="body-t" x="728" y="368" text-anchor="middle">238 ＋ 239 合计 30%（原刊未分摊给单一异构体；并启发 2006 氟烷基苯关环）</text>
+
+  <!-- =========================================================
+       LOWER PANEL (B): SCHEME 71 - TETRA-FUSION 32 F -> 16 F (SEPARATE START!)
+       ========================================================= -->
+  <rect class="panel-hero" x="22" y="398" width="1076" height="320" rx="10"/>
+  <rect class="accent-gold" x="22" y="398" width="5" height="320" clip-path="url(#s3a-clip-b)"/>
+  <rect class="badge-gold" x="38" y="407" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="423" text-anchor="middle">B</text>
+  <text class="sec-title" x="70" y="424">四重稠合与还原脱氟芳构化（2012 综述图式 71，单独起图 · 2006 JOC）</text>
+
+  <!-- Left Card: 244 (4 chains = 32 F) -->
+  <rect class="box-white" x="38" y="436" width="212" height="270" rx="8"/>
+  <rect class="pill-neutral" x="48" y="444" width="192" height="24" rx="6"/>
+  <text class="body-b" x="144" y="460" text-anchor="middle">2012 综述 244（四条侧链）</text>
+
+  <g transform="translate(144, 566) scale(0.68)" aria-label="244 四条氯代八氟丁基侧链金属卟啉">
+    <use href="#s3a-porph-core"/>
+    <!-- 4 -(CF2)4Cl chains on East, West, North, South pyrroles -->
+    <g stroke="#aa7545" stroke-width="2.4" stroke-linecap="round">
+      <line x1="62" y1="-8" x2="82" y2="-8"/>
+      <line x1="-62" y1="8" x2="-82" y2="8"/>
+      <line x1="8" y1="-58" x2="8" y2="-76"/>
+      <line x1="-8" y1="58" x2="-8" y2="76"/>
+    </g>
+    <text class="chem-xs c-keep" x="85" y="-4" text-anchor="start">R<tspan dy="2" font-size="8.5">f</tspan><tspan dy="-2">Cl</tspan></text>
+    <text class="chem-xs c-keep" x="-85" y="12" text-anchor="end">ClR<tspan dy="2" font-size="8.5">f</tspan></text>
+    <text class="chem-xs c-keep" x="8" y="-82" text-anchor="middle">–(CF₂)₄Cl</text>
+    <text class="chem-xs c-keep" x="-8" y="92" text-anchor="middle">–(CF₂)₄Cl</text>
+  </g>
+  <rect class="pill-gold" x="50" y="656" width="188" height="40" rx="6"/>
+  <text class="body-g" x="144" y="674" text-anchor="middle" style="font-size:13.5px;">全分子 32 个 F</text>
+  <text class="note" x="144" y="690" text-anchor="middle" style="font-size:10.6px;">4 条 –(CF₂)₄Cl（每链 8 F）</text>
+
+  <!-- Reaction Arrow 244 -> 246 -->
+  <line x1="256" y1="566" x2="394" y2="566" stroke="#176e62" stroke-width="2.3" marker-end="url(#s3a-arr-teal)"/>
+  <text class="chem-xs c-new" x="325" y="536" text-anchor="middle">Na₂S₂O₄ / K₂CO₃</text>
+  <text class="note" x="325" y="553" text-anchor="middle" style="font-size:10.8px;">（每条链各 10 equiv）</text>
+  <text class="note" x="325" y="585" text-anchor="middle" style="font-size:11px;">DMSO，100 ℃</text>
+  <text class="note" x="325" y="601" text-anchor="middle" style="font-size:11px;">10–30 min</text>
+  <rect class="box-dash" x="262" y="616" width="126" height="36" rx="5"/>
+  <text class="note" x="325" y="632" text-anchor="middle" style="font-size:10.5px;">经示意中间体 [245]</text>
+  <text class="note" x="325" y="646" text-anchor="middle" style="font-size:10.5px;">再还原脱氟芳构化</text>
+
+  <!-- Center Card: 246 (Four Outer Fused Tetrafluorobenzene Rings, SAME Central Hole!) -->
+  <rect class="box-white" x="402" y="436" width="234" height="270" rx="8"/>
+  <rect class="pill-teal" x="412" y="444" width="214" height="24" rx="6"/>
+  <text class="body-t" x="519" y="460" text-anchor="middle">2012 综述 246（四面稠合六元环）</text>
+
+  <g transform="translate(519, 566) scale(0.68)" aria-label="246 四面各稠合一个四氟苯六元环">
+    <use href="#s3a-porph-core"/>
+    <!-- 4 OUTER FUSED 6-MEMBERED TETRAFLUOROBENZENE RINGS (Central hole unchanged!) -->
+    <!-- East fused ring sharing (62,-11) and (62,11) -->
+    <polygon fill="#eaf4ef" stroke="#176e62" stroke-width="2.2" stroke-linejoin="round"
+      points="62,-11 81,-22 100,-11 100,11 81,22 62,11"/>
+    <circle cx="81" cy="0" r="10.5" fill="none" stroke="#176e62" stroke-width="1.3"/>
+    <text class="chem-xs c-new" x="106" y="4" text-anchor="start" style="font-size:12px;">F₄</text>
+    <!-- West fused ring sharing (-62,-11) and (-62,11) -->
+    <polygon fill="#eaf4ef" stroke="#176e62" stroke-width="2.2" stroke-linejoin="round"
+      points="-62,-11 -81,-22 -100,-11 -100,11 -81,22 -62,11"/>
+    <circle cx="-81" cy="0" r="10.5" fill="none" stroke="#176e62" stroke-width="1.3"/>
+    <text class="chem-xs c-new" x="-106" y="4" text-anchor="end" style="font-size:12px;">F₄</text>
+    <!-- North fused ring sharing (-11,-58) and (11,-58) -->
+    <polygon fill="#eaf4ef" stroke="#176e62" stroke-width="2.2" stroke-linejoin="round"
+      points="-11,-58 -22,-77 -11,-96 11,-96 22,-77 11,-58"/>
+    <circle cx="0" cy="-77" r="10.5" fill="none" stroke="#176e62" stroke-width="1.3"/>
+    <text class="chem-xs c-new" x="0" y="-102" text-anchor="middle" style="font-size:12px;">F₄</text>
+    <!-- South fused ring sharing (-11,58) and (11,58) -->
+    <polygon fill="#eaf4ef" stroke="#176e62" stroke-width="2.2" stroke-linejoin="round"
+      points="-11,58 -22,77 -11,96 11,96 22,77 11,58"/>
+    <circle cx="0" cy="77" r="10.5" fill="none" stroke="#176e62" stroke-width="1.3"/>
+    <text class="chem-xs c-new" x="0" y="112" text-anchor="middle" style="font-size:12px;">F₄</text>
+  </g>
+  <rect class="pill-teal" x="414" y="656" width="210" height="40" rx="6"/>
+  <text class="body-t" x="519" y="674" text-anchor="middle" style="font-size:13.5px;">全分子 16 个 F（32 → 16）</text>
+  <text class="note" x="519" y="690" text-anchor="middle" style="font-size:10.5px;">Zn/Ni/Cu 系列 8%–40% · 中心孔未变</text>
+
+  <!-- Right-Top Box: Corner Magnification (-(CF2)4Cl -> 4 Aromatic C-F) -->
+  <rect class="box-white" x="646" y="436" width="436" height="148" rx="8"/>
+  <rect class="pill-gold" x="656" y="444" width="416" height="24" rx="6"/>
+  <text class="body-g" x="864" y="460" text-anchor="middle">单角原子放大：–(CF₂)₄Cl（8 F）→ 四个芳香 C–F（4 F）</text>
+
+  <!-- Mini zoom left: pyrrole + -(CF2)4Cl -->
+  <g transform="translate(658, 488) scale(0.86)">
+    <polygon fill="#f4f8f4" stroke="#183632" stroke-width="1.7" points="10,36 28,16 54,22 54,50 28,56"/>
+    <text class="chem-xs" x="4" y="40" text-anchor="middle" style="font-size:9.5px;">N</text>
+    <line x1="54" y1="22" x2="70" y2="22" stroke="#aa7545" stroke-width="2.2"/>
+    <text class="chem-xs c-keep" x="74" y="26" style="font-size:11px;">CF₂–CF₂–CF₂–CF₂–<tspan class="c-leave">Cl</tspan></text>
+    <text class="note" x="132" y="48" text-anchor="middle" style="font-size:11.2px;">每链 8 个 F，末端 Cl 离去</text>
+    <!-- Arrow -->
+    <line x1="224" y1="36" x2="278" y2="36" stroke="#176e62" stroke-width="2.2" marker-end="url(#s3a-arr-teal)"/>
+    <text class="note" x="251" y="26" text-anchor="middle" style="font-size:10.8px;">关环脱氟</text>
+    <!-- Mini zoom right: pyrrole fused to tetrafluorobenzene -->
+    <polygon fill="#f4f8f4" stroke="#183632" stroke-width="1.7" points="296,36 314,16 340,22 340,50 314,56"/>
+    <polygon fill="#eaf4ef" stroke="#176e62" stroke-width="2.1" points="340,22 364,8 388,22 388,50 364,64 340,50"/>
+    <circle cx="364" cy="36" r="13" fill="none" stroke="#176e62" stroke-width="1.3"/>
+    <!-- 2 shared pyrrole beta carbons without F (ochre dots) -->
+    <circle cx="340" cy="22" r="3.6" fill="#aa7545"/>
+    <circle cx="340" cy="50" r="3.6" fill="#aa7545"/>
+    <!-- 4 outer aromatic C-F bonds in deep teal -->
+    <g stroke="#176e62" stroke-width="1.9">
+      <line x1="364" y1="8" x2="364" y2="-4"/>
+      <line x1="388" y1="22" x2="402" y2="14"/>
+      <line x1="388" y1="50" x2="402" y2="58"/>
+      <line x1="364" y1="64" x2="364" y2="75"/>
+    </g>
+    <text class="chem-xs c-new" x="364" y="-8" text-anchor="middle" style="font-size:10.6px;">F</text>
+    <text class="chem-xs c-new" x="406" y="16" text-anchor="start" style="font-size:10.6px;">F</text>
+    <text class="chem-xs c-new" x="406" y="62" text-anchor="start" style="font-size:10.6px;">F</text>
+    <text class="chem-xs c-new" x="364" y="87" text-anchor="middle" style="font-size:10.6px;">F</text>
+  </g>
+  <text class="note" x="864" y="577" text-anchor="middle" style="font-size:10.6px;">2 个共用吡咯 β 碳（赭点）无氟；32 → 16 为结构计数差值（非氟离子回收实测）</text>
+
+  <!-- Right-Bottom Box: 2006 Zn12 19F NMR Closing Evidence (SI S13) -->
+  <rect class="box-gold" x="646" y="592" width="436" height="114" rx="8"/>
+  <text class="body-t" x="658" y="611" style="font-size:12px;">实测收尾：2006 原作 Zn12 ¹⁹F NMR 仅两组芳香氟信号（ACS SI S13）</text>
+
+  <!-- Horizontal 19F stick ruler: -115 (x=670) to -175 (x=904), span 60 ppm = 234 px => 3.90 px/ppm -->
+  <line x1="666" y1="670" x2="908" y2="670" stroke="#4a635f" stroke-width="1.3"/>
+  <!-- Ticks at -120(689.5), -140(767.5), -160(845.5), -175(904) -->
+  <g stroke="#7a908a" stroke-width="1">
+    <line x1="690" y1="670" x2="690" y2="675"/>
+    <line x1="768" y1="670" x2="768" y2="675"/>
+    <line x1="846" y1="670" x2="846" y2="675"/>
+  </g>
+  <text class="axis-lbl" x="690" y="688" text-anchor="middle">−120</text>
+  <text class="axis-lbl" x="768" y="688" text-anchor="middle">−140</text>
+  <text class="axis-lbl" x="846" y="688" text-anchor="middle">−160</text>
+  <text class="axis-lbl" x="908" y="700" text-anchor="end" style="font-size:9.8px;">δ / ppm（递减）</text>
+  <!-- 2 actual signal sticks: -132 (736.3), -158 (837.7) -->
+  <line x1="736" y1="670" x2="736" y2="634" stroke="#176e62" stroke-width="2.8" stroke-linecap="round"/>
+  <text class="chem-xs c-new" x="736" y="629" text-anchor="middle">≈ −132 (8.22)</text>
+  <line x1="838" y1="670" x2="838" y2="634" stroke="#176e62" stroke-width="2.8" stroke-linecap="round"/>
+  <text class="chem-xs c-new" x="838" y="629" text-anchor="middle">≈ −158 (8.10)</text>
+
+  <!-- Right explanation inside Zn12 box -->
+  <text class="body-b" x="920" y="636" style="font-size:11.6px;">两组各约 8F（共 16F）</text>
+  <text class="note" x="920" y="654" style="font-size:10.8px;">与四重对称四氟苯相符</text>
+  <text class="note" x="920" y="672" style="font-size:10.6px; fill:#8b5626;">注：8%–40% 不单派给</text>
+  <text class="note" x="920" y="688" style="font-size:10.6px; fill:#8b5626;">Zn12 单个化合物</text>
+
+  <!-- Mandatory Footer -->
+  <text class="body-b" x="28" y="737" style="font-size:11.6px;">注：图式 70 与 71 的碱、温度和底物不同。编号 237–246 为 2012 年综述编号，Zn12 为 2006 年原作编号。</text>
+  <text class="foot" x="28" y="753">依据：曾卓等 Eur. J. Org. Chem. 2005: 306；刘超等 J. Org. Chem. 2006, 71: 9772（SI S13）；刘超等 Chem. Soc. Rev. 2012, 41: 4552（图式 70–71）。</text>
+</svg>

@@ -1,0 +1,397 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" id="porph-s2a-svg" width="1120" height="680" role="img" aria-labelledby="porph-s2a-title porph-s2a-desc">
+  <title id="porph-s2a-title">同一种铜卟啉，两种脱铜结局</title>
+  <desc id="porph-s2a-desc">同一铜卟啉（2005 Cu7 = 2007 Cu1，外围保留四个苯基与四个 β-CF3）的两条脱铜路径对照：上路经浓硫酸在二氯甲烷中室温 1–2 h 酸脱铜，得到含两个内环 N–H 与两个亚胺氮的常规 18π 游离碱 2005 7 / 2007 H21（CDCl3 中 NH δ −1.33，2H）；下路以 65 mg Cu1 经 50 当量活化锌粉在 DMSO 中室温氮气 1 h 还原脱铜（溶液由绿转棕），分离得到 50 mg（82%）无中心金属、四个内氮均带氢的 20π 非芳香异卟啉 2007 2（CDCl3 中 NH δ 8.40、9.87 各 2H，CCDC 635042）。右侧以共同 CDCl3 氢谱标尺并列三根 2H 标线（非同一样品实测谱）。下方由 2007 2 分别独立投料进行 N-甲基化：MeI/KOH 1 h 得保留 2 个 N–H 的 2007 3（51 mg，98%），MeI/NaH 10 min 得保留 0 个 N–H 的 2007 4（34 mg，64%）。</desc>
+
+  <defs>
+    <style>
+      #porph-s2a-svg .canvas { fill: #fffefa; }
+      #porph-s2a-svg .hdr-band { fill: #123f39; }
+      #porph-s2a-svg .hdr-title { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 23px; font-weight: 700; fill: #fffefa; letter-spacing: 0.4px; }
+      #porph-s2a-svg .hdr-sub { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #d5e6de; }
+
+      #porph-s2a-svg .panel { fill: #f4f8f4; stroke: #cfe0d4; stroke-width: 1.25; }
+      #porph-s2a-svg .panel-hero { fill: #f9f6ef; stroke: #d9cbb3; stroke-width: 1.3; }
+      #porph-s2a-svg .box-white { fill: #fffefa; stroke: #d6e3d8; stroke-width: 1.1; }
+      #porph-s2a-svg .box-gold { fill: #fffefa; stroke: #dfc9aa; stroke-width: 1.25; }
+      #porph-s2a-svg .pill-teal { fill: #eaf4ef; stroke: #b8d5ca; stroke-width: 1; }
+      #porph-s2a-svg .pill-gold { fill: #fcf4e7; stroke: #dfc9aa; stroke-width: 1; }
+      #porph-s2a-svg .pill-red { fill: #fdf1ef; stroke: #e3bdb6; stroke-width: 1; }
+      #porph-s2a-svg .pill-neutral { fill: #eef0ec; stroke: #cfd4ce; stroke-width: 1; }
+
+      #porph-s2a-svg .accent-teal { fill: #176e62; }
+      #porph-s2a-svg .accent-gold { fill: #aa7545; }
+      #porph-s2a-svg .badge-teal { fill: #176e62; }
+      #porph-s2a-svg .badge-gold { fill: #aa7545; }
+      #porph-s2a-svg .badge-txt { font-family: Verdana, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #fffefa; }
+
+      #porph-s2a-svg .sec-title { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 16px; font-weight: 700; fill: #123f39; }
+      #porph-s2a-svg .chem-md { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #183632; }
+      #porph-s2a-svg .chem-sm { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #183632; }
+      #porph-s2a-svg .chem-xs { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 10.2px; font-weight: 700; fill: #183632; }
+      #porph-s2a-svg .c-new { fill: #135c55; }
+      #porph-s2a-svg .c-keep { fill: #9c6228; }
+      #porph-s2a-svg .c-leave { fill: #a13426; }
+
+      #porph-s2a-svg .body { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; fill: #2b4541; }
+      #porph-s2a-svg .body-b { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #123f39; }
+      #porph-s2a-svg .body-t { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #135c55; }
+      #porph-s2a-svg .body-g { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #8b5626; }
+      #porph-s2a-svg .body-r { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #a13426; }
+      #porph-s2a-svg .note { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; fill: #4a635f; }
+      #porph-s2a-svg .axis-lbl { font-family: Verdana, Arial, sans-serif; font-size: 11.5px; fill: #4a635f; }
+      #porph-s2a-svg .foot { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.5px; fill: #4e6662; }
+    </style>
+
+    <marker id="s2a-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#176e62"/>
+    </marker>
+    <marker id="s2a-arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#aa7545"/>
+    </marker>
+
+    <clipPath id="s2a-clip-l"><rect x="22" y="76" width="700" height="444" rx="10"/></clipPath>
+    <clipPath id="s2a-clip-r"><rect x="734" y="76" width="364" height="444" rx="10"/></clipPath>
+    <clipPath id="s2a-clip-b"><rect x="22" y="530" width="1076" height="122" rx="10"/></clipPath>
+  </defs>
+
+  <!-- Canvas & Deep-Teal Header -->
+  <rect class="canvas" x="0" y="0" width="1120" height="680"/>
+  <rect class="hdr-band" x="0" y="0" width="1120" height="66"/>
+  <rect x="0" y="63" width="1120" height="3" fill="#aa7545"/>
+  <text class="hdr-title" x="560" y="33" text-anchor="middle">同一种铜卟啉，两种脱铜结局</text>
+  <text class="hdr-sub" x="560" y="54" text-anchor="middle">2005 Cu7 = 2007 Cu1 的酸脱铜与活化锌还原脱铜对照 · 同溶剂 ¹H NMR 标尺 · 内环 N-甲基化</text>
+
+  <!-- =========================================================
+       LEFT PANEL (A): TWO DEMETALATION PATHS FROM Cu7 = Cu1
+       ========================================================= -->
+  <rect class="panel-hero" x="22" y="76" width="700" height="444" rx="10"/>
+  <rect class="accent-teal" x="22" y="76" width="5" height="444" clip-path="url(#s2a-clip-l)"/>
+  <rect class="badge-teal" x="38" y="86" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="102" text-anchor="middle">A</text>
+  <text class="sec-title" x="70" y="103">同一铜配合物两条独立脱铜路线（实线＝实验净转化）</text>
+
+  <!-- Shared Precursor Card: 2005 Cu7 = 2007 Cu1 -->
+  <rect class="box-white" x="38" y="116" width="218" height="390" rx="8"/>
+  <rect class="pill-gold" x="48" y="126" width="198" height="38" rx="8"/>
+  <text class="body-g" x="147" y="142" text-anchor="middle" style="font-size:12px;">2005 Cu7 ＝ 2007 Cu1</text>
+  <text class="note" x="147" y="158" text-anchor="middle" style="font-size:11px;">结构相同（外围 4 Ph、4 CF₃ 均保留）</text>
+
+  <!-- Full 20-vertex Cu(II) porphyrin Cu7=Cu1 (exact 11 double bonds) -->
+  <g transform="translate(147, 294) scale(0.92)" aria-label="2005 Cu7 = 2007 Cu1 铜卟啉结构">
+    <!-- Pyrrole C-N bonds -->
+    <g stroke="#294c46" stroke-width="1.5" stroke-linecap="round">
+      <line x1="-18" y1="-38" x2="-6" y2="-28"/>
+      <line x1="18" y1="-38" x2="6" y2="-28"/>
+      <line x1="-18" y1="38" x2="-6" y2="28"/>
+      <line x1="18" y1="38" x2="6" y2="28"/>
+      <line x1="-42" y1="-17" x2="-30" y2="-7"/>
+      <line x1="-42" y1="17" x2="-30" y2="7"/>
+      <line x1="42" y1="-17" x2="30" y2="-7"/>
+      <line x1="42" y1="17" x2="30" y2="7"/>
+    </g>
+    <!-- Cu-N coordination lines (brick red = departing metal) -->
+    <g stroke="#a13426" stroke-width="1.4">
+      <line x1="0" y1="-15" x2="0" y2="-8"/>
+      <line x1="0" y1="15" x2="0" y2="8"/>
+    </g>
+    <g stroke="#a13426" stroke-width="1.2" stroke-dasharray="2.5 2">
+      <line x1="-18" y1="0" x2="-10" y2="0"/>
+      <line x1="18" y1="0" x2="10" y2="0"/>
+    </g>
+    <!-- Exocyclic Ph and CF3 bonds -->
+    <g stroke="#294c46" stroke-width="1.5" stroke-linecap="round">
+      <line x1="-37" y1="-33" x2="-47" y2="-44"/>
+      <line x1="37" y1="-33" x2="47" y2="-44"/>
+      <line x1="-37" y1="33" x2="-47" y2="44"/>
+      <line x1="37" y1="33" x2="47" y2="44"/>
+    </g>
+    <g stroke="#aa7545" stroke-width="1.8" stroke-linecap="round">
+      <line x1="-62" y1="-11" x2="-74" y2="-17"/>
+      <line x1="-62" y1="11" x2="-74" y2="17"/>
+      <line x1="62" y1="-11" x2="74" y2="-17"/>
+      <line x1="62" y1="11" x2="74" y2="17"/>
+    </g>
+    <!-- 20-vertex macrocycle perimeter -->
+    <polygon points="-11,-58 11,-58 18,-38 37,-33 42,-17 62,-11 62,11 42,17 37,33 18,38 11,58 -11,58 -18,38 -37,33 -42,17 -62,11 -62,-11 -42,-17 -37,-33 -18,-38" fill="none" stroke="#183632" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Exact 11 double bonds (tetravalent 18pi porphyrin) -->
+    <g stroke="#4f6b66" stroke-width="1.45" stroke-linecap="round">
+      <!-- C2=C3 (left), C4=N (left-top) -->
+      <line x1="-57.2" y1="8.5" x2="-57.2" y2="-8.5"/>
+      <line x1="-39.5" y1="-14.5" x2="-29.5" y2="-6.5"/>
+      <!-- C5=C6 (TL), C7=C8 (top), C9=C10 (TR) -->
+      <line x1="-34.2" y1="-28.8" x2="-19.5" y2="-32.6"/>
+      <line x1="-8.5" y1="-53.3" x2="8.5" y2="-53.3"/>
+      <line x1="19.5" y1="-32.6" x2="34.2" y2="-28.8"/>
+      <!-- C11=N (right-top), C12=C13 (right), C14=C15 (BR) -->
+      <line x1="39.5" y1="-14.5" x2="29.5" y2="-6.5"/>
+      <line x1="57.2" y1="-8.5" x2="57.2" y2="8.5"/>
+      <line x1="38.5" y1="17.5" x2="34.2" y2="29.5"/>
+      <!-- C16=C17 (bottom-R), C18=C19 (bottom-L), C20=C1 (BL) -->
+      <line x1="15.0" y1="37.5" x2="9.2" y2="53.5"/>
+      <line x1="-15.0" y1="37.5" x2="-9.2" y2="53.5"/>
+      <line x1="-38.5" y1="17.5" x2="-34.2" y2="29.5"/>
+    </g>
+    <!-- Core N and departing Cu -->
+    <text class="chem-xs" x="0" y="-18" text-anchor="middle">N</text>
+    <text class="chem-xs" x="0" y="25" text-anchor="middle">N</text>
+    <text class="chem-xs" x="-24" y="4" text-anchor="middle">N</text>
+    <text class="chem-xs" x="24" y="4" text-anchor="middle">N</text>
+    <text class="chem-sm c-leave" x="0" y="4.5" text-anchor="middle">Cu</text>
+    <!-- Substituents -->
+    <text class="chem-xs" x="-50" y="-46" text-anchor="end">Ph</text>
+    <text class="chem-xs" x="50" y="-46" text-anchor="start">Ph</text>
+    <text class="chem-xs" x="-50" y="54" text-anchor="end">Ph</text>
+    <text class="chem-xs" x="50" y="54" text-anchor="start">Ph</text>
+    <text class="chem-xs c-keep" x="-77" y="-15" text-anchor="end">F<tspan dy="2" font-size="7.5">3</tspan><tspan dy="-2">C</tspan></text>
+    <text class="chem-xs c-keep" x="-77" y="22" text-anchor="end">F<tspan dy="2" font-size="7.5">3</tspan><tspan dy="-2">C</tspan></text>
+    <text class="chem-xs c-keep" x="77" y="-15" text-anchor="start">CF<tspan dy="2" font-size="7.5">3</tspan></text>
+    <text class="chem-xs c-keep" x="77" y="22" text-anchor="start">CF<tspan dy="2" font-size="7.5">3</tspan></text>
+  </g>
+
+  <text class="body-r" x="147" y="418" text-anchor="middle">中心 Cu 为离去金属</text>
+  <text class="note" x="147" y="438" text-anchor="middle">2,3,12,13 四个 β–CF₃（赭色）</text>
+  <text class="note" x="147" y="456" text-anchor="middle">与 5,10,15,20 四个 Ph 均保留</text>
+  <rect class="pill-neutral" x="52" y="468" width="190" height="28" rx="6"/>
+  <text class="note" x="147" y="486" text-anchor="middle">CCDC 259946（2005 原作）</text>
+
+  <!-- Branching Arrows from Cu7=Cu1 -->
+  <!-- Upper Branch: Acid demetalation -> 2005 7 / 2007 H21 -->
+  <path d="M 256 294 L 278 294 L 278 202 L 424 202" fill="none" stroke="#aa7545" stroke-width="2.2" marker-end="url(#s2a-arr-gold)"/>
+  <text class="body-g" x="352" y="172" text-anchor="middle">普通酸脱铜</text>
+  <text class="note" x="352" y="191" text-anchor="middle">浓 H₂SO₄ / CH₂Cl₂</text>
+  <text class="note" x="352" y="220" text-anchor="middle">室温，1–2 h</text>
+  <text class="note" x="352" y="238" text-anchor="middle">（2005 原刊定性高收率）</text>
+
+  <!-- Lower Branch: Reductive demetalation -> 2007 2 -->
+  <path d="M 278 294 L 278 398 L 424 398" fill="none" stroke="#176e62" stroke-width="2.5" marker-end="url(#s2a-arr-teal)"/>
+  <text class="body-t" x="352" y="346" text-anchor="middle">活化 Zn（50 equiv）</text>
+  <text class="note" x="352" y="365" text-anchor="middle">DMSO，N₂，室温 1 h</text>
+  <text class="note" x="352" y="384" text-anchor="middle">65 mg Cu1 → 50 mg 2</text>
+  <text class="body-t" x="352" y="418" text-anchor="middle" style="font-size:13.5px;">分离收率 82%</text>
+  <text class="note" x="352" y="436" text-anchor="middle">（S2 记溶液由绿转棕）</text>
+
+  <!-- UPPER PRODUCT BOX: 2005 7 / 2007 H21 (18pi free-base, 2 NH + 2 imine N) -->
+  <rect class="box-white" x="434" y="116" width="274" height="186" rx="8"/>
+  <rect class="pill-neutral" x="444" y="124" width="254" height="24" rx="12"/>
+  <text class="body-b" x="571" y="140" text-anchor="middle">2005 7 ／ 2007 H₂1（18π 常规游离碱）</text>
+
+  <g transform="translate(571, 212) scale(0.76)" aria-label="18π 常规游离碱 7 / H21，含两个 N-H 与两个亚胺 N">
+    <g stroke="#294c46" stroke-width="1.6" stroke-linecap="round">
+      <line x1="-18" y1="-38" x2="-6" y2="-28"/>
+      <line x1="18" y1="-38" x2="6" y2="-28"/>
+      <line x1="-18" y1="38" x2="-6" y2="28"/>
+      <line x1="18" y1="38" x2="6" y2="28"/>
+      <line x1="-42" y1="-17" x2="-30" y2="-7"/>
+      <line x1="-42" y1="17" x2="-30" y2="7"/>
+      <line x1="42" y1="-17" x2="30" y2="-7"/>
+      <line x1="42" y1="17" x2="30" y2="7"/>
+    </g>
+    <g stroke="#294c46" stroke-width="1.5" stroke-linecap="round">
+      <line x1="-37" y1="-33" x2="-47" y2="-44"/>
+      <line x1="37" y1="-33" x2="47" y2="-44"/>
+      <line x1="-37" y1="33" x2="-47" y2="44"/>
+      <line x1="37" y1="33" x2="47" y2="44"/>
+    </g>
+    <g stroke="#aa7545" stroke-width="1.8" stroke-linecap="round">
+      <line x1="-62" y1="-11" x2="-74" y2="-17"/>
+      <line x1="-62" y1="11" x2="-74" y2="17"/>
+      <line x1="62" y1="-11" x2="74" y2="-17"/>
+      <line x1="62" y1="11" x2="74" y2="17"/>
+    </g>
+    <polygon points="-11,-58 11,-58 18,-38 37,-33 42,-17 62,-11 62,11 42,17 37,33 18,38 11,58 -11,58 -18,38 -37,33 -42,17 -62,11 -62,-11 -42,-17 -37,-33 -18,-38" fill="none" stroke="#183632" stroke-width="2.3" stroke-linejoin="round"/>
+    <!-- Exact 11 double bonds of 18pi free-base -->
+    <g stroke="#aa7545" stroke-width="1.6" stroke-linecap="round">
+      <line x1="-57.2" y1="8.5" x2="-57.2" y2="-8.5"/>
+      <line x1="-39.5" y1="-14.5" x2="-29.5" y2="-6.5"/>
+      <line x1="-34.2" y1="-28.8" x2="-19.5" y2="-32.6"/>
+      <line x1="-8.5" y1="-53.3" x2="8.5" y2="-53.3"/>
+      <line x1="19.5" y1="-32.6" x2="34.2" y2="-28.8"/>
+      <line x1="39.5" y1="-14.5" x2="29.5" y2="-6.5"/>
+      <line x1="57.2" y1="-8.5" x2="57.2" y2="8.5"/>
+      <line x1="38.5" y1="17.5" x2="34.2" y2="29.5"/>
+      <line x1="15.0" y1="37.5" x2="9.2" y2="53.5"/>
+      <line x1="-15.0" y1="37.5" x2="-9.2" y2="53.5"/>
+      <line x1="-38.5" y1="17.5" x2="-34.2" y2="29.5"/>
+    </g>
+    <!-- 2 NH (top & bottom) + 2 imine N (left & right) -->
+    <text class="chem-sm c-keep" x="0" y="-14" text-anchor="middle">NH</text>
+    <text class="chem-sm c-keep" x="0" y="23" text-anchor="middle">NH</text>
+    <text class="chem-xs" x="-24" y="4" text-anchor="middle">N</text>
+    <text class="chem-xs" x="24" y="4" text-anchor="middle">N</text>
+    <text class="chem-xs" x="-50" y="-46" text-anchor="end">Ph</text>
+    <text class="chem-xs" x="50" y="-46" text-anchor="start">Ph</text>
+    <text class="chem-xs" x="-50" y="54" text-anchor="end">Ph</text>
+    <text class="chem-xs" x="50" y="54" text-anchor="start">Ph</text>
+    <text class="chem-xs c-keep" x="-77" y="-14" text-anchor="end">F<tspan dy="2" font-size="7.5">3</tspan><tspan dy="-2">C</tspan></text>
+    <text class="chem-xs c-keep" x="-77" y="22" text-anchor="end">F<tspan dy="2" font-size="7.5">3</tspan><tspan dy="-2">C</tspan></text>
+    <text class="chem-xs c-keep" x="77" y="-14" text-anchor="start">CF<tspan dy="2" font-size="7.5">3</tspan></text>
+    <text class="chem-xs c-keep" x="77" y="22" text-anchor="start">CF<tspan dy="2" font-size="7.5">3</tspan></text>
+  </g>
+  <text class="body-g" x="571" y="280" text-anchor="middle">环内：2 个 N–H ＋ 2 个亚胺 N（11 个双键）</text>
+  <text class="note" x="571" y="296" text-anchor="middle">保留常规 18π 芳香共轭大环</text>
+
+  <!-- LOWER PRODUCT BOX: 2007 2 (20pi Nonaromatic Isophlorin, 4 NH, EXACT S2 10-double-bond Kekule!) -->
+  <rect class="box-gold" x="434" y="312" width="274" height="194" rx="8" style="stroke:#176e62; stroke-width:1.5;"/>
+  <rect class="pill-teal" x="444" y="320" width="254" height="24" rx="12"/>
+  <text class="body-t" x="571" y="336" text-anchor="middle">2007 2（20π 非芳香异卟啉 · 4 个 N–H）</text>
+
+  <g transform="translate(571, 412) scale(0.76)" aria-label="20π 非芳香异卟啉 2007 2，四个内氮均带氢，S2 重排双键">
+    <!-- All 4 pyrrole C-N bonds are SINGLE bonds -->
+    <g stroke="#294c46" stroke-width="1.6" stroke-linecap="round">
+      <line x1="-18" y1="-38" x2="-6" y2="-28"/>
+      <line x1="18" y1="-38" x2="6" y2="-28"/>
+      <line x1="-18" y1="38" x2="-6" y2="28"/>
+      <line x1="18" y1="38" x2="6" y2="28"/>
+      <line x1="-42" y1="-17" x2="-30" y2="-7"/>
+      <line x1="-42" y1="17" x2="-30" y2="7"/>
+      <line x1="42" y1="-17" x2="30" y2="-7"/>
+      <line x1="42" y1="17" x2="30" y2="7"/>
+    </g>
+    <g stroke="#294c46" stroke-width="1.5" stroke-linecap="round">
+      <line x1="-37" y1="-33" x2="-47" y2="-44"/>
+      <line x1="37" y1="-33" x2="47" y2="-44"/>
+      <line x1="-37" y1="33" x2="-47" y2="44"/>
+      <line x1="37" y1="33" x2="47" y2="44"/>
+    </g>
+    <g stroke="#aa7545" stroke-width="1.8" stroke-linecap="round">
+      <line x1="-62" y1="-11" x2="-74" y2="-17"/>
+      <line x1="-62" y1="11" x2="-74" y2="17"/>
+      <line x1="62" y1="-11" x2="74" y2="-17"/>
+      <line x1="62" y1="11" x2="74" y2="17"/>
+    </g>
+    <polygon points="-11,-58 11,-58 18,-38 37,-33 42,-17 62,-11 62,11 42,17 37,33 18,38 11,58 -11,58 -18,38 -37,33 -42,17 -62,11 -62,-11 -42,-17 -37,-33 -18,-38" fill="none" stroke="#183632" stroke-width="2.3" stroke-linejoin="round"/>
+    <!-- EXACT S2 & CIF 10 C=C double bonds of 20pi isophlorin (zero C=N bonds!) -->
+    <g stroke="#176e62" stroke-width="1.85" stroke-linecap="round">
+      <!-- Top pyrrole + exo meso: C5=C6, C7=C8, C9=C10 -->
+      <line x1="-34.2" y1="-28.8" x2="-19.5" y2="-32.6"/>
+      <line x1="-8.5" y1="-53.3" x2="8.5" y2="-53.3"/>
+      <line x1="19.5" y1="-32.6" x2="34.2" y2="-28.8"/>
+      <!-- Right pyrrole: C11=C12, C13=C14 -->
+      <line x1="44.0" y1="-12.5" x2="57.8" y2="-8.3"/>
+      <line x1="44.0" y1="12.5" x2="57.8" y2="8.3"/>
+      <!-- Bottom pyrrole + exo meso: C15=C16, C17=C18, C19=C20 -->
+      <line x1="34.2" y1="28.8" x2="19.5" y2="32.6"/>
+      <line x1="-8.5" y1="53.3" x2="8.5" y2="53.3"/>
+      <line x1="-19.5" y1="32.6" x2="-34.2" y2="28.8"/>
+      <!-- Left pyrrole: C1=C2, C3=C4 -->
+      <line x1="-44.0" y1="12.5" x2="-57.8" y2="8.3"/>
+      <line x1="-44.0" y1="-12.5" x2="-57.8" y2="-8.3"/>
+    </g>
+    <!-- ALL FOUR NITROGENS CARRY H (deep teal highlight) -->
+    <text class="chem-sm c-new" x="0" y="-14" text-anchor="middle">NH</text>
+    <text class="chem-sm c-new" x="0" y="23" text-anchor="middle">NH</text>
+    <text class="chem-sm c-new" x="-22" y="4" text-anchor="middle">HN</text>
+    <text class="chem-sm c-new" x="22" y="4" text-anchor="middle">NH</text>
+    <text class="chem-xs" x="-50" y="-46" text-anchor="end">Ph</text>
+    <text class="chem-xs" x="50" y="-46" text-anchor="start">Ph</text>
+    <text class="chem-xs" x="-50" y="54" text-anchor="end">Ph</text>
+    <text class="chem-xs" x="50" y="54" text-anchor="start">Ph</text>
+    <text class="chem-xs c-keep" x="-77" y="-14" text-anchor="end">F<tspan dy="2" font-size="7.5">3</tspan><tspan dy="-2">C</tspan></text>
+    <text class="chem-xs c-keep" x="-77" y="22" text-anchor="end">F<tspan dy="2" font-size="7.5">3</tspan><tspan dy="-2">C</tspan></text>
+    <text class="chem-xs c-keep" x="77" y="-14" text-anchor="start">CF<tspan dy="2" font-size="7.5">3</tspan></text>
+    <text class="chem-xs c-keep" x="77" y="22" text-anchor="start">CF<tspan dy="2" font-size="7.5">3</tspan></text>
+  </g>
+  <text class="body-t" x="571" y="481" text-anchor="middle">环内：4 个 N–H · 10 个重排 C=C 双键</text>
+  <text class="note" x="571" y="498" text-anchor="middle">CCDC 635042 · 净多 2H（不画 7 为中间体）</text>
+
+  <!-- =========================================================
+       RIGHT PANEL (B): SHARED 1H NMR SCALE (CDCl3, DELTA DECREASING L->R)
+       ========================================================= -->
+  <rect class="panel" x="734" y="76" width="364" height="444" rx="10"/>
+  <rect class="accent-gold" x="734" y="76" width="5" height="444" clip-path="url(#s2a-clip-r)"/>
+  <rect class="badge-gold" x="750" y="86" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="762" y="102" text-anchor="middle">B</text>
+  <text class="sec-title" x="782" y="103">同溶剂 ¹H NMR 内环 NH 标尺</text>
+
+  <rect class="box-white" x="750" y="116" width="332" height="390" rx="8"/>
+  <text class="body-b" x="916" y="138" text-anchor="middle">CDCl₃ 中内环 N–H 化学位移对照</text>
+  <text class="note" x="916" y="156" text-anchor="middle">仅标三根 2H 标线（非同一样品实测谱）</text>
+
+  <!-- Shared delta scale: 12 ppm at x=778 -> -3 ppm at x=1063 (15 ppm span = 285 px => 19 px/ppm) -->
+  <!-- Formula: x(delta) = 778 + (12 - delta) * 19 -->
+  <!-- delta=12 -> 778; delta=9.87 -> 818.5; delta=8.40 -> 846.4; delta=5 -> 911; delta=0 -> 1006; delta=-1.33 -> 1031.3; delta=-3 -> 1063 -->
+
+  <!-- Row 1: 2005 7 (18pi free-base) -->
+  <rect class="pill-gold" x="764" y="170" width="170" height="22" rx="11"/>
+  <text class="body-g" x="849" y="185" text-anchor="middle" style="font-size:11.5px;">2005 7（18π · 2 个 NH）</text>
+  <line x1="774" y1="252" x2="1068" y2="252" stroke="#183632" stroke-width="1.4"/>
+  <!-- Stick at delta = -1.33 (x = 1031) -->
+  <line x1="1031" y1="202" x2="1031" y2="252" stroke="#aa7545" stroke-width="3.2"/>
+  <circle cx="1031" cy="202" r="4.2" fill="#aa7545"/>
+  <text class="body-g" x="1031" y="191" text-anchor="middle" style="font-size:13px;">−1.33</text>
+  <text class="note" x="1031" y="270" text-anchor="middle" style="fill:#8b5626; font-weight:700;">2H（强抗磁屏蔽）</text>
+
+  <!-- Shared Horizontal Chemical Shift Axis in Middle (y=302) -->
+  <line x1="774" y1="302" x2="1068" y2="302" stroke="#183632" stroke-width="1.8"/>
+  <line x1="778" y1="296" x2="778" y2="308" stroke="#183632" stroke-width="1.4"/>
+  <text class="axis-lbl" x="778" y="322" text-anchor="middle">12</text>
+  <line x1="854" y1="296" x2="854" y2="308" stroke="#183632" stroke-width="1.4"/>
+  <text class="axis-lbl" x="854" y="322" text-anchor="middle">8</text>
+  <line x1="930" y1="296" x2="930" y2="308" stroke="#183632" stroke-width="1.4"/>
+  <text class="axis-lbl" x="930" y="322" text-anchor="middle">4</text>
+  <line x1="1006" y1="296" x2="1006" y2="308" stroke="#183632" stroke-width="1.4"/>
+  <text class="axis-lbl" x="1006" y="322" text-anchor="middle">0</text>
+  <line x1="1063" y1="296" x2="1063" y2="308" stroke="#183632" stroke-width="1.4"/>
+  <text class="axis-lbl" x="1063" y="322" text-anchor="middle">−3</text>
+  <text class="note" x="916" y="291" text-anchor="middle">δ / ppm（自左向右递减）</text>
+
+  <!-- Row 2: 2007 2 (20pi isophlorin) -->
+  <rect class="pill-teal" x="764" y="336" width="184" height="22" rx="11"/>
+  <text class="body-t" x="856" y="351" text-anchor="middle" style="font-size:11.5px;">2007 2（20π · 4 个 NH）</text>
+  <line x1="774" y1="418" x2="1068" y2="418" stroke="#183632" stroke-width="1.4"/>
+  <!-- Stick 1 at delta = 9.87 (x = 819) -->
+  <line x1="819" y1="370" x2="819" y2="418" stroke="#176e62" stroke-width="3.2"/>
+  <circle cx="819" cy="370" r="4.2" fill="#176e62"/>
+  <text class="body-t" x="803" y="366" text-anchor="middle" style="font-size:12.5px;">9.87</text>
+  <text class="note" x="803" y="434" text-anchor="middle" style="fill:#135c55; font-weight:700;">2H</text>
+
+  <!-- Stick 2 at delta = 8.40 (x = 846) -->
+  <line x1="846" y1="370" x2="846" y2="418" stroke="#176e62" stroke-width="3.2"/>
+  <circle cx="846" cy="370" r="4.2" fill="#176e62"/>
+  <text class="body-t" x="866" y="366" text-anchor="middle" style="font-size:12.5px;">8.40</text>
+  <text class="note" x="866" y="434" text-anchor="middle" style="fill:#135c55; font-weight:700;">2H</text>
+
+  <text class="note" x="976" y="392" text-anchor="middle" style="fill:#135c55;">← 移出高场强屏蔽区</text>
+  <text class="note" x="976" y="409" text-anchor="middle">另：2 的 β-H δ 6.87 (4H)</text>
+
+  <!-- Bottom 19F separate-solvent footnote box inside Panel B -->
+  <rect class="pill-neutral" x="764" y="446" width="304" height="48" rx="6"/>
+  <text class="body-b" x="776" y="465" style="font-size:11.5px;">¹⁹F NMR（12F 均保留，溶剂各别分列）：</text>
+  <text class="note" x="776" y="484" style="font-size:11.2px;">7（C₆D₆）：δ −49.41　｜　2（CDCl₃）：δ −54.87</text>
+
+  <!-- =========================================================
+       BOTTOM STRIP (C): N-METHYLATION OF 2007 2 -> 3 & 4 (INDEPENDENT RUNS)
+       ========================================================= -->
+  <rect class="panel" x="22" y="530" width="1076" height="122" rx="10"/>
+  <rect class="accent-teal" x="22" y="530" width="5" height="122" clip-path="url(#s2a-clip-b)"/>
+  <rect class="badge-teal" x="38" y="540" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="556" text-anchor="middle">C</text>
+  <text class="sec-title" x="70" y="557">2007 2 的内环 N-甲基化（两组各取 50 mg 独立投料，不画 3 → 4）</text>
+  <text class="note" x="1082" y="556" text-anchor="end">另：2007 Ni1 ＋ Na₂S₂O₄ (100 ℃) → 保留 Ni 的 5 (46%) 见正文</text>
+
+  <!-- Start node: 2007 2 -->
+  <rect class="pill-teal" x="38" y="582" width="136" height="48" rx="8"/>
+  <text class="body-t" x="106" y="603" text-anchor="middle" style="font-size:13.5px;">2007 2</text>
+  <text class="note" x="106" y="621" text-anchor="middle">保留 N–H：4 个</text>
+
+  <!-- Fork 1 -> 2007 3 -->
+  <path d="M 174 606 L 198 606 L 198 588 L 368 588" fill="none" stroke="#176e62" stroke-width="2" marker-end="url(#s2a-arr-teal)"/>
+  <text class="body-t" x="284" y="581" text-anchor="middle" style="font-size:11.5px;">MeI / KOH，DMF，室温 1 h</text>
+  <rect class="box-white" x="378" y="568" width="332" height="36" rx="7"/>
+  <text class="body-b" x="390" y="590">2007 3（N-二甲基化）｜ <tspan fill="#135c55">留 2 个 N–H</tspan> · <tspan fill="#8b5626">51 mg，98%</tspan></text>
+
+  <!-- Fork 2 -> 2007 4 -->
+  <path d="M 198 606 L 198 628 L 368 628" fill="none" stroke="#aa7545" stroke-width="2" marker-end="url(#s2a-arr-gold)"/>
+  <text class="body-g" x="284" y="621" text-anchor="middle" style="font-size:11.5px;">MeI / NaH，DMF，室温 10 min</text>
+  <rect class="box-white" x="378" y="610" width="332" height="36" rx="7"/>
+  <text class="body-b" x="390" y="632">2007 4（N-四甲基化）｜ <tspan fill="#a13426">留 0 个 N–H</tspan> · <tspan fill="#8b5626">34 mg，64%</tspan></text>
+
+  <!-- Spectral confirmation card on bottom right -->
+  <rect class="box-gold" x="724" y="568" width="358" height="78" rx="8"/>
+  <text class="body-g" x="738" y="589">内环 N-取代谱学与晶体登记（S2–S3、S9）</text>
+  <text class="note" x="738" y="611">• 2007 3：仍见 NH δ 6.92 (2H)，CCDC 635044</text>
+  <text class="note" x="738" y="632">• 2007 4：N–CH₃ δ 3.15、3.76 (各 6H)，CCDC 635043</text>
+
+  <!-- Footer -->
+  <text class="foot" x="24" y="670">依据：刘超、陈庆云 Eur. J. Org. Chem. 2005: 3685（化合物 7）；刘超、沈冬梅、陈庆云 J. Am. Chem. Soc. 2007, 129(18): 5814–5815（支持信息 S2–S4、S9、S12）。</text>
+</svg>

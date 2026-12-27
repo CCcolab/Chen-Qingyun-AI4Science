@@ -1,0 +1,336 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 760" id="porph-s2b-svg" width="1120" height="760" role="img" aria-labelledby="porph-s2b-title porph-s2b-desc">
+  <title id="porph-s2b-title">鞍形、四个内氢和一天的变化</title>
+  <desc id="porph-s2b-desc">2007 年化合物 2（CCDC 635042）的晶体与光谱证据：A 区按沉积坐标绘 2 的俯视与侧视鞍形轮廓，在四个 meso 碳参考面上按正负离面区隔八个 β 碳（+1.727、+1.634、−1.057、−0.970、+1.771、+1.665、−1.059、−0.989 Å，平均绝对距离 β̄ = 1.36 Å，独立复算 1.3593 Å），右侧用数值卡对照 Cu1 原图值 0.89 Å，并列 2、3、4 三个晶体的 β̄（1.36、1.32、1.44 Å）与内环 N–H 数（4、2、0），不画单调箭头。B 区放大 CIF 局部 C4 至 C11 七条键长交替（1.459、1.340、1.472、1.342、1.455、1.333、1.477 Å），右侧单列溶液 1H 与 19F NMR 及晶体氢位置模型约束说明，删除存在冲突的 N1 吡咯倾角。C 区列 2007 2 在室温空气 CH2Cl2 中七个采样时刻（0、2、8、12、18、24、48 h）的 418 nm 下降与长波带上升变化，半衰期约一天，不虚构平滑动力学曲线。</desc>
+
+  <defs>
+    <style>
+      #porph-s2b-svg .canvas { fill: #fffefa; }
+      #porph-s2b-svg .hdr-band { fill: #123f39; }
+      #porph-s2b-svg .hdr-title { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 23px; font-weight: 700; fill: #fffefa; letter-spacing: 0.4px; }
+      #porph-s2b-svg .hdr-sub { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #d5e6de; }
+
+      #porph-s2b-svg .panel { fill: #f4f8f4; stroke: #cfe0d4; stroke-width: 1.25; }
+      #porph-s2b-svg .panel-hero { fill: #f9f6ef; stroke: #d9cbb3; stroke-width: 1.3; }
+      #porph-s2b-svg .box-white { fill: #fffefa; stroke: #d6e3d8; stroke-width: 1.1; }
+      #porph-s2b-svg .box-gold { fill: #fffefa; stroke: #dfc9aa; stroke-width: 1.2; }
+      #porph-s2b-svg .box-neutral { fill: #f7f7f4; stroke: #d3d7d2; stroke-width: 1.15; }
+      #porph-s2b-svg .pill-teal { fill: #eaf4ef; stroke: #b8d5ca; stroke-width: 1; }
+      #porph-s2b-svg .pill-gold { fill: #fcf4e7; stroke: #dfc9aa; stroke-width: 1; }
+      #porph-s2b-svg .pill-red { fill: #fdf1ef; stroke: #e3bdb6; stroke-width: 1; }
+      #porph-s2b-svg .pill-neutral { fill: #eef0ec; stroke: #cfd4ce; stroke-width: 1; }
+
+      #porph-s2b-svg .accent-teal { fill: #176e62; }
+      #porph-s2b-svg .accent-gold { fill: #aa7545; }
+      #porph-s2b-svg .badge-teal { fill: #176e62; }
+      #porph-s2b-svg .badge-gold { fill: #aa7545; }
+      #porph-s2b-svg .badge-txt { font-family: Verdana, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #fffefa; }
+
+      #porph-s2b-svg .sec-title { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 16px; font-weight: 700; fill: #123f39; }
+      #porph-s2b-svg .chem-md { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #183632; }
+      #porph-s2b-svg .chem-sm { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 11.8px; font-weight: 700; fill: #183632; }
+      #porph-s2b-svg .chem-xs { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #183632; }
+      #porph-s2b-svg .num-lg { font-family: Verdana, Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #135c55; }
+      #porph-s2b-svg .num-md { font-family: Verdana, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #8b5626; }
+
+      #porph-s2b-svg .body { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; fill: #2b4541; }
+      #porph-s2b-svg .body-b { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #123f39; }
+      #porph-s2b-svg .body-t { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #135c55; }
+      #porph-s2b-svg .body-g { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #8b5626; }
+      #porph-s2b-svg .body-r { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #a13426; }
+      #porph-s2b-svg .note { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.6px; fill: #4a635f; }
+      #porph-s2b-svg .foot { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.3px; fill: #4e6662; }
+    </style>
+
+    <pattern id="s2b-hatch" width="5" height="5" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="5" height="5" fill="#fcf4e7"/>
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#aa7545" stroke-width="1.6"/>
+    </pattern>
+
+    <clipPath id="s2b-clip-a"><rect x="22" y="76" width="1076" height="278" rx="10"/></clipPath>
+    <clipPath id="s2b-clip-b"><rect x="22" y="364" width="1076" height="202" rx="10"/></clipPath>
+    <clipPath id="s2b-clip-c"><rect x="22" y="576" width="1076" height="156" rx="10"/></clipPath>
+  </defs>
+
+  <!-- Canvas & Deep-Teal Header -->
+  <rect class="canvas" x="0" y="0" width="1120" height="760"/>
+  <rect class="hdr-band" x="0" y="0" width="1120" height="66"/>
+  <rect x="0" y="63" width="1120" height="3" fill="#aa7545"/>
+  <text class="hdr-title" x="560" y="33" text-anchor="middle">鞍形、四个内氢和一天的变化</text>
+  <text class="hdr-sub" x="560" y="54" text-anchor="middle">2007 化合物 2（CCDC 635042）的晶体鞍形离面距离、C4–C11 局部键长交替与室温空气氧化监测</text>
+
+  <!-- =========================================================
+       PANEL A: SADDLE CONFORMATION (TOP + SIDE VIEWS + 3-CRYSTAL CARDS)
+       ========================================================= -->
+  <rect class="panel-hero" x="22" y="76" width="1076" height="278" rx="10"/>
+  <rect class="accent-teal" x="22" y="76" width="5" height="278" clip-path="url(#s2b-clip-a)"/>
+  <rect class="badge-teal" x="38" y="86" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="102" text-anchor="middle">A</text>
+  <text class="sec-title" x="70" y="103">2007 2 的单晶鞍形扭曲（以 C5、C10、C15、C20 四个 meso 碳拟合参考面）</text>
+  <text class="note" x="1082" y="102" text-anchor="end">图例：<tspan font-weight="700" fill="#135c55">实心深青＝正离面 (+)</tspan>　<tspan font-weight="700" fill="#9c6228">斜纹赭框＝负离面 (−)</tspan></text>
+
+  <!-- Sub-card A1: Top-view of 2 (x=38..330) -->
+  <rect class="box-white" x="38" y="116" width="292" height="226" rx="8"/>
+  <text class="body-b" x="184" y="136" text-anchor="middle">俯视：八个 β 碳正负离面分布（Å）</text>
+  <g transform="translate(184, 232) scale(1.06)" aria-label="化合物2单晶俯视八个β碳正负离面">
+    <!-- Dashed meso reference square -->
+    <polygon points="-36,-36 36,-36 36,36 -36,36" fill="#f7fbf8" fill-opacity="0.7" stroke="#7c968f" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <!-- 20-carbon perimeter -->
+    <polygon points="-12,-56 12,-56 19,-37 36,-36 42,-18 60,-12 60,12 42,18 36,36 19,37 12,56 -12,56 -19,37 -36,36 -42,18 -60,12 -60,-12 -42,-18 -36,-36 -19,-37" fill="none" stroke="#183632" stroke-width="1.7" stroke-linejoin="round"/>
+    <!-- 4 meso reference dots -->
+    <circle cx="-36" cy="-36" r="3.2" fill="#4f6b66"/>
+    <circle cx="36" cy="-36" r="3.2" fill="#4f6b66"/>
+    <circle cx="36" cy="36" r="3.2" fill="#4f6b66"/>
+    <circle cx="-36" cy="36" r="3.2" fill="#4f6b66"/>
+    <text class="chem-xs" x="-41" y="-42" text-anchor="end" style="fill:#4f6b66; font-size:8.5px;">C5</text>
+    <text class="chem-xs" x="41" y="-42" text-anchor="start" style="fill:#4f6b66; font-size:8.5px;">C10</text>
+    <text class="chem-xs" x="41" y="47" text-anchor="start" style="fill:#4f6b66; font-size:8.5px;">C15</text>
+    <text class="chem-xs" x="-41" y="47" text-anchor="end" style="fill:#4f6b66; font-size:8.5px;">C20</text>
+    <!-- Positive out-of-plane beta carbons (solid deep teal): C2, C3 (left), C12, C13 (right) -->
+    <circle cx="-60" cy="12" r="5.5" fill="#176e62"/>
+    <circle cx="-60" cy="-12" r="5.5" fill="#176e62"/>
+    <circle cx="60" cy="-12" r="5.5" fill="#176e62"/>
+    <circle cx="60" cy="12" r="5.5" fill="#176e62"/>
+    <text class="chem-xs" x="-69" y="-9" text-anchor="end" style="fill:#135c55; font-size:8.5px;">C3 +1.63</text>
+    <text class="chem-xs" x="-69" y="16" text-anchor="end" style="fill:#135c55; font-size:8.5px;">C2 +1.73</text>
+    <text class="chem-xs" x="69" y="-9" text-anchor="start" style="fill:#135c55; font-size:8.5px;">C12 +1.77</text>
+    <text class="chem-xs" x="69" y="16" text-anchor="start" style="fill:#135c55; font-size:8.5px;">C13 +1.67</text>
+    <!-- Negative out-of-plane beta carbons (hatched ochre): C7, C8 (top), C17, C18 (bottom) -->
+    <circle cx="-12" cy="-56" r="5.5" fill="url(#s2b-hatch)" stroke="#aa7545" stroke-width="1.6"/>
+    <circle cx="12" cy="-56" r="5.5" fill="url(#s2b-hatch)" stroke="#aa7545" stroke-width="1.6"/>
+    <circle cx="12" cy="56" r="5.5" fill="url(#s2b-hatch)" stroke="#aa7545" stroke-width="1.6"/>
+    <circle cx="-12" cy="56" r="5.5" fill="url(#s2b-hatch)" stroke="#aa7545" stroke-width="1.6"/>
+    <text class="chem-xs" x="-14" y="-65" text-anchor="end" style="fill:#8b5626; font-size:8.5px;">C7 −1.06</text>
+    <text class="chem-xs" x="14" y="-65" text-anchor="start" style="fill:#8b5626; font-size:8.5px;">C8 −0.97</text>
+    <text class="chem-xs" x="14" y="71" text-anchor="start" style="fill:#8b5626; font-size:8.5px;">C17 −1.06</text>
+    <text class="chem-xs" x="-14" y="71" text-anchor="end" style="fill:#8b5626; font-size:8.5px;">C18 −0.99</text>
+    <!-- Center label -->
+    <text class="chem-xs" x="0" y="3" text-anchor="middle" style="fill:#135c55; font-size:9px;">4 NH（无金属）</text>
+  </g>
+  <text class="note" x="184" y="334" text-anchor="middle" style="font-size:11px;">虚框为四 meso 碳拟合平面（z = 0 Å）</text>
+
+  <!-- Sub-card A2: True-to-scale Side-view saddle wave of 2 (x=342..724) -->
+  <rect class="box-white" x="342" y="116" width="382" height="226" rx="8"/>
+  <text class="body-b" x="533" y="136" text-anchor="middle">侧视展开：按沉积坐标缩放的鞍形高低起伏</text>
+
+  <!-- Scale: y0 = 248 (z = 0.00 Å), scale = 36 px / Å -->
+  <!-- +1.73 -> y=186; +1.63 -> y=189; -1.06 -> y=286; -0.97 -> y=283; +1.77 -> y=184; +1.67 -> y=188; -1.06 -> y=286; -0.99 -> y=284 -->
+  <!-- Y-axis scale ticks on left -->
+  <line x1="382" y1="168" x2="382" y2="306" stroke="#8aa19b" stroke-width="1.2"/>
+  <text class="note" x="376" y="178" text-anchor="end" style="font-size:10.5px;">+2 Å</text>
+  <line x1="378" y1="176" x2="386" y2="176" stroke="#8aa19b" stroke-width="1.2"/>
+  <text class="note" x="376" y="252" text-anchor="end" style="font-size:10.5px;">0 Å</text>
+  <line x1="378" y1="248" x2="708" y2="248" stroke="#4f6b66" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <text class="note" x="376" y="288" text-anchor="end" style="font-size:10.5px;">−1 Å</text>
+  <line x1="378" y1="284" x2="386" y2="284" stroke="#8aa19b" stroke-width="1.2"/>
+  <text class="note" x="706" y="242" text-anchor="end" style="font-size:10px;">4-meso 参考面</text>
+
+  <!-- Vertical drop stems from beta points to z=0 plane -->
+  <line x1="414" y1="186" x2="414" y2="248" stroke="#176e62" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <line x1="444" y1="189" x2="444" y2="248" stroke="#176e62" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <line x1="494" y1="286" x2="494" y2="248" stroke="#aa7545" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <line x1="524" y1="283" x2="524" y2="248" stroke="#aa7545" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <line x1="574" y1="184" x2="574" y2="248" stroke="#176e62" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <line x1="604" y1="188" x2="604" y2="248" stroke="#176e62" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <line x1="654" y1="286" x2="654" y2="248" stroke="#aa7545" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <line x1="684" y1="284" x2="684" y2="248" stroke="#aa7545" stroke-width="1.2" stroke-dasharray="2 2"/>
+
+  <!-- Smooth saddle profile passing through actual scaled beta positions & meso nodes on z=0 -->
+  <polyline points="414,186 444,189 469,248 494,286 524,283 549,248 574,184 604,188 629,248 654,286 684,284" fill="none" stroke="#183632" stroke-width="2" stroke-linejoin="round"/>
+  <!-- 3 intermediate meso reference nodes -->
+  <circle cx="469" cy="248" r="3" fill="#4f6b66"/>
+  <circle cx="549" cy="248" r="3" fill="#4f6b66"/>
+  <circle cx="629" cy="248" r="3" fill="#4f6b66"/>
+
+  <!-- Positive beta nodes (solid teal) -->
+  <circle cx="414" cy="186" r="5" fill="#176e62"/>
+  <circle cx="444" cy="189" r="5" fill="#176e62"/>
+  <circle cx="574" cy="184" r="5" fill="#176e62"/>
+  <circle cx="604" cy="188" r="5" fill="#176e62"/>
+  <text class="chem-xs" x="452" y="170" text-anchor="middle" style="fill:#135c55; font-size:10px;">C2, C3 (+1.73 / +1.63)</text>
+  <text class="chem-xs" x="614" y="170" text-anchor="middle" style="fill:#135c55; font-size:10px;">C12, C13 (+1.77 / +1.67)</text>
+
+  <!-- Negative beta nodes (hatched ochre) -->
+  <circle cx="494" cy="286" r="5" fill="url(#s2b-hatch)" stroke="#aa7545" stroke-width="1.6"/>
+  <circle cx="524" cy="283" r="5" fill="url(#s2b-hatch)" stroke="#aa7545" stroke-width="1.6"/>
+  <circle cx="654" cy="286" r="5" fill="url(#s2b-hatch)" stroke="#aa7545" stroke-width="1.6"/>
+  <circle cx="684" cy="284" r="5" fill="url(#s2b-hatch)" stroke="#aa7545" stroke-width="1.6"/>
+  <text class="chem-xs" x="492" y="304" text-anchor="middle" style="fill:#8b5626; font-size:10px;">C7, C8 (−1.06 / −0.97)</text>
+  <text class="chem-xs" x="646" y="304" text-anchor="middle" style="fill:#8b5626; font-size:10px;">C17, C18 (−1.06 / −0.99)</text>
+
+  <rect class="pill-teal" x="394" y="314" width="298" height="22" rx="11"/>
+  <text class="body-t" x="543" y="329" text-anchor="middle" style="font-size:11.5px;">2007 2 平均绝对离面距离 β̄ ＝ 1.36 Å（复算 1.3593 Å）</text>
+
+  <!-- Sub-card A3: Reference Cu1 Value Card + 3-Crystal Side-by-Side (NO monotonic arrow!) (x=736..1082) -->
+  <rect class="box-white" x="736" y="116" width="346" height="226" rx="8"/>
+  <text class="body-b" x="750" y="137">参照铜配合物与三份 2007 晶体 β̄ 对照</text>
+
+  <!-- Precursor reference card (numeric only, not flattened 2!) -->
+  <rect class="pill-neutral" x="750" y="148" width="318" height="44" rx="7"/>
+  <text class="body-b" x="760" y="167" style="font-size:11.6px;">参照：2005 Cu7 ／ 2007 Cu1</text>
+  <text class="note" x="760" y="184" style="font-size:11px;">中心含 Cu，原图数值（本已微弯）</text>
+  <text class="num-md" x="1058" y="177" text-anchor="end">β̄ = 0.89 Å</text>
+
+  <!-- Three side-by-side non-monotonic crystal cards (NO arrows!) -->
+  <rect class="pill-teal" x="750" y="202" width="100" height="96" rx="7"/>
+  <text class="body-t" x="800" y="221" text-anchor="middle">2007 2</text>
+  <text class="num-lg" x="800" y="247" text-anchor="middle">1.36 Å</text>
+  <text class="note" x="800" y="266" text-anchor="middle" style="font-size:10.5px;">复算 1.3593</text>
+  <text class="body-b" x="800" y="286" text-anchor="middle" style="font-size:11px;">4 个 N–H</text>
+
+  <rect class="pill-gold" x="859" y="202" width="100" height="96" rx="7"/>
+  <text class="body-g" x="909" y="221" text-anchor="middle">2007 3</text>
+  <text class="num-lg" x="909" y="247" text-anchor="middle" style="fill:#8b5626;">1.32 Å</text>
+  <text class="note" x="909" y="266" text-anchor="middle" style="font-size:10.5px;">复算 1.3190</text>
+  <text class="body-b" x="909" y="286" text-anchor="middle" style="font-size:11px;">2 NH, 2 NMe</text>
+
+  <rect class="pill-gold" x="968" y="202" width="100" height="96" rx="7"/>
+  <text class="body-g" x="1018" y="221" text-anchor="middle">2007 4</text>
+  <text class="num-lg" x="1018" y="247" text-anchor="middle" style="fill:#8b5626;">1.44 Å</text>
+  <text class="note" x="1018" y="266" text-anchor="middle" style="font-size:10.5px;">复算 1.4354</text>
+  <text class="body-b" x="1018" y="286" text-anchor="middle" style="font-size:11px;">0 NH, 4 NMe</text>
+
+  <text class="note" x="750" y="317" style="font-size:11px;">三例并列（先略降再升，非单调递增）；</text>
+  <text class="note" x="750" y="333" style="font-size:11px;">CCDC：2 为 635042，3 为 635044，4 为 635043。</text>
+
+  <!-- =========================================================
+       PANEL B: MAGNIFIED C4-C11 CIF BOND LENGTHS + SOLUTION NMR
+       ========================================================= -->
+  <rect class="panel" x="22" y="364" width="1076" height="202" rx="10"/>
+  <rect class="accent-gold" x="22" y="364" width="5" height="202" clip-path="url(#s2b-clip-b)"/>
+  <rect class="badge-gold" x="38" y="373" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="389" text-anchor="middle">B</text>
+  <text class="sec-title" x="70" y="390">局部键长交替（CIF C4 至 C11）与溶液核磁分列</text>
+  <text class="note" x="1082" y="389" text-anchor="end">晶体几何与溶液谱学分开读，不列存在冲突的 N1 吡咯倾角</text>
+
+  <!-- Left box: Magnified C4-C5=C6-C7=C8-C9=C10-C11 chain (x=38..710) -->
+  <rect class="box-white" x="38" y="402" width="672" height="154" rx="8"/>
+  <text class="body-b" x="52" y="423">2007 2 单晶局部路段（C4–C11 七条相邻碳碳键，单位 Å）</text>
+  <text class="note" x="698" y="423" text-anchor="end">深青双线＝短键（约 1.34 Å） · 单线＝长键（约 1.46–1.48 Å）</text>
+
+  <!-- Clean geometric zig-zag for C4(80,498) - C5(166,466) = C6(252,498) - C7(332,452) = C8(422,452) - C9(502,498) = C10(588,466) - C11(672,498) -->
+  <!-- C4-C5 single (1.459) -->
+  <line x1="80" y1="498" x2="166" y2="466" stroke="#8b5626" stroke-width="2.2"/>
+  <text class="chem-xs" x="116" y="472" text-anchor="middle" style="fill:#8b5626;">1.459(9)</text>
+
+  <!-- C5=C6 DOUBLE (1.340) -->
+  <line x1="166" y1="463" x2="252" y2="495" stroke="#176e62" stroke-width="2.2"/>
+  <line x1="164" y1="469" x2="250" y2="501" stroke="#176e62" stroke-width="2.2"/>
+  <text class="chem-xs" x="218" y="471" text-anchor="middle" style="fill:#135c55;">1.340(9)</text>
+
+  <!-- C6-C7 single (1.472) -->
+  <line x1="252" y1="498" x2="332" y2="452" stroke="#8b5626" stroke-width="2.2"/>
+  <text class="chem-xs" x="282" y="466" text-anchor="middle" style="fill:#8b5626;">1.472(9)</text>
+
+  <!-- C7=C8 DOUBLE (1.342) -->
+  <line x1="332" y1="449" x2="422" y2="449" stroke="#176e62" stroke-width="2.3"/>
+  <line x1="332" y1="455" x2="422" y2="455" stroke="#176e62" stroke-width="2.3"/>
+  <text class="chem-xs" x="377" y="441" text-anchor="middle" style="fill:#135c55;">1.342(9)</text>
+
+  <!-- C8-C9 single (1.455) -->
+  <line x1="422" y1="452" x2="502" y2="498" stroke="#8b5626" stroke-width="2.2"/>
+  <text class="chem-xs" x="474" y="466" text-anchor="middle" style="fill:#8b5626;">1.455(9)</text>
+
+  <!-- C9=C10 DOUBLE (1.333) -->
+  <line x1="502" y1="495" x2="588" y2="463" stroke="#176e62" stroke-width="2.2"/>
+  <line x1="504" y1="501" x2="590" y2="469" stroke="#176e62" stroke-width="2.2"/>
+  <text class="chem-xs" x="536" y="471" text-anchor="middle" style="fill:#135c55;">1.333(9)</text>
+
+  <!-- C10-C11 single (1.477) -->
+  <line x1="588" y1="466" x2="672" y2="498" stroke="#8b5626" stroke-width="2.2"/>
+  <text class="chem-xs" x="638" y="472" text-anchor="middle" style="fill:#8b5626;">1.477(9)</text>
+
+  <!-- Pyrrole N-H beneath C6-C9 (dashed/light to show context of top pyrrole) -->
+  <polyline points="252,498 377,522 502,498" fill="none" stroke="#9ab5a8" stroke-width="1.3" stroke-dasharray="3 2.5"/>
+  <rect x="358" y="512" width="38" height="17" rx="4" fill="#fffefa"/>
+  <text class="chem-xs" x="377" y="524" text-anchor="middle" style="fill:#135c55;">NH</text>
+
+  <!-- Carbon vertex circles & labels -->
+  <circle cx="80" cy="498" r="4" fill="#183632"/>
+  <text class="chem-xs" x="80" y="516" text-anchor="middle">C4</text>
+  <circle cx="166" cy="466" r="4" fill="#4f6b66"/>
+  <text class="chem-xs" x="166" y="454" text-anchor="middle" style="fill:#4f6b66;">C5</text>
+  <circle cx="252" cy="498" r="4" fill="#183632"/>
+  <text class="chem-xs" x="252" y="516" text-anchor="middle">C6</text>
+  <circle cx="332" cy="452" r="4" fill="#183632"/>
+  <text class="chem-xs" x="322" y="443" text-anchor="end">C7</text>
+  <circle cx="422" cy="452" r="4" fill="#183632"/>
+  <text class="chem-xs" x="432" y="443" text-anchor="start">C8</text>
+  <circle cx="502" cy="498" r="4" fill="#183632"/>
+  <text class="chem-xs" x="502" y="516" text-anchor="middle">C9</text>
+  <circle cx="588" cy="466" r="4" fill="#4f6b66"/>
+  <text class="chem-xs" x="588" y="454" text-anchor="middle" style="fill:#4f6b66;">C10</text>
+  <circle cx="672" cy="498" r="4" fill="#183632"/>
+  <text class="chem-xs" x="672" y="516" text-anchor="middle">C11</text>
+
+  <text class="note" x="52" y="546">注：仅示原始 CIF 局部交替路段，不冒充全环平均键长交替参数（BLA）。</text>
+
+  <!-- Right box: Solution NMR + Crystal Hydrogen Constraint Note (x=724..1082) -->
+  <rect class="box-neutral" x="724" y="402" width="358" height="154" rx="8"/>
+  <text class="body-b" x="738" y="423">溶液核磁（CDCl₃）与晶体氢坐标说明</text>
+  <rect class="box-white" x="738" y="433" width="330" height="58" rx="6"/>
+  <text class="body-t" x="750" y="454">¹H NMR：<tspan fill="#183632">内环 NH δ 8.40、9.87（各 2H）</tspan></text>
+  <text class="body" x="750" y="476">　　　　 β-H δ 6.87（4H）｜<tspan font-weight="700" fill="#135c55">¹⁹F：δ −54.87（12F）</tspan></text>
+
+  <rect class="pill-gold" x="738" y="500" width="330" height="46" rx="6"/>
+  <text class="body-g" x="750" y="519" style="font-size:11.4px;">晶体氢位置边界（CCDC 635042）：</text>
+  <text class="note" x="750" y="537" style="font-size:11px;">H1–H4 为几何模型约束（N–H = 0.8600 Å），非衍射实测氢距。</text>
+
+  <!-- =========================================================
+       PANEL C: AIR OXIDATION MONITORING (7 TIMESTAMPS, NO FAKE CURVE!)
+       ========================================================= -->
+  <rect class="panel" x="22" y="576" width="1076" height="156" rx="10"/>
+  <rect class="accent-teal" x="22" y="576" width="5" height="156" clip-path="url(#s2b-clip-c)"/>
+  <rect class="badge-teal" x="38" y="585" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="601" text-anchor="middle">C</text>
+  <text class="sec-title" x="70" y="602">室温空气氧化监测：2007 2 → H₂1（空气、室温、CH₂Cl₂，S13 图 4）</text>
+  <text class="note" x="1082" y="601" text-anchor="end">仅列原刊七个采样时刻与吸收升降方向，不虚构平滑动力学曲线</text>
+
+  <!-- Left box: 7 exact sampling timestamps (x=38..698) -->
+  <rect class="box-white" x="38" y="614" width="660" height="106" rx="8"/>
+  <text class="body-b" x="54" y="636">紫外–可见吸收光谱采样时间点（0 至 48 h）</text>
+
+  <!-- Timeline axis across x=78..658 -->
+  <line x1="78" y1="676" x2="658" y2="676" stroke="#183632" stroke-width="1.8"/>
+  <!-- 7 evenly spaced readable timestamp pins (explicitly labeled as discrete sampling slots) -->
+  <circle cx="88" cy="676" r="5.5" fill="#176e62"/>
+  <text class="body-t" x="88" y="661" text-anchor="middle">0 h</text>
+  <text class="note" x="88" y="698" text-anchor="middle" style="font-size:10.5px;">起点 2</text>
+
+  <circle cx="180" cy="676" r="5" fill="#176e62"/>
+  <text class="body-b" x="180" y="661" text-anchor="middle">2 h</text>
+
+  <circle cx="272" cy="676" r="5" fill="#3a7b6c"/>
+  <text class="body-b" x="272" y="661" text-anchor="middle">8 h</text>
+
+  <circle cx="364" cy="676" r="5" fill="#5e876f"/>
+  <text class="body-b" x="364" y="661" text-anchor="middle">12 h</text>
+
+  <circle cx="456" cy="676" r="5" fill="#88805a"/>
+  <text class="body-b" x="456" y="661" text-anchor="middle">18 h</text>
+
+  <circle cx="548" cy="676" r="6" fill="#aa7545"/>
+  <text class="body-g" x="548" y="661" text-anchor="middle">24 h</text>
+  <text class="note" x="548" y="698" text-anchor="middle" style="fill:#8b5626; font-weight:700; font-size:10.5px;">约半衰期</text>
+
+  <circle cx="640" cy="676" r="5.5" fill="#aa7545"/>
+  <text class="body-g" x="640" y="661" text-anchor="middle">48 h</text>
+  <text class="note" x="640" y="698" text-anchor="middle" style="font-size:10.5px;">未称定量转化</text>
+
+  <text class="note" x="364" y="713" text-anchor="middle" style="font-size:10.8px;">（按离散采样时刻等距排布，供核对 S13 图 4 曲线序列）</text>
+
+  <!-- Right box: Spectral directional changes & half-life (x=712..1082) -->
+  <rect class="box-gold" x="712" y="614" width="370" height="106" rx="8"/>
+  <rect class="pill-teal" x="726" y="625" width="166" height="40" rx="7"/>
+  <text class="body-t" x="809" y="643" text-anchor="middle">418 nm 主峰 ↓ 下降</text>
+  <text class="note" x="809" y="659" text-anchor="middle" style="font-size:10.5px;">起始 log ε = 4.90（2）</text>
+
+  <rect class="pill-gold" x="902" y="625" width="166" height="40" rx="7"/>
+  <text class="body-g" x="985" y="643" text-anchor="middle">长波带（Q 区）↑ 增强</text>
+  <text class="note" x="985" y="659" text-anchor="middle" style="font-size:10.5px;">氧化趋向 18π H₂1</text>
+
+  <rect class="pill-neutral" x="726" y="674" width="342" height="36" rx="6"/>
+  <text class="body-b" x="897" y="696" text-anchor="middle">作者估计室温 CH₂Cl₂ 空气下半衰期约 <tspan fill="#8b5626">1 天</tspan></text>
+
+  <!-- Footer -->
+  <text class="foot" x="24" y="748">依据：刘超、沈冬梅、陈庆云 J. Am. Chem. Soc. 2007, 129(18): 5814–5815（支持信息 S2、S9–S13 及沉积 CIF 文件 CCDC 635042–635044）。</text>
+</svg>

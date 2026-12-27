@@ -1,0 +1,404 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 770" id="porph-s1-svg" width="1120" height="770" role="img" aria-labelledby="porph-s1-title porph-s1-desc">
+  <title id="porph-s1-title">从八个 β 氢到四个指定位置</title>
+  <desc id="porph-s1-desc">氟烷基卟啉外围位点可控修饰路径图。上部展示 2003 年四苯基卟啉（四个 meso 碳标 5、10、15、20，八个 β 碳标 2、3、7、8、12、13、17、18）在连二亚硫酸钠与碳酸氢钠作用下与正全氟丁基碘直接反应生成单取代产物 2003 3aa（2 位连 –CF2CF2CF2CF3，2012 综述图式 69 系列收率 20%–35%），右侧以原刊谱页氢谱 β 区积分 7.00 及氟谱四组主信号（约 −81、−97、−119、−125 ppm）作旁证。下部两行展示 2005 年研究：第一行中单溴锌卟啉 2005 Zn2 经 MFSDA/CuI 在 DMF 100 ℃ 16 h 反应，中心锌换成铜得 2005 Cu2，而外围 C–Br 留在原处；第二行中四溴铜卟啉 2005 Cu6 在 Pd2(dba)3·CHCl3 (5 mol%) 与 AsPh3 (40 mol%) 催化下与 MFSDA/CuI 反应 6 h，在 2、3、12、13 位成对接入四个 CF3 得 2005 Cu7（整体四取代分离收率 95%，CCDC 259946），旁置独立二苯基母体 2005 Cu13 经同体系 24 h 得 5,15-双 CF3 产物 2005 Cu14（65%）。</desc>
+
+  <defs>
+    <style>
+      #porph-s1-svg .canvas { fill: #fffefa; }
+      #porph-s1-svg .hdr-band { fill: #123f39; }
+      #porph-s1-svg .hdr-title { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 23px; font-weight: 700; fill: #fffefa; letter-spacing: 0.4px; }
+      #porph-s1-svg .hdr-sub { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #d5e6de; }
+
+      #porph-s1-svg .panel { fill: #f4f8f4; stroke: #cfe0d4; stroke-width: 1.25; }
+      #porph-s1-svg .panel-hero { fill: #f9f6ef; stroke: #d9cbb3; stroke-width: 1.3; }
+      #porph-s1-svg .box-white { fill: #fffefa; stroke: #d6e3d8; stroke-width: 1.1; }
+      #porph-s1-svg .box-gold { fill: #fffefa; stroke: #dfc9aa; stroke-width: 1.25; }
+      #porph-s1-svg .box-dash { fill: #fffefa; stroke: #8fb4a7; stroke-width: 1.1; stroke-dasharray: 4 3; }
+      #porph-s1-svg .pill-teal { fill: #eaf4ef; stroke: #b8d5ca; stroke-width: 1; }
+      #porph-s1-svg .pill-gold { fill: #fcf4e7; stroke: #dfc9aa; stroke-width: 1; }
+      #porph-s1-svg .pill-red { fill: #fdf1ef; stroke: #e3bdb6; stroke-width: 1; }
+      #porph-s1-svg .pill-neutral { fill: #eef0ec; stroke: #cfd4ce; stroke-width: 1; }
+
+      #porph-s1-svg .accent-teal { fill: #176e62; }
+      #porph-s1-svg .accent-gold { fill: #aa7545; }
+      #porph-s1-svg .badge-teal { fill: #176e62; }
+      #porph-s1-svg .badge-gold { fill: #aa7545; }
+      #porph-s1-svg .badge-red { fill: #a13426; }
+      #porph-s1-svg .badge-txt { font-family: Verdana, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #fffefa; }
+
+      #porph-s1-svg .sec-title { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 16px; font-weight: 700; fill: #123f39; }
+      #porph-s1-svg .chem-md { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #183632; }
+      #porph-s1-svg .chem-sm { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #183632; }
+      #porph-s1-svg .chem-xs { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 10.2px; font-weight: 700; fill: #183632; }
+      #porph-s1-svg .num-meso { font-family: Verdana, Arial, sans-serif; font-size: 9.8px; font-weight: 700; fill: #9c6228; }
+      #porph-s1-svg .num-beta { font-family: Verdana, Arial, sans-serif; font-size: 9.6px; font-weight: 700; fill: #176e62; }
+      #porph-s1-svg .c-new { fill: #135c55; }
+      #porph-s1-svg .c-keep { fill: #9c6228; }
+      #porph-s1-svg .c-leave { fill: #a13426; }
+
+      #porph-s1-svg .body { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; fill: #2b4541; }
+      #porph-s1-svg .body-b { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #123f39; }
+      #porph-s1-svg .body-t { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #135c55; }
+      #porph-s1-svg .body-g { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #8b5626; }
+      #porph-s1-svg .body-r { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; fill: #a13426; }
+      #porph-s1-svg .note { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.6px; fill: #4a635f; }
+      #porph-s1-svg .axis-lbl { font-family: Verdana, Arial, sans-serif; font-size: 10.8px; fill: #4a635f; }
+      #porph-s1-svg .foot { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.5px; fill: #4e6662; }
+    </style>
+
+    <marker id="s1-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#176e62"/>
+    </marker>
+    <marker id="s1-arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#aa7545"/>
+    </marker>
+
+    <clipPath id="s1-clip-a"><rect x="22" y="76" width="1076" height="282" rx="10"/></clipPath>
+    <clipPath id="s1-clip-b"><rect x="22" y="368" width="1076" height="358" rx="10"/></clipPath>
+
+    <!-- Reusable 20-vertex 18pi porphyrin perimeter + pyrrole C-N + 11 double bonds (C2,C3 East; C12,C13 West) -->
+    <g id="s1-porph-core">
+      <!-- Pyrrole C-N single bonds -->
+      <g stroke="#294c46" stroke-width="1.5" stroke-linecap="round">
+        <line x1="-18" y1="-38" x2="-6" y2="-28"/>
+        <line x1="18" y1="-38" x2="6" y2="-28"/>
+        <line x1="-18" y1="38" x2="-6" y2="28"/>
+        <line x1="18" y1="38" x2="6" y2="28"/>
+        <line x1="-42" y1="-17" x2="-30" y2="-7"/>
+        <line x1="-42" y1="17" x2="-30" y2="7"/>
+        <line x1="42" y1="-17" x2="30" y2="-7"/>
+        <line x1="42" y1="17" x2="30" y2="7"/>
+      </g>
+      <!-- Outer 20-carbon perimeter -->
+      <polygon fill="none" stroke="#183632" stroke-width="1.8" stroke-linejoin="round"
+        points="-11,-58 11,-58 18,-38 37,-33 42,-17 62,-11 62,11 42,17 37,33 18,38 11,58 -11,58 -18,38 -37,33 -42,17 -62,11 -62,-11 -42,-17 -37,-33 -18,-38"/>
+      <!-- 11 exact alternating double bonds (18pi conjugation, every C tetravalent) -->
+      <g stroke="#183632" stroke-width="1.45" stroke-linecap="round">
+        <!-- East pyrrole C2=C3 (62,-11 to 62,11) -->
+        <line x1="57.2" y1="-9" x2="57.2" y2="9"/>
+        <!-- East pyrrole C4=N (42,17 to 30,7) -->
+        <line x1="38.2" y1="19.2" x2="27.8" y2="10.4"/>
+        <!-- SE meso C5=C6 (37,33 to 18,38) -->
+        <line x1="34.2" y1="28.6" x2="18.2" y2="33.0"/>
+        <!-- South pyrrole C7=C8 (11,58 to -11,58) -->
+        <line x1="9" y1="53.2" x2="-9" y2="53.2"/>
+        <!-- SW meso C9=C10 (-18,38 to -37,33) -->
+        <line x1="-18.2" y1="33.0" x2="-34.2" y2="28.6"/>
+        <!-- West pyrrole C11=N (-42,17 to -30,7) -->
+        <line x1="-38.2" y1="19.2" x2="-27.8" y2="10.4"/>
+        <!-- West pyrrole C12=C13 (-62,11 to -62,-11) -->
+        <line x1="-57.2" y1="9" x2="-57.2" y2="-9"/>
+        <!-- NW meso C14=C15 (-42,-17 to -37,-33) -->
+        <line x1="-37.2" y1="-17.8" x2="-32.8" y2="-31.4"/>
+        <!-- North pyrrole C16=C17 (-18,-38 to -11,-58) -->
+        <line x1="-13.6" y1="-39.5" x2="-7.8" y2="-54.8"/>
+        <!-- North pyrrole C18=C19 (11,-58 to 18,-38) -->
+        <line x1="7.8" y1="-54.8" x2="13.6" y2="-39.5"/>
+        <!-- NE meso C20=C1 (37,-33 to 42,-17) -->
+        <line x1="32.8" y1="-31.4" x2="37.2" y2="-17.8"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- Canvas & Deep-Teal Header -->
+  <rect class="canvas" x="0" y="0" width="1120" height="770"/>
+  <rect class="hdr-band" x="0" y="0" width="1120" height="66"/>
+  <rect x="0" y="63" width="1120" height="3" fill="#aa7545"/>
+  <text class="hdr-title" x="560" y="33" text-anchor="middle">从八个 β 氢到四个指定位置</text>
+  <text class="hdr-sub" x="560" y="54" text-anchor="middle">2003 直接 β-氟烷基化（3aa 谱学旁证）· 2005 中心换金属障碍 · 钯催化 2,3,12,13-四取代与 5,15-双取代定点偶联</text>
+
+  <!-- =========================================================
+       UPPER PANEL (A): 2003 DIRECT FLUOROALKYLATION (~40%)
+       ========================================================= -->
+  <rect class="panel" x="22" y="76" width="1076" height="282" rx="10"/>
+  <rect class="accent-teal" x="22" y="76" width="5" height="282" clip-path="url(#s1-clip-a)"/>
+  <rect class="badge-teal" x="38" y="85" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="101" text-anchor="middle">A</text>
+  <text class="sec-title" x="70" y="102">2003 年直接氟烷基化：八个等价 β 氢为什么只剩七个？</text>
+  <text class="note" x="1082" y="101" text-anchor="end">图例：深青＝新增键 · 赭色＝保留端 · 砖红＝离去端</text>
+
+  <!-- Left Card: H2TPP with ALL 4 meso (5,10,15,20) and ALL 8 beta (2,3,7,8,12,13,17,18) numbered -->
+  <rect class="box-white" x="38" y="114" width="292" height="232" rx="8"/>
+  <rect class="pill-neutral" x="50" y="122" width="268" height="24" rx="6"/>
+  <text class="body-b" x="184" y="138" text-anchor="middle">四苯基卟啉 H₂TPP（对称母体）</text>
+
+  <g transform="translate(184, 232) scale(0.95)" aria-label="四苯基卟啉位点编号图">
+    <use href="#s1-porph-core"/>
+    <!-- 4 meso Ph bonds & labels -->
+    <g stroke="#9c6228" stroke-width="1.45" stroke-linecap="round">
+      <line x1="37" y1="33" x2="50" y2="44"/>
+      <line x1="-37" y1="33" x2="-50" y2="44"/>
+      <line x1="-37" y1="-33" x2="-50" y2="-44"/>
+      <line x1="37" y1="-33" x2="50" y2="-44"/>
+    </g>
+    <text class="chem-xs c-keep" x="54" y="54" text-anchor="start">Ph</text>
+    <text class="chem-xs c-keep" x="-54" y="54" text-anchor="end">Ph</text>
+    <text class="chem-xs c-keep" x="-54" y="-47" text-anchor="end">Ph</text>
+    <text class="chem-xs c-keep" x="54" y="-47" text-anchor="start">Ph</text>
+    <!-- Inner 2 NH & 2 imine N -->
+    <text class="chem-xs" x="0" y="-21" text-anchor="middle">NH</text>
+    <text class="chem-xs" x="0" y="29" text-anchor="middle">NH</text>
+    <text class="chem-xs" x="-26" y="4" text-anchor="middle">N</text>
+    <text class="chem-xs" x="26" y="4" text-anchor="middle">N</text>
+    <!-- Explicit meso numbers 5, 10, 15, 20 (clockwise from SE) -->
+    <text class="num-meso" x="48" y="34" text-anchor="start">5</text>
+    <text class="num-meso" x="-47" y="34" text-anchor="end">10</text>
+    <text class="num-meso" x="-47" y="-27" text-anchor="end">15</text>
+    <text class="num-meso" x="47" y="-27" text-anchor="start">20</text>
+    <!-- Explicit ALL 8 beta numbers 2, 3, 7, 8, 12, 13, 17, 18 (clockwise from East pyrrole) -->
+    <text class="num-beta" x="68" y="-9" text-anchor="start">2</text>
+    <text class="num-beta" x="68" y="16" text-anchor="start">3</text>
+    <text class="num-beta" x="15" y="70" text-anchor="start">7</text>
+    <text class="num-beta" x="-15" y="70" text-anchor="end">8</text>
+    <text class="num-beta" x="-68" y="16" text-anchor="end">12</text>
+    <text class="num-beta" x="-68" y="-9" text-anchor="end">13</text>
+    <text class="num-beta" x="-14" y="-63" text-anchor="end">17</text>
+    <text class="num-beta" x="14" y="-63" text-anchor="start">18</text>
+  </g>
+  <text class="note" x="184" y="336" text-anchor="middle">meso 位（5,10,15,20）已占满 Ph · 8 个 β-H 等价</text>
+
+  <!-- Reaction Arrow A -->
+  <line x1="338" y1="224" x2="494" y2="224" stroke="#176e62" stroke-width="2.2" marker-end="url(#s1-arr-teal)"/>
+  <text class="chem-sm c-new" x="416" y="193" text-anchor="middle">n-C₄F₉I</text>
+  <text class="chem-xs" x="416" y="211" text-anchor="middle">Na₂S₂O₄ / NaHCO₃</text>
+  <text class="note" x="416" y="243" text-anchor="middle" style="font-size:11.2px;">DMSO / CH₂Cl₂，30–40 ℃</text>
+  <text class="note" x="416" y="260" text-anchor="middle" style="font-size:10.6px;">2012 图式 69 系列：20%–35%</text>
+  <rect class="box-dash" x="342" y="274" width="150" height="58" rx="6"/>
+  <text class="note" x="417" y="292" text-anchor="middle" style="font-size:11px;">虚框：作者讨论路径</text>
+  <text class="note" x="417" y="308" text-anchor="middle" style="font-size:11px;">单电子活化生成 •C₄F₉，</text>
+  <text class="note" x="417" y="323" text-anchor="middle" style="font-size:11px;">外围加成后净失氢</text>
+
+  <!-- Center-Right Card: 2003 3aa -->
+  <rect class="box-white" x="504" y="114" width="290" height="232" rx="8"/>
+  <rect class="pill-teal" x="516" y="122" width="266" height="24" rx="6"/>
+  <text class="body-t" x="649" y="138" text-anchor="middle">2003 3aa（H₂TPP–n-C₄F₉，单 β 取代）</text>
+
+  <g transform="translate(598, 232) scale(0.88)" aria-label="2003 3aa 单全氟丁基取代四苯基卟啉">
+    <use href="#s1-porph-core"/>
+    <!-- 4 meso Ph -->
+    <g stroke="#9c6228" stroke-width="1.45" stroke-linecap="round">
+      <line x1="37" y1="33" x2="49" y2="43"/>
+      <line x1="-37" y1="33" x2="-49" y2="43"/>
+      <line x1="-37" y1="-33" x2="-49" y2="-43"/>
+      <line x1="37" y1="-33" x2="49" y2="-43"/>
+    </g>
+    <text class="chem-xs c-keep" x="53" y="53" text-anchor="start">Ph</text>
+    <text class="chem-xs c-keep" x="-53" y="53" text-anchor="end">Ph</text>
+    <text class="chem-xs c-keep" x="-53" y="-46" text-anchor="end">Ph</text>
+    <text class="chem-xs c-keep" x="53" y="-46" text-anchor="start">Ph</text>
+    <!-- Inner NH / N -->
+    <text class="chem-xs" x="0" y="-21" text-anchor="middle">NH</text>
+    <text class="chem-xs" x="0" y="29" text-anchor="middle">NH</text>
+    <text class="chem-xs" x="-26" y="4" text-anchor="middle">N</text>
+    <text class="chem-xs" x="26" y="4" text-anchor="middle">N</text>
+    <!-- New C2 - CF2CF2CF2CF3 bond in deep teal -->
+    <line x1="62" y1="-11" x2="88" y2="-11" stroke="#176e62" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="62" cy="-11" r="3.4" fill="#176e62"/>
+    <text class="num-beta" x="55" y="-17" text-anchor="end">2</text>
+    <text class="chem-sm c-new" x="92" y="-6" text-anchor="start">CF₂CF₂CF₂CF₃</text>
+  </g>
+  <text class="note" x="649" y="336" text-anchor="middle">单取代按对称编号记作 2 位（剩余 7 个 β-H）</text>
+
+  <!-- Right Spectral Corroboration Card -->
+  <rect class="box-gold" x="804" y="114" width="278" height="232" rx="8"/>
+  <rect class="pill-gold" x="814" y="122" width="258" height="24" rx="6"/>
+  <text class="body-g" x="943" y="138" text-anchor="middle">旁证：2003 3aa 实测谱图（S10–S12）</text>
+
+  <!-- 1H NMR block -->
+  <rect class="pill-teal" x="816" y="154" width="254" height="44" rx="6"/>
+  <text class="body-t" x="826" y="172">¹H NMR β 区积分 ＝ 7.00</text>
+  <text class="note" x="826" y="190" style="font-size:11.2px;">8 个 β-H 减少 1 个，支持单 β 位取代</text>
+
+  <!-- 19F NMR stick ruler (NOT fake spectrum!) -->
+  <text class="body-b" x="818" y="218" style="font-size:11.6px;">¹⁹F NMR 四组主信号短线标尺（近似峰位）</text>
+  <!-- Horizontal axis: -70 (left, x=824) to -140 (right, x=1062); span 70 ppm = 238 px => 3.40 px/ppm -->
+  <line x1="822" y1="274" x2="1064" y2="274" stroke="#4a635f" stroke-width="1.3"/>
+  <!-- Ticks at -80(858), -100(926), -120(994), -140(1062) -->
+  <g stroke="#7a908a" stroke-width="1">
+    <line x1="858" y1="274" x2="858" y2="279"/>
+    <line x1="926" y1="274" x2="926" y2="279"/>
+    <line x1="994" y1="274" x2="994" y2="279"/>
+    <line x1="1062" y1="274" x2="1062" y2="279"/>
+  </g>
+  <text class="axis-lbl" x="858" y="292" text-anchor="middle">−80</text>
+  <text class="axis-lbl" x="926" y="292" text-anchor="middle">−100</text>
+  <text class="axis-lbl" x="994" y="292" text-anchor="middle">−120</text>
+  <text class="axis-lbl" x="1058" y="292" text-anchor="middle">−140</text>
+  <text class="axis-lbl" x="1066" y="305" text-anchor="end" style="font-size:10px;">δ / ppm（递减）</text>
+  <!-- 4 actual signal sticks: -81 (861.4), -97 (915.8), -119 (990.6), -125 (1011.0) -->
+  <g stroke="#176e62" stroke-width="2.4" stroke-linecap="round">
+    <line x1="861" y1="274" x2="861" y2="236"/>
+    <line x1="916" y1="274" x2="916" y2="246"/>
+    <line x1="991" y1="274" x2="991" y2="246"/>
+    <line x1="1011" y1="274" x2="1011" y2="246"/>
+  </g>
+  <text class="chem-xs c-new" x="861" y="232" text-anchor="middle" style="font-size:9.6px;">−81</text>
+  <text class="chem-xs c-new" x="916" y="241" text-anchor="middle" style="font-size:9.6px;">−97</text>
+  <text class="chem-xs c-new" x="984" y="241" text-anchor="middle" style="font-size:9.6px;">−119</text>
+  <text class="chem-xs c-new" x="1024" y="241" text-anchor="middle" style="font-size:9.6px;">−125</text>
+  <text class="note" x="943" y="320" text-anchor="middle" style="font-size:11px;">对应 1 个 CF₃ ＋ 3 个 CF₂（正全氟丁基）</text>
+  <text class="note" x="943" y="337" text-anchor="middle" style="font-size:10.6px; fill:#8b5626;">注：2004 双卟啉 3aa 结构不同，不叠放本图</text>
+
+  <!-- =========================================================
+       LOWER PANEL (B): 2005 TWO ROWS (~55%)
+       ========================================================= -->
+  <rect class="panel-hero" x="22" y="368" width="1076" height="358" rx="10"/>
+  <rect class="accent-gold" x="22" y="368" width="5" height="358" clip-path="url(#s1-clip-b)"/>
+  <rect class="badge-gold" x="38" y="377" width="24" height="22" rx="5"/>
+  <text class="badge-txt" x="50" y="393" text-anchor="middle">B</text>
+  <text class="sec-title" x="70" y="394">2005 年定点三氟甲基化：从“换金属留溴”到“钯催化四位同时可控”</text>
+
+  <!-- ROW 1: Zn2 -> Cu2 (Metal exchange, C-Br untouched) -->
+  <rect class="box-white" x="38" y="406" width="1044" height="96" rx="8"/>
+  <rect class="pill-red" x="48" y="416" width="74" height="22" rx="5"/>
+  <text class="body-r" x="85" y="431" text-anchor="middle" style="font-size:11.4px;">第一行 · 障碍</text>
+  <text class="note" x="85" y="454" text-anchor="middle" style="font-size:11px;">2005 EurJOC</text>
+  <text class="note" x="85" y="470" text-anchor="middle" style="font-size:11px;">p. 3680</text>
+  <text class="note" x="85" y="487" text-anchor="middle" style="font-size:11px;">无钯对照</text>
+
+  <!-- Compact 2005 Zn2 -->
+  <g transform="translate(186, 452) scale(0.50)" aria-label="2005 Zn2 单溴锌卟啉">
+    <use href="#s1-porph-core"/>
+    <g stroke="#9c6228" stroke-width="1.8"><line x1="37" y1="33" x2="48" y2="42"/><line x1="-37" y1="33" x2="-48" y2="42"/><line x1="-37" y1="-33" x2="-48" y2="-42"/><line x1="37" y1="-33" x2="48" y2="-42"/></g>
+    <text class="chem-md c-leave" x="0" y="6" text-anchor="middle" style="font-size:21px;">Zn</text>
+    <!-- Retained Br in ochre -->
+    <line x1="62" y1="-11" x2="86" y2="-11" stroke="#aa7545" stroke-width="3.2" stroke-linecap="round"/>
+    <text class="chem-md c-keep" x="92" y="-4" text-anchor="start" style="font-size:20px;">Br</text>
+  </g>
+  <text class="body-b" x="186" y="494" text-anchor="middle" style="font-size:11.6px;">2005 Zn2（单 β-Br）</text>
+
+  <!-- Arrow Zn2 -> Cu2 -->
+  <line x1="258" y1="452" x2="452" y2="452" stroke="#aa7545" stroke-width="2" marker-end="url(#s1-arr-gold)"/>
+  <text class="chem-xs" x="355" y="434" text-anchor="middle">MFSDA（陈试剂），CuI</text>
+  <text class="note" x="355" y="470" text-anchor="middle" style="font-size:11.2px;">DMF，100 ℃，16 h（不加钯）</text>
+  <text class="body-r" x="355" y="488" text-anchor="middle" style="font-size:11.2px;">Zn 离去、Cu 换入，Br 留在原处</text>
+
+  <!-- Compact 2005 Cu2 -->
+  <g transform="translate(518, 452) scale(0.50)" aria-label="2005 Cu2 单溴铜卟啉">
+    <use href="#s1-porph-core"/>
+    <g stroke="#9c6228" stroke-width="1.8"><line x1="37" y1="33" x2="48" y2="42"/><line x1="-37" y1="33" x2="-48" y2="42"/><line x1="-37" y1="-33" x2="-48" y2="-42"/><line x1="37" y1="-33" x2="48" y2="-42"/></g>
+    <text class="chem-md c-new" x="0" y="6" text-anchor="middle" style="font-size:21px;">Cu</text>
+    <!-- Retained Br in ochre -->
+    <line x1="62" y1="-11" x2="86" y2="-11" stroke="#aa7545" stroke-width="3.2" stroke-linecap="round"/>
+    <text class="chem-md c-keep" x="92" y="-4" text-anchor="start" style="font-size:20px;">Br</text>
+  </g>
+  <text class="body-b" x="518" y="494" text-anchor="middle" style="font-size:11.6px;">2005 Cu2（C–Br 保留）</text>
+
+  <!-- Right Takeaway Callout Row 1 -->
+  <rect class="pill-gold" x="598" y="416" width="472" height="76" rx="7"/>
+  <text class="body-g" x="610" y="436">实验把两个问题分开：中心稳定金属 vs. 外围 C–Br 偶联</text>
+  <text class="body" x="610" y="456" style="font-size:11.3px;">① 先改用 Cu(II) 避免中心换金属；② 不加钯时 Cu2 无法接 CF₃（原表 1 为“—”），</text>
+  <text class="body" x="610" y="476" style="font-size:11.3px;">引入 Pd₂(dba)₃·CHCl₃ / AsPh₃ 后，单溴 Cu2 收率升至 65%–70%（表 1 筛选见网页）。</text>
+
+  <!-- ROW 2: Left Cu6 -> Cu7 (tetra beta-CF3, 95%) & Right independent Cu13 -> Cu14 (di meso-CF3, 65%) -->
+  <!-- Left Card: 2,3,12,13-tetra-CF3 -->
+  <rect class="box-white" x="38" y="510" width="644" height="206" rx="8"/>
+  <rect class="pill-teal" x="50" y="518" width="620" height="24" rx="6"/>
+  <text class="body-t" x="360" y="534" text-anchor="middle">第二行 · 2,3,12,13-四 β 位定点三氟甲基化（2005 EurJOC 表 2 第 2 项）</text>
+
+  <!-- 2005 Cu6 (tetra-Br) -->
+  <g transform="translate(136, 616) scale(0.75)" aria-label="2005 Cu6 四溴铜卟啉">
+    <use href="#s1-porph-core"/>
+    <g stroke="#9c6228" stroke-width="1.6"><line x1="37" y1="33" x2="49" y2="43"/><line x1="-37" y1="33" x2="-49" y2="43"/><line x1="-37" y1="-33" x2="-49" y2="-43"/><line x1="37" y1="-33" x2="49" y2="-43"/></g>
+    <text class="chem-xs c-keep" x="53" y="53" text-anchor="start">Ph</text>
+    <text class="chem-xs c-keep" x="-53" y="53" text-anchor="end">Ph</text>
+    <text class="chem-xs c-keep" x="-53" y="-46" text-anchor="end">Ph</text>
+    <text class="chem-xs c-keep" x="53" y="-46" text-anchor="start">Ph</text>
+    <text class="chem-md" x="0" y="5" text-anchor="middle" style="font-size:15px;">Cu</text>
+    <!-- 4 departing Br in brick red at 2,3 (East) and 12,13 (West) -->
+    <g stroke="#a13426" stroke-width="2.4" stroke-linecap="round">
+      <line x1="62" y1="-11" x2="82" y2="-16"/>
+      <line x1="62" y1="11" x2="82" y2="16"/>
+      <line x1="-62" y1="11" x2="-82" y2="16"/>
+      <line x1="-62" y1="-11" x2="-82" y2="-16"/>
+    </g>
+    <text class="chem-sm c-leave" x="86" y="-12" text-anchor="start">Br</text>
+    <text class="chem-sm c-leave" x="86" y="21" text-anchor="start">Br</text>
+    <text class="chem-sm c-leave" x="-86" y="21" text-anchor="end">Br</text>
+    <text class="chem-sm c-leave" x="-86" y="-12" text-anchor="end">Br</text>
+  </g>
+  <text class="body-b" x="136" y="698" text-anchor="middle">2005 Cu6（2,3,12,13-四 Br）</text>
+
+  <!-- Arrow Cu6 -> Cu7 -->
+  <line x1="234" y1="616" x2="444" y2="616" stroke="#176e62" stroke-width="2.3" marker-end="url(#s1-arr-teal)"/>
+  <text class="chem-xs c-new" x="339" y="576" text-anchor="middle">Pd₂(dba)₃·CHCl₃ (5 mol%)</text>
+  <text class="chem-xs c-new" x="339" y="592" text-anchor="middle">AsPh₃ (40 mol%)</text>
+  <text class="chem-xs" x="339" y="607" text-anchor="middle" style="font-size:10px;">FSO₂CF₂CO₂Me / CuI（各 5 eq/Br）</text>
+  <text class="note" x="339" y="635" text-anchor="middle">DMF，100 ℃，6 h</text>
+  <rect class="pill-teal" x="260" y="646" width="158" height="44" rx="7"/>
+  <text class="body-t" x="339" y="665" text-anchor="middle" style="font-size:15px;">分离收率 95%</text>
+  <text class="note" x="339" y="683" text-anchor="middle" style="font-size:10.6px;">四取代整分子收率 · 50→45 mg</text>
+
+  <!-- 2005 Cu7 (tetra-CF3) -->
+  <g transform="translate(562, 616) scale(0.75)" aria-label="2005 Cu7 四三氟甲基铜卟啉">
+    <use href="#s1-porph-core"/>
+    <g stroke="#9c6228" stroke-width="1.6"><line x1="37" y1="33" x2="49" y2="43"/><line x1="-37" y1="33" x2="-49" y2="43"/><line x1="-37" y1="-33" x2="-49" y2="-43"/><line x1="37" y1="-33" x2="49" y2="-43"/></g>
+    <text class="chem-xs c-keep" x="53" y="53" text-anchor="start">Ph</text>
+    <text class="chem-xs c-keep" x="-53" y="53" text-anchor="end">Ph</text>
+    <text class="chem-xs c-keep" x="-53" y="-46" text-anchor="end">Ph</text>
+    <text class="chem-xs c-keep" x="53" y="-46" text-anchor="start">Ph</text>
+    <text class="chem-md" x="0" y="5" text-anchor="middle" style="font-size:15px;">Cu</text>
+    <!-- 4 new CF3 in deep teal at 2,3 (East) and 12,13 (West) -->
+    <g stroke="#176e62" stroke-width="2.5" stroke-linecap="round">
+      <line x1="62" y1="-11" x2="82" y2="-16"/>
+      <line x1="62" y1="11" x2="82" y2="16"/>
+      <line x1="-62" y1="11" x2="-82" y2="16"/>
+      <line x1="-62" y1="-11" x2="-82" y2="-16"/>
+    </g>
+    <text class="chem-sm c-new" x="85" y="-12" text-anchor="start">CF₃</text>
+    <text class="chem-sm c-new" x="85" y="21" text-anchor="start">CF₃</text>
+    <text class="chem-sm c-new" x="-85" y="21" text-anchor="end">F₃C</text>
+    <text class="chem-sm c-new" x="-85" y="-12" text-anchor="end">F₃C</text>
+  </g>
+  <text class="body-t" x="562" y="694" text-anchor="middle">2005 Cu7（＝ 2007 Cu1）</text>
+  <text class="note" x="562" y="709" text-anchor="middle" style="font-size:10.5px;">CCDC 259946 · 续接图 2A</text>
+
+  <!-- Right Independent Box: 2005 Cu13 -> Cu14 (5,15-di-meso-CF3 on separate 10,20-diphenyl mother ring!) -->
+  <rect class="box-gold" x="692" y="510" width="390" height="206" rx="8"/>
+  <rect class="pill-gold" x="702" y="518" width="370" height="24" rx="6"/>
+  <text class="body-g" x="887" y="534" text-anchor="middle">独立母体：5,15-双 meso 例（表 2 第 8 项）</text>
+
+  <!-- 2005 Cu13 (5,15-di-Br, 10,20-di-Ph ONLY) -->
+  <g transform="translate(760, 610) scale(0.58)" aria-label="2005 Cu13 5,15-二溴-10,20-二苯基铜卟啉">
+    <use href="#s1-porph-core"/>
+    <!-- Ph ONLY at 10 (SW) and 20 (NE) -->
+    <g stroke="#9c6228" stroke-width="1.8"><line x1="-37" y1="33" x2="-50" y2="44"/><line x1="37" y1="-33" x2="50" y2="-44"/></g>
+    <text class="chem-sm c-keep" x="-54" y="56" text-anchor="end">Ph</text>
+    <text class="chem-sm c-keep" x="54" y="-48" text-anchor="start">Ph</text>
+    <!-- Departing Br at 5 (SE) and 15 (NW) -->
+    <g stroke="#a13426" stroke-width="2.6"><line x1="37" y1="33" x2="52" y2="46"/><line x1="-37" y1="-33" x2="-52" y2="-46"/></g>
+    <text class="chem-sm c-leave" x="56" y="58" text-anchor="start">Br</text>
+    <text class="chem-sm c-leave" x="-56" y="-50" text-anchor="end">Br</text>
+    <text class="chem-md" x="0" y="6" text-anchor="middle" style="font-size:18px;">Cu</text>
+  </g>
+  <text class="body-b" x="760" y="675" text-anchor="middle" style="font-size:11.4px;">2005 Cu13</text>
+
+  <!-- Arrow Cu13 -> Cu14 -->
+  <line x1="824" y1="610" x2="932" y2="610" stroke="#176e62" stroke-width="2.1" marker-end="url(#s1-arr-teal)"/>
+  <text class="chem-xs c-new" x="878" y="590" text-anchor="middle">Pd / AsPh₃</text>
+  <text class="chem-xs" x="878" y="604" text-anchor="middle" style="font-size:9.8px;">MFSDA, CuI</text>
+  <text class="note" x="878" y="627" text-anchor="middle" style="font-size:10.5px;">24 h (40/20 eq)</text>
+  <rect class="pill-teal" x="836" y="636" width="84" height="24" rx="5"/>
+  <text class="body-t" x="878" y="652" text-anchor="middle" style="font-size:13px;">65%</text>
+
+  <!-- 2005 Cu14 (5,15-di-CF3, 10,20-di-Ph ONLY) -->
+  <g transform="translate(1004, 610) scale(0.58)" aria-label="2005 Cu14 5,15-双三氟甲基-10,20-二苯基铜卟啉">
+    <use href="#s1-porph-core"/>
+    <!-- Ph ONLY at 10 (SW) and 20 (NE) -->
+    <g stroke="#9c6228" stroke-width="1.8"><line x1="-37" y1="33" x2="-50" y2="44"/><line x1="37" y1="-33" x2="50" y2="-44"/></g>
+    <text class="chem-sm c-keep" x="-54" y="56" text-anchor="end">Ph</text>
+    <text class="chem-sm c-keep" x="54" y="-48" text-anchor="start">Ph</text>
+    <!-- New CF3 at 5 (SE) and 15 (NW) -->
+    <g stroke="#176e62" stroke-width="2.6"><line x1="37" y1="33" x2="52" y2="46"/><line x1="-37" y1="-33" x2="-52" y2="-46"/></g>
+    <text class="chem-sm c-new" x="54" y="58" text-anchor="start">CF₃</text>
+    <text class="chem-sm c-new" x="-54" y="-50" text-anchor="end">F₃C</text>
+    <text class="chem-md" x="0" y="6" text-anchor="middle" style="font-size:18px;">Cu</text>
+  </g>
+  <text class="body-t" x="1004" y="675" text-anchor="middle" style="font-size:11.4px;">2005 Cu14 (31 mg)</text>
+  <text class="note" x="887" y="704" text-anchor="middle" style="font-size:11px;">二苯基独立母体（5,15 位无 Ph，不画在四苯基 TPP 上）</text>
+
+  <!-- Footer -->
+  <text class="body-b" x="28" y="746" style="font-size:12px;">预先溴代让四个位置同时可控。</text>
+  <text class="foot" x="218" y="746">依据：金利美等 J. Org. Chem. 2003, 68: 3912（谱页 S10–S12）；刘超、陈庆云 Eur. J. Org. Chem. 2005: 3680–3685（表 2 第 3681、3684–3685 页）。</text>
+  <text class="foot" x="28" y="762">2004 年双卟啉 3aa 的 ¹⁹F 谱对照及 2005 年表 1 条件筛选见正文网页。</text>
+</svg>

@@ -1,0 +1,366 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 800" id="porph-s3b-svg" width="1120" height="800" role="img" aria-labelledby="porph-s3b-title porph-s3b-desc">
+  <title id="porph-s3b-title">氮转向外侧之后，碳在哪里成键？</title>
+  <desc id="porph-s3b-desc">氮错位卟啉（NCP）骨架拓扑与四项独立反应对照图。A 区并排对比常规卟啉（四个氮全部朝内）与氮错位卟啉（一个吡咯翻转，碳 C21 朝内、氮 N 朝外）。B 区左右两栏各从对应金属配合物独立起画（无跨论文物质转化箭头）：左栏 Ni(II) 配合物 Ni1 两条独立路径，2008 年铜粉与 I(CF2)4Cl 在 DMSO 100 ℃ 得内侧接 –(CF2)4Cl 的 2008 Ni1b（88%），2012 年三氟甲基锍盐在 THF 回流 8 h 得内侧接 –CF3 的 2012 Ni1a（75%，27.8 mg）；下方放大 2008 Ni1b 单晶（CCDC 689873 / COD 7103484）两条相邻键：Ni–C21 为 2.033(7) Å，新形成的 C21–C25 碳碳键为 1.580(10) Å，C25 向外续接三个 CF2 与末端 Cl。右栏 Ag(III) 并列 2010 年外侧 C=N 醇反应（2010 Ag2，转化 58%、按消耗计 78%，作为问题来源且不直连 2022 Ag1）与 2022 年母体 Ag1 经 LiOH 40 当量、MeI、THF 室温 24 h 错位吡咯开环生成无氟无金属 18π 大环 2022 Pyne1（53%，34.9 mg），旁注游离碱与 Ni(II) 型 NCP 同条件均未得目标。C 区按 2022 年原刊图 2 与 SI S5–S6 编号放大 Pyne1 单晶结构（CCDC 834814），突出嵌环三键 C13≡C14（1.221(3) Å）、三个完整吡咯、外接 –N(CH3)–C(=O)H（IR 1674 cm-1）及内向 N–CH3（δ −3.88 / S6 −3.89）。</desc>
+
+  <defs>
+    <style>
+      #porph-s3b-svg .canvas { fill: #fffefa; }
+      #porph-s3b-svg .hdr-band { fill: #123f39; }
+      #porph-s3b-svg .hdr-title { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 23px; font-weight: 700; fill: #fffefa; letter-spacing: 0.4px; }
+      #porph-s3b-svg .hdr-sub { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #d5e6de; }
+
+      #porph-s3b-svg .panel { fill: #f4f8f4; stroke: #cfe0d4; stroke-width: 1.25; }
+      #porph-s3b-svg .panel-hero { fill: #f9f6ef; stroke: #d9cbb3; stroke-width: 1.3; }
+      #porph-s3b-svg .box-white { fill: #fffefa; stroke: #d6e3d8; stroke-width: 1.1; }
+      #porph-s3b-svg .box-gold { fill: #fffefa; stroke: #dfc9aa; stroke-width: 1.25; }
+      #porph-s3b-svg .box-dash { fill: #fffefa; stroke: #c4a47c; stroke-width: 1.2; stroke-dasharray: 4.5 3; }
+      #porph-s3b-svg .pill-teal { fill: #eaf4ef; stroke: #b8d5ca; stroke-width: 1; }
+      #porph-s3b-svg .pill-gold { fill: #fcf4e7; stroke: #dfc9aa; stroke-width: 1; }
+      #porph-s3b-svg .pill-red { fill: #fdf1ef; stroke: #e3bdb6; stroke-width: 1; }
+      #porph-s3b-svg .pill-neutral { fill: #eef0ec; stroke: #cfd4ce; stroke-width: 1; }
+
+      #porph-s3b-svg .accent-teal { fill: #176e62; }
+      #porph-s3b-svg .accent-gold { fill: #aa7545; }
+      #porph-s3b-svg .badge-teal { fill: #176e62; }
+      #porph-s3b-svg .badge-gold { fill: #aa7545; }
+      #porph-s3b-svg .badge-txt { font-family: Verdana, Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #fffefa; }
+
+      #porph-s3b-svg .sec-title { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 15.6px; font-weight: 700; fill: #123f39; }
+      #porph-s3b-svg .chem-md { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #183632; }
+      #porph-s3b-svg .chem-sm { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 11.4px; font-weight: 700; fill: #183632; }
+      #porph-s3b-svg .chem-xs { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #183632; }
+      #porph-s3b-svg .c-new { fill: #135c55; }
+      #porph-s3b-svg .c-keep { fill: #9c6228; }
+      #porph-s3b-svg .c-leave { fill: #a13426; }
+
+      #porph-s3b-svg .body { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; fill: #2b4541; }
+      #porph-s3b-svg .body-b { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; font-weight: 700; fill: #123f39; }
+      #porph-s3b-svg .body-t { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; font-weight: 700; fill: #135c55; }
+      #porph-s3b-svg .body-g { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; font-weight: 700; fill: #8b5626; }
+      #porph-s3b-svg .body-r { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; font-weight: 700; fill: #a13426; }
+      #porph-s3b-svg .note { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.2px; fill: #4a635f; }
+      #porph-s3b-svg .foot { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.3px; fill: #4e6662; }
+    </style>
+
+    <marker id="s3b-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#176e62"/>
+    </marker>
+    <marker id="s3b-arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#aa7545"/>
+    </marker>
+
+    <clipPath id="s3b-clip-a"><rect x="22" y="74" width="1076" height="156" rx="10"/></clipPath>
+    <clipPath id="s3b-clip-b1"><rect x="22" y="238" width="532" height="332" rx="10"/></clipPath>
+    <clipPath id="s3b-clip-b2"><rect x="566" y="238" width="532" height="332" rx="10"/></clipPath>
+    <clipPath id="s3b-clip-c"><rect x="22" y="578" width="1076" height="184" rx="10"/></clipPath>
+  </defs>
+
+  <!-- Canvas & Deep-Teal Header -->
+  <rect class="canvas" x="0" y="0" width="1120" height="800"/>
+  <rect class="hdr-band" x="0" y="0" width="1120" height="66"/>
+  <rect x="0" y="63" width="1120" height="3" fill="#aa7545"/>
+  <text class="hdr-title" x="560" y="33" text-anchor="middle">氮转向外侧之后，碳在哪里成键？</text>
+  <text class="hdr-sub" x="560" y="54" text-anchor="middle">氮错位卟啉（NCP）拓扑对照 · Ni(II) 内侧 C21 成键（2008 / 2012）· Ag(III) 外侧反应与错位吡咯开环（2010 / 2022）</text>
+
+  <!-- =========================================================
+       TOP PANEL (A): NORMAL PORPHYRIN vs N-CONFUSED PORPHYRIN (NCP)
+       ========================================================= -->
+  <rect class="panel" x="22" y="74" width="1076" height="156" rx="10"/>
+  <rect class="accent-teal" x="22" y="74" width="5" height="156" clip-path="url(#s3b-clip-a)"/>
+  <rect class="badge-teal" x="38" y="82" width="24" height="21" rx="5"/>
+  <text class="badge-txt" x="50" y="97" text-anchor="middle">A</text>
+  <text class="sec-title" x="70" y="98">骨架拓扑对照：一个吡咯翻转后，C21 朝向环腔、N 转向外围</text>
+
+  <!-- Left Card: Normal Porphyrin -->
+  <rect class="box-white" x="38" y="109" width="490" height="112" rx="8"/>
+  <g transform="translate(114, 165) scale(0.56)" aria-label="常规四苯基卟啉：四个氮全部朝内">
+    <polygon fill="none" stroke="#183632" stroke-width="2" stroke-linejoin="round"
+      points="-11,-58 11,-58 18,-38 37,-33 42,-17 62,-11 62,11 42,17 37,33 18,38 11,58 -11,58 -18,38 -37,33 -42,17 -62,11 -62,-11 -42,-17 -37,-33 -18,-38"/>
+    <g stroke="#294c46" stroke-width="1.8">
+      <line x1="-18" y1="-38" x2="-6" y2="-28"/><line x1="18" y1="-38" x2="6" y2="-28"/>
+      <line x1="-18" y1="38" x2="-6" y2="28"/><line x1="18" y1="38" x2="6" y2="28"/>
+      <line x1="-42" y1="-17" x2="-30" y2="-7"/><line x1="-42" y1="17" x2="-30" y2="7"/>
+      <line x1="42" y1="-17" x2="30" y2="-7"/><line x1="42" y1="17" x2="30" y2="7"/>
+    </g>
+    <circle cx="0" cy="0" r="22" fill="#fcf4e7" stroke="#dfc9aa" stroke-width="1.3" stroke-dasharray="3 2"/>
+    <text class="chem-md c-keep" x="0" y="-21" text-anchor="middle" style="font-size:16px;">N</text>
+    <text class="chem-md c-keep" x="0" y="33" text-anchor="middle" style="font-size:16px;">N</text>
+    <text class="chem-md c-keep" x="-26" y="6" text-anchor="middle" style="font-size:16px;">N</text>
+    <text class="chem-md c-keep" x="26" y="6" text-anchor="middle" style="font-size:16px;">N</text>
+  </g>
+  <text class="body-b" x="190" y="136" style="font-size:13.5px;">常规卟啉（TPP）</text>
+  <text class="body" x="190" y="158">• 四个吡咯的 <tspan class="body-g">N 原子全部朝向中心空腔</tspan></text>
+  <text class="body" x="190" y="179">• 外围八个位置均为 β-CH，环内仅由四个氮配位</text>
+  <text class="note" x="190" y="200">（4 个 meso 位仍连苯基，简示骨架）</text>
+
+  <!-- Comparison label (NOT a reaction arrow!) -->
+  <rect class="pill-neutral" x="537" y="150" width="46" height="30" rx="15"/>
+  <text class="body-b" x="560" y="169" text-anchor="middle">对照</text>
+
+  <!-- Right Card: N-Confused Porphyrin (NCP) -->
+  <rect class="box-gold" x="592" y="109" width="490" height="112" rx="8"/>
+  <g transform="translate(674, 168) scale(0.56)" aria-label="氮错位卟啉：顶吡咯翻转，C21朝内，N朝外">
+    <!-- Bottom, Left, Right normal pyrroles + meso bridges -->
+    <polyline fill="none" stroke="#183632" stroke-width="2" stroke-linejoin="round"
+      points="-18,-38 -37,-33 -42,-17 -62,-11 -62,11 -42,17 -37,33 -18,38 -11,58 11,58 18,38 37,33 42,17 62,11 62,-11 42,-17 37,-33 18,-38"/>
+    <g stroke="#294c46" stroke-width="1.8">
+      <line x1="-18" y1="38" x2="-6" y2="28"/><line x1="18" y1="38" x2="6" y2="28"/>
+      <line x1="-42" y1="-17" x2="-30" y2="-7"/><line x1="-42" y1="17" x2="-30" y2="7"/>
+      <line x1="42" y1="-17" x2="30" y2="-7"/><line x1="42" y1="17" x2="30" y2="7"/>
+    </g>
+    <!-- Top INVERTED pyrrole highlighted: (-18,-38) - (0,-24)[C21] - (18,-38) - (13,-62)[N outer!] - (-13,-62)[C3] -->
+    <polygon fill="#eaf4ef" stroke="#176e62" stroke-width="2.4" stroke-linejoin="round"
+      points="-18,-38 0,-22 18,-38 14,-62 -14,-62"/>
+    <!-- Highlight C21 inward in deep teal -->
+    <circle cx="0" cy="-22" r="8.5" fill="#176e62"/>
+    <text class="chem-xs" x="0" y="-18.5" text-anchor="middle" style="fill:#fffefa; font-size:10.5px;">C</text>
+    <text class="chem-sm c-new" x="0" y="-4" text-anchor="middle" style="font-size:12.5px;">C21</text>
+    <!-- Highlight outer N in ochre -->
+    <circle cx="16" cy="-62" r="10" fill="#aa7545"/>
+    <text class="chem-sm" x="16" y="-57.5" text-anchor="middle" style="fill:#fffefa; font-size:14px;">N</text>
+    <text class="chem-xs" x="-21" y="-65" text-anchor="end" style="font-size:12px;">C3</text>
+    <!-- Other 3 inward N -->
+    <text class="chem-md" x="0" y="33" text-anchor="middle" style="font-size:15px;">N</text>
+    <text class="chem-md" x="-26" y="8" text-anchor="middle" style="font-size:15px;">N</text>
+    <text class="chem-md" x="26" y="8" text-anchor="middle" style="font-size:15px;">N</text>
+  </g>
+  <text class="body-b" x="752" y="134" style="font-size:13.5px;">氮错位卟啉（NCP，一个吡咯翻转）</text>
+  <text class="body-t" x="752" y="156">• 朝内的 C21：与金属配位并可形成内侧新 C–C 键</text>
+  <text class="body-g" x="752" y="177">• 朝外的 N（C=N）：暴露于外围，提供醇反应与开环位点</text>
+  <text class="note" x="752" y="199">下方左、右两栏分别从 Ni(II) 与 Ag(III) 配合物独立起画</text>
+
+  <!-- =========================================================
+       MIDDLE LEFT COLUMN (B1): Ni(II)-NCP INNER C21 BONDING
+       ========================================================= -->
+  <rect class="panel" x="22" y="238" width="532" height="332" rx="10"/>
+  <rect class="accent-teal" x="22" y="238" width="5" height="332" clip-path="url(#s3b-clip-b1)"/>
+  <rect class="badge-teal" x="36" y="246" width="28" height="21" rx="5"/>
+  <text class="badge-txt" x="50" y="261" text-anchor="middle">B1</text>
+  <text class="sec-title" x="72" y="262">Ni(II) 体系：内侧 C21 形成新碳–碳键（2008 / 2012）</text>
+
+  <!-- Independent Precursor: Ni1 -->
+  <rect class="box-white" x="36" y="274" width="114" height="154" rx="8"/>
+  <text class="body-b" x="93" y="293" text-anchor="middle">Ni(II)-NCP</text>
+  <text class="note" x="93" y="309" text-anchor="middle" style="font-size:10.6px;">(Ni1 · 独立起点)</text>
+  <!-- Compact NCP-Ni schematic -->
+  <g transform="translate(93, 366) scale(0.46)">
+    <polyline fill="none" stroke="#183632" stroke-width="2.2"
+      points="-18,-38 -37,-33 -42,-17 -62,-11 -62,11 -42,17 -37,33 -18,38 -11,58 11,58 18,38 37,33 42,17 62,11 62,-11 42,-17 37,-33 18,-38"/>
+    <polygon fill="#eaf4ef" stroke="#176e62" stroke-width="2.6" points="-18,-38 0,-22 18,-38 14,-62 -14,-62"/>
+    <circle cx="0" cy="-22" r="5" fill="#176e62"/>
+    <line x1="0" y1="-22" x2="0" y2="-6" stroke="#aa7545" stroke-width="2.6"/>
+    <text class="chem-md" x="0" y="10" text-anchor="middle" style="font-size:20px;">Ni</text>
+    <text class="chem-sm c-new" x="-36" y="-44" text-anchor="end" style="font-size:14px;">C21</text>
+    <text class="chem-sm c-keep" x="22" y="-58" text-anchor="start" style="font-size:15px;">N</text>
+  </g>
+  <text class="note" x="93" y="418" text-anchor="middle" style="font-size:10.4px;">两篇编号独立</text>
+
+  <!-- Branch 1: 2008 Ni1b (88%) -->
+  <path d="M 152,324 L 328,324" fill="none" stroke="#176e62" stroke-width="2.1" marker-end="url(#s3b-arr-teal)"/>
+  <text class="chem-xs c-new" x="240" y="302" text-anchor="middle">Cu 粉，I(CF₂)₄Cl</text>
+  <text class="note" x="240" y="317" text-anchor="middle" style="font-size:10.6px;">DMSO，100 ℃，40–60 min</text>
+  <text class="note" x="240" y="340" text-anchor="middle" style="font-size:10.4px;">铜/自由基路径（抑制对照）</text>
+
+  <rect class="box-white" x="334" y="274" width="208" height="74" rx="7"/>
+  <rect class="pill-teal" x="342" y="281" width="192" height="22" rx="5"/>
+  <text class="body-t" x="438" y="296" text-anchor="middle">2008 Ni1b · 分离收率 88%</text>
+  <text class="body" x="344" y="319" style="font-size:11.2px;">C21 呈 sp³，接 <tspan class="chem-xs c-new">–(CF₂)₄Cl</tspan></text>
+  <text class="note" x="344" y="337" style="font-size:10.6px;">外围 C3–H δ 9.78 保留 · 下方放大</text>
+
+  <!-- Branch 2: 2012 Ni1a (75%) -->
+  <path d="M 152,394 L 328,394" fill="none" stroke="#176e62" stroke-width="2.1" marker-end="url(#s3b-arr-teal)"/>
+  <text class="chem-xs c-new" x="240" y="374" text-anchor="middle">[Ph₂SCF₃]⁺OTf⁻（锍盐）</text>
+  <text class="note" x="240" y="388" text-anchor="middle" style="font-size:10.6px;">THF 回流，8 h</text>
+  <text class="note" x="240" y="411" text-anchor="middle" style="font-size:10.4px;">2012 图式 2 提亲电路径</text>
+
+  <rect class="box-white" x="334" y="354" width="208" height="74" rx="7"/>
+  <rect class="pill-teal" x="342" y="361" width="192" height="22" rx="5"/>
+  <text class="body-t" x="438" y="376" text-anchor="middle">2012 Ni1a · 75%（27.8 mg）</text>
+  <text class="body" x="344" y="399" style="font-size:11.2px;">C21 接 <tspan class="chem-xs c-new">–CF₃</tspan>（¹⁹F δ −58.73，3F）</text>
+  <text class="note" x="344" y="417" style="font-size:10.6px;">CCDC 833912：C21–C49 1.526 Å</text>
+
+  <!-- Zoom Box for 2008 Ni1b: Adjacent Ni-C21 vs C21-C25 Bonds! -->
+  <rect class="box-gold" x="36" y="438" width="506" height="122" rx="8"/>
+  <rect class="pill-gold" x="46" y="445" width="486" height="22" rx="5"/>
+  <text class="body-g" x="289" y="460" text-anchor="middle">2008 Ni1b 单晶局部放大（CCDC 689873 / COD 7103484）：两条相邻键分清</text>
+
+  <!-- Clear horizontal bond chain: Ni to C21 (2.033(7) A) to C25(CF2) (1.580(10) A) to CF2-CF2-CF2-Cl -->
+  <g transform="translate(48, 474)" aria-label="Ni-C21 2.033(7) 埃与新成 C21-C25 1.580(10) 埃相邻键放大">
+    <!-- Ni atom -->
+    <circle cx="30" cy="34" r="15" fill="#fcf4e7" stroke="#aa7545" stroke-width="2"/>
+    <text class="chem-sm c-keep" x="30" y="38.5" text-anchor="middle">Ni</text>
+    <!-- Bond 1: Ni-C21 in ochre -->
+    <line x1="45" y1="34" x2="146" y2="34" stroke="#aa7545" stroke-width="2.6"/>
+    <text class="chem-xs c-keep" x="95" y="21" text-anchor="middle">Ni–C21</text>
+    <text class="chem-sm c-keep" x="95" y="52" text-anchor="middle">2.033(7) Å</text>
+
+    <!-- Pyrrole ring stub lines on C21 to show it's the inner sp3 ring carbon -->
+    <line x1="162" y1="20" x2="146" y2="6" stroke="#7a908a" stroke-width="1.4" stroke-dasharray="3 2"/>
+    <line x1="162" y1="48" x2="146" y2="62" stroke="#7a908a" stroke-width="1.4" stroke-dasharray="3 2"/>
+    <!-- C21 atom -->
+    <circle cx="162" cy="34" r="16" fill="#eaf4ef" stroke="#176e62" stroke-width="2.2"/>
+    <text class="chem-xs c-new" x="162" y="38" text-anchor="middle">C21</text>
+
+    <!-- Bond 2: NEW C21-C25 bond in thick deep teal! -->
+    <line x1="178" y1="34" x2="274" y2="34" stroke="#176e62" stroke-width="3.6"/>
+    <text class="chem-xs c-new" x="226" y="21" text-anchor="middle">新 C21–C25 键</text>
+    <text class="chem-sm c-new" x="226" y="52" text-anchor="middle">1.580(10) Å</text>
+
+    <!-- C25(CF2) + 3 more CF2 + Cl -->
+    <rect x="274" y="20" width="66" height="28" rx="6" fill="#eaf4ef" stroke="#176e62" stroke-width="1.8"/>
+    <text class="chem-xs c-new" x="307" y="38" text-anchor="middle">C25(CF₂)</text>
+    <line x1="340" y1="34" x2="356" y2="34" stroke="#176e62" stroke-width="2.2"/>
+    <text class="chem-xs" x="360" y="38" text-anchor="start">CF₂–CF₂–CF₂–Cl</text>
+    <text class="note" x="242" y="76" text-anchor="middle" style="font-size:10.6px;">C25 为氟链首碳，向外续接 C26–C28（三个 CF₂）与末端 Cl；复算 1.582 / 2.033 Å 吻合</text>
+  </g>
+
+  <!-- =========================================================
+       MIDDLE RIGHT COLUMN (B2): Ag(III)-NCP OUTER REACTION & RING OPENING
+       ========================================================= -->
+  <rect class="panel-hero" x="566" y="238" width="532" height="332" rx="10"/>
+  <rect class="accent-gold" x="566" y="238" width="5" height="332" clip-path="url(#s3b-clip-b2)"/>
+  <rect class="badge-gold" x="580" y="246" width="28" height="21" rx="5"/>
+  <text class="badge-txt" x="594" y="261" text-anchor="middle">B2</text>
+  <text class="sec-title" x="616" y="262">Ag(III) 体系：外侧反应与错位吡咯开环（2010 / 2022）</text>
+
+  <!-- Upper Independent Box: 2010 JOC (Problem source, NOT linked to 2022 Ag1!) -->
+  <rect class="box-dash" x="580" y="274" width="504" height="90" rx="8"/>
+  <rect class="pill-gold" x="590" y="281" width="484" height="22" rx="5"/>
+  <text class="body-g" x="832" y="296" text-anchor="middle">2010 年外侧 C=N 醇反应（问题来源 · 2010 Ag1 已装甲氧基，不直连 2022 Ag1）</text>
+
+  <text class="body-b" x="646" y="328" text-anchor="middle">2010 Ag(III)-NCP</text>
+  <text class="note" x="646" y="346" text-anchor="middle" style="font-size:10.6px;">（外围 C=N 位点）</text>
+  <line x1="712" y1="330" x2="834" y2="330" stroke="#aa7545" stroke-width="2" marker-end="url(#s3b-arr-gold)"/>
+  <text class="chem-xs c-keep" x="773" y="322" text-anchor="middle">EtOH 等醇类</text>
+  <text class="note" x="773" y="348" text-anchor="middle" style="font-size:10.4px;">2010 JOC 表 1</text>
+  <rect class="pill-neutral" x="842" y="310" width="232" height="44" rx="6"/>
+  <text class="body-b" x="958" y="328" text-anchor="middle">2010 Ag2（外侧 C3–OEt）</text>
+  <text class="note" x="958" y="346" text-anchor="middle" style="font-size:10.6px;">转化 58%，按消耗银配合物计 78%</text>
+
+  <!-- Lower Main Box: 2022 Ag1 -> Pyne1 (Independent start!) -->
+  <rect class="box-white" x="580" y="372" width="504" height="188" rx="8"/>
+  <rect class="pill-teal" x="590" y="379" width="484" height="22" rx="5"/>
+  <text class="body-t" x="832" y="394" text-anchor="middle">2022 年错位吡咯开环构建含三键大环（独立起画 · Org. Lett. 24: 1716）</text>
+
+  <!-- 2022 Ag1 (Parent, no methoxy) -->
+  <g transform="translate(646, 456) scale(0.45)">
+    <polyline fill="none" stroke="#183632" stroke-width="2.2"
+      points="-18,-38 -37,-33 -42,-17 -62,-11 -62,11 -42,17 -37,33 -18,38 -11,58 11,58 18,38 37,33 42,17 62,11 62,-11 42,-17 37,-33 18,-38"/>
+    <polygon fill="#fcf4e7" stroke="#aa7545" stroke-width="2.6" points="-18,-38 0,-22 18,-38 14,-62 -14,-62"/>
+    <text class="chem-md c-leave" x="0" y="10" text-anchor="middle" style="font-size:20px;">Ag</text>
+    <text class="chem-sm c-keep" x="22" y="-58" text-anchor="start" style="font-size:15px;">N</text>
+  </g>
+  <text class="body-b" x="646" y="497" text-anchor="middle">2022 Ag1</text>
+  <text class="note" x="646" y="511" text-anchor="middle" style="font-size:10.4px;">（母体 Ag(III)-NCP）</text>
+
+  <!-- Reaction Arrow 2022 Ag1 -> Pyne1 -->
+  <line x1="704" y1="456" x2="884" y2="456" stroke="#176e62" stroke-width="2.3" marker-end="url(#s3b-arr-teal)"/>
+  <text class="chem-xs c-new" x="794" y="434" text-anchor="middle">LiOH (40 equiv)，MeI</text>
+  <text class="note" x="794" y="449" text-anchor="middle" style="font-size:10.6px;">THF，Ar，室温 24 h</text>
+  <text class="note" x="794" y="474" text-anchor="middle" style="font-size:10.5px;">错位吡咯开环，大环仍闭合</text>
+  <text class="note" x="794" y="490" text-anchor="middle" style="font-size:10.4px;">（无氟 · 无中心金属）</text>
+
+  <!-- 2022 Pyne1 Summary Card -->
+  <rect class="pill-teal" x="892" y="412" width="180" height="94" rx="7"/>
+  <text class="body-t" x="982" y="434" text-anchor="middle" style="font-size:14px;">2022 Pyne1</text>
+  <text class="body-t" x="982" y="456" text-anchor="middle" style="font-size:15px;">分离收率 53%</text>
+  <text class="note" x="982" y="474" text-anchor="middle" style="font-size:11px;">34.9 mg · 18π 芳香大环</text>
+  <text class="note" x="982" y="494" text-anchor="middle" style="font-size:10.6px;">结构放大见下方 C 区 ↓</text>
+
+  <!-- Control Box inside B2 -->
+  <rect class="pill-red" x="590" y="514" width="484" height="40" rx="6"/>
+  <text class="body-r" x="832" y="530" text-anchor="middle" style="font-size:10.8px;">同条件对照：游离碱与 Ni(II) 型 NCP 均未得目标产物（未指定拿 2008 Ni1b 对照）；</text>
+  <text class="body-r" x="832" y="547" text-anchor="middle" style="font-size:10.8px;">表 S1 改用 NaOH 或 Li₂CO₃ 均未检出目标物</text>
+
+  <!-- =========================================================
+       BOTTOM PANEL (C): 2022 PYNE1 MAGNIFICATION (CCDC 834814)
+       ========================================================= -->
+  <rect class="panel" x="22" y="578" width="1076" height="184" rx="10"/>
+  <rect class="accent-teal" x="22" y="578" width="5" height="184" clip-path="url(#s3b-clip-c)"/>
+  <rect class="badge-teal" x="38" y="586" width="24" height="21" rx="5"/>
+  <text class="badge-txt" x="50" y="601" text-anchor="middle">C</text>
+  <text class="sec-title" x="70" y="602">2022 Pyne1 单晶结构放大（CCDC 834814 · 按 2022 原刊图 2 与 SI S5–S6 编号）</text>
+
+  <!-- Magnified Pyne1 Macrocycle (3 intact pyrroles + embedded C13≡C14 + exocyclic -N(CH3)-C(=O)H + inward N-CH3) -->
+  <rect class="box-white" x="38" y="614" width="584" height="138" rx="8"/>
+  <g transform="translate(262, 686) scale(0.84)" aria-label="2022 Pyne1 含三键 18π 芳香大环放大结构">
+    <!-- 3 intact pyrroles (West, South, East) + 4 meso bridges + C-amide ring junction -->
+    <polyline fill="none" stroke="#183632" stroke-width="1.9" stroke-linejoin="round"
+      points="-26,-38 -46,-32 -52,-16 -72,-10 -72,10 -52,16 -46,34 -20,38 -12,58 12,58 20,38 46,34 52,16 72,10 72,-10 52,-16 50,-28 40,-38 26,-38"/>
+    <!-- Pyrrole internal C-N bonds for West, South, East -->
+    <g stroke="#294c46" stroke-width="1.6">
+      <line x1="-52" y1="-16" x2="-38" y2="-6"/><line x1="-52" y1="16" x2="-38" y2="6"/>
+      <line x1="52" y1="-16" x2="38" y2="-6"/><line x1="52" y1="16" x2="38" y2="6"/>
+      <line x1="-20" y1="38" x2="-7" y2="27"/><line x1="20" y1="38" x2="7" y2="27"/>
+    </g>
+    <!-- Conjugated double bonds on intact pyrroles -->
+    <g stroke="#183632" stroke-width="1.4">
+      <line x1="-67" y1="-8" x2="-67" y2="8"/>
+      <line x1="67" y1="-8" x2="67" y2="8"/>
+      <line x1="-9" y1="53" x2="9" y2="53"/>
+      <line x1="-43" y1="29" x2="-22" y2="33"/>
+      <line x1="43" y1="29" x2="22" y2="33"/>
+    </g>
+    <!-- 4 meso Ph groups -->
+    <g stroke="#9c6228" stroke-width="1.4">
+      <line x1="-46" y1="-32" x2="-60" y2="-44"/>
+      <line x1="50" y1="-28" x2="68" y2="-28"/>
+      <line x1="-46" y1="34" x2="-60" y2="46"/>
+      <line x1="46" y1="34" x2="60" y2="46"/>
+    </g>
+    <text class="chem-xs c-keep" x="-64" y="-47" text-anchor="end">Ph</text>
+    <text class="chem-xs c-keep" x="72" y="-24" text-anchor="start">Ph</text>
+    <text class="chem-xs c-keep" x="-64" y="55" text-anchor="end">Ph</text>
+    <text class="chem-xs c-keep" x="64" y="55" text-anchor="start">Ph</text>
+
+    <!-- EMBEDDED TRIPLE BOND C13≡C14 (deep teal highlight box + 3 crisp parallel lines!) -->
+    <rect x="-32" y="-51" width="64" height="26" rx="6" fill="#eaf4ef" stroke="#176e62" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <g stroke="#176e62" stroke-width="2.3" stroke-linecap="round">
+      <line x1="-22" y1="-43" x2="22" y2="-43"/>
+      <line x1="-26" y1="-38" x2="26" y2="-38"/>
+      <line x1="-22" y1="-33" x2="22" y2="-33"/>
+    </g>
+    <circle cx="-26" cy="-38" r="3.4" fill="#176e62"/>
+    <circle cx="26" cy="-38" r="3.4" fill="#176e62"/>
+    <text class="chem-xs c-new" x="-26" y="-55" text-anchor="end">C13</text>
+    <text class="chem-xs c-new" x="26" y="-55" text-anchor="start">C14</text>
+
+    <!-- Exocyclic -N(CH3)-C(=O)H arm attached cleanly to ring carbon (40,-38) adjacent to C14 -->
+    <line x1="40" y1="-38" x2="62" y2="-52" stroke="#aa7545" stroke-width="2.1"/>
+    <line x1="62" y1="-52" x2="96" y2="-52" stroke="#aa7545" stroke-width="2.1"/>
+    <text class="chem-sm c-keep" x="102" y="-48" text-anchor="start">–N(CH₃)–C(=O)H</text>
+    <text class="note" x="104" y="-31" text-anchor="start" style="font-size:11.5px;">外接甲酰胺臂 · IR 1674 cm⁻¹</text>
+
+    <!-- Inner Pyrrole N & Inward N-CH3 (South pyrrole) -->
+    <text class="chem-xs" x="-33" y="4" text-anchor="middle">NH</text>
+    <text class="chem-xs" x="33" y="4" text-anchor="middle">N</text>
+    <text class="chem-xs c-new" x="0" y="27" text-anchor="middle">N</text>
+    <line x1="0" y1="15" x2="0" y2="2" stroke="#176e62" stroke-width="2.1"/>
+    <text class="chem-xs c-new" x="0" y="-2" text-anchor="middle">CH₃</text>
+
+    <!-- Callout pointers to C13≡C14 and inward N-CH3 -->
+    <text class="chem-md c-new" x="-148" y="-36" text-anchor="middle">C13≡C14</text>
+    <text class="chem-md c-new" x="-148" y="-17" text-anchor="middle">1.221(3) Å</text>
+    <text class="note" x="-148" y="3" text-anchor="middle" style="font-size:11.5px;">嵌环碳碳三键</text>
+    <text class="note" x="-148" y="21" text-anchor="middle" style="font-size:11.5px;">保留三个完整吡咯</text>
+
+    <text class="body-t" x="104" y="24" text-anchor="start" style="font-size:12px;">内向 N–CH₃（强屏蔽）</text>
+    <text class="note" x="104" y="42" text-anchor="start" style="font-size:11.5px;">¹H δ −3.88（S6 记 −3.89）</text>
+  </g>
+
+  <!-- Right Callout Card in C: Why draw a triple bond & 418 nm warning -->
+  <rect class="box-gold" x="634" y="614" width="448" height="138" rx="8"/>
+  <rect class="pill-teal" x="644" y="622" width="428" height="58" rx="6"/>
+  <text class="body-t" x="654" y="639">没有常规炔碳 ¹³C 峰，凭什么画三键？</text>
+  <text class="body" x="654" y="657" style="font-size:11.4px;">常规 ¹³C 谱 70–95 ppm 未见惯常炔碳信号；由单晶 C13≡C14 ＝ 1.221(3) Å</text>
+  <text class="body" x="654" y="673" style="font-size:11.4px;">及连接关系直接确证嵌环三键，产物无氟、无金属，保留 18π 芳香共轭。</text>
+
+  <rect class="pill-gold" x="644" y="686" width="428" height="58" rx="6"/>
+  <text class="body-g" x="654" y="703">光谱对照与同峰位提醒（呼应图 2B）</text>
+  <text class="body" x="654" y="721" style="font-size:11.4px;">CH₂Cl₂ 中 570 nm 激发发射 680 nm（NCTPP 为 748 nm）。Pyne1 与 2007 2</text>
+  <text class="body" x="654" y="737" style="font-size:11.4px;">同具 418 nm 吸收：<tspan class="body-g">单一吸收峰位不足以识别大环骨架</tspan>。</text>
+
+  <!-- Footer -->
+  <text class="foot" x="28" y="779">依据：蒋华卫、肖吉昌等 Chem. Commun. 2008: 5435（COD 7103484）；J. Org. Chem. 2010: 3511；Fei Hao 等 J. Org. Chem. 2012: 3604；</text>
+  <text class="foot" x="28" y="794">Fei Hao、蒋华卫、肖吉昌、陈庆云等 Org. Lett. 2022, 24: 1716–1721（图 2、SI S4–S7）。注：图内不跨论文绘制物质转化箭头。</text>
+</svg>
