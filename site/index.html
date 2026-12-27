@@ -1603,12 +1603,14 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
     const activation = section.querySelector('#case-activation');
     const viewport = industry.closest('.major-diagram-viewport');
     const dialog = section.querySelector('#lines-diagram-modal');
+    const lines = [...section.querySelectorAll('#cq-lines-svg .line-group')];
     const pairedLines = [industry, methods, activation];
     const enlarge = section.querySelector('#lines-diagram-panel button[aria-haspopup="dialog"]');
     const directVisit = performance.getEntriesByType('navigation')[0]?.type === 'navigate';
-    const linkedView = directVisit && reagentReturn();
-    // Finish native fragment navigation before restoring this card's saved offset.
-    if (linkedView) document.documentElement.style.scrollBehavior = 'auto';
+    const linkedView = directVisit ? mapReturn() : undefined;
+    // A fragment can start a smooth scroll before pageshow, including on old deep links.
+    let restoring = !!(linkedView || history.state?.lineView?.width);
+    if (restoring) document.documentElement.style.scrollBehavior = 'auto';
     if (directVisit && location.hash === '#' + section.id && window.scrollY === 0) {
       section.scrollIntoView({block: 'start', behavior: 'instant'});
     }
@@ -1617,34 +1619,58 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
     let inlineLeft = 0;
     enlarge.addEventListener('click', () => { inlineLeft = viewport.scrollLeft; }, {capture: true});
 
+    // The fluoromonomer group has no id. Its title is already a stable anchor.
+    function lineKey(line) {
+      return line.id || line.querySelector('.card-link').id;
+    }
+    function savedLink(view) {
+      const line = lines.find(group => lineKey(group) === view.id);
+      return line && [...line.querySelectorAll('a')].find(a => a.getAttribute('href') === view.href);
+    }
+
     function rememberLine(event) {
       const link = event.target.closest('a');
       if (!link || event.defaultPrevented || event.button !== 0 ||
           event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      const lineView = {id: event.currentTarget.id, href: link.getAttribute('href'),
+      const line = event.currentTarget;
+      const lineView = {id: lineKey(line), href: link.getAttribute('href'),
                         enlarged: dialog.open, left: viewport.scrollLeft, top: viewport.scrollTop};
-      if (event.currentTarget === methods) {
+      // Keep the existing two-column positioning for F-53 and SET chapter links.
+      const exact = !pairedLines.includes(line) || line === methods ||
+                    (line === industry && link.id.startsWith('heritage-story-'));
+      if (exact) {
         Object.assign(lineView, {inlineLeft, pageTop: scrollY, width: innerWidth, height: innerHeight});
       }
       history.replaceState({...history.state, lineView}, '');
-      if (event.currentTarget === methods && window.navigation?.currentEntry) {
+      if (exact && window.navigation?.currentEntry) {
         const state = navigation.currentEntry.getState();
-        navigation.updateCurrentEntry({state: {...state, reagentView: lineView}});
+        navigation.updateCurrentEntry({state: {...state, mapView: lineView}});
       }
     }
-    pairedLines.forEach(line => line.addEventListener('click', rememberLine));
+    lines.forEach(line => line.addEventListener('click', rememberLine));
 
-    // A topic's explicit return link creates a new history entry. Only reuse
-    // the immediately preceding map → topic visit, never a different tab or topic.
-    function reagentReturn() {
+    // Only reuse the immediately preceding map → destination visit in this tab.
+    // Stories share one document, so both the outgoing and return fragments matter.
+    function mapReturn() {
       const nav = window.navigation;
-      if (!nav?.currentEntry || !['#' + section.id, '#line-a06'].includes(location.hash)) return;
+      if (!nav?.currentEntry || !location.hash) return;
       const entries = nav.entries();
       const i = nav.currentEntry.index;
-      const view = entries[i - 2]?.getState()?.reagentView;
-      if (!view || view.id !== methods.id) return;
-      const directory = new URL('.', new URL(view.href, location.href));
-      if (entries[i - 1]?.url?.startsWith(directory.href)) return view;
+      const state = entries[i - 2]?.getState();
+      const view = state?.mapView || state?.reagentView;
+      const link = view && savedLink(view);
+      if (!link || !entries[i - 1]?.url) return;
+      const line = link.closest('.line-group');
+      const target = document.getElementById(location.hash.slice(1));
+      if (target !== section && target !== link && target !== line.querySelector('.card-link')) return;
+      const expected = new URL(view.href, location.href);
+      const previous = new URL(entries[i - 1].url);
+      if (previous.href === expected.href) return view;
+      // PFtB writes its initial chapter into the URL. Chen chapter aliases replace
+      // index.html with the chapter page but keep the same fragment.
+      if (link.id === 'line-a03' && previous.href === expected.href + '#s/T01/all/R92A') return view;
+      if (line === methods && previous.hash === expected.hash &&
+          new URL('.', previous).href === new URL('.', expected).href) return view;
     }
 
     function centerLine(line) {
@@ -1679,35 +1705,41 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
       const {lineView, f53View, ...otherState} = history.state || {};
       // Older F-53 history entries predate the shared handler.
       const view = back ? lineView || f53View : linkedView;
-      if (view) {
-        const line = pairedLines.find(group => group.id === view.id) || industry;
+      const entry = view && savedLink(view);
+      const line = entry?.closest('.line-group') || (back && !lineView && f53View && industry);
+      if (line) {
         if (back) {
           history.replaceState(otherState, '');
-          if (line === methods && window.navigation?.currentEntry) {
-            const {reagentView, ...state} = navigation.currentEntry.getState() || {};
-            if (reagentView) navigation.updateCurrentEntry({state});
+          if (view.width && window.navigation?.currentEntry) {
+            const {mapView, reagentView, ...state} = navigation.currentEntry.getState() || {};
+            if (mapView || reagentView) navigation.updateCurrentEntry({state});
           }
         }
         // Allow the browser to restore document scrolling before restoring the diagram.
         requestAnimationFrame(() => requestAnimationFrame(() => {
-          if (linkedView && !back) document.documentElement.style.removeProperty('scroll-behavior');
           if (view.enlarged && !dialog.open) {
-            if (line === methods) viewport.scrollLeft = view.inlineLeft;
+            if (view.width) viewport.scrollLeft = view.inlineLeft;
             else centerLine(line);
             enlarge.click();
           }
           returnToActivation = view.enlarged && line === activation;
           viewport.scrollLeft = view.left;
           viewport.scrollTop = view.top;
-          if (line === methods && view.width === innerWidth && view.height === innerHeight) {
+          if (view.width === innerWidth && view.height === innerHeight) {
             window.scrollTo({top: view.pageTop, behavior: 'instant'});
+          } else if (view.width && entry) {
+            // The heritage row can span several screens. Reveal the individual link.
+            centerLine(entry);
           } else {
             ensureLineVisible(line);
           }
-          const entry = [...line.querySelectorAll('a')].find(a => a.getAttribute('href') === view.href);
           entry?.focus({preventScroll: true});
+          finishRestore();
         }));
-      } else if (!back && location.hash === '#' + section.id) {
+        return;
+      }
+      finishRestore();
+      if (!back && location.hash === '#' + section.id) {
         // Older topic pages used the whole diagram as the return destination.
         const line = pairedLines.find(group => {
           const links = group === methods ? '.card-link, #d02' : '.card-link';
@@ -1720,8 +1752,14 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
       }
     });
 
+    function finishRestore() {
+      if (restoring) document.documentElement.style.removeProperty('scroll-behavior');
+      restoring = false;
+    }
+
     // Old links to the directory now select the corresponding part of the diagram.
     function revealResearchLine() {
+      if (restoring) return;
       const target = document.getElementById(location.hash.slice(1));
       const line = target?.closest('.line-group');
       if (!line?.closest('#cq-lines-svg')) return;

@@ -1,0 +1,236 @@
+{
+  "schema_version": "313.0",
+  "presentation_id": "PLATFORM-MAP-RETURN-20261227-v313",
+  "publication_kind": "map_return",
+  "previous_presentation_commit": "1746b3dcf616927a68f6d821f9d98016d0ffb47a",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v312.json",
+    "sha256": "be23634ee643e93283d50afda2ea0a0eced982c945d40c9135dfe8a6f6ed83ad",
+    "presentation_id": "PLATFORM-CHEN-REAGENT-RETURN-20261227-v312"
+  },
+  "change_reason": "修复从专题返回首页完整科研脉络时的图中定位，保留原有专题链接、旧锚点、图解和历史资料。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "cfa9300a6d7185004fdf950072c27a116f4dd8c2f5f5e7b877cb23ce0179fe35",
+      "old_bytes": 305099,
+      "new_sha256": "58e6b36f8c433c96478caeda39725ab32a248a61ab128c6183d7e9f7d862f269",
+      "new_bytes": 306788,
+      "edits": [
+        {
+          "old_offset": 133174,
+          "replacement": 0
+        },
+        {
+          "old_offset": 133456,
+          "replacement": 1
+        },
+        {
+          "old_offset": 134007,
+          "replacement": 2
+        },
+        {
+          "old_offset": 134255,
+          "replacement": 3
+        },
+        {
+          "old_offset": 134430,
+          "replacement": 4
+        },
+        {
+          "old_offset": 134655,
+          "replacement": 5
+        },
+        {
+          "old_offset": 134839,
+          "replacement": 6
+        },
+        {
+          "old_offset": 134883,
+          "replacement": 7
+        },
+        {
+          "old_offset": 134966,
+          "replacement": 8
+        },
+        {
+          "old_offset": 135224,
+          "replacement": 9
+        },
+        {
+          "old_offset": 135378,
+          "replacement": 10
+        },
+        {
+          "old_offset": 137195,
+          "replacement": 11
+        },
+        {
+          "old_offset": 137371,
+          "replacement": 12
+        },
+        {
+          "old_offset": 137758,
+          "replacement": 13
+        },
+        {
+          "old_offset": 137922,
+          "replacement": 14
+        },
+        {
+          "old_offset": 138222,
+          "replacement": 15
+        },
+        {
+          "old_offset": 138373,
+          "replacement": 16
+        },
+        {
+          "old_offset": 138441,
+          "replacement": 17
+        },
+        {
+          "old_offset": 138593,
+          "replacement": 18
+        },
+        {
+          "old_offset": 138612,
+          "replacement": 19
+        },
+        {
+          "old_offset": 139200,
+          "replacement": 20
+        },
+        {
+          "old_offset": 139320,
+          "replacement": 21
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "70cb6c5e4e38348ce4fc1f83301049ba4d6f13b61f4389ef256f23b0b8cb06d6",
+      "old_bytes": 45097,
+      "new_sha256": "4bc4aa89020391582517f75559f55266ffc506af72128999804ebe2366e18e20",
+      "new_bytes": 45199,
+      "edits": [
+        {
+          "old_offset": 16821,
+          "replacement": 22
+        },
+        {
+          "old_offset": 40113,
+          "replacement": 23
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "    const lines = [...section.querySelectorAll('#cq-lines-svg .line-group')];\n"
+    },
+    {
+      "old": "&& reagentReturn();\n    // Finish native fragment navigation before restoring this card's saved offset.\n    if (linkedView",
+      "new": "? mapReturn() : undefined;\n    // A fragment can start a smooth scroll before pageshow, including on old deep links.\n    let restoring = !!(linkedView || history.state?.lineView?.width);\n    if (restoring"
+    },
+    {
+      "old": "",
+      "new": "    // The fluoromonomer group has no id. Its title is already a stable anchor.\n    function lineKey(line) {\n      return line.id || line.querySelector('.card-link').id;\n    }\n    function savedLink(view) {\n      const line = lines.find(group => lineKey(group) === view.id);\n      return line && [...line.querySelectorAll('a')].find(a => a.getAttribute('href') === view.href);\n    }\n\n"
+    },
+    {
+      "old": "View = {id: event.currentTarget.id",
+      "new": " = event.currentTarget;\n      const lineView = {id: lineKey(line)"
+    },
+    {
+      "old": "if (event.currentTarget === methods",
+      "new": "// Keep the existing two-column positioning for F-53 and SET chapter links.\n      const exact = !pairedLines.includes(line) || line === methods ||\n                    (line === industry && link.id.startsWith('heritage-story-'));\n      if (exact"
+    },
+    {
+      "old": "vent.currentTarget === methods",
+      "new": "xact"
+    },
+    {
+      "old": "reagent",
+      "new": "map"
+    },
+    {
+      "old": "pairedL",
+      "new": "l"
+    },
+    {
+      "old": "A topic's explicit return link creates a new history entry. Only reuse\n    // the immediately preceding map → topic visit, never a different tab or topic.\n    function reagent",
+      "new": "Only reuse the immediately preceding map → destination visit in this tab.\n    // Stories share one document, so both the outgoing and return fragments matter.\n    function map"
+    },
+    {
+      "old": "['#' + section.id, '#line-a06'].includes(location.hash)",
+      "new": "location.hash"
+    },
+    {
+      "old": "view = entries[i - 2]?.getState()?.reagentView;\n      if (!view || view.id !== methods.id) return;\n      const directory = new URL('.', new URL(view.href, location.href));\n      if (entries[i - 1]?.url?.startsWith(directory.href)",
+      "new": "state = entries[i - 2]?.getState();\n      const view = state?.mapView || state?.reagentView;\n      const link = view && savedLink(view);\n      if (!link || !entries[i - 1]?.url) return;\n      const line = link.closest('.line-group');\n      const target = document.getElementById(location.hash.slice(1));\n      if (target !== section && target !== link && target !== line.querySelector('.card-link')) return;\n      const expected = new URL(view.href, location.href);\n      const previous = new URL(entries[i - 1].url);\n      if (previous.href === expected.href) return view;\n      // PFtB writes its initial chapter into the URL. Chen chapter aliases replace\n      // index.html with the chapter page but keep the same fragment.\n      if (link.id === 'line-a03' && previous.href === expected.href + '#s/T01/all/R92A') return view;\n      if (line === methods && previous.hash === expected.hash &&\n          new URL('.', previous).href === new URL('.', expected).href"
+    },
+    {
+      "old": "if (view) {\n        const line = pairedLines.find(group => group.id === view.id) || industry;",
+      "new": "const entry = view && savedLink(view);\n      const line = entry?.closest('.line-group') || (back && !lineView && f53View && industry);\n      if (line) {"
+    },
+    {
+      "old": "line === methods && window.navigation?.currentEntry) {\n            const {reagentView, ...state} = navigation.currentEntry.getState() || {};\n            if (",
+      "new": "view.width && window.navigation?.currentEntry) {\n            const {mapView, reagentView, ...state} = navigation.currentEntry.getState() || {};\n            if (mapView || "
+    },
+    {
+      "old": "          if (linkedView && !back) document.documentElement.style.removeProperty('scroll-behavior');\n",
+      "new": ""
+    },
+    {
+      "old": "line === methods",
+      "new": "view.width"
+    },
+    {
+      "old": "line === methods && ",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "          } else if (view.width && entry) {\n            // The heritage row can span several screens. Reveal the individual link.\n            centerLine(entry);\n"
+    },
+    {
+      "old": "          const entry = [...line.querySelectorAll('a')].find(a => a.getAttribute('href') === view.href);\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "          finishRestore();\n"
+    },
+    {
+      "old": "} else",
+      "new": "  return;\n      }\n      finishRestore();\n     "
+    },
+    {
+      "old": "",
+      "new": "    function finishRestore() {\n      if (restoring) document.documentElement.style.removeProperty('scroll-behavior');\n      restoring = false;\n    }\n\n"
+    },
+    {
+      "old": "",
+      "new": "      if (restoring) return;\n"
+    },
+    {
+      "old": "",
+      "new": "import map_return_publication as map_return\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (map_return, map_return.V312_ADDITIONS)"
+    }
+  ]
+}
