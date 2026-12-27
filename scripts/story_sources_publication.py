@@ -266,6 +266,7 @@ import a07_set_evidence_publication as a07_set_evidence
 import a07_set_links_publication as a07_set_links
 import a07_set_line_publication as a07_set_line
 import mobile_navigation_publication as mobile_navigation
+import chen_reagent_return_publication as chen_reagent_return
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -591,7 +592,8 @@ def _previous(root):
                  (a07_set_evidence, a07_set_evidence.V307_ADDITIONS),
                  (a07_set_links, a07_set_links.V308_ADDITIONS),
                  (a07_set_line, a07_set_line.V309_ADDITIONS),
-                 (mobile_navigation, mobile_navigation.V310_ADDITIONS))
+                 (mobile_navigation, mobile_navigation.V310_ADDITIONS),
+                 (chen_reagent_return, chen_reagent_return.V311_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

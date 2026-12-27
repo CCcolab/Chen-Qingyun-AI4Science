@@ -1597,19 +1597,25 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
   (() => {
     const section = document.getElementById('achievement-lines-preview');
     enableHomeDiagramZoom(section, document.getElementById('lines-diagram-panel'));
-    // On direct visits the diagram is ready before the rest of the document.
-    // Leave reloads, back/forward navigation and any user scrolling alone.
-    if (location.hash === '#' + section.id && window.scrollY === 0 &&
-        performance.getEntriesByType('navigation')[0]?.type === 'navigate') {
-      section.scrollIntoView({block: 'start', behavior: 'instant'});
-    }
-
     // The normal and enlarged views share one SVG and one scroll container.
     const industry = section.querySelector('#group-industry');
+    const methods = section.querySelector('#group-methods');
     const activation = section.querySelector('#case-activation');
     const viewport = industry.closest('.major-diagram-viewport');
     const dialog = section.querySelector('#lines-diagram-modal');
-    const pairedLines = [industry, activation];
+    const pairedLines = [industry, methods, activation];
+    const enlarge = section.querySelector('#lines-diagram-panel button[aria-haspopup="dialog"]');
+    const directVisit = performance.getEntriesByType('navigation')[0]?.type === 'navigate';
+    const linkedView = directVisit && reagentReturn();
+    // Finish native fragment navigation before restoring this card's saved offset.
+    if (linkedView) document.documentElement.style.scrollBehavior = 'auto';
+    if (directVisit && location.hash === '#' + section.id && window.scrollY === 0) {
+      section.scrollIntoView({block: 'start', behavior: 'instant'});
+    }
+
+    // Capture the inline offset before the zoom handler moves the shared viewport.
+    let inlineLeft = 0;
+    enlarge.addEventListener('click', () => { inlineLeft = viewport.scrollLeft; }, {capture: true});
 
     function rememberLine(event) {
       const link = event.target.closest('a');
@@ -1617,9 +1623,29 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
           event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       const lineView = {id: event.currentTarget.id, href: link.getAttribute('href'),
                         enlarged: dialog.open, left: viewport.scrollLeft, top: viewport.scrollTop};
+      if (event.currentTarget === methods) {
+        Object.assign(lineView, {inlineLeft, pageTop: scrollY, width: innerWidth, height: innerHeight});
+      }
       history.replaceState({...history.state, lineView}, '');
+      if (event.currentTarget === methods && window.navigation?.currentEntry) {
+        const state = navigation.currentEntry.getState();
+        navigation.updateCurrentEntry({state: {...state, reagentView: lineView}});
+      }
     }
     pairedLines.forEach(line => line.addEventListener('click', rememberLine));
+
+    // A topic's explicit return link creates a new history entry. Only reuse
+    // the immediately preceding map → topic visit, never a different tab or topic.
+    function reagentReturn() {
+      const nav = window.navigation;
+      if (!nav?.currentEntry || !['#' + section.id, '#line-a06'].includes(location.hash)) return;
+      const entries = nav.entries();
+      const i = nav.currentEntry.index;
+      const view = entries[i - 2]?.getState()?.reagentView;
+      if (!view || view.id !== methods.id) return;
+      const directory = new URL('.', new URL(view.href, location.href));
+      if (entries[i - 1]?.url?.startsWith(directory.href)) return view;
+    }
 
     function centerLine(line) {
       line.scrollIntoView({block: 'center', inline: 'center', behavior: 'instant'});
@@ -1634,7 +1660,6 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
     }
 
     // Reaching the zoom button on a narrow screen can put the lower card below the fold.
-    const enlarge = section.querySelector('#lines-diagram-panel button[aria-haspopup="dialog"]');
     let returnToActivation = false;
     enlarge.addEventListener('click', () => {
       // A reader may already have panned to a different card since following the link.
@@ -1653,28 +1678,43 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
       const back = event.persisted || performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
       const {lineView, f53View, ...otherState} = history.state || {};
       // Older F-53 history entries predate the shared handler.
-      const view = lineView || f53View;
-      if (back && view) {
+      const view = back ? lineView || f53View : linkedView;
+      if (view) {
         const line = pairedLines.find(group => group.id === view.id) || industry;
-        history.replaceState(otherState, '');
+        if (back) {
+          history.replaceState(otherState, '');
+          if (line === methods && window.navigation?.currentEntry) {
+            const {reagentView, ...state} = navigation.currentEntry.getState() || {};
+            if (reagentView) navigation.updateCurrentEntry({state});
+          }
+        }
         // Allow the browser to restore document scrolling before restoring the diagram.
         requestAnimationFrame(() => requestAnimationFrame(() => {
+          if (linkedView && !back) document.documentElement.style.removeProperty('scroll-behavior');
           if (view.enlarged && !dialog.open) {
-            centerLine(line);
+            if (line === methods) viewport.scrollLeft = view.inlineLeft;
+            else centerLine(line);
             enlarge.click();
           }
           returnToActivation = view.enlarged && line === activation;
           viewport.scrollLeft = view.left;
           viewport.scrollTop = view.top;
-          ensureLineVisible(line);
+          if (line === methods && view.width === innerWidth && view.height === innerHeight) {
+            window.scrollTo({top: view.pageTop, behavior: 'instant'});
+          } else {
+            ensureLineVisible(line);
+          }
           const entry = [...line.querySelectorAll('a')].find(a => a.getAttribute('href') === view.href);
           entry?.focus({preventScroll: true});
         }));
       } else if (!back && location.hash === '#' + section.id) {
         // Older topic pages used the whole diagram as the return destination.
         const line = pairedLines.find(group => {
-          const href = group.querySelector('.card-link').getAttribute('href');
-          return document.referrer.startsWith(new URL('.', new URL(href, location.href)).href);
+          const links = group === methods ? '.card-link, #d02' : '.card-link';
+          return [...group.querySelectorAll(links)].some(link => {
+            const url = new URL(link.getAttribute('href'), location.href);
+            return document.referrer.startsWith(new URL('.', url).href);
+          });
         });
         if (line) requestAnimationFrame(() => centerLine(line));
       }
@@ -1691,14 +1731,6 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
         requestAnimationFrame(() => requestAnimationFrame(() => {
           if (target.matches(':target')) centerLine(line);
         }));
-        return;
-      }
-      if (line.id === 'group-methods') {
-        requestAnimationFrame(() => {
-          if (target.matches(':target')) {
-            line.scrollIntoView({block: 'center', inline: 'center', behavior: 'instant'});
-          }
-        });
         return;
       }
       const entry = target.closest('.topic-link') || line.querySelector('.card-link');

@@ -1,0 +1,164 @@
+{
+  "schema_version": "312.0",
+  "presentation_id": "PLATFORM-CHEN-REAGENT-RETURN-20261227-v312",
+  "publication_kind": "chen_reagent_return",
+  "previous_presentation_commit": "c65b5687d319ec0b96c0c4bc4e3c8585d2c0b0e1",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v311.json",
+    "sha256": "4b598a1779f59edfee84a0b42850d6f796e5337acdc6f6d8f2b1f036d32d5700",
+    "presentation_id": "PLATFORM-MOBILE-NAVIGATION-20261227-v311"
+  },
+  "change_reason": "修复从陈试剂专题返回首页完整科研脉络时的图中定位，保留原有专题链接、旧锚点、图解和历史资料。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "909fca5e90782b82dc2218c1b5af65652acc5d9b706fa1feba57d82ecb7f5631",
+      "old_bytes": 303144,
+      "new_sha256": "cfa9300a6d7185004fdf950072c27a116f4dd8c2f5f5e7b877cb23ce0179fe35",
+      "new_bytes": 305099,
+      "edits": [
+        {
+          "old_offset": 132782,
+          "replacement": 0
+        },
+        {
+          "old_offset": 133160,
+          "replacement": 1
+        },
+        {
+          "old_offset": 133957,
+          "replacement": 2
+        },
+        {
+          "old_offset": 134019,
+          "replacement": 3
+        },
+        {
+          "old_offset": 134104,
+          "replacement": 4
+        },
+        {
+          "old_offset": 134660,
+          "replacement": 5
+        },
+        {
+          "old_offset": 135722,
+          "replacement": 6
+        },
+        {
+          "old_offset": 135859,
+          "replacement": 7
+        },
+        {
+          "old_offset": 136052,
+          "replacement": 8
+        },
+        {
+          "old_offset": 136111,
+          "replacement": 9
+        },
+        {
+          "old_offset": 136333,
+          "replacement": 10
+        },
+        {
+          "old_offset": 136731,
+          "replacement": 11
+        },
+        {
+          "old_offset": 137622,
+          "replacement": 12
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "5a7f4f79b5bd62cf69928fa528a44d43cfab16118cc3eb9a5f86deb954cec321",
+      "old_bytes": 44959,
+      "new_sha256": "70cb6c5e4e38348ce4fc1f83301049ba4d6f13b61f4389ef256f23b0b8cb06d6",
+      "new_bytes": 45097,
+      "edits": [
+        {
+          "old_offset": 16759,
+          "replacement": 13
+        },
+        {
+          "old_offset": 39975,
+          "replacement": 14
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "On direct visits the diagram is ready before the rest of the document.\n    // Leave reloads, back/forward navigation and any user scrolling alone.\n    if (location.hash === '#' + section.id && window.scrollY === 0 &&\n        performance.getEntriesByType('navigation')[0]?.type === 'navigate'",
+      "new": "The normal and enlarged views share one SVG and one scroll container.\n    const industry = section.querySelector('#group-industry');\n    const methods = section.querySelector('#group-methods');\n    const activation = section.querySelector('#case-activation');\n    const viewport = industry.closest('.major-diagram-viewport');\n    const dialog = section.querySelector('#lines-diagram-modal');\n    const pairedLines = [industry, methods, activation];\n    const enlarge = section.querySelector('#lines-diagram-panel button[aria-haspopup=\"dialog\"]');\n    const directVisit = performance.getEntriesByType('navigation')[0]?.type === 'navigate';\n    const linkedView = directVisit && reagentReturn();\n    // Finish native fragment navigation before restoring this card's saved offset.\n    if (linkedView) document.documentElement.style.scrollBehavior = 'auto';\n    if (directVisit && location.hash === '#' + section.id && window.scrollY === 0"
+    },
+    {
+      "old": "The normal and enlarged views share one SVG and one scroll container.\n    const industry = section.querySelector('#group-industry');\n    const activation = section.querySelector('#case-activation');\n    const viewport = industry.closest('.major-diagram-viewport');\n    const dialog = section.querySelector('#lines-diagram-modal');\n    const pairedLines = [industry, activation]",
+      "new": "Capture the inline offset before the zoom handler moves the shared viewport.\n    let inlineLeft = 0;\n    enlarge.addEventListener('click', () => { inlineLeft = viewport.scrollLeft; }, {capture: true})"
+    },
+    {
+      "old": "",
+      "new": "      if (event.currentTarget === methods) {\n        Object.assign(lineView, {inlineLeft, pageTop: scrollY, width: innerWidth, height: innerHeight});\n      }\n"
+    },
+    {
+      "old": "",
+      "new": "      if (event.currentTarget === methods && window.navigation?.currentEntry) {\n        const state = navigation.currentEntry.getState();\n        navigation.updateCurrentEntry({state: {...state, reagentView: lineView}});\n      }\n"
+    },
+    {
+      "old": "",
+      "new": "\n    // A topic's explicit return link creates a new history entry. Only reuse\n    // the immediately preceding map → topic visit, never a different tab or topic.\n    function reagentReturn() {\n      const nav = window.navigation;\n      if (!nav?.currentEntry || !['#' + section.id, '#line-a06'].includes(location.hash)) return;\n      const entries = nav.entries();\n      const i = nav.currentEntry.index;\n      const view = entries[i - 2]?.getState()?.reagentView;\n      if (!view || view.id !== methods.id) return;\n      const directory = new URL('.', new URL(view.href, location.href));\n      if (entries[i - 1]?.url?.startsWith(directory.href)) return view;\n    }\n"
+    },
+    {
+      "old": "    const enlarge = section.querySelector('#lines-diagram-panel button[aria-haspopup=\"dialog\"]');\n",
+      "new": ""
+    },
+    {
+      "old": "lineView || f53View;\n      if (back && ",
+      "new": "back ? lineView || f53View : linkedView;\n      if ("
+    },
+    {
+      "old": "history.replaceState(otherState, '');",
+      "new": "if (back) {\n          history.replaceState(otherState, '');\n          if (line === methods && window.navigation?.currentEntry) {\n            const {reagentView, ...state} = navigation.currentEntry.getState() || {};\n            if (reagentView) navigation.updateCurrentEntry({state});\n          }\n        }"
+    },
+    {
+      "old": "",
+      "new": "          if (linkedView && !back) document.documentElement.style.removeProperty('scroll-behavior');\n"
+    },
+    {
+      "old": "",
+      "new": "if (line === methods) viewport.scrollLeft = view.inlineLeft;\n            else "
+    },
+    {
+      "old": "ensureLineVisible(line);",
+      "new": "if (line === methods && view.width === innerWidth && view.height === innerHeight) {\n            window.scrollTo({top: view.pageTop, behavior: 'instant'});\n          } else {\n            ensureLineVisible(line);\n          }"
+    },
+    {
+      "old": "href = group.querySelector('.card-link').getAttribute('href');\n          return document.referrer.startsWith(new URL('.', new URL(href, location.href)).href",
+      "new": "links = group === methods ? '.card-link, #d02' : '.card-link';\n          return [...group.querySelectorAll(links)].some(link => {\n            const url = new URL(link.getAttribute('href'), location.href);\n            return document.referrer.startsWith(new URL('.', url).href);\n          }"
+    },
+    {
+      "old": "        return;\n      }\n      if (line.id === 'group-methods') {\n        requestAnimationFrame(() => {\n          if (target.matches(':target')) {\n            line.scrollIntoView({block: 'center', inline: 'center', behavior: 'instant'});\n          }\n        });\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "import chen_reagent_return_publication as chen_reagent_return\n"
+    },
+    {
+      "old": "",
+      "new": ",\n                 (chen_reagent_return, chen_reagent_return.V311_ADDITIONS)"
+    }
+  ]
+}
