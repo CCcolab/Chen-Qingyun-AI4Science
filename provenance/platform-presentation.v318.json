@@ -1,0 +1,165 @@
+{
+  "schema_version": "318.0",
+  "presentation_id": "PLATFORM-A08-CHAPTER-LINKS-20261228-v318",
+  "publication_kind": "a08_chapter_links",
+  "previous_presentation_commit": "764c5067f1524b97c105404b264a30dd6a586dee",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v317.json",
+    "sha256": "aacbccd0ebf9f5968e4087433cea224a1eb7cbc43fa6fd0b0dea10628c74ccc9",
+    "presentation_id": "PLATFORM-F53-SET-CHAPTER-LINKS-20261228-v317"
+  },
+  "change_reason": "删除首页完整科研脉络中氟烷基卟啉模块的六个图签，四行正文链接加宽居中。保留两条研究箭头、两个辅助入口、下半部八个入口及专题图解和旧锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "a5db73ba0c91c83325d5bd40554f82b30621e07fa55565021914789877d193ef",
+      "old_bytes": 306561,
+      "new_sha256": "7a6eb8c81803872ec08fdb718fdf2b1b64b08936fd2c186c848922ce39c24ac9",
+      "new_bytes": 304088,
+      "edits": [
+        {
+          "old_offset": 92196,
+          "replacement": 0
+        },
+        {
+          "old_offset": 92494,
+          "replacement": 1
+        },
+        {
+          "old_offset": 118776,
+          "replacement": 2
+        },
+        {
+          "old_offset": 119479,
+          "replacement": 3
+        },
+        {
+          "old_offset": 120529,
+          "replacement": 4
+        },
+        {
+          "old_offset": 121579,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "b19f291d8300b2080f02cd0337daaca3f28bc357ad4a36706e9e830dd8a47115",
+      "old_bytes": 31212,
+      "new_sha256": "fb243ff92b479314ac4d50043683c8e458b7a937143ca3d3193fb28ff2b994da",
+      "new_bytes": 31606,
+      "edits": [
+        {
+          "old_offset": 8276,
+          "replacement": 6
+        },
+        {
+          "old_offset": 14412,
+          "replacement": 7
+        },
+        {
+          "old_offset": 14494,
+          "replacement": 8
+        },
+        {
+          "old_offset": 15415,
+          "replacement": 9
+        },
+        {
+          "old_offset": 18932,
+          "replacement": 10
+        },
+        {
+          "old_offset": 27540,
+          "replacement": 11
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "48ddd41de63f8b048917c0351e114cc6176d715973c406cb31f86805f3d81de1",
+      "old_bytes": 45763,
+      "new_sha256": "2f25f074d535bf643d3c5b42156800f41c467f147066b863c617e008f0ee9108",
+      "new_bytes": 45893,
+      "edits": [
+        {
+          "old_offset": 17119,
+          "replacement": 12
+        },
+        {
+          "old_offset": 40701,
+          "replacement": 13
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "              #case-porphyrin .figure-link .chip-box { fill: #fbf3e6; stroke: #d5b48d; }\n              #case-porphyrin .figure-link .chip-text { fill: #80512b; }\n",
+      "new": ""
+    },
+    {
+      "old": "              #case-porphyrin .figure-link:is(:hover, :focus-visible) .chip-box { fill: #f6e3cb; stroke: #9c7244; }\n",
+      "new": ""
+    },
+    {
+      "old": "              <rect class=\"chip-box\" x=\"874\" y=\"156\" width=\"170\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"959\" y=\"175\" text-anchor=\"middle\">直接氟烷基化与定点取代</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/fluoroporphyrins/modification.html#a08-sites\" aria-label=\"图 1　直接引入氟链与四个指定位置的三氟甲基化\">\n              <rect class=\"chip-box\" x=\"1050\" y=\"156\" width=\"42\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"1071\" y=\"175\" text-anchor=\"middle\">图 1</text>\n",
+      "new": "              <rect class=\"chip-box\" x=\"874\" y=\"156\" width=\"218\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"983\" y=\"175\" text-anchor=\"middle\">直接氟烷基化与定点取代</text>\n"
+    },
+    {
+      "old": "              <rect class=\"chip-box\" x=\"874\" y=\"192\" width=\"122\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"935\" y=\"211\" text-anchor=\"middle\">20π 非芳香异卟啉</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/fluoroporphyrins/isophlorin.html#a08-copper-paths\" aria-label=\"图 2A　同一种铜卟啉的两条脱铜路线\">\n              <rect class=\"chip-box\" x=\"1002\" y=\"192\" width=\"42\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"1023\" y=\"211\" text-anchor=\"middle\">图 2A</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/fluoroporphyrins/isophlorin.html#a08-saddle-evidence\" aria-label=\"图 2B　鞍形晶体、内环氢与空气氧化\">\n              <rect class=\"chip-box\" x=\"1050\" y=\"192\" width=\"42\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"1071\" y=\"211\" text-anchor=\"middle\">图 2B</text>\n",
+      "new": "              <rect class=\"chip-box\" x=\"874\" y=\"192\" width=\"218\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"983\" y=\"211\" text-anchor=\"middle\">20π 非芳香异卟啉</text>\n"
+    },
+    {
+      "old": "              <rect class=\"chip-box\" x=\"874\" y=\"228\" width=\"122\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"935\" y=\"247\" text-anchor=\"middle\">侧链关环与骨架重构</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/fluoroporphyrins/expansion.html#a08-fusion\" aria-label=\"图 3A　侧链关环与四重稠合\">\n              <rect class=\"chip-box\" x=\"1002\" y=\"228\" width=\"42\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"1023\" y=\"247\" text-anchor=\"middle\">图 3A</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/fluoroporphyrins/expansion.html#a08-inner-bonds\" aria-label=\"图 3B　内侧碳成键与含三键大环的构建\">\n              <rect class=\"chip-box\" x=\"1050\" y=\"228\" width=\"42\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"1071\" y=\"247\" text-anchor=\"middle\">图 3B</text>\n",
+      "new": "              <rect class=\"chip-box\" x=\"874\" y=\"228\" width=\"218\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"983\" y=\"247\" text-anchor=\"middle\">侧链关环与骨架重构</text>\n"
+    },
+    {
+      "old": "              <rect class=\"chip-box\" x=\"874\" y=\"264\" width=\"170\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"959\" y=\"283\" text-anchor=\"middle\">物性、催化与学术传承</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/fluoroporphyrins/function-and-legacy.html#a08-imine-selectivity\" aria-label=\"图 4　苄胺转化率与亚胺收率\">\n              <rect class=\"chip-box\" x=\"1050\" y=\"264\" width=\"42\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"1071\" y=\"283\" text-anchor=\"middle\">图 4</text>\n",
+      "new": "              <rect class=\"chip-box\" x=\"874\" y=\"264\" width=\"218\" height=\"30\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"983\" y=\"283\" text-anchor=\"middle\">物性、催化与学术传承</text>\n"
+    },
+    {
+      "old": "                         chapter_only=True):\n",
+      "new": "                         chapter_only=True, porphyrin_chapter_only=True):\n"
+    },
+    {
+      "old": "",
+      "new": "                # v316 and v317 paired the four A08 chapters with six diagram shortcuts.\n"
+    },
+    {
+      "old": "                            for label, name, anchor in PORPHYRIN_LINKS]\n",
+      "new": "                            for label, name, anchor in PORPHYRIN_LINKS\n                            if not porphyrin_chapter_only or not label.startswith('图 ')]\n"
+    },
+    {
+      "old": "                    raise ValueError('A08 requires four chapters, six figures, crystal, references, materials and stories')\n",
+      "new": "                    raise ValueError('A08 links do not match this version of the research diagram')\n"
+    },
+    {
+      "old": "",
+      "new": "        porphyrin_chapter_only = root == ROOT or (root/'provenance/platform-presentation.v318.json').is_file()\n"
+    },
+    {
+      "old": "                                                    chapter_only=chapter_only)\n",
+      "new": "                                                    chapter_only=chapter_only,\n                                                    porphyrin_chapter_only=porphyrin_chapter_only)\n"
+    },
+    {
+      "old": "",
+      "new": "import a08_chapter_links_publication as a08_chapter_links\n"
+    },
+    {
+      "old": "                 (f53_set_chapter_links, f53_set_chapter_links.V316_ADDITIONS))\n",
+      "new": "                 (f53_set_chapter_links, f53_set_chapter_links.V316_ADDITIONS),\n                 (a08_chapter_links, a08_chapter_links.V317_ADDITIONS))\n"
+    }
+  ]
+}

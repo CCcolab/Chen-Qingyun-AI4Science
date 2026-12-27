@@ -182,7 +182,7 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, major_ent
 
 
 def inspect_home_diagram(site, science, registry, major_entries, *, set_line=True, porphyrin_line=True,
-                         chapter_only=True):
+                         chapter_only=True, porphyrin_chapter_only=True):
     """Check the nine SVG links and former directory targets on the diagram-only homepage."""
     panel = one((n for n in science.nodes() if n.attrs.get('id') == 'lines-diagram-panel'),
                 'Research diagram panel')
@@ -274,8 +274,10 @@ def inspect_home_diagram(site, science, registry, major_entries, *, set_line=Tru
             if [(a.text(), a.attrs['href']) for a in chips] != list(materials.items()):
                 raise ValueError('Each of the six late-career research links must match its specific subject')
             if porphyrin_line:
+                # v316 and v317 paired the four A08 chapters with six diagram shortcuts.
                 expected = [(label, f'{PORPHYRIN_DIRECTORY}{name}.html#{anchor}')
-                            for label, name, anchor in PORPHYRIN_LINKS]
+                            for label, name, anchor in PORPHYRIN_LINKS
+                            if not porphyrin_chapter_only or not label.startswith('图 ')]
                 expected.extend(materials.items())
                 expected.extend([('大須賀篤弘论文册', 'people/stories/index.html#stories-st23'),
                                  ('表面活性剂访谈', 'people/stories/index.html#stories-st08')])
@@ -287,7 +289,7 @@ def inspect_home_diagram(site, science, registry, major_entries, *, set_line=Tru
                     actual.append((caption.text(), a.attrs['href']))
                 if (group.attrs.get('id') != 'case-porphyrin' or title.text() != PORPHYRIN_TITLE
                         or actual != expected):
-                    raise ValueError('A08 requires four chapters, six figures, crystal, references, materials and stories')
+                    raise ValueError('A08 links do not match this version of the research diagram')
                 routes.update(PORPHYRIN_PAGES)
             routes.add('achievements/index.html')
         if number == 'A09':
@@ -344,6 +346,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
         set_line = root == ROOT or (root/'provenance/platform-presentation.v310.json').is_file()
         porphyrin_line = root == ROOT or (root/'provenance/platform-presentation.v316.json').is_file()
         chapter_only = root == ROOT or (root/'provenance/platform-presentation.v317.json').is_file()
+        porphyrin_chapter_only = root == ROOT or (root/'provenance/platform-presentation.v318.json').is_file()
         major_entries = (HOMEPAGE_MAJOR_ENTRIES
                          if (root/'provenance/platform-presentation.v126.json').is_file() else {})
 
@@ -457,7 +460,8 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                     if diagram_only:
                         return inspect_home_diagram(site, science, registry, major_entries,
                                                     set_line=set_line, porphyrin_line=porphyrin_line,
-                                                    chapter_only=chapter_only)
+                                                    chapter_only=chapter_only,
+                                                    porphyrin_chapter_only=porphyrin_chapter_only)
                     result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries,
                                                           label_location=result['label_location']))
                     return result

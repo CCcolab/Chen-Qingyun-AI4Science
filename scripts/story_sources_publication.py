@@ -272,6 +272,7 @@ import a08_porphyrin_pages_publication as a08_porphyrin_pages
 import a08_porphyrin_evidence_publication as a08_porphyrin_evidence
 import a08_porphyrin_map_publication as a08_porphyrin_map
 import f53_set_chapter_links_publication as f53_set_chapter_links
+import a08_chapter_links_publication as a08_chapter_links
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -603,7 +604,8 @@ def _previous(root):
                  (a08_porphyrin_pages, a08_porphyrin_pages.V313_ADDITIONS),
                  (a08_porphyrin_evidence, a08_porphyrin_evidence.V314_ADDITIONS),
                  (a08_porphyrin_map, a08_porphyrin_map.V315_ADDITIONS),
-                 (f53_set_chapter_links, f53_set_chapter_links.V316_ADDITIONS))
+                 (f53_set_chapter_links, f53_set_chapter_links.V316_ADDITIONS),
+                 (a08_chapter_links, a08_chapter_links.V317_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
