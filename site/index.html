@@ -461,12 +461,12 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
     <div class="major-achievements-heading" id="chen-reagent-achievement" data-diagram-text-entry>
       <h2 id="major-achievements-title">四项主要学术成就</h2>
       <div class="major-achievement-views" id="major-achievement-views" role="group" aria-label="选择成就阅读方式" hidden>
-        <button type="button" data-achievement-view="diagram" aria-controls="major-diagram-panel" aria-pressed="false">化学图解</button>
-        <button type="button" data-achievement-view="text" aria-controls="major-text-panel" aria-pressed="true">文字详述</button>
+        <button type="button" data-achievement-view="diagram" aria-controls="major-diagram-panel" aria-pressed="true">化学图解</button>
+        <button type="button" data-achievement-view="text" aria-controls="major-text-panel" aria-pressed="false">文字详述</button>
       </div>
     </div>
     <p class="major-achievement-intro">四项主要学术成就是从<a href="#achievement-lines-preview">八条科研成果线</a>中选出的代表性突破。可切换化学图解或文字详述，点击成就标题进入专题页。</p>
-    <div id="major-diagram-panel" hidden>
+    <div id="major-diagram-panel">
       <div class="major-diagram-toolbar">
         <p class="major-diagram-scroll-hint">左右滑动查看完整图解。</p>
         <button id="major-diagram-enlarge" class="major-diagram-action" type="button" aria-haspopup="dialog" hidden>放大图解</button>
@@ -795,8 +795,6 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
   };
 
   (() => {
-    const desktop = matchMedia('(min-width: 768px)');
-
     function setupViews(section) {
       const views = section.querySelector('.major-achievement-views');
       const buttons = [...views.querySelectorAll('button')];
@@ -806,7 +804,6 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
       const diagram = panels.get('diagram');
       const text = panels.get('text');
       const textEntry = section.querySelector('[data-diagram-text-entry]');
-      let chosenView = false;
 
       function select(view) {
         for (const [name, panel] of panels) panel.hidden = name !== view;
@@ -830,29 +827,19 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
         if (wasHidden) target.scrollIntoView();
       }
 
-      function adjustLayout() {
-        const target = textAnchor();
-        if (target) showAnchor(target);
-        else if (!chosenView) select(desktop.matches ? 'diagram' : 'text');
-      }
-
       for (const button of buttons) {
-        button.addEventListener('click', () => {
-          chosenView = true;
-          select(button.dataset.achievementView);
-        });
+        button.addEventListener('click', () => select(button.dataset.achievementView));
       }
       if (textEntry) {
         document.addEventListener('click', event => {
           if (event.target.closest?.(`a[href="#${textEntry.id}"]`)) showAnchor(textEntry);
         });
       }
-      desktop.addEventListener('change', adjustLayout);
       window.addEventListener('hashchange', () => {
         const target = textAnchor();
         if (target) showAnchor(target);
       });
-      adjustLayout();
+      select(textAnchor() ? 'text' : 'diagram');
       section.dataset.diagramReady = '';
       views.hidden = false;
       return diagram;

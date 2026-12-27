@@ -1,0 +1,67 @@
+/* Keep the reading path and the first paragraph visible above the fold. */
+details.reading-menu {
+  margin-block: .75rem 1rem;
+  color: #12665b;
+}
+header details.reading-menu {
+  margin-block: 1rem 0;
+  color: #f2f7f4;
+}
+.reading-menu > summary {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  width: fit-content;
+  min-height: 44px;
+  padding: .5rem .9rem;
+  border: 1px solid #c1d9ce;
+  border-radius: .5rem;
+  background: #edf5f0;
+  color: inherit;
+  font: 600 .9375rem/1.45 system-ui, "Microsoft YaHei", sans-serif;
+  cursor: pointer;
+  list-style: none;
+}
+.reading-menu > summary::-webkit-details-marker { display: none; }
+header .reading-menu > summary {
+  border-color: #699089;
+  background: #ffffff0d;
+}
+.reading-menu > summary::before {
+  content: "";
+  width: 1em;
+  height: 2px;
+  background: currentColor;
+  box-shadow: 0 -.32em, 0 .32em;
+}
+.reading-menu > summary::after {
+  content: "";
+  width: .44em;
+  height: .44em;
+  margin: -.2em .12em 0 .55em;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.reading-menu[open] > summary::after {
+  margin-block: .2em 0;
+  transform: rotate(225deg);
+}
+.reading-menu > summary:hover,
+.reading-menu[open] > summary { border-color: currentColor; }
+.reading-menu > summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.reading-menu > nav:last-child { margin-bottom: 0; }
+header .reading-menu > nav + nav {
+  margin-top: .8rem;
+  padding-top: .8rem;
+  border-top: 1px solid #699089;
+}
+header .reading-menu > nav + nav a { color: #dcf1e8; }
+@media (max-width: 40rem) {
+  .reading-menu > summary { width: 100%; }
+  .reading-menu > summary::after { margin-inline-start: auto; }
+}
+@media print {
+  details.reading-menu { display: none; }
+}
