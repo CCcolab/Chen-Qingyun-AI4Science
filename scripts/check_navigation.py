@@ -14,6 +14,22 @@ from public_line_labels import LABEL_PATH, LABELS, display_text
 
 ROOT = Path(__file__).resolve().parents[1]
 DIRECTORY = 'topics/index.html'
+SET_TITLE = '单电子转移反应与氟烷基化'
+SET_DIRECTORY = 'topics/single-electron-transfer/'
+SET_LINKS = (
+    (SET_TITLE, 'index', 'a07-contributions'),
+    ('溶剂与芳环成键位置', 'solvent', 'a07-solvent-chapter'),
+    ('图 1', 'solvent', 'a07-solvent-figure'),
+    ('自由基的引发与传链', 'initiation', 'a07-initiation-chapter'),
+    ('图 2', 'initiation', 'a07-chain-figure'),
+    ('C–Cl 活化与两端成键', 'chlorides', 'a07-chlorides-chapter'),
+    ('图 3', 'chlorides', 'a07-ccl-figure'),
+    ('图 4', 'chlorides', 'a07-ring-figure'),
+    ('含氟氯代原料的选择性转化', 'selectivity', 'a07-selectivity-chapter'),
+    ('图 5', 'selectivity', 'a07-hcfc-figure'),
+    ('合作研究与两次获奖', 'initiation', 'a07-awards'),
+    ('参考资料', 'references', 'public-references'),
+)
 HOMEPAGE_MAJOR_ENTRIES = {
     'A06': ('topics/chen-reagent/index.html', 'a06-contributions'),
     'A08': ('topics/fluoroporphyrins/index.html', 'fluoroalkylporphyrins'),
@@ -147,7 +163,7 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, major_ent
             'directory_layout': 'consolidated-homepage-cards'}
 
 
-def inspect_home_diagram(site, science, registry, major_entries):
+def inspect_home_diagram(site, science, registry, major_entries, *, set_line=True):
     """Check the nine SVG links and former directory targets on the diagram-only homepage."""
     panel = one((n for n in science.nodes() if n.attrs.get('id') == 'lines-diagram-panel'),
                 'Research diagram panel')
@@ -219,6 +235,16 @@ def inspect_home_diagram(site, science, registry, major_entries):
                         or illustration.text() != f'图 {figure}'):
                     raise ValueError(f'F-53: {name} must link to its section and figure {figure}')
                 routes.add(chapter)
+        if number == 'A07' and set_line:
+            expected_links = [(label, f'{SET_DIRECTORY}{name}.html#{anchor}')
+                              for label, name, anchor in SET_LINKS]
+            actual = [(title.text(), entry.attrs['href'])]
+            for a in children:
+                caption = one((n for n in a.nodes() if n.tag == 'text'), 'A07 visible link caption')
+                actual.append((caption.text(), a.attrs['href']))
+            if group.attrs.get('id') != 'case-activation' or actual != expected_links:
+                raise ValueError('A07 requires its overview, four chapters, five figures, awards and references in order')
+            routes.update(f'{SET_DIRECTORY}{name}.html' for _, name, _ in SET_LINKS)
         if number == 'A08':
             chips = [a for a in children if 'material-link' in a.attrs.get('class', '').split()]
             if [(a.text(), a.attrs['href']) for a in chips] != list(materials.items()):
@@ -275,6 +301,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
 
         # Historical reader-journey checks also inspect the earlier, linked group headings.
         use_topic_groups = (root/'provenance/platform-presentation.v123.json').is_file()
+        set_line = root == ROOT or (root/'provenance/platform-presentation.v310.json').is_file()
         major_entries = (HOMEPAGE_MAJOR_ENTRIES
                          if (root/'provenance/platform-presentation.v126.json').is_file() else {})
 
@@ -306,10 +333,28 @@ def inspect_navigation(root: Path = ROOT) -> dict:
             return {'line_groups': LINES, 'PFtB_in_A03': True, 'A09_material_entry': True}
 
         check(DIRECTORY, directory_check)
+        if set_line:
+            if owners.get(SET_DIRECTORY+'index.html') != 'A07':
+                raise ValueError('The SET overview must remain registered to A07')
+            for _, name, _ in SET_LINKS:
+                if owners.setdefault(f'{SET_DIRECTORY}{name}.html', 'A07') != 'A07':
+                    raise ValueError('An A07 chapter belongs to another research line')
         for name, owner in owners.items():
             def topic_check(name=name, owner=owner):
                 anchors = links(page(name))
                 belonging = one((a for a in anchors if '所属成果线' in a.text()), 'Topic ownership link')
+                if owner == 'A07' and set_line:
+                    overview = name == SET_DIRECTORY+'index.html'
+                    prefix = '所属成果线：' if overview else '所属成果线 · '
+                    if (belonging.text() != prefix+SET_TITLE
+                            or destination(site, name, belonging) != ('index.html', 'line-a07')):
+                        raise ValueError('A07 ownership must use its full title and line-a07 anchor')
+                    indexes = [a for a in anchors if '完整科研脉络' in a.text()]
+                    labels_expected = (['完整科研脉络'] if overview else []) + ['返回完整科研脉络']
+                    if ([a.text() for a in indexes] != labels_expected or
+                            any(destination(site, name, a) != ('index.html', 'case-activation') for a in indexes)):
+                        raise ValueError('All A07 research-line returns must link to case-activation')
+                    return {'achievement_line': owner, 'directory_links_checked': len(indexes)}
                 owner_name = labels.get(owner, LABELS[owner])
                 label = f'所属成果线 {owner}（{owner_name}）'
                 if (belonging.text() not in {label, f'所属成果线：{owner_name}'}
@@ -359,7 +404,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                         raise ValueError(ident+' must remain inside the retained achievement-line preview')
                 if name == 'index.html' and 'home-research-lines' in science.attrs.get('class', '').split():
                     if diagram_only:
-                        return inspect_home_diagram(site, science, registry, major_entries)
+                        return inspect_home_diagram(site, science, registry, major_entries, set_line=set_line)
                     result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries,
                                                           label_location=result['label_location']))
                     return result

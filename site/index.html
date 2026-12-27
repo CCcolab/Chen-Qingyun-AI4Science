@@ -123,7 +123,9 @@
 [data-diagram-switcher] [hidden] { display: none !important; }
 #achievement-lines-preview .major-achievements-heading h2 { margin: 0; }
 @media screen {
-  #lines-diagram-panel .major-diagram-viewport svg { min-width: 66rem; }
+  /* Let the SET card position itself without a competing smooth fragment scroll. */
+html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
+#lines-diagram-panel .major-diagram-viewport svg { min-width: 66rem; }
   #lines-diagram-modal .major-diagram-viewport {
     max-height: calc(100vh - 7rem);
     max-height: calc(100dvh - 7rem);
@@ -1033,7 +1035,7 @@
       <div class="major-diagram-viewport" role="region" aria-label="完整科研脉络图解" tabindex="0">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 704" id="cq-lines-svg" width="1120" height="704" role="group" aria-labelledby="cq-lines-title cq-lines-desc">
           <title id="cq-lines-title">陈庆云院士完整科研脉络示意图（八条科研成果线与一条学术传承线）</title>
-          <desc id="cq-lines-desc">按四个历史阶段展示陈庆云院士的八条科研成果线及其研究联系，底部以贯穿全程的学术传承线托举全图：1950年代末至1960年代包含全氟酮化学、含氟单体氟橡胶与氟油、全氟叔丁基化学；1970至1990年代包含F-53铬雾抑制剂与制冷剂配套技术；1980至2010年代展示“陈试剂、三氟甲基化与二氟卡宾化学”和“单电子转移与 C–Cl 键活化”；2000至2020年代为氟烷基卟啉与晚年拓展；底部贯穿轴为学科建设与人才培养。六氟丙烯制取的副产物全氟异丁烯用于全氟叔丁基研究。F-53 制备与陈试剂研究共用四氟乙烷-β-磺内酯。2003 年改用脱卤亚磺化实现卟啉直接全氟烷基化，2005 年用甲酯陈试剂进行钯催化定点三氟甲基化。</desc>
+          <desc id="cq-lines-desc">按四个历史阶段展示陈庆云院士的八条科研成果线及其研究联系，底部以贯穿全程的学术传承线托举全图：1950年代末至1960年代包含全氟酮化学、含氟单体氟橡胶与氟油、全氟叔丁基化学；1970至1990年代包含F-53铬雾抑制剂与制冷剂配套技术；1980至2010年代展示“陈试剂、三氟甲基化与二氟卡宾化学”和“单电子转移反应与氟烷基化”；2000至2020年代为氟烷基卟啉与晚年拓展；底部贯穿轴为学科建设与人才培养。六氟丙烯制取的副产物全氟异丁烯用于全氟叔丁基研究。F-53 制备与陈试剂研究共用四氟乙烷-β-磺内酯。2003 年改用脱卤亚磺化实现卟啉直接全氟烷基化，2005 年用甲酯陈试剂进行钯催化定点三氟甲基化。</desc>
 
           <defs>
             <style>
@@ -1072,10 +1074,10 @@
               #cq-lines-svg .chip-box { fill: #fffefa; stroke: #ccded4; stroke-width: .9; }
               #cq-lines-svg .chip-text { fill: #155d55; font: 600 12px "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
               #cq-lines-svg .story-link .chip-text { fill: #80512b; font-size: 11.5px; }
-              #group-industry .figure-link .chip-box { fill: #fbf3e6; stroke: #d5b48d; }
-              #group-industry .figure-link .chip-text { fill: #80512b; }
+              :is(#group-industry, #case-activation) .figure-link .chip-box { fill: #fbf3e6; stroke: #d5b48d; }
+              :is(#group-industry, #case-activation) .figure-link .chip-text { fill: #80512b; }
               #cq-lines-svg .topic-link:is(:hover, :focus-visible, :target) rect { fill: #dceddf; stroke: #176e62; stroke-width: 1.5; }
-              #group-industry .figure-link:is(:hover, :focus-visible) .chip-box { fill: #f6e3cb; stroke: #9c7244; }
+              :is(#group-industry, #case-activation) .figure-link:is(:hover, :focus-visible) .chip-box { fill: #f6e3cb; stroke: #9c7244; }
               #cq-lines-svg .story-link:is(:hover, :focus-visible, :target) rect { fill: #fbf0df; stroke: #9c7244; }
               #cq-lines-svg a:is(:hover, :focus-visible) text:not(.major-pill-text, .card-kicker, .heritage-kicker) { text-decoration: underline; }
               #cq-lines-svg a:focus-visible { outline: 2px solid #135c55; outline-offset: 1px; }
@@ -1393,28 +1395,57 @@
           <g class="line-group" id="case-activation">
             <rect class="card-box" x="580" y="314" width="242" height="218" rx="9"/>
             <rect class="card-accent" x="580" y="314" width="4" height="218" rx="0" clip-path="url(#cq-clip-l7)"/>
-            <a class="card-link" id="line-a07" href="topics/single-electron-transfer/index.html#a07-contributions" aria-label="单电子转移与 C–Cl 键活化（1980年代起，主要学术成就）">
+            <a class="card-link" id="line-a07" href="topics/single-electron-transfer/index.html#a07-contributions" aria-label="单电子转移反应与氟烷基化（主要学术成就，1984 年发表系列首篇论文）">
               <rect class="hit-area" x="585" y="316" width="234" height="45" rx="5"/>
-              <text class="card-kicker" x="595" y="332">1980年代起</text>
+              <text class="card-kicker" x="595" y="332">1984 年系列首篇</text>
               <rect class="major-pill" x="758" y="320" width="54" height="17" rx="8.5"/>
               <text class="major-pill-text" x="785" y="332" text-anchor="middle">主要成就</text>
-              <text class="card-title-lg" x="595" y="354">单电子转移与 C–Cl 键活化</text>
+              <text class="card-title-lg" x="595" y="354">单电子转移反应与氟烷基化</text>
             </a>
-            <a class="topic-link" href="topics/single-electron-transfer/index.html#a07-solvent-discovery">
-              <rect class="chip-box" x="592" y="367" width="218" height="34" rx="5"/>
-              <text class="chip-text" x="701" y="388" text-anchor="middle">1984 氟烷基化的溶剂效应</text>
+            <a class="topic-link" href="topics/single-electron-transfer/solvent.html#a07-solvent-chapter">
+              <rect class="chip-box" x="592" y="366" width="174" height="28" rx="5"/>
+              <text class="chip-text" x="679" y="384" text-anchor="middle">溶剂与芳环成键位置</text>
             </a>
-            <a class="topic-link" href="topics/single-electron-transfer/index.html#a07-initiation-systems">
-              <rect class="chip-box" x="592" y="406" width="218" height="34" rx="5"/>
-              <text class="chip-text" x="701" y="427" text-anchor="middle">不同引发体系的比较</text>
+            <a class="topic-link figure-link" href="topics/single-electron-transfer/solvent.html#a07-solvent-figure" aria-label="图 1　溶剂效应与保碘产物的结构鉴定">
+              <rect class="chip-box" x="772" y="366" width="38" height="28" rx="5"/>
+              <text class="chip-text" x="791" y="384" text-anchor="middle">图 1</text>
             </a>
-            <a class="topic-link" href="topics/single-electron-transfer/index.html#a07-awards">
-              <rect class="chip-box" x="592" y="445" width="218" height="34" rx="5"/>
-              <text class="chip-text" x="701" y="466" text-anchor="middle">1989 年度国家自然科学奖二等奖</text>
+            <a class="topic-link" href="topics/single-electron-transfer/initiation.html#a07-initiation-chapter">
+              <rect class="chip-box" x="592" y="400" width="174" height="28" rx="5"/>
+              <text class="chip-text" x="679" y="418" text-anchor="middle">自由基的引发与传链</text>
             </a>
-            <a class="topic-link" href="topics/single-electron-transfer/index.html#chlorides-1999">
-              <rect class="chip-box" x="592" y="484" width="218" height="34" rx="5"/>
-              <text class="chip-text" x="701" y="505" text-anchor="middle">1999 特定含氟氯代物参与成键</text>
+            <a class="topic-link figure-link" href="topics/single-electron-transfer/initiation.html#a07-chain-figure" aria-label="图 2　自由基的引发与两种传链途径">
+              <rect class="chip-box" x="772" y="400" width="38" height="28" rx="5"/>
+              <text class="chip-text" x="791" y="418" text-anchor="middle">图 2</text>
+            </a>
+            <a class="topic-link" href="topics/single-electron-transfer/chlorides.html#a07-chlorides-chapter">
+              <rect class="chip-box" x="592" y="434" width="130" height="28" rx="5"/>
+              <text class="chip-text" x="657" y="452" text-anchor="middle">C–Cl 活化与两端成键</text>
+            </a>
+            <a class="topic-link figure-link" href="topics/single-electron-transfer/chlorides.html#a07-ccl-figure" aria-label="图 3　碳–氯键活化与产物分布">
+              <rect class="chip-box" x="728" y="434" width="38" height="28" rx="5"/>
+              <text class="chip-text" x="747" y="452" text-anchor="middle">图 3</text>
+            </a>
+            <a class="topic-link figure-link" href="topics/single-electron-transfer/chlorides.html#a07-ring-figure" aria-label="图 4　四碳链两端成键与关环">
+              <rect class="chip-box" x="772" y="434" width="38" height="28" rx="5"/>
+              <text class="chip-text" x="791" y="452" text-anchor="middle">图 4</text>
+            </a>
+            <a class="topic-link" href="topics/single-electron-transfer/selectivity.html#a07-selectivity-chapter">
+              <rect class="chip-box" x="592" y="468" width="174" height="28" rx="5"/>
+              <text class="chip-text" x="679" y="486" text-anchor="middle">含氟氯代原料的选择性转化</text>
+            </a>
+            <a class="topic-link figure-link" href="topics/single-electron-transfer/selectivity.html#a07-hcfc-figure" aria-label="图 5　两种含氟氯代原料的选择性转化">
+              <rect class="chip-box" x="772" y="468" width="38" height="28" rx="5"/>
+              <text class="chip-text" x="791" y="486" text-anchor="middle">图 5</text>
+            </a>
+            <a class="topic-link story-link" href="topics/single-electron-transfer/initiation.html#a07-awards" aria-label="合作研究与两次获奖，1988 年度中国科学院科学技术进步奖二等奖、1989 年度国家自然科学奖二等奖">
+              <title>合作研究与两次获奖，1988 年度中国科学院科学技术进步奖二等奖、1989 年度国家自然科学奖二等奖</title>
+              <rect class="hit-area" x="592" y="500" width="128" height="28" rx="5"/>
+              <text class="chip-text" x="656" y="518" text-anchor="middle">合作研究与两次获奖</text>
+            </a>
+            <a class="topic-link story-link" href="topics/single-electron-transfer/references.html#public-references">
+              <rect class="hit-area" x="726" y="500" width="84" height="28" rx="5"/>
+              <text class="chip-text" x="768" y="518" text-anchor="middle">参考资料</text>
             </a>
           </g>
 
@@ -1586,48 +1617,79 @@
       section.scrollIntoView({block: 'start', behavior: 'instant'});
     }
 
-    // Save the view on this history entry only. Both modes use the same SVG.
+    // The normal and enlarged views share one SVG and one scroll container.
     const industry = section.querySelector('#group-industry');
+    const activation = section.querySelector('#case-activation');
     const viewport = industry.closest('.major-diagram-viewport');
     const dialog = section.querySelector('#lines-diagram-modal');
-    industry.addEventListener('click', event => {
+    const pairedLines = [industry, activation];
+
+    function rememberLine(event) {
       const link = event.target.closest('a');
       if (!link || event.defaultPrevented || event.button !== 0 ||
           event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      const f53View = {href: link.getAttribute('href'), enlarged: dialog.open,
-                       left: viewport.scrollLeft, top: viewport.scrollTop};
-      history.replaceState({...history.state, f53View}, '');
+      const lineView = {id: event.currentTarget.id, href: link.getAttribute('href'),
+                        enlarged: dialog.open, left: viewport.scrollLeft, top: viewport.scrollTop};
+      history.replaceState({...history.state, lineView}, '');
+    }
+    pairedLines.forEach(line => line.addEventListener('click', rememberLine));
+
+    function centerLine(line) {
+      line.scrollIntoView({block: 'center', inline: 'center', behavior: 'instant'});
+    }
+    function ensureLineVisible(line) {
+      const box = line.getBoundingClientRect();
+      const frame = viewport.getBoundingClientRect();
+      if (box.left < frame.left || box.right > frame.right ||
+          box.top < Math.max(0, frame.top) || box.bottom > Math.min(innerHeight, frame.bottom)) {
+        centerLine(line);
+      }
+    }
+
+    // Reaching the zoom button on a narrow screen can put the lower card below the fold.
+    const enlarge = section.querySelector('#lines-diagram-panel button[aria-haspopup="dialog"]');
+    let returnToActivation = false;
+    enlarge.addEventListener('click', () => {
+      // A reader may already have panned to a different card since following the link.
+      const box = activation.getBoundingClientRect();
+      const frame = viewport.getBoundingClientRect();
+      returnToActivation = activation.matches(':target, :has(:target)') &&
+                           box.left >= frame.left && box.right <= frame.right;
+      if (returnToActivation) ensureLineVisible(activation);
+    });
+    dialog.addEventListener('close', () => {
+      if (returnToActivation) ensureLineVisible(activation);
+      returnToActivation = false;
     });
 
-    function centerIndustry() {
-      industry.scrollIntoView({block: 'center', inline: 'center', behavior: 'instant'});
-    }
     window.addEventListener('pageshow', event => {
       const back = event.persisted || performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
-      const view = history.state?.f53View;
+      const {lineView, f53View, ...otherState} = history.state || {};
+      // Older F-53 history entries predate the shared handler.
+      const view = lineView || f53View;
       if (back && view) {
-        const {f53View, ...otherState} = history.state;
+        const line = pairedLines.find(group => group.id === view.id) || industry;
         history.replaceState(otherState, '');
-        // Wait for native scroll restoration before reopening the original view.
+        // Allow the browser to restore document scrolling before restoring the diagram.
         requestAnimationFrame(() => requestAnimationFrame(() => {
           if (view.enlarged && !dialog.open) {
-            centerIndustry();
-            section.querySelector('#lines-diagram-panel button[aria-haspopup="dialog"]').click();
+            centerLine(line);
+            enlarge.click();
           }
+          returnToActivation = view.enlarged && line === activation;
           viewport.scrollLeft = view.left;
           viewport.scrollTop = view.top;
-          const box = industry.getBoundingClientRect();
-          const frame = viewport.getBoundingClientRect();
-          if (box.left < frame.left || box.right > frame.right ||
-              box.top < Math.max(0, frame.top) || box.bottom > Math.min(innerHeight, frame.bottom)) {
-            centerIndustry();
-          }
-          const entry = [...industry.querySelectorAll('a')].find(a => a.getAttribute('href') === view.href);
+          ensureLineVisible(line);
+          const entry = [...line.querySelectorAll('a')].find(a => a.getAttribute('href') === view.href);
           entry?.focus({preventScroll: true});
         }));
-      } else if (!back && location.hash === '#' + section.id &&
-                 document.referrer.startsWith(new URL('topics/f53/', location.href).href)) {
-        requestAnimationFrame(centerIndustry);
+      } else if (!back && location.hash === '#' + section.id) {
+        // Older topic pages used the whole diagram as the return destination.
+        const line = pairedLines.find(group => {
+          const href = group.querySelector('.card-link').getAttribute('href');
+          return document.referrer.startsWith(new URL('.', new URL(href, location.href)).href);
+        });
+        if (line) requestAnimationFrame(() => centerLine(line));
       }
     });
 
@@ -1637,10 +1699,10 @@
       const line = target?.closest('.line-group');
       if (!line?.closest('#cq-lines-svg')) return;
       // Keep both columns visible while the fragment still highlights its own link.
-      if (line === industry) {
+      if (pairedLines.includes(line)) {
         // Let a same-page fragment's native smooth scroll start before centering.
         requestAnimationFrame(() => requestAnimationFrame(() => {
-          if (target.matches(':target')) centerIndustry();
+          if (target.matches(':target')) centerLine(line);
         }));
         return;
       }
@@ -1658,7 +1720,7 @@
     window.addEventListener('hashchange', revealResearchLine);
     document.addEventListener('DOMContentLoaded', revealResearchLine, {once: true});
     // On a fresh visit the browser may position the fragment after DOMContentLoaded.
-    if (document.getElementById(location.hash.slice(1))?.closest('#group-methods, #group-industry') &&
+    if (document.getElementById(location.hash.slice(1))?.closest('#group-methods, #group-industry, #case-activation') &&
         performance.getEntriesByType('navigation')[0]?.type === 'navigate') {
       window.addEventListener('load', revealResearchLine, {once: true});
     }
