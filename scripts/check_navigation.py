@@ -181,7 +181,8 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, major_ent
             'directory_layout': 'consolidated-homepage-cards'}
 
 
-def inspect_home_diagram(site, science, registry, major_entries, *, set_line=True, porphyrin_line=True):
+def inspect_home_diagram(site, science, registry, major_entries, *, set_line=True, porphyrin_line=True,
+                         chapter_only=True):
     """Check the nine SVG links and former directory targets on the diagram-only homepage."""
     panel = one((n for n in science.nodes() if n.attrs.get('id') == 'lines-diagram-panel'),
                 'Research diagram panel')
@@ -234,8 +235,11 @@ def inspect_home_diagram(site, science, registry, major_entries, *, set_line=Tru
         children = [a for a in links(group) if a is not entry]
         if not children or any(links(a) for a in links(group)):
             raise ValueError(number+' requires independent, non-nested subtopic links')
+        if chapter_only and number in ('A04', 'A07'):
+            if len(children) != 6 or any('figure-link' in a.attrs.get('class', '').split() for a in children):
+                raise ValueError(number+' requires four chapter links and two auxiliary links')
         if number == 'A04':
-            # The four chapters have independent URLs and retain publication figure numbers.
+            # Before v317 the four chapter links were paired with numbered figures.
             chapters = (
                 ('design', 'a04-design', 1),
                 ('application', 'a04-industrial-use', 3),
@@ -243,25 +247,27 @@ def inspect_home_diagram(site, science, registry, major_entries, *, set_line=Tru
                 ('perspective', 'a04-perspective', 4),
             )
             chips = [a for a in children if 'story-link' not in a.attrs.get('class', '').split()]
-            if len(chips) != 2 * len(chapters):
-                raise ValueError('F-53 requires four pairs of chapter and figure links')
-            for i, (name, section, figure) in enumerate(chapters):
+            expected_chips = []
+            for name, section, figure in chapters:
                 chapter = f'topics/f53/{name}.html'
-                body, illustration = chips[2*i:2*i+2]
-                if (body.attrs['href'] != f'{chapter}#{section}'
-                        or illustration.attrs['href'] != f'{chapter}#a04-scheme{figure}'
-                        or illustration.text() != f'图 {figure}'):
-                    raise ValueError(f'F-53: {name} must link to its section and figure {figure}')
+                expected_chips.append(f'{chapter}#{section}')
+                if not chapter_only:
+                    expected_chips.append(f'{chapter}#a04-scheme{figure}')
                 routes.add(chapter)
+            if [a.attrs['href'] for a in chips] != expected_chips:
+                raise ValueError('F-53 chapter links do not match this version of the research diagram')
+            if not chapter_only and [a.text() for a in chips[1::2]] != [f'图 {n}' for _, _, n in chapters]:
+                raise ValueError('Historical F-53 figure numbers must match their respective chapters')
         if number == 'A07' and set_line:
             expected_links = [(label, f'{SET_DIRECTORY}{name}.html#{anchor}')
-                              for label, name, anchor in SET_LINKS]
+                              for label, name, anchor in SET_LINKS
+                              if not chapter_only or not anchor.endswith('-figure')]
             actual = [(title.text(), entry.attrs['href'])]
             for a in children:
                 caption = one((n for n in a.nodes() if n.tag == 'text'), 'A07 visible link caption')
                 actual.append((caption.text(), a.attrs['href']))
             if group.attrs.get('id') != 'case-activation' or actual != expected_links:
-                raise ValueError('A07 requires its overview, four chapters, five figures, awards and references in order')
+                raise ValueError('A07 links do not match this version of the research diagram')
             routes.update(f'{SET_DIRECTORY}{name}.html' for _, name, _ in SET_LINKS)
         if number == 'A08':
             chips = [a for a in children if 'material-link' in a.attrs.get('class', '').split()]
@@ -337,6 +343,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
         use_topic_groups = (root/'provenance/platform-presentation.v123.json').is_file()
         set_line = root == ROOT or (root/'provenance/platform-presentation.v310.json').is_file()
         porphyrin_line = root == ROOT or (root/'provenance/platform-presentation.v316.json').is_file()
+        chapter_only = root == ROOT or (root/'provenance/platform-presentation.v317.json').is_file()
         major_entries = (HOMEPAGE_MAJOR_ENTRIES
                          if (root/'provenance/platform-presentation.v126.json').is_file() else {})
 
@@ -449,7 +456,8 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                 if name == 'index.html' and 'home-research-lines' in science.attrs.get('class', '').split():
                     if diagram_only:
                         return inspect_home_diagram(site, science, registry, major_entries,
-                                                    set_line=set_line, porphyrin_line=porphyrin_line)
+                                                    set_line=set_line, porphyrin_line=porphyrin_line,
+                                                    chapter_only=chapter_only)
                     result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries,
                                                           label_location=result['label_location']))
                     return result

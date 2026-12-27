@@ -1,0 +1,229 @@
+{
+  "schema_version": "317.0",
+  "presentation_id": "PLATFORM-F53-SET-CHAPTER-LINKS-20261228-v317",
+  "publication_kind": "f53_set_chapter_links",
+  "previous_presentation_commit": "ccbc09b93c8a56562643889f75bde7be53ed983d",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v316.json",
+    "sha256": "97a62880dbb80586a1bddfe9ce97017a7aff85540f4c5ca2b3cd17c68f158a79",
+    "presentation_id": "PLATFORM-A08-PORPHYRIN-MAP-20261228-v316"
+  },
+  "change_reason": "删除首页完整科研脉络中 F-53 的四个图签和单电子转移的五个图签，将两组正文链接各自扩至整行。保留两个专题的原图、原锚点及卟啉模块六个图签。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "c75f421d6b619b1c203e7c80011725763fab8f888df7dae1f71a79010586ba88",
+      "old_bytes": 309835,
+      "new_sha256": "a5db73ba0c91c83325d5bd40554f82b30621e07fa55565021914789877d193ef",
+      "new_bytes": 306561,
+      "edits": [
+        {
+          "old_offset": 92196,
+          "replacement": 0
+        },
+        {
+          "old_offset": 92574,
+          "replacement": 1
+        },
+        {
+          "old_offset": 107174,
+          "replacement": 2
+        },
+        {
+          "old_offset": 107819,
+          "replacement": 3
+        },
+        {
+          "old_offset": 108442,
+          "replacement": 4
+        },
+        {
+          "old_offset": 109075,
+          "replacement": 5
+        },
+        {
+          "old_offset": 116936,
+          "replacement": 6
+        },
+        {
+          "old_offset": 117634,
+          "replacement": 7
+        },
+        {
+          "old_offset": 118328,
+          "replacement": 8
+        },
+        {
+          "old_offset": 119377,
+          "replacement": 9
+        }
+      ]
+    },
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "8bd012b16b5aa6d2b1e1d686e17ae6a6be25a2acbe7dbf004f2dea2d4bc36f20",
+      "old_bytes": 30616,
+      "new_sha256": "b19f291d8300b2080f02cd0337daaca3f28bc357ad4a36706e9e830dd8a47115",
+      "new_bytes": 31212,
+      "edits": [
+        {
+          "old_offset": 8172,
+          "replacement": 10
+        },
+        {
+          "old_offset": 11774,
+          "replacement": 11
+        },
+        {
+          "old_offset": 11802,
+          "replacement": 12
+        },
+        {
+          "old_offset": 12236,
+          "replacement": 13
+        },
+        {
+          "old_offset": 12492,
+          "replacement": 14
+        },
+        {
+          "old_offset": 12903,
+          "replacement": 15
+        },
+        {
+          "old_offset": 13022,
+          "replacement": 16
+        },
+        {
+          "old_offset": 13433,
+          "replacement": 17
+        },
+        {
+          "old_offset": 18415,
+          "replacement": 18
+        },
+        {
+          "old_offset": 26921,
+          "replacement": 19
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "1557fccc0d7c02484db2dc208139adb0491341fa1dac0af0fcf3db1856ee9199",
+      "old_bytes": 45617,
+      "new_sha256": "48ddd41de63f8b048917c0351e114cc6176d715973c406cb31f86805f3d81de1",
+      "new_bytes": 45763,
+      "edits": [
+        {
+          "old_offset": 17053,
+          "replacement": 20
+        },
+        {
+          "old_offset": 40563,
+          "replacement": 21
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "              :is(#group-industry, #case-activation, #case-porphyrin) .figure-link .chip-box { fill: #fbf3e6; stroke: #d5b48d; }\n              :is(#group-industry, #case-activation, #case-porphyrin) .figure-link .chip-text { fill: #80512b; }\n",
+      "new": "              #case-porphyrin .figure-link .chip-box { fill: #fbf3e6; stroke: #d5b48d; }\n              #case-porphyrin .figure-link .chip-text { fill: #80512b; }\n"
+    },
+    {
+      "old": "              :is(#group-industry, #case-activation, #case-porphyrin) .figure-link:is(:hover, :focus-visible) .chip-box { fill: #f6e3cb; stroke: #9c7244; }\n",
+      "new": "              #case-porphyrin .figure-link:is(:hover, :focus-visible) .chip-box { fill: #f6e3cb; stroke: #9c7244; }\n"
+    },
+    {
+      "old": "              <rect class=\"chip-box\" x=\"310\" y=\"128\" width=\"174\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"397\" y=\"146\" text-anchor=\"middle\">含醚分子设计与非电解合成</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/f53/design.html#a04-scheme1\" aria-label=\"图 1　含醚链的合成与结构证据\">\n              <rect class=\"chip-box\" x=\"490\" y=\"128\" width=\"38\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"509\" y=\"146\" text-anchor=\"middle\">图 1</text>\n",
+      "new": "              <rect class=\"chip-box\" x=\"310\" y=\"128\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"419\" y=\"146\" text-anchor=\"middle\">含醚分子设计与非电解合成</text>\n"
+    },
+    {
+      "old": "              <rect class=\"chip-box\" x=\"310\" y=\"162\" width=\"174\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"397\" y=\"180\" text-anchor=\"middle\">工厂放大与镀槽应用</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/f53/application.html#a04-scheme3\" aria-label=\"图 3　厂所协作与镀槽应用\">\n              <rect class=\"chip-box\" x=\"490\" y=\"162\" width=\"38\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"509\" y=\"180\" text-anchor=\"middle\">图 3</text>\n",
+      "new": "              <rect class=\"chip-box\" x=\"310\" y=\"162\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"419\" y=\"180\" text-anchor=\"middle\">工厂放大与镀槽应用</text>\n"
+    },
+    {
+      "old": "              <rect class=\"chip-box\" x=\"310\" y=\"196\" width=\"174\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"397\" y=\"214\" text-anchor=\"middle\">双官能试剂与“上海氟化学”</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/f53/legacy.html#a04-scheme2\" aria-label=\"图 2　四碳醚与双卟啉\">\n              <rect class=\"chip-box\" x=\"490\" y=\"196\" width=\"38\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"509\" y=\"214\" text-anchor=\"middle\">图 2</text>\n",
+      "new": "              <rect class=\"chip-box\" x=\"310\" y=\"196\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"419\" y=\"214\" text-anchor=\"middle\">双官能试剂与“上海氟化学”</text>\n"
+    },
+    {
+      "old": "              <rect class=\"chip-box\" x=\"310\" y=\"230\" width=\"174\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"397\" y=\"248\" text-anchor=\"middle\">制冷剂研制与 F-53B 环境研究</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/f53/perspective.html#a04-scheme4\" aria-label=\"图 4　制冷剂与环境研究\">\n              <rect class=\"chip-box\" x=\"490\" y=\"230\" width=\"38\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"509\" y=\"248\" text-anchor=\"middle\">图 4</text>\n",
+      "new": "              <rect class=\"chip-box\" x=\"310\" y=\"230\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"419\" y=\"248\" text-anchor=\"middle\">制冷剂研制与 F-53B 环境研究</text>\n"
+    },
+    {
+      "old": "              <rect class=\"chip-box\" x=\"592\" y=\"366\" width=\"174\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"679\" y=\"384\" text-anchor=\"middle\">溶剂与芳环成键位置</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/single-electron-transfer/solvent.html#a07-solvent-figure\" aria-label=\"图 1　溶剂效应与保碘产物的结构鉴定\">\n              <rect class=\"chip-box\" x=\"772\" y=\"366\" width=\"38\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"791\" y=\"384\" text-anchor=\"middle\">图 1</text>\n",
+      "new": "              <rect class=\"chip-box\" x=\"592\" y=\"366\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"701\" y=\"384\" text-anchor=\"middle\">溶剂与芳环成键位置</text>\n"
+    },
+    {
+      "old": "              <rect class=\"chip-box\" x=\"592\" y=\"400\" width=\"174\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"679\" y=\"418\" text-anchor=\"middle\">自由基的引发与传链</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/single-electron-transfer/initiation.html#a07-chain-figure\" aria-label=\"图 2　自由基的引发与两种传链途径\">\n              <rect class=\"chip-box\" x=\"772\" y=\"400\" width=\"38\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"791\" y=\"418\" text-anchor=\"middle\">图 2</text>\n",
+      "new": "              <rect class=\"chip-box\" x=\"592\" y=\"400\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"701\" y=\"418\" text-anchor=\"middle\">自由基的引发与传链</text>\n"
+    },
+    {
+      "old": "              <rect class=\"chip-box\" x=\"592\" y=\"434\" width=\"130\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"657\" y=\"452\" text-anchor=\"middle\">C–Cl 活化与两端成键</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/single-electron-transfer/chlorides.html#a07-ccl-figure\" aria-label=\"图 3　碳–氯键活化与产物分布\">\n              <rect class=\"chip-box\" x=\"728\" y=\"434\" width=\"38\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"747\" y=\"452\" text-anchor=\"middle\">图 3</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/single-electron-transfer/chlorides.html#a07-ring-figure\" aria-label=\"图 4　四碳链两端成键与关环\">\n              <rect class=\"chip-box\" x=\"772\" y=\"434\" width=\"38\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"791\" y=\"452\" text-anchor=\"middle\">图 4</text>\n",
+      "new": "              <rect class=\"chip-box\" x=\"592\" y=\"434\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"701\" y=\"452\" text-anchor=\"middle\">C–Cl 活化与两端成键</text>\n"
+    },
+    {
+      "old": "              <rect class=\"chip-box\" x=\"592\" y=\"468\" width=\"174\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"679\" y=\"486\" text-anchor=\"middle\">含氟氯代原料的选择性转化</text>\n            </a>\n            <a class=\"topic-link figure-link\" href=\"topics/single-electron-transfer/selectivity.html#a07-hcfc-figure\" aria-label=\"图 5　两种含氟氯代原料的选择性转化\">\n              <rect class=\"chip-box\" x=\"772\" y=\"468\" width=\"38\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"791\" y=\"486\" text-anchor=\"middle\">图 5</text>\n",
+      "new": "              <rect class=\"chip-box\" x=\"592\" y=\"468\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"701\" y=\"486\" text-anchor=\"middle\">含氟氯代原料的选择性转化</text>\n"
+    },
+    {
+      "old": "def inspect_home_diagram(site, science, registry, major_entries, *, set_line=True, porphyrin_line=True):\n",
+      "new": "def inspect_home_diagram(site, science, registry, major_entries, *, set_line=True, porphyrin_line=True,\n                         chapter_only=True):\n"
+    },
+    {
+      "old": "",
+      "new": "        if chapter_only and number in ('A04', 'A07'):\n            if len(children) != 6 or any('figure-link' in a.attrs.get('class', '').split() for a in children):\n                raise ValueError(number+' requires four chapter links and two auxiliary links')\n"
+    },
+    {
+      "old": "            # The four chapters have independent URLs and retain publication figure numbers.\n",
+      "new": "            # Before v317 the four chapter links were paired with numbered figures.\n"
+    },
+    {
+      "old": "            if len(chips) != 2 * len(chapters):\n                raise ValueError('F-53 requires four pairs of chapter and figure links')\n            for i, (name, section, figure) in enumerate(chapters):\n",
+      "new": "            expected_chips = []\n            for name, section, figure in chapters:\n"
+    },
+    {
+      "old": "                body, illustration = chips[2*i:2*i+2]\n                if (body.attrs['href'] != f'{chapter}#{section}'\n                        or illustration.attrs['href'] != f'{chapter}#a04-scheme{figure}'\n                        or illustration.text() != f'图 {figure}'):\n                    raise ValueError(f'F-53: {name} must link to its section and figure {figure}')\n",
+      "new": "                expected_chips.append(f'{chapter}#{section}')\n                if not chapter_only:\n                    expected_chips.append(f'{chapter}#a04-scheme{figure}')\n"
+    },
+    {
+      "old": "",
+      "new": "            if [a.attrs['href'] for a in chips] != expected_chips:\n                raise ValueError('F-53 chapter links do not match this version of the research diagram')\n            if not chapter_only and [a.text() for a in chips[1::2]] != [f'图 {n}' for _, _, n in chapters]:\n                raise ValueError('Historical F-53 figure numbers must match their respective chapters')\n"
+    },
+    {
+      "old": "                              for label, name, anchor in SET_LINKS]\n",
+      "new": "                              for label, name, anchor in SET_LINKS\n                              if not chapter_only or not anchor.endswith('-figure')]\n"
+    },
+    {
+      "old": "                raise ValueError('A07 requires its overview, four chapters, five figures, awards and references in order')\n",
+      "new": "                raise ValueError('A07 links do not match this version of the research diagram')\n"
+    },
+    {
+      "old": "",
+      "new": "        chapter_only = root == ROOT or (root/'provenance/platform-presentation.v317.json').is_file()\n"
+    },
+    {
+      "old": "                                                    set_line=set_line, porphyrin_line=porphyrin_line)\n",
+      "new": "                                                    set_line=set_line, porphyrin_line=porphyrin_line,\n                                                    chapter_only=chapter_only)\n"
+    },
+    {
+      "old": "",
+      "new": "import f53_set_chapter_links_publication as f53_set_chapter_links\n"
+    },
+    {
+      "old": "                 (a08_porphyrin_map, a08_porphyrin_map.V315_ADDITIONS))\n",
+      "new": "                 (a08_porphyrin_map, a08_porphyrin_map.V315_ADDITIONS),\n                 (f53_set_chapter_links, f53_set_chapter_links.V316_ADDITIONS))\n"
+    }
+  ]
+}
