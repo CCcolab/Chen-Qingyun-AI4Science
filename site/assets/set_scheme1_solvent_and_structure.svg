@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 740" id="set-s1-svg" width="1120" height="740" role="img" aria-labelledby="set-s1-title set-s1-desc">
   <title id="set-s1-title">碘还在苯环上，氟烷基接到了哪里？</title>
-  <desc id="set-s1-desc">第一板块主图：A 区展示 1984 年第 I 篇 Cl(CF2)4I（1a）与碘苯（芳环原连碘碳标 1）在铜粉存在下的两条溶剂路线：DMF 中得取代原碘位的 2a（77%），乙酸酐中除少量 2a（6.3%）外，主要得保留芳环 C–I 键的 1,3-间位与 1,4-对位混合物 3a（合计 20%），保碘环不画邻位。B 区沿 9 分至 11 分 30 秒线性保留时间轴，标出独立制备标准品 10b（间位 9′37″）、10c（对位 10′19″）、10a（邻位 11′21″）与样品 3a 双峰（9′33″、10′17″）的时间对应，并标注峰面积比 1.5∶1 及激光拉曼、1H/19F NMR 三种光谱复核。C 区单列 1985 年第 III 篇改用烯烃（作者摘要），对照乙酸酐等介质中的抑制与二烯丙基醚关环，以及 DMSO 中的碘苯捕获。</desc>
+  <desc id="set-s1-desc">第一板块主图：A 区展示 1984 年第 I 篇 Cl(CF2)4I（1a）与碘苯（芳环原连碘碳标 1）在铜粉存在下的两组独立实验条件（两组实验的溶剂、温度、铜量、时间和配比均有差异）：实验一 DMF 中得取代原碘位的 2a（77%），实验二乙酸酐中除少量 2a（6.3%）外，主要得保留芳环 C–I 键的 1,3-间位与 1,4-对位混合物 3a（合计 20%），保碘环不画邻位。B 区沿 9 分至 11 分 30 秒线性保留时间轴，标出独立制备标准品 10b（间位 9′37″）、10c（对位 10′19″）、10a（邻位 11′21″）与样品 3a 双峰（9′33″、10′17″）的时间对应，并标注峰面积比 1.5∶1 及激光拉曼、1H/19F NMR 三种光谱复核。C 区单列 1985 年第 III 篇改用烯烃（作者摘要），对照乙酸酐等介质中的抑制与二烯丙基醚关环，以及 DMSO 中的碘苯捕获。</desc>
 
   <defs>
     <style>
@@ -104,13 +104,19 @@
   <text class="body-b" x="155" y="324" text-anchor="middle">碘苯（原连碘碳标 1）</text>
   <text class="note" x="155" y="342" text-anchor="middle">另：DMSO 中 53% 属 1b，不计入 1a</text>
 
-  <!-- Branching trunk & two solid arrows -->
+  <!-- Branching trunk & two solid arrows (two distinct condition sets) -->
   <path d="M 272 234 L 296 234 L 296 164 L 444 164" fill="none" stroke="#176e62" stroke-width="2.3" marker-end="url(#s1-arr-teal)"/>
-  <text class="body-t" x="372" y="152" text-anchor="middle">Cu 粉，DMF</text>
+  <text class="body-t" x="372" y="152" text-anchor="middle" style="font-size:11.6px;">实验一：Cu 粉，DMF</text>
   <text class="note" x="372" y="182" text-anchor="middle">115–120 ℃</text>
 
+  <!-- Centered explicit callout between the two arrows -->
+  <rect x="304" y="198" width="142" height="58" rx="7" fill="#fffefa" stroke="#d9cbb3" stroke-width="1.1"/>
+  <text class="body-g" x="375" y="216" text-anchor="middle" style="font-size:11px;">两组独立条件</text>
+  <text class="note" x="375" y="233" text-anchor="middle" style="font-size:10.3px;">溶剂、温度、铜量、</text>
+  <text class="note" x="375" y="248" text-anchor="middle" style="font-size:10.3px;">时间和配比均有差异</text>
+
   <path d="M 296 234 L 296 290 L 444 290" fill="none" stroke="#aa7545" stroke-width="2.3" marker-end="url(#s1-arr-gold)"/>
-  <text class="body-g" x="372" y="278" text-anchor="middle">Cu 粉，乙酸酐</text>
+  <text class="body-g" x="372" y="278" text-anchor="middle" style="font-size:11.6px;">实验二：Cu 粉，乙酸酐</text>
   <text class="note" x="372" y="308" text-anchor="middle">110–115 ℃</text>
 
   <!-- UPPER ROUTE BOX: DMF -> 2a (77%) -->
