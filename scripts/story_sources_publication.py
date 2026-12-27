@@ -270,6 +270,7 @@ import chen_reagent_return_publication as chen_reagent_return
 import map_return_publication as map_return
 import a08_porphyrin_pages_publication as a08_porphyrin_pages
 import a08_porphyrin_evidence_publication as a08_porphyrin_evidence
+import a08_porphyrin_map_publication as a08_porphyrin_map
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -599,7 +600,8 @@ def _previous(root):
                  (chen_reagent_return, chen_reagent_return.V311_ADDITIONS),
                  (map_return, map_return.V312_ADDITIONS),
                  (a08_porphyrin_pages, a08_porphyrin_pages.V313_ADDITIONS),
-                 (a08_porphyrin_evidence, a08_porphyrin_evidence.V314_ADDITIONS))
+                 (a08_porphyrin_evidence, a08_porphyrin_evidence.V314_ADDITIONS),
+                 (a08_porphyrin_map, a08_porphyrin_map.V315_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

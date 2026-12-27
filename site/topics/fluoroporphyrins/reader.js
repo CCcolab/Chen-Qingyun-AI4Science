@@ -165,8 +165,8 @@ if (document.querySelector('.old-links')) {
   showReferences();
 })();
 
-// The old fragment now opens a separate file. Reuse the matching map entry
-// so that the homepage can restore its dialog, pan and focused link.
+// Reuse the preceding map view for direct chapter links and legacy overview
+// fragments redirected to a chapter. Independent visits use the normal links.
 document.addEventListener('click', event => {
   if (event.defaultPrevented || event.button || event.ctrlKey || event.metaKey ||
       event.altKey || event.shiftKey) return;
@@ -178,11 +178,14 @@ document.addEventListener('click', event => {
   const previous = nav.entries()[nav.currentEntry.index - 1];
   const view = previous?.getState()?.mapView;
   if (!previous?.url || !view?.href) return;
-  const origin = new URL(previous.url);
-  const expected = new URL(view.href, origin);
-  if (origin.pathname === link.pathname &&
-      expected.pathname === new URL('index.html', location.href).pathname &&
-      expected.hash === location.hash) {
+  const home = new URL(previous.url);
+  // GitHub Pages serves the same map at the project root and at index.html.
+  if (view.id !== 'case-porphyrin' || home.origin !== link.origin ||
+      (home.pathname !== link.pathname && home.pathname !== new URL('.', link.href).pathname)) return;
+  const expected = new URL(view.href, home);
+  const legacy = expected.pathname === new URL('index.html', location.href).pathname &&
+      expected.origin === location.origin && expected.hash === location.hash;
+  if (expected.href === location.href || legacy) {
     event.preventDefault();
     history.back();
   }

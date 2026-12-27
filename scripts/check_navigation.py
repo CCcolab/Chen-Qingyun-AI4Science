@@ -30,6 +30,24 @@ SET_LINKS = (
     ('合作研究与两次获奖', 'initiation', 'a07-awards'),
     ('参考资料', 'references', 'public-references'),
 )
+PORPHYRIN_TITLE = '氟烷基卟啉与晚年拓展'
+PORPHYRIN_DIRECTORY = 'topics/fluoroporphyrins/'
+PORPHYRIN_LINKS = (
+    ('直接氟烷基化与定点取代', 'modification', 'topic-fluoroporphyrins'),
+    ('图 1', 'modification', 'a08-sites'),
+    ('20π 非芳香异卟啉', 'isophlorin', 'a08-representative-study'),
+    ('图 2A', 'isophlorin', 'a08-copper-paths'),
+    ('图 2B', 'isophlorin', 'a08-saddle-evidence'),
+    ('侧链关环与骨架重构', 'expansion', 'a08-macrocycle-expansion'),
+    ('图 3A', 'expansion', 'a08-fusion'),
+    ('图 3B', 'expansion', 'a08-inner-bonds'),
+    ('物性、催化与学术传承', 'function-and-legacy', 'a08-function-and-legacy-chapter'),
+    ('图 4', 'function-and-legacy', 'a08-imine-selectivity'),
+    ('旋转晶体骨架', 'isophlorin', 'a08-crystal-view'),
+    ('参考资料', 'references', 'public-references'),
+)
+PORPHYRIN_PAGES = tuple(dict.fromkeys(f'{PORPHYRIN_DIRECTORY}{name}.html'
+                                    for _, name, _ in PORPHYRIN_LINKS))
 HOMEPAGE_MAJOR_ENTRIES = {
     'A06': ('topics/chen-reagent/index.html', 'a06-contributions'),
     'A08': ('topics/fluoroporphyrins/index.html', 'fluoroalkylporphyrins'),
@@ -163,7 +181,7 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, major_ent
             'directory_layout': 'consolidated-homepage-cards'}
 
 
-def inspect_home_diagram(site, science, registry, major_entries, *, set_line=True):
+def inspect_home_diagram(site, science, registry, major_entries, *, set_line=True, porphyrin_line=True):
     """Check the nine SVG links and former directory targets on the diagram-only homepage."""
     panel = one((n for n in science.nodes() if n.attrs.get('id') == 'lines-diagram-panel'),
                 'Research diagram panel')
@@ -249,6 +267,22 @@ def inspect_home_diagram(site, science, registry, major_entries, *, set_line=Tru
             chips = [a for a in children if 'material-link' in a.attrs.get('class', '').split()]
             if [(a.text(), a.attrs['href']) for a in chips] != list(materials.items()):
                 raise ValueError('Each of the six late-career research links must match its specific subject')
+            if porphyrin_line:
+                expected = [(label, f'{PORPHYRIN_DIRECTORY}{name}.html#{anchor}')
+                            for label, name, anchor in PORPHYRIN_LINKS]
+                expected.extend(materials.items())
+                expected.extend([('大須賀篤弘论文册', 'people/stories/index.html#stories-st23'),
+                                 ('表面活性剂访谈', 'people/stories/index.html#stories-st08')])
+                actual = []
+                for a in children:
+                    caption = one((n for n in a.nodes() if n.tag == 'text'), 'A08 visible link caption')
+                    if ('figure-link' in a.attrs.get('class', '').split()) != caption.text().startswith('图 '):
+                        raise ValueError('A08 figure labels must be independent figure links')
+                    actual.append((caption.text(), a.attrs['href']))
+                if (group.attrs.get('id') != 'case-porphyrin' or title.text() != PORPHYRIN_TITLE
+                        or actual != expected):
+                    raise ValueError('A08 requires four chapters, six figures, crystal, references, materials and stories')
+                routes.update(PORPHYRIN_PAGES)
             routes.add('achievements/index.html')
         if number == 'A09':
             routes = {'people/index.html', 'people/sources/index.html'}
@@ -302,6 +336,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
         # Historical reader-journey checks also inspect the earlier, linked group headings.
         use_topic_groups = (root/'provenance/platform-presentation.v123.json').is_file()
         set_line = root == ROOT or (root/'provenance/platform-presentation.v310.json').is_file()
+        porphyrin_line = root == ROOT or (root/'provenance/platform-presentation.v316.json').is_file()
         major_entries = (HOMEPAGE_MAJOR_ENTRIES
                          if (root/'provenance/platform-presentation.v126.json').is_file() else {})
 
@@ -339,6 +374,12 @@ def inspect_navigation(root: Path = ROOT) -> dict:
             for _, name, _ in SET_LINKS:
                 if owners.setdefault(f'{SET_DIRECTORY}{name}.html', 'A07') != 'A07':
                     raise ValueError('An A07 chapter belongs to another research line')
+        if porphyrin_line:
+            if owners.get(PORPHYRIN_DIRECTORY+'index.html') != 'A08':
+                raise ValueError('The fluoroporphyrin overview must remain registered to A08')
+            for name in PORPHYRIN_PAGES:
+                if owners.setdefault(name, 'A08') != 'A08':
+                    raise ValueError('An A08 chapter belongs to another research line')
         for name, owner in owners.items():
             def topic_check(name=name, owner=owner):
                 anchors = links(page(name))
@@ -355,9 +396,12 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                             any(destination(site, name, a) != ('index.html', 'case-activation') for a in indexes)):
                         raise ValueError('All A07 research-line returns must link to case-activation')
                     return {'achievement_line': owner, 'directory_links_checked': len(indexes)}
-                owner_name = labels.get(owner, LABELS[owner])
-                label = f'所属成果线 {owner}（{owner_name}）'
-                if (belonging.text() not in {label, f'所属成果线：{owner_name}'}
+                if porphyrin_line and owner == 'A08' and name.startswith(PORPHYRIN_DIRECTORY):
+                    valid_labels = {f'所属成果线：{PORPHYRIN_TITLE}'}
+                else:
+                    owner_name = labels.get(owner, LABELS[owner])
+                    valid_labels = {f'所属成果线 {owner}（{owner_name}）', f'所属成果线：{owner_name}'}
+                if (belonging.text() not in valid_labels
                         or destination(site, name, belonging) != ('index.html', 'line-'+owner.lower())):
                     raise ValueError('Topic ownership must match source registry '+owner)
                 index_label, index_target = '专题索引', (DIRECTORY, '')
@@ -404,7 +448,8 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                         raise ValueError(ident+' must remain inside the retained achievement-line preview')
                 if name == 'index.html' and 'home-research-lines' in science.attrs.get('class', '').split():
                     if diagram_only:
-                        return inspect_home_diagram(site, science, registry, major_entries, set_line=set_line)
+                        return inspect_home_diagram(site, science, registry, major_entries,
+                                                    set_line=set_line, porphyrin_line=porphyrin_line)
                     result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries,
                                                           label_location=result['label_location']))
                     return result
