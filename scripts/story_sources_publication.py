@@ -263,6 +263,7 @@ import f53_reading_publication as f53_reading
 import a07_set_pages_publication as a07_set_pages
 import a07_set_reading_publication as a07_set_reading
 import a07_set_evidence_publication as a07_set_evidence
+import a07_set_links_publication as a07_set_links
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -585,7 +586,8 @@ def _previous(root):
                  (f53_reading, f53_reading.V304_ADDITIONS),
                  (a07_set_pages, a07_set_pages.V305_ADDITIONS),
                  (a07_set_reading, a07_set_reading.V306_ADDITIONS),
-                 (a07_set_evidence, a07_set_evidence.V307_ADDITIONS))
+                 (a07_set_evidence, a07_set_evidence.V307_ADDITIONS),
+                 (a07_set_links, a07_set_links.V308_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
