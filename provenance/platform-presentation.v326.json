@@ -1,0 +1,562 @@
+{
+  "schema_version": "326.0",
+  "presentation_id": "PLATFORM-ACHIEVEMENT-EVIDENCE-LINKS-20261229-v326",
+  "publication_kind": "achievement_evidence_links",
+  "previous_presentation_commit": "518f13e6edc51d30290b247d1487a90f144fc344",
+  "changed_html_paths": [
+    "index.html",
+    "research/media/index.html",
+    "topics/chen-reagent/applications.html",
+    "topics/chen-reagent/index.html",
+    "topics/chen-reagent/mechanism.html",
+    "topics/chen-reagent/references.html",
+    "topics/chen-reagent/trifluoromethylation.html",
+    "topics/f53/design.html",
+    "topics/f53/legacy.html",
+    "topics/f53/references.html",
+    "topics/fluoroporphyrins/expansion.html",
+    "topics/fluoroporphyrins/modification.html",
+    "topics/fluoroporphyrins/references.html",
+    "topics/perfluorosulfonates/index.html",
+    "topics/single-electron-transfer/chlorides.html",
+    "topics/single-electron-transfer/index.html",
+    "topics/single-electron-transfer/references.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v325.json",
+    "sha256": "5d5adeefb655862ab37612e2887c33de31070f92df01f2d461b39fee329bbf55",
+    "presentation_id": "PLATFORM-OPEN-RESEARCH-FILES-20261228-v325"
+  },
+  "change_reason": "精简首页学术回顾提示，删除三列参考资料卡标题下和段落间的额外留白，校订 F-53、二氟卡宾与磺酸酯偶联史料，分列实验观察和机理解释。将 21 处专题链接直接指向章节，保留旧锚点。补充 Ni1b 的 CCDC 登记引文和公有领域 COD 7103484 原始坐标，标注氟仿高清原片规格。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "assets/literature/7103484.cif",
+      "sha256": "7466777e4589bd19f4a036371f98fed8ab201c2eb82943ed6fbdd38865419cf3",
+      "bytes": 35051
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "a3db74d7de301ba41cf0630b587750de1d6292c7e5fa1dbeab9c884ffe2357b2",
+      "old_bytes": 304871,
+      "new_sha256": "e28d3399e29fe0892ca129d743245d24d347facc4751a63f3e2d873c21731ee4",
+      "new_bytes": 304941,
+      "edits": [
+        {
+          "old_offset": 175942,
+          "replacement": 0
+        },
+        {
+          "old_offset": 178870,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/research/media/index.html",
+      "old_sha256": "49e0be6b7dca7b85feb9d3ade0299e2b0ec33c9c70c6dcc527b93264af6c8175",
+      "old_bytes": 20986,
+      "new_sha256": "7bda0da832a3b31ff37a920848a0da59f379a248f9b5605486803dcd03900992",
+      "new_bytes": 21009,
+      "edits": [
+        {
+          "old_offset": 5782,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/applications.html",
+      "old_sha256": "ad8806359f9a9a65e6a253eacc85b69d4298ddf5c0b79554de44359bc0567e3a",
+      "old_bytes": 72069,
+      "new_sha256": "b13cf930e7f7215f36f5898bf70c3c22c333446a71acecf9d860bb291e496e5e",
+      "new_bytes": 72081,
+      "edits": [
+        {
+          "old_offset": 61833,
+          "replacement": 3
+        },
+        {
+          "old_offset": 63519,
+          "replacement": 4
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/index.html",
+      "old_sha256": "c16cc19c8965d5c4cadd105f5dbaff6fe2960a625a5f9203269f1b141c9964fc",
+      "old_bytes": 31005,
+      "new_sha256": "f8bb35e1a430c43c5c6405c89c08f8a36e7a0e70a8d89e48c5208f04d5de0126",
+      "new_bytes": 31029,
+      "edits": [
+        {
+          "old_offset": 25515,
+          "replacement": 5
+        },
+        {
+          "old_offset": 29951,
+          "replacement": 6
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/mechanism.html",
+      "old_sha256": "6fa6ec03ee74016d22a678d739fddc83af61a72c7260c7e4278b64eee6a57dd8",
+      "old_bytes": 81021,
+      "new_sha256": "a01d9e59cc534b32ea0fadc01df204a961eda50224f6ea0bcd565725266aaf4c",
+      "new_bytes": 81905,
+      "edits": [
+        {
+          "old_offset": 59271,
+          "replacement": 7
+        },
+        {
+          "old_offset": 59910,
+          "replacement": 8
+        },
+        {
+          "old_offset": 62192,
+          "replacement": 9
+        },
+        {
+          "old_offset": 73574,
+          "replacement": 10
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/references.html",
+      "old_sha256": "4fb9acd54520a712c6e38c403e54818e5fd121c2aac7d3915723025b11d467a4",
+      "old_bytes": 58125,
+      "new_sha256": "8e05340de7574837654b40125d1b1957d0384a80a0e38eff15c8d058b4bb9d84",
+      "new_bytes": 59078,
+      "edits": [
+        {
+          "old_offset": 164,
+          "replacement": 11
+        },
+        {
+          "old_offset": 1288,
+          "replacement": 12
+        },
+        {
+          "old_offset": 24604,
+          "replacement": 13
+        },
+        {
+          "old_offset": 40398,
+          "replacement": 14
+        },
+        {
+          "old_offset": 57433,
+          "replacement": 15
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/trifluoromethylation.html",
+      "old_sha256": "a53ef676622570685b120eaf50f813ce79a9aed1c6c9a9d5b7994f109cd600ff",
+      "old_bytes": 124049,
+      "new_sha256": "b94ea1bb76710bf36b907d7017e595718aefe73c9f96b3347c2c7abca1e04daf",
+      "new_bytes": 124258,
+      "edits": [
+        {
+          "old_offset": 49720,
+          "replacement": 16
+        },
+        {
+          "old_offset": 83747,
+          "replacement": 17
+        },
+        {
+          "old_offset": 88844,
+          "replacement": 18
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/design.html",
+      "old_sha256": "4b60576f9929467418c8c57b2b7f461624dfd5c0b713d0a0fdb8a7e73b9d91f1",
+      "old_bytes": 18041,
+      "new_sha256": "ac21fb8e91feacf39afe9100aa8f2ce3f3647dab2a0214f179283c37b5195122",
+      "new_bytes": 18192,
+      "edits": [
+        {
+          "old_offset": 3883,
+          "replacement": 19
+        },
+        {
+          "old_offset": 9730,
+          "replacement": 20
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/legacy.html",
+      "old_sha256": "211b0030b85fe87a20b35b99497db75d5624ba6004790a9b1fae601dcfdb3b78",
+      "old_bytes": 20561,
+      "new_sha256": "a3a167ce3fcf1454e1a90eed2bb68d0f39178ff6a025c502480f6e28349b7853",
+      "new_bytes": 21363,
+      "edits": [
+        {
+          "old_offset": 4023,
+          "replacement": 21
+        },
+        {
+          "old_offset": 6207,
+          "replacement": 22
+        },
+        {
+          "old_offset": 10710,
+          "replacement": 23
+        },
+        {
+          "old_offset": 15429,
+          "replacement": 24
+        },
+        {
+          "old_offset": 17080,
+          "replacement": 25
+        }
+      ]
+    },
+    {
+      "path": "site/topics/f53/references.html",
+      "old_sha256": "e0255c728151b0dcf69fa4dbd5f8a7910f8414cc0f49fc5f541bbd55537a5ade",
+      "old_bytes": 55826,
+      "new_sha256": "4cda07d2272d66a049b877d63b4982b5426085f11573d6e4c35101ac1c05a06a",
+      "new_bytes": 56467,
+      "edits": [
+        {
+          "old_offset": 24777,
+          "replacement": 26
+        },
+        {
+          "old_offset": 34254,
+          "replacement": 27
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoroporphyrins/expansion.html",
+      "old_sha256": "f5520ca50ad069bf254b377bdc5df2df247bec30ceee9634a67d3ad91283e330",
+      "old_bytes": 25625,
+      "new_sha256": "5ef074186683be21b7fa8cae69613ddbe5a8cac43c954f0f8896b305128b54d0",
+      "new_bytes": 25956,
+      "edits": [
+        {
+          "old_offset": 7117,
+          "replacement": 28
+        },
+        {
+          "old_offset": 9561,
+          "replacement": 29
+        },
+        {
+          "old_offset": 12769,
+          "replacement": 30
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoroporphyrins/modification.html",
+      "old_sha256": "c604d3b99310e2252799188ed746cc01eb28667cacc2f3c022d6ccee504e351d",
+      "old_bytes": 15141,
+      "new_sha256": "f421cb808042baeb2fa6572febb899e6f9d61e6c96db1a7b2ccfd478a0d73373",
+      "new_bytes": 15288,
+      "edits": [
+        {
+          "old_offset": 3344,
+          "replacement": 31
+        },
+        {
+          "old_offset": 9244,
+          "replacement": 32
+        }
+      ]
+    },
+    {
+      "path": "site/topics/fluoroporphyrins/references.html",
+      "old_sha256": "36de58e14996b1c21949f7f19a531743d22160cd715225c2ede53d7008b71370",
+      "old_bytes": 55146,
+      "new_sha256": "38992f5342e27adde8859b22f36f76ce91764682af37c4fcce402a03220423c5",
+      "new_bytes": 55943,
+      "edits": [
+        {
+          "old_offset": 31066,
+          "replacement": 33
+        }
+      ]
+    },
+    {
+      "path": "site/topics/perfluorosulfonates/index.html",
+      "old_sha256": "5866ea82413e232fe8b65b2f99dd24bf3664a08d51db52e0da0407068c7d579f",
+      "old_bytes": 21037,
+      "new_sha256": "33dbe1c95ad7e7a984d877df0efcbe376c6911513082ea6c7c91ff572c36f144",
+      "new_bytes": 21514,
+      "edits": [
+        {
+          "old_offset": 12322,
+          "replacement": 34
+        },
+        {
+          "old_offset": 14369,
+          "replacement": 35
+        },
+        {
+          "old_offset": 15492,
+          "replacement": 36
+        }
+      ]
+    },
+    {
+      "path": "site/topics/single-electron-transfer/chlorides.html",
+      "old_sha256": "46400933fa8e8b59aa7d3b41dadd3a64a1c4cca61c4266a72ae95f24a8449f69",
+      "old_bytes": 30708,
+      "new_sha256": "4ad38b0ced4966f880cf72b951111242c10f14ed62f0d5d86742fb200615f955",
+      "new_bytes": 30739,
+      "edits": [
+        {
+          "old_offset": 15751,
+          "replacement": 37
+        },
+        {
+          "old_offset": 24361,
+          "replacement": 38
+        },
+        {
+          "old_offset": 28550,
+          "replacement": 39
+        }
+      ]
+    },
+    {
+      "path": "site/topics/single-electron-transfer/index.html",
+      "old_sha256": "23229ed047f07b5204d7671c036a5960aa900792619660b58479da2dadd3c5d4",
+      "old_bytes": 27156,
+      "new_sha256": "0a1b936d4a75dfb86bf3426b3ff3642ddf224769e7e725ef92e6d5826f9edb24",
+      "new_bytes": 27160,
+      "edits": [
+        {
+          "old_offset": 26161,
+          "replacement": 40
+        }
+      ]
+    },
+    {
+      "path": "site/topics/single-electron-transfer/references.html",
+      "old_sha256": "f72165c9bf11da24cf90bd54d4669e61dffb1c8f3eb54bf94ca2d501c8d81051",
+      "old_bytes": 69403,
+      "new_sha256": "59ccdbbd3c3c3953a909bee81593370dae154f3d744204dfb21a67b164616a21",
+      "new_bytes": 69430,
+      "edits": [
+        {
+          "old_offset": 42071,
+          "replacement": 41
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "1b218a227ba3504cb3fa0120f967cd759351b3cf62cddeb5d79751a605eeb575",
+      "old_bytes": 46903,
+      "new_sha256": "d400c74e749689293157d7d51c3c8d5174d0f214d7855fda67b2a577963e9d5a",
+      "new_bytes": 47069,
+      "edits": [
+        {
+          "old_offset": 17633,
+          "replacement": 42
+        },
+        {
+          "old_offset": 41845,
+          "replacement": 43
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": ".home-reference-grid>.home-line-card>h3,\n.home-reference-grid>.home-line-card>h3~p{margin-block:0}\n.home-reference-grid .home-line-links{gap:0 .75rem}\n"
+    },
+    {
+      "old": "          <p>可直接阅读摘要。暂未核实可直接打开的全文。</p>\n",
+      "new": ""
+    },
+    {
+      "old": "    <div class=\"tools\"><a href=\"#text-chen\">阅读讲稿</a><a href=\"chen-fluoroform-hd.mp4\">高清原片</a><a href=\"../../topics/chen-reagent/index.html#a06-scheme1\">反应图解</a><a href=\"../../topics/chen-reagent/index.html#a06-scheme2\">影响年表</a></div>\n",
+      "new": "    <div class=\"tools\"><a href=\"#text-chen\">阅读讲稿</a><a href=\"chen-fluoroform-hd.mp4\">高清原片（1080p，约 39 MB）</a><a href=\"../../topics/chen-reagent/index.html#a06-scheme1\">反应图解</a><a href=\"../../topics/chen-reagent/index.html#a06-scheme2\">影响年表</a></div>\n"
+    },
+    {
+      "old": "  <p>2005 年，刘超与陈庆云通过改变卟啉外围溴原子的位置和数目，控制三氟甲基的取代位置和数目。在钯催化下，陈试剂与碘化亚铜参与偶联，把四溴代铜卟啉上 2、3、12、13 位的四个溴都换成了三氟甲基。以八溴代卟啉为原料，他们还制得了八取代物。<a href=\"../fluoroporphyrins/index.html#record-porphyrin-collaboration\">卟啉研究的合作经过</a></p>\n",
+      "new": "  <p>2005 年，刘超与陈庆云通过改变卟啉外围溴原子的位置和数目，控制三氟甲基的取代位置和数目。在钯催化下，陈试剂与碘化亚铜参与偶联，把四溴代铜卟啉上 2、3、12、13 位的四个溴都换成了三氟甲基。以八溴代卟啉为原料，他们还制得了八取代物。<a href=\"../fluoroporphyrins/modification.html#record-porphyrin-collaboration\">卟啉研究的合作经过</a></p>\n"
+    },
+    {
+      "old": "  <p>两年后，刘超、沈冬梅与陈庆云以这种四取代铜卟啉为原料，经锌还原，分离出无中心金属的 <a href=\"../fluoroporphyrins/index.html#a08-isophlorin\">20π 非芳香异卟啉</a>，收率 <strong>82%</strong>，并测定了单晶结构。2005 年的产物 Cu7 在 2007 年论文中编号为 Cu1。<a href=\"references.html#ref-a06-isophlorin2007\">2007 年原作与补充材料 S2</a></p>\n",
+      "new": "  <p>两年后，刘超、沈冬梅与陈庆云以这种四取代铜卟啉为原料，经锌还原，分离出无中心金属的 <a href=\"../fluoroporphyrins/isophlorin.html#a08-isophlorin\">20π 非芳香异卟啉</a>，收率 <strong>82%</strong>，并测定了单晶结构。2005 年的产物 Cu7 在 2007 年论文中编号为 Cu1。<a href=\"references.html#ref-a06-isophlorin2007\">2007 年原作与补充材料 S2</a></p>\n"
+    },
+    {
+      "old": "  <p class=\"cq-achievement-lede\">发现的线索可以追溯到<a href=\"../f53/index.html#a04-science\">铬雾抑制剂 F-53 的研制</a>。陈庆云和合作者利用当时积累的含氟原料研究<a href=\"../perfluorosulfonates/index.html#a06-deep-reading\">磺酸酯的 S–O 与 C–O 断键</a>，进而寻找<a href=\"mechanism.html#a06-evolution\">二氟卡宾前体</a>。陈庆云与吴生文发现，氟磺酰基二氟乙酸甲酯（<span class=\"a06-formula\">FSO₂CF₂CO₂Me</span>，MFSDA）与某些亲核试剂反应时，会生成副产物<a href=\"references.html#ref-cq-r05\">氟仿（CF₃H）</a>。</p>\n",
+      "new": "  <p class=\"cq-achievement-lede\">发现的线索可以追溯到<a href=\"../f53/legacy.html#a04-science\">铬雾抑制剂 F-53 的研制</a>。陈庆云和合作者利用当时积累的含氟原料研究<a href=\"../perfluorosulfonates/index.html#a06-deep-reading\">磺酸酯的 S–O 与 C–O 断键</a>，进而寻找<a href=\"mechanism.html#a06-evolution\">二氟卡宾前体</a>。陈庆云与吴生文发现，氟磺酰基二氟乙酸甲酯（<span class=\"a06-formula\">FSO₂CF₂CO₂Me</span>，MFSDA）与某些亲核试剂反应时，会生成副产物<a href=\"references.html#ref-cq-r05\">氟仿（CF₃H）</a>。</p>\n"
+    },
+    {
+      "old": "      <div class=\"film-links\"><span>AI 讲解 · 02:20</span><a href=\"../../research/media/index.html#chen\">分段播放与出处</a><a href=\"../../research/media/index.html#text-chen\">阅读讲稿</a><a href=\"../../research/media/chen-fluoroform-hd.mp4\">高清原片</a></div>\n",
+      "new": "      <div class=\"film-links\"><span>AI 讲解 · 02:20</span><a href=\"../../research/media/index.html#chen\">分段播放与出处</a><a href=\"../../research/media/index.html#text-chen\">阅读讲稿</a><a href=\"../../research/media/chen-fluoroform-hd.mp4\">高清原片（1080p，约 39 MB）</a></div>\n"
+    },
+    {
+      "old": "    <figcaption><strong>图 6　陈试剂及其衍生物的反应拓展与机理探索</strong>　<a href=\"#chen-reagent-family\">A 含氟片段</a> · <a href=\"#a06-alkene-pair\">B 同一烯烃的两条路线</a> · <a href=\"#a06-copper-mechanism\">C 机理证据</a> · <a href=\"trifluoromethylation.html#a06-scheme1\">回看图 1</a></figcaption>\n",
+      "new": "    <figcaption><strong>图 6　陈试剂及其衍生物的反应拓展与机理探索</strong>　<a href=\"#chen-reagent-family\">A 含氟片段</a> · <a href=\"#a06-alkene-pair\">B 同一烯烃的两条路线</a> · <a href=\"#a06-copper-mechanism\">C 机理证据</a>。1989 年的捕获实验未检出相应的环丙烷。2016、2018 年的氟谱为不同体系中的含铜物种提供了线索。<a href=\"#a06-dft-path\">2024 年机理计算</a>比较了形成 CuCF₃ 的几条路径。<a href=\"trifluoromethylation.html#a06-scheme1\">回看图 1</a></figcaption>\n"
+    },
+    {
+      "old": "  <p>研制 <a href=\"../f53/index.html#a04-science\">F-53</a> 时积累的含氟原料，让陈庆云和合作者得以进一步研究磺酸酯中的化学键怎样断裂。1985 年，陈庆云与朱士正把二氟甲磺酸（HCF₂SO₃H）与五氧化二磷混合，在室温下反应 4 小时，得到二氟甲磺酸二氟甲酯（HCF₂SO₃CF₂H），同时观察到二氧化硫逸出。<a href=\"references.html#ref-a06-acid1985\">原刊第 548 页表 1</a>以二氟甲磺酸计，转化率为 <strong>65%</strong>，酯的产率为 <strong>12%</strong>。</p>\n  <p>新生成的酯比起始酸多了一个 –CF₂– 单元。作者提出，反应中产生的二氟卡宾（:CF₂）可以插入酸的 O–H 键，形成这个酯。<a href=\"references.html#ref-a06-sioc-biography\">上海有机所的生平介绍</a>记载，陈庆云团队首次发现二氟卡宾可以在强酸性介质中产生。研究组还发展了适用于中性和碱性条件的前体，先后合成和发现了 14 种二氟卡宾新前体。</p>\n",
+      "new": "  <p>研制 <a href=\"../f53/legacy.html#a04-science\">F-53</a> 时积累的含氟原料，让陈庆云和合作者得以进一步研究磺酸酯中的化学键怎样断裂。1985 年，陈庆云与朱士正把二氟甲磺酸（HCF₂SO₃H）与五氧化二磷混合，在室温下反应 4 小时，得到二氟甲磺酸二氟甲酯（HCF₂SO₃CF₂H），同时观察到二氧化硫逸出。<a href=\"references.html#ref-a06-acid1985\">原刊第 548 页表 1</a>以二氟甲磺酸计，转化率为 <strong>65%</strong>，酯的产率为 <strong>12%</strong>。</p>\n  <p>新生成的酯比起始酸多了一个 –CF₂– 单元。作者由产物的结构推测，反应中生成的二氟卡宾（:CF₂）插入了酸的 O–H 键。</p>\n  <p id=\"a06-precursor-counts\"><a href=\"references.html#ref-a06-sioc-biography\">上海有机所的生平介绍</a>将强酸性介质中产生二氟卡宾的发现记为陈庆云团队的首创，并记载研究组先后合成和发现了 <strong>14 种</strong>二氟卡宾新前体，涉及酸性、中性和碱性条件。<a href=\"references.html#ref-a06-nsr2017\">2017 年综述第 305 页</a>从原料来源统计，列出以四氟乙烷‑β‑磺内酯为起点的 <strong>18 种</strong>二氟卡宾前体。两处资料的统计范围不同。</p>\n"
+    },
+    {
+      "old": "  <p id=\"carbene-precursors\">谢奇强与胡金波在<a href=\"../../achievements/citations/international/index.html#xie-hu-2024\">2024 年综述图 1</a>中并列甲酯、游离酸和三甲基硅酯 TFDA。图中甲酯对应上述 1987 年的研究。1989 年陈庆云、吴生文用<a href=\"references.html#ref-a06-free-acid1989\">游离酸 FSO₂CF₂CO₂H 制备二氟甲基醚</a>，催化剂为硫酸钠（Na₂SO₄）或碘化亚铜（CuI）。同年两人还报道了<a href=\"trifluoromethylation.html#a06-precursor-methods\">甲酯用于有机卤化物的三氟甲基化</a>。<a href=\"references.html#ref-a06-xie2024\">综述与引文出处</a> · <a href=\"references.html#ref-a06-cas-memorial\">中国科学院纪念资料中的甲酯应用</a></p>\n",
+      "new": "  <p id=\"carbene-precursors\">谢奇强与胡金波在<a href=\"../../achievements/citations/international/index.html#xie-hu-2024\">2024 年综述图 1</a>中并列甲酯、游离酸和三甲基硅酯 TFDA。图中甲酯对应上述 1987 年的研究。<a href=\"references.html#ref-a06-xie2024\">综述与引文出处</a></p>\n  <p><strong>1989 年的三篇论文，分别引入了什么基团？</strong> 陈庆云与吴生文用游离酸 FSO₂CF₂CO₂H 制备<a href=\"references.html#ref-a06-free-acid1989\">二氟甲基醚（R–OCF₂H）</a>，催化剂为硫酸钠（Na₂SO₄）或碘化亚铜（CuI）。另一篇论文报道用同一种酸制备<a href=\"references.html#ref-a06-difluoromethyl-esters1989\">二氟甲酯（R–CO₂CF₂H）</a>。这两类产物都在氧上接入了 –CF₂H。两人同年又报道<a href=\"trifluoromethylation.html#a06-precursor-methods\">甲酯用于有机卤化物的三氟甲基化</a>，在碘苯的例子里，–CF₃ 直接连到芳环碳上。<a href=\"references.html#ref-cq-r05\">甲酯原作</a> · <a href=\"references.html#ref-a06-cas-memorial\">中国科学院纪念资料中的甲酯应用</a></p>\n"
+    },
+    {
+      "old": "  <p class=\"a06-support\">两项研究的实验条件不同。1991 年的抑制现象据论文摘要和<a href=\"references.html#ref-a06-xie2020\">谢奇强、胡金波综述</a>作定性比较。另见<a href=\"../single-electron-transfer/index.html#a07-initiation-systems\">不同引发体系的比较</a>。</p>\n",
+      "new": "  <p class=\"a06-support\">两项研究的实验条件不同。1991 年的抑制现象据论文摘要和<a href=\"references.html#ref-a06-xie2020\">谢奇强、胡金波综述</a>作定性比较。另见<a href=\"../single-electron-transfer/initiation.html#a07-initiation-systems\">不同引发体系的比较</a>。</p>\n"
+    },
+    {
+      "old": "  <meta name=\"description\" content=\"收录专题引用的 74 条资料，包括原始论文、补充谱图、独立复核记录、专利和史料。涉及多个板块的资料在总数中只计一次。\">\n",
+      "new": "  <meta name=\"description\" content=\"收录专题引用的 75 条资料，包括原始论文、补充谱图、独立复核记录、专利和史料。涉及多个板块的资料在总数中只计一次。\">\n"
+    },
+    {
+      "old": "    <p class=\"archive-intro\">收录专题引用的 74 条资料，包括原始论文、补充谱图、独立复核记录、专利和史料。涉及多个板块的资料在总数中只计一次。</p>\n",
+      "new": "    <p class=\"archive-intro\">收录专题引用的 75 条资料，包括原始论文、补充谱图、独立复核记录、专利和史料。涉及多个板块的资料在总数中只计一次。</p>\n"
+    },
+    {
+      "old": "    <li id=\"ref-a06-nsr2017\" data-chapters=\"trifluoromethylation\">Qinghe Liu、Chuanfa Ni、Jinbo Hu。<a href=\"https://academic.oup.com/nsr/article/4/3/303/3888637\">China’s flourishing synthetic organofluorine chemistry</a>。《National Science Review》，2017，4(3)，303–325。第 306–307 页用 <span lang=\"en\">Chen’s reagent</span> 介绍甲酯，图式 7 第 1 式示例见<a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923576712142943.pdf#page=5\">上海有机所存档 PDF 第 5 页</a>。DOI 10.1093/nsr/nwx058。</li>\n",
+      "new": "    <li id=\"ref-a06-nsr2017\" data-chapters=\"trifluoromethylation mechanism\">Qinghe Liu、Chuanfa Ni、Jinbo Hu。<a href=\"https://academic.oup.com/nsr/article/4/3/303/3888637\">China’s flourishing synthetic organofluorine chemistry</a>。《National Science Review》，2017，4(3)，303–325。<a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923576712142943.pdf#page=3\">第 305 页</a>统计了陈庆云等以四氟乙烷‑β‑磺内酯为起点报道的 18 种二氟卡宾前体。<a href=\"mechanism.html#a06-precursor-counts\">对读上海有机所记载的 14 种新前体</a>。第 306–307 页用 <span lang=\"en\">Chen’s reagent</span> 介绍甲酯，图式 7 第 1 式示例见<a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923576712142943.pdf#page=5\">上海有机所存档 PDF 第 5 页</a>。DOI 10.1093/nsr/nwx058。</li>\n"
+    },
+    {
+      "old": "    <li id=\"ref-a06-free-acid1989\" data-chapters=\"mechanism\">Qing-Yun Chen、Sheng-Wen Wu。<a href=\"https://www.sciencedirect.com/science/article/pii/S0022113900828080\">以氟磺酰基二氟乙酸为二氟卡宾前体合成二氟甲基醚</a>。Journal of Fluorine Chemistry，1989，44(3)，433–440。<a href=\"https://doi.org/10.1016/S0022-1139(00)82808-0\">DOI 10.1016/S0022-1139(00)82808-0</a>。原料为游离酸，同年甲酯的三氟甲基化见<a href=\"#ref-cq-r05\">另一篇原作</a>。<a href=\"mechanism.html#carbene-precursors\">对照三种前体</a></li>\n",
+      "new": "    <li id=\"ref-a06-free-acid1989\" data-chapters=\"mechanism\">Qing-Yun Chen、Sheng-Wen Wu。<a href=\"https://www.sciencedirect.com/science/article/pii/S0022113900828080\">以氟磺酰基二氟乙酸为二氟卡宾前体合成二氟甲基醚</a>。Journal of Fluorine Chemistry，1989，44(3)，433–440。<a href=\"https://doi.org/10.1016/S0022-1139(00)82808-0\">DOI 10.1016/S0022-1139(00)82808-0</a>。另见<a href=\"#ref-a06-difluoromethyl-esters1989\">同一游离酸制备二氟甲酯</a>，同年甲酯的三氟甲基化见<a href=\"#ref-cq-r05\">另一篇原作</a>。<a href=\"mechanism.html#carbene-precursors\">对照三种前体</a></li>\n"
+    },
+    {
+      "old": "",
+      "new": "    <li id=\"ref-a06-difluoromethyl-esters1989\" data-chapters=\"mechanism\">陈庆云、吴生文。以氟磺酰基二氟乙酸为二氟卡宾前体合成二氟甲酯（全氟和多氟烷基磺酸研究第 21 报）。<em>J. Org. Chem.</em>，1989，54(13)，3023–3027。<a href=\"https://doi.org/10.1021/jo00274a012\">原刊 DOI 10.1021/jo00274a012（可能需要验证或订阅）</a> · <a href=\"https://api.crossref.org/works/10.1021/jo00274a012\">Crossref 题录（JSON）</a> · <a href=\"mechanism.html#carbene-precursors\">对照醚、酯和芳环上的含氟基团</a></li>\n"
+    },
+    {
+      "old": "    <figcaption><strong>图 1　陈试剂的反应实例与机理对照。</strong> 上部并列 1989 年反应实例、原作者假说和 2024 年计算路径，下部对照甲酯光反应、硅酯、相关盐与游离酸的用途。<a href=\"references.html#ref-cq-r05\">1989 年原作</a> · <a href=\"references.html#ref-cq-r21\">2024 年理论研究</a> · <a href=\"mechanism.html#chen-reagent-family\">同源试剂的不同用途</a> · <a href=\"mechanism.html#a06-scheme6\">图 6　反应拓展与机理</a></figcaption>\n",
+      "new": "    <figcaption><strong>图 1　陈试剂的反应实例与机理对照。</strong> <a href=\"references.html#ref-cq-r05\">1989 年实验</a>中，对氯碘苯换碘、留氯，分离收率为 78%（按甲酯计）。原作者提出二氟卡宾先与氟离子结合。<a href=\"references.html#ref-cq-r21\">2024 年机理计算</a>支持先形成二氟卡宾亚铜、再取得氟的路径，计算止于 CuCF₃ 的形成。<a href=\"mechanism.html#chen-reagent-family\">同源试剂的不同用途</a> · <a href=\"mechanism.html#a06-scheme6\">图 6　反应拓展与机理</a></figcaption>\n"
+    },
+    {
+      "old": "    <figcaption><strong>图 3　二碘烯烃的选择性取代与构型鉴定。</strong> A 中的两组实验分别从同一底物出发。B 中，4a 还原为 (<i>Z</i>)-5a 后，苯基与三氟甲基仍在双键同侧。<a href=\"references.html#ref-diiodo-1998\">1998 年原作与补充谱图</a> · <a href=\"#diiodoalkenes-fluorine-nmr\">对照 4a 和 7a 的氟谱</a></figcaption>\n",
+      "new": "    <figcaption><strong>图 3　二碘烯烃的选择性取代与构型鉴定。</strong> A 区两组实验分别从同一底物出发。B 区两组耦合常数都测自去碘产物。(<i>Z</i>)-5a 的顺式烯氢为 12.3 Hz，(<i>E</i>)-5a 的反式烯氢为 16.1 Hz。作者依据只生成 (<i>Z</i>)-5a 的那组还原实验，推断前体 4a 为 <i>E</i> 式。<a href=\"references.html#ref-diiodo-1998\">1998 年原作与补充谱图</a> · <a href=\"#diiodoalkenes-fluorine-nmr\">对照 4a 和 7a 的氟谱</a></figcaption>\n"
+    },
+    {
+      "old": "  <p class=\"a06-support\">胡金波在<a href=\"references.html#ref-a06-hu-editorial2020\">《中国化学》导读</a>中用“任务带学科”概括陈庆云团队从 F-53 研制走向基础研究的经历。另见<a href=\"../single-electron-transfer/index.html#a07-initiation-systems\">单电子转移反应专题</a>中低价金属、过渡金属配合物等引发体系的比较。</p>\n",
+      "new": "  <p class=\"a06-support\">胡金波在<a href=\"references.html#ref-a06-hu-editorial2020\">《中国化学》导读</a>中用“任务带学科”概括陈庆云团队从 F-53 研制走向基础研究的经历。另见<a href=\"../single-electron-transfer/initiation.html#a07-initiation-systems\">单电子转移反应专题</a>中低价金属、过渡金属配合物等引发体系的比较。</p>\n"
+    },
+    {
+      "old": "    <p>进口抑雾剂的制备涉及专门的电解氟化设备。陈庆云带领研究组探索五条路线，选择从四氟乙烯和三氧化硫制得四氟乙烷-β-磺内酯，再开环接入另一分子四氟乙烯，得到一端连碘、另一端带磺酰氟的四碳中间体 <span class=\"a04-formula\">ICF₂CF₂OCF₂CF₂SO₂F</span>。醚氧在这一步已经进入了链中。<a href=\"references.html#a04-book-design\">研制回忆</a> · <a href=\"references.html#a04-source-chem2024\">《Chem》路线图</a></p>\n",
+      "new": "    <p>进口抑雾剂的制备涉及专门的电解氟化设备。陈庆云带领研究组探索了五条路线。他们先用四氟乙烯和三氧化硫制得四氟乙烷-β-磺内酯。在氟化钾参与下，磺内酯开环，接入另一分子四氟乙烯。<a href=\"references.html#a04-source-1979-p315\">一氯化碘（ICl）</a>提供了链端的碘，所得四碳中间体为 <span class=\"a04-formula\">ICF₂CF₂OCF₂CF₂SO₂F</span>。醚氧在这一步已经进入了链中。<a href=\"references.html#a04-book-design\">研制回忆</a> · <a href=\"references.html#a04-source-chem2024\">《Chem》路线图</a></p>\n"
+    },
+    {
+      "old": "    <p>1979 年，上海有机所全氟磺酸组在《化学学报》发表论文。<a href=\"references.html#a04-source-1979-p315\">第 316 页表 1</a>列出四氟乙烯、三氟氯乙烯、六氟丙烯、偏氟乙烯和 1,2-二氯二氟乙烯五种烯烃，配合氯气、溴或一氯化碘，共 11 组实验。其中，四氟乙烯与一氯化碘参与的一组制得四碳含醚中间体，按卤素计产率为 60.0%。</p>\n",
+      "new": "    <p>1979 年，上海有机所全氟磺酸组在《化学学报》发表论文。<a href=\"references.html#a04-source-1979-p315\">第 316 页表 1</a>列出四氟乙烯、三氟氯乙烯、六氟丙烯、偏氟乙烯和 1,2-二氯二氟乙烯五种烯烃，配合氯气、溴或一氯化碘，共 11 组实验。表中第 3 行记载，四氟乙烯与一氯化碘参与反应，四碳含醚中间体的产率按卤素计为 60.0%。表下注明，常压下的产率为 37%。</p>\n"
+    },
+    {
+      "old": "    <p>研制 <span class=\"product-code\">F-53</span> 时，研究组用四氟乙烷-β-磺内酯合成含醚中间体。此后，同一种原料又用于研究二氟卡宾前体和三氟甲基化试剂。<a href=\"../chen-reagent/index.html#a06-evolution\">从磺酸酯断键到二氟卡宾前体</a></p>\n",
+      "new": "    <p>研制 <span class=\"product-code\">F-53</span> 时，研究组用四氟乙烷-β-磺内酯合成含醚中间体。此后，同一种原料又用于研究二氟卡宾前体和三氟甲基化试剂。<a href=\"../chen-reagent/mechanism.html#a06-evolution\">从磺酸酯断键到二氟卡宾前体</a></p>\n"
+    },
+    {
+      "old": "    <p><strong>二氟卡宾与三氟甲基化。</strong> 2017 年《National Science Review》综述统计，陈庆云等自 20 世纪 80 年代起，利用四氟乙烷-β-磺内酯共报道了 18 种二氟卡宾前体。氟磺酰基二氟乙酸 <span class=\"a04-formula\">FSO₂CF₂CO₂H</span> 是首个被报道能在酸性条件下产生二氟卡宾的前体。1989 年，陈庆云与吴生文报道了甲酯 MFSDA 的铜催化三氟甲基化用途，该甲酯后来被称为“陈试剂”。<a href=\"references.html#a04-source-nsr-2017\">前体统计与酸性生成出处</a> · <a href=\"../chen-reagent/index.html#ref-cq-r05\">1989年论文题录</a></p>\n    <details class=\"a04-audit-note\">\n      <summary>文献中的 14 种和 18 种各指什么？</summary>\n      <p><a href=\"references.html#a04-source-chem2024\">上海应用技术大学刊载的中文回顾</a>写的是陈庆云课题组开发了 14 种新的二氟卡宾前体。<a href=\"references.html#a04-source-nsr-2017\">2017 年综述</a>按利用四氟乙烷-β-磺内酯报道的前体统计为 18 种。</p>\n    </details>\n    <p><strong>同期的磺酸酯偶联研究。</strong> 陈庆云与杨震宇于1986年报道氟烷基磺酸苯酯与炔、烯的钯催化偶联。陈庆云、何亚波和杨震宇随后报道了有机锡试剂的偶联，陈庆云与何亚波于1990年进一步报道有机锌、锡、铝试剂的适用范围。目前所查资料可以确认反应所用的磺酸酯类型，样品来源是否直接关联 <span class=\"product-code\">F-53</span> 试制仍待核实。<a href=\"references.html#a04-source-pd-coupling\">偶联原作</a></p>\n",
+      "new": "    <p><strong>酸性条件下的二氟卡宾。</strong> 1985 年，陈庆云与朱士正把二氟甲磺酸（HCF₂SO₃H）与五氧化二磷混合，得到了<a href=\"../chen-reagent/references.html#ref-a06-acid1985\">二氟甲磺酸二氟甲酯（HCF₂SO₃CF₂H）</a>。酯比起始酸多出的一个 –CF₂– 从哪里来？两人提出，强酸性介质中可能生成二氟卡宾（:CF₂），随后插入酸的 O–H 键。</p>\n    <p><strong>游离酸与甲酯各有什么用途？</strong> 1989 年，陈庆云与吴生文以氟磺酰基二氟乙酸（FSO₂CF₂CO₂H）为二氟卡宾前体，分别合成了<a href=\"../chen-reagent/references.html#ref-a06-free-acid1989\">二氟甲基醚（ROCF₂H）</a>和<a href=\"../chen-reagent/references.html#ref-a06-difluoromethyl-esters1989\">羧酸二氟甲酯（RCO₂CF₂H）</a>。同年，两人用相应的甲酯（FSO₂CF₂CO₂Me，MFSDA）在铜催化下将有机卤化物三氟甲基化。这种甲酯后来被称为“陈试剂”。<a href=\"../chen-reagent/references.html#ref-cq-r05\">1989 年甲酯原作</a></p>\n    <p class=\"a04-audit-note\"><strong>14 种和 18 种各指什么？</strong> <a href=\"references.html#a04-source-chem2024\">上海应用技术大学刊载的中文回顾</a>记载，陈庆云课题组开发了 14 种新的二氟卡宾前体。<a href=\"references.html#a04-source-nsr-2017\">2017 年《National Science Review》综述</a>按原料来源统计，列出团队从四氟乙烷-β-磺内酯出发报道的 18 种前体。<a href=\"../chen-reagent/mechanism.html#a06-precursor-counts\">两种统计范围的对照</a></p>\n    <p><strong>同期的磺酸酯偶联研究。</strong> 陈庆云与杨震宇于1986年报道氟烷基磺酸苯酯与炔、烯的钯催化偶联。陈庆云、何亚波和杨震宇随后报道了有机锡试剂的偶联，陈庆云与何亚波于1990年进一步报道有机锌、锡、铝试剂的适用范围。目前所查资料可以确认反应所用的磺酸酯类型，样品来源是否直接关联 <span class=\"product-code\">F-53</span> 试制仍待核实。<a href=\"../perfluorosulfonates/index.html#record-sulfonate-cleavage\">磺酸酯怎样形成碳—碳键</a> · <a href=\"references.html#a04-source-pd-coupling\">偶联原作</a></p>\n"
+    },
+    {
+      "old": "    <p>研究四碳含碘醚与碘苯在铜参与下的反应时，陈庆云发现溶剂二甲基亚砜也参与了反应。改用乙酸酐，除了芳环上的碘被取代，还得到保留碘、含氟链连到芳环其他位置的产物。陈庆云把这些现象与其他底物的反应结果联系起来，提出铜可以引发单电子转移。<a href=\"references.html#ref-cq-r04-p806\">陈庆云 2001 年回顾</a> · <a href=\"../single-electron-transfer/index.html#a07-solvent-discovery\">溶剂效应与原作</a></p>\n",
+      "new": "    <p>研究四碳含碘醚与碘苯在铜参与下的反应时，陈庆云发现溶剂二甲基亚砜也参与了反应。改用乙酸酐，除了芳环上的碘被取代，还得到保留碘、含氟链连到芳环其他位置的产物。陈庆云把这些现象与其他底物的反应结果联系起来，提出铜可以引发单电子转移。<a href=\"references.html#ref-cq-r04-p806\">陈庆云 2001 年回顾</a> · <a href=\"../single-electron-transfer/solvent.html#a07-solvent-discovery\">溶剂效应与原作</a></p>\n"
+    },
+    {
+      "old": "    <p>曾卓、金利美、郭灿城和陈庆云选用的原料 2a，正是上面的四碳含碘醚。原来连碘的碳先与第一个自由碱卟啉环的 β 位形成 C–C 键，得到 3aa。另一端的磺酰氟再与第二个自由碱卟啉所带的酚羟基形成磺酸酯，得到桥连双卟啉 5aaa。新形成的 S–O 键通过对位苯撑连接到第二个卟啉环的 <i>meso</i> 位。</p>\n",
+      "new": "    <p>曾卓、金利美、郭灿城和陈庆云选用的原料 2a 是研制 <span class=\"product-code\">F-53</span> 时用到的四碳含碘醚中间体。原来连碘的碳先与第一个自由碱卟啉环的 β 位形成 C–C 键，得到 3aa。另一端的磺酰氟再与第二个自由碱卟啉所带的酚羟基形成磺酸酯，得到桥连双卟啉 5aaa。新形成的 S–O 键通过对位苯撑连接到第二个卟啉环的 <i>meso</i> 位。</p>\n"
+    },
+    {
+      "old": "    <p>1999 年，龙正宇和陈庆云先利用两碳副产物的碘端与烯烃成键，再让保留下来的氯端与另一种烯烃反应。这样就可以把不同的碳链接到两端。<a href=\"references.html#a04-source-chlorides\">1999 年论文</a> · <a href=\"../single-electron-transfer/index.html#chlorides-1999\">碳氯键活化</a></p>\n    <p>2006 年，刘超、沈冬梅、曾卓、郭灿城和陈庆云利用同系列分子的末端氯，在卟啉外围关环。以四条 –(CF₂)₄Cl 侧链为例，经过分子内环化、还原脱氟和芳构化，四个吡咯单元各自稠合了一个四氟苯环。<a href=\"references.html#a04-source-porphyrin2006\">原作与图式 71</a> · <a href=\"../fluoroporphyrins/index.html#a08-porphyrin-cyclization\">氟烷基卟啉专题</a></p>\n",
+      "new": "    <p>1999 年，龙正宇和陈庆云研究了与早期副产物结构相同的两碳化合物 <span class=\"a04-formula\">ICF₂CF₂Cl</span>。他们先在碘端接入一种烯烃，再利用保留的氯端与另一种烯烃成键，使这条两碳链的两端接上了不同的碳链。<a href=\"references.html#a04-source-chlorides\">1999 年论文</a> · <a href=\"../single-electron-transfer/chlorides.html#chlorides-1999\">碳氯键活化</a></p>\n    <p>2006 年，刘超、沈冬梅、曾卓、郭灿城和陈庆云利用同系列分子的末端氯，在卟啉外围关环。以四条 –(CF₂)₄Cl 侧链为例，经过分子内环化、还原脱氟和芳构化，四个吡咯单元各自稠合了一个四氟苯环。<a href=\"references.html#a04-source-porphyrin2006\">原作与图式 71</a> · <a href=\"../fluoroporphyrins/expansion.html#a08-porphyrin-cyclization\">氟烷基卟啉专题</a></p>\n"
+    },
+    {
+      "old": "        <div class=\"a04-audit-note\"><strong>按偶联试剂查阅</strong>　1986 年原作研究炔和烯，1987 年中文论文讨论三丁基烯丙基锡。1990 年论文将范围扩展到有机锌、锡和铝。样品与 F-53 试制的关系仍待核实。<br>\n",
+      "new": "        <div class=\"a04-audit-note\"><strong>按偶联试剂查阅</strong>　1986 年原作研究炔和烯，1987 年中文论文讨论三丁基烯丙基锡。1990 年论文将范围扩展到有机锌、锡和铝试剂。<a href=\"../perfluorosulfonates/index.html#record-sulfonate-cleavage\">氧化加成产物与作者提出的催化循环</a>。样品与 F-53 试制的关系仍待核实。<br>\n"
+    },
+    {
+      "old": "          另见 2012 年综述第 4550 页。页首讨论 I(CF₂)ₙCl（n = 2、4）的两端。碘端先与烯烃成键，保留的氯端还可与另一种烯烃反应。文献 72 指向这篇原作。<br>\n",
+      "new": "          <strong>两碳底物。</strong> 据原刊文字转录，第 4777 页图式 5、表 2 及第 4781 页实验段中，ICF₂CF₂Cl（7）先形成保留氯端的 8。8 分别与 1-己烯或 1-辛烯反应，得到 9a 或 9c。表 2 的脚注仍待核对原刊版面。<br>\n          <strong>四碳底物。</strong> <a href=\"#a04-source-sulfinato-2012\">2012 年综述</a>第 4550 页讨论 I(CF₂)ₙCl（n = 2、4），文献 72 是上述 1999 年原作。<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf#page=16\" target=\"_blank\" rel=\"noopener noreferrer\">第 4551 页图式 68</a>中的 221、230、231 属于另一组四碳实例，所引文献为 80。<br>\n"
+    },
+    {
+      "old": "      <p>表中化合物编号沿用<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf#page=17\">作者综述图式 70、71</a>。Baguia 和 Evano 在<a href=\"references.html#ref-a08-baguia2022\">2022 年综述图式 16 第 2 式</a>回顾了卟啉侧链关环。同图第 1 式讨论<a href=\"../single-electron-transfer/index.html#a07-aromatic-fluoroalkylation\">普通芳环氟烷基化</a>。</p>\n",
+      "new": "      <p>表中化合物编号沿用<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf#page=17\">作者综述图式 70、71</a>。Baguia 和 Evano 在<a href=\"references.html#ref-a08-baguia2022\">2022 年综述图式 16 第 2 式</a>回顾了卟啉侧链关环。同图第 1 式讨论<a href=\"../single-electron-transfer/chlorides.html#a07-aromatic-fluoroalkylation\">普通芳环氟烷基化</a>。</p>\n"
+    },
+    {
+      "old": "      <p>曹海萍、肖吉昌与陈庆云在<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2010/202407/P020240724607639776752.pdf#page=1\">2006 年论文第 1079 页</a>写明，卟啉侧链能向相邻苯环或吡咯单元关环，这促使他们考察<a href=\"../single-electron-transfer/index.html#a07-intramolecular-cyclization\">氟烷基苯的分子内关环</a>。原刊图式 1 先画卟啉，<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2010/202407/P020240724607639776752.pdf#page=8\">文献 5a–c</a>回引三篇前作。</p>\n",
+      "new": "      <p>曹海萍、肖吉昌与陈庆云在<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2010/202407/P020240724607639776752.pdf#page=1\">2006 年论文第 1079 页</a>写明，卟啉侧链能向相邻苯环或吡咯单元关环，这促使他们考察<a href=\"../single-electron-transfer/chlorides.html#a07-intramolecular-cyclization\">氟烷基苯的分子内关环</a>。原刊图式 1 先画卟啉，<a href=\"https://sioc.cas.cn/xiaogroup/publications/thesis/2010/202407/P020240724607639776752.pdf#page=8\">文献 5a–c</a>回引三篇前作。</p>\n"
+    },
+    {
+      "old": "      <p>Ni1b 内侧的 C21 呈 sp³ 构型。Ni–C21 长 2.033(7) Å，<strong>新形成的 C21–C25 长 1.580(10) Å</strong>。从 C25 往外还有 C26、C27、C28，链末端保留一个氯。按公开晶胞和分数坐标复算，这两段距离分别约为 2.033 和 1.582 Å，均在原记录的不确定度内。<a href=\"https://doi.org/10.5517/ccr4vzp\">CCDC 689873</a> · <a href=\"https://www.crystallography.net/cod/7103484.html\">COD 7103484</a> · <a href=\"https://www.crystallography.net/cod/7103484.cif\">原始 CIF 第 594、656 行</a></p>\n",
+      "new": "      <p>Ni1b 内侧的 C21 呈 sp³ 构型。Ni–C21 长 2.033(7) Å，<strong>新形成的 C21–C25 长 1.580(10) Å</strong>。从 C25 往外还有 C26、C27、C28，链末端保留一个氯。按公开晶胞和分数坐标复算，这两段距离分别约为 2.033 和 1.582 Å，均在原记录的不确定度内。</p>\n      <p class=\"source-links\" id=\"a08-ccdc-689873\"><a href=\"https://api.datacite.org/text/x-bibliography/10.5517/ccr4vzp?style=american-chemical-society\" target=\"_blank\" rel=\"noopener noreferrer\">CCDC 689873 登记引文</a><a href=\"../../assets/literature/7103484.cif\" download=\"7103484.cif\">下载 Ni1b 晶体坐标（CIF）</a><a href=\"references.html#ref-cq-r11\">原刊图 1 与晶体数据来源</a></p>\n      <p class=\"muted\">在 COD 7103484 的 CIF 文件中，第 594 行列出 Ni–C21 的键长，第 656 行列出 C21–C25 的键长。</p>\n"
+    },
+    {
+      "old": "      <p>早期有些合成路线先制备含氟吡咯或含氟醛，再缩合成环。金利美、曾卓、郭灿城和陈庆云从已经合成的卟啉出发，沿用<a href=\"../single-electron-transfer/index.html#a07-initiation-systems\">单电子转移研究中的脱卤亚磺化方法</a>，直接在大环边缘形成碳–碳键。这样得到的产物还可以继续溴化、硝化。</p>\n",
+      "new": "      <p>早期有些合成路线先制备含氟吡咯或含氟醛，再缩合成环。金利美、曾卓、郭灿城和陈庆云从已经合成的卟啉出发，用连二亚硫酸钠引发氟烷基化，直接在大环边缘形成碳–碳键。这样得到的产物还可以继续溴化、硝化。<a href=\"../single-electron-transfer/references.html#ref-a07-sulfinate1983\">1983 年脱卤亚磺化方法</a> · <a href=\"../single-electron-transfer/chlorides.html#a07-chlorides-1998-1999\">1998 年脱卤亚磺化研究</a></p>\n"
+    },
+    {
+      "old": "      <p>2005 年，刘超和陈庆云设法用<a href=\"../chen-reagent/index.html#a06-representative-study\">甲酯陈试剂 MFSDA</a>把溴换成三氟甲基。单溴代锌卟啉 Zn2 与 MFSDA、碘化亚铜在 DMF 中加热到 100 ℃，16 小时后得到的却是 Cu2。中心换了金属，外围的 C–Br 键仍然完好。</p>\n",
+      "new": "      <p>2005 年，刘超和陈庆云设法用<a href=\"../chen-reagent/trifluoromethylation.html#a06-representative-study\">甲酯陈试剂 MFSDA</a>把溴换成三氟甲基。单溴代锌卟啉 Zn2 与 MFSDA、碘化亚铜在 DMF 中加热到 100 ℃，16 小时后得到的却是 Cu2。中心换了金属，外围的 C–Br 键仍然完好。</p>\n"
+    },
+    {
+      "old": "    <li id=\"ref-cq-r11\" data-chapters=\"expansion\"><span class=\"a08-ref-number\">25</span><strong>〔原作与晶体数据〕</strong>Hua-Wei Jiang、Qing-Yun Chen、Ji-Chang Xiao、Yu-Cheng Gu：Synthesis and reactions of the first fluoroalkylated Ni(II) N-confused porphyrins。2008，Chemical Communications, 5435–5437。 DOI 10.1039/B811831K。上海有机所存档（PDF）<a href=\"https://www.sioc.ac.cn/xiaogroup/publications/thesis/2010/202406/P020240621562493447042.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">第 5435 页图式 1 · Ni1b 的合成</a> · <a href=\"https://www.sioc.ac.cn/xiaogroup/publications/thesis/2010/202406/P020240621562493447042.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">第 5436 页图 1 · Ni1b 的单晶结构</a>。<a href=\"https://doi.org/10.1039/B811831K\" target=\"_blank\" rel=\"noopener noreferrer\">原刊</a> · <a href=\"https://doi.org/10.5517/ccr4vzp\" target=\"_blank\" rel=\"noopener noreferrer\">CCDC 689873</a> · <a href=\"https://www.crystallography.net/cod/7103484.html\" target=\"_blank\" rel=\"noopener noreferrer\">COD 7103484</a> · <a href=\"https://www.crystallography.net/cod/7103484.cif\" target=\"_blank\" rel=\"noopener noreferrer\">Ni1b 晶体坐标（CIF）</a>。键长表分别列 Ni–C21 与 C21–C25。<div class=\"a08-backlink\"><a href=\"expansion.html#a08-inner-bonds\">回看图 3B · 内侧成键</a></div></li>\n",
+      "new": "    <li id=\"ref-cq-r11\" data-chapters=\"expansion\"><span class=\"a08-ref-number\">25</span><strong>〔原作与晶体数据〕</strong>Hua-Wei Jiang、Qing-Yun Chen、Ji-Chang Xiao、Yu-Cheng Gu：Synthesis and reactions of the first fluoroalkylated Ni(II) N-confused porphyrins。2008，Chemical Communications, 5435–5437。 DOI 10.1039/B811831K。上海有机所存档（PDF）<a href=\"https://www.sioc.ac.cn/xiaogroup/publications/thesis/2010/202406/P020240621562493447042.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">第 5435 页图式 1 · Ni1b 的合成</a> · <a href=\"https://www.sioc.ac.cn/xiaogroup/publications/thesis/2010/202406/P020240621562493447042.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">第 5436 页图 1 · Ni1b 的单晶结构</a>。<a href=\"https://doi.org/10.1039/B811831K\" target=\"_blank\" rel=\"noopener noreferrer\">原刊</a> · <a href=\"https://api.datacite.org/text/x-bibliography/10.5517/ccr4vzp?style=american-chemical-society\" target=\"_blank\" rel=\"noopener noreferrer\">CCDC 689873 登记引文</a> · <a href=\"../../assets/literature/7103484.cif\" download=\"7103484.cif\">下载 Ni1b 晶体坐标（CIF）</a>。本站原样提供 COD 7103484 第 180137 版公有领域数据。第 594、656 行分别列出 Ni–C21 和 C21–C25 的键长。\n      <details class=\"a08-audit-note\"><summary>晶体登记、原始文件与备用入口</summary>\n        <p><a href=\"https://qiserver.ugr.es/cod/7103484.cif\" target=\"_blank\" rel=\"noopener noreferrer\">COD 7103484 源文件</a> · <a href=\"https://api.datacite.org/dois/10.5517/ccr4vzp\" target=\"_blank\" rel=\"noopener noreferrer\">DataCite 登记记录（JSON）</a> · <a href=\"https://doi.org/10.5517/ccr4vzp\" target=\"_blank\" rel=\"noopener noreferrer\">晶体 DOI 10.5517/ccr4vzp（跳转可能受限）</a> · <a href=\"https://www.crystallography.net/cod/7103484.html\" target=\"_blank\" rel=\"noopener noreferrer\">COD 结构卡</a> · <a href=\"https://www.crystallography.net/cod/7103484.cif\" target=\"_blank\" rel=\"noopener noreferrer\">COD 主站 CIF</a></p>\n      </details>\n      <div class=\"a08-backlink\"><a href=\"expansion.html#a08-inner-bonds\">回看图 3B · 内侧成键</a></div></li>\n"
+    },
+    {
+      "old": "<tr><th scope=\"row\">1982年系列IV，1a</th><td>KI／二乙二醇；70°C、12.5 h</td><td>2a=HCF2CF2CH2I，原报97%；原作者归为C–O断裂。</td></tr>\n",
+      "new": "<tr><th scope=\"row\">1982年系列IV，1a</th><td>KI／二乙二醇；70°C、12.5 h</td><td>2a=HCF₂CF₂CH₂I，原报97%；原作者归为C–O断裂。</td></tr>\n"
+    },
+    {
+      "old": "</article><article id=\"record-sulfonate-cleavage\" class=\"cq-display-section\"><h2>把磺酸酯用作形成碳—碳键的原料</h2><p>1986年，陈庆云和杨震宇报道，酚衍生的氟烷基磺酸苯酯可在钯催化下与烯烃或炔烃偶联，分别得到烯基或炔基取代苯。两类反应都在芳环原来连氧的位置形成新的碳—碳键。<a href=\"#ref-a06-chen-yang1986-pd-coupling\">1986年偶联论文</a></p><p>1987年，陈庆云和杨震宇改进了氟烷基磺酸苯酯的制备，用酚与氟烷基磺酰氟得到一系列苯酯。同年，陈庆云、何亚波和杨震宇报告，这类苯酯可以在钯催化下与三丁基烯丙基锡交叉偶联，使芳环上原来连氧的位置接上烯丙基，形成新的碳—碳键。</p></article><article id=\"a06-difluorocarbene\" class=\"cq-display-section\">\n",
+      "new": "</article><article id=\"record-sulfonate-cleavage\" class=\"cq-display-section\"><h2>把磺酸酯用作形成碳—碳键的原料</h2><p>1986年，陈庆云和杨震宇报道，酚衍生的氟烷基磺酸苯酯可在钯催化下与烯烃或炔烃偶联，分别得到烯基或炔基取代苯。两类反应都在芳环原来连氧的位置形成新的碳—碳键。<a href=\"#ref-a06-chen-yang1986-pd-coupling\">1986年偶联论文</a></p><p>1987年，陈庆云和杨震宇改进了氟烷基磺酸苯酯的制备，用酚与氟烷基磺酰氟得到一系列苯酯。同年，陈庆云、何亚波和杨震宇报告，这类苯酯可以在钯催化下与三丁基烯丙基锡交叉偶联，使芳环上原来连氧的位置接上烯丙基，形成新的碳—碳键。</p>\n<p>1990年，陈庆云和何亚波报道，在氯化锂（LiCl）存在下，氟烷基磺酸苯酯还可以在钯催化下分别与有机锌、锡、铝试剂偶联。两人分离出氧化加成产物，并据此提出了催化循环。<a href=\"../f53/references.html#a04-source-pd-coupling\">1990年原刊与摘要，第451–468页</a></p>\n</article><article id=\"a06-difluorocarbene\" class=\"cq-display-section\">\n"
+    },
+    {
+      "old": "<h2>从断裂行为发展二氟卡宾前体</h2><p>陈庆云与朱士正从二氟甲基磺酸衍生物的断裂行为出发，发展二氟卡宾的产生与应用方法。两人先后开发了14种新型前体，有的适用于酸性条件，有的适用于碱性或中性条件，多数可在较温和条件下产生二氟卡宾。</p><p>研究组还用四氟乙烷-β-磺内酯或溴二氟乙酸钾提供二氟卡宾，让它与碘反应得到二氟二碘甲烷（CF₂I₂）。这个只有一个碳、带两个碘的分子，给奇数碳链的双官能团含氟化合物提供了研究起点。沿另一方向，二氟卡宾与氟离子结合的可能性，引出了<a href=\"../chen-reagent/index.html#a06-trifluoromethylation-systems\">三氟甲基化试剂的开发</a>。</p></article><article id=\"heritage-context\" class=\"cq-display-section\"><h2>合作与方法研究的接续</h2><div class=\"cq-display-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a06-cooperation-caption\"><table><caption id=\"a06-cooperation-caption\">合作分工</caption><thead><tr><th scope=\"col\">人物或团队</th><th scope=\"col\">具体工作与角色</th></tr></thead><tbody><tr><th scope=\"row\">陈庆云与研究组</th><td>把F-53相关原料引入基础研究，推进磺酸衍生物合成、断键反应和新试剂开发。</td></tr><tr><th scope=\"row\">朱蓉仙、李宗珍、王珊娣、黄维垣</th><td>1982年337–352页论文与陈庆云共同署名；具体实验不按署名顺序另行分配。</td></tr><tr><th scope=\"row\">朱士正（原刊署名；历史资料另见“朱仕正”）</th><td>与陈庆云共同研究磺酸酯反应和二氟卡宾前体；具体工作仍按相应原论文归属。</td></tr><tr><th scope=\"row\">黄维垣与陈庆云</th><td>共同撰写全氟磺酸及其衍生物书章，该书章于1991年出版。</td></tr></tbody></table></div></article><article id=\"a06-ai-collation\" class=\"cq-display-section\"><h2>磺酸酯断键的原刊对照</h2><p><a href=\"../../research/index.html#a06-literature-bond-cleavage\">对照三篇原刊中的反应物、试剂与断键记录 →</a></p></article>\n",
+      "new": "<h2>从断裂行为发展二氟卡宾前体</h2><p>陈庆云与朱士正从二氟甲基磺酸衍生物的断裂行为出发，发展二氟卡宾的产生与应用方法。据上海有机所的生平介绍，陈庆云团队先后合成和发现了<a href=\"../chen-reagent/mechanism.html#a06-precursor-counts\">14种二氟卡宾新前体</a>，有的适用于酸性条件，有的适用于碱性或中性条件，多数可在较温和条件下产生二氟卡宾。</p><p>研究组还用四氟乙烷-β-磺内酯或溴二氟乙酸钾提供二氟卡宾，让它与碘反应得到二氟二碘甲烷（CF₂I₂）。这个只有一个碳、带两个碘的分子，给奇数碳链的双官能团含氟化合物提供了研究起点。沿另一方向，二氟卡宾与氟离子结合的可能性，引出了<a href=\"../chen-reagent/index.html#a06-trifluoromethylation-systems\">三氟甲基化试剂的开发</a>。</p></article><article id=\"heritage-context\" class=\"cq-display-section\"><h2>合作与方法研究的接续</h2><div class=\"cq-display-table\" role=\"region\" tabindex=\"0\" aria-labelledby=\"a06-cooperation-caption\"><table><caption id=\"a06-cooperation-caption\">合作分工</caption><thead><tr><th scope=\"col\">人物或团队</th><th scope=\"col\">具体工作与角色</th></tr></thead><tbody><tr><th scope=\"row\">陈庆云与研究组</th><td>把F-53相关原料引入基础研究，推进磺酸衍生物合成、断键反应和新试剂开发。</td></tr><tr><th scope=\"row\">朱蓉仙、李宗珍、王珊娣、黄维垣</th><td>1982年337–352页论文与陈庆云共同署名；具体实验不按署名顺序另行分配。</td></tr><tr><th scope=\"row\">朱士正（原刊署名；历史资料另见“朱仕正”）</th><td>与陈庆云共同研究磺酸酯反应和二氟卡宾前体；具体工作仍按相应原论文归属。</td></tr><tr><th scope=\"row\">黄维垣与陈庆云</th><td>共同撰写全氟磺酸及其衍生物书章，该书章于1991年出版。</td></tr></tbody></table></div></article><article id=\"a06-ai-collation\" class=\"cq-display-section\"><h2>磺酸酯断键的原刊对照</h2><p><a href=\"../../research/index.html#a06-literature-bond-cleavage\">对照三篇原刊中的反应物、试剂与断键记录 →</a></p></article>\n"
+    },
+    {
+      "old": "      <p id=\"a07-aromatic-fluoroalkylation\">2001 年，黄小庭、龙正宇与陈庆云进一步报告，在 DMSO 与连二亚硫酸钠体系中，特定全氟或多氟烷基氯代物能把氟烷基接到富电子芳环或杂芳环上。布鲁塞尔自由大学的 Hajar Baguia 与 Gwilherm Evano 在<a href=\"references.html#ref-a07-baguia2022\">2022 年综述图式 16</a>中，第 1 式回顾<a href=\"references.html#ref-a07-huanglong2001\">这项芳环研究</a>，第 2 式转向<a href=\"../fluoroporphyrins/index.html#a08-porphyrin-cyclization\">卟啉侧链的分子内环化</a>。</p>\n",
+      "new": "      <p id=\"a07-aromatic-fluoroalkylation\">2001 年，黄小庭、龙正宇与陈庆云进一步报告，在 DMSO 与连二亚硫酸钠体系中，特定全氟或多氟烷基氯代物能把氟烷基接到富电子芳环或杂芳环上。布鲁塞尔自由大学的 Hajar Baguia 与 Gwilherm Evano 在<a href=\"references.html#ref-a07-baguia2022\">2022 年综述图式 16</a>中，第 1 式回顾<a href=\"references.html#ref-a07-huanglong2001\">这项芳环研究</a>，第 2 式转向<a href=\"../fluoroporphyrins/expansion.html#a08-porphyrin-cyclization\">卟啉侧链的分子内环化</a>。</p>\n"
+    },
+    {
+      "old": "      <p>在<a href=\"references.html#ref-a07-sulfinate2012\">2012 年综述第 3.1–3.2 节</a>里，溶剂的改变还引出另一条研究线。换用 DMSO 后，所试全氟烷基氯代物可以发生脱卤亚磺化。研究组将相关方法用于<a href=\"../fluoroporphyrins/index.html#ref-cq-h09\">卟啉的直接氟烷基化</a>，意外看见侧链回接到大环上。曹海萍、肖吉昌与陈庆云在<a href=\"references.html#ref-a07-cyclization2006\">2006 年论文开篇方案 1</a>中提出了一个更简单的问题，能否让侧链在一个苯环上完成同样的动作？</p>\n",
+      "new": "      <p>在<a href=\"references.html#ref-a07-sulfinate2012\">2012 年综述第 3.1–3.2 节</a>里，溶剂的改变还引出另一条研究线。换用 DMSO 后，所试全氟烷基氯代物可以发生脱卤亚磺化。研究组将相关方法用于<a href=\"../fluoroporphyrins/modification.html#a08-fluoroalkylation-title\">卟啉的直接氟烷基化</a>，意外看见侧链回接到大环上。曹海萍、肖吉昌与陈庆云在<a href=\"references.html#ref-a07-cyclization2006\">2006 年论文开篇方案 1</a>中提出了一个更简单的问题，能否让侧链在一个苯环上完成同样的动作？</p>\n"
+    },
+    {
+      "old": "      <p>在二烯丙基醚实验里，关环帮助研究者追踪短寿命的自由基。到了这项工作中，关环本身成了合成目标。<a href=\"references.html#ref-a07-baguia2022\">2022 年综述图式 16</a>将芳环氟烷基化、<a href=\"../fluoroporphyrins/index.html#a08-porphyrin-cyclization\">卟啉侧链环化</a>与这项小分子研究并列，也记录了这三项工作的联系。</p>\n",
+      "new": "      <p>在二烯丙基醚实验里，关环帮助研究者追踪短寿命的自由基。到了这项工作中，关环本身成了合成目标。<a href=\"references.html#ref-a07-baguia2022\">2022 年综述图式 16</a>将芳环氟烷基化、<a href=\"../fluoroporphyrins/expansion.html#a08-porphyrin-cyclization\">卟啉侧链环化</a>与这项小分子研究并列，也记录了这三项工作的联系。</p>\n"
+    },
+    {
+      "old": "      <li><a href=\"../fluoroporphyrins/index.html#a08-porphyrin-cyclization\">卟啉侧链的意外关环</a>引出一个新问题。把大环换成简单芳环，第二根碳–碳键还能形成吗？</li>\n",
+      "new": "      <li><a href=\"../fluoroporphyrins/expansion.html#a08-porphyrin-cyclization\">卟啉侧链的意外关环</a>引出一个新问题。把大环换成简单芳环，第二根碳–碳键还能形成吗？</li>\n"
+    },
+    {
+      "old": "    <li id=\"ref-a07-porphyrin2003\" data-chapters=\"chlorides\">金利美、曾卓、郭灿城、陈庆云。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://doi.org/10.1021/jo0207269\">Fluoroalkylation of Porphyrins: Synthesis and Reactions of β-Fluoroalkyltetraarylporphyrins</a>。J. Org. Chem.，2003，68(10)，3912–3917。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pubmed.ncbi.nlm.nih.gov/12737571/\">PubMed 摘要</a> · <a href=\"../fluoroporphyrins/index.html#ref-cq-h09\">卟啉专题</a>。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=12737571&amp;rettype=abstract&amp;retmode=text\">PubMed 纯文本摘要</a> · <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://ndownloader.figshare.com/files/5784828\">ACS 补充材料 1</a> · <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://ndownloader.figshare.com/files/5784834\">补充材料 2</a>。</li>\n    <li id=\"ref-a07-porphyrin2005\" data-chapters=\"chlorides\">曾卓、刘超、金利美、郭灿城、陈庆云。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://doi.org/10.1002/ejoc.200400482\">2-全氟烷基取代四芳基卟啉自由基的分子内环化</a>。European Journal of Organic Chemistry，2005(2)，306–316。<a href=\"../fluoroporphyrins/index.html#a08-porphyrin-cyclization\">卟啉侧链环化</a>。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://api.crossref.org/works/10.1002/ejoc.200400482\">Crossref 题录与摘要</a>。</li>\n",
+      "new": "    <li id=\"ref-a07-porphyrin2003\" data-chapters=\"chlorides\">金利美、曾卓、郭灿城、陈庆云。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://doi.org/10.1021/jo0207269\">Fluoroalkylation of Porphyrins: Synthesis and Reactions of β-Fluoroalkyltetraarylporphyrins</a>。J. Org. Chem.，2003，68(10)，3912–3917。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pubmed.ncbi.nlm.nih.gov/12737571/\">PubMed 摘要</a> · <a href=\"../fluoroporphyrins/references.html#ref-cq-h09\">卟啉专题 · 2003 年原作</a>。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=12737571&amp;rettype=abstract&amp;retmode=text\">PubMed 纯文本摘要</a> · <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://ndownloader.figshare.com/files/5784828\">ACS 补充材料 1</a> · <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://ndownloader.figshare.com/files/5784834\">补充材料 2</a>。</li>\n    <li id=\"ref-a07-porphyrin2005\" data-chapters=\"chlorides\">曾卓、刘超、金利美、郭灿城、陈庆云。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://doi.org/10.1002/ejoc.200400482\">2-全氟烷基取代四芳基卟啉自由基的分子内环化</a>。European Journal of Organic Chemistry，2005(2)，306–316。<a href=\"../fluoroporphyrins/expansion.html#a08-porphyrin-cyclization\">卟啉侧链环化</a>。<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://api.crossref.org/works/10.1002/ejoc.200400482\">Crossref 题录与摘要</a>。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "import achievement_evidence_links_publication as achievement_evidence_links\n"
+    },
+    {
+      "old": "                 (open_research_files, open_research_files.V324_ADDITIONS))\n",
+      "new": "                 (open_research_files, open_research_files.V324_ADDITIONS),\n                 (achievement_evidence_links, achievement_evidence_links.V325_ADDITIONS))\n"
+    }
+  ]
+}

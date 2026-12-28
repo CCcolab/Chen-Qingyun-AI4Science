@@ -280,6 +280,7 @@ import home_major_views_publication as home_major_views
 import chen_mechanism_link_publication as chen_mechanism_link
 import hcfc_porphyrin_evidence_publication as hcfc_porphyrin_evidence
 import open_research_files_publication as open_research_files
+import achievement_evidence_links_publication as achievement_evidence_links
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -619,7 +620,8 @@ def _previous(root):
                  (home_major_views, home_major_views.V321_ADDITIONS),
                  (chen_mechanism_link, chen_mechanism_link.V322_ADDITIONS),
                  (hcfc_porphyrin_evidence, hcfc_porphyrin_evidence.V323_ADDITIONS),
-                 (open_research_files, open_research_files.V324_ADDITIONS))
+                 (open_research_files, open_research_files.V324_ADDITIONS),
+                 (achievement_evidence_links, achievement_evidence_links.V325_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
