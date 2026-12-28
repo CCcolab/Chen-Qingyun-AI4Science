@@ -1,0 +1,76 @@
+{
+  "schema_version": "323.0",
+  "presentation_id": "PLATFORM-CHEN-MECHANISM-LINK-20261228-v323",
+  "publication_kind": "chen_mechanism_link",
+  "previous_presentation_commit": "dab893479d5140f77054e00b923943f213599f41",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v322.json",
+    "sha256": "0d0c983f8f3a625924bb60b85582df9700aeec9d2aff6a22e6a560379ceb72b0",
+    "presentation_id": "PLATFORM-HOME-MAJOR-VIEWS-20261228-v322"
+  },
+  "change_reason": "首页陈试剂卡片将「2024 年计算」改为「2024 年机理计算」，调整该行链接间距以适应手机阅读，保留原文献入口、旧锚点及其他首页内容。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "2d089e3ec5d486ebbc55fe5094c9087d351fc8f011f33e5e67c47d44d55e348e",
+      "old_bytes": 304753,
+      "new_sha256": "a3db74d7de301ba41cf0630b587750de1d6292c7e5fa1dbeab9c884ffe2357b2",
+      "new_bytes": 304871,
+      "edits": [
+        {
+          "old_offset": 5226,
+          "replacement": 0
+        },
+        {
+          "old_offset": 48883,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "f0ecd97ee4afd737d52f1e19e26b6cb60b578367a436f2a9678ffcd3e180b851",
+      "old_bytes": 46473,
+      "new_sha256": "ef22c50be4aa83df03b20e49bce14477f310c6bccd19c2b3e50cb2a847a97d1c",
+      "new_bytes": 46611,
+      "edits": [
+        {
+          "old_offset": 17439,
+          "replacement": 2
+        },
+        {
+          "old_offset": 41421,
+          "replacement": 3
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "#major-achievement-reagents .major-quick-links { display: flex; flex-wrap: wrap; column-gap: min(.875rem, 2.75%); }\n"
+    },
+    {
+      "old": "        <div class=\"major-quick-links\"><a href=\"topics/chen-reagent/trifluoromethylation.html#diiodoalkenes\">二碘烯烃</a>　<a href=\"topics/chen-reagent/references.html#ref-cq-r21\">2024 年计算</a>　<a href=\"topics/chen-reagent/trifluoromethylation.html#chen-reagent-in-decade\">《十年攀登》</a></div>\n",
+      "new": "        <div class=\"major-quick-links\"><a href=\"topics/chen-reagent/trifluoromethylation.html#diiodoalkenes\">二碘烯烃</a> <a href=\"topics/chen-reagent/references.html#ref-cq-r21\">2024 年机理计算</a> <a href=\"topics/chen-reagent/trifluoromethylation.html#chen-reagent-in-decade\">《十年攀登》</a></div>\n"
+    },
+    {
+      "old": "",
+      "new": "import chen_mechanism_link_publication as chen_mechanism_link\n"
+    },
+    {
+      "old": "                 (home_major_views, home_major_views.V321_ADDITIONS))\n",
+      "new": "                 (home_major_views, home_major_views.V321_ADDITIONS),\n                 (chen_mechanism_link, chen_mechanism_link.V322_ADDITIONS))\n"
+    }
+  ]
+}
