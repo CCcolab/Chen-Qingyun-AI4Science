@@ -1,0 +1,178 @@
+{
+  "schema_version": "321.0",
+  "presentation_id": "PLATFORM-TRIAZOLE-SOURCES-20261228-v321",
+  "publication_kind": "triazole_sources",
+  "previous_presentation_commit": "b342c7c4f25d7da346f4ca2dc913a33ebbb73e61",
+  "changed_html_paths": [
+    "achievements/citations/extensions/index.html",
+    "achievements/citations/international/index.html",
+    "achievements/citations/openalex/index.html",
+    "topics/chen-reagent/applications.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v320.json",
+    "sha256": "63f61e1aa5e6b1b3c6c786e6d9798df5f1bbb5b4254f0272620d095b2f3f8224",
+    "presentation_id": "PLATFORM-NANOTUBE-TRIAZOLE-ACCESS-20261228-v320"
+  },
+  "change_reason": "撤去 Panja 三唑制备规模的陈述与工艺放大分类，保留可核实的模型、反应和原刊链接。为 Bugden 综述补充 EPA 摘要入口与第 5974 页引文说明。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/achievements/citations/extensions/index.html",
+      "old_sha256": "39a54555f3dbb445f262c5383283f6ad5b4e709b41713026382e9bbb4fdaf8b0",
+      "old_bytes": 58566,
+      "new_sha256": "2a89955112497f7f9988c7eb1023c7409695da0d4af97818babbd7a5ad936245",
+      "new_bytes": 58248,
+      "edits": [
+        {
+          "old_offset": 19111,
+          "replacement": 0
+        },
+        {
+          "old_offset": 19745,
+          "replacement": 1
+        },
+        {
+          "old_offset": 20584,
+          "replacement": 2
+        },
+        {
+          "old_offset": 21571,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/international/index.html",
+      "old_sha256": "6774ad8071006c8af297134e55f48da95e3a415c1c3ffbc5d5c4be5d5a91e839",
+      "old_bytes": 33754,
+      "new_sha256": "6fd407cf73283e426a6c5345b4a61ae2085f831ff7efacc383b126f657bc2e00",
+      "new_bytes": 34476,
+      "edits": [
+        {
+          "old_offset": 29657,
+          "replacement": 4
+        },
+        {
+          "old_offset": 30932,
+          "replacement": 5
+        },
+        {
+          "old_offset": 31187,
+          "replacement": 6
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/openalex/index.html",
+      "old_sha256": "de65fa0cdef8f3d662ad471fb11006a180457e2c0170bdad28d9868a4ad94c9f",
+      "old_bytes": 403305,
+      "new_sha256": "aadba9bc731a1c820f207862ec458ac4445978556274f32439252e2902c63b99",
+      "new_bytes": 403304,
+      "edits": [
+        {
+          "old_offset": 394056,
+          "replacement": 7
+        },
+        {
+          "old_offset": 394279,
+          "replacement": 8
+        }
+      ]
+    },
+    {
+      "path": "site/topics/chen-reagent/applications.html",
+      "old_sha256": "2c5c3061dd21f2aae6cdac4e817b85c1f4ba67a1fe2152a729aacb22c9ed8702",
+      "old_bytes": 72105,
+      "new_sha256": "ad8806359f9a9a65e6a253eacc85b69d4298ddf5c0b79554de44359bc0567e3a",
+      "new_bytes": 72069,
+      "edits": [
+        {
+          "old_offset": 64022,
+          "replacement": 9
+        },
+        {
+          "old_offset": 68504,
+          "replacement": 10
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "0fc40f0cecb334466c5344f40b671adcc2cec6865872fbedb36e78d4d4c85d01",
+      "old_bytes": 46221,
+      "new_sha256": "bd66c07b186a70043b6b1ffcca3bcf58490fcf49d3d2162e8a6995adb2c34431",
+      "new_bytes": 46347,
+      "edits": [
+        {
+          "old_offset": 17327,
+          "replacement": 11
+        },
+        {
+          "old_offset": 41153,
+          "replacement": 12
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "        <li id=\"panja-triazoles-2020\" data-kind=\"use\" data-topics=\"methods process\">\n          <p class=\"record-meta\">2020 · 试剂与化合物应用 · 化学方法 · 工艺放大</p>\n          <h3>Panja 等 · 用陈试剂制备多克量级的三氟甲基三唑化合物库</h3>\n",
+      "new": "        <li id=\"panja-triazoles-2020\" data-kind=\"use\" data-topics=\"methods\">\n          <p class=\"record-meta\">2020 · 试剂与化合物应用 · 化学方法</p>\n          <h3>Panja 等 · 用陈试剂将三唑 4 位的碘换成三氟甲基</h3>\n"
+    },
+    {
+      "old": "          <p><strong>后续研究</strong>　在碘化亚铜（CuI）介导下，研究者把 1-芳基-4-碘-1,2,3-三唑环上 4 位的碘换成三氟甲基。加入四丁基碘化铵（TBAI）提高了转化率。作者用这一方法在多克量级制备了一系列三氟甲基三唑。</p>\n          <p><strong>模型反应与制备规模</strong>　图式 1 所述的模型前体 <strong>5a</strong> 由 2-溴-4-氯苯胺经四步制得。作者选它来研究如何把碘代三唑转化为目标三氟甲基三唑 <strong>6a</strong>。</p>\n          <p class=\"evidence\">摘要和第 4 条研究亮点将多克量级用于描述化合物库的制备。原刊公开预览未指明哪一种产物按此规模分离，具体化合物、分离质量、收率和实验页码仍待全文核实。</p>\n",
+      "new": "          <p><strong>从碘代芳烃到含氮杂环</strong>　Panja 等把这一方法用于 1-芳基-4-碘-1,2,3-三唑。在碘化亚铜（CuI）介导下，三氟甲基取代了三唑环 4 位的碘。作者发现，加入四丁基碘化铵（TBAI）可提高转化率。</p>\n          <p class=\"evidence\"><strong>原刊图式 1</strong>　作者从 2-溴-4-氯苯胺出发，经四步制得碘代三唑 <strong>5a</strong>，选它作模型前体，目标产物为三氟甲基三唑 <strong>6a</strong>。</p>\n"
+    },
+    {
+      "old": "            <a href=\"https://api.openaire.eu/graph/v3/research-products/doi_dedup___::72b323566d267be60b7ad91246a45141\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAIRE 英文摘要（检索 multi-gram）↗</a>\n",
+      "new": "            <a href=\"https://api.openaire.eu/graph/v3/research-products/doi_dedup___::72b323566d267be60b7ad91246a45141\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAIRE 英文摘要与题录（JSON）↗</a>\n"
+    },
+    {
+      "old": "            <summary>ScienceDirect 原刊入口（全文可能需机构权限）</summary>\n",
+      "new": "            <summary>ScienceDirect 原刊入口（可能需访问验证或机构权限）</summary>\n"
+    },
+    {
+      "old": "          <p><strong>图式 23A</strong>　第 5945 页展示了 4-碘代三唑 64 转化为 4-三氟甲基三唑 65 的反应。文献 57 指向<a href=\"../extensions/index.html#panja-triazoles-2020\">Panja 等 2020 年的多克量级制备</a>。综述正文将甲酯 MDFA 称为 <span lang=\"en\">Chen’s reagent</span>，并以文献 58 引用<a href=\"../../../topics/chen-reagent/references.html#ref-cq-r05\">陈庆云、吴生文 1989 年的论文</a>。</p>\n          <p><strong>11 个实例的收率为 25%–63%</strong>　图式 23A 列出的反应条件为碘化亚铜 0.86 当量、MDFA 5 当量、四丁基碘化铵 0.33 当量，在六甲基磷酰三胺（HMPA）中于 80 °C 反应 2 小时。这个范围涵盖多种底物，无法据此确定 Panja 原文中 6a 的收率或分离质量。</p>\n",
+      "new": "          <p id=\"bugden-scheme-23a\"><strong>图式 23A</strong>　第 5945 页展示了 4-碘代三唑 64 转化为 4-三氟甲基三唑 65 的反应。文献 57 指向<a href=\"../extensions/index.html#panja-triazoles-2020\">Panja 等 2020 年的三唑三氟甲基化研究</a>。综述正文将甲酯 MDFA 称为 <span lang=\"en\">Chen’s reagent</span>，并以文献 58 引用<a href=\"../../../topics/chen-reagent/references.html#ref-cq-r05\">陈庆云、吴生文 1989 年的论文</a>。</p>\n          <p><strong>11 个实例的收率为 25%–63%</strong>　图式 23A 汇总了不同底物的结果。反应使用碘化亚铜 0.86 当量、MDFA 5 当量和四丁基碘化铵 0.33 当量，在六甲基磷酰三胺（HMPA）中于 80 °C 反应 2 小时。</p>\n"
+    },
+    {
+      "old": "          <p class=\"evidence\">反应及拟议机理见第 5944–5945 页，编号 64、65 沿用综述。文献 57、58、60 见第 5974 页。若 RSC 要求访问验证，可在 Crossref 记录中查阅引文。</p>\n",
+      "new": "          <p class=\"evidence\">反应及拟议机理见第 5944–5945 页。64、65 是综述中的通式编号，5a、6a 是 Panja 原作中的模型化合物编号。</p>\n          <details class=\"legacy-links\" id=\"bugden-references-5974\">\n            <summary>查看第 5974 页的三条引文及其用途</summary>\n            <ul>\n              <li>文献 57　Panja 等，J. Fluor. Chem. 2020，236，文章号 109516。图式 23A 的三唑反应出自这篇论文。</li>\n              <li>文献 58　陈庆云、吴生文，J. Chem. Soc., Chem. Commun. 1989，起始页 705。综述据此介绍陈试剂甲酯。</li>\n              <li>文献 60　Zhao 等，RSC Adv. 2016，6，起始页 50250。综述在讨论图式 23B 的拟议机理时引用了这项含氟铜盐研究。</li>\n            </ul>\n          </details>\n"
+    },
+    {
+      "old": "",
+      "new": "            <a href=\"https://hero.epa.gov/reference/13072660/\" target=\"_blank\" rel=\"noopener noreferrer\">美国 EPA HERO · 英文摘要与卷页 ↗</a>\n"
+    },
+    {
+      "old": "    keywords: \"Chiradeep Panja MDFA MFSDA 三唑 三氟甲基化 陈试剂 甲酯 陈庆云 吴生文 多克量级 化合物库\",\n",
+      "new": "    keywords: \"Chiradeep Panja MDFA MFSDA 三唑 三氟甲基化 陈试剂 甲酯 陈庆云 吴生文 碘代三唑 5a 6a\",\n"
+    },
+    {
+      "old": "    note: \"Panja 等用陈试剂甲酯将三唑 4 位的碘换为三氟甲基。摘要报告了多克量级的化合物库制备。\",\n",
+      "new": "    note: \"Panja 等用陈试剂甲酯将三唑 4 位的碘换为三氟甲基。图式 1 中的模型前体为 5a，目标产物为 6a。\",\n"
+    },
+    {
+      "old": "  <p class=\"a06-support\" id=\"a06-chen-reagent-applications\"><strong>后续团队的合成与工艺实例</strong>　<a href=\"#a06-nucleosides\">核苷修饰</a> · <a href=\"#a06-process-scale\">药物中间体的工艺放大</a> · <a href=\"#a06-divarasib-discovery\">Divarasib 的早期合成路线</a> · <a href=\"#a06-triazoles-2020\">三唑化合物库</a></p>\n",
+      "new": "  <p class=\"a06-support\" id=\"a06-chen-reagent-applications\"><strong>后续团队的合成与工艺实例</strong>　<a href=\"#a06-nucleosides\">核苷修饰</a> · <a href=\"#a06-process-scale\">药物中间体的工艺放大</a> · <a href=\"#a06-divarasib-discovery\">Divarasib 的早期合成路线</a> · <a href=\"#a06-triazoles-2020\">三唑的 4 位取代</a></p>\n"
+    },
+    {
+      "old": "  <p id=\"a06-triazoles-2020\"><strong>从碘苯到碘代三唑。</strong> 1989 年，陈庆云与吴生文用碘苯验证了甲酯的三氟甲基化用途。2020 年，Panja 等把这一用法拓展到含三个氮原子的五元环，用陈试剂甲酯将三唑 4 位的碘换成三氟甲基，制备了多克量级的化合物库。<a href=\"../../achievements/citations/extensions/index.html#panja-triazoles-2020\">Panja 等的原刊摘要与引文</a> · <a href=\"../../achievements/citations/international/index.html#bugden-triazoles-2024\">2024 年综述的反应图式与拟议机理</a></p>\n",
+      "new": "  <p id=\"a06-triazoles-2020\"><strong>从碘苯到碘代三唑。</strong> 1989 年，陈庆云与吴生文用碘苯验证了甲酯的三氟甲基化用途。2020 年，Panja 等把这一用法拓展到含三个氮原子的五元环，用陈试剂甲酯将三唑 4 位的碘换成三氟甲基。<a href=\"../../achievements/citations/extensions/index.html#panja-triazoles-2020\">Panja 等的原刊摘要与引文</a> · <a href=\"../../achievements/citations/international/index.html#bugden-triazoles-2024\">2024 年综述的反应图式与拟议机理</a></p>\n"
+    },
+    {
+      "old": "",
+      "new": "import triazole_sources_publication as triazole_sources\n"
+    },
+    {
+      "old": "                 (nanotube_triazole_access, nanotube_triazole_access.V319_ADDITIONS))\n",
+      "new": "                 (nanotube_triazole_access, nanotube_triazole_access.V319_ADDITIONS),\n                 (triazole_sources, triazole_sources.V320_ADDITIONS))\n"
+    }
+  ]
+}
