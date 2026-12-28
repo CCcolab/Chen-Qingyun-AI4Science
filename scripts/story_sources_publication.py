@@ -278,6 +278,7 @@ import nanotube_triazole_access_publication as nanotube_triazole_access
 import triazole_sources_publication as triazole_sources
 import home_major_views_publication as home_major_views
 import chen_mechanism_link_publication as chen_mechanism_link
+import hcfc_porphyrin_evidence_publication as hcfc_porphyrin_evidence
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -615,7 +616,8 @@ def _previous(root):
                  (nanotube_triazole_access, nanotube_triazole_access.V319_ADDITIONS),
                  (triazole_sources, triazole_sources.V320_ADDITIONS),
                  (home_major_views, home_major_views.V321_ADDITIONS),
-                 (chen_mechanism_link, chen_mechanism_link.V322_ADDITIONS))
+                 (chen_mechanism_link, chen_mechanism_link.V322_ADDITIONS),
+                 (hcfc_porphyrin_evidence, hcfc_porphyrin_evidence.V323_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
