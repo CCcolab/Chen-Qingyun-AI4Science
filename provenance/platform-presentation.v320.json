@@ -1,0 +1,192 @@
+{
+  "schema_version": "320.0",
+  "presentation_id": "PLATFORM-NANOTUBE-TRIAZOLE-ACCESS-20261228-v320",
+  "publication_kind": "nanotube_triazole_access",
+  "previous_presentation_commit": "2f407cf7eb7e917124a3602fc040d20e24b6f5b7",
+  "changed_html_paths": [
+    "achievements/citations/extensions/index.html",
+    "achievements/citations/international/index.html",
+    "achievements/citations/openalex/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v319.json",
+    "sha256": "f3092a76e07b74400f7cf09a7e285367a61a88778156ded5e18b6c0a30b8df2e",
+    "presentation_id": "PLATFORM-NANOTUBE-TRIAZOLE-CITATIONS-20261228-v319"
+  },
+  "change_reason": "为 Kwon、Panja、Bugden 三篇文献补充可访问的全文、摘要或题录入口。分列三唑模型和综述汇总数据，保留原刊页码、链接及原始施引样本。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/achievements/citations/extensions/index.html",
+      "old_sha256": "2d12928eefed9c961502a80dd8592889afc6e4997c99cd7744b2194f5495e73a",
+      "old_bytes": 56888,
+      "new_sha256": "39a54555f3dbb445f262c5383283f6ad5b4e709b41713026382e9bbb4fdaf8b0",
+      "new_bytes": 58566,
+      "edits": [
+        {
+          "old_offset": 13578,
+          "replacement": 0
+        },
+        {
+          "old_offset": 14151,
+          "replacement": 1
+        },
+        {
+          "old_offset": 14638,
+          "replacement": 2
+        },
+        {
+          "old_offset": 18756,
+          "replacement": 3
+        },
+        {
+          "old_offset": 19391,
+          "replacement": 4
+        },
+        {
+          "old_offset": 19550,
+          "replacement": 5
+        },
+        {
+          "old_offset": 19892,
+          "replacement": 6
+        },
+        {
+          "old_offset": 20274,
+          "replacement": 7
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/international/index.html",
+      "old_sha256": "ff70e7c309824193914f6535a9425d659f6b23f0ab69d14c74461c249b5950c6",
+      "old_bytes": 32899,
+      "new_sha256": "6774ad8071006c8af297134e55f48da95e3a415c1c3ffbc5d5c4be5d5a91e839",
+      "new_bytes": 33754,
+      "edits": [
+        {
+          "old_offset": 30119,
+          "replacement": 8
+        },
+        {
+          "old_offset": 30840,
+          "replacement": 9
+        },
+        {
+          "old_offset": 31452,
+          "replacement": 10
+        },
+        {
+          "old_offset": 31469,
+          "replacement": 11
+        }
+      ]
+    },
+    {
+      "path": "site/achievements/citations/openalex/index.html",
+      "old_sha256": "9c9c4cd8968e4358baa9d223cbf5897b62dcacbc33af8523acd843e96aa3d0df",
+      "old_bytes": 402678,
+      "new_sha256": "de65fa0cdef8f3d662ad471fb11006a180457e2c0170bdad28d9868a4ad94c9f",
+      "new_bytes": 403305,
+      "edits": [
+        {
+          "old_offset": 394186,
+          "replacement": 12
+        },
+        {
+          "old_offset": 394432,
+          "replacement": 13
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "190708a261f3c2b0efb4ea3a8b1d0389746f3e96c2214f5b55fa93fc6327bd3f",
+      "old_bytes": 46063,
+      "new_sha256": "0fc40f0cecb334466c5344f40b671adcc2cec6865872fbedb36e78d4d4c85d01",
+      "new_bytes": 46221,
+      "edits": [
+        {
+          "old_offset": 17255,
+          "replacement": 14
+        },
+        {
+          "old_offset": 40989,
+          "replacement": 15
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "          <p class=\"evidence\">第 6880 页图 2 的图注缩写式多列一个 CF₂。正文、第 6881 页图 3b、第 6882 页表 1 和补充材料第 2 页均支持全氟己基（–C₆F₁₃）。文献 20 见第 6884 页。</p>\n",
+      "new": "          <p class=\"evidence\"><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4915342/#fig2\" target=\"_blank\" rel=\"noopener noreferrer\">第 6880 页图 2</a>的图注缩写式多列一个 CF₂。正文、<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4915342/#fig3\" target=\"_blank\" rel=\"noopener noreferrer\">第 6881 页图 3b</a>、<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4915342/#tbl1\" target=\"_blank\" rel=\"noopener noreferrer\">第 6882 页表 1</a>和补充材料第 2 页均支持全氟己基（–C₆F₁₃）。<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4915342/#ref20\" target=\"_blank\" rel=\"noopener noreferrer\">文献 20 见第 6884 页</a>。</p>\n"
+    },
+    {
+      "old": "            <a href=\"https://doi.org/10.1021/jacs.6b03618\" target=\"_blank\" rel=\"noopener noreferrer\">JACS 原刊（可能需验证）↗</a>\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "          <details class=\"legacy-links\">\n            <summary>ACS 原刊入口（可能需验证）</summary>\n            <div class=\"source-links\">\n              <a href=\"https://doi.org/10.1021/jacs.6b03618\" target=\"_blank\" rel=\"noopener noreferrer\">JACS 原刊 · 10.1021/jacs.6b03618 ↗</a>\n            </div>\n          </details>\n"
+    },
+    {
+      "old": "          <p class=\"muted\">Journal of Fluorine Chemistry 236, 109516</p>\n",
+      "new": "          <p class=\"muted\">Journal of Fluorine Chemistry 236，文章号 109516</p>\n"
+    },
+    {
+      "old": "          <p class=\"evidence\">原刊摘要报告了实验室制备规模，未逐一核实各产物的分离质量。</p>\n",
+      "new": "          <p><strong>模型反应与制备规模</strong>　图式 1 所述的模型前体 <strong>5a</strong> 由 2-溴-4-氯苯胺经四步制得。作者选它来研究如何把碘代三唑转化为目标三氟甲基三唑 <strong>6a</strong>。</p>\n          <p class=\"evidence\">摘要和第 4 条研究亮点将多克量级用于描述化合物库的制备。原刊公开预览未指明哪一种产物按此规模分离，具体化合物、分离质量、收率和实验页码仍待全文核实。</p>\n"
+    },
+    {
+      "old": "            <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0022113920300671\" target=\"_blank\" rel=\"noopener noreferrer\">原刊摘要与书目（可能需验证）↗</a>\n",
+      "new": "            <a href=\"https://api.openaire.eu/graph/v3/research-products/doi_dedup___::72b323566d267be60b7ad91246a45141\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAIRE 英文摘要（检索 multi-gram）↗</a>\n            <a href=\"https://chooser.crossref.org/?doi=10.1016%2Fj.jfluchem.2020.109516\" target=\"_blank\" rel=\"noopener noreferrer\">Crossref 题名与作者 ↗</a>\n"
+    },
+    {
+      "old": "            <a href=\"../international/index.html#bugden-triazoles-2024\">2024 年综述 · 图式 23</a>\n",
+      "new": "            <a href=\"../international/index.html#bugden-triazoles-2024\">2024 年综述第 5945 页 · 图式 23A 的 11 个实例</a>\n"
+    },
+    {
+      "old": "",
+      "new": "          <details class=\"legacy-links\">\n            <summary>ScienceDirect 原刊入口（全文可能需机构权限）</summary>\n            <div class=\"source-links\">\n              <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0022113920300671\" target=\"_blank\" rel=\"noopener noreferrer\">原刊预览与图式 1 说明 · 10.1016/j.jfluchem.2020.109516 ↗</a>\n            </div>\n          </details>\n"
+    },
+    {
+      "old": "",
+      "new": "          <p><strong>11 个实例的收率为 25%–63%</strong>　图式 23A 列出的反应条件为碘化亚铜 0.86 当量、MDFA 5 当量、四丁基碘化铵 0.33 当量，在六甲基磷酰三胺（HMPA）中于 80 °C 反应 2 小时。这个范围涵盖多种底物，无法据此确定 Panja 原文中 6a 的收率或分离质量。</p>\n"
+    },
+    {
+      "old": "            <a href=\"https://pubs.rsc.org/en/content/articlepdf/2024/qo/d4qo01334d#page=8\" target=\"_blank\" rel=\"noopener noreferrer\">原刊第 5945 页 · 图式 23 ↗</a>\n            <a href=\"https://pubs.rsc.org/en/content/articlepdf/2024/qo/d4qo01334d#page=37\" target=\"_blank\" rel=\"noopener noreferrer\">第 5974 页 · 参考文献 ↗</a>\n            <a href=\"https://doi.org/10.1039/D4QO01334D\" target=\"_blank\" rel=\"noopener noreferrer\">RSC 开放综述 ↗</a>\n",
+      "new": "            <a href=\"https://chooser.crossref.org/?doi=10.1039%2Fd4qo01334d\" target=\"_blank\" rel=\"noopener noreferrer\">Crossref 题名与作者 ↗</a>\n"
+    },
+    {
+      "old": "",
+      "new": "            <a href=\"../openalex/index.html?doi=10.1039%2Fd4qo01334d#sample-search-title\">OpenAlex 施引样本</a>\n"
+    },
+    {
+      "old": "",
+      "new": "          <details class=\"legacy-links\">\n            <summary>RSC 原刊与 PDF 页码（开放获取，可能需验证）</summary>\n            <div class=\"source-links\">\n              <a href=\"https://pubs.rsc.org/en/content/articlepdf/2024/qo/d4qo01334d#page=8\" target=\"_blank\" rel=\"noopener noreferrer\">原刊第 5945 页 · 图式 23 ↗</a>\n              <a href=\"https://pubs.rsc.org/en/content/articlepdf/2024/qo/d4qo01334d#page=37\" target=\"_blank\" rel=\"noopener noreferrer\">第 5974 页 · 参考文献 ↗</a>\n              <a href=\"https://doi.org/10.1039/D4QO01334D\" target=\"_blank\" rel=\"noopener noreferrer\">RSC 开放综述 · 10.1039/D4QO01334D ↗</a>\n            </div>\n          </details>\n"
+    },
+    {
+      "old": "",
+      "new": "    bibliography_href: \"https://chooser.crossref.org/?doi=10.1016%2Fj.jfluchem.2020.109516\",\n"
+    },
+    {
+      "old": "",
+      "new": "  }],\n  [\"https://doi.org/10.1039/d4qo01334d\", {\n    keywords: \"Bugden MDFA 三唑 三氟甲基化 陈试剂 甲酯 陈庆云 吴生文 图式 23A\",\n    bibliography_href: \"https://chooser.crossref.org/?doi=10.1039%2Fd4qo01334d\",\n    note: \"Bugden 等在第 5945 页图式 23A 汇总了 11 个三唑三氟甲基化实例。文献 57、58 分别指向 Panja 等的应用和陈庆云、吴生文的原作。\",\n    label: \"查看图式 23 的条件、引文与原刊入口\",\n    href: \"../international/index.html#bugden-triazoles-2024\"\n"
+    },
+    {
+      "old": "",
+      "new": "import nanotube_triazole_access_publication as nanotube_triazole_access\n"
+    },
+    {
+      "old": "                 (nanotube_triazole_citations, nanotube_triazole_citations.V318_ADDITIONS))\n",
+      "new": "                 (nanotube_triazole_citations, nanotube_triazole_citations.V318_ADDITIONS),\n                 (nanotube_triazole_access, nanotube_triazole_access.V319_ADDITIONS))\n"
+    }
+  ]
+}
