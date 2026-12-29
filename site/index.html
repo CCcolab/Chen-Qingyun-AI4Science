@@ -194,6 +194,27 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
 @media(min-width:74rem) and (max-width:94rem){
   #people-scheme-modal .people-scheme-hint{display:block}
 }
+#research-panorama {
+  max-width: none;
+  margin: 24px auto 0;
+  border-top: 4px solid #176e62;
+  border-radius: 12px;
+  font-family: var(--home-section-font);
+}
+#research-panorama .major-diagram-toolbar { padding: .75rem 1rem 0; gap: .35rem; }
+#research-panorama h2 { margin: 0; font: 700 1.2rem/1.4 var(--home-section-font); color: var(--ink); }
+#research-panorama .people-scheme-preview { padding: 0; cursor: zoom-in; outline-offset: -3px; }
+#research-panorama .people-scheme-action { min-height: 44px; margin: 0; }
+#research-panorama .people-scheme-action[hidden] { display: none; }
+#research-panorama .major-diagram-viewport { border-radius: 0 0 11px 11px; }
+@media screen and (max-width: 1121px) {
+  #research-panorama .major-diagram-scroll-hint { display: inline; }
+}
+@media screen {
+  #research-panorama .people-scheme-preview { min-width: 66rem; }
+  #people-scheme-modal .people-scheme-view .panorama-image { min-width: 132rem; }
+  #people-scheme-modal:has(.panorama-image) .people-scheme-hint { display: block; }
+}
 .home-echo-publications,.home-achievement-echo-grid>.home-echo-openalex{grid-column:1/-1}
 .home-echo-publications>h3{margin:.3rem 0 .65rem;font-size:var(--archive-card-size);line-height:1.35}
 .home-echo-publications-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:.75rem;align-items:stretch}
@@ -474,6 +495,18 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
     <img src="assets/chen-qingyun-color.png" width="861" height="1135" alt="陈庆云院士肖像" decoding="async">
   </picture>
 </a><figcaption id="home-portrait-caption">陈庆云院士<small class="portrait-lifespan" aria-label="生卒日期：1929年1月25日至2023年3月2日">（<time datetime="1929-01-25">1929.1.25</time>—<time datetime="2023-03-02">2023.3.2</time>）</small></figcaption></figure></div></section>
+<figure id="research-panorama" class="wrap people-scheme" aria-labelledby="panorama-title">
+  <div class="major-diagram-toolbar">
+    <h2 id="panorama-title">科研全景图</h2>
+    <span class="major-diagram-scroll-hint">左右滑动</span>
+    <button class="people-scheme-action major-diagram-action" type="button" aria-haspopup="dialog" aria-controls="people-scheme-modal" hidden>放大图解</button>
+  </div>
+  <div class="major-diagram-viewport" role="region" aria-label="有机氟化学全景图，可左右滑动" tabindex="0">
+    <a class="people-scheme-preview" href="assets/chen_qingyun_organofluorine_panorama_v6.svg" data-title="有机氟化学全景图" aria-label="放大陈庆云与合作者的有机氟化学研究全景图">
+      <img class="panorama-image" src="assets/chen_qingyun_organofluorine_panorama_v6.svg" width="1680" height="980" alt="陈庆云与合作者的有机氟化学研究，1958—2022 年。上方按年代展示五个代表性分子，下方呈现八条科研成果线，从含氟材料、工业应用与选择性成键到大环结构研究。">
+    </a>
+  </div>
+</figure>
 <section class="major-achievements" id="major-achievements" aria-labelledby="major-achievements-title" data-diagram-switcher>
   <div class="wrap major-achievements-panel">
     <div class="major-achievements-heading" id="chen-reagent-achievement" data-diagram-text-entry>
@@ -990,15 +1023,10 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
   const viewer = dialog.querySelector('.people-scheme-view');
   let opener;
 
-  const figure = document.getElementById('home-people-scheme1');
-  const viewport = figure.querySelector('.major-diagram-viewport');
-  const link = figure.querySelector('.people-scheme-preview');
-  const enlarge = figure.querySelector('button');
-  link.setAttribute('aria-haspopup', 'dialog');
-  link.setAttribute('aria-controls', dialog.id);
-  enlarge.hidden = false;
-
-  function showLifeDiagram(event) {
+  function showDiagram(event) {
+    const figure = event.currentTarget.closest('.people-scheme');
+    const viewport = figure.querySelector('.major-diagram-viewport');
+    const link = figure.querySelector('.people-scheme-preview');
     if (event.currentTarget === link && (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)) return;
     event.preventDefault();
     opener = event.currentTarget;
@@ -1009,8 +1037,15 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
     dialog.showModal();
     viewer.scrollTo(position * (viewer.scrollWidth - viewer.clientWidth), 0);
   }
-  link.addEventListener('click', showLifeDiagram);
-  enlarge.addEventListener('click', showLifeDiagram);
+  for (const figure of document.querySelectorAll('.people-scheme')) {
+    const link = figure.querySelector('.people-scheme-preview');
+    const enlarge = figure.querySelector('.people-scheme-action');
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.setAttribute('aria-controls', dialog.id);
+    enlarge.hidden = false;
+    link.addEventListener('click', showDiagram);
+    enlarge.addEventListener('click', showDiagram);
+  }
 
   dialog.addEventListener('close', () => opener.focus({preventScroll: true}));
 })();

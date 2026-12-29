@@ -1,0 +1,98 @@
+{
+  "schema_version": "331.0",
+  "presentation_id": "PLATFORM-HOME-PANORAMA-20261229-v331",
+  "publication_kind": "home_panorama",
+  "previous_presentation_commit": "d266fb19e24358172901dfb593b19d2ef7f28b71",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v330.json",
+    "sha256": "5f9031ff468cd049e49b8f9c3de861f515f7dfafd29dc20c32f9e34fd8c506d3",
+    "presentation_id": "PLATFORM-FLUOROKETONE-TABLE-20261229-v330"
+  },
+  "change_reason": "在首页四项主要学术成就之前展示用户提供的 V6 有机氟化学全景图，沿用年表图解的放大与横滑功能。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [
+    {
+      "path": "assets/chen_qingyun_organofluorine_panorama_v6.svg",
+      "sha256": "a9d30992bdc81a5e922ff7bced0389f7ba4a7b9aa263aa4092ed89b2b1eea846",
+      "bytes": 104561
+    }
+  ],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "1908ec9a84648d6a9881aaf53ec5271a21e44bb6617792f25b160ceb9bc2ae22",
+      "old_bytes": 305298,
+      "new_sha256": "0f4bc4b7431e6572a076d3612191da648a4b91a98de23a83eaf42192592d25bf",
+      "new_bytes": 307599,
+      "edits": [
+        {
+          "old_offset": 11447,
+          "replacement": 0
+        },
+        {
+          "old_offset": 26067,
+          "replacement": 1
+        },
+        {
+          "old_offset": 85649,
+          "replacement": 2
+        },
+        {
+          "old_offset": 86575,
+          "replacement": 3
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "3acf9cce42c4216ad828a8e0969c34ceb9d035ef91b70bea3c0e69fd573b0215",
+      "old_bytes": 47641,
+      "new_sha256": "c5b6698919368f04c63336066c5f14af3c6fea17c5849bfeb4170ab83f7a1c2b",
+      "new_bytes": 47755,
+      "edits": [
+        {
+          "old_offset": 17967,
+          "replacement": 4
+        },
+        {
+          "old_offset": 42585,
+          "replacement": 5
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "}\n#research-panorama {\n  max-width: none;\n  margin: 24px auto 0;\n  border-top: 4px solid #176e62;\n  border-radius: 12px;\n  font-family: var(--home-section-font);\n}\n#research-panorama .major-diagram-toolbar { padding: .75rem 1rem 0; gap: .35rem; }\n#research-panorama h2 { margin: 0; font: 700 1.2rem/1.4 var(--home-section-font); color: var(--ink); }\n#research-panorama .people-scheme-preview { padding: 0; cursor: zoom-in; outline-offset: -3px; }\n#research-panorama .people-scheme-action { min-height: 44px; margin: 0; }\n#research-panorama .people-scheme-action[hidden] { display: none; }\n#research-panorama .major-diagram-viewport { border-radius: 0 0 11px 11px; }\n@media screen and (max-width: 1121px) {\n  #research-panorama .major-diagram-scroll-hint { display: inline; }\n}\n@media screen {\n  #research-panorama .people-scheme-preview { min-width: 66rem; }\n  #people-scheme-modal .people-scheme-view .panorama-image { min-width: 132rem; }\n  #people-scheme-modal:has(.panorama-image) .people-scheme-hint { display: block; }\n"
+    },
+    {
+      "old": "",
+      "new": "<figure id=\"research-panorama\" class=\"wrap people-scheme\" aria-labelledby=\"panorama-title\">\n  <div class=\"major-diagram-toolbar\">\n    <h2 id=\"panorama-title\">科研全景图</h2>\n    <span class=\"major-diagram-scroll-hint\">左右滑动</span>\n    <button class=\"people-scheme-action major-diagram-action\" type=\"button\" aria-haspopup=\"dialog\" aria-controls=\"people-scheme-modal\" hidden>放大图解</button>\n  </div>\n  <div class=\"major-diagram-viewport\" role=\"region\" aria-label=\"有机氟化学全景图，可左右滑动\" tabindex=\"0\">\n    <a class=\"people-scheme-preview\" href=\"assets/chen_qingyun_organofluorine_panorama_v6.svg\" data-title=\"有机氟化学全景图\" aria-label=\"放大陈庆云与合作者的有机氟化学研究全景图\">\n      <img class=\"panorama-image\" src=\"assets/chen_qingyun_organofluorine_panorama_v6.svg\" width=\"1680\" height=\"980\" alt=\"陈庆云与合作者的有机氟化学研究，1958—2022 年。上方按年代展示五个代表性分子，下方呈现八条科研成果线，从含氟材料、工业应用与选择性成键到大环结构研究。\">\n    </a>\n  </div>\n</figure>\n"
+    },
+    {
+      "old": "  const figure = document.getElementById('home-people-scheme1');\n  const viewport = figure.querySelector('.major-diagram-viewport');\n  const link = figure.querySelector('.people-scheme-preview');\n  const enlarge = figure.querySelector('button');\n  link.setAttribute('aria-haspopup', 'dialog');\n  link.setAttribute('aria-controls', dialog.id);\n  enlarge.hidden = false;\n\n  function showLifeDiagram(event) {\n",
+      "new": "  function showDiagram(event) {\n    const figure = event.currentTarget.closest('.people-scheme');\n    const viewport = figure.querySelector('.major-diagram-viewport');\n    const link = figure.querySelector('.people-scheme-preview');\n"
+    },
+    {
+      "old": "  link.addEventListener('click', showLifeDiagram);\n  enlarge.addEventListener('click', showLifeDiagram);\n",
+      "new": "  for (const figure of document.querySelectorAll('.people-scheme')) {\n    const link = figure.querySelector('.people-scheme-preview');\n    const enlarge = figure.querySelector('.people-scheme-action');\n    link.setAttribute('aria-haspopup', 'dialog');\n    link.setAttribute('aria-controls', dialog.id);\n    enlarge.hidden = false;\n    link.addEventListener('click', showDiagram);\n    enlarge.addEventListener('click', showDiagram);\n  }\n"
+    },
+    {
+      "old": "",
+      "new": "import home_panorama_publication as home_panorama\n"
+    },
+    {
+      "old": "                 (fluoroketone_table, fluoroketone_table.V329_ADDITIONS))\n",
+      "new": "                 (fluoroketone_table, fluoroketone_table.V329_ADDITIONS),\n                 (home_panorama, home_panorama.V330_ADDITIONS))\n"
+    }
+  ]
+}
