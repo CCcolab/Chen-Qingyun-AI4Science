@@ -1,0 +1,162 @@
+{
+  "schema_version": "333.0",
+  "presentation_id": "PLATFORM-PORPHYRIN-PYNE1-20261229-v333",
+  "publication_kind": "porphyrin_pyne1",
+  "previous_presentation_commit": "7d8dc6c0159ab7a830b79e72004e047c9d22333a",
+  "changed_html_paths": [],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v332.json",
+    "sha256": "3c88485edad957ac7cdd91bef71f22e1d14bb89a5e1611cce191d7d42bd22d40",
+    "presentation_id": "PLATFORM-HOME-PANORAMA-V8-20261229-v332"
+  },
+  "change_reason": "据 2022 年原刊图式 1、图 2 和支持信息 S6 修正卟啉图 3B 中 Pyne1 的氮位、键序及甲酰胺连接，区分晶体结构与环流证据。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/assets/porphyrin_scheme3b_inner_carbon.svg",
+      "old_sha256": "6ecc03044e1d00691f320a118479e0d93a45f23993830445abb7f8dbcdacda16",
+      "old_bytes": 29110,
+      "new_sha256": "d015f683bef283d38f0aab21bf93cdb203928deb6230dcd3c50f90e4035ab20d",
+      "new_bytes": 30103,
+      "edits": [
+        {
+          "old_offset": 253,
+          "replacement": 0
+        },
+        {
+          "old_offset": 21451,
+          "replacement": 1
+        },
+        {
+          "old_offset": 23248,
+          "replacement": 2
+        },
+        {
+          "old_offset": 23444,
+          "replacement": 3
+        },
+        {
+          "old_offset": 23650,
+          "replacement": 4
+        },
+        {
+          "old_offset": 23947,
+          "replacement": 5
+        },
+        {
+          "old_offset": 24259,
+          "replacement": 6
+        },
+        {
+          "old_offset": 24406,
+          "replacement": 7
+        },
+        {
+          "old_offset": 24629,
+          "replacement": 8
+        },
+        {
+          "old_offset": 25899,
+          "replacement": 9
+        },
+        {
+          "old_offset": 26390,
+          "replacement": 10
+        },
+        {
+          "old_offset": 27288,
+          "replacement": 11
+        },
+        {
+          "old_offset": 28032,
+          "replacement": 12
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "c1fd2a946b863e0982ec8e0234eb2e90c9b1129bbd5baafe169ee31f48cdab8b",
+      "old_bytes": 47881,
+      "new_sha256": "8496f6745329e4641eaacfa620bf5d726408de56c577b368aa6dceaa87a4802a",
+      "new_bytes": 48003,
+      "edits": [
+        {
+          "old_offset": 18073,
+          "replacement": 13
+        },
+        {
+          "old_offset": 42829,
+          "replacement": 14
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "  <desc id=\"porph-s3b-desc\">氮错位卟啉（NCP）骨架拓扑与四项独立反应对照图。A 区并排对比常规卟啉（四个氮全部朝内）与氮错位卟啉（一个吡咯翻转，碳 C21 朝内、氮 N 朝外）。B 区左右两栏各从对应金属配合物独立起画（无跨论文物质转化箭头）：左栏 Ni(II) 配合物 Ni1 两条独立路径，2008 年铜粉与 I(CF2)4Cl 在 DMSO 100 ℃ 得内侧接 –(CF2)4Cl 的 2008 Ni1b（88%），2012 年三氟甲基锍盐在 THF 回流 8 h 得内侧接 –CF3 的 2012 Ni1a（75%，27.8 mg）；下方放大 2008 Ni1b 单晶（CCDC 689873 / COD 7103484）两条相邻键：Ni–C21 为 2.033(7) Å，新形成的 C21–C25 碳碳键为 1.580(10) Å，C25 向外续接三个 CF2 与末端 Cl。右栏 Ag(III) 并列 2010 年外侧 C=N 醇反应（2010 Ag2，转化 58%、按消耗计 78%，作为问题来源且不直连 2022 Ag1）与 2022 年母体 Ag1 经 LiOH 40 当量、MeI、THF 室温 24 h 错位吡咯开环生成无氟无金属 18π 大环 2022 Pyne1（53%，34.9 mg），旁注游离碱与 Ni(II) 型 NCP 同条件均未得目标。C 区按 2022 年原刊图 2 与 SI S5–S6 编号放大 Pyne1 单晶结构（CCDC 834814），突出嵌环三键 C13≡C14（1.221(3) Å）、三个完整吡咯、外接 –N(CH3)–C(=O)H（IR 1674 cm-1）及内向 N–CH3（δ −3.88 / S6 −3.89）。</desc>\n",
+      "new": "  <desc id=\"porph-s3b-desc\">氮错位卟啉（NCP）骨架拓扑与四项独立反应对照图。A 区并排对比常规卟啉（四个氮全部朝内）与氮错位卟啉（一个吡咯翻转，碳 C21 朝内、氮 N 朝外）。B 区左右两栏各从对应金属配合物独立起画（无跨论文物质转化箭头）：左栏 Ni(II) 配合物 Ni1 两条独立路径，2008 年铜粉与 I(CF2)4Cl 在 DMSO 100 ℃ 得内侧接 –(CF2)4Cl 的 2008 Ni1b（88%），2012 年三氟甲基锍盐在 THF 回流 8 h 得内侧接 –CF3 的 2012 Ni1a（75%，27.8 mg）；下方放大 2008 Ni1b 单晶（CCDC 689873 / COD 7103484）两条相邻键：Ni–C21 为 2.033(7) Å，新形成的 C21–C25 碳碳键为 1.580(10) Å，C25 向外续接三个 CF2 与末端 Cl。右栏 Ag(III) 并列 2010 年外侧 C=N 醇反应（2010 Ag2，转化 58%、按消耗计 78%，作为问题来源且不直连 2022 Ag1）与 2022 年母体 Ag1 经 LiOH 40 当量、MeI、THF 室温 24 h 错位吡咯开环生成无氟无银 18π 大环 2022 Pyne1（53%，34.9 mg），旁注游离碱与 Ni(II) 型 NCP 同条件均未得目标。C 区按 2022 年原刊 Scheme 1、图 2 与 SI S5–S6 精确绘制 Pyne1 单晶结构（CCDC 834814，分子式 C46H34N4O），突出嵌环三键 C13≡C14（1.221(3) Å）、左侧吡咯内向 N–CH3（δ −3.88 / S6 −3.89）、下方吡咯亚胺 N、右侧吡咯 NH 以及直连大环碳的外接 N(CH3)–C(=O)H（IR 1674 cm-1）。</desc>\n"
+    },
+    {
+      "old": "  <text class=\"note\" x=\"794\" y=\"490\" text-anchor=\"middle\" style=\"font-size:10.4px;\">（无氟 · 无中心金属）</text>\n",
+      "new": "  <text class=\"note\" x=\"794\" y=\"490\" text-anchor=\"middle\" style=\"font-size:10.4px;\">（产物无氟、无银）</text>\n"
+    },
+    {
+      "old": "  <!-- Magnified Pyne1 Macrocycle (3 intact pyrroles + embedded C13≡C14 + exocyclic -N(CH3)-C(=O)H + inward N-CH3) -->\n",
+      "new": "  <!-- Magnified Pyne1 Macrocycle (EXACT S6 connectivity verified to C46H34N4O: Left = N-CH3, Bottom = imine N, Right = NH, straight bond to N(CH3)-C(=O)H!) -->\n"
+    },
+    {
+      "old": "  <g transform=\"translate(262, 686) scale(0.84)\" aria-label=\"2022 Pyne1 含三键 18π 芳香大环放大结构\">\n",
+      "new": "  <g transform=\"translate(262, 686) scale(0.84)\" aria-label=\"2022 Pyne1 按原刊 Scheme 1、图 2 与 SI S6 精确重绘：左侧 N-CH3、下方亚胺 N、右侧 NH、嵌环三键 C13≡C14\">\n"
+    },
+    {
+      "old": "    <polyline fill=\"none\" stroke=\"#183632\" stroke-width=\"1.9\" stroke-linejoin=\"round\"\n",
+      "new": "    <polyline fill=\"none\" stroke=\"#183632\" stroke-width=\"2\" stroke-linejoin=\"round\"\n"
+    },
+    {
+      "old": "    <g stroke=\"#294c46\" stroke-width=\"1.6\">\n",
+      "new": "    <g stroke=\"#294c46\" stroke-width=\"1.7\">\n"
+    },
+    {
+      "old": "    <!-- Conjugated double bonds on intact pyrroles -->\n    <g stroke=\"#183632\" stroke-width=\"1.4\">\n",
+      "new": "    <!-- EXACT 9 DOUBLE BONDS MATCHING 2022 Org. Lett. Scheme 1 / SI S6 SMILES (C46H34N4O) -->\n    <g stroke=\"#183632\" stroke-width=\"1.65\" stroke-linecap=\"round\">\n      <!-- 1. Left pyrrole outer beta=beta -->\n"
+    },
+    {
+      "old": "      <line x1=\"67\" y1=\"-8\" x2=\"67\" y2=\"8\"/>\n      <line x1=\"-9\" y1=\"53\" x2=\"9\" y2=\"53\"/>\n      <line x1=\"-43\" y1=\"29\" x2=\"-22\" y2=\"33\"/>\n      <line x1=\"43\" y1=\"29\" x2=\"22\" y2=\"33\"/>\n",
+      "new": "      <!-- 2. NW meso = Left top alpha -->\n      <line x1=\"-47.2\" y1=\"-15.8\" x2=\"-42.4\" y2=\"-29.4\"/>\n      <!-- 3. SW meso = Left bottom alpha -->\n      <line x1=\"-47.2\" y1=\"15.8\" x2=\"-42.4\" y2=\"30.6\"/>\n      <!-- 4. Bottom pyrrole outer beta=beta -->\n      <line x1=\"-9.5\" y1=\"53\" x2=\"9.5\" y2=\"53\"/>\n      <!-- 5. Bottom pyrrole left alpha = imine N -->\n      <line x1=\"-17.5\" y1=\"31.5\" x2=\"-6.5\" y2=\"22.3\"/>\n      <!-- 6. SE meso = Bottom right alpha -->\n      <line x1=\"22.0\" y1=\"33.4\" x2=\"43.2\" y2=\"29.5\"/>\n      <!-- 7. Right pyrrole (NH): bottom alpha = bottom beta -->\n      <line x1=\"53.6\" y1=\"11.0\" x2=\"68.5\" y2=\"6.5\"/>\n      <!-- 8. Right pyrrole (NH): top alpha = top beta -->\n      <line x1=\"53.6\" y1=\"-11.0\" x2=\"68.5\" y2=\"-6.5\"/>\n      <!-- 9. NE meso = C_amide -->\n      <line x1=\"38.2\" y1=\"-34.2\" x2=\"46.2\" y2=\"-26.2\"/>\n"
+    },
+    {
+      "old": "    <g stroke=\"#9c6228\" stroke-width=\"1.4\">\n",
+      "new": "    <g stroke=\"#9c6228\" stroke-width=\"1.45\">\n"
+    },
+    {
+      "old": "    <!-- Exocyclic -N(CH3)-C(=O)H arm attached cleanly to ring carbon (40,-38) adjacent to C14 -->\n    <line x1=\"40\" y1=\"-38\" x2=\"62\" y2=\"-52\" stroke=\"#aa7545\" stroke-width=\"2.1\"/>\n    <line x1=\"62\" y1=\"-52\" x2=\"96\" y2=\"-52\" stroke=\"#aa7545\" stroke-width=\"2.1\"/>\n    <text class=\"chem-sm c-keep\" x=\"102\" y=\"-48\" text-anchor=\"start\">–N(CH₃)–C(=O)H</text>\n",
+      "new": "    <!-- SINGLE STRAIGHT BOND directly from ring carbon C_amide (40,-38) to N(CH3)-C(=O)H (ZERO extra carbon bend!) -->\n    <line x1=\"40\" y1=\"-38\" x2=\"74\" y2=\"-54\" stroke=\"#aa7545\" stroke-width=\"2.1\"/>\n    <text class=\"chem-sm c-keep\" x=\"78\" y=\"-50\" text-anchor=\"start\">N(CH₃)–C(=O)H</text>\n"
+    },
+    {
+      "old": "    <!-- Inner Pyrrole N & Inward N-CH3 (South pyrrole) -->\n    <text class=\"chem-xs\" x=\"-33\" y=\"4\" text-anchor=\"middle\">NH</text>\n    <text class=\"chem-xs\" x=\"33\" y=\"4\" text-anchor=\"middle\">N</text>\n    <text class=\"chem-xs c-new\" x=\"0\" y=\"27\" text-anchor=\"middle\">N</text>\n    <line x1=\"0\" y1=\"15\" x2=\"0\" y2=\"2\" stroke=\"#176e62\" stroke-width=\"2.1\"/>\n    <text class=\"chem-xs c-new\" x=\"0\" y=\"-2\" text-anchor=\"middle\">CH₃</text>\n",
+      "new": "    <!-- EXACT S6 NITROGEN POSITIONS: Left = inward N-CH3, Bottom = imine N, Right = NH -->\n    <text class=\"chem-xs c-new\" x=\"-33\" y=\"4\" text-anchor=\"middle\">N</text>\n    <line x1=\"-25\" y1=\"0\" x2=\"-13\" y2=\"0\" stroke=\"#176e62\" stroke-width=\"2.1\"/>\n    <text class=\"chem-xs c-new\" x=\"-10\" y=\"3.8\" text-anchor=\"start\" style=\"font-size:9.4px;\">CH₃</text>\n    <text class=\"chem-xs\" x=\"0\" y=\"27\" text-anchor=\"middle\">N</text>\n    <text class=\"chem-xs\" x=\"33\" y=\"4\" text-anchor=\"middle\">NH</text>\n"
+    },
+    {
+      "old": "    <text class=\"body-t\" x=\"104\" y=\"24\" text-anchor=\"start\" style=\"font-size:12px;\">内向 N–CH₃（强屏蔽）</text>\n    <text class=\"note\" x=\"104\" y=\"42\" text-anchor=\"start\" style=\"font-size:11.5px;\">¹H δ −3.88（S6 记 −3.89）</text>\n",
+      "new": "    <text class=\"body-t\" x=\"104\" y=\"24\" text-anchor=\"start\" style=\"font-size:12px;\">左侧吡咯内向 N–CH₃（强屏蔽）</text>\n    <text class=\"note\" x=\"104\" y=\"42\" text-anchor=\"start\" style=\"font-size:11.5px;\">¹H δ −3.88（S6 记 −3.89）· C₄₆H₃₄N₄O</text>\n"
+    },
+    {
+      "old": "  <text class=\"body\" x=\"654\" y=\"673\" style=\"font-size:11.4px;\">及连接关系直接确证嵌环三键，产物无氟、无金属，保留 18π 芳香共轭。</text>\n",
+      "new": "  <text class=\"body\" x=\"654\" y=\"673\" style=\"font-size:11.4px;\">及连接关系支持嵌环三键，产物无氟、无银；18π 环流另由光谱与计算支撑。</text>\n"
+    },
+    {
+      "old": "",
+      "new": "import porphyrin_pyne1_publication as porphyrin_pyne1\n"
+    },
+    {
+      "old": "                 (home_panorama_v8, home_panorama_v8.V331_ADDITIONS))\n",
+      "new": "                 (home_panorama_v8, home_panorama_v8.V331_ADDITIONS),\n                 (porphyrin_pyne1, porphyrin_pyne1.V332_ADDITIONS))\n"
+    }
+  ]
+}
