@@ -1,0 +1,126 @@
+{
+  "schema_version": "328.0",
+  "presentation_id": "PLATFORM-FLUOROKETONE-READINGS-20261229-v328",
+  "publication_kind": "fluoroketone_readings",
+  "previous_presentation_commit": "52d14c86be90f1cd67e224457d7048d07d16aed4",
+  "changed_html_paths": [
+    "topics/early-fluoroketones/carbonyl.html",
+    "topics/early-fluoroketones/references.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v327.json",
+    "sha256": "e974748b885e70c22b1cf4feae042efbcfd74891ce11dfeeef2ef1e9a6e5b60a",
+    "presentation_id": "PLATFORM-FLUOROKETONE-CHAPTERS-20261229-v327"
+  },
+  "change_reason": "保留六个原刊入口，按可读内容和原刊访问条件分列。以同期原作和回引文献核对两种芳胺的成键位置，区分 1960、1962、1985 年的实验与收率。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/early-fluoroketones/carbonyl.html",
+      "old_sha256": "9bfbb2b445154aeb348ad44500a6393eef538089a9e9273f34ae1a42f143554b",
+      "old_bytes": 18992,
+      "new_sha256": "f3279537325752d00024ccb5cdfdc1eeb34a4e0fe06fce2e5930f0617e0650ef",
+      "new_bytes": 20472,
+      "edits": [
+        {
+          "old_offset": 13362,
+          "replacement": 0
+        },
+        {
+          "old_offset": 15044,
+          "replacement": 1
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/references.html",
+      "old_sha256": "a748a964a5ce0ebe69702e20e288b442bc6acfa87858051ee02d1b71fdef68cb",
+      "old_bytes": 26598,
+      "new_sha256": "51f3e13072d0fc94a81a6d77e983f55415582a158a389eea963ff8ead201514e",
+      "new_bytes": 30286,
+      "edits": [
+        {
+          "old_offset": 4136,
+          "replacement": 2
+        },
+        {
+          "old_offset": 9301,
+          "replacement": 3
+        },
+        {
+          "old_offset": 11241,
+          "replacement": 4
+        },
+        {
+          "old_offset": 16365,
+          "replacement": 5
+        },
+        {
+          "old_offset": 21433,
+          "replacement": 6
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "fac27c08ad6ce4896bcd2dfadbe5e8fc4d6189e24ccd7d7645fb6d8c6ba221a9",
+      "old_bytes": 47215,
+      "new_sha256": "5d916a6f404f55ae187a02a61053f6d1b08d53f0ac9c73918ee0a232f68cdce5",
+      "new_bytes": 47361,
+      "edits": [
+        {
+          "old_offset": 17775,
+          "replacement": 7
+        },
+        {
+          "old_offset": 42153,
+          "replacement": 8
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "<section class=\"guide-card\" aria-labelledby=\"a01-1962\"><h2 id=\"a01-1962\">苯胺和二甲基苯胺，反应发生在哪里？</h2>\n\n<p>1962 年，克鲁扬茨、甘巴里扬、陈庆云和罗赫林在<a href=\"references.html#ref-cq-r02\">《六氟丙酮的一些反应》</a>中继续考察亲核试剂。胺分子上的氮和带有供电子基团的芳环，都值得追踪。两篇后来的综述分别引述了这项工作的不同结果。</p>\n<h3>苯胺的氮端</h3>\n<p>据<a href=\"references.html#ref-hfa-1992\">Osipov 等 1992 年综述第 799 页、文献 [22]</a>，在共沸蒸馏条件下，六氟丙酮与苯胺未得到预期的亚胺。氮加成形成的半缩胺受热分解，回到原料。加成能发生，并不保证随后能脱水形成 C=N 键。</p>\n<h3>N,N-二甲基苯胺的芳环</h3>\n<p>据<a href=\"references.html#ref-hfa-1989\">甘巴里扬、罗赫林等 1989 年综述第 1149 页、文献 [89]</a>，这次六氟丙酮在二甲氨基的对位与芳环成键。与<a href=\"bisphenol.html#a01-phenols\">苯酚缩合</a>并读，可以看到两种芳环上的对位反应。</p>\n<p class=\"a01-caveat\">这两例分别据上述综述转述。尚未核得原刊实验段的分离收率，也不能假设两例的反应条件完全相同。</p>\n",
+      "new": "<section class=\"guide-card\" aria-labelledby=\"a01-1962\"><h2 id=\"a01-1962\">苯胺和 N,N-二甲基苯胺，反应发生在哪里？</h2>\n<p>1962 年，克鲁扬茨、甘巴里扬、陈庆云和罗赫林在<a href=\"references.html#ref-cq-r02\">《六氟丙酮的一些反应》</a>中考察了多种亲核试剂。以两种芳胺为例，追踪六氟丙酮的羰基碳，就能看出新键可以接在氮上，也可以接在芳环上。</p>\n<h3>苯胺的氮与羰基碳形成 C–N 键</h3>\n<p>苯胺加成形成半缩胺 <strong>PhNH–C(OH)(CF₃)₂</strong>。共沸除水时，研究者没有得到预期的亚胺 (CF₃)₂C=NPh。半缩胺受热又分解为原料。<a href=\"references.html#ref-hfa-1992\">Osipov 等 1992 年综述第 799 页</a>以文献 [22] 引述了这项结果。</p>\n<h3>N,N-二甲基苯胺的芳环与羰基碳形成 C–C 键</h3>\n<p>二甲氨基保留在环上，–C(OH)(CF₃)₂ 接到它的对位，得到 <strong>p-Me₂NC₆H₄–C(OH)(CF₃)₂</strong>。<a href=\"references.html#ref-hfa-1989\">甘巴里扬、罗赫林等 1989 年综述第 1149 页</a>以文献 [89] 指明了取代位置。与<a href=\"bisphenol.html#a01-phenols\">苯酚缩合</a>对照，两种反应都能在芳环对位形成碳碳键。</p>\n<p class=\"a01-caveat\">1962 年俄文原刊第 684–692 页，英译本第 633–640 页。尚未核见两例的原刊实验段，具体实验页码和分离收率待核。<a href=\"https://web.archive.org/web/20220619153017id_/http://ineosopen.org/f/io2105r.pdf#page=2\" rel=\"noopener noreferrer\" target=\"_blank\">2021 年综述第 2 页图式 2</a>中对位产物 4 的 90% 来自 1985 年文献 [13]。</p>\n<details class=\"a01-audit-note\"><summary>苯胺也能在芳环上反应吗？</summary>\n<p>能。<a href=\"https://web.archive.org/web/20220619153017id_/http://ineosopen.org/f/io2105r.pdf#page=1\" rel=\"noopener noreferrer\" target=\"_blank\">2021 年综述第 1–2 页</a>将氮加成归于 1962 年论文 [3]，另将 180–200 °C 下得到对位产物 p-H₂NC₆H₄–C(OH)(CF₃)₂、伴有邻位异构体的结果归于<a href=\"references.html#ref-mendeleev-1960\">1960 年短报 [2]</a>。在这组实验中，氨基仍以 –NH₂ 形式留在芳环上。</p>\n<p>1967 年<a href=\"https://patentimages.storage.googleapis.com/de/48/18/ce23e3394f406e/US3310573.pdf#page=1\" rel=\"noopener noreferrer\" target=\"_blank\">美国专利 US3310573 第 1 栏</a>提到苯胺与氟酮形成氨基苄醇类产物，回引 1962 年英译本第 636 页。专利这一处没有给出两例的分离收率。</p></details>\n"
+    },
+    {
+      "old": "<p>第 647 页为收稿与醇加成，648–649 页为裂解和酚类反应，650–652 页为实验数据，653 页列参考文献。</p><p>英译本第 647 页注明收稿时间。俄文原刊为 1960 年第 4 期第 686–692 页，英译本为同年第 9 卷第 4 期第 647–653 页。</p><p><a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/sim_russian-chemical-bulletin_1960-04_4.pdf#page=101\" rel=\"noopener noreferrer\" target=\"_blank\">馆藏整期 PDF（约 63 MB，定位论文首页）</a> · <a href=\"https://link.springer.com/article/10.1007/BF00910798\" rel=\"noopener noreferrer\" target=\"_blank\">Springer 题录与摘要</a>（出版社全文需订阅或购买）</p><p id=\"a01-first-report-english-pages\">Internet Archive 公开馆藏英译全文页图（按印刷页码） <a aria-label=\"查看英译第647页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n100.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">647</a> · <a aria-label=\"查看英译第648页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n101.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">648</a> · <a aria-label=\"查看英译第649页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n102.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">649</a> · <a aria-label=\"查看英译第650页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n103.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">650</a> · <a aria-label=\"查看英译第651页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n104.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">651</a> · <a aria-label=\"查看英译第652页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n105.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">652</a> · <a aria-label=\"查看英译第653页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n106.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">653</a></p><p>馆藏整期 PDF 的第 101–107 页对应英译印刷页第 647–653 页。<a href=\"https://link.springer.com/content/pdf/10.1007/BF00910812.pdf#page=1\" rel=\"noopener noreferrer\" target=\"_blank\">英译本当期目录（PDF）</a>将本篇首页列为英译 647、俄文 686，下一篇始于英译 654、俄文 693，印证了两种版本的篇目页码范围。俄文原刊全文尚未取得，正文段落的逐页对应仍待核对。</p>\n",
+      "new": "<p>第 647 页为收稿与醇加成，648–649 页为裂解和酚类反应，650–652 页为实验数据，653 页列参考文献。</p><p>英译本第 647 页注明收稿时间。俄文原刊为 1960 年第 4 期第 686–692 页，英译本为同年第 9 卷第 4 期第 647–653 页。</p><p><a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/sim_russian-chemical-bulletin_1960-04_4.pdf#page=101\" rel=\"noopener noreferrer\" target=\"_blank\">馆藏整期 PDF（约 63 MB，定位论文首页）</a> · <a href=\"https://link.springer.com/article/10.1007/BF00910798\" rel=\"noopener noreferrer\" target=\"_blank\">Springer 原刊（全文需订阅）</a></p><p id=\"a01-first-report-english-pages\">Internet Archive 公开馆藏英译全文页图（按印刷页码） <a aria-label=\"查看英译第647页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n100.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">647</a> · <a aria-label=\"查看英译第648页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n101.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">648</a> · <a aria-label=\"查看英译第649页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n102.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">649</a> · <a aria-label=\"查看英译第650页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n103.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">650</a> · <a aria-label=\"查看英译第651页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n104.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">651</a> · <a aria-label=\"查看英译第652页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n105.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">652</a> · <a aria-label=\"查看英译第653页\" href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n106.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">653</a></p><p>馆藏整期 PDF 的第 101–107 页对应英译印刷页第 647–653 页。<a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n5.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">英俄页码对照（馆藏目录续页）</a>将本篇首页列为英译 647、俄文 686，下一篇始于英译 654、俄文 693，印证了两种版本的篇目页码范围。俄文原刊全文尚未取得，正文段落的逐页对应仍待核对。<a href=\"https://link.springer.com/content/pdf/10.1007/BF00910812.pdf#page=1\" rel=\"noopener noreferrer\" target=\"_blank\">Springer 目录续页与勘误（PDF，访问可能受限）</a></p>\n"
+    },
+    {
+      "old": "<li data-chapters=\"carbonyl bisphenol structures materials\"><p class=\"record-kind\">原始论文 · 英译影印</p><h3>第一报 · 从醇和炔基加成到两种二酚</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-study-source-a01-hist-p1960\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-deep-reading-source-a01-hist-p1960\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-hist-source-a01-hist-p1960\"></span>I. L. Knunyants、Ch’en Ch’ing-yun（陈庆云）、N. P. Gambaryan：Fluorinated ketones—Communication 1. Perfluoroacetone and its reactions with alcohols, organometallic compounds, and compounds containing mobile hydrogen。英译本 1960，9(4)：647–653，DOI 10.1007/BF00910798。<a href=\"carbonyl.html#a01-first-report-english-pages\">逐页阅读英译全文</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/sim_russian-chemical-bulletin_1960-04_4.pdf#page=101\" rel=\"noopener noreferrer\" target=\"_blank\">馆藏整期 PDF（约 63 MB，定位论文首页）</a> · <a href=\"https://link.springer.com/article/10.1007/BF00910798\" rel=\"noopener noreferrer\" target=\"_blank\">Springer 题录与摘要</a>。俄文原刊 <i lang=\"ru\">Известия Академии наук СССР. Отделение химических наук</i>，1960 年第 4 期，686–692 页。<a href=\"https://link.springer.com/content/pdf/10.1007/BF00910812.pdf#page=1\" rel=\"noopener noreferrer\" target=\"_blank\">英译本当期目录（PDF）</a> · <a href=\"https://ci.nii.ac.jp/ncid/AA00685673?l=en\" rel=\"noopener noreferrer\" target=\"_blank\">俄文期刊馆藏目录（题录）</a>。俄文全文尚未核实可直达。<p>第 647 页为署名、收稿和既有工作。第 648–650 页看结构与讨论，第 651 页看 VII 的裂解，第 652 页末看 XI、XII 的分离与分析。</p></li>\n",
+      "new": "<li data-chapters=\"carbonyl bisphenol structures materials\"><p class=\"record-kind\">原始论文 · 英译影印</p><h3>第一报 · 从醇和炔基加成到两种二酚</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-study-source-a01-hist-p1960\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-deep-reading-source-a01-hist-p1960\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-hist-source-a01-hist-p1960\"></span>I. L. Knunyants、Ch’en Ch’ing-yun（陈庆云）、N. P. Gambaryan：Fluorinated ketones—Communication 1. Perfluoroacetone and its reactions with alcohols, organometallic compounds, and compounds containing mobile hydrogen。英译本 1960，9(4)：647–653，DOI 10.1007/BF00910798。<a href=\"carbonyl.html#a01-first-report-english-pages\">逐页阅读英译全文</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/sim_russian-chemical-bulletin_1960-04_4.pdf#page=101\" rel=\"noopener noreferrer\" target=\"_blank\">馆藏整期 PDF（约 63 MB，定位论文首页）</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n100.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">第 647 页影印</a> · <a href=\"https://link.springer.com/article/10.1007/BF00910798\" rel=\"noopener noreferrer\" target=\"_blank\">Springer 原刊（全文需订阅）</a>。俄文原刊 <i lang=\"ru\">Известия Академии наук СССР. Отделение химических наук</i>，1960 年第 4 期，686–692 页。<a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n5.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">英俄页码对照（馆藏目录续页）</a> · <a href=\"https://link.springer.com/content/pdf/10.1007/BF00910812.pdf#page=1\" rel=\"noopener noreferrer\" target=\"_blank\">Springer 目录续页与勘误（PDF，访问可能受限）</a> · <a href=\"https://ci.nii.ac.jp/ncid/AA00685673?l=en\" rel=\"noopener noreferrer\" target=\"_blank\">俄文期刊馆藏目录（题录）</a>。俄文全文尚未核实可直达。<p>第 647 页为署名、收稿和既有工作。第 648–650 页看结构与讨论，第 651 页看 VII 的裂解，第 652 页末看 XI、XII 的分离与分析。</p></li>\n"
+    },
+    {
+      "old": "<li data-chapters=\"carbonyl materials\"><p class=\"record-kind\">原始论文 · 出版社摘要与引文</p><h3>1962 年合著 · 扩展亲核试剂范围</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-hist-source-a01-hist-r1962\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"ref-cq-r02\"></span>I. L. Knunyants、N. P. Gambaryan、Ch’en Ch’ing-yun、E. M. Rokhlin：<a href=\"https://link.springer.com/article/10.1007/BF00904766\">Some reactions of hexafluoroacetone</a>。1962，11：633–640。DOI：10.1007/BF00904766。<p>以上为英译页码。出版社网页首位作者作 I. I. Knunyants，本页据俄文同期书目和相互引用的署名校作 I. L. Knunyants。俄文原刊 1962 年第 4 期，684–692 页。苏联《Летопись журнальных статей》1962 年第 25 期<a href=\"https://web.archive.org/web/20240530025755id_/https://dspace.nplg.gov.ge/bitstream/1234/464679/1/Jurnalnaia_Letopis_1962_N25.pdf#page=37\" target=\"_blank\" rel=\"noopener noreferrer\">第 36 页第 70372 条（书目扫描，约 61 MB）</a>首位作者作 И. Л. Кнунянц，陈庆云列第三。文献 [7]–[10] 和 [14] 可与同期短文、俄文目录及第一报互查。未从摘要补写产率。</p></li>\n",
+      "new": "<li data-chapters=\"carbonyl materials\"><p class=\"record-kind\">原始论文 · 题录与后续引证</p><h3>1962 年合著 · 扩展亲核试剂范围</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-hist-source-a01-hist-r1962\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"ref-cq-r02\"></span>I. L. Knunyants、N. P. Gambaryan、Ch’en Ch’ing-yun、E. M. Rokhlin：<i lang=\"en\">Some reactions of hexafluoroacetone</i>。1962，11(4)：633–640。DOI 10.1007/BF00904766。\n<p>两种芳胺的成键位置见<a href=\"carbonyl.html#a01-1962\">正文对照</a>。以下两篇综述直接引用这篇论文。</p>\n<p><a href=\"https://www.russchemrev.org/RCR999pdf#page=2\" rel=\"noopener noreferrer\" target=\"_blank\">苯胺 · 1992 年综述第 799 页左栏</a>（文献 [22]）<br><a href=\"https://russchemrev.org/RCR3501pdf#page=5\" rel=\"noopener noreferrer\" target=\"_blank\">N,N-二甲基苯胺 · 1989 年综述第 1149 页右栏</a>（文献 [89]）</p>\n<p><a href=\"https://api.crossref.org/works/10.1007/BF00904766\" rel=\"noopener noreferrer\" target=\"_blank\">英译题录与引文（Crossref 数据）</a> · <a href=\"https://archive.org/details/sim_russian-chemical-bulletin_1962-04_4\" rel=\"noopener noreferrer\" target=\"_blank\">英译整期馆藏（阅读受限）</a> · <a href=\"https://link.springer.com/article/10.1007/BF00904766\" rel=\"noopener noreferrer\" target=\"_blank\">Springer 原刊（全文需订阅）</a></p><p>上述页码为英译本页码。出版社网页首位作者作 I. I. Knunyants，本页据俄文同期书目和相互引用的署名校作 I. L. Knunyants。俄文原刊 1962 年第 4 期，684–692 页。苏联《Летопись журнальных статей》1962 年第 25 期<a href=\"https://web.archive.org/web/20240530025755id_/https://dspace.nplg.gov.ge/bitstream/1234/464679/1/Jurnalnaia_Letopis_1962_N25.pdf#page=37\" target=\"_blank\" rel=\"noopener noreferrer\">第 36 页第 70372 条（书目扫描，约 61 MB）</a>首位作者作 И. Л. Кнунянц，陈庆云列第三。文献 [7]–[10] 和 [14] 可与同期短文、俄文目录及第一报互查。</p>\n<details class=\"a01-audit-note\"><summary>核对苯胺反应、英译第 636 页与不同年份的收率</summary>\n<p>泽伊夫曼、甘巴里扬、克鲁扬茨在<a href=\"https://www.mathnet.ru/php/getFT.phtml?jrnid=dan&amp;paperid=28951&amp;what=fullt&amp;option_lang=rus#page=1\" rel=\"noopener noreferrer\" target=\"_blank\">1963 年《六氟丙酮的亚胺》第 1334 页（俄文原刊）</a>讨论了加成物直接脱水的困难。第 1337 页文献 [1] 回引 1962 年论文。</p>\n<p><a href=\"https://patentimages.storage.googleapis.com/de/48/18/ce23e3394f406e/US3310573.pdf#page=1\" rel=\"noopener noreferrer\" target=\"_blank\">美国专利 US3310573 第 1 栏</a>将苯胺与氟酮形成氨基苄醇类产物的记录指向 1962 年英译本第 636 页。这一页码来自专利引述，两例的实验段与分离收率尚待原刊核对。</p>\n<p>N. D. Chkanikov、A. S. Golubev，<i>INEOS OPEN</i>，2021，4(1)，1–19。DOI 10.32931/io2105r。期刊公开全文存档可查<a href=\"https://web.archive.org/web/20220619153017id_/http://ineosopen.org/f/io2105r.pdf#page=1\" rel=\"noopener noreferrer\" target=\"_blank\">第 1–2 页苯胺反应</a>、<a href=\"https://web.archive.org/web/20220619153017id_/http://ineosopen.org/f/io2105r.pdf#page=2\" rel=\"noopener noreferrer\" target=\"_blank\">第 2 页图式 2</a>及<a href=\"https://web.archive.org/web/20220619153017id_/http://ineosopen.org/f/io2105r.pdf#page=17\" rel=\"noopener noreferrer\" target=\"_blank\">第 17 页文献 [2]、[3]、[13]</a>。三条分别指向 1960 年短报、1962 年合著和 1985 年 Zelenin 等的研究。图式 2 中 90% 的收率属于最后一项。</p></details></li>\n"
+    },
+    {
+      "old": "<li data-chapters=\"carbonyl structures materials\"><p class=\"record-kind\">合作者综述</p><h3>含氟酮的羰基反应</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"ref-cq-r03\"></span>N. P. Gambaryan、E. M. Rokhlin、Yu. V. Zeifman、Chen Ching-yun（陈庆云）、I. L. Knunyants：<a href=\"https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.196609471\">Reactions of the Carbonyl Group in Fluorinated Ketones</a>。<em>Angewandte Chemie International Edition in English</em>，1966，5(11)：947–956。出版商公开摘要和参考文献[5]、[6]、[18]。DOI：10.1002/anie.196609471。<p>出版商向 Crossref 交存的<a href=\"https://api.crossref.org/works/10.1002/anie.196609471\" target=\"_blank\" rel=\"noopener noreferrer\">参考文献元数据</a>第 [5] 项为 <span lang=\"en\">ChenChing‐yun Dissertation Akademy Institute for Organo‐Elemental Compounds Moscow 1960.</span> 姓名和拼写按交存文本保留。此条未列论文题名，尚未核见学位论文原件。[6]、[18] 对应 1960 和 1962 年的论文。</p></li>\n",
+      "new": "<li data-chapters=\"carbonyl structures materials\"><p class=\"record-kind\">合作者综述</p><h3>含氟酮的羰基反应</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"ref-cq-r03\"></span>N. P. Gambaryan、E. M. Rokhlin、Yu. V. Zeifman、Chen Ching-yun（陈庆云）、I. L. Knunyants：<i lang=\"en\">Reactions of the Carbonyl Group in Fluorinated Ketones</i>。<em>Angewandte Chemie International Edition in English</em>，1966，5(11)：947–956。DOI 10.1002/anie.196609471。<p>作者以六氟丙酮为代表，讨论全氟烷基的吸电子作用如何增强羰基的亲电性，同时使加成物中碳与羟基之间的键更难异裂。</p><p><a href=\"https://openalex.org/W2048922342\" rel=\"noopener noreferrer\" target=\"_blank\">英文题录（OpenAlex）</a> · <a href=\"https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.196609471\" rel=\"noopener noreferrer\" target=\"_blank\">Wiley 原刊（可能需验证）</a></p><p>出版商向 Crossref 交存的<a href=\"https://api.crossref.org/works/10.1002/anie.196609471\" target=\"_blank\" rel=\"noopener noreferrer\">摘要与引文数据</a>中，参考文献第 [5] 项为 <span lang=\"en\">ChenChing‐yun Dissertation Akademy Institute for Organo‐Elemental Compounds Moscow 1960.</span> 姓名和拼写按交存文本保留。此条未列论文题名，尚未核见学位论文原件。[6]、[18] 对应 1960 和 1962 年的论文。</p></li>\n"
+    },
+    {
+      "old": "<li id=\"ref-hfa-1941\" data-chapters=\"carbonyl materials\"><p class=\"record-kind\">前期研究 · 摘要</p><h3>1941 年的六氟丙酮制备记录</h3>N. Fukuhara、L. A. Bigelow。The Vapor Phase Fluorination of Acetone，<i>J. Am. Chem. Soc.</i> 1941, 63(3), 788–791。<a href=\"https://hero.epa.gov/reference/8213160/\" target=\"_blank\" rel=\"noopener noreferrer\">美国 EPA HERO 题录与摘要</a> · <a href=\"https://doi.org/10.1021/ja01848a043\" target=\"_blank\" rel=\"noopener noreferrer\">原刊 DOI（可能需要验证）</a>。摘要在多种产物中列出六氟丙酮。亦见第一报英译第 653 页文献 [4]。</li>\n",
+      "new": "<li id=\"ref-hfa-1941\" data-chapters=\"carbonyl materials\"><p class=\"record-kind\">前期研究 · 摘要</p><h3>1941 年的六氟丙酮制备记录</h3>N. Fukuhara、L. A. Bigelow。The Vapor Phase Fluorination of Acetone，<i>J. Am. Chem. Soc.</i> 1941, 63(3), 788–791。<a href=\"https://hero.epa.gov/reference/8213160/\" target=\"_blank\" rel=\"noopener noreferrer\">美国 EPA HERO 题录与摘要</a> · <a href=\"https://doi.org/10.1021/ja01848a043\" target=\"_blank\" rel=\"noopener noreferrer\">ACS 原刊 DOI（可能需验证）</a>。摘要在多种产物中列出六氟丙酮。亦见<a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n106.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">第一报英译第 653 页文献 [4]</a>。</li>\n"
+    },
+    {
+      "old": "<li id=\"ref-sufex-2014\" data-chapters=\"materials\"><p class=\"record-kind\">后续研究 · 沿用分子骨架</p><h3>硫氟交换与聚硫酸酯</h3>J. Dong、K. B. Sharpless、L. Kwisnek、J. S. Oakdale、V. V. Fokin。SuFEx-Based Synthesis of Polysulfates，<i>Angew. Chem. Int. Ed.</i> 2014，53，9466–9470。<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4442796/#T3\" target=\"_blank\" rel=\"noopener noreferrer\">开放作者稿表 3 第 1–2 项</a> · <a href=\"https://doi.org/10.1002/anie.201403758\" target=\"_blank\" rel=\"noopener noreferrer\">原刊 DOI</a>。第 1 项为 4a + 4b。表 2 的力学数据属于双酚 A 体系。</li>\n<li id=\"ref-hfa-1989\" data-chapters=\"carbonyl materials\"><p class=\"record-kind\">后续综述 · 1962 年原作者参与</p><h3>N,N-二甲基苯胺的对位反应</h3>G. S. Kaitmazova、N. P. Gambaryan、E. M. Rokhlin。Amines Acting as Hydride Ion Donors in Reactions with Unsaturated Electrophilic Compounds，<i>Russian Chemical Reviews</i>，1989，58(12)，1145–1156。DOI 10.1070/RC1989v058n12ABEH003501。<a href=\"https://russchemrev.org/RCR3501pdf#page=5\" target=\"_blank\" rel=\"noopener noreferrer\">原刊第 1149 页</a> · <a href=\"https://russchemrev.org/RCR3501pdf#page=12\" target=\"_blank\" rel=\"noopener noreferrer\">第 1156 页文献 [89]</a>。</li>\n<li id=\"ref-hfa-1992\" data-chapters=\"carbonyl materials\"><p class=\"record-kind\">后续综述 · 直接引述 1962 年论文</p><h3>苯胺与六氟丙酮的半缩胺</h3>S. N. Osipov、A. F. Kolomiets、A. V. Fokin。Fluorine-containing Ketimines，<i>Russian Chemical Reviews</i>，1992，61(8)，798–815。DOI 10.1070/RC1992v061n08ABEH000999。<a href=\"https://www.russchemrev.org/RCR999pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">原刊第 799 页</a> · <a href=\"https://www.russchemrev.org/RCR999pdf#page=16\" target=\"_blank\" rel=\"noopener noreferrer\">第 813 页文献 [22]</a>。同段的均三甲苯胺另引 [23]。</li>\n",
+      "new": "<li id=\"ref-sufex-2014\" data-chapters=\"materials\"><p class=\"record-kind\">后续研究 · 沿用分子骨架</p><h3>硫氟交换与聚硫酸酯</h3>J. Dong、K. B. Sharpless、L. Kwisnek、J. S. Oakdale、V. V. Fokin。SuFEx-Based Synthesis of Polysulfates，<i>Angew. Chem. Int. Ed.</i> 2014，53，9466–9470。<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4442796/\" rel=\"noopener noreferrer\" target=\"_blank\">开放作者稿全文（PMC）</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4442796/#T3\" target=\"_blank\" rel=\"noopener noreferrer\">表 3 第 1–2 项</a> · <a href=\"https://doi.org/10.1002/anie.201403758\" target=\"_blank\" rel=\"noopener noreferrer\">Wiley 原刊 DOI（可能需验证）</a>。第 1 项为 4a + 4b。表 2 的力学数据属于双酚 A 体系。</li>\n<li id=\"ref-hfa-1989\" data-chapters=\"carbonyl materials\"><p class=\"record-kind\">后续综述 · 1962 年原作者参与</p><h3>N,N-二甲基苯胺的对位反应</h3>G. S. Kaitmazova、N. P. Gambaryan、E. M. Rokhlin。Amines Acting as Hydride Ion Donors in Reactions with Unsaturated Electrophilic Compounds，<i>Russian Chemical Reviews</i>，1989，58(12)，1145–1156。DOI 10.1070/RC1989v058n12ABEH003501。<a href=\"https://russchemrev.org/RCR3501pdf#page=5\" target=\"_blank\" rel=\"noopener noreferrer\">原刊第 1149 页</a> · <a href=\"https://russchemrev.org/RCR3501pdf#page=12\" target=\"_blank\" rel=\"noopener noreferrer\">第 1156 页文献 [89]</a>。第 1149 页右栏将二甲氨基对位的取代与胺的氧化作了比较。</li>\n<li id=\"ref-hfa-1992\" data-chapters=\"carbonyl materials\"><p class=\"record-kind\">后续综述 · 直接引述 1962 年论文</p><h3>苯胺与六氟丙酮的半缩胺</h3>S. N. Osipov、A. F. Kolomiets、A. V. Fokin。Fluorine-containing Ketimines，<i>Russian Chemical Reviews</i>，1992，61(8)，798–815。DOI 10.1070/RC1992v061n08ABEH000999。<a href=\"https://www.russchemrev.org/RCR999pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">原刊第 799 页</a> · <a href=\"https://www.russchemrev.org/RCR999pdf#page=16\" target=\"_blank\" rel=\"noopener noreferrer\">第 813 页文献 [22]</a>。同段的均三甲苯胺另引 [23]。上文的 35% 属于三氟丙酮酸甲酯与苯胺的反应。</li>\n"
+    },
+    {
+      "old": "",
+      "new": "import fluoroketone_readings_publication as fluoroketone_readings\n"
+    },
+    {
+      "old": "                 (fluoroketone_chapters, fluoroketone_chapters.V326_ADDITIONS))\n",
+      "new": "                 (fluoroketone_chapters, fluoroketone_chapters.V326_ADDITIONS),\n                 (fluoroketone_readings, fluoroketone_readings.V327_ADDITIONS))\n"
+    }
+  ]
+}
