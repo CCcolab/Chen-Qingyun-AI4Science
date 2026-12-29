@@ -288,6 +288,7 @@ import fluoroketone_table_publication as fluoroketone_table
 import home_panorama_publication as home_panorama
 import home_panorama_v8_publication as home_panorama_v8
 import porphyrin_pyne1_publication as porphyrin_pyne1
+import porphyrin_years_publication as porphyrin_years
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -635,7 +636,8 @@ def _previous(root):
                  (fluoroketone_table, fluoroketone_table.V329_ADDITIONS),
                  (home_panorama, home_panorama.V330_ADDITIONS),
                  (home_panorama_v8, home_panorama_v8.V331_ADDITIONS),
-                 (porphyrin_pyne1, porphyrin_pyne1.V332_ADDITIONS))
+                 (porphyrin_pyne1, porphyrin_pyne1.V332_ADDITIONS),
+                 (porphyrin_years, porphyrin_years.V333_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
