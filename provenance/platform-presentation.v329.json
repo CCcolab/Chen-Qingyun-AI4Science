@@ -1,0 +1,660 @@
+{
+  "schema_version": "329.0",
+  "presentation_id": "PLATFORM-FLUOROKETONE-EVIDENCE-20261229-v329",
+  "publication_kind": "fluoroketone_evidence",
+  "previous_presentation_commit": "43ac6a37ea63930873ef4881f8b740194dc67520",
+  "changed_html_paths": [
+    "index.html",
+    "topics/early-fluoroketones/bisphenol.html",
+    "topics/early-fluoroketones/carbonyl.html",
+    "topics/early-fluoroketones/index.html",
+    "topics/early-fluoroketones/materials.html",
+    "topics/early-fluoroketones/references.html",
+    "topics/early-fluoroketones/structures.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v328.json",
+    "sha256": "0848eac76efe1606bc91f65acd36aafe2580827b005fa46ecd4366a8d6adbbfc",
+    "presentation_id": "PLATFORM-FLUOROKETONE-READINGS-20261229-v328"
+  },
+  "change_reason": "完善全氟酮化学成果线的首页入口、四幅图解与四个板块，区分断键鉴定、氨加成取向、双酚 AF 制备和后续材料试验。增列六项来源并保留历史记录、计算附录及旧锚点。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "e28d3399e29fe0892ca129d743245d24d347facc4751a63f3e2d873c21731ee4",
+      "old_bytes": 304941,
+      "new_sha256": "1908ec9a84648d6a9881aaf53ec5271a21e44bb6617792f25b160ceb9bc2ae22",
+      "new_bytes": 305298,
+      "edits": [
+        {
+          "old_offset": 100293,
+          "replacement": 0
+        },
+        {
+          "old_offset": 100560,
+          "replacement": 1
+        },
+        {
+          "old_offset": 100953,
+          "replacement": 2
+        },
+        {
+          "old_offset": 101257,
+          "replacement": 3
+        },
+        {
+          "old_offset": 101373,
+          "replacement": 4
+        },
+        {
+          "old_offset": 101573,
+          "replacement": 5
+        },
+        {
+          "old_offset": 101693,
+          "replacement": 6
+        },
+        {
+          "old_offset": 101881,
+          "replacement": 7
+        },
+        {
+          "old_offset": 102116,
+          "replacement": 8
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/bisphenol.html",
+      "old_sha256": "67a2fbeedc586b832c05af625a00bb26f2cc4d67e9f2a12db42db8b67d474807",
+      "old_bytes": 15141,
+      "new_sha256": "fb2ecba25eff4ae7a12035bd05dcdf89ce3c96b4334ec2d2e4ed9117a41afda2",
+      "new_bytes": 16827,
+      "edits": [
+        {
+          "old_offset": 3264,
+          "replacement": 9
+        },
+        {
+          "old_offset": 6993,
+          "replacement": 10
+        },
+        {
+          "old_offset": 10731,
+          "replacement": 11
+        },
+        {
+          "old_offset": 12362,
+          "replacement": 12
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/carbonyl.html",
+      "old_sha256": "f3279537325752d00024ccb5cdfdc1eeb34a4e0fe06fce2e5930f0617e0650ef",
+      "old_bytes": 20472,
+      "new_sha256": "7040be0da8ba4ecb808afc4242641d698dc72382087cce469eb306acbe83198b",
+      "new_bytes": 21207,
+      "edits": [
+        {
+          "old_offset": 7130,
+          "replacement": 13
+        },
+        {
+          "old_offset": 7254,
+          "replacement": 14
+        },
+        {
+          "old_offset": 8049,
+          "replacement": 15
+        },
+        {
+          "old_offset": 8513,
+          "replacement": 16
+        },
+        {
+          "old_offset": 12512,
+          "replacement": 17
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/index.html",
+      "old_sha256": "212ee2d5e62da1bd7dea956b68071874cc2d9a73c34e6afb3720ad2b5898867b",
+      "old_bytes": 54371,
+      "new_sha256": "a1d9ee117d7a2331ea72d36160e542112d76254b1c761b4d14158d2fd7e40e2f",
+      "new_bytes": 54451,
+      "edits": [
+        {
+          "old_offset": 11090,
+          "replacement": 18
+        },
+        {
+          "old_offset": 12617,
+          "replacement": 19
+        },
+        {
+          "old_offset": 13537,
+          "replacement": 20
+        },
+        {
+          "old_offset": 52947,
+          "replacement": 21
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/materials.html",
+      "old_sha256": "00bc6f706228a94271fb1f0c07cba7eebf16e8775922c7bf47b91fd293da3b6f",
+      "old_bytes": 14750,
+      "new_sha256": "f79f7ff281b4a365323ef9ff5ca09b4e20f97dc0493d8ba534e9caeba8cb9933",
+      "new_bytes": 18151,
+      "edits": [
+        {
+          "old_offset": 164,
+          "replacement": 22
+        },
+        {
+          "old_offset": 1202,
+          "replacement": 23
+        },
+        {
+          "old_offset": 5606,
+          "replacement": 24
+        },
+        {
+          "old_offset": 10006,
+          "replacement": 25
+        },
+        {
+          "old_offset": 11180,
+          "replacement": 26
+        },
+        {
+          "old_offset": 12911,
+          "replacement": 27
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/references.html",
+      "old_sha256": "51f3e13072d0fc94a81a6d77e983f55415582a158a389eea963ff8ead201514e",
+      "old_bytes": 30286,
+      "new_sha256": "94b5e7b849c7ace882dc4260371cae29a060e5176d3116897bc46df5398001c5",
+      "new_bytes": 36514,
+      "edits": [
+        {
+          "old_offset": 3265,
+          "replacement": 28
+        },
+        {
+          "old_offset": 4136,
+          "replacement": 29
+        },
+        {
+          "old_offset": 22174,
+          "replacement": 30
+        },
+        {
+          "old_offset": 27067,
+          "replacement": 31
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/structures.html",
+      "old_sha256": "48f9671b6f4c2a736a7c935addf36e06086faf40102b3329e52242449c273f02",
+      "old_bytes": 13007,
+      "new_sha256": "7bf5013382b37475d3e85d583455d60eaade397bf3a6d29f9fea0eade40dd22c",
+      "new_bytes": 13377,
+      "edits": [
+        {
+          "old_offset": 2804,
+          "replacement": 32
+        },
+        {
+          "old_offset": 2950,
+          "replacement": 33
+        },
+        {
+          "old_offset": 3568,
+          "replacement": 34
+        },
+        {
+          "old_offset": 4544,
+          "replacement": 35
+        },
+        {
+          "old_offset": 5251,
+          "replacement": 36
+        },
+        {
+          "old_offset": 6574,
+          "replacement": 37
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/scheme-1.svg",
+      "old_sha256": "b7f4fa086966f90170bbe5086f4e93d183bdd98749ef7fa22ca1287543bb4394",
+      "old_bytes": 7173,
+      "new_sha256": "921d2287df41099aef65e8524eb9bf0830985c7114d7c0fb2ab483b9b6ae18ca",
+      "new_bytes": 7613,
+      "edits": [
+        {
+          "old_offset": 0,
+          "replacement": 38
+        },
+        {
+          "old_offset": 1288,
+          "replacement": 39
+        },
+        {
+          "old_offset": 2224,
+          "replacement": 40
+        },
+        {
+          "old_offset": 3374,
+          "replacement": 41
+        },
+        {
+          "old_offset": 3727,
+          "replacement": 42
+        },
+        {
+          "old_offset": 4730,
+          "replacement": 43
+        },
+        {
+          "old_offset": 6906,
+          "replacement": 44
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/scheme-2.svg",
+      "old_sha256": "22177941dbee3b0ef9a0372d05e47c6867819befa52eb7382d1cae6b556760cd",
+      "old_bytes": 9098,
+      "new_sha256": "0902c78a55d9d0ef1f01f8f76cf7f0190231a852085f573d7195236299d68352",
+      "new_bytes": 9243,
+      "edits": [
+        {
+          "old_offset": 0,
+          "replacement": 45
+        },
+        {
+          "old_offset": 5358,
+          "replacement": 46
+        },
+        {
+          "old_offset": 5936,
+          "replacement": 47
+        },
+        {
+          "old_offset": 7810,
+          "replacement": 48
+        },
+        {
+          "old_offset": 8837,
+          "replacement": 49
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/scheme-3.svg",
+      "old_sha256": "b2267d94b0233076bce390b5eb703dd2f9ff8fd342b794f988b6ac8b04a9137f",
+      "old_bytes": 6607,
+      "new_sha256": "ea9f850e1b9e62ef2349437c171745841a26ebb97280638d9067ae3eb9a91e4c",
+      "new_bytes": 6929,
+      "edits": [
+        {
+          "old_offset": 0,
+          "replacement": 50
+        },
+        {
+          "old_offset": 1150,
+          "replacement": 51
+        },
+        {
+          "old_offset": 2274,
+          "replacement": 52
+        },
+        {
+          "old_offset": 6153,
+          "replacement": 53
+        }
+      ]
+    },
+    {
+      "path": "site/topics/early-fluoroketones/scheme-4.svg",
+      "old_sha256": "a7b1716ba51ec37f04f21a02b088592d2498cbb6e61880f3f49d8d28cf2a130b",
+      "old_bytes": 6662,
+      "new_sha256": "737e2afaa7d10061cddcaca02bc0c5b73c87b8bbe96ce89514346cf33a969664",
+      "new_bytes": 6866,
+      "edits": [
+        {
+          "old_offset": 0,
+          "replacement": 54
+        },
+        {
+          "old_offset": 1183,
+          "replacement": 55
+        },
+        {
+          "old_offset": 1793,
+          "replacement": 56
+        },
+        {
+          "old_offset": 2662,
+          "replacement": 57
+        },
+        {
+          "old_offset": 3501,
+          "replacement": 58
+        },
+        {
+          "old_offset": 4361,
+          "replacement": 59
+        },
+        {
+          "old_offset": 5261,
+          "replacement": 60
+        },
+        {
+          "old_offset": 5567,
+          "replacement": 61
+        },
+        {
+          "old_offset": 6292,
+          "replacement": 62
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "5d916a6f404f55ae187a02a61053f6d1b08d53f0ac9c73918ee0a232f68cdce5",
+      "old_bytes": 47361,
+      "new_sha256": "8a75dc83289ec70588d59bdbe1bad7b67c3df0cb619aa2841d1e4ecd3a119949",
+      "new_bytes": 47507,
+      "edits": [
+        {
+          "old_offset": 17841,
+          "replacement": 63
+        },
+        {
+          "old_offset": 42299,
+          "replacement": 64
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "            <a class=\"card-link\" id=\"line-a01\" href=\"topics/early-fluoroketones/index.html\" aria-label=\"全氟酮化学：六氟丙酮与双酚AF（1950年代末至1960年代初）\">\n",
+      "new": "            <a class=\"card-link\" id=\"line-a01\" href=\"topics/early-fluoroketones/index.html\" aria-label=\"全氟酮化学：六氟丙酮与双酚 AF（1958 年申请发明人证书，1960 年第一报发表）\">\n"
+    },
+    {
+      "old": "              <text class=\"card-kicker\" x=\"31\" y=\"94\">1950年代末–1960年代初</text>\n              <text class=\"card-title\" x=\"31\" y=\"116\">全氟酮化学：六氟丙酮与双酚AF</text>\n",
+      "new": "              <text class=\"card-kicker\" x=\"31\" y=\"94\">1958 申请发明人证书 · 1960 第一报</text>\n              <text class=\"card-title\" x=\"31\" y=\"116\">全氟酮化学：六氟丙酮与双酚 AF</text>\n"
+    },
+    {
+      "old": "              <text class=\"chip-text\" x=\"81\" y=\"144\" text-anchor=\"middle\">1960 第一报</text>\n",
+      "new": "              <text class=\"chip-text\" x=\"81\" y=\"144\" text-anchor=\"middle\">羰基加成与断键</text>\n"
+    },
+    {
+      "old": "              <text class=\"chip-text\" x=\"193\" y=\"144\" text-anchor=\"middle\">双酚 AF 制备</text>\n",
+      "new": "              <text class=\"chip-text\" x=\"193\" y=\"144\" text-anchor=\"middle\">双酚 AF 的合成</text>\n"
+    },
+    {
+      "old": "            <a class=\"topic-link\" id=\"d01\" href=\"topics/early-fluoroketones/index.html#a01-original-achievements\">\n",
+      "new": "            <a class=\"topic-link\" id=\"d01\" href=\"topics/early-fluoroketones/index.html#topic-early-fluoroketones\">\n"
+    },
+    {
+      "old": "              <text class=\"chip-text\" x=\"81\" y=\"177\" text-anchor=\"middle\">衍生物结构鉴定</text>\n",
+      "new": "              <text class=\"chip-text\" x=\"81\" y=\"177\" text-anchor=\"middle\">氨加成取向与开环</text>\n"
+    },
+    {
+      "old": "            <a class=\"topic-link\" href=\"topics/early-fluoroketones/index.html#bisphenol-af-polymers\">\n",
+      "new": "            <a class=\"topic-link\" href=\"topics/early-fluoroketones/index.html#a01-reception\">\n"
+    },
+    {
+      "old": "              <text class=\"chip-text\" x=\"193\" y=\"177\" text-anchor=\"middle\">后续材料文献</text>\n",
+      "new": "              <text class=\"chip-text\" x=\"193\" y=\"177\" text-anchor=\"middle\">材料与安全评估</text>\n"
+    },
+    {
+      "old": "              <rect class=\"hit-area\" x=\"28\" y=\"189\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"137\" y=\"207\" text-anchor=\"middle\">留苏师门 · 丹娘与克鲁扬茨</text>\n",
+      "new": "              <rect class=\"hit-area\" x=\"28\" y=\"189\" width=\"154\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"105\" y=\"207\" text-anchor=\"middle\">留苏师门 · 丹娘与克鲁扬茨</text>\n            </a>\n            <a class=\"topic-link story-link\" href=\"topics/early-fluoroketones/index.html#public-references\">\n              <rect class=\"hit-area\" x=\"188\" y=\"189\" width=\"58\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"217\" y=\"207\" text-anchor=\"middle\">参考资料</text>\n"
+    },
+    {
+      "old": "<p>据<a href=\"references.html#a01-study-source-a01-hist-bio\">《氟缘笃志：陈庆云传》第 28 页</a>，陈庆云反复试验才找到缩合条件。看第一报的结构式，得到的 XI 保留了两端的酚羟基。这就给进一步缩聚留下了两个可反应的位置。</p>\n",
+      "new": "<p>陈庆云与克鲁扬茨、甘巴里扬共同建立了双酚 AF 的制备路线。据<a href=\"references.html#a01-study-source-a01-hist-bio\">《氟缘笃志：陈庆云传》第 28 页</a>，陈庆云反复试验才找到缩合条件。看第一报的结构式，得到的 XI 保留了两端的酚羟基。这就给进一步缩聚留下了两个可反应的位置。</p>\n"
+    },
+    {
+      "old": "<details class=\"a01-audit-note\"><summary>核对两份投料、结晶记录和元素分析</summary><div aria-labelledby=\"a01-primary-comparison\" class=\"a01-table\" role=\"region\" tabindex=\"0\"><table><caption id=\"a01-primary-comparison\">双酚 AF 的两份制备记录</caption><thead><tr><th scope=\"col\">原报字段</th><th scope=\"col\">1960年第一报XI（英译652页）</th><th scope=\"col\">第117491号说明书（实例段）</th></tr></thead><tbody><tr><th scope=\"row\">文献对象</th><td>4,4′-(hexafluoroisopropylidene)diphenol，XI</td><td>双（对羟基苯基）六氟丙烷的制备方法</td></tr><tr><th scope=\"row\">六氟丙酮</th><td>16 g</td><td>11.2 g</td></tr><tr><th scope=\"row\">苯酚</th><td>17.8 g</td><td>12.2 g</td></tr><tr><th scope=\"row\">无水HF</th><td>32 g</td><td>40 mL</td></tr><tr><th scope=\"row\">加热的原文表述</th><td>密封管，沸水浴10 h</td><td>金属管，100°C、10 h</td></tr><tr><th scope=\"row\">产物质量／原报收率</th><td>29 g／90.5%</td><td>21.7 g／98%（原文称理论收率）</td></tr><tr><th scope=\"row\">原报熔点／结晶来源</th><td>161–162°C／二氯乙烷</td><td>161–162°C／二氯乙烷</td></tr></tbody></table></div><ul><li>HF的32 g与40 mL分别保留原单位，不作无依据的质量—体积换算；第一报‘沸水浴’不改写为已测反应液温度100°C。</li><li>XI原报元素分析Found：C 53.68%、H 2.98%、F 34.13%；Calculated：C 53.57%、H 2.97%、F 33.92%。这是原作者的鉴定数据，不能据此给出当代样品纯度。</li><li>XII另以邻甲酚7.1 g、无水HF 15 g和六氟丙酮5.5 g为投料，原报10.9 g／91%、熔点134–135°C；91%属于邻甲酚二酚XII，不属于双酚AF。</li><li>原报90.5%与98%照录。平台已有计量重建的假设与残差另见AI研究资料，不据现代回算修正历史质量、真实收率或纯度。</li></ul></details>\n",
+      "new": "<details class=\"a01-audit-note\"><summary>核对两份投料、结晶记录和元素分析</summary><div aria-labelledby=\"a01-primary-comparison\" class=\"a01-table\" role=\"region\" tabindex=\"0\"><table><caption id=\"a01-primary-comparison\">双酚 AF 的两份制备记录</caption><thead><tr><th scope=\"col\">原报字段</th><th scope=\"col\">1960年第一报XI（英译652页）</th><th scope=\"col\">第117491号说明书（实例段）</th></tr></thead><tbody><tr><th scope=\"row\">文献对象</th><td>4,4′-(hexafluoroisopropylidene)diphenol，XI</td><td>双（对羟基苯基）六氟丙烷的制备方法</td></tr><tr><th scope=\"row\">六氟丙酮</th><td>16 g</td><td>11.2 g</td></tr><tr><th scope=\"row\">苯酚</th><td>17.8 g</td><td>12.2 g</td></tr><tr><th scope=\"row\">无水HF</th><td>32 g</td><td>40 mL</td></tr><tr><th scope=\"row\">加热的原文表述</th><td>密封管，沸水浴10 h</td><td>金属管，100°C、10 h</td></tr><tr><th scope=\"row\">产物质量／原报收率</th><td>29 g／90.5%</td><td>21.7 g／98%（原文称理论收率）</td></tr><tr><th scope=\"row\">原报熔点／结晶来源</th><td>161–162°C／二氯乙烷</td><td>161–162°C／二氯乙烷</td></tr></tbody></table></div><ul><li>HF的32 g与40 mL分别保留原单位，不作无依据的质量—体积换算；第一报‘沸水浴’不改写为已测反应液温度100°C。</li><li>XI原报元素分析Found：C 53.68%、H 2.98%、F 34.13%；Calculated：C 53.57%、H 2.97%、F 33.92%。这是原作者的鉴定数据，不能据此给出当代样品纯度。</li><li>XII另以邻甲酚7.1 g、无水HF 15 g和六氟丙酮5.5 g为投料，原报10.9 g／91%、熔点134–135°C；91%属于邻甲酚二酚XII，不属于双酚AF。</li><li><strong>按投料粗算。</strong>假设原料纯，以苯酚为限量试剂，每 2 mol 苯酚生成 1 mol 双酚 AF。按苯酚和双酚 AF 的摩尔质量 94.11 和 336.23 g/mol 计算，17.8 g 和 12.2 g 苯酚分别对应约 31.8 g 和 21.8 g 理论产物。用各自的分离质量除以未取整的理论质量，约得 91.2% 和 99.6%。仅凭所列数字不能查明与原报值相差的原因。</li></ul></details>\n"
+    },
+    {
+      "old": "",
+      "new": "<div><dt><strong>1958年11月30日 · 数据库所列公开日</strong></dt><dd>见<a href=\"references.html#a01-hist-source-cq-h02\">第 117491 号说明书的数据库记录</a>。发明人证书的签发时间另据书影与传记核对。</dd></div>\n"
+    },
+    {
+      "old": "",
+      "new": "</section>\n<section class=\"guide-card\" aria-labelledby=\"a01-monoaryl\"><h2 id=\"a01-monoaryl\">同样两种原料，能只接上一个芳环吗？</h2>\n<p>日本中央硝子公司在另一套含水条件下让苯酚与六氟丙酮反应。<a href=\"references.html#ref-jp-mono\">2010 年公开的专利实施例 2</a>记载，重结晶后分得 <strong>472 g 对位单芳基叔醇，原报纯度 99.9%</strong>。</p>\n<p>把它写成 p-HO–C₆H₄–C(OH)(CF₃)₂，就能看出分子中只有一个酚羟基，另一个羟基连在原来的羰基碳上。双酚 AF 的这个碳连接两个芳环，两个羟基都在芳环上。后来能分离出单芳基产物，仍不能据此断定 1958 年的缩合经过这种中间体，或曾生成游离碳正离子。</p>\n<p>同一公司另有一项<a href=\"references.html#ref-jp-bpaf\">2015 年授权的双酚 AF 工艺专利</a>，讨论未反应六氟丙酮和氟化氢的回收及产品提纯。第 2 页直接列出三人第一报的俄文和英译页码。引文能说明研究者参考过早期工作，尚无证据表明双方有技术转让。</p>\n"
+    },
+    {
+      "old": "<section class=\"guide-card\" aria-labelledby=\"a01-proof\"><h2 id=\"a01-proof\">羟基留下了，哪根碳碳键断了？</h2>\n",
+      "new": "<section class=\"guide-card\" aria-labelledby=\"a01-proof\"><h2 id=\"a01-proof\">没有得到预期的脱水产物，哪根碳碳键断了？</h2>\n"
+    },
+    {
+      "old": "<p>苯乙炔基进攻羰基，形成一根新 C–C 键。生成的炔醇 V 在 68% 硫酸中加热未见变化。另一次实验使三键水合，得到 β-羟基酮 VII。按通常的脱水思路，可以设想生成共轭烯酮。作者却从加热产物中分别认出了六氟丙酮和苯乙酮。</p>\n",
+      "new": "<p>苯乙炔基进攻羰基，形成一根新 C–C 键。生成的炔醇 V 在 68% 硫酸中加热未见变化。另一次实验使三键水合，得到 β-羟基酮 VII。如果 VII 脱去一分子水，预期会得到碳骨架完整的共轭烯酮。加热后，作者却分别认出了六氟丙酮和苯乙酮。原来带羟基的碳重新成为六氟丙酮的羰基碳，断开的正是最初加成形成的那根 C–C 键。</p>\n"
+    },
+    {
+      "old": "   </a><figcaption>两种产物恰好对应新键两侧的碳骨架。断键位置可从产物推回，具体的质子转移顺序仍需另外的证据。</figcaption></figure>\n",
+      "new": "   </a><figcaption>84% 是用苯乙炔基溴化镁制得炔醇 V 的收率，82% 来自另一次将 V 水合为 VII 的实验。两份记录不能合算为同一批的连续收率。两种裂解产物指明了断键位置，质子转移的先后顺序仍待验证。</figcaption></figure>\n"
+    },
+    {
+      "old": "<p><strong>3.2 g、65% 属于苯乙酮的腙。</strong>原文没有给两个片段各报 65%。作者据此讨论带两个 CF₃ 的碳上羟基难以脱除的现象，并在另一种 β-羟基酯上试验了脱水。</p>\n",
+      "new": "<p><strong>3.2 g、65% 只指分离出的苯乙酮 2,4-二硝基苯腙。</strong>作者据此讨论带两个 CF₃ 的碳上羟基难以脱除的现象，并在另一种 β-羟基酯上试验了脱水。</p>\n"
+    },
+    {
+      "old": "",
+      "new": "<h3>一篇短报怎样进入美国专利的讨论？</h3>\n<p>1966 年，3M 的 Horace R. Davis 在<a href=\"references.html#ref-us3284516\">美国专利第 1 栏</a>介绍六氟丙酮与活泼亚甲基化合物的反应，直接引用克鲁扬茨、陈庆云、甘巴里扬的<a href=\"references.html#ref-mendeleev-1960\">1960 年短报（112–113 页）</a>。专利自己的实验改用不饱和烃。这条引文记录了早期研究的传播，不能用来复核原实验的收率。</p>\n"
+    },
+    {
+      "old": "<h2 id=\"a01-contributions-title\">把丙酮的六个氢换成氟，会怎样？</h2>\n<p>普通丙酮是 (CH₃)₂C=O，六氟丙酮是 (CF₃)₂C=O。两个三氟甲基的吸电子作用使羰基碳更容易受到亲核进攻。加成之后，生成的羟基却不容易脱去。</p>\n<p>1958 年，陈庆云在莫斯科与克鲁扬茨、甘巴里扬合作研究这种反差。他们发现，一种原本预期会脱水的羟基酮受热时却<a href=\"carbonyl.html#a01-proof\">断开了碳碳键</a>。换用苯酚，他们又找到了让两个芳环接到同一个碳上的条件，制得两端都能继续成键的<a href=\"bisphenol.html#a01-phenols\">双酚 AF</a>。</p>\n<p>两个三氟甲基还能改变双键的反应方向吗？在陈庆云署名第一的论文中，研究组通过鉴定仅 0.2 g 的氨基酸，判断出<a href=\"structures.html#A01-HIST-03\">氨基接在双键的哪一端</a>。这些实验后来也成为他们<a href=\"materials.html#a01-reviews\">归纳含氟酮反应规律</a>的依据。</p>\n",
+      "new": "<h2 id=\"a01-contributions-title\">刚接上的碳碳键，为什么又断了？</h2>\n<p>把丙酮 (CH₃)₂C=O 的六个氢换成氟，就得到六氟丙酮 (CF₃)₂C=O。两个三氟甲基吸引电子，使羰基碳更容易受到亲核进攻。加成容易，新形成的键能保留下来吗？</p>\n<p>留苏期间，陈庆云与克鲁扬茨、甘巴里扬加热一种羟基酮，没能得到预期的脱水产物。他们分别认出了六氟丙酮和苯乙酮，从这两个片段查明<a href=\"carbonyl.html#a01-proof\">哪根碳碳键断了</a>。在陈庆云署名第一的另一篇论文中，三人凭借 0.2 克六氟缬氨酸，判断出<a href=\"structures.html#A01-HIST-03\">氨基接到了双键的哪一端</a>。</p>\n<p>同一时期，三人还找到了让两个苯酚芳环接到六氟丙酮同一个碳上的条件，制得<a href=\"bisphenol.html#a01-phenols\">双酚 AF</a>。两个酚羟基都保留了下来，分子两端都能继续成键。陈庆云和合作者由此提出了<a href=\"materials.html#bisphenol-af-polymers\">把它用作缩聚单体的设想</a>，后来又参与<a href=\"materials.html#a01-reviews\">总结含氟酮的反应规律</a>。</p>\n"
+    },
+    {
+      "old": "<article class=\"guide-card\"><h3><a href=\"bisphenol.html#a01-representative-study\">双酚 AF 的合成与发明人证书</a></h3><p>为什么比较三种酚？同一种双酚 AF，论文的 90.5% 和说明书的 98% 各来自哪一次实验？</p><p class=\"source-links\"><a href=\"bisphenol.html#a01-scheme2\">三种酚对照</a><a href=\"bisphenol.html#a01-primary-records\">制备记录</a><a href=\"bisphenol.html#record-inventor-certificate\">申请与署名</a></p></article>\n",
+      "new": "<article class=\"guide-card\"><h3><a href=\"bisphenol.html#a01-representative-study\">双酚 AF 的合成与发明人证书</a></h3><p>同样用苯酚和六氟丙酮，怎样区分接上一个和两个芳环的产物？90.5% 和 98% 各出自哪份记录？</p><p class=\"source-links\"><a href=\"bisphenol.html#a01-scheme2\">三种酚对照</a><a href=\"bisphenol.html#a01-primary-records\">制备记录</a><a href=\"bisphenol.html#a01-monoaryl\">单芳基对照</a><a href=\"bisphenol.html#record-inventor-certificate\">申请与署名</a></p></article>\n"
+    },
+    {
+      "old": "<article class=\"guide-card\"><h3><a href=\"materials.html#a01-reception\">国际综述、材料应用与安全评估</a></h3><p>从早年的单体设想到后来的氟橡胶交联，哪些实验出自原团队？游离双酚 AF 的安全性又怎样评估？</p><p class=\"source-links\"><a href=\"materials.html#a01-scheme4\">单体与材料</a><a href=\"materials.html#a01-fkm\">氟橡胶交联</a><a href=\"materials.html#a01-safety\">安全评估</a></p></article>\n",
+      "new": "<article class=\"guide-card\"><h3><a href=\"materials.html#a01-reception\">国际综述、材料应用与安全评估</a></h3><p>从早年的单体设想到后来的氟橡胶交联，哪些实验出自原团队？游离双酚 AF 的安全性又怎样评估？</p><p class=\"source-links\"><a href=\"materials.html#a01-scheme4\">单体与材料</a><a href=\"materials.html#a01-fkm\">氟橡胶交联</a><a href=\"materials.html#a01-membranes\">气体分离膜</a><a href=\"materials.html#a01-safety\">安全评估</a></p></article>\n"
+    },
+    {
+      "old": "<p id=\"a01-research-overview\">平台整理的<a href=\"../../research/index.html#ai-a01\">文献译注与计算记录</a>包括数值对照。历史实验及其结论归陈庆云与合作者。</p><p>以下为2026年11月13日归档的历史计算记录，当前M0暂停，不执行其中的后续提议。记录中的时态及材料取得状态均指归档当时；数值诊断尚未解释原文反应性，也不验证六氟双酚A制备机制。</p>\n<p><a href=\"progress.html#a01-ai-progress\">查看完整计算记录与固定提交证据</a></p>\n",
+      "new": "<p id=\"a01-research-overview\">附录收录<a href=\"../../research/index.html#ai-a01\">文献译注与历史数据的计量核对</a>、<a href=\"progress.html#a01-ai-progress\">噁唑酮模型的数值诊断与归档记录</a>。现有计算尚未得到可用于比较实验开环快慢的活化能，也未验证双酚 AF 的制备机理。</p>\n"
+    },
+    {
+      "old": "  <meta name=\"description\" content=\"从含氟酮的反应规律，追到聚合物、氟橡胶与游离双酚 AF 的安全评价。\">\n",
+      "new": "  <meta name=\"description\" content=\"哪些文献直接引用了留苏时期的研究？哪些实验沿用了双酚 AF 的骨架？游离单体的安全评价又能说明什么？\">\n"
+    },
+    {
+      "old": "  <p class=\"archive-intro\">从含氟酮的反应规律，追到聚合物、氟橡胶与游离双酚 AF 的安全评价。</p>\n",
+      "new": "  <p class=\"archive-intro\">哪些文献直接引用了留苏时期的研究？哪些实验沿用了双酚 AF 的骨架？游离单体的安全评价又能说明什么？</p>\n"
+    },
+    {
+      "old": "",
+      "new": "</section>\n<section class=\"guide-card\" aria-labelledby=\"a01-citations\"><h2 id=\"a01-citations\">引用了哪一篇早期工作？</h2>\n<p><a href=\"references.html#ref-us3284516\">1966 年美国专利</a>引用了活泼亚甲基化合物短报。<a href=\"references.html#ref-jp-bpaf\">2015 年日本授权专利</a>则在讨论双酚 AF 的制备时列出第一报。两篇引文分别指向不同反应，后续团队的实验也各有底物和工艺目的。</p>\n<details class=\"a01-audit-note\"><summary>1987 年综述中，[6] 和 [16] 各指什么？</summary>\n<p>克鲁扬茨参与撰写的<a href=\"references.html#ref-korshak-1987\">缩聚单体与聚合物综述</a>把这项缩合放进含氟单体的发展史。英译第 288 页和俄文第 489 页先概引 [6–11]，随后提到克鲁扬茨等人工作的句子标作 [16]。但英译第 297 页和俄文第 507–508 页的书目中，[6] 才是三人第一报，[16] 是另一份报告。两版都存在这一出入。综述可用来了解合作者对研究历史的回顾，不能据此认定有人独立复做了实验。</p></details>\n"
+    },
+    {
+      "old": "<p>这项工作沿用了双酚 AF 的含氟骨架。前述专利明确提到第一报，这里能确认的是相同单体骨架在新反应中的用途。</p>\n",
+      "new": "<p>这里能追踪的是双酚 AF 骨架怎样进入新的聚合物。下面的气体分离膜实验又提供了另一种比较方式。</p>\n<h3 id=\"a01-membranes\">换用双酚 AF，二氧化碳就更容易透过膜吗？</h3>\n<p>2024 年，Hernández-Martínez 等人分别用 4,4′-联苯二酚（A）和双酚 AF（B）制备半梯形聚合物膜。他们把共反应物也分成几组。选取其中两组对照，可见同样更换二酚，结果却随靛红的取代方式而变。</p>\n<figure class=\"a01-table-figure\">\n<figcaption id=\"a01-membrane-data\">单气体透过实验 · 35 °C，上游压力 2 bar</figcaption>\n<p class=\"a01-scroll-hint\">左右滑动查看渗透系数和理想选择性。</p>\n<div class=\"a01-table\" tabindex=\"0\" role=\"region\" aria-labelledby=\"a01-membrane-data\"><table>\n<thead><tr><th scope=\"col\">膜编号</th><th scope=\"col\">共反应物</th><th scope=\"col\">二酚</th><th scope=\"col\">CO₂ 渗透系数<br>（Barrer）</th><th scope=\"col\">CO₂/CH₄<br>理想选择性</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">2bA</th><td>N-丙基靛红</td><td>4,4′-联苯二酚</td><td>2.02</td><td>16</td></tr>\n<tr><th scope=\"row\">2bB</th><td>N-丙基靛红</td><td>双酚 AF</td><td>10.3</td><td>20</td></tr>\n<tr><th scope=\"row\">2aA</th><td>靛红</td><td>4,4′-联苯二酚</td><td>1.99</td><td>22</td></tr>\n<tr><th scope=\"row\">2aB</th><td>靛红</td><td>双酚 AF</td><td>1.43</td><td>13</td></tr>\n</tbody></table></div></figure>\n<p><strong>用 N-丙基靛红时，2bB 的 CO₂ 渗透系数约为 2bA 的 5.1 倍。换成未取代的靛红，2aB 的读数反而低于 2aA。</strong>膜的制备还涉及不同的酸介质和反应时间，不能把这些差别都归因于氟。理想选择性取两种气体各自渗透系数的比值，混合气分离和工业运行表现还需另行测定。</p>\n<p class=\"a01-source\"><a href=\"references.html#ref-membranes-2024\">2024 年原作图式 1、2，实验段第 2.2 节与表 3</a></p>\n"
+    },
+    {
+      "old": "<div class=\"a01-table\" tabindex=\"0\" role=\"region\" aria-label=\"例 49 · 压缩永久变形，读数越小，卸载后恢复越充分\"><table><caption>例 49 · 压缩永久变形，读数越小，卸载后恢复越充分</caption><thead><tr><th scope=\"col\">交联剂</th><th scope=\"col\">每 100 份基胶的重量份</th><th scope=\"col\">70 h</th><th scope=\"col\">336 h</th></tr></thead><tbody><tr><th scope=\"row\">双酚 AF</th><td>2.4</td><td>12</td><td>26</td></tr><tr><th scope=\"row\">对苯二酚</th><td>1</td><td>18</td><td>41</td></tr></tbody></table></div>\n",
+      "new": "<div class=\"a01-table\" tabindex=\"0\" role=\"region\" aria-label=\"例 49 · 压缩永久变形，读数越小，卸载后恢复越充分\"><table><caption>例 49 · 压缩永久变形，读数越小，卸载后恢复越充分</caption><thead><tr><th scope=\"col\">交联剂</th><th scope=\"col\">每 100 份基胶的重量份</th><th scope=\"col\">70 h 后（%）</th><th scope=\"col\">336 h 后（%）</th></tr></thead><tbody><tr><th scope=\"row\">双酚 AF</th><td>2.4</td><td>12</td><td>26</td></tr><tr><th scope=\"row\">对苯二酚</th><td>1</td><td>18</td><td>41</td></tr></tbody></table></div>\n"
+    },
+    {
+      "old": "",
+      "new": "<p><strong>大鼠试验。</strong>美国国家毒理学计划（NTP）在<a href=\"references.html#ref-ntp-2022\">2022 年 DART-08 报告第 130 页</a>给出结论。在这项改良一代饲料暴露试验的条件下，双酚 AF 对 Sprague Dawley 大鼠的生殖毒性和发育毒性均有明确证据。研究者分别考察了繁殖能力、胎仔发育等指标。</p>\n"
+    },
+    {
+      "old": "<p class=\"muted\" id=\"filter-count\" aria-live=\"polite\">全部 29 条资料</p>\n",
+      "new": "<p class=\"muted\" id=\"filter-count\" aria-live=\"polite\">全部 35 条资料</p>\n"
+    },
+    {
+      "old": "<li data-chapters=\"carbonyl bisphenol structures materials\"><p class=\"record-kind\">原始论文 · 英译影印</p><h3>第一报 · 从醇和炔基加成到两种二酚</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-study-source-a01-hist-p1960\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-deep-reading-source-a01-hist-p1960\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-hist-source-a01-hist-p1960\"></span>I. L. Knunyants、Ch’en Ch’ing-yun（陈庆云）、N. P. Gambaryan：Fluorinated ketones—Communication 1. Perfluoroacetone and its reactions with alcohols, organometallic compounds, and compounds containing mobile hydrogen。英译本 1960，9(4)：647–653，DOI 10.1007/BF00910798。<a href=\"carbonyl.html#a01-first-report-english-pages\">逐页阅读英译全文</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/sim_russian-chemical-bulletin_1960-04_4.pdf#page=101\" rel=\"noopener noreferrer\" target=\"_blank\">馆藏整期 PDF（约 63 MB，定位论文首页）</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n100.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">第 647 页影印</a> · <a href=\"https://link.springer.com/article/10.1007/BF00910798\" rel=\"noopener noreferrer\" target=\"_blank\">Springer 原刊（全文需订阅）</a>。俄文原刊 <i lang=\"ru\">Известия Академии наук СССР. Отделение химических наук</i>，1960 年第 4 期，686–692 页。<a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n5.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">英俄页码对照（馆藏目录续页）</a> · <a href=\"https://link.springer.com/content/pdf/10.1007/BF00910812.pdf#page=1\" rel=\"noopener noreferrer\" target=\"_blank\">Springer 目录续页与勘误（PDF，访问可能受限）</a> · <a href=\"https://ci.nii.ac.jp/ncid/AA00685673?l=en\" rel=\"noopener noreferrer\" target=\"_blank\">俄文期刊馆藏目录（题录）</a>。俄文全文尚未核实可直达。<p>第 647 页为署名、收稿和既有工作。第 648–650 页看结构与讨论，第 651 页看 VII 的裂解，第 652 页末看 XI、XII 的分离与分析。</p></li>\n<li data-chapters=\"bisphenol materials\"><p class=\"record-kind\">苏联发明人证书附属说明书</p><h3>第 117491 号 · 双酚 AF 单体制备</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-study-source-cq-h02\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-hist-source-cq-h02\"></span>И. Л. Кнунянц、Чэнь-Цинь-Юнь（陈庆云）、Н. П. Гамбарян：<a href=\"https://poleznayamodel.ru/patent/11/117491.html\">第117491号发明人证书所附说明书：双（对羟基苯基）六氟丙烷的制备方法</a>。申请日：1958-07-19；申请号604379/23。<p><a href=\"https://patents.google.com/patent/SU117491A1/ru\" target=\"_blank\" rel=\"noopener noreferrer\">俄文著录与说明书</a>。申请、登记与发证分别核对。数据库自动拆分的人名和机器翻译不作署名依据。</p></li>\n<li data-chapters=\"structures materials\"><p class=\"record-kind\">原始论文 · 俄文扫描</p><h3>氨的加成方向与硝基烯烃</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-deep-reading-source-cq-h12\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-hist-source-cq-h12\"></span>陈庆云、N. P. Gambaryan、I. L. Knunyants：<span lang=\"ru\">Сопряжение связей в 1,1-бис-(трифторметил)-2-нитроэтилене и гексафторизопропилиденмалоновом эфире</span>。<em lang=\"ru\">Доклады Академии наук СССР</em>，1960 年，第 133 卷第 5 期，1113–1116 页。<a href=\"https://www.mathnet.ru/rus/dan23922\">Math-Net.Ru 官方题录（第 133 卷）</a>。在题录页点击 <span lang=\"ru\">PDF полного текста</span>，可查阅 4 页俄文扫描全文。<p>第 1114 页看 V → VI 及两路制腙，第 1115 页上方看作者提出的共轭效应，第 1116 页看用量、熔点及混熔结果。</p></li>\n<li data-chapters=\"structures materials\"><p class=\"record-kind\">原始论文 · 俄文扫描</p><h3>含氟噁唑酮的开环反应</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-deep-reading-source-cq-r01\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-hist-source-cq-r01\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"ref-cq-r01\"></span>E. M. Rokhlin、N. P. Gambaryan、陈庆云、I. L. Knunyants：<span lang=\"ru\">2-Фенил-4-гексафторизопропилиденоксазолон-5</span>。<em lang=\"ru\">Доклады Академии наук СССР</em>，1960 年，第 134 卷第 6 期，1367–1370 页。<a href=\"https://www.mathnet.ru/rus/dan24193\">Math-Net.Ru 官方题录（第 134 卷）</a>。在题录页点击 <span lang=\"ru\">PDF полного текста</span>，可查阅 4 页俄文扫描全文。<p>两卷纸本均藏于印第安纳大学布卢明顿分校。第 133 卷索书号 <span lang=\"en\">AS262.A3 D6 v.133 1960</span>，第 134 卷索书号 <span lang=\"en\">AS262.A3 D6 v.134 1960</span>。<a href=\"https://iucat.iu.edu/iuc/2127146\" rel=\"noopener noreferrer\" target=\"_blank\">查看印第安纳大学馆藏</a>。</p><p>第 1368 页表 1 的单星号标出四组对照。第 1369 页脚注及第 1370 页追踪 V、XII 的相互转化。</p></li>\n",
+      "new": "<li data-chapters=\"carbonyl bisphenol structures materials\"><p class=\"record-kind\">原始论文 · 英译影印</p><h3>第一报 · 从醇和炔基加成到两种二酚</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-study-source-a01-hist-p1960\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-deep-reading-source-a01-hist-p1960\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-hist-source-a01-hist-p1960\"></span>I. L. Knunyants、Ch’en Ch’ing-yun（陈庆云）、N. P. Gambaryan：Fluorinated ketones—Communication 1. Perfluoroacetone and its reactions with alcohols, organometallic compounds, and compounds containing mobile hydrogen。英译本 1960，9(4)：647–653，DOI 10.1007/BF00910798。<a href=\"carbonyl.html#a01-first-report-english-pages\">逐页阅读英译全文</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/sim_russian-chemical-bulletin_1960-04_4.pdf#page=101\" rel=\"noopener noreferrer\" target=\"_blank\">馆藏整期 PDF（约 63 MB，定位论文首页）</a> · <a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n100.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">第 647 页影印</a> · <a href=\"https://link.springer.com/article/10.1007/BF00910798\" rel=\"noopener noreferrer\" target=\"_blank\">Springer 原刊（全文需订阅）</a>。俄文原刊 <i lang=\"ru\">Известия Академии наук СССР. Отделение химических наук</i>，1960 年第 4 期，686–692 页。<a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n5.jpg\" rel=\"noopener noreferrer\" target=\"_blank\">英俄页码对照（馆藏目录续页）</a> · <a href=\"https://link.springer.com/content/pdf/10.1007/BF00910812.pdf#page=1\" rel=\"noopener noreferrer\" target=\"_blank\">Springer 目录续页与勘误（PDF，访问可能受限）</a> · <a href=\"https://ci.nii.ac.jp/ncid/AA00685673?l=en\" rel=\"noopener noreferrer\" target=\"_blank\">俄文期刊馆藏目录（题录）</a>。俄文全文尚未核实可直达。<p>第 647 页为署名、收稿和既有工作。第 648–650 页看结构与讨论，第 651 页看 VII 的裂解，65% 指苯乙酮的腙。第 652 页末列 XI、XII 的分离与分析，双酚 AF 为 29 g（原报 90.5%）。</p></li>\n<li data-chapters=\"bisphenol materials\"><p class=\"record-kind\">苏联发明人证书附属说明书</p><h3>第 117491 号 · 双酚 AF 单体制备</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-study-source-cq-h02\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-hist-source-cq-h02\"></span>И. Л. Кнунянц、Чэнь-Цинь-Юнь（陈庆云）、Н. П. Гамбарян：<a href=\"https://poleznayamodel.ru/patent/11/117491.html\">第117491号发明人证书所附说明书：双（对羟基苯基）六氟丙烷的制备方法</a>。申请日：1958-07-19；申请号604379/23。<p><a href=\"https://patents.google.com/patent/SU117491A1/ru\" target=\"_blank\" rel=\"noopener noreferrer\">俄文著录与说明书</a>。说明书另报双酚 AF 21.7 g（98%）。申请、登记与发证分别核对。数据库自动拆分的人名和机器翻译不作署名依据。</p></li>\n<li data-chapters=\"structures materials\"><p class=\"record-kind\">原始论文 · 俄文扫描</p><h3>氨的加成方向与硝基烯烃</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-deep-reading-source-cq-h12\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-hist-source-cq-h12\"></span>陈庆云、N. P. Gambaryan、I. L. Knunyants：<span lang=\"ru\">Сопряжение связей в 1,1-бис-(трифторметил)-2-нитроэтилене и гексафторизопропилиденмалоновом эфире</span>。<em lang=\"ru\">Доклады Академии наук СССР</em>，1960 年，第 133 卷第 5 期，1113–1116 页。1960 年 5 月 10 日收稿。<a href=\"https://www.mathnet.ru/rus/dan23922\">Math-Net.Ru 官方题录（第 133 卷）</a>。在题录页点击 <span lang=\"ru\">PDF полного текста</span>，可查阅 4 页俄文扫描全文。<p>第 1114 页看 V → VI 及两路制腙，第 1115 页上方看作者提出的共轭效应，第 1116 页记录分得 0.20 g 六氟缬氨酸，与已知样品混熔无降点，支持作者对氨基位置的判断。</p></li>\n<li data-chapters=\"structures materials\"><p class=\"record-kind\">原始论文 · 俄文扫描</p><h3>含氟噁唑酮的开环反应</h3><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-deep-reading-source-cq-r01\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"a01-hist-source-cq-r01\"></span><span aria-hidden=\"true\" class=\"cq-display-anchor\" id=\"ref-cq-r01\"></span>E. M. Rokhlin、N. P. Gambaryan、陈庆云、I. L. Knunyants：<span lang=\"ru\">2-Фенил-4-гексафторизопропилиденоксазолон-5</span>。<em lang=\"ru\">Доклады Академии наук СССР</em>，1960 年，第 134 卷第 6 期，1367–1370 页。1960 年 5 月 26 日收稿。<a href=\"https://www.mathnet.ru/rus/dan24193\">Math-Net.Ru 官方题录（第 134 卷）</a>。在题录页点击 <span lang=\"ru\">PDF полного текста</span>，可查阅 4 页俄文扫描全文。<p>两卷纸本均藏于印第安纳大学布卢明顿分校。第 133 卷索书号 <span lang=\"en\">AS262.A3 D6 v.133 1960</span>，第 134 卷索书号 <span lang=\"en\">AS262.A3 D6 v.134 1960</span>。<a href=\"https://iucat.iu.edu/iuc/2127146\" rel=\"noopener noreferrer\" target=\"_blank\">查看印第安纳大学馆藏</a>。</p><p>第 1368 页表 1 的单星号标出四组非氟类似物在所试条件下未反应的对照，未给出相对速率。第 1369 页脚注及第 1370 页追踪 V、XII 的相互转化。</p></li>\n"
+    },
+    {
+      "old": "<li id=\"ref-review-1984\" data-chapters=\"carbonyl materials\"><p class=\"record-kind\">合作者综述 · 正文及引据</p><h3>六氟丙酮制备中副产物的鉴定</h3>Ю. В. Зейфман、Е. Г. Тер-Габриэлян、Н. П. Гамбарян、И. Л. Кнунянц。Химия перфторизобутилена，<i>Успехи химии</i>，1984，53(3)，431–461。<a href=\"https://www.uspkhim.ru/RCR3047pdf#page=21\" target=\"_blank\" rel=\"noopener noreferrer\">俄文第 451 页第 V 节</a> · <a href=\"https://www.uspkhim.ru/RCR3047pdf#page=30\" target=\"_blank\" rel=\"noopener noreferrer\">第 460 页文献 [154]、[155]</a>。</li>\n",
+      "new": "<li id=\"ref-review-1984\" data-chapters=\"carbonyl materials\"><p class=\"record-kind\">合作者综述 · 正文及引据</p><h3>六氟丙酮制备中副产物的鉴定</h3>Ю. В. Зейфман、Е. Г. Тер-Габриэлян、Н. П. Гамбарян、И. Л. Кнунянц。Химия перфторизобутилена，<i>Успехи химии</i>，1984，53(3)，431–461。<a href=\"https://www.uspkhim.ru/RCR3047pdf#page=21\" target=\"_blank\" rel=\"noopener noreferrer\">俄文第 451 页第 V 节</a> · <a href=\"https://www.uspkhim.ru/RCR3047pdf#page=30\" target=\"_blank\" rel=\"noopener noreferrer\">第 460 页文献 [154]、[155]</a>。第 [155] 条对应 1959 年五人合著短文。</li>\n"
+    },
+    {
+      "old": "<li id=\"ref-fkm-1975\" data-chapters=\"materials\"><p class=\"record-kind\">后续工业实验 · 交联配方</p><h3>氟橡胶密封圈的压缩永久变形</h3>Dexter Brayton Pattison，DuPont。Fluoroelastomer Composition，<a href=\"https://patents.google.com/patent/US3876654A/en\" target=\"_blank\" rel=\"noopener noreferrer\">US3876654A</a>，1975 年 4 月 8 日。<a href=\"https://patentimages.storage.googleapis.com/bb/1f/4f/2d9d9d2e53af4c/US3876654.pdf#page=5\" target=\"_blank\" rel=\"noopener noreferrer\">第 7–8 栏例 1</a>列基胶与测试方法，<a href=\"https://patentimages.storage.googleapis.com/bb/1f/4f/2d9d9d2e53af4c/US3876654.pdf#page=8\" target=\"_blank\" rel=\"noopener noreferrer\">第 13 栏例 43</a>列基础配方，<a href=\"https://patentimages.storage.googleapis.com/bb/1f/4f/2d9d9d2e53af4c/US3876654.pdf#page=9\" target=\"_blank\" rel=\"noopener noreferrer\">第 15 栏例 49</a>调整用量、硫化条件和试验温度，给出两批读数。原文例 49 的数值照录。</li>\n<li id=\"ref-bpaf-er\" data-chapters=\"materials\"><p class=\"record-kind\">后续原始研究 · 体外测定</p><h3>双酚 AF 对两种雌激素受体的作用</h3>A. Matsushima 等。<i>Environmental Health Perspectives</i>，2010，118(9)，1267–1272。DOI 10.1289/ehp.0901819。<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC2944088/#f2-ehp-118-1267\" target=\"_blank\" rel=\"noopener noreferrer\">开放全文图 2 · 受体结合</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC2944088/#f3-ehp-118-1267\" target=\"_blank\" rel=\"noopener noreferrer\">图 3 · 受体激活</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC2944088/#f4-ehp-118-1267\" target=\"_blank\" rel=\"noopener noreferrer\">图 4 · ERβ 拮抗实验</a>。</li>\n<li id=\"ref-bpaf-eu\" data-chapters=\"materials\"><p class=\"record-kind\">欧盟公报 · 物质分类</p><h3>双酚 AF 的统一分类与标签</h3>Commission Delegated Regulation (EU) 2024/197，2024 年 1 月 5 日公布。<a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202400197#page=7\" target=\"_blank\" rel=\"noopener noreferrer\">公报第 7 页索引号 604-099-00-7</a> · <a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R0197\" target=\"_blank\" rel=\"noopener noreferrer\">法规全文及第 2 条适用日期</a>。核对 EC 216-036-7、CAS 1478-61-1 和 H360F。</li></ol>\n",
+      "new": "<li id=\"ref-fkm-1975\" data-chapters=\"materials\"><p class=\"record-kind\">后续工业实验 · 交联配方</p><h3>氟橡胶密封圈的压缩永久变形</h3>Dexter Brayton Pattison，DuPont。Fluoroelastomer Composition，<a href=\"https://patents.google.com/patent/US3876654A/en\" target=\"_blank\" rel=\"noopener noreferrer\">US3876654A</a>，1975 年 4 月 8 日。<a href=\"https://patentimages.storage.googleapis.com/bb/1f/4f/2d9d9d2e53af4c/US3876654.pdf#page=5\" target=\"_blank\" rel=\"noopener noreferrer\">第 7–8 栏例 1</a>列基胶与测试方法，<a href=\"https://patentimages.storage.googleapis.com/bb/1f/4f/2d9d9d2e53af4c/US3876654.pdf#page=8\" target=\"_blank\" rel=\"noopener noreferrer\">第 13 栏例 43</a>列基础配方，<a href=\"https://patentimages.storage.googleapis.com/bb/1f/4f/2d9d9d2e53af4c/US3876654.pdf#page=9\" target=\"_blank\" rel=\"noopener noreferrer\">第 15 栏例 49</a>调整用量、硫化条件和试验温度，给出两批读数。例 49 的压缩永久变形以百分数表示，配方中交联剂用量并不相同。</li>\n<li id=\"ref-bpaf-er\" data-chapters=\"materials\"><p class=\"record-kind\">后续原始研究 · 体外测定</p><h3>双酚 AF 对两种雌激素受体的作用</h3>A. Matsushima 等。<i>Environmental Health Perspectives</i>，2010，118(9)，1267–1272。DOI 10.1289/ehp.0901819。<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC2944088/#f2-ehp-118-1267\" target=\"_blank\" rel=\"noopener noreferrer\">开放全文图 2 · 受体结合</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC2944088/#f3-ehp-118-1267\" target=\"_blank\" rel=\"noopener noreferrer\">图 3 · 受体激活</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC2944088/#f4-ehp-118-1267\" target=\"_blank\" rel=\"noopener noreferrer\">图 4 · ERβ 拮抗实验</a>。体外受体实验与大鼠饲料试验（第 35 条）分列。</li>\n<li id=\"ref-bpaf-eu\" data-chapters=\"materials\"><p class=\"record-kind\">欧盟公报 · 物质分类</p><h3>双酚 AF 的统一分类与标签</h3>Commission Delegated Regulation (EU) 2024/197，2024 年 1 月 5 日公布。<a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202400197#page=7\" target=\"_blank\" rel=\"noopener noreferrer\">公报第 7 页索引号 604-099-00-7</a> · <a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R0197\" target=\"_blank\" rel=\"noopener noreferrer\">法规全文及第 2 条适用日期</a>。核对 EC 216-036-7、CAS 1478-61-1 和 H360F。</li>\n<li id=\"ref-us3284516\" data-chapters=\"carbonyl materials\"><p class=\"record-kind\">美国专利 · 正文引述同期短报</p><h3>六氟丙酮与活泼亚甲基化合物的反应</h3>Horace R. Davis，3M。Reaction Products of Halogenated Ketones with Unsaturated Hydrocarbons，<a href=\"https://patents.google.com/patent/US3284516A/en\" target=\"_blank\" rel=\"noopener noreferrer\">US3284516A</a>，1966 年。<a href=\"https://patentimages.storage.googleapis.com/82/60/2d/a467db0709fced/US3284516.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">说明书第 1 页第 1 栏</a>引述克鲁扬茨、陈庆云与甘巴里扬 1960 年的短报（第 18 条，112–113 页）。该专利研究不饱和烃，底物不同，不能据此认定原实验得到复现。</li>\n<li id=\"ref-jp-mono\" data-chapters=\"bisphenol\"><p class=\"record-kind\">日本公开专利 · 同原料的另一产物</p><h3>苯酚与六氟丙酮形成的对位单芳基叔醇</h3>中央硝子株式会社，<a href=\"https://patents.google.com/patent/JP2010235501A/ja\" target=\"_blank\" rel=\"noopener noreferrer\">JP2010235501A</a>，2010 年。<a href=\"https://patentimages.storage.googleapis.com/5b/0a/1a/101e226f2f8a9e/JP2010235501A.pdf#page=7\" target=\"_blank\" rel=\"noopener noreferrer\">实施例 2 · 第 7 页投料</a> · <a href=\"https://patentimages.storage.googleapis.com/5b/0a/1a/101e226f2f8a9e/JP2010235501A.pdf#page=8\" target=\"_blank\" rel=\"noopener noreferrer\">第 8 页 [0033]–[0034] 分析与分离</a>。重结晶得 2-(4-羟基苯基)六氟丙-2-醇 472 g，原报纯度 99.9%。这一结果说明单芳基产物可以分离，不能据此确定早期双酚 AF 路线的中间体。</li>\n<li id=\"ref-jp-bpaf\" data-chapters=\"bisphenol materials\"><p class=\"record-kind\">日本授权专利 · 直接引用第一报</p><h3>双酚 AF 的回收与提纯</h3>中央硝子株式会社，<a href=\"https://patents.google.com/patent/JP5668319B2/ja\" target=\"_blank\" rel=\"noopener noreferrer\">JP5668319B2</a>，2015 年。<a href=\"https://patentimages.storage.googleapis.com/0b/0d/97/28caeef2f7158b/JP5668319B2.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">第 2 页非专利文献 1</a>并列第一报俄文 686–692 页、英译 647–653 页。<a href=\"https://patentimages.storage.googleapis.com/0b/0d/97/28caeef2f7158b/JP5668319B2.pdf#page=12\" target=\"_blank\" rel=\"noopener noreferrer\">第 12 页参考文献栏</a>另列 1960 年酚类与苯胺短报（114–116 页）。引文可追溯早期文献，不能证明发生过技术转让。</li>\n<li id=\"ref-korshak-1987\" data-chapters=\"materials\"><p class=\"record-kind\">合作者综述 · 英俄引文对照</p><h3>六氟异丙叉与缩聚单体的发展</h3>V. V. Korshak、I. L. Knunyants、A. L. Rusanov、B. R. Livshits。Hexafluoroisopropylidene-containing Polyheteroarylenes，<i>Russian Chemical Reviews</i>，1987，56(3)，288–298。DOI 10.1070/RC1987v056n03ABEH003271。<a href=\"https://www.russchemrev.org/RCR3271pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">英译第 288 页</a> · <a href=\"https://www.russchemrev.org/RCR3271pdf#page=10\" target=\"_blank\" rel=\"noopener noreferrer\">第 297 页书目</a> · <a href=\"https://www.uspkhim.ru/php/getFT.phtml?paperid=3271#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">俄文第 489 页</a> · <a href=\"https://www.uspkhim.ru/php/getFT.phtml?paperid=3271#page=19\" target=\"_blank\" rel=\"noopener noreferrer\">第 507 页起书目</a>。两版叙述早期缩合的句末均标 [16]，书目 [16] 实为另一份报告，三人第一报列在 [6]。克鲁扬茨参与撰写了这篇综述。</li>\n<li id=\"ref-membranes-2024\" data-chapters=\"materials\"><p class=\"record-kind\">后续原始研究 · 同一单体的材料应用</p><h3>双酚 AF 与联苯二酚制得的半梯形聚合物膜</h3>H. Hernández-Martínez 等。Gas Separation Properties of Functional Semiladder Polymers Synthesized by Superacid-Catalyzed Polycondensation，<i>ACS Applied Polymer Materials</i>，2024，6(24)，15211–15220。<a href=\"https://openalex.org/works/W4404063094\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAlex 题录</a> · <a href=\"https://api.figshare.com/v2/file/download/50241620\" target=\"_blank\" rel=\"noopener noreferrer\">ACS 补充材料（PDF）</a>。正文数据见<a href=\"https://www.researchgate.net/publication/385564262_Gas_Separation_Properties_of_Functional_Semiladder_Polymers_Synthesized_by_Superacid-Catalyzed_Polycondensation\" target=\"_blank\" rel=\"noopener noreferrer\">作者公开稿 C 页图式 1、2 与 G 页表 3</a> · <a href=\"https://doi.org/10.1021/acsapm.4c02911\" target=\"_blank\" rel=\"noopener noreferrer\">ACS 原刊 DOI 10.1021/acsapm.4c02911</a>（两处正文入口均可能需要验证）。图式 1 用 4,4′-联苯二酚，图式 2 用双酚 AF。表 3 比较 35 °C、上游压力 2 bar 下的单气体渗透系数和理想选择性，2bB／2bA 与 2aB／2aA 两组的 CO₂ 渗透系数变化方向相反。</li>\n<li id=\"ref-ntp-2022\" data-chapters=\"materials\"><p class=\"record-kind\">美国国家毒理学计划 · 动物试验</p><h3>游离双酚 AF 的生殖与发育毒性</h3>美国国家毒理学计划（NTP），2022 年，DART-08，DOI 10.22427/NTP-DART-08。<a href=\"https://ntp.niehs.nih.gov/publications/reports/dart/dart08\" target=\"_blank\" rel=\"noopener noreferrer\">官方摘要、结论与暴露分组表</a> · <a href=\"https://ntp.niehs.nih.gov/sites/default/files/ntp/htdocs/dart/dart08_508.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">报告全文 · 结论见印刷第 130 页</a>。在这项改良一代饲料暴露试验中，NTP 认定双酚 AF 对 Sprague Dawley 大鼠的生殖毒性和发育毒性均有明确证据。评估具体成品还需测定残留、迁移及实际暴露。</li>\n</ol>\n"
+    },
+    {
+      "old": "<section class=\"guide-card\" aria-labelledby=\"A01-HIST-03\"><h2 id=\"A01-HIST-03\">两种可能的加成位置，一种可以认出的氨基酸</h2>\n",
+      "new": "<section class=\"guide-card\" aria-labelledby=\"A01-HIST-03\"><h2 id=\"A01-HIST-03\">0.2 克六氟缬氨酸，怎样确定氨基接在哪里？</h2>\n"
+    },
+    {
+      "old": "<p>第 133 卷论文里的不饱和酯 I，双键一端接两个 CF₃，另一端接两个酯基。氨加上去以后，氨基在哪一端？只知道分子量或元素组成，还不能在两种连接方式中作出选择。</p>\n",
+      "new": "<p>第 133 卷论文里的不饱和酯 I，双键一端接两个 CF₃，另一端接两个酯基。氨加上去以后，氨基在哪一端？两种候选结构的元素组成和分子量完全相同。要分清它们，需要找到一个能显出连接位置差异的反应。</p>\n"
+    },
+    {
+      "old": "<p>陈庆云、甘巴里扬和克鲁扬茨将加成物 V 水解、脱羧。如果氨基在原来带两个酯基的碳上，这一步便会得到一种已有标准样品的氨基酸。实际产物与已知六氟缬氨酸混熔无降点，支持下图上半部的结构。</p>\n",
+      "new": "<p>陈庆云、甘巴里扬和克鲁扬茨将加成物 V 水解、脱羧。如果氨基接在原来带两个酯基的碳上，去掉一个羧基后，氨基就和余下的羧基连在同一个碳上，得到已知的六氟缬氨酸 (CF₃)₂CH–CH(NH₂)–CO₂H。若接在另一端，氨基和羧基就会分处相邻两个碳上。<strong>实验所得的 0.2 g 样品与已知六氟缬氨酸混熔，熔点没有降低。</strong>这一结果支持第一种连接方式。</p>\n"
+    },
+    {
+      "old": "<p>由 7.5 g 的不饱和酯 I 得到 4.2 g 加成物 V，原报 53.1%。另取 0.65 g 的 V，转化得到 0.2 g 六氟缬氨酸 VI，原报 47.6%，206–207 °C 分解。这一小份样品完成了位置鉴定。</p>\n",
+      "new": "<p>由 7.5 g 的不饱和酯 I 得到 4.2 g 加成物 V，原报 53.1%。另取 0.65 g 的 V，转化得到 0.2 g 六氟缬氨酸 VI，原报 47.6%，206–207 °C 分解。47.6% 对应这次水解、脱羧实验。</p>\n"
+    },
+    {
+      "old": "<p id=\"a01-history-cooperation\"><strong id=\"A01-HIST-COOP-02\">论文署名。</strong> 原刊依次署名陈庆云、甘巴里扬、克鲁扬茨。据《氟缘笃志：陈庆云传》第 29 页，克鲁扬茨建议陈庆云以第一作者发表，陈庆云提出应列上甘巴里扬。</p>\n",
+      "new": "<p id=\"a01-history-cooperation\"><strong id=\"A01-HIST-COOP-02\">论文署名。</strong> 第 133 卷论文于 1960 年 5 月 10 日收稿，依次署名陈庆云、甘巴里扬、克鲁扬茨。据《氟缘笃志：陈庆云传》第 29 页，克鲁扬茨建议陈庆云以第一作者发表，陈庆云提出应列上甘巴里扬。</p>\n"
+    },
+    {
+      "old": "<p>罗赫林、甘巴里扬、陈庆云和克鲁扬茨另取一类五元环来检验取代基效应。用六氟丙酮与 2-苯基-5-噁唑酮反应，得到不饱和酸 I，21.69 g、66.8%。论文还记载了从马尿酸出发的途径。将 7.0 g 酸 I 闭环，得到 6.1 g 含氟噁唑酮 IV，原报 92%。</p>\n",
+      "new": "<p>1960 年 5 月 26 日收稿的第 134 卷论文依次署名罗赫林、甘巴里扬、陈庆云和克鲁扬茨。四人另取一类五元环来检验取代基效应。用六氟丙酮与 2-苯基-5-噁唑酮反应，得到不饱和酸 I，21.69 g、66.8%。论文还记载了从马尿酸出发的途径。将 7.0 g 酸 I 闭环，得到 6.1 g 含氟噁唑酮 IV，原报 92%。</p>\n"
+    },
+    {
+      "old": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1320 760\" width=\"1320\" height=\"760\" lang=\"zh-CN\" role=\"img\" aria-labelledby=\"title desc\"><title id=\"title\">加上去的碳链，为什么又断开了？</title><desc id=\"desc\">苯乙炔基加成生成炔醇，水合后加热。两种产物各用不同衍生物混熔鉴定。另列醇、卤代酯、苯酚的反应。</desc><g font-family=\"Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif\">\n",
+      "new": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1320 760\" width=\"1320\" height=\"760\" lang=\"zh-CN\" role=\"img\" aria-labelledby=\"title desc\"><title id=\"title\">加上去的碳链，为什么又断开了？</title><desc id=\"desc\">镁试剂制炔醇 V 的收率为 84%。另取 V 水合得到羟基酮 VII，收率 82%。加热 VII 发生碳碳键断裂，两种羰基产物分别制成衍生物作混熔鉴定。65% 仅为苯乙酮腙的收率。另列醇、卤代酯、苯酚的反应。</desc><g font-family=\"Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif\">\n"
+    },
+    {
+      "old": "",
+      "new": "<text x=\"1278\" y=\"128\" font-size=\"20\" fill=\"#425e5f\" text-anchor=\"end\" font-weight=\"500\">84% 和 82% 分属两次实验，水合另取 17.7 g 炔醇 V</text>\n"
+    },
+    {
+      "old": "<text x=\"884\" y=\"178\" font-size=\"20\" fill=\"#143e38\" text-anchor=\"middle\" font-weight=\"500\">水合</text>\n<text x=\"884\" y=\"233\" font-size=\"20\" fill=\"#425e5f\" text-anchor=\"middle\" font-weight=\"500\">82%¹</text>\n",
+      "new": "<text x=\"884\" y=\"178\" font-size=\"20\" fill=\"#143e38\" text-anchor=\"middle\" font-weight=\"500\">乙酸汞参与水合</text>\n<text x=\"884\" y=\"233\" font-size=\"20\" fill=\"#425e5f\" text-anchor=\"middle\" font-weight=\"500\">82%</text>\n"
+    },
+    {
+      "old": "<text x=\"263\" y=\"472\" font-size=\"21\" fill=\"#425e5f\" text-anchor=\"middle\" font-weight=\"500\">碳骨架分成两段</text>\n",
+      "new": "<text x=\"263\" y=\"472\" font-size=\"21\" fill=\"#425e5f\" text-anchor=\"middle\" font-weight=\"500\">未得到预期的脱水产物</text>\n"
+    },
+    {
+      "old": "<text x=\"615\" y=\"342\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">分别鉴定两个片段   ·   各与已知样品混熔，均未见降点</text>\n",
+      "new": "<text x=\"615\" y=\"342\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">两种羰基产物分别制成衍生物，与相应标准品混熔均无降点</text>\n"
+    },
+    {
+      "old": "",
+      "new": "<text x=\"991\" y=\"489\" font-size=\"18\" fill=\"#96501d\" text-anchor=\"middle\" font-weight=\"650\">分离出该腙 3.2 g，收率 65%</text>\n"
+    },
+    {
+      "old": "<text x=\"28\" y=\"738\" font-size=\"18\" fill=\"#425e5f\" text-anchor=\"start\" font-weight=\"500\">据 1960 年第一报英译第 647–652 页及 1966 年综述。¹ 82% 属于乙酸汞参与的水合实验。图中温度为两种鉴定衍生物的熔点。</text>\n",
+      "new": "<text x=\"28\" y=\"738\" font-size=\"18\" fill=\"#425e5f\" text-anchor=\"start\" font-weight=\"500\">据 1960 年第一报英译第 647–652 页及 1966 年综述。第 651 页记载断键实验，154 °C 和 236–238 °C 分别为两种鉴定衍生物的熔点。</text>\n"
+    },
+    {
+      "old": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1320 760\" width=\"1320\" height=\"760\" lang=\"zh-CN\" role=\"img\" aria-labelledby=\"title desc\"><title id=\"title\">苯酚的对位空着，能接上怎样的含氟桥？</title><desc id=\"desc\">苯酚在两个对位形成碳碳键。另列甲酚对照、双酚 A 对照和申请时间。</desc><g font-family=\"Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif\">\n",
+      "new": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1320 760\" width=\"1320\" height=\"760\" lang=\"zh-CN\" role=\"img\" aria-labelledby=\"title desc\"><title id=\"title\">苯酚的对位空着，能接上怎样的含氟桥？</title><desc id=\"desc\">两个苯酚分子各以对位碳接到六氟丙酮的同一碳上。论文和说明书分别报告双酚 AF 收率 90.5% 和 98%。邻甲酚制得另一种二酚，收率 91%。</desc><g font-family=\"Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif\">\n"
+    },
+    {
+      "old": "<text x=\"42\" y=\"369\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">苯酚   →   XI</text>\n",
+      "new": "<text x=\"42\" y=\"369\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">苯酚   →   双酚 AF（XI）</text>\n"
+    },
+    {
+      "old": "<text x=\"473\" y=\"369\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">邻甲酚   →   XII</text>\n",
+      "new": "<text x=\"473\" y=\"369\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">邻甲酚   →   二甲基衍生物（XII）</text>\n"
+    },
+    {
+      "old": "<text x=\"512\" y=\"565\" font-size=\"22\" fill=\"#96501d\" text-anchor=\"start\" font-weight=\"700\">两份文件各自记录制备实验   ·   1958 年</text>\n",
+      "new": "<text x=\"512\" y=\"565\" font-size=\"22\" fill=\"#96501d\" text-anchor=\"start\" font-weight=\"700\">双酚 AF 的两份制备记录   ·   1958 年申请与收稿，收率均为原报值</text>\n"
+    },
+    {
+      "old": "<text x=\"28\" y=\"738\" font-size=\"18\" fill=\"#425e5f\" text-anchor=\"start\" font-weight=\"500\">据 1960 年第一报英译第 649–650、652 页。三组均按论文分别列示。第 117491 号说明书的 21.7 g、98% 是另一份制备记录。</text>\n",
+      "new": "<text x=\"28\" y=\"738\" font-size=\"18\" fill=\"#425e5f\" text-anchor=\"start\" font-weight=\"500\">中排三组据 1960 年第一报英译第 649–650、652 页。下排对照第 117491 号说明书和第一报的双酚 AF 制备记录。</text>\n"
+    },
+    {
+      "old": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1320 760\" width=\"1320\" height=\"760\" lang=\"zh-CN\" role=\"img\" aria-labelledby=\"title desc\"><title id=\"title\">氨加到哪一端？从能认出的产物往回推</title><desc id=\"desc\">上栏以酸解脱羧所得六氟缬氨酸检验加成取向。另列硝基烯烃两路制腙及另一篇论文的噁唑酮开环对照。</desc><g font-family=\"Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif\">\n",
+      "new": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1320 760\" width=\"1320\" height=\"760\" lang=\"zh-CN\" role=\"img\" aria-labelledby=\"title desc\"><title id=\"title\">氨加到哪一端？从能认出的产物往回推</title><desc id=\"desc\">陈庆云列第一作者的第 133 卷论文中，另取 0.65 g 加成物 V，水解、脱羧后得 0.2 g 六氟缬氨酸，与已知样品混熔无降点，支持氨基接在原带两个酯基的碳上。另列硝基烯烃两路制腙及另一篇论文的噁唑酮开环对照。</desc><g font-family=\"Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif\">\n"
+    },
+    {
+      "old": "<text x=\"42\" y=\"129\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">第 133 卷   ·   原双键左端得到 H，右端接入 NH₂</text>\n",
+      "new": "<text x=\"42\" y=\"129\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">第 133 卷   ·   陈庆云列第一作者</text>\n<text x=\"1278\" y=\"129\" font-size=\"21\" fill=\"#126858\" text-anchor=\"end\" font-weight=\"700\">与已知六氟缬氨酸混熔无降点，支持 NH₂ 接在原带两个酯基的碳上</text>\n"
+    },
+    {
+      "old": "<text x=\"1104\" y=\"276\" font-size=\"20\" fill=\"#425e5f\" text-anchor=\"middle\" font-weight=\"500\">0.20 g  ·  47.6%（另取 V）</text>\n",
+      "new": "<text x=\"1104\" y=\"276\" font-size=\"20\" fill=\"#425e5f\" text-anchor=\"middle\" font-weight=\"500\">0.2 g  ·  47.6%（另取 0.65 g V）</text>\n"
+    },
+    {
+      "old": "<text x=\"975\" y=\"682\" font-size=\"18\" fill=\"#425e5f\" text-anchor=\"middle\" font-weight=\"500\">以上为含氟产物收率。非氟类似物在对应条件下均未反应。</text>\n",
+      "new": "<text x=\"975\" y=\"682\" font-size=\"18\" fill=\"#425e5f\" text-anchor=\"middle\" font-weight=\"500\">上列为含氟产物收率。非氟对照均未反应，不能据此算出速率差。</text>\n"
+    },
+    {
+      "old": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1320 760\" width=\"1320\" height=\"760\" lang=\"zh-CN\" role=\"img\" aria-labelledby=\"title desc\"><title id=\"title\">从两个酚羟基出发，后来做成了哪些材料？</title><desc id=\"desc\">按不同原始文献分栏，区分提出单体用途、合成聚酯与聚碳酸酯、另制聚氨酯三类工作。下栏单列后来的两批橡胶配方。</desc><g font-family=\"Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif\">\n",
+      "new": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1320 760\" width=\"1320\" height=\"760\" lang=\"zh-CN\" role=\"img\" aria-labelledby=\"title desc\"><title id=\"title\">从两个酚羟基出发，后来做成了哪些材料？</title><desc id=\"desc\">原团队提出双酚 AF 的单体用途。雅库博维奇等制取聚酯与聚碳酸酯，杜邦 Morgan 制取聚氨酯。Pattison 的氟橡胶试验比较两种交联配方，压缩永久变形以百分数表示。</desc><g font-family=\"Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif\">\n"
+    },
+    {
+      "old": "<text x=\"42\" y=\"128\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">1958 年申请，1960 年论文刊出   ·   克鲁扬茨、陈庆云、甘巴里扬</text>\n",
+      "new": "<text x=\"42\" y=\"128\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">原团队提出单体用途   ·   克鲁扬茨、陈庆云、甘巴里扬   ·   1958 年申请，1960 年第一报刊出</text>\n"
+    },
+    {
+      "old": "<text x=\"42\" y=\"271\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">1960  ·  苏联说明书例 1</text>\n",
+      "new": "<text x=\"42\" y=\"271\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">1960  ·  雅库博维奇等制备  ·  例 1</text>\n"
+    },
+    {
+      "old": "<text x=\"473\" y=\"271\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">1960  ·  苏联说明书例 2</text>\n",
+      "new": "<text x=\"473\" y=\"271\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">1960  ·  雅库博维奇等制备  ·  例 2</text>\n"
+    },
+    {
+      "old": "<text x=\"904\" y=\"271\" font-size=\"22\" fill=\"#96501d\" text-anchor=\"start\" font-weight=\"700\">1968  ·  杜邦专利例 I、II</text>\n",
+      "new": "<text x=\"904\" y=\"271\" font-size=\"22\" fill=\"#96501d\" text-anchor=\"start\" font-weight=\"700\">1968  ·  杜邦 Morgan 制备  ·  例 I、II</text>\n"
+    },
+    {
+      "old": "<text x=\"42\" y=\"564\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">1975  ·  杜邦专利例 49   |   氟橡胶 O 形圈，200 °C</text>\n",
+      "new": "<text x=\"42\" y=\"564\" font-size=\"22\" fill=\"#126858\" text-anchor=\"start\" font-weight=\"700\">1975  ·  杜邦 Pattison 比较交联配方  ·  氟橡胶 O 形圈，200 °C</text>\n"
+    },
+    {
+      "old": "<text x=\"532\" y=\"641\" font-size=\"22\" fill=\"#126858\" text-anchor=\"middle\" font-weight=\"700\">12</text>\n<text x=\"532\" y=\"679\" font-size=\"22\" fill=\"#143e38\" text-anchor=\"middle\" font-weight=\"650\">18</text>\n",
+      "new": "<text x=\"532\" y=\"641\" font-size=\"22\" fill=\"#126858\" text-anchor=\"middle\" font-weight=\"700\">12%</text>\n<text x=\"532\" y=\"679\" font-size=\"22\" fill=\"#143e38\" text-anchor=\"middle\" font-weight=\"650\">18%</text>\n"
+    },
+    {
+      "old": "<text x=\"680\" y=\"641\" font-size=\"22\" fill=\"#126858\" text-anchor=\"middle\" font-weight=\"700\">26</text>\n<text x=\"680\" y=\"679\" font-size=\"22\" fill=\"#143e38\" text-anchor=\"middle\" font-weight=\"650\">41</text>\n",
+      "new": "<text x=\"680\" y=\"641\" font-size=\"22\" fill=\"#126858\" text-anchor=\"middle\" font-weight=\"700\">26%</text>\n<text x=\"680\" y=\"679\" font-size=\"22\" fill=\"#143e38\" text-anchor=\"middle\" font-weight=\"650\">41%</text>\n"
+    },
+    {
+      "old": "<text x=\"1044\" y=\"681\" font-size=\"18\" fill=\"#425e5f\" text-anchor=\"middle\" font-weight=\"500\">试验依据 US3876654 第 15 栏。</text>\n<text x=\"28\" y=\"738\" font-size=\"18\" fill=\"#425e5f\" text-anchor=\"start\" font-weight=\"500\">中排据 SU132403 例 1、2 与 Morgan 的 US3373139 第 4 栏，结构仅示局部。聚合与交联各归后续发明人。</text>\n",
+      "new": "<text x=\"1044\" y=\"681\" font-size=\"18\" fill=\"#425e5f\" text-anchor=\"middle\" font-weight=\"500\">据 US3876654 第 15 栏例 49。</text>\n<text x=\"28\" y=\"738\" font-size=\"18\" fill=\"#425e5f\" text-anchor=\"start\" font-weight=\"500\">中排据苏联说明书 SU132403 例 1、2 与美国专利 US3373139 第 4 栏，结构仅示局部。陈庆云参与单体制备，未在上述聚合与交联专利署名。</text>\n"
+    },
+    {
+      "old": "",
+      "new": "import fluoroketone_evidence_publication as fluoroketone_evidence\n"
+    },
+    {
+      "old": "                 (fluoroketone_readings, fluoroketone_readings.V327_ADDITIONS))\n",
+      "new": "                 (fluoroketone_readings, fluoroketone_readings.V327_ADDITIONS),\n                 (fluoroketone_evidence, fluoroketone_evidence.V328_ADDITIONS))\n"
+    }
+  ]
+}

@@ -283,6 +283,7 @@ import open_research_files_publication as open_research_files
 import achievement_evidence_links_publication as achievement_evidence_links
 import fluoroketone_chapters_publication as fluoroketone_chapters
 import fluoroketone_readings_publication as fluoroketone_readings
+import fluoroketone_evidence_publication as fluoroketone_evidence
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -625,7 +626,8 @@ def _previous(root):
                  (open_research_files, open_research_files.V324_ADDITIONS),
                  (achievement_evidence_links, achievement_evidence_links.V325_ADDITIONS),
                  (fluoroketone_chapters, fluoroketone_chapters.V326_ADDITIONS),
-                 (fluoroketone_readings, fluoroketone_readings.V327_ADDITIONS))
+                 (fluoroketone_readings, fluoroketone_readings.V327_ADDITIONS),
+                 (fluoroketone_evidence, fluoroketone_evidence.V328_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
