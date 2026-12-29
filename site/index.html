@@ -207,12 +207,27 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
 #research-panorama .people-scheme-action { min-height: 44px; margin: 0; }
 #research-panorama .people-scheme-action[hidden] { display: none; }
 #research-panorama .major-diagram-viewport { border-radius: 0 0 11px 11px; }
+/* SVG links inside an img are inert. Map the V8 viewBox onto both image sizes. */
+.panorama-plate { position: relative; }
+.panorama-link {
+  position: absolute;
+  left: calc(var(--x) * 100% / 1680);
+  top: calc(var(--y) * 100% / 980);
+  width: calc(var(--w) * 100% / 1680);
+  height: calc(var(--h) * 100% / 980);
+  border-radius: 6px;
+  outline-offset: -3px;
+}
+.panorama-link:focus-visible { outline: 3px solid #176e62; }
+@media (hover: hover) {
+  .panorama-link:hover { outline: 2px solid #176e62; background: #176e6209; }
+}
 @media screen and (max-width: 1121px) {
   #research-panorama .major-diagram-scroll-hint { display: inline; }
 }
 @media screen {
-  #research-panorama .people-scheme-preview { min-width: 66rem; }
-  #people-scheme-modal .people-scheme-view .panorama-image { min-width: 132rem; }
+  #research-panorama .panorama-plate { min-width: 66rem; }
+  #people-scheme-modal .panorama-plate { min-width: 132rem; }
   #people-scheme-modal:has(.panorama-image) .people-scheme-hint { display: block; }
 }
 .home-echo-publications,.home-achievement-echo-grid>.home-echo-openalex{grid-column:1/-1}
@@ -502,9 +517,29 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
     <button class="people-scheme-action major-diagram-action" type="button" aria-haspopup="dialog" aria-controls="people-scheme-modal" hidden>放大图解</button>
   </div>
   <div class="major-diagram-viewport" role="region" aria-label="有机氟化学全景图，可左右滑动" tabindex="0">
-    <a class="people-scheme-preview" href="assets/chen_qingyun_organofluorine_panorama_v6.svg" data-title="有机氟化学全景图" aria-label="放大陈庆云与合作者的有机氟化学研究全景图">
-      <img class="panorama-image" src="assets/chen_qingyun_organofluorine_panorama_v6.svg" width="1680" height="980" alt="陈庆云与合作者的有机氟化学研究，1958—2022 年。上方按年代展示五个代表性分子，下方呈现八条科研成果线，从含氟材料、工业应用与选择性成键到大环结构研究。">
-    </a>
+    <div class="panorama-plate">
+      <a class="people-scheme-preview" href="assets/chen_qingyun_organofluorine_panorama_v8.svg" data-title="有机氟化学全景图" aria-label="放大陈庆云与合作者的有机氟化学研究全景图">
+        <img class="panorama-image" src="assets/chen_qingyun_organofluorine_panorama_v8.svg" width="1680" height="980" alt="陈庆云与合作者的有机氟化学研究，1958—2022 年。上方按年代展示五个代表性分子，下方呈现八条科研成果线，从含氟材料、工业应用与选择性成键到大环结构研究。">
+      </a>
+      <a class="panorama-link" href="topics/early-fluoroketones/index.html" aria-label="双酚 AF 专题：六氟丙酮与双酚 AF" style="--x:36;--y:88;--w:320;--h:160"></a>
+      <a class="panorama-link" href="pftb/index.html" aria-label="全氟叔丁基化学专题" style="--x:358;--y:88;--w:319;--h:160"></a>
+      <a class="panorama-link" href="topics/f53/index.html#a04-contributions" aria-label="F-53 铬雾抑制剂专题" style="--x:679;--y:88;--w:320;--h:160"></a>
+      <a class="panorama-link" href="topics/chen-reagent/trifluoromethylation.html#a06-representative-study" aria-label="陈试剂与三氟甲基化专题" style="--x:1001;--y:88;--w:319;--h:160"></a>
+      <a class="panorama-link" href="topics/fluoroporphyrins/isophlorin.html" aria-label="2007 年 20π 非芳香异卟啉专题" style="--x:1322;--y:88;--w:320;--h:160"></a>
+      <a class="panorama-link" href="topics/early-fluoroketones/index.html" aria-label="前往全氟酮化学：六氟丙酮与双酚AF专题" style="--x:45;--y:306;--w:445;--h:132"></a>
+      <a class="panorama-link" href="topics/fluoromonomers/index.html" aria-label="前往含氟单体、氟橡胶与氟溴油专题" style="--x:45;--y:448;--w:445;--h:158"></a>
+      <a class="panorama-link" href="pftb/index.html" aria-label="前往全氟叔丁基化学专题" style="--x:45;--y:619;--w:445;--h:281"></a>
+      <a class="panorama-link" href="topics/chen-reagent/trifluoromethylation.html#a06-representative-study" aria-label="前往 1989 年 陈试剂与铜催化三氟甲基化专题" style="--x:650;--y:302;--w:530;--h:118"></a>
+      <a class="panorama-link" href="topics/chen-reagent/tfda.html#a06-tfda-cooperation" aria-label="前往 2000 年 硅酯 TFDA 与二氟卡宾环丙烷化专题" style="--x:650;--y:420;--w:530;--h:62"></a>
+      <a class="panorama-link" href="topics/f53/index.html#a04-contributions" aria-label="前往 F-53 铬雾抑制剂专题" style="--x:654;--y:484;--w:542;--h:92"></a>
+      <a class="panorama-link" href="topics/single-electron-transfer/initiation.html" aria-label="前往 1984 年起单电子转移引发与自由基反应专题" style="--x:650;--y:618;--w:372;--h:51"></a>
+      <a class="panorama-link" href="topics/single-electron-transfer/chlorides.html#a07-intramolecular-cyclization" aria-label="前往 2006 年分步成键与分子内关环专题（3a 到 4a）" style="--x:621;--y:673;--w:526;--h:101"></a>
+      <a class="panorama-link" href="topics/single-electron-transfer/selectivity.html#a07-hcfc123-coupling" aria-label="前往 HCFC-123 选择性转化专题" style="--x:650;--y:775;--w:443;--h:48"></a>
+      <a class="panorama-link" href="topics/refrigerants/index.html" aria-label="前往制冷剂与配套技术专题" style="--x:528;--y:837;--w:666;--h:90"></a>
+      <a class="panorama-link" href="topics/fluoroporphyrins/isophlorin.html" aria-label="前往 2007 年 20π 非芳香异卟啉与晶体谱学证据专题" style="--x:1230;--y:314;--w:395;--h:341"></a>
+      <a class="panorama-link" href="topics/fluoroporphyrins/index.html#fluoroalkylporphyrins" aria-label="前往氟烷基卟啉外围修饰与侧链关环专题" style="--x:1230;--y:660;--w:395;--h:49"></a>
+      <a class="panorama-link" href="https://sioc.cas.cn/xiaogroup/publications/thesis/2022/202407/P020240725607972054645.pdf#page=2" target="_blank" rel="noopener noreferrer" aria-label="2022 年 Pyne1 原刊 PDF，第 2 页图式 1、第 3 页图 2（新窗口打开）" style="--x:1230;--y:726;--w:395;--h:197"></a>
+    </div>
   </div>
 </figure>
 <section class="major-achievements" id="major-achievements" aria-labelledby="major-achievements-title" data-diagram-switcher>
@@ -1033,7 +1068,9 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
     heading.textContent = link.dataset.title;
     const max = viewport.scrollWidth - viewport.clientWidth;
     const position = max > 0 ? viewport.scrollLeft / max : 0;
-    viewer.replaceChildren(link.querySelector('img').cloneNode());
+    const plate = link.closest('.panorama-plate')?.cloneNode(true);
+    if (plate) plate.querySelector('.people-scheme-preview').replaceWith(plate.querySelector('img'));
+    viewer.replaceChildren(plate || link.querySelector('img').cloneNode());
     dialog.showModal();
     viewer.scrollTo(position * (viewer.scrollWidth - viewer.clientWidth), 0);
   }
@@ -1048,6 +1085,43 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
   }
 
   dialog.addEventListener('close', () => opener.focus({preventScroll: true}));
+
+  // Keep the two scroll positions separately when returning from a panorama link.
+  const panorama = document.getElementById('research-panorama');
+  const preview = panorama.querySelector('.major-diagram-viewport');
+  function rememberPanorama(event) {
+    const link = event.target.closest('.panorama-link');
+    if (!link || link.target === '_blank' || event.defaultPrevented ||
+        event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const panoramaView = {
+      index: [...link.parentElement.querySelectorAll('.panorama-link')].indexOf(link),
+      zoom: dialog.open, fromImage: opener?.matches('.people-scheme-preview'),
+      left: preview.scrollLeft, zoomLeft: viewer.scrollLeft, zoomTop: viewer.scrollTop,
+      pageTop: scrollY, width: innerWidth, height: innerHeight
+    };
+    history.replaceState({...history.state, panoramaView}, '');
+  }
+  preview.addEventListener('click', rememberPanorama);
+  viewer.addEventListener('click', rememberPanorama);
+  window.addEventListener('pageshow', event => {
+    const {panoramaView: saved, ...otherState} = history.state || {};
+    if (!saved || (!event.persisted && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward')) return;
+    history.replaceState(otherState, '');
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      preview.scrollLeft = saved.left;
+      if (saved.zoom) {
+        if (!dialog.open) panorama.querySelector(saved.fromImage ? '.people-scheme-preview' : '.people-scheme-action').click();
+        viewer.scrollTo(saved.zoomLeft, saved.zoomTop);
+      }
+      const link = (saved.zoom ? viewer : preview).querySelectorAll('.panorama-link')[saved.index];
+      if (innerWidth === saved.width && innerHeight === saved.height) {
+        window.scrollTo({top: saved.pageTop, behavior: 'instant'});
+      } else {
+        link?.scrollIntoView({block: 'center', inline: 'center', behavior: 'instant'});
+      }
+      link?.focus({preventScroll: true});
+    }));
+  });
 })();
 </script>
 

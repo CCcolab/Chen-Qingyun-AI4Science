@@ -1,0 +1,1527 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 980" id="cq-master-v8" width="1680" height="980" role="img" aria-labelledby="v8-title v8-desc">
+  <title id="v8-title">陈庆云与合作者的有机氟化学研究</title>
+  <desc id="v8-desc">陈庆云与合作者八条有机氟化学研究线的代表工作与结构证据。上排五个分子按年代并列。下排左列展示双酚 AF 缩合与六氟缬氨酸结构鉴定、裂解混合物分馏六氟丙烯与全氟异丁烯副产物及全氟叔丁基对照实验；中列展示 F-53 非电解合成、陈试剂铜催化三氟甲基化与 TFDA 无铜二氟环丙烷化、经中间体 3a 分步断 C–I 与活 C–Cl 得 4a（双氨基均保留）以及含氟制冷剂；右列展示同一四三氟甲基铜卟啉经酸脱铜得 18π 二 N–H 芳香游离碱、经还原脱铜得中性 20π 四 N–H 非芳香异卟啉（单晶为鞍形构象，谱学与结构证据支持非芳香性），以及银(III)氮错位卟啉吡咯开环所得无氟无银大环 Pyne1。</desc>
+
+  <defs>
+    <radialGradient id="g-C" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#8b9aa3"/><stop offset="48%" stop-color="#485861"/><stop offset="100%" stop-color="#202a30"/>
+    </radialGradient>
+    <radialGradient id="g-F" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#a6f5df"/><stop offset="46%" stop-color="#20b897"/><stop offset="100%" stop-color="#0b6955"/>
+    </radialGradient>
+    <radialGradient id="g-O" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ffb8b0"/><stop offset="48%" stop-color="#e04a3f"/><stop offset="100%" stop-color="#8f1e18"/>
+    </radialGradient>
+    <radialGradient id="g-N" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#adcfff"/><stop offset="48%" stop-color="#3574cf"/><stop offset="100%" stop-color="#19407a"/>
+    </radialGradient>
+    <radialGradient id="g-S" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#fff0a8"/><stop offset="48%" stop-color="#e3a826"/><stop offset="100%" stop-color="#94620a"/>
+    </radialGradient>
+    <radialGradient id="g-I" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#d8b5ff"/><stop offset="48%" stop-color="#8442c4"/><stop offset="100%" stop-color="#461875"/>
+    </radialGradient>
+    <radialGradient id="g-H" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/><stop offset="65%" stop-color="#e4ecef"/><stop offset="100%" stop-color="#a9b9c2"/>
+    </radialGradient>
+
+    <radialGradient id="halo-sultone" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e3f3ee" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#fbf3e2" stop-opacity="0.30"/>
+    </radialGradient>
+    <radialGradient id="halo-porph" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbf5e8" stop-opacity="0.92"/>
+      <stop offset="76%" stop-color="#f2f8f5" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <style>
+      #cq-master-v8 .bg { fill: #ffffff; }
+      #cq-master-v8 .title-main { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 26px; font-weight: 700; fill: #122d30; letter-spacing: 0.6px; }
+      #cq-master-v8 .title-sub { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 500; fill: #3f6166; }
+
+      #cq-master-v8 .band-h { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 12.8px; font-weight: 700; fill: #14363b; }
+      #cq-master-v8 .mol-title { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 12.4px; font-weight: 700; fill: #133136; }
+      #cq-master-v8 .mol-tag { font-family: "Noto Sans SC", Verdana, sans-serif; font-size: 10.3px; font-weight: 700; fill: #1b4965; }
+
+      #cq-master-v8 .chem-xl { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #142a2f; }
+      #cq-master-v8 .chem-md { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 12.2px; font-weight: 700; fill: #142a2f; }
+      #cq-master-v8 .chem-sm { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #142a2f; }
+      #cq-master-v8 .chem-xs { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 9.8px; font-weight: 700; fill: #142a2f; }
+
+      #cq-master-v8 .c-teal { fill: #0d6a5d; }
+      #cq-master-v8 .c-blue { fill: #1c5682; }
+      #cq-master-v8 .c-gold { fill: #a65b12; }
+      #cq-master-v8 .c-red { fill: #b83227; }
+      #cq-master-v8 .c-violet { fill: #6d32a8; }
+
+      #cq-master-v8 .lbl-b { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 11.8px; font-weight: 700; fill: #133136; }
+      #cq-master-v8 .lbl-t { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 11px; font-weight: 700; fill: #0d6a5d; }
+      #cq-master-v8 .lbl-g { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.6px; font-weight: 700; fill: #9c5510; }
+      #cq-master-v8 .lbl-n { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.8px; font-weight: 700; fill: #1c5682; }
+      #cq-master-v8 .cond { font-family: Verdana, "Noto Sans SC", sans-serif; font-size: 10.4px; font-weight: 700; fill: #1e4249; }
+      #cq-master-v8 .note { font-family: "Noto Sans SC", Verdana, sans-serif; font-size: 10.3px; fill: #466067; }
+      #cq-master-v8 .foot { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.4px; fill: #556e75; }
+      #cq-master-v8 .svg-link { cursor: pointer; text-decoration: none; transition: opacity 0.16s ease; }
+      #cq-master-v8 .svg-link:hover, #cq-master-v8 .svg-link:focus { opacity: 0.82; }
+      #cq-master-v8 .svg-link:hover .lbl-n,
+      #cq-master-v8 .svg-link:hover .lbl-t,
+      #cq-master-v8 .svg-link:hover .lbl-g,
+      #cq-master-v8 .svg-link:hover .mol-title { text-decoration: underline; }
+    </style>
+
+    <marker id="a-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.4" markerHeight="6.4" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.8 5 L 1 8.5 z" fill="#1b4965"/>
+    </marker>
+    <marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.2" markerHeight="6.2" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.8 5 L 1 8.5 z" fill="#0d6a5d"/>
+    </marker>
+    <marker id="a-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.8" markerHeight="5.8" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.8 5 L 1 8.5 z" fill="#b36518"/>
+    </marker>
+    <marker id="a-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.8 5 L 1 8.5 z" fill="#5e7880"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1680" height="980"/>
+
+  <!-- =========================================================================
+       HEADER + CONCISE PEER-REVIEWED LEGEND
+       ========================================================================= -->
+  <text class="title-main" x="34" y="37">陈庆云与合作者的有机氟化学研究</text>
+  <text class="title-sub" x="36" y="60">代表性反应与结构证据：从含氟材料研制到选择性成键与大环重构（1958—2022 年）</text>
+
+  <g transform="translate(976, 12)" aria-label="图例">
+    <rect x="0" y="0" width="670" height="52" rx="12" fill="#f7fafa" stroke="#d1e0e5" stroke-width="1"/>
+    <line x1="16" y1="17" x2="48" y2="17" stroke="#0d6a5d" stroke-width="2.2" marker-end="url(#a-teal)"/>
+    <text class="note" x="56" y="21" style="font-weight:700; fill:#0d6a5d;">实线为实验净转化</text>
+    <line x1="184" y1="17" x2="216" y2="17" stroke="#b36518" stroke-width="2.1" stroke-dasharray="4.5 3" marker-end="url(#a-gold)"/>
+    <text class="note" x="224" y="21" style="font-weight:700; fill:#9c5510;">虚线为研究联系（原料 / 方法 / 启发）</text>
+    <text class="note" x="488" y="21" style="fill:#1c5682; font-weight:700;">▲ / ┆ 楔线表示空间取向</text>
+
+    <text class="note" x="16" y="41" style="font-weight:700; fill:#1d424a;">球棍示意：</text>
+    <circle cx="94" cy="37" r="5" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/><text class="chem-xs" x="103" y="41">C</text>
+    <circle cx="128" cy="37" r="5" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/><text class="chem-xs c-teal" x="137" y="41">F</text>
+    <circle cx="160" cy="37" r="5" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/><text class="chem-xs c-red" x="169" y="41">O</text>
+    <circle cx="194" cy="37" r="5" fill="url(#g-N)" stroke="#1d4785" stroke-width="0.6"/><text class="chem-xs c-blue" x="203" y="41">N</text>
+    <circle cx="230" cy="37" r="5.8" fill="url(#g-S)" stroke="#96630a" stroke-width="0.6"/><text class="chem-xs c-gold" x="240" y="41">S</text>
+    <circle cx="266" cy="37" r="6.2" fill="url(#g-I)" stroke="#4d1a78" stroke-width="0.6"/><text class="chem-xs c-violet" x="276" y="41">I</text>
+    <circle cx="298" cy="37" r="4.2" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/><text class="chem-xs" x="307" y="41">H</text>
+    <text class="note" x="334" y="41">部分氢省略；异卟啉 2 据 CCDC 635042 坐标绘制</text>
+  </g>
+
+  <!-- =========================================================================
+       TIER 1: FIVE REPRESENTATIVE MOLECULES BY YEAR (CLICKABLE TO TOPICS)
+       ========================================================================= -->
+  <rect x="34" y="76" width="1612" height="174" rx="18" fill="#fbfdfe" stroke="#b3cddb" stroke-width="1.3"/>
+  <line x1="100" y1="106" x2="1580" y2="106" stroke="#dce8ee" stroke-width="1.3"/>
+
+  <g stroke="#e5eef2" stroke-width="1" stroke-dasharray="3 3">
+    <line x1="358" y1="128" x2="358" y2="236"/>
+    <line x1="679" y1="128" x2="679" y2="236"/>
+    <line x1="1001" y1="128" x2="1001" y2="236"/>
+    <line x1="1322" y1="128" x2="1322" y2="236"/>
+  </g>
+
+  <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/early-fluoroketones/index.html" target="_top" aria-label="双酚 AF 专题：六氟丙酮与双酚 AF">
+    <g>
+      <rect x="86" y="94" width="224" height="23" rx="11.5" fill="#edf4f8" stroke="#c3d8e2"/>
+      <text class="mol-tag" x="198" y="109.5" text-anchor="middle">1958—1960 年 · 留苏合作制双酚</text>
+  <g aria-label="双酚AF三维球棍示意（芳氢略）">
+    <ellipse cx="198.0" cy="215.0" rx="60" ry="7.2" fill="#173835" opacity="0.06"/>
+    <line x1="146.1" y1="168.0" x2="137.6" y2="176.9" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="145.8" y1="167.7" x2="137.3" y2="176.7" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="137.6" cy="176.9" r="2.69" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+    <circle cx="146.1" cy="168.0" r="3.97" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+    <line x1="157.3" y1="170.6" x2="146.1" y2="168.0" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="157.3" y1="170.3" x2="146.1" y2="167.6" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="157.3" cy="170.6" r="4.44" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="157.3" y1="170.6" x2="170.9" y2="158.8" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="157.5" y1="170.9" x2="171.1" y2="159.1" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="170.9" cy="158.8" r="4.45" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="154.3" y1="185.3" x2="156.3" y2="170.5" stroke="#5c7178" stroke-width="1.42" stroke-linecap="round"/>
+    <line x1="156.3" y1="185.6" x2="158.2" y2="170.8" stroke="#5c7178" stroke-width="1.42" stroke-linecap="round"/>
+    <circle cx="264.3" cy="157.1" r="2.76" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+    <line x1="171.1" y1="157.8" x2="183.3" y2="160.5" stroke="#5c7178" stroke-width="1.42" stroke-linecap="round"/>
+    <line x1="170.6" y1="159.8" x2="182.8" y2="162.4" stroke="#5c7178" stroke-width="1.42" stroke-linecap="round"/>
+    <line x1="264.8" y1="167.7" x2="264.3" y2="157.1" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="265.2" y1="167.6" x2="264.7" y2="157.1" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="155.3" cy="185.5" r="4.51" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="264.8" cy="167.7" r="4.12" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+    <line x1="248.7" y1="170.5" x2="264.8" y2="167.7" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="248.8" y1="170.9" x2="264.8" y2="168.0" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="183.0" cy="161.4" r="4.54" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="234.7" cy="158.5" r="4.54" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="167.4" y1="188.6" x2="155.3" y2="185.5" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="167.5" y1="188.3" x2="155.4" y2="185.1" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <line x1="235.3" y1="157.7" x2="249.3" y2="169.7" stroke="#5c7178" stroke-width="1.42" stroke-linecap="round"/>
+    <line x1="234.0" y1="159.2" x2="248.1" y2="171.2" stroke="#5c7178" stroke-width="1.42" stroke-linecap="round"/>
+    <line x1="217.9" y1="161.3" x2="234.7" y2="158.5" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="217.9" y1="161.7" x2="234.7" y2="158.9" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="248.7" cy="170.5" r="4.56" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="183.0" y1="161.4" x2="181.5" y2="176.4" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="182.7" y1="161.4" x2="181.1" y2="176.4" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="217.9" cy="161.3" r="4.59" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="248.7" y1="170.5" x2="246.1" y2="185.7" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="248.3" y1="170.4" x2="245.8" y2="185.7" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="167.4" cy="188.6" r="4.60" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="182.1" y1="177.2" x2="168.0" y2="189.4" stroke="#5c7178" stroke-width="1.42" stroke-linecap="round"/>
+    <line x1="180.8" y1="175.7" x2="166.7" y2="187.9" stroke="#5c7178" stroke-width="1.42" stroke-linecap="round"/>
+    <circle cx="181.5" cy="176.4" r="4.61" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="213.8" y1="176.3" x2="216.9" y2="161.1" stroke="#5c7178" stroke-width="1.42" stroke-linecap="round"/>
+    <line x1="215.8" y1="176.6" x2="218.8" y2="161.5" stroke="#5c7178" stroke-width="1.42" stroke-linecap="round"/>
+    <circle cx="246.1" cy="185.7" r="4.64" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="246.3" y1="186.7" x2="229.3" y2="189.9" stroke="#5c7178" stroke-width="1.42" stroke-linecap="round"/>
+    <line x1="246.0" y1="184.8" x2="228.9" y2="187.9" stroke="#5c7178" stroke-width="1.42" stroke-linecap="round"/>
+    <line x1="195.6" y1="179.8" x2="181.5" y2="176.4" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="195.7" y1="179.5" x2="181.6" y2="176.1" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="214.8" cy="176.5" r="4.66" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="229.1" y1="188.9" x2="214.8" y2="176.5" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="229.3" y1="188.6" x2="215.1" y2="176.2" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="197.1" cy="211.3" r="4.12" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="195.6" y1="179.8" x2="214.8" y2="176.5" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="195.7" y1="180.2" x2="214.9" y2="176.8" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="229.1" cy="188.9" r="4.68" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="194.1" y1="200.2" x2="197.1" y2="211.3" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="193.7" y1="200.3" x2="196.8" y2="211.4" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="195.6" cy="179.8" r="4.71" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="195.6" y1="179.8" x2="194.1" y2="200.2" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="195.2" y1="179.8" x2="193.7" y2="200.2" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="194.1" cy="200.2" r="4.76" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="195.6" y1="179.8" x2="192.0" y2="166.2" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="196.0" y1="179.7" x2="192.4" y2="166.1" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <line x1="194.1" y1="200.2" x2="176.8" y2="203.7" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="194.0" y1="199.8" x2="176.8" y2="203.3" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="193.3" cy="148.5" r="4.22" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="192.0" y1="166.2" x2="193.3" y2="148.5" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="192.4" y1="166.3" x2="193.7" y2="148.6" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <line x1="194.1" y1="200.2" x2="207.0" y2="203.9" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="194.0" y1="200.6" x2="206.9" y2="204.3" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="176.8" cy="203.7" r="4.25" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="192.0" cy="166.2" r="4.83" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="192.0" y1="166.2" x2="174.5" y2="169.1" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="191.9" y1="165.9" x2="174.4" y2="168.7" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="207.0" cy="203.9" r="4.29" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="192.0" y1="166.2" x2="205.0" y2="169.0" stroke="#4e626a" stroke-width="1.97" stroke-linecap="round"/>
+    <line x1="191.9" y1="166.6" x2="205.0" y2="169.4" stroke="#d9e4e8" stroke-width="0.51" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="174.5" cy="169.1" r="4.31" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="205.0" cy="169.0" r="4.35" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+  </g>
+      <text class="mol-title" x="198" y="237" text-anchor="middle">双酚 AF（桥基 –C(CF₃)₂–）</text>
+    </g>
+  </a>
+
+  <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/pftb/index.html" target="_top" aria-label="全氟叔丁基化学专题">
+    <g>
+      <rect x="422" y="94" width="192" height="23" rx="11.5" fill="#edf4f8" stroke="#c3d8e2"/>
+      <text class="mol-tag" x="518" y="109.5" text-anchor="middle">1966 年 · 碘、溴化物对照</text>
+  <g aria-label="全氟叔丁基碘三维球棍示意">
+    <ellipse cx="518.0" cy="215.0" rx="60" ry="7.2" fill="#173835" opacity="0.06"/>
+    <circle cx="539.6" cy="186.6" r="5.25" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="504.8" cy="171.5" r="5.25" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="526.0" y1="170.9" x2="539.6" y2="186.6" stroke="#4e626a" stroke-width="2.64" stroke-linecap="round"/>
+    <line x1="525.6" y1="171.3" x2="539.2" y2="186.9" stroke="#d9e4e8" stroke-width="0.69" stroke-linecap="round" opacity="0.65"/>
+    <line x1="526.0" y1="170.9" x2="504.8" y2="171.5" stroke="#4e626a" stroke-width="2.64" stroke-linecap="round"/>
+    <line x1="526.0" y1="170.4" x2="504.8" y2="171.0" stroke="#d9e4e8" stroke-width="0.69" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="535.2" cy="149.5" r="5.29" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="526.0" y1="170.9" x2="535.2" y2="149.5" stroke="#4e626a" stroke-width="2.64" stroke-linecap="round"/>
+    <line x1="526.5" y1="171.1" x2="535.7" y2="149.7" stroke="#d9e4e8" stroke-width="0.69" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="526.0" cy="170.9" r="6.02" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="524.1" y1="176.6" x2="526.0" y2="170.9" stroke="#4e626a" stroke-width="2.64" stroke-linecap="round"/>
+    <line x1="524.6" y1="176.8" x2="526.5" y2="171.1" stroke="#d9e4e8" stroke-width="0.69" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="519.7" cy="218.3" r="5.42" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="510.1" y1="201.2" x2="519.7" y2="218.3" stroke="#4e626a" stroke-width="2.64" stroke-linecap="round"/>
+    <line x1="509.7" y1="201.5" x2="519.3" y2="218.6" stroke="#d9e4e8" stroke-width="0.69" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="486.7" cy="198.6" r="5.46" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="510.1" y1="201.2" x2="486.7" y2="198.6" stroke="#4e626a" stroke-width="2.64" stroke-linecap="round"/>
+    <line x1="510.2" y1="200.7" x2="486.8" y2="198.0" stroke="#d9e4e8" stroke-width="0.69" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="524.1" cy="176.6" r="6.20" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="524.1" y1="176.6" x2="510.1" y2="201.2" stroke="#4e626a" stroke-width="2.64" stroke-linecap="round"/>
+    <line x1="523.7" y1="176.4" x2="509.7" y2="201.0" stroke="#d9e4e8" stroke-width="0.69" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="489.6" cy="150.2" r="5.49" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="510.1" cy="201.2" r="6.23" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="524.1" y1="176.6" x2="510.9" y2="155.1" stroke="#4e626a" stroke-width="2.64" stroke-linecap="round"/>
+    <line x1="524.6" y1="176.4" x2="511.3" y2="154.8" stroke="#d9e4e8" stroke-width="0.69" stroke-linecap="round" opacity="0.65"/>
+    <line x1="524.1" y1="176.6" x2="561.5" y2="180.6" stroke="#4e626a" stroke-width="2.64" stroke-linecap="round"/>
+    <line x1="524.1" y1="177.2" x2="561.5" y2="181.1" stroke="#d9e4e8" stroke-width="0.69" stroke-linecap="round" opacity="0.65"/>
+    <line x1="510.9" y1="155.1" x2="489.6" y2="150.2" stroke="#4e626a" stroke-width="2.64" stroke-linecap="round"/>
+    <line x1="511.0" y1="154.6" x2="489.7" y2="149.7" stroke="#d9e4e8" stroke-width="0.69" stroke-linecap="round" opacity="0.65"/>
+    <line x1="510.9" y1="155.1" x2="524.8" y2="134.7" stroke="#4e626a" stroke-width="2.64" stroke-linecap="round"/>
+    <line x1="511.3" y1="155.4" x2="525.3" y2="135.0" stroke="#d9e4e8" stroke-width="0.69" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="524.8" cy="134.7" r="5.56" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="510.9" cy="155.1" r="6.30" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="510.1" y1="201.2" x2="511.3" y2="209.0" stroke="#4e626a" stroke-width="2.64" stroke-linecap="round"/>
+    <line x1="509.6" y1="201.3" x2="510.7" y2="209.1" stroke="#d9e4e8" stroke-width="0.69" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="561.5" cy="180.6" r="9.28" fill="url(#g-I)" stroke="#4d1a78" stroke-width="0.6"/>
+    <line x1="510.9" y1="155.1" x2="506.3" y2="160.9" stroke="#4e626a" stroke-width="2.64" stroke-linecap="round"/>
+    <line x1="510.5" y1="154.8" x2="505.9" y2="160.6" stroke="#d9e4e8" stroke-width="0.69" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="511.3" cy="209.0" r="5.64" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="506.3" cy="160.9" r="5.71" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+  </g>
+      <text class="mol-title" x="518" y="237" text-anchor="middle">(CF₃)₃C–I（全氟叔丁基碘）</text>
+    </g>
+  </a>
+
+  <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/f53/index.html#a04-contributions" target="_top" aria-label="F-53 铬雾抑制剂专题">
+    <g>
+      <rect x="742" y="94" width="196" height="23" rx="11.5" fill="#e8f5f0" stroke="#b7d8cc"/>
+      <text class="mol-tag" x="840" y="109.5" text-anchor="middle" style="fill:#0d6a5d;">1975 年起 · 厂所协作抑雾</text>
+  <g aria-label="F-53含醚阴离子三维球棍示意">
+    <ellipse cx="840.0" cy="216.0" rx="60" ry="7.2" fill="#173835" opacity="0.06"/>
+    <circle cx="801.1" cy="191.0" r="3.24" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="783.0" cy="167.5" r="3.25" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="781.2" y1="178.3" x2="783.0" y2="167.5" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="781.5" y1="178.3" x2="783.4" y2="167.5" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <line x1="796.2" y1="185.7" x2="801.1" y2="191.0" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="796.0" y1="185.9" x2="800.9" y2="191.2" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="771.9" cy="188.0" r="3.27" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="813.1" cy="166.9" r="3.28" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="781.2" y1="178.3" x2="771.9" y2="188.0" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="780.9" y1="178.0" x2="771.7" y2="187.8" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="781.2" cy="178.3" r="3.74" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="781.2" y1="178.3" x2="796.2" y2="185.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="781.0" y1="178.6" x2="796.1" y2="186.0" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <line x1="808.2" y1="175.3" x2="813.1" y2="166.9" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="808.5" y1="175.5" x2="813.4" y2="167.1" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="841.9" cy="172.3" r="3.31" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="796.2" cy="185.7" r="3.75" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="796.2" y1="185.7" x2="808.2" y2="175.3" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="796.4" y1="185.9" x2="808.4" y2="175.6" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="825.0" cy="195.1" r="3.33" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="781.2" y1="178.3" x2="775.2" y2="172.8" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="781.4" y1="178.0" x2="775.4" y2="172.5" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <line x1="796.2" y1="185.7" x2="794.1" y2="197.2" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="795.9" y1="185.6" x2="793.8" y2="197.1" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <line x1="836.0" y1="173.6" x2="841.9" y2="172.3" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="836.1" y1="173.9" x2="841.9" y2="172.7" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="808.2" cy="175.3" r="3.79" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="821.8" y1="183.4" x2="825.0" y2="195.1" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="821.4" y1="183.5" x2="824.7" y2="195.1" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <line x1="808.2" y1="175.3" x2="821.8" y2="183.4" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="808.0" y1="175.6" x2="821.6" y2="183.7" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="794.1" cy="197.2" r="3.37" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="808.2" y1="175.3" x2="801.9" y2="166.3" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="808.5" y1="175.1" x2="802.1" y2="166.1" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="775.2" cy="172.8" r="3.38" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="821.8" y1="183.4" x2="836.0" y2="173.6" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="821.9" y1="183.7" x2="836.2" y2="173.8" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="821.8" cy="183.4" r="3.83" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="836.0" cy="173.6" r="3.84" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="836.0" y1="173.6" x2="831.9" y2="159.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="836.3" y1="173.5" x2="832.3" y2="159.6" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="801.9" cy="166.3" r="3.41" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="836.0" y1="173.6" x2="848.4" y2="179.8" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="835.9" y1="173.9" x2="848.3" y2="180.1" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="831.9" cy="159.7" r="3.42" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="821.8" y1="183.4" x2="817.9" y2="188.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="821.5" y1="183.2" x2="817.6" y2="188.5" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="890.7" cy="161.0" r="3.42" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="895.0" cy="185.2" r="3.44" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="862.9" cy="173.5" r="3.55" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+    <line x1="848.4" y1="179.8" x2="862.9" y2="173.5" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="848.6" y1="180.1" x2="863.0" y2="173.9" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <line x1="848.4" y1="179.8" x2="849.3" y2="194.9" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="848.1" y1="179.8" x2="848.9" y2="195.0" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="849.3" cy="194.9" r="3.44" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="890.9" y1="172.7" x2="890.7" y2="161.0" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="891.2" y1="172.7" x2="891.0" y2="161.0" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="848.4" cy="179.8" r="3.91" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="890.9" y1="172.7" x2="895.0" y2="185.2" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="890.6" y1="172.8" x2="894.7" y2="185.3" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="817.9" cy="188.7" r="3.47" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="862.9" y1="173.5" x2="874.1" y2="175.2" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="862.8" y1="173.9" x2="874.1" y2="175.5" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="890.9" cy="172.7" r="3.95" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="874.1" y1="175.2" x2="890.9" y2="172.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="874.2" y1="175.5" x2="890.9" y2="173.0" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <line x1="848.4" y1="179.8" x2="844.3" y2="176.9" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="848.6" y1="179.5" x2="844.5" y2="176.7" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="874.1" cy="175.2" r="3.98" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="874.1" y1="175.2" x2="873.0" y2="189.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="873.8" y1="175.1" x2="872.7" y2="189.6" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <line x1="890.9" y1="172.7" x2="905.9" y2="168.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="891.0" y1="173.0" x2="906.0" y2="169.0" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <line x1="874.1" y1="175.2" x2="871.3" y2="164.6" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="874.5" y1="175.1" x2="871.6" y2="164.5" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="844.3" cy="176.9" r="3.54" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="873.0" cy="189.7" r="3.55" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="919.9" cy="177.8" r="3.68" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+    <line x1="905.9" y1="168.7" x2="919.9" y2="177.8" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="905.7" y1="169.0" x2="919.7" y2="178.1" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <line x1="905.9" y1="168.7" x2="909.0" y2="151.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="906.2" y1="168.8" x2="909.3" y2="151.8" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="871.3" cy="164.6" r="3.58" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="905.9" cy="168.7" r="5.02" fill="url(#g-S)" stroke="#96630a" stroke-width="0.6"/>
+    <circle cx="909.0" cy="151.7" r="3.70" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+    <line x1="905.9" y1="168.7" x2="899.3" y2="173.8" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+    <line x1="905.7" y1="168.4" x2="899.1" y2="173.5" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="899.3" cy="173.8" r="3.80" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+  </g>
+      <text class="mol-title" x="840" y="237" text-anchor="middle">F-53 阴离子</text>
+    </g>
+  </a>
+
+  <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/chen-reagent/index.html#a06-representative-study" target="_top" aria-label="陈试剂与三氟甲基化专题">
+    <g>
+      <rect x="1060" y="94" width="204" height="23" rx="11.5" fill="#e8f5f0" stroke="#b7d8cc"/>
+      <text class="mol-tag" x="1162" y="109.5" text-anchor="middle" style="fill:#0d6a5d;">1989 年 · 甲酯本身无 CF₃</text>
+  <g aria-label="陈试剂MFSDA三维球棍示意">
+    <ellipse cx="1162.0" cy="217.0" rx="60" ry="7.2" fill="#173835" opacity="0.06"/>
+    <circle cx="1149.5" cy="195.7" r="4.81" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="1132.7" cy="151.3" r="4.97" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+    <line x1="1123.6" y1="165.2" x2="1131.7" y2="150.7" stroke="#5c7178" stroke-width="1.72" stroke-linecap="round"/>
+    <line x1="1125.7" y1="166.4" x2="1133.8" y2="151.8" stroke="#5c7178" stroke-width="1.72" stroke-linecap="round"/>
+    <circle cx="1105.0" cy="178.3" r="4.85" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="1145.4" y1="187.0" x2="1149.5" y2="195.7" stroke="#4e626a" stroke-width="2.39" stroke-linecap="round"/>
+    <line x1="1144.9" y1="187.2" x2="1149.1" y2="195.9" stroke="#d9e4e8" stroke-width="0.62" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1124.7" y1="165.8" x2="1105.0" y2="178.3" stroke="#4e626a" stroke-width="2.39" stroke-linecap="round"/>
+    <line x1="1124.4" y1="165.4" x2="1104.8" y2="177.9" stroke="#d9e4e8" stroke-width="0.62" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1124.7" cy="165.8" r="6.87" fill="url(#g-S)" stroke="#96630a" stroke-width="0.6"/>
+    <line x1="1124.7" y1="165.8" x2="1145.4" y2="187.0" stroke="#4e626a" stroke-width="2.39" stroke-linecap="round"/>
+    <line x1="1124.3" y1="166.1" x2="1145.0" y2="187.3" stroke="#d9e4e8" stroke-width="0.62" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1145.4" cy="187.0" r="5.58" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1217.9" cy="188.4" r="3.45" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+    <line x1="1145.4" y1="187.0" x2="1167.0" y2="177.3" stroke="#4e626a" stroke-width="2.39" stroke-linecap="round"/>
+    <line x1="1145.6" y1="187.4" x2="1167.2" y2="177.8" stroke="#d9e4e8" stroke-width="0.62" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1184.1" cy="190.3" r="5.11" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+    <line x1="1205.7" y1="182.9" x2="1217.9" y2="188.4" stroke="#4e626a" stroke-width="2.39" stroke-linecap="round"/>
+    <line x1="1205.6" y1="183.3" x2="1217.7" y2="188.9" stroke="#d9e4e8" stroke-width="0.62" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1167.0" y1="177.3" x2="1184.1" y2="190.3" stroke="#4e626a" stroke-width="2.39" stroke-linecap="round"/>
+    <line x1="1166.7" y1="177.7" x2="1183.8" y2="190.7" stroke="#d9e4e8" stroke-width="0.62" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1145.4" y1="187.0" x2="1137.7" y2="203.0" stroke="#4e626a" stroke-width="2.39" stroke-linecap="round"/>
+    <line x1="1145.0" y1="186.8" x2="1137.2" y2="202.8" stroke="#d9e4e8" stroke-width="0.62" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1184.1" y1="190.3" x2="1205.7" y2="182.9" stroke="#4e626a" stroke-width="2.39" stroke-linecap="round"/>
+    <line x1="1184.3" y1="190.7" x2="1205.9" y2="183.4" stroke="#d9e4e8" stroke-width="0.62" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1123.7" y1="166.5" x2="1117.5" y2="158.2" stroke="#5c7178" stroke-width="1.72" stroke-linecap="round"/>
+    <line x1="1125.6" y1="165.1" x2="1119.4" y2="156.8" stroke="#5c7178" stroke-width="1.72" stroke-linecap="round"/>
+    <circle cx="1167.0" cy="177.3" r="5.64" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1205.7" y1="182.9" x2="1206.0" y2="164.8" stroke="#4e626a" stroke-width="2.39" stroke-linecap="round"/>
+    <line x1="1206.2" y1="182.9" x2="1206.4" y2="164.8" stroke="#d9e4e8" stroke-width="0.62" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1205.7" cy="182.9" r="5.66" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1206.0" cy="164.8" r="3.50" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+    <line x1="1165.8" y1="177.3" x2="1166.6" y2="159.9" stroke="#5c7178" stroke-width="1.72" stroke-linecap="round"/>
+    <line x1="1168.2" y1="177.4" x2="1169.0" y2="160.0" stroke="#5c7178" stroke-width="1.72" stroke-linecap="round"/>
+    <circle cx="1137.7" cy="203.0" r="5.01" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="1205.7" y1="182.9" x2="1209.9" y2="189.9" stroke="#4e626a" stroke-width="2.39" stroke-linecap="round"/>
+    <line x1="1205.3" y1="183.2" x2="1209.4" y2="190.2" stroke="#d9e4e8" stroke-width="0.62" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1118.4" cy="157.5" r="5.20" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+    <circle cx="1167.8" cy="159.9" r="5.21" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+    <circle cx="1209.9" cy="189.9" r="3.57" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+  </g>
+      <text class="mol-title" x="1162" y="237" text-anchor="middle">陈试剂（MFSDA）</text>
+    </g>
+  </a>
+
+  <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/fluoroporphyrins/isophlorin.html" target="_top" aria-label="2007 年 20π 非芳香异卟啉专题">
+    <g>
+      <rect x="1360" y="94" width="244" height="23" rx="11.5" fill="#fbf2e3" stroke="#e0c7a0"/>
+      <text class="mol-tag" x="1482" y="109.5" text-anchor="middle" style="fill:#9c5510;">2007 年 · 分离并表征四 N–H 异卟啉</text>
+  <g aria-label="20pi鞍形非芳香异卟啉2（CCDC 635042原始晶体投影，外围C-H氢略）">
+    <ellipse cx="1482.0" cy="218.0" rx="60" ry="7.2" fill="#173835" opacity="0.06"/>
+    <line x1="1451.9" y1="186.8" x2="1459.9" y2="191.3" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1451.7" y1="187.0" x2="1459.8" y2="191.6" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1459.9" cy="191.3" r="2.33" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1451.9" cy="186.8" r="2.33" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1459.9" y1="191.3" x2="1465.8" y2="190.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1459.9" y1="191.6" x2="1465.8" y2="191.2" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1448.7" y1="181.9" x2="1451.9" y2="186.8" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1448.5" y1="182.1" x2="1451.6" y2="186.9" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1465.8" cy="190.9" r="2.37" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1448.7" cy="181.9" r="2.38" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1463.2" y1="186.1" x2="1465.8" y2="190.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1462.9" y1="186.2" x2="1465.6" y2="191.0" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1454.5" y1="181.7" x2="1448.7" y2="181.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1454.5" y1="181.4" x2="1448.7" y2="181.6" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1523.6" cy="180.5" r="2.41" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1483.9" cy="179.7" r="2.41" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1483.8" y1="179.0" x2="1493.0" y2="177.3" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1484.1" y1="180.5" x2="1493.3" y2="178.8" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1523.6" y1="180.5" x2="1530.2" y2="173.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1523.8" y1="180.7" x2="1530.4" y2="173.6" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1463.2" y1="186.1" x2="1454.5" y2="181.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1463.3" y1="185.8" x2="1454.7" y2="181.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1515.6" y1="182.1" x2="1523.6" y2="180.5" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1515.6" y1="182.4" x2="1523.7" y2="180.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1493.2" cy="178.0" r="2.42" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1463.2" cy="186.1" r="2.42" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1454.5" cy="181.7" r="2.42" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1530.2" cy="173.4" r="2.43" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1479.0" y1="182.6" x2="1483.9" y2="179.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1479.1" y1="182.8" x2="1484.1" y2="180.0" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1515.6" cy="182.1" r="2.44" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1469.6" y1="185.1" x2="1463.2" y2="186.1" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1469.6" y1="184.8" x2="1463.1" y2="185.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1493.2" y1="178.0" x2="1495.4" y2="179.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1493.0" y1="178.3" x2="1495.2" y2="179.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1530.2" y1="173.4" x2="1528.5" y2="168.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1530.5" y1="173.3" x2="1528.7" y2="167.9" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1513.2" y1="176.9" x2="1515.6" y2="182.1" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1512.9" y1="177.0" x2="1515.3" y2="182.3" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1469.4" y1="184.4" x2="1478.8" y2="181.8" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1469.8" y1="185.8" x2="1479.2" y2="183.3" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <circle cx="1479.0" cy="182.6" r="2.47" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1469.6" cy="185.1" r="2.48" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1528.5" cy="168.0" r="2.48" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1486.4" y1="181.9" x2="1479.0" y2="182.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1486.3" y1="181.6" x2="1478.9" y2="182.3" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1495.4" cy="179.4" r="2.49" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1513.2" cy="176.9" r="2.49" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1466.0" cy="205.7" r="2.20" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="1528.5" y1="168.0" x2="1520.3" y2="169.8" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1528.4" y1="167.7" x2="1520.2" y2="169.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1513.2" y1="176.9" x2="1520.3" y2="169.8" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1513.4" y1="177.1" x2="1520.5" y2="170.0" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1486.4" y1="181.9" x2="1495.4" y2="179.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1486.4" y1="182.2" x2="1495.4" y2="179.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1495.3" y1="178.7" x2="1503.8" y2="177.6" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1495.5" y1="180.2" x2="1504.0" y2="179.1" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1503.9" y1="178.3" x2="1513.2" y2="176.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1504.0" y1="178.6" x2="1513.2" y2="177.1" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1465.2" y1="186.8" x2="1469.6" y2="185.1" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1465.4" y1="187.1" x2="1469.7" y2="185.4" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1520.3" cy="169.8" r="2.51" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1466.0" y1="205.7" x2="1459.8" y2="204.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1466.1" y1="205.4" x2="1459.8" y2="204.4" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1486.4" cy="181.9" r="2.37" fill="url(#g-N)" stroke="#1d4785" stroke-width="0.6"/>
+    <circle cx="1451.1" cy="206.4" r="2.22" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="1503.9" cy="178.3" r="2.52" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1451.1" y1="206.4" x2="1459.8" y2="204.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1451.2" y1="206.7" x2="1459.8" y2="205.0" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1486.4" y1="181.9" x2="1485.4" y2="183.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1486.1" y1="181.7" x2="1485.2" y2="182.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1465.2" cy="186.8" r="2.54" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1459.8" cy="204.7" r="2.54" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1459.9" y1="194.6" x2="1464.6" y2="186.4" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1461.2" y1="195.4" x2="1465.9" y2="187.2" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1460.6" y1="195.0" x2="1459.8" y2="204.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1460.3" y1="195.0" x2="1459.5" y2="204.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1503.9" y1="178.3" x2="1504.3" y2="177.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1504.2" y1="178.5" x2="1504.6" y2="177.9" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1485.4" cy="183.0" r="1.58" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+    <line x1="1461.5" y1="212.6" x2="1459.8" y2="204.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1461.7" y1="212.6" x2="1460.0" y2="204.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1464.8" y1="179.0" x2="1465.2" y2="186.8" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1464.5" y1="179.0" x2="1464.9" y2="186.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1460.6" cy="195.0" r="2.57" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1515.7" cy="195.1" r="2.27" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="1464.8" y1="179.0" x2="1467.3" y2="173.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1465.0" y1="179.1" x2="1467.6" y2="173.2" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1467.3" cy="173.0" r="1.59" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+    <circle cx="1461.5" cy="212.6" r="2.28" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="1464.8" cy="179.0" r="2.43" fill="url(#g-N)" stroke="#1d4785" stroke-width="0.6"/>
+    <circle cx="1504.3" cy="177.7" r="2.60" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1456.8" y1="192.2" x2="1460.6" y2="195.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1456.6" y1="192.4" x2="1460.4" y2="195.2" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1515.7" y1="195.1" x2="1516.0" y2="192.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1516.0" y1="195.2" x2="1516.3" y2="192.4" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1494.8" cy="166.0" r="1.61" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+    <line x1="1498.7" y1="170.3" x2="1504.3" y2="177.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1498.4" y1="170.5" x2="1504.1" y2="177.9" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1498.7" y1="170.3" x2="1494.8" y2="166.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1498.9" y1="170.1" x2="1495.1" y2="165.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1464.8" y1="179.0" x2="1459.5" y2="182.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1464.6" y1="178.7" x2="1459.4" y2="181.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1504.9" y1="177.2" x2="1510.2" y2="182.5" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1503.8" y1="178.2" x2="1509.1" y2="183.6" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <circle cx="1498.7" cy="170.3" r="2.47" fill="url(#g-N)" stroke="#1d4785" stroke-width="0.6"/>
+    <line x1="1460.3" y1="182.2" x2="1457.5" y2="192.4" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1458.8" y1="181.8" x2="1456.0" y2="192.0" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <circle cx="1456.8" cy="192.2" r="2.64" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1516.0" cy="192.4" r="2.64" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1509.7" y1="183.1" x2="1516.0" y2="192.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1509.4" y1="183.2" x2="1515.8" y2="192.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1525.6" y1="191.7" x2="1516.0" y2="192.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1525.6" y1="191.4" x2="1516.0" y2="192.1" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1459.5" cy="182.0" r="2.65" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1509.7" cy="183.1" r="2.65" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1512.6" y1="200.8" x2="1516.0" y2="192.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1512.9" y1="201.0" x2="1516.3" y2="192.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1498.7" y1="170.3" x2="1499.9" y2="170.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1498.7" y1="170.6" x2="1499.8" y2="170.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1525.6" cy="191.7" r="2.35" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="1456.8" y1="192.2" x2="1451.6" y2="199.2" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1456.5" y1="192.0" x2="1451.3" y2="199.0" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1459.5" y1="182.0" x2="1457.7" y2="174.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1459.8" y1="181.9" x2="1458.0" y2="173.9" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1444.0" cy="204.4" r="2.36" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="1512.6" cy="200.8" r="2.36" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="1509.7" y1="183.1" x2="1506.8" y2="178.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1509.9" y1="182.9" x2="1507.0" y2="178.4" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1444.0" y1="204.4" x2="1451.6" y2="199.2" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1444.1" y1="204.7" x2="1451.7" y2="199.4" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1438.7" cy="171.8" r="2.68" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1428.3" y1="169.9" x2="1438.7" y2="171.8" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1428.2" y1="170.2" x2="1438.7" y2="172.1" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1479.1" cy="175.4" r="1.66" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+    <circle cx="1451.6" cy="199.2" r="2.69" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1476.8" y1="170.1" x2="1479.1" y2="175.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1476.5" y1="170.3" x2="1478.8" y2="175.6" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1499.9" cy="170.4" r="2.70" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1446.5" y1="171.6" x2="1438.7" y2="171.8" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1446.5" y1="171.3" x2="1438.7" y2="171.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1457.9" y1="206.6" x2="1451.6" y2="199.2" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1458.2" y1="206.5" x2="1451.8" y2="199.0" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1506.2" y1="179.0" x2="1499.3" y2="170.9" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1507.4" y1="178.1" x2="1500.4" y2="169.9" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <circle cx="1457.7" cy="174.0" r="2.71" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1428.3" cy="169.9" r="2.71" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1466.4" y1="168.7" x2="1458.1" y2="174.6" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1465.5" y1="167.4" x2="1457.3" y2="173.4" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1457.7" y1="174.0" x2="1446.5" y2="171.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1457.8" y1="173.7" x2="1446.5" y2="171.3" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1506.8" cy="178.6" r="2.72" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1476.8" cy="170.1" r="2.56" fill="url(#g-N)" stroke="#1d4785" stroke-width="0.6"/>
+    <line x1="1476.8" y1="170.1" x2="1466.0" y2="168.1" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1476.9" y1="169.8" x2="1466.0" y2="167.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1447.9" y1="194.5" x2="1451.6" y2="199.2" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1447.7" y1="194.6" x2="1451.3" y2="199.4" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1499.9" y1="170.4" x2="1494.5" y2="162.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1500.1" y1="170.2" x2="1494.8" y2="162.2" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1457.9" cy="206.6" r="2.40" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="1476.8" y1="170.1" x2="1483.6" y2="162.5" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1477.0" y1="170.3" x2="1483.8" y2="162.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1466.0" cy="168.1" r="2.73" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1446.5" cy="171.6" r="2.73" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1424.6" y1="167.6" x2="1428.3" y2="169.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1424.4" y1="167.9" x2="1428.1" y2="170.2" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1494.5" y1="163.2" x2="1483.6" y2="163.2" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1494.5" y1="161.7" x2="1483.6" y2="161.7" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1465.5" y1="157.8" x2="1466.0" y2="168.1" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1465.2" y1="157.9" x2="1465.7" y2="168.1" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1494.5" cy="162.4" r="2.75" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1506.8" y1="178.6" x2="1510.8" y2="182.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1506.6" y1="178.8" x2="1510.6" y2="182.9" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1483.6" cy="162.5" r="2.75" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1447.9" cy="194.5" r="2.43" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="1510.7" cy="150.5" r="2.76" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1483.6" y1="162.5" x2="1475.8" y2="154.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1483.8" y1="162.3" x2="1476.0" y2="154.4" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1494.5" y1="162.4" x2="1501.6" y2="154.2" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1494.7" y1="162.6" x2="1501.8" y2="154.4" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1446.5" y1="171.6" x2="1443.2" y2="169.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1446.6" y1="171.3" x2="1443.3" y2="169.4" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1501.6" y1="154.2" x2="1510.7" y2="150.5" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1501.7" y1="154.5" x2="1510.8" y2="150.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1510.7" y1="150.5" x2="1517.9" y2="142.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1510.9" y1="150.7" x2="1518.1" y2="143.1" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1465.5" cy="157.8" r="2.78" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1476.0" y1="155.3" x2="1465.7" y2="158.6" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <line x1="1475.6" y1="153.9" x2="1465.3" y2="157.1" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+    <circle cx="1424.6" cy="167.6" r="2.78" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1475.8" cy="154.6" r="2.79" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1501.6" cy="154.2" r="2.79" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1516.4" y1="190.9" x2="1510.8" y2="182.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1516.6" y1="190.8" x2="1511.1" y2="182.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1510.8" cy="182.7" r="2.80" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1517.9" cy="142.9" r="2.80" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1432.1" y1="167.3" x2="1424.6" y2="167.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1432.1" y1="167.0" x2="1424.6" y2="167.3" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1516.4" cy="190.9" r="2.47" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="1503.4" y1="189.8" x2="1510.8" y2="182.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1503.6" y1="190.0" x2="1511.0" y2="182.9" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1443.2" cy="169.7" r="2.81" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1514.2" y1="174.3" x2="1510.8" y2="182.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1513.9" y1="174.2" x2="1510.5" y2="182.6" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1443.2" y1="169.7" x2="1432.1" y2="167.3" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1443.2" y1="169.4" x2="1432.1" y2="167.0" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1503.4" cy="189.8" r="2.49" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <line x1="1501.6" y1="154.2" x2="1499.4" y2="150.1" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1501.9" y1="154.1" x2="1499.7" y2="149.9" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1517.9" y1="142.9" x2="1516.2" y2="138.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1518.2" y1="142.8" x2="1516.5" y2="138.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1432.1" cy="167.3" r="2.84" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1514.2" cy="174.3" r="2.51" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+    <circle cx="1499.4" cy="150.1" r="2.87" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <circle cx="1516.2" cy="138.6" r="2.88" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+    <line x1="1507.0" y1="141.9" x2="1499.4" y2="150.1" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1506.7" y1="141.7" x2="1499.2" y2="149.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <line x1="1516.2" y1="138.6" x2="1507.0" y2="141.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+    <line x1="1516.1" y1="138.3" x2="1506.9" y2="141.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1507.0" cy="141.9" r="2.91" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+  </g>
+      <text class="mol-title" x="1482" y="237" text-anchor="middle">20π 非芳香异卟啉 2</text>
+    </g>
+  </a>
+
+  <!-- =========================================================================
+       TIER 2: THREE THEMATIC COLUMNS WITH STEREO STRUCTURAL FORMULAS
+       ========================================================================= -->
+  <rect x="34" y="262" width="1612" height="680" rx="18" fill="#fcfefd" stroke="#dce9e5" stroke-width="1.2"/>
+
+  <!-- 3 Vetted Column Headers (per Codex review!) -->
+  <rect x="46" y="272" width="444" height="28" rx="8" fill="#eef4f8"/>
+  <text class="band-h" x="58" y="290.5" style="fill:#1c5682;">含氟单体与结构鉴定</text>
+
+  <rect x="508" y="272" width="690" height="28" rx="8" fill="#eaf5f0"/>
+  <text class="band-h" x="520" y="290.5" style="fill:#0d6a5d;">从镀铬抑雾到选择性成键</text>
+
+  <rect x="1216" y="272" width="418" height="28" rx="8" fill="#fbf3e4"/>
+  <text class="band-h" x="1228" y="290.5" style="fill:#9c5510;">大环电子结构与骨架重构</text>
+
+  <line x1="499" y1="306" x2="499" y2="928" stroke="#e4eeeb" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="1207" y1="306" x2="1207" y2="928" stroke="#e4eeeb" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <circle cx="566" cy="468" r="60" fill="url(#halo-sultone)"/>
+  <circle cx="1490" cy="508" r="110" fill="url(#halo-porph)"/>
+
+
+  <!-- =========================================================================
+       COLUMN 1: FLUOROMONOMERS & STRUCTURAL IDENTIFICATION (01, 02, 03)
+       ========================================================================= -->
+
+  <!-- 01: Hexafluoroacetone & Bisphenol AF -->
+  <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/early-fluoroketones/index.html" target="_top" aria-label="前往全氟酮化学：六氟丙酮与双酚AF专题">
+  <g id="pano-a01" transform="translate(54, 322)" aria-label="01 六氟丙酮与双酚AF">
+    <text class="lbl-n" x="0" y="0">1958—1960 年　留苏合作 · 六氟丙酮缩合制双酚 AF</text>
+
+    <g transform="translate(10, 48)">
+      <line x1="32.7" y1="-8.0" x2="32.7" y2="-30.0" stroke="#142a2f" stroke-width="2" stroke-linecap="round"/>
+      <line x1="27.3" y1="-8.0" x2="27.3" y2="-30.0" stroke="#142a2f" stroke-width="2" stroke-linecap="round"/>
+      <text class="chem-md c-red" x="30" y="-34" text-anchor="middle">O</text>
+      <line x1="30" y1="-8" x2="12" y2="9" stroke="#a65b12" stroke-width="2.1"/>
+      <line x1="30" y1="-8" x2="48" y2="9" stroke="#a65b12" stroke-width="2.1"/>
+      <text class="chem-sm c-gold" x="9" y="21" text-anchor="end">F<tspan dy="1.8" font-size="7.6">3</tspan><tspan dy="-1.8">C</tspan></text>
+      <text class="chem-sm c-gold" x="50" y="21" text-anchor="start">CF<tspan dy="1.8" font-size="7.6">3</tspan></text>
+
+      <text class="chem-sm" x="78" y="-3" text-anchor="middle">+ 2</text>
+      <g transform="translate(108, -7)">
+        <polygon points="0,-14 12.2,-7 12.2,7 0,14 -12.2,7 -12.2,-7" fill="none" stroke="#142a2f" stroke-width="1.85"/>
+        <line x1="0" y1="-10.5" x2="9" y2="-5.2" stroke="#142a2f" stroke-width="1.3"/>
+        <line x1="9" y1="5.2" x2="0" y2="10.5" stroke="#142a2f" stroke-width="1.3"/>
+        <line x1="-9" y1="5.2" x2="-9" y2="-5.2" stroke="#142a2f" stroke-width="1.3"/>
+        <line x1="0" y1="-14" x2="0" y2="-23" stroke="#0d6a5d" stroke-width="1.85"/>
+        <text class="chem-xs c-teal" x="0" y="-26" text-anchor="middle">OH</text>
+      </g>
+
+      <line x1="128" y1="-7" x2="196" y2="-7" stroke="#1c5682" stroke-width="2.1" marker-end="url(#a-navy)"/>
+      <text class="cond" x="162" y="-14" text-anchor="middle">无水 HF</text>
+      <text class="note" x="162" y="9" text-anchor="middle">双酚 AF</text>
+
+      <!-- STEREO Bisphenol AF -->
+      <g transform="translate(278, -7)">
+        <polygon points="-46,0 -36,-13.5 -20,-13.5 -10,0 -20,13.5 -36,13.5" fill="none" stroke="#142a2f" stroke-width="1.85"/>
+        <line x1="-34" y1="-10" x2="-22" y2="-10" stroke="#142a2f" stroke-width="1.25"/>
+        <line x1="-14.5" y1="2" x2="-21" y2="10.2" stroke="#142a2f" stroke-width="1.25"/>
+        <line x1="-41.5" y1="2" x2="-35" y2="10.2" stroke="#142a2f" stroke-width="1.25"/>
+        <line x1="-46" y1="0" x2="-54" y2="0" stroke="#0d6a5d" stroke-width="1.85"/>
+        <text class="chem-xs c-teal" x="-56" y="3.5" text-anchor="end">HO</text>
+
+        <line x1="-10" y1="0" x2="10" y2="0" stroke="#142a2f" stroke-width="2"/>
+        <polygon points="0.0,0.0 3.3,-20.0 -3.3,-20.0" fill="#a65b12"/>
+        <line x1="-0.6" y1="3.8" x2="0.6" y2="3.8" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="-1.2" y1="7.5" x2="1.2" y2="7.5" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="-1.9" y1="11.3" x2="1.9" y2="11.3" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="-2.5" y1="15.1" x2="2.5" y2="15.1" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="-3.1" y1="18.9" x2="3.1" y2="18.9" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+        <text class="chem-xs c-gold" x="0" y="-24" text-anchor="middle">CF<tspan dy="1.6" font-size="7.2">3</tspan></text>
+        <text class="chem-xs c-gold" x="0" y="31" text-anchor="middle">CF<tspan dy="1.6" font-size="7.2">3</tspan></text>
+
+        <polygon points="10,0 20,-13.5 36,-13.5 46,0 36,13.5 20,13.5" fill="none" stroke="#142a2f" stroke-width="1.85"/>
+        <line x1="22" y1="-10" x2="34" y2="-10" stroke="#142a2f" stroke-width="1.25"/>
+        <line x1="41.5" y1="2" x2="35" y2="10.2" stroke="#142a2f" stroke-width="1.25"/>
+        <line x1="14.5" y1="2" x2="21" y2="10.2" stroke="#142a2f" stroke-width="1.25"/>
+        <line x1="46" y1="0" x2="54" y2="0" stroke="#0d6a5d" stroke-width="1.85"/>
+        <text class="chem-xs c-teal" x="56" y="3.5" text-anchor="start">OH</text>
+      </g>
+    </g>
+    <text class="note" x="0" y="92">两个 CF₃ 增强六氟丙酮羰基的亲电性</text>
+    <text class="note" x="0" y="108">另文（陈庆云第一作者）：水解脱羧得六氟缬氨酸，支持不饱和二酯氨加成位置</text>
+  </g>
+  </a>
+
+  <line x1="54" y1="444" x2="484" y2="444" stroke="#e8f0ed" stroke-width="1"/>
+
+  <!-- 02: Fluoromonomers, Fluoroelastomers & F-Br Oil (Pyrolysis mixture cleanly forks to HFP & PFIB!) -->
+  <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/fluoromonomers/index.html" target="_top" aria-label="前往含氟单体、氟橡胶与氟溴油专题">
+  <g id="pano-a02" transform="translate(54, 466)" aria-label="02 含氟单体、氟橡胶与氟溴油">
+    <text class="lbl-n" x="0" y="0">1960 年代起　含氟单体、氟橡胶与氟溴油</text>
+
+    <!-- CF2=CFBr -> F-Br oil (liquid-floated gyro fluid) -->
+    <g transform="translate(52, 36)">
+      <line x1="-14.0" y1="2.5" x2="14.0" y2="2.5" stroke="#142a2f" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="-14.0" y1="-2.5" x2="14.0" y2="-2.5" stroke="#142a2f" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="-14" y1="0" x2="-26" y2="-13" stroke="#0d6a5d" stroke-width="1.8"/>
+      <line x1="-14" y1="0" x2="-26" y2="13" stroke="#0d6a5d" stroke-width="1.8"/>
+      <line x1="14" y1="0" x2="26" y2="-13" stroke="#0d6a5d" stroke-width="1.8"/>
+      <line x1="14" y1="0" x2="26" y2="13" stroke="#6d32a8" stroke-width="1.9"/>
+      <text class="chem-xs c-teal" x="-29" y="-13" text-anchor="end">F</text>
+      <text class="chem-xs c-teal" x="-29" y="19" text-anchor="end">F</text>
+      <text class="chem-xs c-teal" x="29" y="-13" text-anchor="start">F</text>
+      <text class="chem-xs c-violet" x="29" y="19" text-anchor="start">Br</text>
+
+      <line x1="66" y1="0" x2="128" y2="0" stroke="#1c5682" stroke-width="2" marker-end="url(#a-navy)"/>
+      <text class="cond" x="97" y="-8" text-anchor="middle">调聚</text>
+      <text class="lbl-t" x="136" y="4">氟溴油（液浮陀螺支承液）</text>
+    </g>
+
+    <!-- Pyrolysis mixture source node splitting into TWO independent branches:
+         Branch 1 (low-T fractionation) -> HFP (+ VDF for copolymerization research)
+         Branch 2 (pyrolysis byproduct) -> (CF3)2C=CF2 -> PFtB halides & control! -->
+    <rect x="0" y="106" width="76" height="24" rx="12" fill="#f2f7fa" stroke="#b9d1df" stroke-width="1.15"/>
+    <text class="lbl-n" x="38" y="121.5" text-anchor="middle" style="font-size:10px;">裂解混合物</text>
+
+    <!-- Upper fork -> HFP -->
+    <path d="M 76,112 Q 100,98 124,96" fill="none" stroke="#1c5682" stroke-width="1.7" stroke-dasharray="4.5 2.5" marker-end="url(#a-navy)"/>
+    <text class="note" x="96" y="90" text-anchor="middle" style="font-size:9.3px; fill:#1c5682;">低温分馏</text>
+
+    <!-- HFP & VDF side-by-side (NO recipe assignment to #2/#3!) -->
+    <g transform="translate(184, 96)">
+      <line x1="-13.0" y1="2.4" x2="13.0" y2="2.4" stroke="#142a2f" stroke-width="1.85" stroke-linecap="round"/>
+      <line x1="-13.0" y1="-2.4" x2="13.0" y2="-2.4" stroke="#142a2f" stroke-width="1.85" stroke-linecap="round"/>
+      <line x1="-13" y1="0" x2="-24" y2="-12" stroke="#a65b12" stroke-width="1.85"/>
+      <line x1="-13" y1="0" x2="-24" y2="12" stroke="#0d6a5d" stroke-width="1.75"/>
+      <line x1="13" y1="0" x2="24" y2="-12" stroke="#0d6a5d" stroke-width="1.75"/>
+      <line x1="13" y1="0" x2="24" y2="12" stroke="#0d6a5d" stroke-width="1.75"/>
+      <text class="chem-xs c-gold" x="-26" y="-11" text-anchor="end">F<tspan dy="1.4" font-size="6.6">3</tspan><tspan dy="-1.4">C</tspan></text>
+      <text class="chem-xs c-teal" x="-26" y="18" text-anchor="end">F</text>
+      <text class="chem-xs c-teal" x="26" y="-11" text-anchor="start">F</text>
+      <text class="chem-xs c-teal" x="26" y="18" text-anchor="start">F</text>
+
+      <g transform="translate(128, 0)">
+        <line x1="-13.0" y1="2.4" x2="13.0" y2="2.4" stroke="#142a2f" stroke-width="1.85" stroke-linecap="round"/>
+      <line x1="-13.0" y1="-2.4" x2="13.0" y2="-2.4" stroke="#142a2f" stroke-width="1.85" stroke-linecap="round"/>
+        <line x1="-13" y1="0" x2="-24" y2="-12" stroke="#506970" stroke-width="1.7"/>
+        <line x1="-13" y1="0" x2="-24" y2="12" stroke="#506970" stroke-width="1.7"/>
+        <line x1="13" y1="0" x2="24" y2="-12" stroke="#0d6a5d" stroke-width="1.75"/>
+        <line x1="13" y1="0" x2="24" y2="12" stroke="#0d6a5d" stroke-width="1.75"/>
+        <text class="chem-xs" x="-26" y="-11" text-anchor="end">H</text>
+        <text class="chem-xs" x="-26" y="18" text-anchor="end">H</text>
+        <text class="chem-xs c-teal" x="26" y="-11" text-anchor="start">F</text>
+        <text class="chem-xs c-teal" x="26" y="18" text-anchor="start">F</text>
+      </g>
+    </g>
+    <text class="note" x="128" y="132" style="font-size:9.8px;">图示 HFP、VDF（另涉及 TFE）· 参与氟橡胶 2 号、3 号研制</text>
+
+    <!-- Lower fork -> Perfluoroisobutylene byproduct (NEVER drawn from HFP!) -->
+    <path d="M 38,130 Q 44,182 118,184" fill="none" stroke="#b36518" stroke-width="1.9" stroke-dasharray="4.5 3" marker-end="url(#a-gold)"/>
+    <text class="lbl-g" x="72" y="164" style="font-size:9.6px;">裂解副产物</text>
+  </g>
+  </a>
+
+  <!-- Perfluoroisobutylene byproduct -> (1) dashed precursor link to PFtB halides, (2) SOLID Et2NH control -> VII! -->
+  <g transform="translate(230, 650)" aria-label="裂解副产物全氟异丁烯">
+    <line x1="-14.0" y1="2.5" x2="14.0" y2="2.5" stroke="#a65b12" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="-14.0" y1="-2.5" x2="14.0" y2="-2.5" stroke="#a65b12" stroke-width="1.9" stroke-linecap="round"/>
+    <line x1="-14" y1="0" x2="-26" y2="-13" stroke="#a65b12" stroke-width="1.9"/>
+    <line x1="-14" y1="0" x2="-26" y2="13" stroke="#a65b12" stroke-width="1.9"/>
+    <line x1="14" y1="0" x2="26" y2="-13" stroke="#0d6a5d" stroke-width="1.8"/>
+    <line x1="14" y1="0" x2="26" y2="13" stroke="#0d6a5d" stroke-width="1.8"/>
+    <text class="chem-xs c-gold" x="-29" y="-12" text-anchor="end">F<tspan dy="1.4" font-size="6.8">3</tspan><tspan dy="-1.4">C</tspan></text>
+    <text class="chem-xs c-gold" x="-29" y="18" text-anchor="end">F<tspan dy="1.4" font-size="6.8">3</tspan><tspan dy="-1.4">C</tspan></text>
+    <text class="chem-xs c-teal" x="29" y="-12" text-anchor="start">F</text>
+    <text class="chem-xs c-teal" x="29" y="18" text-anchor="start">F</text>
+    <text class="note" x="0" y="31" text-anchor="middle" style="font-size:9.5px; fill:#9c5510;">全氟异丁烯</text>
+  </g>
+  <!-- Dashed precursor link from PFIB to 1966 PFtB halides -->
+  <path d="M 188,672 Q 152,688 130,706" fill="none" stroke="#b36518" stroke-width="1.7" stroke-dasharray="4 3" marker-end="url(#a-gold)"/>
+  <text class="note" x="142" y="681" text-anchor="end" style="font-size:9.2px; fill:#9c5510;">制取前体</text>
+  <!-- SECOND SOLID EXPERIMENTAL ARROW: independent control perfluoroisobutene + Et2NH -> VII! -->
+  <path d="M 272,656 Q 354,672 376,742" fill="none" stroke="#0d6a5d" stroke-width="2" marker-end="url(#a-teal)"/>
+  <text class="lbl-t" x="366" y="688" text-anchor="start" style="font-size:10px;">Et₂NH 对照</text>
+  <text class="note" x="368" y="702" text-anchor="start" style="font-size:9.6px;">实验也得 VII</text>
+
+  <!-- 03: Perfluoro-tert-butyl Chemistry (1966) -->
+  <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/pftb/index.html" target="_top" aria-label="前往全氟叔丁基化学专题">
+  <g id="pano-a03" transform="translate(54, 720)" aria-label="03 全氟叔丁基碘与溴对照反应">
+    <text class="lbl-n" x="0" y="0">1966 年　从全氟叔丁基碘扩展到溴</text>
+
+    <g transform="translate(12, 72)">
+      <circle cx="52" cy="0" r="2.2" fill="#142a2f"/>
+      <line x1="52" y1="0" x2="52" y2="-30" stroke="#a65b12" stroke-width="2.1"/>
+      <polygon points="52.0,0.0 23.8,17.1 28.2,22.9" fill="#a65b12"/>
+      <line x1="47.9" y1="-3.9" x2="47.1" y2="-2.9" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="43.7" y1="-7.8" x2="42.2" y2="-5.8" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="39.6" y1="-11.7" x2="37.3" y2="-8.6" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="35.4" y1="-15.6" x2="32.3" y2="-11.5" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="31.3" y1="-19.5" x2="27.4" y2="-14.4" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="52" y1="0" x2="94" y2="0" stroke="#142a2f" stroke-width="2.3"/>
+      <text class="chem-xs c-gold" x="52" y="-34" text-anchor="middle">CF<tspan dy="1.4" font-size="7">3</tspan></text>
+      <text class="chem-xs c-gold" x="23" y="-17" text-anchor="end">F<tspan dy="1.4" font-size="7">3</tspan><tspan dy="-1.4">C</tspan></text>
+      <text class="chem-xs c-gold" x="22" y="25" text-anchor="end">F<tspan dy="1.4" font-size="7">3</tspan><tspan dy="-1.4">C</tspan></text>
+      <text class="chem-xl c-violet" x="98" y="5.5">X</text>
+      <text class="note" x="102" y="22" text-anchor="middle">(I, Br)</text>
+
+      <!-- Solid experimental net conversion arrow -->
+      <line x1="128" y1="0" x2="218" y2="0" stroke="#0d6a5d" stroke-width="2.2" marker-end="url(#a-teal)"/>
+      <text class="cond" x="173" y="-9" text-anchor="middle">Et₂NH</text>
+
+      <!-- Enamine VII -->
+      <g transform="translate(300, 0)">
+        <line x1="-16.0" y1="2.6" x2="16.0" y2="2.6" stroke="#0d6a5d" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-16.0" y1="-2.6" x2="16.0" y2="-2.6" stroke="#0d6a5d" stroke-width="2" stroke-linecap="round"/>
+        <line x1="-16" y1="0" x2="-30" y2="-16" stroke="#a65b12" stroke-width="2"/>
+        <line x1="-16" y1="0" x2="-30" y2="16" stroke="#a65b12" stroke-width="2"/>
+        <line x1="16" y1="0" x2="30" y2="-16" stroke="#0d6a5d" stroke-width="1.9"/>
+        <line x1="16" y1="0" x2="30" y2="16" stroke="#1c5682" stroke-width="2"/>
+        <text class="chem-xs c-gold" x="-33" y="-15" text-anchor="end">F<tspan dy="1.4" font-size="6.8">3</tspan><tspan dy="-1.4">C</tspan></text>
+        <text class="chem-xs c-gold" x="-33" y="22" text-anchor="end">F<tspan dy="1.4" font-size="6.8">3</tspan><tspan dy="-1.4">C</tspan></text>
+        <text class="chem-xs c-teal" x="33" y="-15" text-anchor="start">F</text>
+        <text class="chem-xs c-blue" x="33" y="22" text-anchor="start">NEt<tspan dy="1.4" font-size="6.8">2</tspan></text>
+        <text class="lbl-t" x="0" y="38" text-anchor="middle">烯胺 VII</text>
+      </g>
+    </g>
+
+    <text class="lbl-t" x="0" y="138" style="font-size:10.4px;">两卤化物与全氟异丁烯同得 VII；作者据产物对照提出先攻卤素</text>
+    <text class="lbl-n" x="0" y="159" style="font-size:10.4px;">诱导序：–C(CF₃)₃ &gt; –CF(CF₃)₂ &gt; –CF₂CF₃ &gt; –CF₃</text>
+    <text class="note" x="0" y="176">（三种碘化物的紫外溶剂位移等提供初步依据）</text>
+  </g>
+  </a>
+
+
+  <!-- =========================================================================
+       COLUMN 2: FROM CHROME-MIST SUPPRESSANT TO SELECTIVE BOND FORMATION
+       ========================================================================= -->
+
+  <!-- Shared Hub: Beta-Sultone -->
+  <g id="pano-sultone" transform="translate(566, 468)" aria-label="四氟乙烷-β-磺内酯">
+    <circle cx="0" cy="0" r="52" fill="#ffffff" stroke="#0d6a5d" stroke-width="1.9" stroke-dasharray="5.5 3"/>
+    <g transform="translate(-26, -20)">
+      <line x1="12" y1="0" x2="44" y2="0" stroke="#142a2f" stroke-width="2.4"/>
+      <line x1="12" y1="0" x2="12" y2="28" stroke="#142a2f" stroke-width="2.4"/>
+      <line x1="44" y1="0" x2="44" y2="28" stroke="#142a2f" stroke-width="2.4"/>
+      <line x1="12" y1="28" x2="44" y2="28" stroke="#142a2f" stroke-width="2.4"/>
+      <line x1="24" y1="22" x2="32" y2="34" stroke="#b83227" stroke-width="1.8" stroke-dasharray="2.5 2"/>
+      <rect x="-8" y="-12" width="28" height="15" fill="#ffffff"/>
+      <rect x="35" y="-12" width="28" height="15" fill="#ffffff"/>
+      <rect x="4" y="22" width="16" height="15" fill="#ffffff"/>
+      <rect x="34" y="22" width="32" height="15" fill="#ffffff"/>
+      <text class="chem-xs" x="10" y="0" text-anchor="middle">F<tspan dy="1.6" font-size="7.2">2</tspan><tspan dy="-1.6">C</tspan></text>
+      <text class="chem-xs" x="47" y="0" text-anchor="middle">CF<tspan dy="1.6" font-size="7.2">2</tspan></text>
+      <text class="chem-xs c-gold" x="12" y="34" text-anchor="middle">O</text>
+      <text class="chem-xs c-teal" x="48" y="34" text-anchor="middle">SO<tspan dy="1.6" font-size="7.2">2</tspan></text>
+    </g>
+    <text class="lbl-t" x="0" y="38" text-anchor="middle" style="font-size:10.4px;">β-磺内酯</text>
+  </g>
+
+  <!-- CRITICAL FIX: Shared-feedstock arrow routes cleanly ABOVE p-Cl-Ph-I directly into MFSDA box (ZERO overlap!) -->
+  <path d="M 564,414 Q 574,334 746,350" fill="none" stroke="#b36518" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#a-gold)"/>
+  <text class="lbl-g" x="626" y="340" text-anchor="middle" style="font-size:9.8px;">同源含氟原料</text>
+
+  <!-- 06: Chen's Reagent (1989) & TFDA (2000) -->
+  <g id="pano-a06" transform="translate(652, 316)" aria-label="06 陈试剂与TFDA">
+    <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/chen-reagent/index.html#a06-representative-study" target="_top" aria-label="前往 1989 年陈试剂与铜催化三氟甲基化专题">
+    <g>
+    <text class="lbl-t" x="0" y="0">1989 年　陈庆云、吴生文首报用该甲酯实现铜催化芳基碘三氟甲基化</text>
+
+    <!-- Row 1: p-Cl-Ph-I + BENT TETRAHEDRAL MFSDA (Chen's Reagent) -> p-Cl-Ph-CF3 -->
+    <g transform="translate(4, 58)">
+      <text class="chem-xs c-gold" x="12" y="3.5" text-anchor="end">Cl</text>
+      <line x1="14" y1="0" x2="23" y2="0" stroke="#a65b12" stroke-width="1.9"/>
+      <polygon points="23,0 32,-12.5 47,-12.5 56,0 47,12.5 32,12.5" fill="none" stroke="#142a2f" stroke-width="1.85"/>
+      <line x1="34.5" y1="-9" x2="44.5" y2="-9" stroke="#142a2f" stroke-width="1.3"/>
+      <line x1="51.8" y1="1.8" x2="45" y2="9.4" stroke="#142a2f" stroke-width="1.3"/>
+      <line x1="27.2" y1="1.8" x2="34" y2="9.4" stroke="#142a2f" stroke-width="1.3"/>
+      <line x1="56" y1="0" x2="65" y2="0" stroke="#b83227" stroke-width="2.1"/>
+      <text class="chem-md c-violet" x="69" y="4.5">I</text>
+
+      <text class="chem-sm" x="86" y="4" text-anchor="middle">+</text>
+
+      <!-- BENT TETRAHEDRAL MFSDA BOX (target of beta-sultone dashed arrow!) -->
+      <g transform="translate(106, 0)" aria-label="陈试剂MFSDA立体分子式">
+        <rect x="-8" y="-33" width="168" height="66" rx="10" fill="#fffaf0" stroke="#e4c697" stroke-width="1.2"/>
+        <line x1="7" y1="-4" x2="20" y2="4" stroke="#0d6a5d" stroke-width="1.9"/>
+        <text class="chem-xs c-teal" x="5" y="-3" text-anchor="end">F</text>
+        <text class="chem-sm c-gold" x="26" y="10" text-anchor="middle">S</text>
+        <line x1="28.0" y1="-2.0" x2="28.0" y2="-15.0" stroke="#b83227" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="24.0" y1="-2.0" x2="24.0" y2="-15.0" stroke="#b83227" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="24.0" y1="13.0" x2="24.0" y2="23.0" stroke="#b83227" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="28.0" y1="13.0" x2="28.0" y2="23.0" stroke="#b83227" stroke-width="1.5" stroke-linecap="round"/>
+        <text class="chem-xs c-red" x="26" y="-17.5" text-anchor="middle" style="font-size:8.4px;">O</text>
+        <text class="chem-xs c-red" x="26" y="30.5" text-anchor="middle" style="font-size:8.4px;">O</text>
+
+        <line x1="33" y1="3" x2="64" y2="-7" stroke="#142a2f" stroke-width="2.05"/>
+        <line x1="64" y1="-7" x2="96" y2="8" stroke="#142a2f" stroke-width="2.05"/>
+        <circle cx="64" cy="-7" r="1.8" fill="#142a2f"/>
+
+        <polygon points="64.0,-7.0 56.2,-23.4 51.8,-20.6" fill="#0d6a5d"/>
+        <line x1="66.8" y1="-10.2" x2="65.8" y2="-10.8" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="69.7" y1="-13.3" x2="67.6" y2="-14.6" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="72.5" y1="-16.5" x2="69.5" y2="-18.5" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="75.3" y1="-19.6" x2="71.3" y2="-22.3" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+        <text class="chem-xs c-teal" x="52" y="-23.5" text-anchor="end" style="font-size:8.8px;">F</text>
+        <text class="chem-xs c-teal" x="76" y="-23.5" text-anchor="start" style="font-size:8.8px;">F</text>
+
+        <line x1="93.9" y1="8.0" x2="93.9" y2="23.0" stroke="#b83227" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="98.1" y1="8.0" x2="98.1" y2="23.0" stroke="#b83227" stroke-width="1.6" stroke-linecap="round"/>
+        <text class="chem-xs c-red" x="96" y="30.5" text-anchor="middle" style="font-size:8.6px;">O</text>
+        <line x1="96" y1="8" x2="117" y2="-4" stroke="#142a2f" stroke-width="1.9"/>
+        <text class="chem-xs c-red" x="120" y="-1" text-anchor="start">OMe</text>
+      </g>
+      <text class="lbl-g" x="182" y="45" text-anchor="middle" style="font-size:9.8px;">陈试剂（甲酯）</text>
+
+      <!-- Solid arrow -->
+      <line x1="274" y1="0" x2="352" y2="0" stroke="#0d6a5d" stroke-width="2.2" marker-end="url(#a-teal)"/>
+      <text class="cond" x="313" y="-9" text-anchor="middle">CuI / DMF</text>
+      <text class="note" x="313" y="14" text-anchor="middle">换碘留氯</text>
+
+      <!-- p-Cl-Ph-CF3 -->
+      <text class="chem-xs c-gold" x="372" y="3.5" text-anchor="end">Cl</text>
+      <line x1="374" y1="0" x2="383" y2="0" stroke="#a65b12" stroke-width="1.9"/>
+      <polygon points="383,0 392,-12.5 407,-12.5 416,0 407,12.5 392,12.5" fill="none" stroke="#142a2f" stroke-width="1.85"/>
+      <line x1="394.5" y1="-9" x2="404.5" y2="-9" stroke="#142a2f" stroke-width="1.3"/>
+      <line x1="411.8" y1="1.8" x2="405" y2="9.4" stroke="#142a2f" stroke-width="1.3"/>
+      <line x1="387.2" y1="1.8" x2="394" y2="9.4" stroke="#142a2f" stroke-width="1.3"/>
+      <line x1="416" y1="0" x2="428" y2="0" stroke="#0d6a5d" stroke-width="2.3"/>
+      <text class="chem-md c-teal" x="431" y="4.5">CF<tspan dy="2" font-size="8">3</tspan></text>
+    </g>
+    </g>
+    </a>
+
+    <!-- Row 2: 2000 TFDA Cyclopropanation (explicit n-Bu, 73%!) -->
+    <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/chen-reagent/index.html#a06-tfda-cooperation" target="_top" aria-label="前往 2000 年硅酯 TFDA 与二氟卡宾环丙烷化专题">
+    <g transform="translate(14, 136)">
+      <line x1="16.9" y1="6.2" x2="44.9" y2="-5.8" stroke="#142a2f" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="15.1" y1="1.8" x2="43.1" y2="-10.2" stroke="#142a2f" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="44" y1="-8" x2="72" y2="4" stroke="#142a2f" stroke-width="1.9"/>
+      <line x1="74.1" y1="4.0" x2="74.1" y2="-16.0" stroke="#b83227" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="69.9" y1="4.0" x2="69.9" y2="-16.0" stroke="#b83227" stroke-width="1.6" stroke-linecap="round"/>
+      <text class="chem-xs c-red" x="72" y="-19" text-anchor="middle" style="font-size:8.6px;">O</text>
+      <line x1="72" y1="4" x2="92" y2="14" stroke="#142a2f" stroke-width="1.8"/>
+      <text class="chem-xs" x="95" y="18" text-anchor="start">O<tspan font-style="italic">n</tspan>-Bu</text>
+
+      <line x1="146" y1="0" x2="342" y2="0" stroke="#0d6a5d" stroke-width="2.1" marker-end="url(#a-teal)"/>
+      <text class="cond" x="244" y="-9" text-anchor="middle">TFDA (硅酯), NaF</text>
+      <text class="note" x="244" y="14" text-anchor="middle" style="font-size:9.8px;">2000 年中美合作 · 无铜环丙烷化（73%）</text>
+
+      <!-- Racemic CF2-cyclopropane (plain bond to CO2n-Bu) -->
+      <g transform="translate(382, 4)">
+        <polygon points="0,-16 -18,12 18,12" fill="#e5f4ee" stroke="#0d6a5d" stroke-width="2.2" stroke-linejoin="round"/>
+        <polygon points="0.0,-16.0 -8.8,-31.7 -13.2,-28.3" fill="#0d6a5d"/>
+        <line x1="3.1" y1="-18.9" x2="2.0" y2="-19.7" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="6.1" y1="-21.7" x2="4.1" y2="-23.3" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="9.2" y1="-24.6" x2="6.1" y2="-27.0" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="12.3" y1="-27.4" x2="8.2" y2="-30.6" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+        <text class="chem-xs c-teal" x="-14" y="-31" text-anchor="end">F</text>
+        <text class="chem-xs c-teal" x="14" y="-31" text-anchor="start">F</text>
+        <line x1="18" y1="12" x2="33" y2="12" stroke="#142a2f" stroke-width="2.1"/>
+        <text class="chem-xs" x="36" y="15.5" text-anchor="start">CO<tspan dy="1.4" font-size="6.8">2</tspan><tspan dy="-1.4" font-style="italic">n</tspan>-Bu</text>
+      </g>
+    </g>
+    </a>
+  </g>
+
+
+  <!-- SOLID arrow: verified ring-opening of β-sultone -> 4-C ether sulfonyl fluoride -->
+  <path d="M 616,492 Q 634,518 656,522" fill="none" stroke="#0d6a5d" stroke-width="2.3" marker-end="url(#a-teal)"/>
+  <text class="cond" x="544" y="544" text-anchor="middle" style="font-size:10px;">C₂F₄ / ICl / KF</text>
+
+  <!-- 04: F-53 & Bifunctional Sulfonyl Fluoride (1975) -->
+  <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/f53/index.html#a04-contributions" target="_top" aria-label="前往 F-53 铬雾抑制剂专题">
+  <g id="pano-a04" transform="translate(660, 524)" aria-label="04 F-53与含醚双官能磺酰氟">
+    <text class="lbl-t" x="0" y="-28">1975 年起　厂所协作 · 非电解路线研制镀铬抑雾剂</text>
+
+    <!-- 4-C Ether Sulfonyl Fluoride -->
+    <g transform="translate(8, 2)" aria-label="四碳含醚磺酰氟锯齿结构">
+      <rect x="-8" y="-27" width="214" height="54" rx="10" fill="#ffffff" stroke="#b9d9ce" stroke-width="1.25"/>
+      <polyline points="12,10 32,-6 58,10 84,-6 110,10 136,-6 164,8" fill="none" stroke="#0d6a5d" stroke-width="2.2" stroke-linejoin="round"/>
+      <line x1="164" y1="8" x2="188" y2="-4" stroke="#0d6a5d" stroke-width="1.9"/>
+      <line x1="166.1" y1="8.0" x2="166.1" y2="-14.0" stroke="#b83227" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="161.9" y1="8.0" x2="161.9" y2="-14.0" stroke="#b83227" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="162.8" y1="11.6" x2="176.8" y2="21.6" stroke="#b83227" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="165.2" y1="8.4" x2="179.2" y2="18.4" stroke="#b83227" stroke-width="1.4" stroke-linecap="round"/>
+      <rect x="-2" y="2" width="16" height="14" fill="#ffffff"/>
+      <text class="chem-sm c-violet" x="6" y="13" text-anchor="middle">I</text>
+      <text class="chem-xs c-teal" x="32" y="-11" text-anchor="middle" style="font-size:8.2px;">CF₂</text>
+      <text class="chem-xs c-teal" x="58" y="21" text-anchor="middle" style="font-size:8.2px;">CF₂</text>
+      <circle cx="84" cy="-6" r="8" fill="#ffffff"/>
+      <text class="chem-sm c-gold" x="84" y="-2" text-anchor="middle">O</text>
+      <text class="chem-xs c-teal" x="110" y="21" text-anchor="middle" style="font-size:8.2px;">CF₂</text>
+      <text class="chem-xs c-teal" x="136" y="-11" text-anchor="middle" style="font-size:8.2px;">CF₂</text>
+      <circle cx="164" cy="8" r="8" fill="#ffffff"/>
+      <text class="chem-xs c-gold" x="164" y="11.5" text-anchor="middle">S</text>
+      <text class="chem-xs c-red" x="164" y="-16" text-anchor="middle" style="font-size:8px;">O</text>
+      <text class="chem-xs c-red" x="184" y="24" text-anchor="start" style="font-size:8px;">O</text>
+      <text class="chem-xs c-teal" x="191" y="-2" text-anchor="start">F</text>
+    </g>
+
+    <!-- Solid arrow -> F-53 Potassium Salt -->
+    <line x1="216" y1="2" x2="282" y2="2" stroke="#0d6a5d" stroke-width="2.2" marker-end="url(#a-teal)"/>
+    <text class="cond" x="249" y="-8" text-anchor="middle" style="font-size:9.2px;">调聚取八碳</text>
+    <text class="note" x="249" y="16" text-anchor="middle" style="font-size:9.2px;">换氟、碱解</text>
+
+    <!-- 8-C F-53 Potassium Salt (ALL 7 CF2 + ALL 3 OXYGENS EXPLICIT!) -->
+    <g transform="translate(288, 2)" aria-label="F-53钾盐全标注锯齿含醚立体骨架">
+      <rect x="-4" y="-29" width="248" height="58" rx="11" fill="#edf7f3" stroke="#0d6a5d" stroke-width="1.6"/>
+      <polyline points="20,7 38,-7 56,7 74,-7 92,7 110,-7 128,7 146,-7 164,7 186,-2" fill="none" stroke="#0d6a5d" stroke-width="2.2" stroke-linejoin="round"/>
+      <text class="chem-xs c-teal" x="18" y="10" text-anchor="end" style="font-size:8.4px;">F₃C</text>
+      <text class="chem-xs c-teal" x="38" y="-12" text-anchor="middle" style="font-size:7.6px;">CF₂</text>
+      <text class="chem-xs c-teal" x="56" y="19" text-anchor="middle" style="font-size:7.6px;">CF₂</text>
+      <text class="chem-xs c-teal" x="74" y="-12" text-anchor="middle" style="font-size:7.6px;">CF₂</text>
+      <text class="chem-xs c-teal" x="92" y="19" text-anchor="middle" style="font-size:7.6px;">CF₂</text>
+      <text class="chem-xs c-teal" x="110" y="-12" text-anchor="middle" style="font-size:7.6px;">CF₂</text>
+      <circle cx="128" cy="7" r="8" fill="#edf7f3"/>
+      <text class="chem-sm c-gold" x="128" y="11" text-anchor="middle">O</text>
+      <text class="chem-xs c-teal" x="146" y="-12" text-anchor="middle" style="font-size:7.6px;">CF₂</text>
+      <text class="chem-xs c-teal" x="164" y="19" text-anchor="middle" style="font-size:7.6px;">CF₂</text>
+      <circle cx="186" cy="-2" r="8" fill="#edf7f3"/>
+      <text class="chem-xs c-gold" x="186" y="1.5" text-anchor="middle">S</text>
+      <line x1="187.9" y1="-10.0" x2="187.9" y2="-19.0" stroke="#b83227" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="184.1" y1="-10.0" x2="184.1" y2="-19.0" stroke="#b83227" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="184.1" y1="6.0" x2="184.1" y2="15.0" stroke="#b83227" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="187.9" y1="6.0" x2="187.9" y2="15.0" stroke="#b83227" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="194" y1="-2" x2="207" y2="-2" stroke="#b83227" stroke-width="1.7"/>
+      <text class="chem-xs c-red" x="186" y="-20.5" text-anchor="middle" style="font-size:7.8px;">O</text>
+      <text class="chem-xs c-red" x="186" y="23.5" text-anchor="middle" style="font-size:7.8px;">O</text>
+      <text class="chem-xs c-red" x="209" y="1.5" text-anchor="start" style="font-size:8.4px;">O⁻K⁺</text>
+    </g>
+
+    <text class="note" x="14" y="43" style="font-size:9.6px;">另制磺酸酯：所试全氟型酯仅见 S–O 断裂</text>
+    <text class="lbl-t" x="408" y="43" text-anchor="middle" style="font-size:10.3px;">F-53 钾盐（2001 年回顾所列结构）</text>
+  </g>
+  </a>
+
+
+  <!-- 07: SET & Selective Bond Formation (1984-2016) -->
+  <!-- Research inspiration link per Chen 2001 review (cleanly placed in wide open pocket!) -->
+  <path d="M 664,572 Q 642,598 648,628" fill="none" stroke="#b36518" stroke-width="1.7" stroke-dasharray="4.5 3" marker-end="url(#a-gold)"/>
+  <text class="note" x="658" y="603" text-anchor="start" style="fill:#9c5510; font-size:9.4px;">F-53 研制启发 SET 研究（2001 年回顾）</text>
+
+  <g id="pano-a07" transform="translate(652, 636)" aria-label="07 单电子转移与选择性成键">
+    <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/single-electron-transfer/initiation.html" target="_top" aria-label="前往 1984 年起单电子转移引发与自由基反应专题">
+    <g>
+    <text class="lbl-t" x="0" y="0">1984 年起　单电子转移：先从碘端接芳环，再由氯端关环</text>
+
+    <!-- Reductive SET initiation scheme + separate outside pill for oxidation/photochemical -->
+    <text class="note" x="0" y="23" style="font-weight:700; fill:#1e4249;">还原型引发示意：</text>
+    <text class="chem-md c-teal" x="94" y="23">R<tspan dy="1.8" font-size="8">F</tspan><tspan dy="-1.8">–I + e</tspan><tspan dy="-3" font-size="8">−</tspan><tspan dy="3"> → R</tspan><tspan dy="1.8" font-size="8">F</tspan><tspan dy="-1.8">• + I</tspan><tspan dy="-3" font-size="8">−</tspan></text>
+    <rect x="256" y="9" width="102" height="19" rx="9.5" fill="#fffdf8" stroke="#cca678" stroke-width="1" stroke-dasharray="3.5 2"/>
+    <text class="lbl-g" x="307" y="22" text-anchor="middle" style="font-size:9.3px;">另具氧化 / 光引发</text>
+    </g>
+    </a>
+
+    <!-- 2006 TWO-STEP CYCLIZATION WITH EXPLICIT INTERMEDIATE 3a (I replaced, C-Cl intact -> ring closed 4a!) -->
+    <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/single-electron-transfer/chlorides.html" target="_top" aria-label="前往 2006 年分步成键与分子内关环专题（3a 到 4a）">
+    <g transform="translate(-26, 78)" aria-label="2006 年分步成键：Cl-(CF2)4-I 经含氯中间体 3a 关环得 4a">
+      <!-- Cl-(CF2)4-I -->
+      <g transform="translate(2, 0)">
+        <polyline points="8,8 22,-5 36,8 50,-5 64,8 76,-3" fill="none" stroke="#0d6a5d" stroke-width="2.1" stroke-linejoin="round"/>
+        <text class="chem-xs c-gold" x="6" y="12" text-anchor="end">Cl</text>
+        <text class="chem-xs c-teal" x="22" y="-10" text-anchor="middle" style="font-size:7.4px;">CF₂</text>
+        <text class="chem-xs c-teal" x="36" y="19" text-anchor="middle" style="font-size:7.4px;">CF₂</text>
+        <text class="chem-xs c-teal" x="50" y="-10" text-anchor="middle" style="font-size:7.4px;">CF₂</text>
+        <text class="chem-xs c-teal" x="64" y="19" text-anchor="middle" style="font-size:7.4px;">CF₂</text>
+        <text class="chem-sm c-violet" x="79" y="-1" text-anchor="start">I</text>
+      </g>
+
+      <text class="chem-sm" x="98" y="4" text-anchor="middle">+</text>
+
+      <!-- p-Phenylenediamine -->
+      <g transform="translate(120, 0)">
+        <polygon points="0,-13.5 11.7,-6.8 11.7,6.8 0,13.5 -11.7,6.8 -11.7,-6.8" fill="none" stroke="#142a2f" stroke-width="1.8"/>
+        <line x1="0" y1="-10" x2="8.6" y2="-5" stroke="#142a2f" stroke-width="1.2"/>
+        <line x1="8.6" y1="5" x2="0" y2="10" stroke="#142a2f" stroke-width="1.2"/>
+        <line x1="-8.6" y1="5" x2="-8.6" y2="-5" stroke="#142a2f" stroke-width="1.2"/>
+        <line x1="0" y1="-13.5" x2="0" y2="-21" stroke="#1c5682" stroke-width="1.7"/>
+        <line x1="0" y1="13.5" x2="0" y2="21" stroke="#1c5682" stroke-width="1.7"/>
+        <text class="chem-xs c-blue" x="0" y="-23.5" text-anchor="middle" style="font-size:8.6px;">NH<tspan dy="1.2" font-size="6.4">2</tspan></text>
+        <text class="chem-xs c-blue" x="0" y="30" text-anchor="middle" style="font-size:8.6px;">NH<tspan dy="1.2" font-size="6.4">2</tspan></text>
+      </g>
+
+      <!-- Step 1 arrow: C-I cleavage -> isolated intermediate 3a (47%) -->
+      <line x1="138" y1="0" x2="216" y2="0" stroke="#0d6a5d" stroke-width="2.05" marker-end="url(#a-teal)"/>
+      <text class="cond" x="177" y="-9" text-anchor="middle" style="font-size:8.6px;">① 20 °C</text>
+      <text class="note" x="177" y="13" text-anchor="middle" style="font-size:8.5px;">3a 收率 47%</text>
+
+      <!-- ISOLATED INTERMEDIATE 3a (BOTH NH2 retained, C-Cl INTACT!) -->
+      <g transform="translate(238, 0)" aria-label="中间体3a：保留C-Cl键与双氨基">
+        <polygon points="0,-13.5 11.7,-6.8 11.7,6.8 0,13.5 -11.7,6.8 -11.7,-6.8" fill="none" stroke="#142a2f" stroke-width="1.8"/>
+        <line x1="0" y1="-10" x2="8.6" y2="-5" stroke="#142a2f" stroke-width="1.2"/>
+        <line x1="8.6" y1="5" x2="0" y2="10" stroke="#142a2f" stroke-width="1.2"/>
+        <line x1="-8.6" y1="5" x2="-8.6" y2="-5" stroke="#142a2f" stroke-width="1.2"/>
+        <line x1="0" y1="-13.5" x2="0" y2="-21" stroke="#1c5682" stroke-width="1.7"/>
+        <line x1="0" y1="13.5" x2="0" y2="21" stroke="#1c5682" stroke-width="1.7"/>
+        <text class="chem-xs c-blue" x="0" y="-23.5" text-anchor="middle" style="font-size:8.6px;">NH<tspan dy="1.2" font-size="6.4">2</tspan></text>
+        <text class="chem-xs c-blue" x="0" y="30" text-anchor="middle" style="font-size:8.6px;">NH<tspan dy="1.2" font-size="6.4">2</tspan></text>
+        <!-- Ortho -(CF2)4-Cl intact chain -->
+        <polyline points="11.7,-6.8 25,6 38,-6 51,6 64,-6 76,4" fill="none" stroke="#0d6a5d" stroke-width="2" stroke-linejoin="round"/>
+        <text class="chem-xs c-teal" x="25" y="17" text-anchor="middle" style="font-size:7.2px;">CF₂</text>
+        <text class="chem-xs c-teal" x="38" y="-11" text-anchor="middle" style="font-size:7.2px;">CF₂</text>
+        <text class="chem-xs c-teal" x="51" y="17" text-anchor="middle" style="font-size:7.2px;">CF₂</text>
+        <text class="chem-xs c-teal" x="64" y="-11" text-anchor="middle" style="font-size:7.2px;">CF₂</text>
+        <text class="chem-xs c-gold" x="78" y="8" text-anchor="start">Cl</text>
+        <text class="lbl-g" x="48" y="34" text-anchor="middle" style="font-size:9px;">3a（留 C–Cl）</text>
+      </g>
+
+      <!-- Step 2 arrow: C-Cl activation & cyclization -> 4a (85% step yield!) -->
+      <line x1="334" y1="0" x2="416" y2="0" stroke="#0d6a5d" stroke-width="2.05" marker-end="url(#a-teal)"/>
+      <text class="cond" x="375" y="-9" text-anchor="middle" style="font-size:8.5px;">② DMSO，100 °C</text>
+      <text class="note" x="375" y="13" text-anchor="middle" style="font-size:8.4px;">4a 本步收率 85%</text>
+
+      <!-- Product 4a (BOTH para -NH2 retained, 2 C-C bonds formed!) -->
+      <g transform="translate(454, 0)">
+        <polygon points="-28,-10 -14,-18 0,-10 0,10 -14,18 -28,10" fill="none" stroke="#142a2f" stroke-width="1.85"/>
+        <line x1="-24.5" y1="-7.5" x2="-14" y2="-13.8" stroke="#142a2f" stroke-width="1.2"/>
+        <line x1="-4" y1="-7.5" x2="-4" y2="7.5" stroke="#142a2f" stroke-width="1.2"/>
+        <line x1="-24.5" y1="7.5" x2="-14" y2="13.8" stroke="#142a2f" stroke-width="1.2"/>
+        <line x1="-14" y1="-18" x2="-14" y2="-25" stroke="#1c5682" stroke-width="1.75"/>
+        <line x1="-14" y1="18" x2="-14" y2="25" stroke="#1c5682" stroke-width="1.75"/>
+        <text class="chem-xs c-blue" x="-14" y="-27.5" text-anchor="middle" style="font-size:8.6px;">NH<tspan dy="1.2" font-size="6.4">2</tspan></text>
+        <text class="chem-xs c-blue" x="-14" y="34" text-anchor="middle" style="font-size:8.6px;">NH<tspan dy="1.2" font-size="6.4">2</tspan></text>
+
+        <polygon points="0,-10 16,-18 32,-10 32,10 16,18 0,10" fill="#e5f4ee" stroke="#0d6a5d" stroke-width="2.1"/>
+        <text class="chem-xs c-teal" x="16" y="-21.5" text-anchor="middle" style="font-size:7.6px;">CF<tspan dy="1.2" font-size="6">2</tspan></text>
+        <text class="chem-xs c-teal" x="35" y="-7" text-anchor="start" style="font-size:7.6px;">CF<tspan dy="1.2" font-size="6">2</tspan></text>
+        <text class="chem-xs c-teal" x="35" y="13" text-anchor="start" style="font-size:7.6px;">CF<tspan dy="1.2" font-size="6">2</tspan></text>
+        <text class="chem-xs c-teal" x="16" y="29" text-anchor="middle" style="font-size:7.6px;">CF<tspan dy="1.2" font-size="6">2</tspan></text>
+        <text class="lbl-t" x="30" y="42" text-anchor="middle" style="font-size:9.2px;">4a（2006 年）</text>
+      </g>
+
+      <text class="lbl-t" x="256" y="51" text-anchor="middle" style="font-size:9px;">两步均用 Na₂S₂O₄ / NaHCO₃ · ¹⁹F NMR：3a 四组各 2F → 4a 两组各 4F</text>
+    </g>
+    </a>
+
+    <!-- STEREO HCFC-123 (CF3-CHCl2): explicitly different systems (NO shared SET claim!) -->
+    <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/single-electron-transfer/selectivity.html#a07-hcfc123-coupling" target="_top" aria-label="前往 HCFC-123 选择性转化专题">
+    <g transform="translate(46, 165)" aria-label="HCFC-123不同体系选择性断氯">
+      <line x1="-22" y1="0" x2="0" y2="0" stroke="#0d6a5d" stroke-width="2"/>
+      <line x1="0" y1="0" x2="0" y2="-18" stroke="#506970" stroke-width="1.7"/>
+      <polygon points="0.0,0.0 16.3,14.5 19.7,9.5" fill="#b83227"/>
+      <line x1="4.5" y1="-1.8" x2="3.9" y2="-2.9" stroke="#b83227" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="9.0" y1="-3.5" x2="7.7" y2="-5.8" stroke="#b83227" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="13.5" y1="-5.3" x2="11.6" y2="-8.7" stroke="#b83227" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="18.0" y1="-7.0" x2="15.5" y2="-11.6" stroke="#b83227" stroke-width="1.35" stroke-linecap="round"/>
+      <text class="chem-xs c-teal" x="-25" y="3.5" text-anchor="end">F<tspan dy="1.4" font-size="6.8">3</tspan><tspan dy="-1.4">C</tspan></text>
+      <text class="chem-xs" x="0" y="-21" text-anchor="middle" style="font-size:8.8px;">H</text>
+      <text class="chem-xs c-red" x="21" y="-8" text-anchor="start">Cl</text>
+      <text class="chem-xs c-red" x="21" y="17" text-anchor="start">Cl</text>
+
+      <line x1="50" y1="-16" x2="50" y2="18" stroke="#c3d6db" stroke-width="1.4"/>
+      <text class="lbl-b" x="62" y="-5" style="font-size:10.4px;">HCFC-123 · 不同体系：</text>
+      <text class="lbl-t" x="186" y="-5" style="font-size:10.3px;">2012 年 C–O / C–S（留一氯）</text>
+      <text class="lbl-n" x="62" y="13" style="font-size:10.3px;">2015 年 C–C、2016 年 C–P（脱两氯，各自独立体系）</text>
+    </g>
+    </a>
+  </g>
+
+
+  <!-- 05: Refrigerants (CRITICAL FIX: Byproduct dashed arrow starts at C2F4/ICl/KF step, clears text cleanly!) -->
+  <path d="M 624,522 Q 496,600 528,872" fill="none" stroke="#b36518" stroke-width="1.6" stroke-dasharray="4.5 3" marker-end="url(#a-gold)"/>
+  <text class="note" x="530" y="746" text-anchor="start" style="fill:#9c5510; font-size:9.6px;">制四碳醚工序</text>
+  <text class="note" x="530" y="760" text-anchor="start" style="fill:#9c5510; font-size:9.6px;">二碳含碘副产</text>
+
+  <line x1="528" y1="832" x2="1142" y2="832" stroke="#e8f0ed" stroke-width="1"/>
+
+  <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/refrigerants/index.html" target="_top" aria-label="前往制冷剂与配套技术专题">
+  <g id="pano-a05" transform="translate(534, 882)" aria-label="05 制冷剂F-115、F-502与HFC-134a">
+    <!-- Branch A: 1978 Collective Authorship F-115 + F-502 blending -->
+    <g transform="translate(36, 0)">
+      <line x1="-22" y1="6" x2="0" y2="-6" stroke="#a65b12" stroke-width="1.9"/>
+      <line x1="0" y1="-6" x2="28" y2="6" stroke="#142a2f" stroke-width="2"/>
+      <line x1="28" y1="6" x2="48" y2="-6" stroke="#6d32a8" stroke-width="2"/>
+      <polygon points="0.0,-6.0 -7.0,-23.1 -11.0,-20.9" fill="#0d6a5d"/>
+      <line x1="3.0" y1="-9.4" x2="2.1" y2="-10.0" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="6.0" y1="-12.8" x2="4.2" y2="-14.0" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="9.0" y1="-16.3" x2="6.4" y2="-18.1" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="12.0" y1="-19.7" x2="8.5" y2="-22.1" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <polygon points="28.0,6.0 16.0,20.8 20.0,23.2" fill="#0d6a5d"/>
+      <line x1="29.9" y1="10.0" x2="30.8" y2="9.4" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="31.7" y1="14.0" x2="33.6" y2="12.9" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="33.6" y1="18.0" x2="36.3" y2="16.3" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="35.5" y1="22.0" x2="39.1" y2="19.7" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <text class="chem-xs c-gold" x="-24" y="10" text-anchor="end">Cl</text>
+      <text class="chem-xs c-teal" x="-11" y="-24" text-anchor="middle" style="font-size:8.2px;">F</text>
+      <text class="chem-xs c-teal" x="13" y="-24" text-anchor="middle" style="font-size:8.2px;">F</text>
+      <text class="chem-xs c-teal" x="16" y="32" text-anchor="middle" style="font-size:8.2px;">F</text>
+      <text class="chem-xs c-teal" x="40" y="32" text-anchor="middle" style="font-size:8.2px;">F</text>
+      <text class="chem-sm c-violet" x="51" y="-3" text-anchor="start">I</text>
+
+      <line x1="70" y1="0" x2="124" y2="0" stroke="#1c5682" stroke-width="2" marker-end="url(#a-navy)"/>
+      <text class="cond" x="97" y="-8" text-anchor="middle" style="font-size:9.3px;">1978 年氟化</text>
+
+      <g transform="translate(166, 0)">
+        <line x1="-18" y1="6" x2="6" y2="-6" stroke="#0d6a5d" stroke-width="2"/>
+        <line x1="6" y1="-6" x2="28" y2="6" stroke="#a65b12" stroke-width="2"/>
+        <polygon points="6.0,-6.0 -2.0,-23.2 -6.0,-20.8" fill="#0d6a5d"/>
+        <line x1="8.8" y1="-9.4" x2="7.9" y2="-10.0" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="11.6" y1="-12.9" x2="9.7" y2="-14.0" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="14.3" y1="-16.3" x2="11.6" y2="-18.0" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="17.1" y1="-19.7" x2="13.5" y2="-22.0" stroke="#0d6a5d" stroke-width="1.35" stroke-linecap="round"/>
+        <text class="chem-xs c-teal" x="-20" y="10" text-anchor="end">F<tspan dy="1.4" font-size="6.8">3</tspan><tspan dy="-1.4">C</tspan></text>
+        <text class="chem-xs c-teal" x="-6" y="-24" text-anchor="middle" style="font-size:8.2px;">F</text>
+        <text class="chem-xs c-teal" x="18" y="-24" text-anchor="middle" style="font-size:8.2px;">F</text>
+        <text class="chem-xs c-gold" x="31" y="10" text-anchor="start">Cl</text>
+        <text class="lbl-t" x="56" y="4">F-115</text>
+        <text class="note" x="8" y="34" text-anchor="middle" style="font-size:9.4px;">致冷剂小组 · 另与 F-22 配制 F-502</text>
+      </g>
+    </g>
+
+    <line x1="330" y1="-34" x2="330" y2="38" stroke="#c3d6db" stroke-width="1.3"/>
+
+    <!-- Branch B: Independent parallel HFC-134a -->
+    <g transform="translate(384, 0)">
+      <line x1="-18" y1="6" x2="6" y2="-6" stroke="#0d6a5d" stroke-width="2"/>
+      <line x1="6" y1="-6" x2="28" y2="6" stroke="#b83227" stroke-width="2"/>
+      <polygon points="6.0,-6.0 -2.0,-23.2 -6.0,-20.8" fill="#506970"/>
+      <line x1="8.8" y1="-9.4" x2="7.9" y2="-10.0" stroke="#506970" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="11.6" y1="-12.9" x2="9.7" y2="-14.0" stroke="#506970" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="14.3" y1="-16.3" x2="11.6" y2="-18.0" stroke="#506970" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="17.1" y1="-19.7" x2="13.5" y2="-22.0" stroke="#506970" stroke-width="1.35" stroke-linecap="round"/>
+      <text class="chem-xs c-teal" x="-20" y="10" text-anchor="end">F<tspan dy="1.4" font-size="6.8">3</tspan><tspan dy="-1.4">C</tspan></text>
+      <text class="chem-xs" x="-6" y="-24" text-anchor="middle" style="font-size:8.2px;">H</text>
+      <text class="chem-xs" x="18" y="-24" text-anchor="middle" style="font-size:8.2px;">H</text>
+      <text class="chem-xs c-red" x="31" y="10" text-anchor="start">Cl</text>
+
+      <line x1="56" y1="0" x2="116" y2="0" stroke="#1c5682" stroke-width="2" marker-end="url(#a-navy)"/>
+      <text class="cond" x="86" y="-8" text-anchor="middle" style="font-size:9.5px;">液相催化</text>
+
+      <g transform="translate(158, 0)">
+        <line x1="-18" y1="6" x2="6" y2="-6" stroke="#0d6a5d" stroke-width="2"/>
+        <line x1="6" y1="-6" x2="28" y2="6" stroke="#0d6a5d" stroke-width="2.2"/>
+        <polygon points="6.0,-6.0 -2.0,-23.2 -6.0,-20.8" fill="#506970"/>
+        <line x1="8.8" y1="-9.4" x2="7.9" y2="-10.0" stroke="#506970" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="11.6" y1="-12.9" x2="9.7" y2="-14.0" stroke="#506970" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="14.3" y1="-16.3" x2="11.6" y2="-18.0" stroke="#506970" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="17.1" y1="-19.7" x2="13.5" y2="-22.0" stroke="#506970" stroke-width="1.35" stroke-linecap="round"/>
+        <text class="chem-xs c-teal" x="-20" y="10" text-anchor="end">F<tspan dy="1.4" font-size="6.8">3</tspan><tspan dy="-1.4">C</tspan></text>
+        <text class="chem-xs" x="-6" y="-24" text-anchor="middle" style="font-size:8.2px;">H</text>
+        <text class="chem-xs" x="18" y="-24" text-anchor="middle" style="font-size:8.2px;">H</text>
+        <text class="chem-sm c-gold" x="31" y="10" text-anchor="start">F</text>
+        <text class="lbl-t" x="50" y="4">HFC-134a</text>
+        <text class="note" x="18" y="34" text-anchor="middle" style="font-size:9.4px;">液相连续中试 · 配套冷冻机油</text>
+      </g>
+    </g>
+  </g>
+  </a>
+
+
+  <!-- =========================================================================
+       CLEAN CROSS-RESEARCH DASHED ARROWS (STRICTLY BOUNDED!)
+       ========================================================================= -->
+
+  <!-- 1. MFSDA -> 2005 Cu7 = 2007 Cu1 (Explicitly Pd-catalyzed, NOT CuI!) -->
+  <path d="M 838,341 V 336 Q 838,330 848,330 H 1254" fill="none" stroke="#b36518" stroke-width="1.9" stroke-dasharray="5 3" marker-end="url(#a-gold)"/>
+  <rect x="1020" y="319" width="218" height="21" rx="10.5" fill="#fffaf0" stroke="#e4cca6" stroke-width="0.9"/>
+  <text class="lbl-g" x="1129" y="333" text-anchor="middle" style="font-size:9.5px;">2005 年 Pd 催化 · 四处 β-Br 换为 CF₃</text>
+
+  <!-- 2. 4-C Ether Sulfonyl Fluoride -> Fluorinated Porphyrin Periphery Band (shifted to x=864 per Codex to clear "断裂"!) -->
+  <path d="M 864,553 V 582 Q 864,592 876,592 H 1184 Q 1196,592 1196,604 V 684 Q 1196,694 1208,694 H 1224" fill="none" stroke="#b36518" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#a-gold)"/>
+  <rect x="968" y="581" width="204" height="21" rx="10.5" fill="#fffaf0" stroke="#e4cca6" stroke-width="0.9"/>
+  <text class="lbl-g" x="1070" y="595" text-anchor="middle" style="font-size:9.7px;">共用中间体 → 2004 年双卟啉桥联</text>
+
+  <!-- 3. SET RF* -> Fluorinated Porphyrin Periphery Band -->
+  <path d="M 1186,678 H 1206" fill="none" stroke="#fcfefd" stroke-width="6"/>
+  <path d="M 1024,659 H 1166 Q 1178,659 1178,669 V 670 Q 1178,678 1190,678 H 1224" fill="none" stroke="#0d6a5d" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#a-teal)"/>
+  <text class="lbl-t" x="1100" y="652" text-anchor="middle" style="font-size:9.7px;">2003 年直接 β-氟烷基化</text>
+
+  <!-- 4. 2005 Porphyrin side-chain cyclization -> 2006 4a -->
+  <path d="M 1224,708 Q 1188,718 1152,726" fill="none" stroke="#5e7880" stroke-width="1.45" stroke-dasharray="4 3" marker-end="url(#a-slate)"/>
+  <text class="note" x="1192" y="742" text-anchor="middle" style="font-size:9.1px; fill:#4d6770;">2005 年卟啉</text>
+  <text class="note" x="1192" y="754" text-anchor="middle" style="font-size:9.1px; fill:#4d6770;">关环启发</text>
+
+
+  <!-- =========================================================================
+       COLUMN 3: MACROCYCLE ELECTRONIC BIFURCATION & AUTHENTIC S6 Pyne1
+       ========================================================================= -->
+  <g id="pano-a08" transform="translate(1426, 324)" aria-label="08 氟烷基卟啉与大环重构">
+    <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/fluoroporphyrins/isophlorin.html" target="_top" aria-label="前往 2007 年 20π 非芳香异卟啉与晶体谱学证据专题">
+    <g>
+    <!-- Same Copper Porphyrin Precursor -->
+    <rect x="-166" y="-4" width="332" height="28" rx="14" fill="#fffaf0" stroke="#dfb984" stroke-width="1.3"/>
+    <text class="lbl-b" x="0" y="14" text-anchor="middle" style="font-size:10.9px;">2005 年 Cu7 ＝ 2007 年 Cu1（同一四-CF₃ 铜卟啉）</text>
+
+    <!-- Left Fork: Acid demetalation -> READABLE 18pi TWO-NH AROMATIC FREE-BASE STRUCTURE! -->
+    <path d="M -92,24 Q -120,38 -120,66" fill="none" stroke="#1c5682" stroke-width="2" marker-end="url(#a-navy)"/>
+    <text class="cond" x="-120" y="45" text-anchor="end" style="fill:#1c5682; font-size:10px;">酸脱铜</text>
+
+    <!-- 18pi TWO-NH AROMATIC FREE BASE (11 valence-verified double bonds, 2 NH + 2 N!) -->
+    <g transform="translate(-120, 140) scale(0.60)" aria-label="18pi二N-H芳香游离碱骨架结构">
+      <circle cx="0" cy="0" r="80" fill="#f6fafc" stroke="#c3d9e6" stroke-width="1.6"/>
+      <g stroke="#294c46" stroke-width="1.9" stroke-linecap="round">
+        <line x1="-18" y1="-38" x2="-6" y2="-28"/><line x1="18" y1="-38" x2="6" y2="-28"/>
+        <line x1="-18" y1="38" x2="-6" y2="28"/><line x1="18" y1="38" x2="6" y2="28"/>
+        <line x1="-42" y1="-17" x2="-30" y2="-7"/><line x1="-42" y1="17" x2="-30" y2="7"/>
+        <line x1="42" y1="-17" x2="30" y2="-7"/><line x1="42" y1="17" x2="30" y2="7"/>
+      </g>
+      <g stroke="#294c46" stroke-width="1.8" stroke-linecap="round">
+        <line x1="-37" y1="-33" x2="-47" y2="-44"/><line x1="37" y1="-33" x2="47" y2="-44"/>
+        <line x1="-37" y1="33" x2="-47" y2="44"/><line x1="37" y1="33" x2="47" y2="44"/>
+      </g>
+      <g stroke="#b36518" stroke-width="2.2" stroke-linecap="round">
+        <line x1="-62" y1="-11" x2="-74" y2="-17"/><line x1="-62" y1="11" x2="-74" y2="17"/>
+        <line x1="62" y1="-11" x2="74" y2="-17"/><line x1="62" y1="11" x2="74" y2="17"/>
+      </g>
+      <polygon points="-11,-58 11,-58 18,-38 37,-33 42,-17 62,-11 62,11 42,17 37,33 18,38 11,58 -11,58 -18,38 -37,33 -42,17 -62,11 -62,-11 -42,-17 -37,-33 -18,-38" fill="none" stroke="#142a2f" stroke-width="2.4" stroke-linejoin="round"/>
+      <!-- EXACT 11 DOUBLE BONDS OF 18pi FREE-BASE PORPHYRIN (all 24 core atoms valence-verified!) -->
+      <g stroke="#1c5682" stroke-width="2.2" stroke-linecap="round">
+        <line x1="-13.6" y1="-39.5" x2="-8.2" y2="-53.5"/>
+        <line x1="8.2" y1="-53.5" x2="13.6" y2="-39.5"/>
+        <line x1="33.5" y1="-29.5" x2="37.8" y2="-16.5"/>
+        <line x1="56.6" y1="-9" x2="56.6" y2="9"/>
+        <line x1="30.5" y1="10.0" x2="40.2" y2="17.2"/>
+        <line x1="34.2" y1="28.8" x2="19.5" y2="32.6"/>
+        <line x1="-8.5" y1="53.0" x2="8.5" y2="53.0"/>
+        <line x1="-19.5" y1="32.6" x2="-34.2" y2="28.8"/>
+        <line x1="-40.2" y1="17.2" x2="-30.5" y2="10.0"/>
+        <line x1="-56.6" y1="9" x2="-56.6" y2="-9"/>
+        <line x1="-37.8" y1="-16.5" x2="-33.5" y2="-29.5"/>
+      </g>
+      <text class="chem-xl c-blue" x="0" y="-12" text-anchor="middle">NH</text>
+      <text class="chem-xl c-blue" x="0" y="25" text-anchor="middle">NH</text>
+      <text class="chem-xl c-blue" x="-24" y="5" text-anchor="middle">N</text>
+      <text class="chem-xl c-blue" x="24" y="5" text-anchor="middle">N</text>
+      <text class="chem-sm" x="-50" y="-46" text-anchor="end">Ph</text>
+      <text class="chem-sm" x="50" y="-46" text-anchor="start">Ph</text>
+      <text class="chem-sm" x="-50" y="55" text-anchor="end">Ph</text>
+      <text class="chem-sm" x="50" y="55" text-anchor="start">Ph</text>
+      <text class="chem-sm c-gold" x="-77" y="-13" text-anchor="end">F<tspan dy="1.8" font-size="7.6">3</tspan><tspan dy="-1.8">C</tspan></text>
+      <text class="chem-sm c-gold" x="-77" y="22" text-anchor="end">F<tspan dy="1.8" font-size="7.6">3</tspan><tspan dy="-1.8">C</tspan></text>
+      <text class="chem-sm c-gold" x="77" y="-13" text-anchor="start">CF<tspan dy="1.8" font-size="7.6">3</tspan></text>
+      <text class="chem-sm c-gold" x="77" y="22" text-anchor="start">CF<tspan dy="1.8" font-size="7.6">3</tspan></text>
+    </g>
+    <text class="lbl-n" x="-120" y="210" text-anchor="middle" style="font-size:10.3px;">18π 二 N–H 芳香游离碱</text>
+    <text class="note" x="-120" y="226" text-anchor="middle" style="font-size:9.6px;">CDCl₃ 内 NH δ −1.33</text>
+
+    <!-- Right Fork: Activated Zn/DMSO -> HERO 20pi Nonaromatic Isophlorin 2! -->
+    <path d="M 64,24 Q 72,56 64,90" fill="none" stroke="#0d6a5d" stroke-width="2.3" marker-end="url(#a-teal)"/>
+    <text class="cond" x="80" y="52" text-anchor="start">活化 Zn / DMSO</text>
+    <text class="lbl-t" x="80" y="68" text-anchor="start" style="font-size:10.2px;">还原脱铜（82%）</text>
+
+    <!-- HERO 20pi NONAROMATIC ISOPHLORIN 2 (10 X-ray CIF-verified double bonds, 4 NH!) -->
+    <g transform="translate(64, 184) scale(1.02)" aria-label="2007 年 JACS 20pi 非芳香异卟啉 2 结构">
+      <circle cx="0" cy="0" r="78" fill="#ffffff" stroke="#d9eae3" stroke-width="1.15"/>
+      <g stroke="#294c46" stroke-width="1.65" stroke-linecap="round">
+        <line x1="-18" y1="-38" x2="-6" y2="-28"/><line x1="18" y1="-38" x2="6" y2="-28"/>
+        <line x1="-18" y1="38" x2="-6" y2="28"/><line x1="18" y1="38" x2="6" y2="28"/>
+        <line x1="-42" y1="-17" x2="-30" y2="-7"/><line x1="-42" y1="17" x2="-30" y2="7"/>
+        <line x1="42" y1="-17" x2="30" y2="-7"/><line x1="42" y1="17" x2="30" y2="7"/>
+      </g>
+      <g stroke="#294c46" stroke-width="1.6" stroke-linecap="round">
+        <line x1="-37" y1="-33" x2="-47" y2="-44"/><line x1="37" y1="-33" x2="47" y2="-44"/>
+        <line x1="-37" y1="33" x2="-47" y2="44"/><line x1="37" y1="33" x2="47" y2="44"/>
+      </g>
+      <g stroke="#b36518" stroke-width="2" stroke-linecap="round">
+        <line x1="-62" y1="-11" x2="-74" y2="-17"/><line x1="-62" y1="11" x2="-74" y2="17"/>
+        <line x1="62" y1="-11" x2="74" y2="-17"/><line x1="62" y1="11" x2="74" y2="17"/>
+      </g>
+      <polygon points="-11,-58 11,-58 18,-38 37,-33 42,-17 62,-11 62,11 42,17 37,33 18,38 11,58 -11,58 -18,38 -37,33 -42,17 -62,11 -62,-11 -42,-17 -37,-33 -18,-38" fill="none" stroke="#142a2f" stroke-width="2.2" stroke-linejoin="round"/>
+      <g stroke="#0d6a5d" stroke-width="2" stroke-linecap="round">
+        <line x1="-34.2" y1="-28.8" x2="-19.5" y2="-32.6"/>
+        <line x1="-8.5" y1="-53.3" x2="8.5" y2="-53.3"/>
+        <line x1="19.5" y1="-32.6" x2="34.2" y2="-28.8"/>
+        <line x1="44.0" y1="-12.5" x2="57.8" y2="-8.3"/>
+        <line x1="44.0" y1="12.5" x2="57.8" y2="8.3"/>
+        <line x1="34.2" y1="28.8" x2="19.5" y2="32.6"/>
+        <line x1="-8.5" y1="53.3" x2="8.5" y2="53.3"/>
+        <line x1="-19.5" y1="32.6" x2="-34.2" y2="28.8"/>
+        <line x1="-44.0" y1="12.5" x2="-57.8" y2="8.3"/>
+        <line x1="-44.0" y1="-12.5" x2="-57.8" y2="-8.3"/>
+      </g>
+      <text class="chem-sm c-teal" x="0" y="-14" text-anchor="middle">NH</text>
+      <text class="chem-sm c-teal" x="0" y="23" text-anchor="middle">NH</text>
+      <text class="chem-xs c-teal" x="-22" y="4" text-anchor="middle">NH</text>
+      <text class="chem-xs c-teal" x="22" y="4" text-anchor="middle">HN</text>
+      <text class="chem-xs" x="-50" y="-46" text-anchor="end">Ph</text>
+      <text class="chem-xs" x="50" y="-46" text-anchor="start">Ph</text>
+      <text class="chem-xs" x="-50" y="53" text-anchor="end">Ph</text>
+      <text class="chem-xs" x="50" y="53" text-anchor="start">Ph</text>
+      <text class="chem-xs c-gold" x="-77" y="-14" text-anchor="end">F<tspan dy="1.8" font-size="6.8">3</tspan><tspan dy="-1.8">C</tspan></text>
+      <text class="chem-xs c-gold" x="-77" y="21" text-anchor="end">F<tspan dy="1.8" font-size="6.8">3</tspan><tspan dy="-1.8">C</tspan></text>
+      <text class="chem-xs c-gold" x="77" y="-14" text-anchor="start">CF<tspan dy="1.8" font-size="6.8">3</tspan></text>
+      <text class="chem-xs c-gold" x="77" y="21" text-anchor="start">CF<tspan dy="1.8" font-size="6.8">3</tspan></text>
+    </g>
+
+    <text class="lbl-t" x="0" y="296" text-anchor="middle" style="font-size:10.6px;">2007 年　分离并表征四 N–H 中性 20π 非芳香异卟啉 2（回应 Woodward 设想）</text>
+    <text class="note" x="0" y="312" text-anchor="middle" style="font-size:9.3px;">鞍形单晶 · β-C 平均绝对离面距离 1.36 Å · CDCl₃ 中 NH δ 8.40、9.87</text>
+    <text class="note" x="0" y="326" text-anchor="middle" style="font-size:9px; fill:#526e75;">（以上谱学与单晶结构证据共同支持非芳香性）</text>
+    </g>
+    </a>
+
+    <!-- DEDICATED FLUORINATED PERIPHERY BAND -->
+    <a class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/fluoroporphyrins/index.html#fluoroalkylporphyrins" target="_top" aria-label="前往氟烷基卟啉外围修饰与侧链关环专题">
+    <g>
+    <rect x="-194" y="338" width="392" height="44" rx="10" fill="#f5faf7" stroke="#cde2d9" stroke-width="1"/>
+    <text class="lbl-b" x="-182" y="356" style="font-size:10.6px;">外围氟烷基修饰与侧链关环</text>
+    <text class="note" x="-182" y="373" style="font-size:9.3px;">2003 年 β-氟烷基化 · 2004 年双卟啉 · 2005 年侧链关环 · 2014 年 Co 催化</text>
+    </g>
+    </a>
+
+    <!-- INDEPENDENT 2022 Pyne1 REDRAWN EXACTLY TO 2022 Org. Lett. Fig. 2 & SI S6 SMILES! -->
+    <line x1="-194" y1="398" x2="198" y2="398" stroke="#e4eeeb" stroke-width="1"/>
+    <a class="svg-link" href="https://sioc.cas.cn/xiaogroup/publications/thesis/2022/202407/P020240725607972054645.pdf#page=2" target="_blank" rel="noopener noreferrer" aria-label="查看 2022 年 Org. Lett. Pyne1 原刊（Scheme 1 与 Fig. 2）">
+    <g>
+    <text class="lbl-g" x="-192" y="420" style="font-size:10.8px;">2022 年　Ag(III) 氮错位卟啉的吡咯开环</text>
+
+    <!-- AUTHENTIC S6 Pyne1:
+         Left pyrrole = N-Me (inward Me!), beta=beta, NW & SW meso C=C;
+         Bottom pyrrole = imine N (=left alpha!), beta=beta, SE meso C=C;
+         Right pyrrole = NH, two alpha=beta double bonds;
+         Top = C13≡C14 + C_NE=C_amide + SINGLE STRAIGHT BOND directly to N(CH3)-C(=O)H! -->
+    <g transform="translate(-44, 520) scale(0.86)" aria-label="2022 年 Pyne1 按原刊 S6 精确重画：左侧 N-Me，下方亚胺 N，右侧 NH，顶部嵌环 C13≡C14">
+      <polyline fill="none" stroke="#142a2f" stroke-width="2" stroke-linejoin="round"
+        points="-26,-38 -46,-32 -52,-16 -72,-10 -72,10 -52,16 -46,34 -20,38 -12,58 12,58 20,38 46,34 52,16 72,10 72,-10 52,-16 50,-28 40,-38 26,-38"/>
+      <!-- Internal pyrrole C-N single bonds -->
+      <g stroke="#294c46" stroke-width="1.7">
+        <line x1="-52" y1="-16" x2="-38" y2="-6"/><line x1="-52" y1="16" x2="-38" y2="6"/>
+        <line x1="52" y1="-16" x2="38" y2="-6"/><line x1="52" y1="16" x2="38" y2="6"/>
+        <line x1="-20" y1="38" x2="-7" y2="27"/><line x1="20" y1="38" x2="7" y2="27"/>
+      </g>
+      <!-- EXACT 9 DOUBLE BONDS MATCHING RDKit-VERIFIED S6 SMILES! -->
+      <g stroke="#142a2f" stroke-width="1.65" stroke-linecap="round">
+        <!-- 1. Left pyrrole outer beta=beta -->
+        <line x1="-67" y1="-8" x2="-67" y2="8"/>
+        <!-- 2. NW meso = Left top alpha -->
+        <line x1="-47.2" y1="-15.8" x2="-42.4" y2="-29.4"/>
+        <!-- 3. SW meso = Left bottom alpha -->
+        <line x1="-47.2" y1="15.8" x2="-42.4" y2="30.6"/>
+        <!-- 4. Bottom pyrrole outer beta=beta -->
+        <line x1="-9.5" y1="53" x2="9.5" y2="53"/>
+        <!-- 5. Bottom pyrrole left alpha = imine N! -->
+        <line x1="-17.5" y1="31.5" x2="-6.5" y2="22.3"/>
+        <!-- 6. SE meso = Bottom right alpha -->
+        <line x1="22.0" y1="33.4" x2="43.2" y2="29.5"/>
+        <!-- 7. Right pyrrole (NH): bottom alpha = bottom beta -->
+        <line x1="53.6" y1="11.0" x2="68.5" y2="6.5"/>
+        <!-- 8. Right pyrrole (NH): top alpha = top beta -->
+        <line x1="53.6" y1="-11.0" x2="68.5" y2="-6.5"/>
+        <!-- 9. NE meso = C_amide -->
+        <line x1="38.2" y1="-34.2" x2="46.2" y2="-26.2"/>
+      </g>
+
+      <!-- 4 meso-Ph groups -->
+      <g stroke="#a65b12" stroke-width="1.5">
+        <line x1="-46" y1="-32" x2="-58" y2="-42"/>
+        <line x1="50" y1="-28" x2="65" y2="-28"/>
+        <line x1="-46" y1="34" x2="-58" y2="44"/>
+        <line x1="46" y1="34" x2="58" y2="44"/>
+      </g>
+      <text class="chem-xs c-gold" x="-61" y="-44" text-anchor="end">Ph</text>
+      <text class="chem-xs c-gold" x="68" y="-24" text-anchor="start">Ph</text>
+      <text class="chem-xs c-gold" x="-61" y="53" text-anchor="end">Ph</text>
+      <text class="chem-xs c-gold" x="61" y="53" text-anchor="start">Ph</text>
+
+      <!-- Highlighted Embedded Triple Bond C13≡C14 -->
+      <rect x="-31" y="-50" width="62" height="24" rx="6" fill="#eaf4ef" stroke="#0d6a5d" stroke-width="1.2" stroke-dasharray="3 2"/>
+      <g stroke="#0d6a5d" stroke-width="2.3" stroke-linecap="round">
+        <line x1="-22" y1="-43" x2="22" y2="-43"/>
+        <line x1="-26" y1="-38" x2="26" y2="-38"/>
+        <line x1="-22" y1="-33" x2="22" y2="-33"/>
+      </g>
+      <circle cx="-26" cy="-38" r="3" fill="#0d6a5d"/>
+      <circle cx="26" cy="-38" r="3" fill="#0d6a5d"/>
+
+      <!-- SINGLE STRAIGHT BOND directly from C_amide(40,-38) to N(CH3)-C(=O)H (ZERO extra bend!) -->
+      <line x1="40" y1="-38" x2="64" y2="-52" stroke="#a65b12" stroke-width="2.1"/>
+      <text class="chem-xs c-gold" x="67" y="-49" text-anchor="start">N(CH₃)–C(=O)H</text>
+
+      <!-- EXACT S6 NITROGEN POSITIONS: Left = N-Me (inward Me!), Bottom = imine N, Right = NH! -->
+      <text class="chem-xs c-teal" x="-33" y="4" text-anchor="middle">N</text>
+      <line x1="-25" y1="0" x2="-13" y2="0" stroke="#0d6a5d" stroke-width="2"/>
+      <text class="chem-xs c-teal" x="-10" y="3.5" text-anchor="start">Me</text>
+      <text class="chem-xs" x="0" y="27" text-anchor="middle">N</text>
+      <text class="chem-xs" x="33" y="4" text-anchor="middle">NH</text>
+    </g>
+
+    <!-- Exact Codex-vetted Pyne1 callout (deleted "另含 Ni/Ag 内外成键"!) -->
+    <text class="lbl-t" x="52" y="512">Pyne1 · 18π 大环保留</text>
+    <text class="cond" x="52" y="530" style="fill:#0d6a5d;">C13≡C14  1.221(3) Å</text>
+    <text class="note" x="52" y="548">CCDC 834814</text>
+    <text class="note" x="52" y="565">产物无氟、无银（合作成果）</text>
+    </g>
+    </a>
+  </g>
+
+  <!-- Minimal Boundary Footnote -->
+  <text class="foot" x="34" y="964">点击各分子或反应模块可直达对应专题或原刊定位；实线示实验净转化，虚线文字说明研究联系。</text>
+  <text class="foot" x="1646" y="964" text-anchor="end">陈庆云院士科研成就与学术传承平台 · 有机氟化学全景图（V8 审校定稿版）</text>
+</svg>
