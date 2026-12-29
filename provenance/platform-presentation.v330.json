@@ -1,0 +1,84 @@
+{
+  "schema_version": "330.0",
+  "presentation_id": "PLATFORM-FLUOROKETONE-TABLE-20261229-v330",
+  "publication_kind": "fluoroketone_table",
+  "previous_presentation_commit": "3f0d2071b64649b38fe59cc5a453ae7b0f00c922",
+  "changed_html_paths": [
+    "topics/early-fluoroketones/materials.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v329.json",
+    "sha256": "a4b47e9f50adc00e5a55abbf8f623d54a9187f719c3668219ead0298ddbdcd93",
+    "presentation_id": "PLATFORM-FLUOROKETONE-EVIDENCE-20261229-v329"
+  },
+  "change_reason": "沿用专题的统一横滑提示，前置气体分离膜的实测数据，保留编号及配方对应关系。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/topics/early-fluoroketones/materials.html",
+      "old_sha256": "f79f7ff281b4a365323ef9ff5ca09b4e20f97dc0493d8ba534e9caeba8cb9933",
+      "old_bytes": 18151,
+      "new_sha256": "c5a14040f9ea3669eac1ca9127476309abef15951b6bc9338f1f429bc0ff5853",
+      "new_bytes": 18068,
+      "edits": [
+        {
+          "old_offset": 11827,
+          "replacement": 0
+        },
+        {
+          "old_offset": 12004,
+          "replacement": 1
+        },
+        {
+          "old_offset": 12233,
+          "replacement": 2
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "8a75dc83289ec70588d59bdbe1bad7b67c3df0cb619aa2841d1e4ecd3a119949",
+      "old_bytes": 47507,
+      "new_sha256": "3acf9cce42c4216ad828a8e0969c34ceb9d035ef91b70bea3c0e69fd573b0215",
+      "new_bytes": 47641,
+      "edits": [
+        {
+          "old_offset": 17907,
+          "replacement": 3
+        },
+        {
+          "old_offset": 42445,
+          "replacement": 4
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "<p class=\"a01-scroll-hint\">左右滑动查看渗透系数和理想选择性。</p>\n",
+      "new": ""
+    },
+    {
+      "old": "<thead><tr><th scope=\"col\">膜编号</th><th scope=\"col\">共反应物</th><th scope=\"col\">二酚</th><th scope=\"col\">CO₂ 渗透系数<br>（Barrer）</th><th scope=\"col\">CO₂/CH₄<br>理想选择性</th></tr></thead>\n",
+      "new": "<thead><tr><th scope=\"col\">膜编号</th><th scope=\"col\">CO₂ 渗透系数<br>（Barrer）</th><th scope=\"col\">CO₂/CH₄<br>理想选择性</th><th scope=\"col\">二酚</th><th scope=\"col\">共反应物</th></tr></thead>\n"
+    },
+    {
+      "old": "<tr><th scope=\"row\">2bA</th><td>N-丙基靛红</td><td>4,4′-联苯二酚</td><td>2.02</td><td>16</td></tr>\n<tr><th scope=\"row\">2bB</th><td>N-丙基靛红</td><td>双酚 AF</td><td>10.3</td><td>20</td></tr>\n<tr><th scope=\"row\">2aA</th><td>靛红</td><td>4,4′-联苯二酚</td><td>1.99</td><td>22</td></tr>\n<tr><th scope=\"row\">2aB</th><td>靛红</td><td>双酚 AF</td><td>1.43</td><td>13</td></tr>\n",
+      "new": "<tr><th scope=\"row\">2bA</th><td>2.02</td><td>16</td><td>4,4′-联苯二酚</td><td>N-丙基靛红</td></tr>\n<tr><th scope=\"row\">2bB</th><td>10.3</td><td>20</td><td>双酚 AF</td><td>N-丙基靛红</td></tr>\n<tr><th scope=\"row\">2aA</th><td>1.99</td><td>22</td><td>4,4′-联苯二酚</td><td>靛红</td></tr>\n<tr><th scope=\"row\">2aB</th><td>1.43</td><td>13</td><td>双酚 AF</td><td>靛红</td></tr>\n"
+    },
+    {
+      "old": "",
+      "new": "import fluoroketone_table_publication as fluoroketone_table\n"
+    },
+    {
+      "old": "                 (fluoroketone_evidence, fluoroketone_evidence.V328_ADDITIONS))\n",
+      "new": "                 (fluoroketone_evidence, fluoroketone_evidence.V328_ADDITIONS),\n                 (fluoroketone_table, fluoroketone_table.V329_ADDITIONS))\n"
+    }
+  ]
+}
