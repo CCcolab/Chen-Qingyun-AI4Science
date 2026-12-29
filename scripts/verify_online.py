@@ -12,7 +12,7 @@ from urllib.parse import quote, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 from a01_publication_contract import (PROGRESS_PATH, PROGRESS_V2_PATH, CURRENT_PATH,
-    TOPIC_PATH, AI_RESEARCH_ROUTE, AI_RESEARCH_CONTENT, AI_RESEARCH_DOCUMENT, AI_RESEARCH_RENDERER,
+    AI_RESEARCH_ROUTE, AI_RESEARCH_CONTENT, AI_RESEARCH_DOCUMENT, AI_RESEARCH_RENDERER,
     PRESENTATION_V12_PATH, current_progress_path, effective_website_entries, publication_members, read_json)
 
 
@@ -114,8 +114,10 @@ def main() -> int:
         if revision["present"]:
             from check_site import Page
             progress = read_json(ROOT / current_progress_path(ROOT))
-            online_topic = Page(TOPIC_PATH)
-            online_topic.feed(html_bodies.get(TOPIC_PATH, b"").decode("utf-8"))
+            from render_a01_progress import progress_page
+            archive_path = progress_page(ROOT)
+            online_topic = Page(archive_path)
+            online_topic.feed(html_bodies.get(archive_path, b"").decode("utf-8"))
             online_topic.close()
             records = [json.loads(script["text"]) for script in online_topic.scripts
                        if script["attributes"].get("id") == "a01-public-progress"]

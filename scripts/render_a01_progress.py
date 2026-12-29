@@ -8,11 +8,18 @@ import hashlib
 import html
 import json
 from pathlib import Path
-from a01_publication_contract import current_progress_path
+from a01_publication_contract import TOPIC_PATH, current_progress_path
 
 ROOT = Path(__file__).resolve().parents[1]
 BEGIN = '<!-- A01_PUBLIC_PROGRESS_BEGIN -->'
 END = '<!-- A01_PUBLIC_PROGRESS_END -->'
+
+
+def progress_page(root):
+    # Earlier editions embed this same verified block in the topic overview.
+    if (root/'provenance/platform-presentation.v327.json').is_file():
+        return 'topics/early-fluoroketones/progress.html'
+    return TOPIC_PATH
 
 
 def esc(value):
@@ -102,7 +109,7 @@ def replace_block(page, block):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--data', type=Path, help='Defaults to the explicitly registered current edition')
-    parser.add_argument('--page', type=Path, default=ROOT/'site/topics/early-fluoroketones/index.html')
+    parser.add_argument('--page', type=Path, default=ROOT/'site'/progress_page(ROOT))
     parser.add_argument('--write', action='store_true')
     args = parser.parse_args()
     data_path = args.data or ROOT/current_progress_path(ROOT)

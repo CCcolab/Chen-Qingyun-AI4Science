@@ -12,7 +12,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from a01_publication_contract import (COMMIT, PROGRESS_PATH, PROGRESS_V1_SHA256,
-    PROGRESS_V2_PATH, SHA, TOPIC_PATH, digest, effective_website_entries,
+    PROGRESS_V2_PATH, SHA, digest, effective_website_entries,
     project_file, read_json)
 
 BASE = 'research/a01/oxazolone-model/cf3-tight-gradient-diagnosis-20261113-v1'
@@ -397,8 +397,8 @@ def inspect_diagnosis_progress(root: Path, *, require_page=True, allow_unlinked=
             need(isinstance(data.get(key), list) and all(isinstance(value, str) and value for value in data[key]),
                  'Public progress must separate completed, unknown and next work: '+key)
         if require_page:
-            from render_a01_progress import BEGIN, END
-            page = project_file(root, 'site/'+TOPIC_PATH).read_text('utf-8')
+            from render_a01_progress import BEGIN, END, progress_page
+            page = project_file(root, 'site/'+progress_page(root)).read_text('utf-8')
             need(page.count(BEGIN) == page.count(END) == 1, 'The topic requires one complete progress block')
             if page.count(BEGIN) == page.count(END) == 1:
                 need(page[page.index(BEGIN):page.index(END)+len(END)] == render_diagnosis_block(data, digest(path)),
