@@ -24,7 +24,7 @@
       #cr-scheme2-svg .chip-teal { fill: #e3f0eb; stroke: #c0dad0; stroke-width: .9; }
       #cr-scheme2-svg .chip-gold { fill: #f5ead9; stroke: #dfc9aa; stroke-width: .9; }
 
-      #cr-scheme2-svg .tag-text { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 10.2px; font-weight: 700; fill: #fffefa; }
+      #cr-scheme2-svg .tag-text { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.4px; font-weight: 700; fill: #fffefa; letter-spacing: -0.1px; }
       #cr-scheme2-svg .stage-title { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12.6px; font-weight: 700; fill: #135c55; }
       #cr-scheme2-svg .stage-title-gold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 12.6px; font-weight: 700; fill: #8b6236; }
       #cr-scheme2-svg .pillar-title { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13.2px; font-weight: 700; fill: #135c55; }
@@ -33,7 +33,7 @@
       #cr-scheme2-svg .item-title-gold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.2px; font-weight: 700; fill: #8b6236; }
       #cr-scheme2-svg .body-sm { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 10px; fill: #324b47; }
       #cr-scheme2-svg .body-gold { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 10px; fill: #5e4b34; }
-      #cr-scheme2-svg .chip-text-t { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.6px; font-weight: 700; fill: #135c55; }
+      #cr-scheme2-svg .chip-text-t { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 8.6px; font-weight: 700; fill: #135c55; letter-spacing: -0.15px; }
       #cr-scheme2-svg .chip-text-g { font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 9.6px; font-weight: 700; fill: #8b6236; }
       #cr-scheme2-svg .footnote { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 9.8px; fill: #556a66; }
     </style>
@@ -60,7 +60,7 @@
     <rect x="8" y="59" width="1104" height="3" fill="#aa7545"/>
   </g>
   <text class="hdr-title" x="560" y="31" text-anchor="middle">陈试剂的名称沿用与应用</text>
-  <text class="hdr-sub" x="560" y="49" text-anchor="middle">1989–2026 方法发展、两次独立复核、<tspan class="hdr-sub-gold">文献用名与合成应用</tspan></text>
+  <text class="hdr-sub" x="560" y="49" text-anchor="middle">1989–2026 年方法发展、两次独立复核、<tspan class="hdr-sub-gold">文献用名与合成应用</tspan></text>
 
   <!-- =========================================================
        TOP BAND: 4-STAGE EVOLUTION TIMELINE (1989 -> 2026)
@@ -68,56 +68,56 @@
 
   <!-- Stage 1 (1989-1998) -->
   <rect class="stage-teal" x="18" y="71" width="248" height="139" rx="9"/>
-  <rect class="tag-teal" x="28" y="80" width="74" height="19" rx="9.5"/>
-  <text class="tag-text" x="65" y="93" text-anchor="middle">1989–1998</text>
+  <rect class="tag-teal" x="28" y="80" width="76" height="19" rx="9.5"/>
+  <text class="tag-text" x="66" y="93" text-anchor="middle">1989–1998 年</text>
   <text class="stage-title" x="110" y="94">方法建立与选择性拓展</text>
   <rect class="inner-white" x="28" y="106" width="228" height="94" rx="6"/>
-  <text class="body-sm" x="36" y="124">• 1989 <tspan font-style="italic">Chem. Commun.</tspan> 报道催化用途</text>
-  <text class="body-sm" x="36" y="143">• 1991 铜粉体系 · 1994 硝基芳氯反应</text>
-  <text class="body-sm" x="36" y="162">• 1995 独著总结多种二氟卡宾前体</text>
-  <text class="body-sm" x="36" y="181">• 1998 二碘烯烃选择性与甾体修饰</text>
+  <text class="body-sm" x="36" y="124">• 1989 年 <tspan font-style="italic">Chem. Commun.</tspan> 报道催化用途</text>
+  <text class="body-sm" x="36" y="143">• 1991 年铜粉体系 · 1994 年硝基芳氯反应</text>
+  <text class="body-sm" x="36" y="162">• 1995 年独著总结多种二氟卡宾前体</text>
+  <text class="body-sm" x="36" y="181">• 1998 年二碘烯烃选择性与甾体修饰</text>
 
   <!-- Arrow 1 -> 2 -->
   <line x1="268" y1="140" x2="290" y2="140" stroke="#176e62" stroke-width="2" marker-end="url(#cr2-arrow-teal)"/>
 
   <!-- Stage 2 (2000-2010: includes 2001 Aldrich & explicit 2003 / 2010 Org. Synth.!) -->
   <rect class="stage-teal" x="296" y="71" width="248" height="139" rx="9"/>
-  <rect class="tag-teal" x="306" y="80" width="74" height="19" rx="9.5"/>
-  <text class="tag-text" x="343" y="93" text-anchor="middle">2000–2010</text>
+  <rect class="tag-teal" x="306" y="80" width="76" height="19" rx="9.5"/>
+  <text class="tag-text" x="344" y="93" text-anchor="middle">2000–2010 年</text>
   <text class="stage-title" x="388" y="94">目录收录与独立复核</text>
   <rect class="inner-white" x="306" y="106" width="228" height="94" rx="6"/>
-  <text class="body-sm" x="314" y="124">• 2001 陈庆云记述甲酯已入 Aldrich 手册多年</text>
-  <text class="body-sm" x="314" y="143">• 2003 <tspan font-style="italic">Org. Synth.</tspan> 复核硅酯制备与环丙烷化</text>
-  <text class="body-sm" x="314" y="162">• 2005 四 β-CF<tspan dy="2" font-size="7.8">3</tspan><tspan dy="-2"> 铜卟啉 · 2009 宇根山致贺</tspan></text>
-  <text class="body-sm" x="314" y="181">• 2010 <tspan font-style="italic">Org. Synth.</tspan> 复核甲酯甾体三氟甲基化</text>
+  <text class="body-sm" x="314" y="124" style="font-size:9.6px;">• 2001 年陈庆云记述甲酯已入 Aldrich 手册多年</text>
+  <text class="body-sm" x="314" y="143" style="font-size:9.6px;">• 2003 年 <tspan font-style="italic">Org. Synth.</tspan> 复核硅酯制备与环丙烷化</text>
+  <text class="body-sm" x="314" y="162" style="font-size:9.6px;">• 2005 年四 β-CF<tspan dy="2" font-size="7.8">3</tspan><tspan dy="-2"> 铜卟啉 · 2009 年宇根山致贺</tspan></text>
+  <text class="body-sm" x="314" y="181" style="font-size:9.6px;">• 2010 年 <tspan font-style="italic">Org. Synth.</tspan> 复核甲酯甾体三氟甲基化</text>
 
   <!-- Arrow 2 -> 3 -->
   <line x1="546" y1="140" x2="568" y2="140" stroke="#aa7545" stroke-width="2" marker-end="url(#cr2-arrow-gold)"/>
 
   <!-- Stage 3 (2011-2021) -->
   <rect class="stage-gold" x="574" y="71" width="248" height="139" rx="9"/>
-  <rect class="tag-gold" x="584" y="80" width="74" height="19" rx="9.5"/>
-  <text class="tag-text" x="621" y="93" text-anchor="middle">2011–2021</text>
+  <rect class="tag-gold" x="584" y="80" width="76" height="19" rx="9.5"/>
+  <text class="tag-text" x="622" y="93" text-anchor="middle">2011–2021 年</text>
   <text class="stage-title-gold" x="666" y="94">中外文献沿用名称</text>
   <rect class="inner-gold" x="584" y="106" width="228" height="94" rx="6"/>
-  <text class="body-gold" x="592" y="124">• 2015 <tspan font-style="italic">Chem. Rev.</tspan> 综述写作 Chen reagent</text>
-  <text class="body-gold" x="592" y="143">• 2016 光催化原作 · 2018 写入论文题名</text>
-  <text class="body-gold" x="592" y="162">• 2017 巴西综述上线 · 2019 列日大学综述</text>
-  <text class="body-gold" x="592" y="181">• 2020《中国化学》专题 · 2021 方法综述</text>
+  <text class="body-gold" x="592" y="124">• 2015 年 <tspan font-style="italic">Chem. Rev.</tspan> 综述写作 Chen reagent</text>
+  <text class="body-gold" x="592" y="143">• 2016 年光催化原作 · 2018 年写入论文题名</text>
+  <text class="body-gold" x="592" y="162" style="font-size:9.6px;">• 2017 年巴西综述上线 · 2019 年列日大学综述</text>
+  <text class="body-gold" x="592" y="181" style="font-size:9.6px;">• 2020 年《中国化学》专题 · 2021 年方法综述</text>
 
   <!-- Arrow 3 -> 4 -->
   <line x1="824" y1="140" x2="846" y2="140" stroke="#aa7545" stroke-width="2" marker-end="url(#cr2-arrow-gold)"/>
 
   <!-- Stage 4 (2024-2026) -->
   <rect class="stage-gold" x="852" y="71" width="250" height="139" rx="9"/>
-  <rect class="tag-gold" x="862" y="80" width="74" height="19" rx="9.5"/>
-  <text class="tag-text" x="899" y="93" text-anchor="middle">2024–2026</text>
+  <rect class="tag-gold" x="862" y="80" width="76" height="19" rx="9.5"/>
+  <text class="tag-text" x="900" y="93" text-anchor="middle">2024–2026 年</text>
   <text class="stage-title-gold" x="944" y="94">机理深化与药物合成</text>
   <rect class="inner-gold" x="862" y="106" width="230" height="94" rx="6"/>
-  <text class="body-gold" x="870" y="124">• 2024《化学学报》CuCF<tspan dy="2" font-size="7.8">3</tspan><tspan dy="-2"> 形成 DFT 计算</tspan></text>
-  <text class="body-gold" x="870" y="143">• 2024 基因泰克候选药物中间体首代工艺</text>
-  <text class="body-gold" x="870" y="162">• 2025 首尔大学用于合成核苷类似物</text>
-  <text class="body-gold" x="870" y="181">• 2026《中国有机氟化学十年攀登》第 3.1 节</text>
+  <text class="body-gold" x="870" y="124">• 2024 年《化学学报》CuCF<tspan dy="2" font-size="7.8">3</tspan><tspan dy="-2"> 形成 DFT 计算</tspan></text>
+  <text class="body-gold" x="870" y="143">• 2024 年基因泰克候选药物中间体首代工艺</text>
+  <text class="body-gold" x="870" y="162">• 2025 年首尔大学用于合成核苷类似物</text>
+  <text class="body-gold" x="870" y="181" style="font-size:9.6px;">• 2026 年《中国有机氟化学十年攀登》第 3.1 节</text>
 
   <!-- =========================================================
        BOTTOM LEFT PILLAR: COMPLEX MOLECULES & PHARMA APPLICATIONS
@@ -128,30 +128,30 @@
 
   <!-- App 1 -->
   <rect class="inner-white" x="32" y="255" width="504" height="51" rx="7"/>
-  <rect class="chip-teal" x="42" y="265" width="76" height="20" rx="10"/>
-  <text class="chip-text-t" x="80" y="278.5" text-anchor="middle">1998 / 2010</text>
-  <text class="item-title" x="128" y="276">甲酯用于甾体 4-位三氟甲基化（<tspan font-style="italic">Org. Synth.</tspan> 2010 复核）</text>
+  <rect class="chip-teal" x="38" y="265" width="84" height="20" rx="10"/>
+  <text class="chip-text-t" x="80" y="278.5" text-anchor="middle">1998 年 / 2010 年</text>
+  <text class="item-title" x="128" y="276">甲酯用于甾体 4-位三氟甲基化（<tspan font-style="italic">Org. Synth.</tspan> 2010 年复核）</text>
   <text class="body-sm" x="128" y="295">首批 79%，母液另收 3.4%（CuI 1.2 当量）。Takayuki Yamakawa 与福山透复核</text>
 
   <!-- App 2 -->
   <rect class="inner-white" x="32" y="314" width="504" height="51" rx="7"/>
-  <rect class="chip-teal" x="42" y="324" width="76" height="20" rx="10"/>
-  <text class="chip-text-t" x="80" y="337.5" text-anchor="middle">2005 → 2007</text>
+  <rect class="chip-teal" x="38" y="324" width="84" height="20" rx="10"/>
+  <text class="chip-text-t" x="80" y="337.5" text-anchor="middle">2005 年 → 2007 年</text>
   <text class="item-title" x="128" y="335">氟烷基卟啉定点取代与 20π 非芳香异卟啉单晶</text>
   <text class="body-sm" x="128" y="354">溴代铜卟啉经钯催化偶联得四 β-CF<tspan dy="2" font-size="7.8">3</tspan><tspan dy="-2"> 铜卟啉（95%），再用锌还原，分离出无金属异卟啉</tspan></text>
 
   <!-- App 3 -->
   <rect class="inner-white" x="32" y="373" width="504" height="51" rx="7"/>
-  <rect class="chip-teal" x="42" y="383" width="76" height="20" rx="10"/>
-  <text class="chip-text-t" x="80" y="396.5" text-anchor="middle">2024 基因泰克</text>
+  <rect class="chip-teal" x="38" y="383" width="84" height="20" rx="10"/>
+  <text class="chip-text-t" x="80" y="396.5" text-anchor="middle">2024 年基因泰克</text>
   <text class="item-title" x="128" y="394">Divarasib 候选药物中间体首代工艺（<tspan font-style="italic">OPRD</tspan> 28(1), 92–101）</text>
   <text class="body-sm" x="128" y="413">首代用陈试剂和过量铜将碘代吡啶三氟甲基化，第二代改用其他路线</text>
 
   <!-- App 4 -->
   <rect class="inner-white" x="32" y="432" width="504" height="51" rx="7"/>
-  <rect class="chip-teal" x="42" y="442" width="76" height="20" rx="10"/>
-  <text class="chip-text-t" x="80" y="455.5" text-anchor="middle">2025 首尔大学</text>
-  <text class="item-title" x="128" y="453">合成核苷类似物（<tspan font-style="italic">Org. Lett.</tspan> 2025）</text>
+  <rect class="chip-teal" x="38" y="442" width="84" height="20" rx="10"/>
+  <text class="chip-text-t" x="80" y="455.5" text-anchor="middle">2025 年首尔大学</text>
+  <text class="item-title" x="128" y="453">合成核苷类似物（<tspan font-style="italic">Org. Lett.</tspan> 2025 年）</text>
   <text class="body-sm" x="128" y="472">Song 等在核苷糖骨架引入 –CF<tspan dy="2" font-size="7.8">3</tspan><tspan dy="-2">，用于合成环戊烯基核苷类似物</tspan></text>
 
   <!-- =========================================================
@@ -165,14 +165,14 @@
   <rect class="inner-gold" x="582" y="255" width="504" height="51" rx="7"/>
   <rect class="chip-gold" x="592" y="265" width="76" height="20" rx="10"/>
   <text class="chip-text-g" x="630" y="278.5" text-anchor="middle">国内用名</text>
-  <text class="item-title-gold" x="678" y="276">2015 <tspan font-style="italic">Chem. Rev.</tspan> · 2016 光催化 · 2018 题名 · 2020 综述</text>
+  <text class="item-title-gold" x="678" y="276">2015 年 <tspan font-style="italic">Chem. Rev.</tspan> · 2016 年光催化 · 2018 年题名 · 2020 年综述</text>
   <text class="body-gold" x="678" y="295">2015 年综述写作 Chen reagent，后续论文沿用 Chen's reagent</text>
 
   <!-- Evidence 2 -->
   <rect class="inner-gold" x="582" y="314" width="504" height="51" rx="7"/>
   <rect class="chip-gold" x="592" y="324" width="76" height="20" rx="10"/>
   <text class="chip-text-g" x="630" y="337.5" text-anchor="middle">国际文献</text>
-  <text class="item-title-gold" x="678" y="335">2017 巴西综述上线 · 2019 列日大学综述 · 2021 国际合著</text>
+  <text class="item-title-gold" x="678" y="335">2017 年巴西综述上线 · 2019 年列日大学综述 · 2021 年国际合著</text>
   <text class="body-gold" x="678" y="354">2021 年综述将陈试剂与 Ruppert–Prakash、Langlois 等试剂并列</text>
 
   <!-- Evidence 3: 2001 Aldrich Historical Record + Undated Supply -->
@@ -186,7 +186,7 @@
   <rect class="inner-gold" x="582" y="432" width="504" height="51" rx="7"/>
   <rect class="chip-gold" x="592" y="442" width="76" height="20" rx="10"/>
   <text class="chip-text-g" x="630" y="455.5" text-anchor="middle">相关游离酸</text>
-  <text class="item-title-gold" x="678" y="453">2024 辉瑞 <tspan font-style="italic">OPRD</tspan> 工艺开发（游离酸）</text>
+  <text class="item-title-gold" x="678" y="453">2024 年辉瑞 <tspan font-style="italic">OPRD</tspan> 工艺开发（游离酸）</text>
   <text class="body-gold" x="678" y="472">使用游离酸 FSO<tspan dy="2" font-size="7.8">2</tspan><tspan dy="-2">CF</tspan><tspan dy="2" font-size="7.8">2</tspan><tspan dy="-2">CO</tspan><tspan dy="2" font-size="7.8">2</tspan><tspan dy="-2">H 制备二氟甲氧基脯氨酸衍生物</tspan></text>
 
   <!-- Footer -->
