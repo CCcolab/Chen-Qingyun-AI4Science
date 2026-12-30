@@ -292,6 +292,7 @@ import porphyrin_years_publication as porphyrin_years
 import topic_diagram_years_publication as topic_diagram_years
 import home_diagram_years_publication as home_diagram_years
 import home_panorama_brief_publication as home_panorama_brief
+import home_panorama_palette_publication as home_panorama_palette
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -643,7 +644,8 @@ def _previous(root):
                  (porphyrin_years, porphyrin_years.V333_ADDITIONS),
                  (topic_diagram_years, topic_diagram_years.V334_ADDITIONS),
                  (home_diagram_years, home_diagram_years.V335_ADDITIONS),
-                 (home_panorama_brief, home_panorama_brief.V336_ADDITIONS))
+                 (home_panorama_brief, home_panorama_brief.V336_ADDITIONS),
+                 (home_panorama_palette, home_panorama_palette.V337_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
