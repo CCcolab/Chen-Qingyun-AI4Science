@@ -1,0 +1,108 @@
+{
+  "schema_version": "336.0",
+  "presentation_id": "PLATFORM-HOME-DIAGRAM-YEARS-20261230-v336",
+  "publication_kind": "home_diagram_years",
+  "previous_presentation_commit": "21939d58ad7e0072b6d6b205ee8c8977f214fcf4",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v335.json",
+    "sha256": "4f4fad8593ab0ccdc00f2fe3a7129cf4e8cbc74b1c7f8501753d6b3dc2923727",
+    "presentation_id": "PLATFORM-TOPIC-DIAGRAM-YEARS-20261230-v335"
+  },
+  "change_reason": "为首页完整科研脉络图六行文字中的八个独立年份补齐“年”，保留版式、链接、定位和其他首页内容。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "97098a935857cb91673e75f55f8d951f532b52bbb831f703ef6492ef18c0827a",
+      "old_bytes": 313837,
+      "new_sha256": "b87faa79eb55598966ea13ac90052b5d6699c50620d3887219d21d56b1136223",
+      "new_bytes": 313862,
+      "edits": [
+        {
+          "old_offset": 109126,
+          "replacement": 0
+        },
+        {
+          "old_offset": 116000,
+          "replacement": 1
+        },
+        {
+          "old_offset": 119103,
+          "replacement": 2
+        },
+        {
+          "old_offset": 122362,
+          "replacement": 3
+        },
+        {
+          "old_offset": 122683,
+          "replacement": 4
+        },
+        {
+          "old_offset": 136109,
+          "replacement": 5
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "9db2dcdc4ec2ed72e5c4d5d582c8035cb643b84d7e47c0d405328225acdff160",
+      "old_bytes": 48263,
+      "new_sha256": "547b0272ee3427f89f873c2fb07b427680346970838bda7ad424c0869fc81e4c",
+      "new_bytes": 48397,
+      "edits": [
+        {
+          "old_offset": 18243,
+          "replacement": 6
+        },
+        {
+          "old_offset": 43205,
+          "replacement": 7
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "              <text class=\"card-kicker\" x=\"31\" y=\"94\">1958 申请发明人证书 · 1960 第一报</text>\n",
+      "new": "              <text class=\"card-kicker\" x=\"31\" y=\"94\">1958 年申请发明人证书 · 1960 年第一报</text>\n"
+    },
+    {
+      "old": "              <text class=\"card-kicker\" x=\"313\" y=\"94\">1975 启动 · 1982 获奖</text>\n",
+      "new": "              <text class=\"card-kicker\" x=\"313\" y=\"94\">1975 年启动 · 1982 年获奖</text>\n"
+    },
+    {
+      "old": "              <text class=\"chip-text\" x=\"419\" y=\"384\" text-anchor=\"middle\">F-115 制法（1978）与 F-502 配制</text>\n",
+      "new": "              <text class=\"chip-text\" x=\"419\" y=\"384\" text-anchor=\"middle\">F-115 制法（1978 年）与 F-502 配制</text>\n"
+    },
+    {
+      "old": "              <text class=\"chip-text\" x=\"701\" y=\"180\" text-anchor=\"middle\">1989 陈试剂与铜催化三氟甲基化</text>\n",
+      "new": "              <text class=\"chip-text\" x=\"701\" y=\"180\" text-anchor=\"middle\">1989 年陈试剂与铜催化三氟甲基化</text>\n"
+    },
+    {
+      "old": "              <text class=\"chip-text\" x=\"701\" y=\"214\" text-anchor=\"middle\">2000 硅酯 TFDA 与二氟环丙烷化</text>\n",
+      "new": "              <text class=\"chip-text\" x=\"701\" y=\"214\" text-anchor=\"middle\">2000 年硅酯 TFDA 与二氟环丙烷化</text>\n"
+    },
+    {
+      "old": "              <text class=\"chip-text\" x=\"909\" y=\"618\" text-anchor=\"middle\">2005 与黄维垣、蒋锡夔共同担任第 17 届国际氟化学会议主席</text>\n",
+      "new": "              <text class=\"chip-text\" x=\"909\" y=\"618\" text-anchor=\"middle\">2005 年与黄维垣、蒋锡夔共同担任第 17 届国际氟化学会议主席</text>\n"
+    },
+    {
+      "old": "",
+      "new": "import home_diagram_years_publication as home_diagram_years\n"
+    },
+    {
+      "old": "                 (topic_diagram_years, topic_diagram_years.V334_ADDITIONS))\n",
+      "new": "                 (topic_diagram_years, topic_diagram_years.V334_ADDITIONS),\n                 (home_diagram_years, home_diagram_years.V335_ADDITIONS))\n"
+    }
+  ]
+}
