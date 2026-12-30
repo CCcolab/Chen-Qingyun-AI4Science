@@ -204,6 +204,8 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
 #research-panorama .major-diagram-toolbar { padding: .75rem 1rem 0; gap: .35rem; }
 #research-panorama h2 { margin: 0; font: 700 1.2rem/1.4 var(--home-section-font); color: var(--ink); }
 #research-panorama .people-scheme-preview { padding: 0; cursor: zoom-in; outline-offset: -3px; }
+/* Let the zoom link handle hovering so image tools don't cover the title. */
+#research-panorama .people-scheme-preview > .panorama-image { pointer-events: none; }
 #research-panorama .people-scheme-action { min-height: 44px; margin: 0; }
 #research-panorama .people-scheme-action[hidden] { display: none; }
 #research-panorama .major-diagram-viewport { border-radius: 0 0 11px 11px; }

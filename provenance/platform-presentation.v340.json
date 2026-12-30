@@ -1,0 +1,68 @@
+{
+  "schema_version": "340.0",
+  "presentation_id": "PLATFORM-HOME-PANORAMA-HOVER-20261230-v340",
+  "publication_kind": "home_panorama_hover",
+  "previous_presentation_commit": "36e2882b36b1c67fc914bdbb3829f0a769e191db",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v339.json",
+    "sha256": "b412a51a5d45e25af1ddde043b8f49bb0af5f989fb28c9e5975daf5d47f8c160",
+    "presentation_id": "PLATFORM-FLUOROMONOMER-CHAPTERS-20261230-v339"
+  },
+  "change_reason": "首页科研全景图简图由既有放大链接接收指针事件，避免图片悬停工具遮挡标题。两幅图稿、所有专题入口与返回定位保持原样。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "5d5a97fca7b87c4d78d242815b0f683452840b626876f6fd8dfaaf83f0c07121",
+      "old_bytes": 316976,
+      "new_sha256": "97cb8d54f5ca9725ae8ad745ad7837136bf30134d73d9a261414760fbf2f37dc",
+      "new_bytes": 317140,
+      "edits": [
+        {
+          "old_offset": 11894,
+          "replacement": 0
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "b20004dc206279790a15d8079e313e8702ab07f5f65c435967807aa2859645cf",
+      "old_bytes": 48831,
+      "new_sha256": "82c229122241482424131788d7b121b5673c3de9ca8846d8eb2f497f254b7a03",
+      "new_bytes": 48969,
+      "edits": [
+        {
+          "old_offset": 18499,
+          "replacement": 1
+        },
+        {
+          "old_offset": 43767,
+          "replacement": 2
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": "/* Let the zoom link handle hovering so image tools don't cover the title. */\n#research-panorama .people-scheme-preview > .panorama-image { pointer-events: none; }\n"
+    },
+    {
+      "old": "",
+      "new": "import home_panorama_hover_publication as home_panorama_hover\n"
+    },
+    {
+      "old": "                 (fluoromonomer_chapters, fluoromonomer_chapters.V338_ADDITIONS))\n",
+      "new": "                 (fluoromonomer_chapters, fluoromonomer_chapters.V338_ADDITIONS),\n                 (home_panorama_hover, home_panorama_hover.V339_ADDITIONS))\n"
+    }
+  ]
+}
