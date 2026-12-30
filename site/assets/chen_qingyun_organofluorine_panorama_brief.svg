@@ -1,0 +1,983 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" id="cq-panorama-brief" width="1200" height="600" role="img" aria-labelledby="brief-title brief-desc">
+  <title id="brief-title">陈庆云与合作者的有机氟化学研究（核心主线图）</title>
+  <desc id="brief-desc">陈庆云与合作者有机氟化学代表分子与核心转化主线。上排按年代展示双酚 AF、全氟叔丁基碘、F-53 阴离子、陈试剂 MFSDA 与 20π 非芳香异卟啉 2 五个三维球棍模型；下排三栏展示含氟单体与结构鉴定、从镀铬抑雾到选择性成键、大环电子结构与骨架重构的标志性反应，各模块均带独立专题跳转链接。</desc>
+
+  <defs>
+    <radialGradient id="g-C" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#8b9aa3"/><stop offset="48%" stop-color="#485861"/><stop offset="100%" stop-color="#202a30"/>
+    </radialGradient>
+    <radialGradient id="g-F" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#a6f5df"/><stop offset="46%" stop-color="#20b897"/><stop offset="100%" stop-color="#0b6955"/>
+    </radialGradient>
+    <radialGradient id="g-O" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ffb8b0"/><stop offset="48%" stop-color="#e04a3f"/><stop offset="100%" stop-color="#8f1e18"/>
+    </radialGradient>
+    <radialGradient id="g-N" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#adcfff"/><stop offset="48%" stop-color="#3574cf"/><stop offset="100%" stop-color="#19407a"/>
+    </radialGradient>
+    <radialGradient id="g-S" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#fff0a8"/><stop offset="48%" stop-color="#e3a826"/><stop offset="100%" stop-color="#94620a"/>
+    </radialGradient>
+    <radialGradient id="g-I" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#d8b5ff"/><stop offset="48%" stop-color="#8442c4"/><stop offset="100%" stop-color="#461875"/>
+    </radialGradient>
+    <radialGradient id="g-H" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/><stop offset="65%" stop-color="#e4ecef"/><stop offset="100%" stop-color="#a9b9c2"/>
+    </radialGradient>
+
+    <style>
+      #cq-panorama-brief .bg { fill: #ffffff; }
+      #cq-panorama-brief .title-main { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 23.5px; font-weight: 700; fill: #122d30; letter-spacing: 0.5px; }
+      #cq-panorama-brief .title-sub { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 15px; font-weight: 500; fill: #3f6166; }
+      #cq-panorama-brief .band-h { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 17px; font-weight: 700; fill: #14363b; }
+      #cq-panorama-brief .mol-tag { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 15px; font-weight: 700; fill: #1b4965; }
+      #cq-panorama-brief .mol-title { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 16px; font-weight: 700; fill: #133136; }
+
+      #cq-panorama-brief .lbl-n { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 16px; font-weight: 700; fill: #1c5682; }
+      #cq-panorama-brief .lbl-t { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 16px; font-weight: 700; fill: #0d6a5d; }
+      #cq-panorama-brief .lbl-g { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 16px; font-weight: 700; fill: #9c5510; }
+      #cq-panorama-brief .body { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 15px; font-weight: 500; fill: #254349; }
+      #cq-panorama-brief .body-b { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 15px; font-weight: 700; fill: #133136; }
+      #cq-panorama-brief .cond { font-family: "Noto Sans SC", Verdana, "Microsoft YaHei", sans-serif; font-size: 15px; font-weight: 700; fill: #1e4249; }
+      #cq-panorama-brief .note { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 15px; fill: #466067; }
+      #cq-panorama-brief .foot { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 15px; fill: #556e75; }
+
+      #cq-panorama-brief .chem-lg { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #142a2f; }
+      #cq-panorama-brief .chem-md { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #142a2f; }
+      #cq-panorama-brief .chem-sm { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #142a2f; }
+      #cq-panorama-brief .chem-xs { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #142a2f; }
+
+      #cq-panorama-brief .c-teal { fill: #0d6a5d; }
+      #cq-panorama-brief .c-blue { fill: #1c5682; }
+      #cq-panorama-brief .c-gold { fill: #a65b12; }
+      #cq-panorama-brief .c-red { fill: #b83227; }
+      #cq-panorama-brief .c-violet { fill: #6d32a8; }
+
+      #cq-panorama-brief .hit { fill: transparent; }
+      #cq-panorama-brief .svg-link { cursor: pointer; text-decoration: none; transition: opacity 0.16s ease; }
+      #cq-panorama-brief .svg-link:hover, #cq-panorama-brief .svg-link:focus { opacity: 0.82; }
+      #cq-panorama-brief .svg-link:hover .lbl-n,
+      #cq-panorama-brief .svg-link:hover .lbl-t,
+      #cq-panorama-brief .svg-link:hover .lbl-g,
+      #cq-panorama-brief .svg-link:hover .mol-title { text-decoration: underline; }
+    </style>
+
+    <marker id="a-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.4" markerHeight="6.4" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.8 5 L 1 8.5 z" fill="#1b4965"/>
+    </marker>
+    <marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.2" markerHeight="6.2" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.8 5 L 1 8.5 z" fill="#0d6a5d"/>
+    </marker>
+    <marker id="a-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.8" markerHeight="5.8" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.8 5 L 1 8.5 z" fill="#b36518"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1200" height="600"/>
+
+  <!-- =========================================================================
+       HEADER + COMPACT SINGLE-ROW LEGEND
+       ========================================================================= -->
+  <text class="title-main" x="20" y="30.5">陈庆云与合作者的有机氟化学研究</text>
+  <text class="title-sub" x="21" y="54">从含氟材料研制到选择性成键与大环重构（1958—2022 年）</text>
+
+  <g transform="translate(674, 10)" aria-label="图例">
+    <rect x="0" y="0" width="506" height="42" rx="11" fill="#f7fafa" stroke="#d1e0e5" stroke-width="1"/>
+    <line x1="16" y1="21" x2="48" y2="21" stroke="#0d6a5d" stroke-width="2.4" marker-end="url(#a-teal)"/>
+    <text class="body-b c-teal" x="56" y="26">实验转化</text>
+    <line x1="132" y1="10" x2="132" y2="32" stroke="#d1e0e5" stroke-width="1"/>
+    <text class="body-b" x="144" y="26">球棍：</text>
+    <circle cx="204" cy="21" r="6" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/><text class="chem-md" x="214" y="26">C</text>
+    <circle cx="248" cy="21" r="6" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/><text class="chem-md c-teal" x="258" y="26">F</text>
+    <circle cx="290" cy="21" r="6" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/><text class="chem-md c-red" x="300" y="26">O</text>
+    <circle cx="336" cy="21" r="6" fill="url(#g-N)" stroke="#1d4785" stroke-width="0.6"/><text class="chem-md c-blue" x="346" y="26">N</text>
+    <circle cx="382" cy="21" r="6.6" fill="url(#g-S)" stroke="#96630a" stroke-width="0.6"/><text class="chem-md c-gold" x="393" y="26">S</text>
+    <circle cx="428" cy="21" r="7" fill="url(#g-I)" stroke="#4d1a78" stroke-width="0.6"/><text class="chem-md c-violet" x="439" y="26">I</text>
+    <circle cx="468" cy="21" r="5" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/><text class="chem-md" x="478" y="26">H</text>
+  </g>
+
+  <!-- =========================================================================
+       TIER 1: FIVE ICONIC 3D MOLECULES (5 INDEPENDENT <a> LINKS)
+       ========================================================================= -->
+  <rect x="20" y="61" width="1160" height="161" rx="14" fill="#fbfdfe" stroke="#b3cddb" stroke-width="1.3"/>
+  <line x1="72" y1="86" x2="1128" y2="86" stroke="#dce8ee" stroke-width="1.3"/>
+
+  <g stroke="#e5eef2" stroke-width="1" stroke-dasharray="3 3" aria-hidden="true">
+    <line x1="252" y1="104" x2="252" y2="213"/>
+    <line x1="484" y1="104" x2="484" y2="213"/>
+    <line x1="716" y1="104" x2="716" y2="213"/>
+    <line x1="948" y1="104" x2="948" y2="213"/>
+  </g>
+
+  <a id="brief-link-top-bisphenol" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/early-fluoroketones/index.html" target="_top" aria-label="双酚 AF 专题：六氟丙酮与双酚 AF">
+    <g>
+      <rect class="hit" x="24" y="65" width="224" height="153" rx="10"/>
+      <rect x="64" y="72" width="144" height="28" rx="14" fill="#edf4f8" stroke="#c3d8e2"/>
+      <text class="mol-tag" x="136" y="91.5" text-anchor="middle">1958—1960 年</text>
+      <g aria-label="双酚 AF 三维球棍示意（芳氢略）">
+        <ellipse cx="136.0" cy="181.0" rx="52" ry="6.0" fill="#173835" opacity="0.06"/>
+        <line x1="87.9" y1="139.5" x2="80.1" y2="147.9" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="87.6" y1="139.3" x2="79.8" y2="147.6" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="80.1" cy="147.9" r="2.49" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+        <circle cx="87.9" cy="139.5" r="3.68" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+        <line x1="98.3" y1="142.0" x2="87.9" y2="139.5" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="98.3" y1="141.7" x2="88.0" y2="139.2" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="98.3" cy="142.0" r="4.11" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="98.3" y1="142.0" x2="110.8" y2="131.1" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="98.5" y1="142.3" x2="111.1" y2="131.4" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="110.8" cy="131.1" r="4.12" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="95.6" y1="155.6" x2="97.3" y2="141.9" stroke="#5c7178" stroke-width="1.32" stroke-linecap="round"/>
+        <line x1="97.4" y1="155.9" x2="99.2" y2="142.2" stroke="#5c7178" stroke-width="1.32" stroke-linecap="round"/>
+        <circle cx="197.5" cy="129.5" r="2.56" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+        <line x1="111.0" y1="130.2" x2="122.3" y2="132.6" stroke="#5c7178" stroke-width="1.32" stroke-linecap="round"/>
+        <line x1="110.7" y1="132.0" x2="122.0" y2="134.4" stroke="#5c7178" stroke-width="1.32" stroke-linecap="round"/>
+        <line x1="197.9" y1="139.3" x2="197.5" y2="129.5" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="198.2" y1="139.3" x2="197.8" y2="129.5" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="96.5" cy="155.8" r="4.17" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="197.9" cy="139.3" r="3.82" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+        <line x1="183.0" y1="141.9" x2="197.9" y2="139.3" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="183.0" y1="142.3" x2="197.9" y2="139.6" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="122.1" cy="133.5" r="4.20" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="170.0" cy="130.8" r="4.21" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="107.6" y1="158.7" x2="96.5" y2="155.8" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="107.7" y1="158.4" x2="96.6" y2="155.4" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <line x1="170.6" y1="130.1" x2="183.6" y2="141.2" stroke="#5c7178" stroke-width="1.32" stroke-linecap="round"/>
+        <line x1="169.4" y1="131.4" x2="182.4" y2="142.6" stroke="#5c7178" stroke-width="1.32" stroke-linecap="round"/>
+        <line x1="154.4" y1="133.4" x2="170.0" y2="130.8" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="154.5" y1="133.7" x2="170.0" y2="131.1" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="183.0" cy="141.9" r="4.23" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="122.1" y1="133.5" x2="120.7" y2="147.4" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="121.8" y1="133.5" x2="120.3" y2="147.4" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="154.4" cy="133.4" r="4.25" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="183.0" y1="141.9" x2="180.6" y2="156.0" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="182.6" y1="141.8" x2="180.2" y2="156.0" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="107.6" cy="158.7" r="4.26" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="121.3" y1="148.1" x2="108.2" y2="159.4" stroke="#5c7178" stroke-width="1.32" stroke-linecap="round"/>
+        <line x1="120.1" y1="146.7" x2="107.0" y2="158.0" stroke="#5c7178" stroke-width="1.32" stroke-linecap="round"/>
+        <circle cx="120.7" cy="147.4" r="4.27" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="150.7" y1="147.2" x2="153.5" y2="133.2" stroke="#5c7178" stroke-width="1.32" stroke-linecap="round"/>
+        <line x1="152.5" y1="147.6" x2="155.3" y2="133.5" stroke="#5c7178" stroke-width="1.32" stroke-linecap="round"/>
+        <circle cx="180.6" cy="156.0" r="4.29" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="180.8" y1="156.9" x2="165.0" y2="159.8" stroke="#5c7178" stroke-width="1.32" stroke-linecap="round"/>
+        <line x1="180.4" y1="155.1" x2="164.6" y2="158.0" stroke="#5c7178" stroke-width="1.32" stroke-linecap="round"/>
+        <line x1="133.8" y1="150.6" x2="120.7" y2="147.4" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="133.9" y1="150.2" x2="120.8" y2="147.1" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="151.6" cy="147.4" r="4.32" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="164.8" y1="158.9" x2="151.6" y2="147.4" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="165.0" y1="158.7" x2="151.8" y2="147.1" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="135.2" cy="179.7" r="3.81" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="133.8" y1="150.6" x2="151.6" y2="147.4" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="133.9" y1="150.9" x2="151.6" y2="147.8" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="164.8" cy="158.9" r="4.34" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="132.4" y1="169.5" x2="135.2" y2="179.7" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="132.0" y1="169.5" x2="134.9" y2="179.8" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="133.8" cy="150.6" r="4.37" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="133.8" y1="150.6" x2="132.4" y2="169.5" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="133.4" y1="150.5" x2="132.0" y2="169.4" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="132.4" cy="169.5" r="4.41" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="133.8" y1="150.6" x2="130.5" y2="138.0" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="134.1" y1="150.5" x2="130.8" y2="137.9" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <line x1="132.4" y1="169.5" x2="116.4" y2="172.6" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="132.3" y1="169.1" x2="116.3" y2="172.3" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="131.7" cy="121.5" r="3.91" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="130.5" y1="138.0" x2="131.7" y2="121.5" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="130.8" y1="138.0" x2="132.0" y2="121.6" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <line x1="132.4" y1="169.5" x2="144.3" y2="172.9" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="132.3" y1="169.8" x2="144.2" y2="173.2" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="116.4" cy="172.6" r="3.93" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="130.5" cy="138.0" r="4.47" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="130.5" y1="138.0" x2="114.2" y2="140.6" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="130.4" y1="137.6" x2="114.1" y2="140.2" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="144.3" cy="172.9" r="3.97" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="130.5" y1="138.0" x2="142.5" y2="140.5" stroke="#4e626a" stroke-width="1.83" stroke-linecap="round"/>
+        <line x1="130.4" y1="138.3" x2="142.4" y2="140.9" stroke="#d9e4e8" stroke-width="0.48" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="114.2" cy="140.6" r="3.99" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="142.5" cy="140.5" r="4.03" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+      </g>
+      <text class="mol-title" x="136" y="211" text-anchor="middle">双酚 AF</text>
+    </g>
+  </a>
+
+  <a id="brief-link-top-pftb" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/pftb/index.html" target="_top" aria-label="全氟叔丁基化学专题">
+    <g>
+      <rect class="hit" x="256" y="65" width="224" height="153" rx="10"/>
+      <rect x="318" y="72" width="100" height="28" rx="14" fill="#edf4f8" stroke="#c3d8e2"/>
+      <text class="mol-tag" x="368" y="91.5" text-anchor="middle">1966 年</text>
+      <g aria-label="全氟叔丁基碘三维球棍示意">
+        <ellipse cx="368.0" cy="181.0" rx="44" ry="6.0" fill="#173835" opacity="0.06"/>
+        <circle cx="386.5" cy="156.1" r="4.50" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="356.7" cy="143.2" r="4.50" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="374.8" y1="142.6" x2="386.5" y2="156.1" stroke="#4e626a" stroke-width="2.26" stroke-linecap="round"/>
+        <line x1="374.5" y1="142.9" x2="386.2" y2="156.4" stroke="#d9e4e8" stroke-width="0.59" stroke-linecap="round" opacity="0.65"/>
+        <line x1="374.8" y1="142.6" x2="356.7" y2="143.2" stroke="#4e626a" stroke-width="2.26" stroke-linecap="round"/>
+        <line x1="374.8" y1="142.2" x2="356.7" y2="142.7" stroke="#d9e4e8" stroke-width="0.59" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="382.7" cy="124.3" r="4.54" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="374.8" y1="142.6" x2="382.7" y2="124.3" stroke="#4e626a" stroke-width="2.26" stroke-linecap="round"/>
+        <line x1="375.3" y1="142.8" x2="383.1" y2="124.5" stroke="#d9e4e8" stroke-width="0.59" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="374.8" cy="142.6" r="5.16" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="373.2" y1="147.6" x2="374.8" y2="142.6" stroke="#4e626a" stroke-width="2.26" stroke-linecap="round"/>
+        <line x1="373.7" y1="147.7" x2="375.3" y2="142.8" stroke="#d9e4e8" stroke-width="0.59" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="369.5" cy="183.3" r="4.64" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="361.2" y1="168.6" x2="369.5" y2="183.3" stroke="#4e626a" stroke-width="2.26" stroke-linecap="round"/>
+        <line x1="360.9" y1="168.9" x2="369.1" y2="183.5" stroke="#d9e4e8" stroke-width="0.59" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="341.2" cy="166.3" r="4.68" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="361.2" y1="168.6" x2="341.2" y2="166.3" stroke="#4e626a" stroke-width="2.26" stroke-linecap="round"/>
+        <line x1="361.3" y1="168.2" x2="341.3" y2="165.9" stroke="#d9e4e8" stroke-width="0.59" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="373.2" cy="147.6" r="5.32" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="373.2" y1="147.6" x2="361.2" y2="168.6" stroke="#4e626a" stroke-width="2.26" stroke-linecap="round"/>
+        <line x1="372.9" y1="147.3" x2="360.9" y2="168.4" stroke="#d9e4e8" stroke-width="0.59" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="343.6" cy="124.9" r="4.71" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="361.2" cy="168.6" r="5.34" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="373.2" y1="147.6" x2="361.9" y2="129.1" stroke="#4e626a" stroke-width="2.26" stroke-linecap="round"/>
+        <line x1="373.6" y1="147.3" x2="362.3" y2="128.8" stroke="#d9e4e8" stroke-width="0.59" stroke-linecap="round" opacity="0.65"/>
+        <line x1="373.2" y1="147.6" x2="405.3" y2="150.9" stroke="#4e626a" stroke-width="2.26" stroke-linecap="round"/>
+        <line x1="373.2" y1="148.0" x2="405.3" y2="151.4" stroke="#d9e4e8" stroke-width="0.59" stroke-linecap="round" opacity="0.65"/>
+        <line x1="361.9" y1="129.1" x2="343.6" y2="124.9" stroke="#4e626a" stroke-width="2.26" stroke-linecap="round"/>
+        <line x1="362.0" y1="128.6" x2="343.7" y2="124.5" stroke="#d9e4e8" stroke-width="0.59" stroke-linecap="round" opacity="0.65"/>
+        <line x1="361.9" y1="129.1" x2="373.9" y2="111.6" stroke="#4e626a" stroke-width="2.26" stroke-linecap="round"/>
+        <line x1="362.3" y1="129.3" x2="374.2" y2="111.8" stroke="#d9e4e8" stroke-width="0.59" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="373.9" cy="111.6" r="4.76" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="361.9" cy="129.1" r="5.40" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="361.2" y1="168.6" x2="362.2" y2="175.3" stroke="#4e626a" stroke-width="2.26" stroke-linecap="round"/>
+        <line x1="360.8" y1="168.7" x2="361.8" y2="175.4" stroke="#d9e4e8" stroke-width="0.59" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="405.3" cy="150.9" r="7.95" fill="url(#g-I)" stroke="#4d1a78" stroke-width="0.6"/>
+        <line x1="361.9" y1="129.1" x2="358.0" y2="134.1" stroke="#4e626a" stroke-width="2.26" stroke-linecap="round"/>
+        <line x1="361.6" y1="128.8" x2="357.6" y2="133.8" stroke="#d9e4e8" stroke-width="0.59" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="362.2" cy="175.3" r="4.84" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="358.0" cy="134.1" r="4.89" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+      </g>
+      <text class="mol-title" x="368" y="211" text-anchor="middle">(CF₃)₃C–I</text>
+    </g>
+  </a>
+
+  <a id="brief-link-top-f53" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/f53/index.html#a04-contributions" target="_top" aria-label="F-53 铬雾抑制剂专题">
+    <g>
+      <rect class="hit" x="488" y="65" width="224" height="153" rx="10"/>
+      <rect x="542" y="72" width="116" height="28" rx="14" fill="#e8f5f0" stroke="#b7d8cc"/>
+      <text class="mol-tag c-teal" x="600" y="91.5" text-anchor="middle">1975 年起</text>
+      <g aria-label="F-53 含醚阴离子三维球棍示意">
+        <ellipse cx="600.0" cy="181.0" rx="58" ry="6.0" fill="#173835" opacity="0.06"/>
+        <circle cx="561.1" cy="161.0" r="3.24" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="543.0" cy="137.5" r="3.25" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="541.2" y1="148.3" x2="543.0" y2="137.5" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="541.5" y1="148.3" x2="543.4" y2="137.5" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <line x1="556.2" y1="155.7" x2="561.1" y2="161.0" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="556.0" y1="155.9" x2="560.9" y2="161.2" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="531.9" cy="158.0" r="3.27" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="573.1" cy="136.9" r="3.28" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="541.2" y1="148.3" x2="531.9" y2="158.0" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="540.9" y1="148.0" x2="531.7" y2="157.8" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="541.2" cy="148.3" r="3.74" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="541.2" y1="148.3" x2="556.2" y2="155.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="541.0" y1="148.6" x2="556.1" y2="156.0" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <line x1="568.2" y1="145.3" x2="573.1" y2="136.9" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="568.5" y1="145.5" x2="573.4" y2="137.1" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="601.9" cy="142.3" r="3.31" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="556.2" cy="155.7" r="3.75" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="556.2" y1="155.7" x2="568.2" y2="145.3" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="556.4" y1="155.9" x2="568.4" y2="145.6" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="585.0" cy="165.1" r="3.33" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="541.2" y1="148.3" x2="535.2" y2="142.8" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="541.4" y1="148.0" x2="535.4" y2="142.5" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <line x1="556.2" y1="155.7" x2="554.1" y2="167.2" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="555.9" y1="155.6" x2="553.8" y2="167.1" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <line x1="596.0" y1="143.6" x2="601.9" y2="142.3" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="596.1" y1="143.9" x2="601.9" y2="142.7" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="568.2" cy="145.3" r="3.79" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="581.8" y1="153.4" x2="585.0" y2="165.1" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="581.4" y1="153.5" x2="584.7" y2="165.1" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <line x1="568.2" y1="145.3" x2="581.8" y2="153.4" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="568.0" y1="145.6" x2="581.6" y2="153.7" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="554.1" cy="167.2" r="3.37" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="568.2" y1="145.3" x2="561.9" y2="136.3" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="568.5" y1="145.1" x2="562.1" y2="136.1" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="535.2" cy="142.8" r="3.38" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="581.8" y1="153.4" x2="596.0" y2="143.6" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="581.9" y1="153.7" x2="596.2" y2="143.8" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="581.8" cy="153.4" r="3.83" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="596.0" cy="143.6" r="3.84" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="596.0" y1="143.6" x2="591.9" y2="129.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="596.3" y1="143.5" x2="592.3" y2="129.6" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="561.9" cy="136.3" r="3.41" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="596.0" y1="143.6" x2="608.4" y2="149.8" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="595.9" y1="143.9" x2="608.3" y2="150.1" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="591.9" cy="129.7" r="3.42" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="581.8" y1="153.4" x2="577.9" y2="158.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="581.5" y1="153.2" x2="577.6" y2="158.5" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="650.7" cy="131.0" r="3.42" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="655.0" cy="155.2" r="3.44" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="622.9" cy="143.5" r="3.55" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+        <line x1="608.4" y1="149.8" x2="622.9" y2="143.5" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="608.6" y1="150.1" x2="623.0" y2="143.9" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <line x1="608.4" y1="149.8" x2="609.3" y2="164.9" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="608.1" y1="149.8" x2="608.9" y2="165.0" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="609.3" cy="164.9" r="3.44" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="650.9" y1="142.7" x2="650.7" y2="131.0" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="651.2" y1="142.7" x2="651.0" y2="131.0" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="608.4" cy="149.8" r="3.91" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="650.9" y1="142.7" x2="655.0" y2="155.2" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="650.6" y1="142.8" x2="654.7" y2="155.3" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="577.9" cy="158.7" r="3.47" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="622.9" y1="143.5" x2="634.1" y2="145.2" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="622.8" y1="143.9" x2="634.1" y2="145.5" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="650.9" cy="142.7" r="3.95" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="634.1" y1="145.2" x2="650.9" y2="142.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="634.2" y1="145.5" x2="650.9" y2="143.0" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <line x1="608.4" y1="149.8" x2="604.3" y2="146.9" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="608.6" y1="149.5" x2="604.5" y2="146.7" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="634.1" cy="145.2" r="3.98" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="634.1" y1="145.2" x2="633.0" y2="159.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="633.8" y1="145.1" x2="632.7" y2="159.6" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <line x1="650.9" y1="142.7" x2="665.9" y2="138.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="651.0" y1="143.0" x2="666.0" y2="139.0" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <line x1="634.1" y1="145.2" x2="631.3" y2="134.6" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="634.5" y1="145.1" x2="631.6" y2="134.5" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="604.3" cy="146.9" r="3.54" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="633.0" cy="159.7" r="3.55" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="679.9" cy="147.8" r="3.68" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+        <line x1="665.9" y1="138.7" x2="679.9" y2="147.8" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="665.7" y1="139.0" x2="679.7" y2="148.1" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <line x1="665.9" y1="138.7" x2="669.0" y2="121.7" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="666.2" y1="138.8" x2="669.3" y2="121.8" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="631.3" cy="134.6" r="3.58" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="665.9" cy="138.7" r="5.02" fill="url(#g-S)" stroke="#96630a" stroke-width="0.6"/>
+        <circle cx="669.0" cy="121.7" r="3.70" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+        <line x1="665.9" y1="138.7" x2="659.3" y2="143.8" stroke="#4e626a" stroke-width="1.65" stroke-linecap="round"/>
+        <line x1="665.7" y1="138.4" x2="659.1" y2="143.5" stroke="#d9e4e8" stroke-width="0.43" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="659.3" cy="143.8" r="3.80" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+      </g>
+      <text class="mol-title" x="600" y="211" text-anchor="middle">F-53 阴离子</text>
+    </g>
+  </a>
+
+  <a id="brief-link-top-chen" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/chen-reagent/index.html#a06-representative-study" target="_top" aria-label="陈试剂与三氟甲基化专题">
+    <g>
+      <rect class="hit" x="720" y="65" width="224" height="153" rx="10"/>
+      <rect x="782" y="72" width="100" height="28" rx="14" fill="#e8f5f0" stroke="#b7d8cc"/>
+      <text class="mol-tag c-teal" x="832" y="91.5" text-anchor="middle">1989 年</text>
+      <g aria-label="陈试剂 MFSDA 三维球棍示意">
+        <ellipse cx="832.0" cy="182.0" rx="48" ry="6.0" fill="#173835" opacity="0.06"/>
+        <circle cx="820.5" cy="164.3" r="4.43" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="805.0" cy="123.4" r="4.58" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+        <line x1="796.7" y1="136.2" x2="804.1" y2="122.8" stroke="#5c7178" stroke-width="1.59" stroke-linecap="round"/>
+        <line x1="798.6" y1="137.3" x2="806.0" y2="123.9" stroke="#5c7178" stroke-width="1.59" stroke-linecap="round"/>
+        <circle cx="779.5" cy="148.2" r="4.47" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="816.7" y1="156.3" x2="820.5" y2="164.3" stroke="#4e626a" stroke-width="2.20" stroke-linecap="round"/>
+        <line x1="816.3" y1="156.4" x2="820.1" y2="164.5" stroke="#d9e4e8" stroke-width="0.57" stroke-linecap="round" opacity="0.65"/>
+        <line x1="797.6" y1="136.8" x2="779.5" y2="148.2" stroke="#4e626a" stroke-width="2.20" stroke-linecap="round"/>
+        <line x1="797.4" y1="136.4" x2="779.3" y2="147.9" stroke="#d9e4e8" stroke-width="0.57" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="797.6" cy="136.8" r="6.33" fill="url(#g-S)" stroke="#96630a" stroke-width="0.6"/>
+        <line x1="797.6" y1="136.8" x2="816.7" y2="156.3" stroke="#4e626a" stroke-width="2.20" stroke-linecap="round"/>
+        <line x1="797.3" y1="137.1" x2="816.4" y2="156.6" stroke="#d9e4e8" stroke-width="0.57" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="816.7" cy="156.3" r="5.14" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="883.5" cy="157.6" r="3.18" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+        <line x1="816.7" y1="156.3" x2="836.6" y2="147.4" stroke="#4e626a" stroke-width="2.20" stroke-linecap="round"/>
+        <line x1="816.9" y1="156.7" x2="836.8" y2="147.8" stroke="#d9e4e8" stroke-width="0.57" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="852.4" cy="159.3" r="4.71" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+        <line x1="872.3" y1="152.5" x2="883.5" y2="157.6" stroke="#4e626a" stroke-width="2.20" stroke-linecap="round"/>
+        <line x1="872.1" y1="152.9" x2="883.3" y2="158.0" stroke="#d9e4e8" stroke-width="0.57" stroke-linecap="round" opacity="0.65"/>
+        <line x1="836.6" y1="147.4" x2="852.4" y2="159.3" stroke="#4e626a" stroke-width="2.20" stroke-linecap="round"/>
+        <line x1="836.3" y1="147.7" x2="852.1" y2="159.7" stroke="#d9e4e8" stroke-width="0.57" stroke-linecap="round" opacity="0.65"/>
+        <line x1="816.7" y1="156.3" x2="809.6" y2="171.0" stroke="#4e626a" stroke-width="2.20" stroke-linecap="round"/>
+        <line x1="816.3" y1="156.1" x2="809.2" y2="170.8" stroke="#d9e4e8" stroke-width="0.57" stroke-linecap="round" opacity="0.65"/>
+        <line x1="852.4" y1="159.3" x2="872.3" y2="152.5" stroke="#4e626a" stroke-width="2.20" stroke-linecap="round"/>
+        <line x1="852.5" y1="159.7" x2="872.4" y2="152.9" stroke="#d9e4e8" stroke-width="0.57" stroke-linecap="round" opacity="0.65"/>
+        <line x1="796.7" y1="137.4" x2="791.0" y2="129.8" stroke="#5c7178" stroke-width="1.59" stroke-linecap="round"/>
+        <line x1="798.5" y1="136.1" x2="792.7" y2="128.5" stroke="#5c7178" stroke-width="1.59" stroke-linecap="round"/>
+        <circle cx="836.6" cy="147.4" r="5.20" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="872.3" y1="152.5" x2="872.5" y2="135.8" stroke="#4e626a" stroke-width="2.20" stroke-linecap="round"/>
+        <line x1="872.7" y1="152.5" x2="872.9" y2="135.8" stroke="#d9e4e8" stroke-width="0.57" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="872.3" cy="152.5" r="5.21" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="872.5" cy="135.8" r="3.22" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+        <line x1="835.5" y1="147.3" x2="836.3" y2="131.3" stroke="#5c7178" stroke-width="1.59" stroke-linecap="round"/>
+        <line x1="837.7" y1="147.4" x2="838.5" y2="131.4" stroke="#5c7178" stroke-width="1.59" stroke-linecap="round"/>
+        <circle cx="809.6" cy="171.0" r="4.61" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="872.3" y1="152.5" x2="876.1" y2="159.0" stroke="#4e626a" stroke-width="2.20" stroke-linecap="round"/>
+        <line x1="871.9" y1="152.7" x2="875.7" y2="159.2" stroke="#d9e4e8" stroke-width="0.57" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="791.8" cy="129.1" r="4.79" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+        <circle cx="837.4" cy="131.4" r="4.80" fill="url(#g-O)" stroke="#8c221d" stroke-width="0.6"/>
+        <circle cx="876.1" cy="159.0" r="3.29" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+      </g>
+      <text class="mol-title" x="832" y="211" text-anchor="middle">陈试剂（MFSDA）</text>
+    </g>
+  </a>
+
+  <a id="brief-link-top-isophlorin" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/fluoroporphyrins/isophlorin.html" target="_top" aria-label="2007 年 20π 非芳香异卟啉专题">
+    <g>
+      <rect class="hit" x="952" y="65" width="224" height="153" rx="10"/>
+      <rect x="1014" y="72" width="100" height="28" rx="14" fill="#fbf2e3" stroke="#e0c7a0"/>
+      <text class="mol-tag c-gold" x="1064" y="91.5" text-anchor="middle">2007 年</text>
+      <g aria-label="20π 鞍形非芳香异卟啉 2 三维球棍示意（外围 C-H 氢略）">
+        <ellipse cx="1064.0" cy="183.0" rx="52" ry="6.0" fill="#173835" opacity="0.06"/>
+        <line x1="1034.6" y1="155.6" x2="1042.5" y2="160.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1034.5" y1="155.8" x2="1042.3" y2="160.2" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1042.5" cy="160.0" r="2.27" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1034.6" cy="155.6" r="2.27" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1042.5" y1="160.0" x2="1048.2" y2="159.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1042.5" y1="160.3" x2="1048.3" y2="159.9" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1031.6" y1="150.8" x2="1034.6" y2="155.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1031.3" y1="151.0" x2="1034.4" y2="155.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1048.2" cy="159.6" r="2.31" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1031.6" cy="150.8" r="2.32" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1045.7" y1="154.9" x2="1048.2" y2="159.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1045.4" y1="155.1" x2="1048.0" y2="159.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1037.3" y1="150.7" x2="1031.6" y2="150.8" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1037.2" y1="150.4" x2="1031.6" y2="150.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1104.5" cy="149.4" r="2.35" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1065.9" cy="148.7" r="2.35" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1065.7" y1="148.0" x2="1074.7" y2="146.3" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1066.0" y1="149.4" x2="1075.0" y2="147.8" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1104.5" y1="149.4" x2="1111.0" y2="142.5" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1104.7" y1="149.6" x2="1111.2" y2="142.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1045.7" y1="154.9" x2="1037.3" y2="150.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1045.8" y1="154.6" x2="1037.4" y2="150.4" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1096.7" y1="151.0" x2="1104.5" y2="149.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1096.8" y1="151.3" x2="1104.6" y2="149.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1074.9" cy="147.0" r="2.36" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1045.7" cy="154.9" r="2.36" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1037.3" cy="150.7" r="2.36" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1111.0" cy="142.5" r="2.37" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1061.1" y1="151.5" x2="1065.9" y2="148.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1061.2" y1="151.7" x2="1066.0" y2="149.0" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1096.7" cy="151.0" r="2.38" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1051.9" y1="153.9" x2="1045.7" y2="154.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1051.9" y1="153.6" x2="1045.6" y2="154.6" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1074.9" y1="147.0" x2="1077.0" y2="148.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1074.7" y1="147.3" x2="1076.9" y2="148.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1111.0" y1="142.5" x2="1109.3" y2="137.3" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1111.2" y1="142.5" x2="1109.5" y2="137.2" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1094.4" y1="145.9" x2="1096.7" y2="151.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1094.1" y1="146.0" x2="1096.4" y2="151.2" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1051.7" y1="153.2" x2="1060.9" y2="150.8" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1052.1" y1="154.7" x2="1061.2" y2="152.2" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <circle cx="1061.1" cy="151.5" r="2.40" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1051.9" cy="153.9" r="2.41" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1109.3" cy="137.3" r="2.42" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1068.2" y1="150.8" x2="1061.1" y2="151.5" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1068.2" y1="150.5" x2="1061.0" y2="151.2" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1077.0" cy="148.4" r="2.42" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1094.4" cy="145.9" r="2.43" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1048.5" cy="174.0" r="2.14" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="1109.3" y1="137.3" x2="1101.3" y2="139.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1109.2" y1="137.0" x2="1101.2" y2="138.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1094.4" y1="145.9" x2="1101.3" y2="139.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1094.6" y1="146.1" x2="1101.5" y2="139.3" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1068.2" y1="150.8" x2="1077.0" y2="148.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1068.3" y1="151.1" x2="1077.1" y2="148.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1076.9" y1="147.7" x2="1085.3" y2="146.6" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1077.1" y1="149.1" x2="1085.4" y2="148.1" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1085.3" y1="147.4" x2="1094.4" y2="145.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1085.4" y1="147.7" x2="1094.4" y2="146.2" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1047.7" y1="155.6" x2="1051.9" y2="153.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1047.8" y1="155.9" x2="1052.0" y2="154.2" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1101.3" cy="139.0" r="2.45" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1048.5" y1="174.0" x2="1042.3" y2="173.1" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1048.5" y1="173.7" x2="1042.4" y2="172.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1068.2" cy="150.8" r="2.30" fill="url(#g-N)" stroke="#1d4785" stroke-width="0.6"/>
+        <circle cx="1033.9" cy="174.7" r="2.17" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="1085.3" cy="147.4" r="2.46" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1033.9" y1="174.7" x2="1042.3" y2="173.1" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1034.0" y1="175.0" x2="1042.4" y2="173.4" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1068.2" y1="150.8" x2="1067.3" y2="151.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1068.0" y1="150.6" x2="1067.1" y2="151.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1047.7" cy="155.6" r="2.47" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1042.3" cy="173.1" r="2.47" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1042.5" y1="163.2" x2="1047.0" y2="155.2" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1043.8" y1="163.9" x2="1048.3" y2="156.0" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1043.1" y1="163.6" x2="1042.3" y2="173.1" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1042.8" y1="163.5" x2="1042.0" y2="173.1" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1085.3" y1="147.4" x2="1085.8" y2="146.8" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1085.6" y1="147.5" x2="1086.0" y2="146.9" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1067.3" cy="151.9" r="1.54" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+        <line x1="1044.0" y1="180.8" x2="1042.3" y2="173.1" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1044.3" y1="180.7" x2="1042.6" y2="173.0" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1047.2" y1="148.0" x2="1047.7" y2="155.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1046.9" y1="148.0" x2="1047.4" y2="155.6" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1043.1" cy="163.6" r="2.50" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1096.8" cy="163.7" r="2.21" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="1047.2" y1="148.0" x2="1049.7" y2="142.2" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1047.5" y1="148.1" x2="1049.9" y2="142.3" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1049.7" cy="142.2" r="1.55" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+        <circle cx="1044.0" cy="180.8" r="2.22" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="1047.2" cy="148.0" r="2.37" fill="url(#g-N)" stroke="#1d4785" stroke-width="0.6"/>
+        <circle cx="1085.8" cy="146.8" r="2.53" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1039.4" y1="160.8" x2="1043.1" y2="163.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1039.2" y1="161.1" x2="1043.0" y2="163.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1096.8" y1="163.7" x2="1097.1" y2="161.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1097.1" y1="163.7" x2="1097.4" y2="161.0" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1076.5" cy="135.4" r="1.57" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+        <line x1="1080.2" y1="139.5" x2="1085.8" y2="146.8" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1080.0" y1="139.7" x2="1085.5" y2="146.9" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1080.2" y1="139.5" x2="1076.5" y2="135.4" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1080.5" y1="139.3" x2="1076.7" y2="135.2" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1047.2" y1="148.0" x2="1042.1" y2="150.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1047.1" y1="147.7" x2="1042.0" y2="150.6" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1086.3" y1="146.2" x2="1091.5" y2="151.4" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1085.2" y1="147.3" x2="1090.4" y2="152.5" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <circle cx="1080.2" cy="139.5" r="2.41" fill="url(#g-N)" stroke="#1d4785" stroke-width="0.6"/>
+        <line x1="1042.9" y1="151.1" x2="1040.1" y2="161.0" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1041.4" y1="150.7" x2="1038.7" y2="160.6" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <circle cx="1039.4" cy="160.8" r="2.57" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1097.1" cy="161.0" r="2.57" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1090.9" y1="152.0" x2="1097.1" y2="161.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1090.7" y1="152.1" x2="1096.9" y2="161.2" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1106.4" y1="160.4" x2="1097.1" y2="161.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1106.4" y1="160.1" x2="1097.1" y2="160.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1042.1" cy="150.9" r="2.58" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1090.9" cy="152.0" r="2.58" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1093.8" y1="169.3" x2="1097.1" y2="161.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1094.1" y1="169.4" x2="1097.4" y2="161.1" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1080.2" y1="139.5" x2="1081.4" y2="139.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1080.2" y1="139.8" x2="1081.4" y2="139.9" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1106.4" cy="160.4" r="2.29" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="1039.4" y1="160.8" x2="1034.4" y2="167.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1039.2" y1="160.7" x2="1034.1" y2="167.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1042.1" y1="150.9" x2="1040.3" y2="143.1" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1042.4" y1="150.8" x2="1040.6" y2="143.0" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1027.0" cy="172.8" r="2.30" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="1093.8" cy="169.3" r="2.30" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="1090.9" y1="152.0" x2="1088.1" y2="147.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1091.2" y1="151.8" x2="1088.4" y2="147.4" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1027.0" y1="172.8" x2="1034.4" y2="167.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1027.1" y1="173.0" x2="1034.5" y2="167.9" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1021.8" cy="141.0" r="2.61" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1011.7" y1="139.2" x2="1021.8" y2="141.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1011.6" y1="139.5" x2="1021.8" y2="141.3" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1061.2" cy="144.5" r="1.62" fill="url(#g-H)" stroke="#87959c" stroke-width="0.6"/>
+        <circle cx="1034.4" cy="167.7" r="2.62" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1059.0" y1="139.4" x2="1061.2" y2="144.5" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1058.7" y1="139.5" x2="1060.9" y2="144.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1081.4" cy="139.6" r="2.63" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1029.4" y1="140.8" x2="1021.8" y2="141.0" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1029.4" y1="140.5" x2="1021.8" y2="140.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1040.6" y1="174.9" x2="1034.4" y2="167.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1040.8" y1="174.7" x2="1034.6" y2="167.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1087.6" y1="148.1" x2="1080.8" y2="140.1" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1088.7" y1="147.1" x2="1082.0" y2="139.1" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <circle cx="1040.3" cy="143.1" r="2.64" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1011.7" cy="139.2" r="2.64" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1048.8" y1="137.9" x2="1040.8" y2="143.7" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1048.0" y1="136.7" x2="1039.9" y2="142.5" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1040.3" y1="143.1" x2="1029.4" y2="140.8" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1040.4" y1="142.8" x2="1029.4" y2="140.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1088.1" cy="147.6" r="2.64" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1059.0" cy="139.4" r="2.49" fill="url(#g-N)" stroke="#1d4785" stroke-width="0.6"/>
+        <line x1="1059.0" y1="139.4" x2="1048.4" y2="137.3" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1059.0" y1="139.1" x2="1048.4" y2="137.0" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1030.8" y1="163.1" x2="1034.4" y2="167.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1030.6" y1="163.2" x2="1034.1" y2="167.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1081.4" y1="139.6" x2="1076.2" y2="131.8" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1081.6" y1="139.5" x2="1076.4" y2="131.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1040.6" cy="174.9" r="2.34" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="1059.0" y1="139.4" x2="1065.6" y2="131.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1059.2" y1="139.6" x2="1065.8" y2="132.1" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1048.4" cy="137.3" r="2.66" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1029.4" cy="140.8" r="2.66" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1008.1" y1="136.9" x2="1011.7" y2="139.2" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1007.9" y1="137.1" x2="1011.5" y2="139.4" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1076.2" y1="132.6" x2="1065.6" y2="132.6" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1076.2" y1="131.1" x2="1065.6" y2="131.1" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1047.9" y1="127.4" x2="1048.4" y2="137.3" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1047.6" y1="127.4" x2="1048.1" y2="137.3" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1076.2" cy="131.8" r="2.68" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1088.1" y1="147.6" x2="1092.1" y2="151.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1087.9" y1="147.8" x2="1091.9" y2="151.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1065.6" cy="131.9" r="2.68" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1030.8" cy="163.1" r="2.37" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="1092.0" cy="120.2" r="2.69" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1065.6" y1="131.9" x2="1058.0" y2="124.2" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1065.8" y1="131.7" x2="1058.2" y2="124.0" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1076.2" y1="131.8" x2="1083.1" y2="123.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1076.4" y1="132.0" x2="1083.3" y2="124.1" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1029.4" y1="140.8" x2="1026.2" y2="138.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1029.5" y1="140.5" x2="1026.3" y2="138.6" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1083.1" y1="123.9" x2="1092.0" y2="120.2" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1083.2" y1="124.2" x2="1092.1" y2="120.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1092.0" y1="120.2" x2="1099.0" y2="112.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1092.2" y1="120.5" x2="1099.2" y2="113.1" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1047.9" cy="127.4" r="2.70" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1058.2" y1="124.9" x2="1048.2" y2="128.1" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <line x1="1057.8" y1="123.5" x2="1047.7" y2="126.7" stroke="#5c7178" stroke-width="1.08" stroke-linecap="round"/>
+        <circle cx="1008.1" cy="136.9" r="2.71" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1058.0" cy="124.2" r="2.72" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1083.1" cy="123.9" r="2.72" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1097.5" y1="159.6" x2="1092.1" y2="151.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1097.7" y1="159.5" x2="1092.3" y2="151.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1092.1" cy="151.6" r="2.72" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1099.0" cy="112.9" r="2.73" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1015.4" y1="136.6" x2="1008.1" y2="136.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1015.4" y1="136.3" x2="1008.0" y2="136.6" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1097.5" cy="159.6" r="2.41" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="1084.9" y1="158.5" x2="1092.1" y2="151.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1085.1" y1="158.7" x2="1092.3" y2="151.8" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1026.2" cy="138.9" r="2.74" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1095.4" y1="143.4" x2="1092.1" y2="151.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1095.1" y1="143.3" x2="1091.8" y2="151.5" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1026.2" y1="138.9" x2="1015.4" y2="136.6" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1026.2" y1="138.6" x2="1015.4" y2="136.3" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1084.9" cy="158.5" r="2.43" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <line x1="1083.1" y1="123.9" x2="1081.0" y2="119.8" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1083.4" y1="123.7" x2="1081.2" y2="119.7" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1099.0" y1="112.9" x2="1097.3" y2="108.7" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1099.3" y1="112.8" x2="1097.6" y2="108.6" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1015.4" cy="136.6" r="2.76" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1095.4" cy="143.4" r="2.45" fill="url(#g-F)" stroke="#0c6b58" stroke-width="0.6"/>
+        <circle cx="1081.0" cy="119.8" r="2.80" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <circle cx="1097.3" cy="108.7" r="2.80" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+        <line x1="1088.3" y1="111.9" x2="1081.0" y2="119.8" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1088.1" y1="111.7" x2="1080.8" y2="119.6" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <line x1="1097.3" y1="108.7" x2="1088.3" y2="111.9" stroke="#4e626a" stroke-width="1.50" stroke-linecap="round"/>
+        <line x1="1097.2" y1="108.4" x2="1088.2" y2="111.6" stroke="#d9e4e8" stroke-width="0.39" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="1088.3" cy="111.9" r="2.84" fill="url(#g-C)" stroke="#253137" stroke-width="0.6"/>
+      </g>
+      <text class="mol-title" x="1064" y="211" text-anchor="middle">20π 非芳香异卟啉 2</text>
+    </g>
+  </a>
+
+  <!-- =========================================================================
+       TIER 2: THREE THEMATIC COLUMNS (CORE MAINLINE REACTIONS ONLY)
+       ========================================================================= -->
+  <rect x="20" y="231" width="1160" height="340" rx="14" fill="#fcfefd" stroke="#dce9e5" stroke-width="1.2"/>
+
+  <!-- Column Header Bars -->
+  <rect x="28" y="239" width="340" height="31" rx="8" fill="#eef4f8"/>
+  <text class="band-h c-blue" x="40" y="260.5">含氟单体与结构鉴定</text>
+
+  <rect x="384" y="239" width="444" height="31" rx="8" fill="#eaf5f0"/>
+  <text class="band-h c-teal" x="396" y="260.5">从镀铬抑雾到选择性成键</text>
+
+  <rect x="844" y="239" width="328" height="31" rx="8" fill="#fbf3e4"/>
+  <text class="band-h c-gold" x="856" y="260.5">大环电子结构与骨架重构</text>
+
+  <!-- Vertical Column Dividers -->
+  <line x1="376" y1="276" x2="376" y2="562" stroke="#e4eeeb" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="836" y1="276" x2="836" y2="562" stroke="#e4eeeb" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- =========================================================================
+       COLUMN 1 (x = 28..368, width = 340): A01, A02, A03
+       ========================================================================= -->
+
+  <!-- 1A: 1958-1960 Bisphenol AF -->
+  <a id="brief-link-a01" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/early-fluoroketones/index.html" target="_top" aria-label="前往全氟酮化学：六氟丙酮与双酚 AF 专题">
+    <g id="pano-brief-a01">
+      <rect class="hit" x="28" y="276" width="340" height="106" rx="8"/>
+      <text class="lbl-n" x="36" y="297">1958—1960 年  六氟丙酮缩合制双酚 AF</text>
+
+      <g transform="translate(36, 348)">
+        <!-- Hexafluoroacetone -->
+        <line x1="28.5" y1="-6.0" x2="28.5" y2="-24.0" stroke="#142a2f" stroke-width="2" stroke-linecap="round"/>
+        <line x1="23.5" y1="-6.0" x2="23.5" y2="-24.0" stroke="#142a2f" stroke-width="2" stroke-linecap="round"/>
+        <text class="chem-md c-red" x="26" y="-28" text-anchor="middle">O</text>
+        <line x1="26" y1="-6" x2="11" y2="8" stroke="#a65b12" stroke-width="2.1"/>
+        <line x1="26" y1="-6" x2="41" y2="8" stroke="#a65b12" stroke-width="2.1"/>
+        <text class="chem-sm c-gold" x="10" y="21" text-anchor="end">F<tspan dy="2" font-size="9">3</tspan><tspan dy="-2">C</tspan></text>
+        <text class="chem-sm c-gold" x="42" y="21" text-anchor="start">CF<tspan dy="2" font-size="9">3</tspan></text>
+
+        <!-- + 2 PhOH -->
+        <text class="chem-sm" x="78" y="-1" text-anchor="middle">+ 2</text>
+        <g transform="translate(106, -4)">
+          <polygon points="0,-12 10.4,-6 10.4,6 0,12 -10.4,6 -10.4,-6" fill="none" stroke="#142a2f" stroke-width="1.8"/>
+          <line x1="0" y1="-8.8" x2="7.6" y2="-4.4" stroke="#142a2f" stroke-width="1.25"/>
+          <line x1="7.6" y1="4.4" x2="0" y2="8.8" stroke="#142a2f" stroke-width="1.25"/>
+          <line x1="-7.6" y1="4.4" x2="-7.6" y2="-4.4" stroke="#142a2f" stroke-width="1.25"/>
+          <line x1="0" y1="-12" x2="0" y2="-19" stroke="#0d6a5d" stroke-width="1.8"/>
+          <text class="chem-xs c-teal" x="0" y="-22" text-anchor="middle">OH</text>
+        </g>
+
+        <!-- Arrow -->
+        <line x1="124" y1="-4" x2="188" y2="-4" stroke="#1c5682" stroke-width="2.1" marker-end="url(#a-navy)"/>
+        <text class="cond" x="156" y="-12" text-anchor="middle" style="font-size:15px;">无水 HF</text>
+
+        <!-- Stereo Bisphenol AF -->
+        <g transform="translate(258, -4)">
+          <polygon points="-36,0 -28,-11 -15,-11 -7,0 -15,11 -28,11" fill="none" stroke="#142a2f" stroke-width="1.8"/>
+          <line x1="-26.5" y1="-8" x2="-16.5" y2="-8" stroke="#142a2f" stroke-width="1.2"/>
+          <line x1="-10.8" y1="1.6" x2="-16" y2="8.2" stroke="#142a2f" stroke-width="1.2"/>
+          <line x1="-32.2" y1="1.6" x2="-27" y2="8.2" stroke="#142a2f" stroke-width="1.2"/>
+          <line x1="-36" y1="0" x2="-43" y2="0" stroke="#0d6a5d" stroke-width="1.8"/>
+          <text class="chem-xs c-teal" x="-45" y="4" text-anchor="end">HO</text>
+
+          <line x1="-7" y1="0" x2="7" y2="0" stroke="#142a2f" stroke-width="2"/>
+          <polygon points="0.0,0.0 3.0,-17.0 -3.0,-17.0" fill="#a65b12"/>
+          <line x1="-0.7" y1="4.0" x2="0.7" y2="4.0" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+        <line x1="-1.4" y1="7.9" x2="1.4" y2="7.9" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+        <line x1="-2.1" y1="11.9" x2="2.1" y2="11.9" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+        <line x1="-2.8" y1="15.8" x2="2.8" y2="15.8" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+          <text class="chem-xs c-gold" x="0" y="-21" text-anchor="middle">CF<tspan dy="2" font-size="8.5">3</tspan></text>
+          <text class="chem-xs c-gold" x="0" y="29" text-anchor="middle">CF<tspan dy="2" font-size="8.5">3</tspan></text>
+
+          <polygon points="7,0 15,-11 28,-11 36,0 28,11 15,11" fill="none" stroke="#142a2f" stroke-width="1.8"/>
+          <line x1="16.5" y1="-8" x2="26.5" y2="-8" stroke="#142a2f" stroke-width="1.2"/>
+          <line x1="32.2" y1="1.6" x2="27" y2="8.2" stroke="#142a2f" stroke-width="1.2"/>
+          <line x1="10.8" y1="1.6" x2="16" y2="8.2" stroke="#142a2f" stroke-width="1.2"/>
+          <line x1="36" y1="0" x2="43" y2="0" stroke="#0d6a5d" stroke-width="1.8"/>
+          <text class="chem-xs c-teal" x="45" y="4" text-anchor="start">OH</text>
+        </g>
+      </g>
+    </g>
+  </a>
+
+  <line x1="36" y1="384" x2="362" y2="384" stroke="#e8f0ed" stroke-width="1"/>
+
+  <!-- 1B: 1960s Fluoromonomers, Fluoroelastomers & F-Br Oil -->
+  <a id="brief-link-a02" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/fluoromonomers/index.html" target="_top" aria-label="前往含氟单体、氟橡胶与氟溴油专题">
+    <g id="pano-brief-a02">
+      <rect class="hit" x="28" y="388" width="340" height="72" rx="8"/>
+      <text class="lbl-n" x="36" y="409">1960 年代起  含氟单体与氟溴油</text>
+      <text class="body" x="36" y="433"><tspan class="chem-md">CF₂=CFBr</tspan><tspan class="body-b c-teal"> 调聚制氟溴油</tspan></text>
+      <text class="note" x="36" y="456">低温分离六氟丙烯，参与氟橡胶研制</text>
+    </g>
+  </a>
+
+  <line x1="36" y1="464" x2="362" y2="464" stroke="#e8f0ed" stroke-width="1"/>
+
+  <!-- 1C: 1966 PFtB Halides -> Enamine VII -->
+  <a id="brief-link-a03" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/pftb/index.html" target="_top" aria-label="前往全氟叔丁基化学专题">
+    <g id="pano-brief-a03">
+      <rect class="hit" x="28" y="468" width="340" height="98" rx="8"/>
+      <text class="lbl-n" x="36" y="487">1966 年  全氟叔丁基碘 / 溴与胺反应</text>
+
+      <g transform="translate(46, 523)">
+        <circle cx="38" cy="0" r="2.1" fill="#142a2f"/>
+        <line x1="38" y1="0" x2="38" y2="-16" stroke="#a65b12" stroke-width="2"/>
+        <polygon points="38.0,0.0 17.5,8.4 20.5,13.6" fill="#a65b12"/>
+        <line x1="33.9" y1="-2.9" x2="33.3" y2="-1.7" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+        <line x1="29.8" y1="-5.8" x2="28.6" y2="-3.5" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+        <line x1="25.7" y1="-8.7" x2="23.8" y2="-5.2" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+        <line x1="21.5" y1="-11.6" x2="19.1" y2="-7.0" stroke="#a65b12" stroke-width="1.35" stroke-linecap="round"/>
+        <line x1="38" y1="0" x2="66" y2="0" stroke="#142a2f" stroke-width="2.2"/>
+        <text class="chem-xs c-gold" x="38" y="-19" text-anchor="middle">CF<tspan dy="1.8" font-size="8.2">3</tspan></text>
+        <text class="chem-xs c-gold" x="15" y="-8" text-anchor="end">F<tspan dy="1.8" font-size="8.2">3</tspan><tspan dy="-1.8">C</tspan></text>
+        <text class="chem-xs c-gold" x="15" y="16" text-anchor="end">F<tspan dy="1.8" font-size="8.2">3</tspan><tspan dy="-1.8">C</tspan></text>
+        <text class="chem-lg c-violet" x="70" y="5">X</text>
+        <text class="chem-xs" x="85" y="4" fill="#466067">(I,Br)</text>
+
+        <line x1="122" y1="0" x2="180" y2="0" stroke="#0d6a5d" stroke-width="2.2" marker-end="url(#a-teal)"/>
+        <text class="cond" x="151" y="-8" text-anchor="middle" style="font-size:15px;">Et₂NH</text>
+
+        <g transform="translate(238, 0)">
+          <line x1="-14.0" y1="2.4" x2="14.0" y2="2.4" stroke="#0d6a5d" stroke-width="2" stroke-linecap="round"/>
+        <line x1="-14.0" y1="-2.4" x2="14.0" y2="-2.4" stroke="#0d6a5d" stroke-width="2" stroke-linecap="round"/>
+          <line x1="-14" y1="0" x2="-24" y2="-11" stroke="#a65b12" stroke-width="2"/>
+          <line x1="-14" y1="0" x2="-24" y2="11" stroke="#a65b12" stroke-width="2"/>
+          <line x1="14" y1="0" x2="24" y2="-11" stroke="#0d6a5d" stroke-width="1.9"/>
+          <line x1="14" y1="0" x2="24" y2="11" stroke="#1c5682" stroke-width="2"/>
+          <text class="chem-xs c-gold" x="-26" y="-8" text-anchor="end">F<tspan dy="1.8" font-size="8">3</tspan><tspan dy="-1.8">C</tspan></text>
+          <text class="chem-xs c-gold" x="-26" y="16" text-anchor="end">F<tspan dy="1.8" font-size="8">3</tspan><tspan dy="-1.8">C</tspan></text>
+          <text class="chem-xs c-teal" x="27" y="-8" text-anchor="start">F</text>
+          <text class="chem-xs c-blue" x="27" y="16" text-anchor="start">NEt<tspan dy="1.8" font-size="8">2</tspan></text>
+        </g>
+      </g>
+      <text class="note" x="36" y="562" style="fill:#0d6a5d;">两卤化物同得烯胺，作者推测胺先攻卤素</text>
+    </g>
+  </a>
+
+  <!-- =========================================================================
+       COLUMN 2 (x = 384..828, width = 444): A04, A06 (MFSDA + TFDA), A07
+       ========================================================================= -->
+
+  <!-- 2A: 1975 F-53 Non-electrolytic Route from Beta-Sultone -->
+  <a id="brief-link-a04" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/f53/index.html#a04-contributions" target="_top" aria-label="前往 F-53 铬雾抑制剂专题">
+    <g id="pano-brief-a04">
+      <rect class="hit" x="384" y="276" width="444" height="84" rx="8"/>
+      <text class="lbl-t" x="394" y="297">1975 年起  非电解路线研制 F-53 铬雾抑制剂</text>
+
+      <!-- Beta-sultone pill -->
+      <rect x="394" y="309" width="84" height="44" rx="10" fill="#ffffff" stroke="#0d6a5d" stroke-width="1.5"/>
+      <text class="body-b c-teal" x="436" y="336" text-anchor="middle">β-磺内酯</text>
+
+      <!-- Arrow -->
+      <line x1="484" y1="331" x2="558" y2="331" stroke="#0d6a5d" stroke-width="2.2" marker-end="url(#a-teal)"/>
+      <text class="cond" x="521" y="322" text-anchor="middle" style="font-size:15px;">多步合成</text>
+
+      <!-- F-53 Potassium Salt Formula Box -->
+      <rect x="564" y="309" width="256" height="44" rx="10" fill="#edf7f3" stroke="#0d6a5d" stroke-width="1.5"/>
+      <text class="chem-lg" x="692" y="337" text-anchor="middle">
+        <tspan class="c-teal">CF₃(CF₂)₅</tspan><tspan class="c-gold">–O–</tspan><tspan class="c-teal">CF₂CF₂</tspan><tspan class="c-red">SO₃K</tspan>
+      </text>
+    </g>
+  </a>
+
+  <line x1="394" y1="364" x2="820" y2="364" stroke="#e8f0ed" stroke-width="1"/>
+
+  <!-- 2B-1: 1989 Chen's Reagent (MFSDA) -->
+  <a id="brief-link-a06-mfsda" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/chen-reagent/index.html#a06-representative-study" target="_top" aria-label="前往 1989 年陈试剂与铜催化三氟甲基化专题">
+    <g id="pano-brief-a06-mfsda">
+      <rect class="hit" x="384" y="368" width="444" height="68" rx="8"/>
+      <text class="lbl-t" x="394" y="388">1989 年  陈试剂（MFSDA）铜催化三氟甲基化</text>
+
+      <g transform="translate(394, 421)">
+        <text class="chem-md" x="0" y="5"><tspan class="c-gold">Cl</tspan>–C₆H₄–<tspan class="c-violet">I</tspan></text>
+        <text class="chem-md" x="92" y="5" text-anchor="middle">+</text>
+        <rect x="104" y="-14" width="136" height="27" rx="8" fill="#fffaf0" stroke="#e4c697" stroke-width="1.3"/>
+        <text class="chem-sm c-gold" x="172" y="4" text-anchor="middle">FSO₂CF₂CO₂Me</text>
+
+        <line x1="246" y1="0" x2="318" y2="0" stroke="#0d6a5d" stroke-width="2.2" marker-end="url(#a-teal)"/>
+        <text class="cond" x="282" y="-8" text-anchor="middle" style="font-size:15px;">CuI / DMF</text>
+
+        <text class="chem-md" x="325" y="5"><tspan class="c-gold">Cl</tspan>–C₆H₄–<tspan class="c-teal">CF₃</tspan></text>
+      </g>
+    </g>
+  </a>
+
+  <!-- 2B-2: 2000 TFDA Difluorocyclopropanation -->
+  <a id="brief-link-a06-tfda" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/chen-reagent/index.html#a06-tfda-cooperation" target="_top" aria-label="前往 2000 年硅酯 TFDA 与无铜二氟环丙烷化专题">
+    <g id="pano-brief-a06-tfda">
+      <rect class="hit" x="384" y="438" width="444" height="44" rx="8"/>
+      <text class="lbl-g" x="394" y="467">2000 年  TFDA</text>
+      <text class="chem-sm" x="508" y="467">CH₂=CHCO₂<tspan font-style="italic">n</tspan>-Bu</text>
+      <line x1="636" y1="462" x2="706" y2="462" stroke="#0d6a5d" stroke-width="2.1" marker-end="url(#a-teal)"/>
+      <text class="cond" x="671" y="454" text-anchor="middle" style="font-size:15px;">NaF 无铜</text>
+
+      <!-- Crisp 2,2-difluorocyclopropane -->
+      <g transform="translate(734, 465)">
+        <polygon points="0,-13 -15,10 15,10" fill="#e5f4ee" stroke="#0d6a5d" stroke-width="2" stroke-linejoin="round"/>
+        <text class="chem-xs c-teal" x="0" y="-16" text-anchor="middle">F₂</text>
+        <line x1="15" y1="10" x2="26" y2="10" stroke="#142a2f" stroke-width="1.9"/>
+        <text class="chem-xs" x="28" y="14" text-anchor="start">CO₂<tspan font-style="italic">n</tspan>-Bu</text>
+      </g>
+    </g>
+  </a>
+
+  <line x1="394" y1="486" x2="820" y2="486" stroke="#e8f0ed" stroke-width="1"/>
+
+  <!-- 2C: 1984 SET & Selective C-I / C-Cl Bond Formation -->
+  <a id="brief-link-a07" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/single-electron-transfer/index.html#a07-contributions" target="_top" aria-label="前往单电子转移反应与氟烷基化专题">
+    <g id="pano-brief-a07">
+      <rect class="hit" x="384" y="490" width="444" height="76" rx="8"/>
+      <text class="lbl-t" x="394" y="511">1984 年起  单电子转移与选择性成键</text>
+      <text class="body" x="394" y="537">还原型：<tspan class="chem-md c-teal">R<tspan dy="2" font-size="10">F</tspan><tspan dy="-2">–I + e</tspan><tspan dy="-3" font-size="10">−</tspan><tspan dy="3"> → R</tspan><tspan dy="2" font-size="10">F</tspan><tspan dy="-2">• + I</tspan><tspan dy="-3" font-size="10">−</tspan></tspan><tspan class="note" dy="3">（另具氧化/光引发）</tspan></text>
+      <text class="note" x="394" y="562">2006 年先断 C–I 接芳环，再断 C–Cl 关环</text>
+    </g>
+  </a>
+
+  <!-- =========================================================================
+       COLUMN 3 (x = 844..1172, width = 328): A08 Isophlorin 2 & Pyne1
+       ========================================================================= -->
+
+  <!-- 3A: 2007 20pi Nonaromatic Isophlorin 2 -->
+  <a id="brief-link-a08-isophlorin" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/fluoroporphyrins/isophlorin.html" target="_top" aria-label="前往 2007 年 20π 非芳香异卟啉专题">
+    <g id="pano-brief-a08-isophlorin">
+      <rect class="hit" x="844" y="276" width="328" height="164" rx="8"/>
+      <text class="lbl-t" x="854" y="297">2007 年  20π 非芳香异卟啉 2</text>
+
+      <!-- HERO 20pi NONAROMATIC ISOPHLORIN 2 (Exact 10 CIF-verified double bonds, 4 NH!) -->
+      <g transform="translate(922, 369) scale(0.75)" aria-label="20π 非芳香异卟啉 2 平面连接图">
+        <circle cx="0" cy="0" r="78" fill="#ffffff" stroke="#d9eae3" stroke-width="1.3"/>
+        <g stroke="#294c46" stroke-width="1.8" stroke-linecap="round">
+          <line x1="-18" y1="-38" x2="-6" y2="-28"/><line x1="18" y1="-38" x2="6" y2="-28"/>
+          <line x1="-18" y1="38" x2="-6" y2="28"/><line x1="18" y1="38" x2="6" y2="28"/>
+          <line x1="-42" y1="-17" x2="-30" y2="-7"/><line x1="-42" y1="17" x2="-30" y2="7"/>
+          <line x1="42" y1="-17" x2="30" y2="-7"/><line x1="42" y1="17" x2="30" y2="7"/>
+        </g>
+        <g stroke="#294c46" stroke-width="1.7" stroke-linecap="round">
+          <line x1="-37" y1="-33" x2="-47" y2="-44"/><line x1="37" y1="-33" x2="47" y2="-44"/>
+          <line x1="-37" y1="33" x2="-47" y2="44"/><line x1="37" y1="33" x2="47" y2="44"/>
+        </g>
+        <g stroke="#b36518" stroke-width="2.1" stroke-linecap="round">
+          <line x1="-62" y1="-11" x2="-74" y2="-17"/><line x1="-62" y1="11" x2="-74" y2="17"/>
+          <line x1="62" y1="-11" x2="74" y2="-17"/><line x1="62" y1="11" x2="74" y2="17"/>
+        </g>
+        <polygon points="-11,-58 11,-58 18,-38 37,-33 42,-17 62,-11 62,11 42,17 37,33 18,38 11,58 -11,58 -18,38 -37,33 -42,17 -62,11 -62,-11 -42,-17 -37,-33 -18,-38" fill="none" stroke="#142a2f" stroke-width="2.4" stroke-linejoin="round"/>
+        <g stroke="#0d6a5d" stroke-width="2.2" stroke-linecap="round">
+          <line x1="-34.2" y1="-28.8" x2="-19.5" y2="-32.6"/>
+          <line x1="-8.5" y1="-53.3" x2="8.5" y2="-53.3"/>
+          <line x1="19.5" y1="-32.6" x2="34.2" y2="-28.8"/>
+          <line x1="44.0" y1="-12.5" x2="57.8" y2="-8.3"/>
+          <line x1="44.0" y1="12.5" x2="57.8" y2="8.3"/>
+          <line x1="34.2" y1="28.8" x2="19.5" y2="32.6"/>
+          <line x1="-8.5" y1="53.3" x2="8.5" y2="53.3"/>
+          <line x1="-19.5" y1="32.6" x2="-34.2" y2="28.8"/>
+          <line x1="-44.0" y1="12.5" x2="-57.8" y2="8.3"/>
+          <line x1="-44.0" y1="-12.5" x2="-57.8" y2="-8.3"/>
+        </g>
+        <text class="chem-md c-teal" x="0" y="-13" text-anchor="middle">NH</text>
+        <text class="chem-md c-teal" x="0" y="24" text-anchor="middle">NH</text>
+        <text class="chem-sm c-teal" x="-23" y="5" text-anchor="middle">NH</text>
+        <text class="chem-sm c-teal" x="23" y="5" text-anchor="middle">HN</text>
+        <text class="chem-sm" x="-50" y="-46" text-anchor="end">Ph</text>
+        <text class="chem-sm" x="50" y="-46" text-anchor="start">Ph</text>
+        <text class="chem-sm" x="-50" y="54" text-anchor="end">Ph</text>
+        <text class="chem-sm" x="50" y="54" text-anchor="start">Ph</text>
+        <text class="chem-sm c-gold" x="-77" y="-14" text-anchor="end">F<tspan dy="2" font-size="8.5">3</tspan><tspan dy="-2">C</tspan></text>
+        <text class="chem-sm c-gold" x="-77" y="22" text-anchor="end">F<tspan dy="2" font-size="8.5">3</tspan><tspan dy="-2">C</tspan></text>
+        <text class="chem-sm c-gold" x="77" y="-14" text-anchor="start">CF<tspan dy="2" font-size="8.5">3</tspan></text>
+        <text class="chem-sm c-gold" x="77" y="22" text-anchor="start">CF<tspan dy="2" font-size="8.5">3</tspan></text>
+      </g>
+
+      <text class="body-b" x="1012" y="330">四-CF₃ 铜卟啉出发</text>
+      <text class="body c-teal" x="1012" y="356" style="font-weight:700;">Zn / DMSO 还原脱铜</text>
+      <text class="body" x="1012" y="382">中性无金属、四 N–H</text>
+      <text class="note" x="1012" y="408">鞍形非芳香大环</text>
+      <text class="body-b c-gold" x="1012" y="434">回应 Woodward 设想</text>
+    </g>
+  </a>
+
+  <line x1="854" y1="444" x2="1164" y2="444" stroke="#e8f0ed" stroke-width="1"/>
+
+  <!-- 3B: 2022 Pyne1 Authentic S6 Macrocycle -->
+  <a id="brief-link-a08-pyne1" class="svg-link" href="https://sioc.cas.cn/xiaogroup/publications/thesis/2022/202407/P020240725607972054645.pdf#page=2" target="_blank" rel="noopener noreferrer" aria-label="查看 2022 年 Pyne1 原刊文献">
+    <g id="pano-brief-a08-pyne1">
+      <rect class="hit" x="844" y="448" width="328" height="118" rx="8"/>
+      <text class="lbl-g" x="854" y="469">2022 年  Ag(III) 氮错位卟啉开环</text>
+
+      <!-- Authentic S6 Pyne1 (9 double bonds, N-Me inward, imine N, NH, embedded C≡C, N(Me)CHO) -->
+      <g transform="translate(910, 520) scale(0.58)" aria-label="2022 年 Pyne1 嵌环三键大环结构">
+        <polyline fill="none" stroke="#142a2f" stroke-width="2.4" stroke-linejoin="round"
+          points="-26,-38 -46,-32 -52,-16 -72,-10 -72,10 -52,16 -46,34 -20,38 -12,58 12,58 20,38 46,34 52,16 72,10 72,-10 52,-16 50,-28 40,-38 26,-38"/>
+        <g stroke="#294c46" stroke-width="2">
+          <line x1="-52" y1="-16" x2="-38" y2="-6"/><line x1="-52" y1="16" x2="-38" y2="6"/>
+          <line x1="52" y1="-16" x2="38" y2="-6"/><line x1="52" y1="16" x2="38" y2="6"/>
+          <line x1="-20" y1="38" x2="-7" y2="27"/><line x1="20" y1="38" x2="7" y2="27"/>
+        </g>
+        <g stroke="#142a2f" stroke-width="2" stroke-linecap="round">
+          <line x1="-67" y1="-8" x2="-67" y2="8"/>
+          <line x1="-47.2" y1="-15.8" x2="-42.4" y2="-29.4"/>
+          <line x1="-47.2" y1="15.8" x2="-42.4" y2="30.6"/>
+          <line x1="-9.5" y1="53" x2="9.5" y2="53"/>
+          <line x1="-17.5" y1="31.5" x2="-6.5" y2="22.3"/>
+          <line x1="22.0" y1="33.4" x2="43.2" y2="29.5"/>
+          <line x1="53.6" y1="11.0" x2="68.5" y2="6.5"/>
+          <line x1="53.6" y1="-11.0" x2="68.5" y2="-6.5"/>
+          <line x1="38.2" y1="-34.2" x2="46.2" y2="-26.2"/>
+        </g>
+        <g stroke="#a65b12" stroke-width="1.8">
+          <line x1="-46" y1="-32" x2="-58" y2="-42"/>
+          <line x1="50" y1="-28" x2="65" y2="-28"/>
+          <line x1="-46" y1="34" x2="-58" y2="44"/>
+          <line x1="46" y1="34" x2="58" y2="44"/>
+        </g>
+        <text class="chem-md c-gold" x="-61" y="-44" text-anchor="end">Ph</text>
+        <text class="chem-md c-gold" x="68" y="-23" text-anchor="start">Ph</text>
+        <text class="chem-md c-gold" x="-61" y="55" text-anchor="end">Ph</text>
+        <text class="chem-md c-gold" x="61" y="55" text-anchor="start">Ph</text>
+
+        <rect x="-31" y="-51" width="62" height="26" rx="6" fill="#eaf4ef" stroke="#0d6a5d" stroke-width="1.4" stroke-dasharray="3 2"/>
+        <g stroke="#0d6a5d" stroke-width="2.6" stroke-linecap="round">
+          <line x1="-22" y1="-44" x2="22" y2="-44"/>
+          <line x1="-26" y1="-38" x2="26" y2="-38"/>
+          <line x1="-22" y1="-32" x2="22" y2="-32"/>
+        </g>
+        <circle cx="-26" cy="-38" r="3.4" fill="#0d6a5d"/>
+        <circle cx="26" cy="-38" r="3.4" fill="#0d6a5d"/>
+
+        <line x1="40" y1="-38" x2="62" y2="-50" stroke="#a65b12" stroke-width="2.3"/>
+        <text class="chem-sm c-gold" x="65" y="-46" text-anchor="start">N(Me)CHO</text>
+
+        <text class="chem-md c-teal" x="-33" y="5" text-anchor="middle">N</text>
+        <line x1="-23" y1="0" x2="-11" y2="0" stroke="#0d6a5d" stroke-width="2.2"/>
+        <text class="chem-sm c-teal" x="-8" y="4" text-anchor="start">Me</text>
+        <text class="chem-md" x="0" y="29" text-anchor="middle">N</text>
+        <text class="chem-md" x="34" y="5" text-anchor="middle">NH</text>
+      </g>
+
+      <text class="body-b c-teal" x="1008" y="502">Pyne1 · 18π 大环保留</text>
+      <text class="body" x="1008" y="529">大环内嵌 C≡C 三键</text>
+      <text class="note" x="1008" y="555">产物无氟、无银</text>
+    </g>
+  </a>
+
+  <!-- Minimal Footer (ZERO version annotation) -->
+  <text class="foot" x="24" y="592">点击各分子或反应模块可直达对应专题；完整实验与谱学依据可查看详图。</text>
+  <text class="foot" x="1176" y="592" text-anchor="end">陈庆云院士科研成就与学术传承平台</text>
+</svg>
