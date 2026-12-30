@@ -295,6 +295,7 @@ import home_panorama_brief_publication as home_panorama_brief
 import home_panorama_palette_publication as home_panorama_palette
 import fluoromonomer_chapters_publication as fluoromonomer_chapters
 import home_panorama_hover_publication as home_panorama_hover
+import fluoromonomer_review_publication as fluoromonomer_review
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -649,7 +650,8 @@ def _previous(root):
                  (home_panorama_brief, home_panorama_brief.V336_ADDITIONS),
                  (home_panorama_palette, home_panorama_palette.V337_ADDITIONS),
                  (fluoromonomer_chapters, fluoromonomer_chapters.V338_ADDITIONS),
-                 (home_panorama_hover, home_panorama_hover.V339_ADDITIONS))
+                 (home_panorama_hover, home_panorama_hover.V339_ADDITIONS),
+                 (fluoromonomer_review, fluoromonomer_review.V340_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
