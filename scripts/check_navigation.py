@@ -30,6 +30,17 @@ SET_LINKS = (
     ('合作研究与两次获奖', 'initiation', 'a07-awards'),
     ('参考资料', 'references', 'public-references'),
 )
+FLUOROMONOMER_TITLE = '含氟单体、氟橡胶与氟溴油'
+FLUOROMONOMER_DIRECTORY = 'topics/fluoromonomers/'
+FLUOROMONOMER_LINKS = (
+    ('六氟丙烯低温分离', 'hfp.html#a02-representative-study'),
+    ('单体共聚与氟橡胶', 'fluoroelastomers.html#a02-materials'),
+    ('氟溴油与液浮陀螺', 'fluorobromo-oil.html#record-fluorinated-oils'),
+    ('偏氟乙烯加成取向', 'vdf-telomerization.html#a02-deep-reading'),
+    ('参考资料', 'references.html#public-references'),
+)
+FLUOROMONOMER_PAGES = tuple(FLUOROMONOMER_DIRECTORY + href.split('#')[0]
+                            for _, href in FLUOROMONOMER_LINKS)
 PORPHYRIN_TITLE = '氟烷基卟啉与晚年拓展'
 PORPHYRIN_DIRECTORY = 'topics/fluoroporphyrins/'
 PORPHYRIN_LINKS = (
@@ -182,7 +193,7 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, major_ent
 
 
 def inspect_home_diagram(site, science, registry, major_entries, *, set_line=True, porphyrin_line=True,
-                         chapter_only=True, porphyrin_chapter_only=True):
+                         chapter_only=True, porphyrin_chapter_only=True, fluoromonomer_line=True):
     """Check the nine SVG links and former directory targets on the diagram-only homepage."""
     panel = one((n for n in science.nodes() if n.attrs.get('id') == 'lines-diagram-panel'),
                 'Research diagram panel')
@@ -238,6 +249,14 @@ def inspect_home_diagram(site, science, registry, major_entries, *, set_line=Tru
         if chapter_only and number in ('A04', 'A07'):
             if len(children) != 6 or any('figure-link' in a.attrs.get('class', '').split() for a in children):
                 raise ValueError(number+' requires four chapter links and two auxiliary links')
+        if number == 'A02' and fluoromonomer_line:
+            expected = [(caption, FLUOROMONOMER_DIRECTORY + href) for caption, href in FLUOROMONOMER_LINKS]
+            expected.insert(4, ('从裂解产物中分出六氟丙烯', 'people/stories/index.html#stories-st09'))
+            if (title.text() != FLUOROMONOMER_TITLE or
+                    [(a.text(), a.attrs['href']) for a in children] != expected or
+                    children[4].attrs.get('id') != 'heritage-story-st09'):
+                raise ValueError('A02 must link to its four chapters, cooperation story and references in order')
+            routes.update(FLUOROMONOMER_PAGES)
         if number == 'A04':
             # Before v317 the four chapter links were paired with numbered figures.
             chapters = (
@@ -347,6 +366,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
         porphyrin_line = root == ROOT or (root/'provenance/platform-presentation.v316.json').is_file()
         chapter_only = root == ROOT or (root/'provenance/platform-presentation.v317.json').is_file()
         porphyrin_chapter_only = root == ROOT or (root/'provenance/platform-presentation.v318.json').is_file()
+        fluoromonomer_line = root == ROOT or (root/'provenance/platform-presentation.v343.json').is_file()
         major_entries = (HOMEPAGE_MAJOR_ENTRIES
                          if (root/'provenance/platform-presentation.v126.json').is_file() else {})
 
@@ -390,6 +410,12 @@ def inspect_navigation(root: Path = ROOT) -> dict:
             for name in PORPHYRIN_PAGES:
                 if owners.setdefault(name, 'A08') != 'A08':
                     raise ValueError('An A08 chapter belongs to another research line')
+        if fluoromonomer_line:
+            if owners.get(FLUOROMONOMER_DIRECTORY+'index.html') != 'A02':
+                raise ValueError('The fluoromonomer overview must remain registered to A02')
+            for name in FLUOROMONOMER_PAGES:
+                if owners.setdefault(name, 'A02') != 'A02':
+                    raise ValueError('An A02 chapter belongs to another research line')
         for name, owner in owners.items():
             def topic_check(name=name, owner=owner):
                 anchors = links(page(name))
@@ -406,7 +432,9 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                             any(destination(site, name, a) != ('index.html', 'case-activation') for a in indexes)):
                         raise ValueError('All A07 research-line returns must link to case-activation')
                     return {'achievement_line': owner, 'directory_links_checked': len(indexes)}
-                if porphyrin_line and owner == 'A08' and name.startswith(PORPHYRIN_DIRECTORY):
+                if fluoromonomer_line and owner == 'A02' and name.startswith(FLUOROMONOMER_DIRECTORY):
+                    valid_labels = {f'所属成果线：{FLUOROMONOMER_TITLE}'}
+                elif porphyrin_line and owner == 'A08' and name.startswith(PORPHYRIN_DIRECTORY):
                     valid_labels = {f'所属成果线：{PORPHYRIN_TITLE}'}
                 else:
                     owner_name = labels.get(owner, LABELS[owner])
@@ -461,7 +489,8 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                         return inspect_home_diagram(site, science, registry, major_entries,
                                                     set_line=set_line, porphyrin_line=porphyrin_line,
                                                     chapter_only=chapter_only,
-                                                    porphyrin_chapter_only=porphyrin_chapter_only)
+                                                    porphyrin_chapter_only=porphyrin_chapter_only,
+                                                    fluoromonomer_line=fluoromonomer_line)
                     result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries,
                                                           label_location=result['label_location']))
                     return result
