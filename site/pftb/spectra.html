@@ -27,7 +27,7 @@
 <span class="archive-nav-link" aria-current="page"><span class="wide">紫外溶剂位移与诱导效应</span><span class="compact">紫外与诱导效应</span></span>
 <a class="archive-nav-link" href="references.html">参考资料</a>
 </nav>
-<nav class="filters section-jumps" aria-label="本页小节"><a href="#a03-scheme4">图 4　溶剂位移</a><a href="#a03-shift-results">原刊表 1</a><a href="#ai-a03">蓝移计算</a><a href="#ai-a03-history">诱导效应</a><a href="#a03-sensitivity-results">读数与复算</a><a href="references.html#for-mechanism">方法与机理文献</a></nav>
+<nav class="filters section-jumps" aria-label="本页小节"><a href="#a03-scheme4">图 4　溶剂位移</a><a href="#a03-shift-results">原刊表 1</a><a href="#ai-a03">蓝移计算</a><a href="#ai-a03-history">诱导效应</a><a href="#pftb-parameters">参数对照</a><a href="#a03-sensitivity-results">读数与复算</a><a href="#a03-uv-citations">同一种酸与后续引证</a><a href="references.html#for-mechanism">方法与机理文献</a></nav>
 </details>
 <div class="chapter-sections">
 <section class="guide-card" aria-labelledby="a03-uv-start">
@@ -51,6 +51,10 @@
 </tbody>
 </table>
 </div>
+<details class="a03-audit-note">
+<summary>表 1 脚注里还有一组峰位，哪些可以对照？</summary>
+<p>脚注 b 转引 Haszeldine 的全氟正丙基碘数据。乙醇和乙醚中的峰位分别为 250.5 和 257 nm，陈庆云等在同两种溶剂中测得 250.0 和 256.0 nm。脚注中的 271 nm 用的是石油醚，表中 270.0 nm 用的是 C₆H₁₄。脚注 c 另引全氟异丙基碘在异辛烷中的 278 nm。这些烃溶剂有别，计算时只取表内同一参照下的数据。</p>
+</details>
 <p class="a03-source"><a referrerpolicy="no-referrer" href="https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=342642#page=4">原刊第 21 页表 1</a> <a href="https://sioc-journal.cn/Jwk_hxxb/CN/Y1966/V32/I1/18">1966 年《化学学报》原文</a> <a href="https://github.com/CCcolab/Chen-Qingyun-AI4Science/blob/main/data/pftb1966_table1.csv">峰位转录表 CSV</a></p>
 </section>
 <section class="guide-card" id="ai-a03" aria-labelledby="ai-a03-title">
@@ -762,8 +766,26 @@ L 235.0 231.5
 <p class="muted">前两种碘代物互为构造异构体，第三种多一个碳原子。图中线条只表示原子连接，键长和键角未按实测值绘制。</p>
 </figure>
 <p id="ai-a03-future">表 1 中的直链化合物是<strong>全氟正丙基碘</strong>（CF₃CF₂CF₂I），碳链比排序第三项对应的全氟乙基碘（CF₃CF₂I）多一个碳。作者在第 21 页说明，由于挥发性过大，未能取得 CF₃CF₂I 和 CF₃I 的相应光谱数据。四种基团的排序因此含有外推。</p>
-<p>作者将上述推断限定在饱和体系。涉及烯基、芳基时还需考虑共轭作用。第 21 页式（10）进一步推断几种碳负离子的相对稳定性，其依据是前面的诱导效应假设。紫外实验测量的是中性碘代物，不能据此判定与二乙胺反应时是否出现了游离负离子。</p>
+<p>原作者已提醒，这一顺序不能直接用于与重键共轭的体系。第 21 页式（10）结合前面的诱导效应假设和负超共轭作用，进一步推断了几种碳负离子的相对稳定性。紫外实验测量的是中性碘代物，不能据此判定与二乙胺反应时是否出现了游离负离子。</p>
 <p class="a03-source"><a href="references.html#ref-a03-1953">Haszeldine 的经验关系</a> <a href="references.html#ref-a03-1966">原刊式（1）与表 1</a> <a referrerpolicy="no-referrer" href="https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=342642#page=3">第 20 页式（8）、式（9）及脚注</a> <a href="references.html#ref-a03-1964">氢氘交换研究</a> <a href="reactions.html">先攻卤素假说</a> <a href="index.html#a03-biography-contribution-3">电子效应论证与限制</a></p>
+</section>
+<section class="guide-card" aria-labelledby="pftb-parameters">
+<h2 id="pftb-parameters">换一种测量方法，四个基团还按同样的顺序排列吗？</h2>
+<p>1974 年，Yagupol’skii 等把多种方法得到的取代基常数列在同一张表里。看<strong>取代氟苯的氟谱</strong>这一栏，四种基团的诱导常数 σ<sub>I</sub> 恰好按陈庆云等提出的顺序递减。改用<strong>取代苯甲酸的解离数据</strong>，全氟叔丁基和三氟甲基的相对位置就颠倒了。</p>
+<div class="a03-table" role="region" tabindex="0" aria-labelledby="pftb-parameters-caption">
+<table>
+<caption id="pftb-parameters-caption">1974 年综述第 34 页表 2 选列，按 1966 年式（1）排列</caption>
+<thead><tr><th scope="col">取代基</th><th scope="col">σ<sub>I</sub>　氟谱（F）</th><th scope="col">σ<sub>I</sub>　酸解离（B）</th><th scope="col">σ<sub>m</sub>　酸解离（B）</th></tr></thead>
+<tbody>
+<tr><th scope="row">–C(CF₃)₃</th><td>0.55</td><td>0.27</td><td>0.35</td></tr>
+<tr><th scope="row">–CF(CF₃)₂</th><td>0.48</td><td>0.25</td><td>0.37</td></tr>
+<tr><th scope="row">–CF₂CF₃</th><td>0.41</td><td>未列</td><td>未列</td></tr>
+<tr><th scope="row">–CF₃</th><td>0.39</td><td>0.41</td><td>0.43</td></tr>
+</tbody>
+</table>
+</div>
+<p>F 栏来自芳环上氟的 ¹⁹F 化学位移，B 栏来自苯甲酸衍生物的 pK<sub>a</sub>，σ<sub>m</sub> 表示间位取代基常数。综述作者认为，含水醇溶剂的极性可能削弱经空间传递的场效应。这里比较的是不同体系下的趋势，1966 年缺少的两种碘代物的紫外峰位仍然空缺。</p>
+<p class="a03-source"><a href="https://www.russchemrev.org/RCR1787pdf#page=2">第 33 页测定方法</a> <a href="https://www.russchemrev.org/RCR1787pdf#page=3">第 34 页表 2</a> <a href="https://www.russchemrev.org/RCR1787pdf#page=4">第 35 页场效应讨论</a> <a href="references.html#ref-rcr-1974">1974 年综述</a></p>
 </section>
 <section class="guide-card" aria-labelledby="a03-literature-uv-method">
 <h2 id="a03-literature-uv-method">峰位相同，吸收强度也相同吗？</h2>
@@ -779,9 +801,20 @@ L 235.0 231.5
 </section>
 <section class="guide-card" aria-labelledby="a03-uv-citations">
 <h2 id="a03-uv-citations">后来的研究用到了哪一项判断？</h2>
-<p>1980 年，陈庆云、马振中、蒋锡夔、张元发、贾世茂研究偏氟乙烯的调聚产物。在第 177 页讨论羧酸 11 的形成时，他们回引了 1966 年关于全氟叔丁基吸电子能力的判断，并提出了烯烃 7 在碱性条件下水解的解释。</p>
-<p>2021 年，Qian Wang、胡金波等在介绍他们发展的亲核全氟叔丁基化方法时，引用了陈庆云等的论文，说明全氟叔丁基比三氟甲基吸电子能力更强。这里比较的是排序两端的基团。</p>
-<p class="a03-source"><a referrerpolicy="no-referrer" href="https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=342478#page=3">1980 年原刊第 177 页</a> <a href="../topics/fluoromonomers/vdf-telomerization.html#a02-deep-reading">偏氟乙烯调聚与结构判定</a> <a href="https://sioc.cas.cn/hjbktz/lwfb/202201/P020220114352683106497.pdf#page=1">2021 年原刊第 27318 页引文 [5]</a> <a href="index.html#reception">后续文献的采用与评议</a></p>
+<h3 id="pftb-acid-11">同一种羧酸，两组研究问了什么？</h3>
+<p>1980 年，陈庆云、马振中、蒋锡夔、张元发、贾世茂在研究偏氟乙烯调聚产物时，得到了羧酸 <strong>11</strong>，结构为 (CF₃)₃CCH₂COOH。第 177 页回引 1966 年关于全氟叔丁基强吸电子性的判断，推测酸 11 由烯烃 7 在碱性条件下水解形成。第 180 页记录了酸的熔点 58 ℃、¹H 信号 δ 3.49 和 7.25，以及在 CF₃CO₂H 中的 ¹⁹F 单峰 −12.8 ppm，未单列酸的分离量或收率。</p>
+<p class="a03-source"><a referrerpolicy="no-referrer" href="https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=342478#page=3">1980 年第 177 页推断</a> <a referrerpolicy="no-referrer" href="https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=342478#page=6">第 180 页酸的鉴定</a> <a href="reactions.html#vdf-comparison">同一调聚物与二乙胺的反应</a> <a href="../topics/fluoromonomers/vdf-telomerization.html#a02-deep-reading">偏氟乙烯调聚与结构判定</a></p>
+<p>此前已有研究利用同一种酸测量电子效应。据 Dyatkin 等 1976 年综述第 609 页，由酸的解离常数算得全氟叔丁基的 Taft σ* 为 <strong>1.48</strong>，低于简单加和估计的 2.79。这给 1966 年提出的“能否直接相加”提供了另一个检验。1980 年论文的贡献在于从调聚物得到这种酸，并用早期判断解释它的形成。</p>
+<details class="a03-audit-note">
+<summary>两篇综述中的 1.48 来自同一项研究</summary>
+<p>1974 年综述第 44 页表 12 所列 σ*，全氟叔丁基为 1.48，三氟甲基为 2.60。前一个值所引的文献 [51] 与 1976 年综述文献 [31] 同指 Yagupol’skii 等 1973 年的论文（《有机化学杂志》俄文版，第 9 卷，起页 649）。此处据两篇综述核对，未核到该论文全文。脂肪族的 σ*、芳香族取代基常数与紫外蓝移各有标度，应分开比较。</p>
+<p class="a03-source"><a href="https://www.russchemrev.org/RCR1787pdf#page=13">1974 年第 44 页表 12</a> <a href="https://www.russchemrev.org/RCR1787pdf#page=15">第 46 页文献 [51]</a> <a href="https://www.russchemrev.org/RCR2696pdf#page=7">1976 年第 613 页文献 [31]</a></p>
+</details>
+<p class="a03-source"><a href="https://www.russchemrev.org/RCR2696pdf#page=3">1976 年第 609 页酸解离与加和估计</a> <a href="references.html#ref-rcr-1976">1976 年综述</a></p>
+<h3>2021 年的引文为何并列两篇论文？</h3>
+<p>Qian Wang、胡金波等在介绍亲核全氟叔丁基化方法时，指出全氟叔丁基比三氟甲基更吸电子。引文 [5a] 指陈庆云等 1966 年的论文，[5b] 指 Hansch、Leo 和 Taft 1991 年的参数汇编。这里比较的是排序两端的基团。</p>
+<p>1991 年表 IV 根据取代氟苯的氟谱列出场效应参数 σ<sub>F</sub>。全氟叔丁基为 0.61（正庚烷），全氟异丙基为 0.56（CCl₃F），三氟甲基为 0.46（环己烷）。三条记录所用溶剂不同，可供对照，不能据此认定四种基团都在同一条件下重测过。</p>
+<p class="a03-source"><a href="https://sioc.cas.cn/hjbktz/lwfb/202201/P020220114352683106497.pdf#page=1">2021 年第 27318 页引文 [5]</a> <a href="https://sioc.cas.cn/hjbktz/lwfb/202201/P020220114352683106497.pdf#page=5">第 27322 页文献 [5a、5b]</a> <a href="https://glaserr.missouri.edu/vitpub/teaching/3700s10/SC_1991_Hansch.pdf#page=14">1991 年第 178 页表 IV 第 34、47、36 项</a> <a href="references.html#ref-hansch-1991">1991 年综述</a> <a href="index.html#reception">后续文献的采用与评议</a></p>
 </section>
 </div>
 <footer class="archive-footer">

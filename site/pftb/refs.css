@@ -12,3 +12,25 @@
 }
 .records .copy-citation:hover { border-color: var(--green); }
 .records .a03-source { margin-bottom: 0; }
+#ref-lookup:not([hidden]) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .45rem .85rem;
+  margin-block: 1rem .5rem;
+  font-weight: 600;
+  color: var(--green);
+}
+#ref-query {
+  box-sizing: border-box;
+  flex: 1 1 18rem;
+  max-width: min(100%, 32rem);
+  min-width: 0;
+  border-radius: .55rem;
+  padding: .55rem .75rem;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+  background: var(--surface);
+  border: 1px solid #9ab1a6;
+}

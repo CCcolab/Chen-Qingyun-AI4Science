@@ -68,19 +68,30 @@ if (document.querySelector('.old-links')) {
   const entries = [...document.querySelectorAll('.records > li')];
   const count = document.getElementById('filter-count');
 
-  function showReferences() {
+  const query = document.getElementById('ref-query');
+  const normalize = value => value.normalize('NFKC').toLowerCase().trim();
+  const texts = entries.map(entry => normalize(entry.textContent));
+
+  function showReferences(typing = false) {
     const target = document.getElementById(location.hash.slice(1));
     const filter = target?.dataset.filter || 'all';
+    if (!typing && (target?.closest('.records') || target?.dataset.filter === 'all')) {
+      query.value = '';
+    }
+    const terms = normalize(query.value).split(/\s+/);
     let visible = 0;
-    for (const entry of entries) {
-      entry.hidden = filter !== 'all' && !entry.dataset.chapters.split(' ').includes(filter);
+    for (const [index, entry] of entries.entries()) {
+      const inGroup = filter === 'all' || entry.dataset.chapters.split(' ').includes(filter);
+      entry.hidden = !inGroup || !terms.every(term => texts[index].includes(term));
       if (!entry.hidden) visible++;
     }
     for (const link of controls) {
       if (link.dataset.filter === filter) link.setAttribute('aria-current', 'true');
       else link.removeAttribute('aria-current');
     }
-    count.textContent = filter === 'all' ? '全部 ' + visible + ' 条资料' : target.textContent + ' · ' + visible + ' 条资料';
+    const group = filter === 'all' ? '全部' : target.textContent;
+    count.textContent = group + (terms[0] ? ' · 匹配 ' : ' · ') + visible + ' 条资料';
+    if (typing) return;
     // A link to a source or to an individual page guide must also work
     // after a different chapter was selected in this tab.
     if (target?.closest('.records')) {
@@ -90,7 +101,13 @@ if (document.querySelector('.old-links')) {
   }
 
   filters.hidden = false;
-  window.addEventListener('hashchange', showReferences);
+  query.parentElement.hidden = false;
+  query.addEventListener('input', () => showReferences(true));
+  filters.addEventListener('click', event => {
+    const link = event.target.closest('[data-filter]');
+    if (link?.hash === location.hash) showReferences();
+  });
+  window.addEventListener('hashchange', () => showReferences());
   showReferences();
 })();
 
