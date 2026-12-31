@@ -1387,26 +1387,38 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
           <g class="line-group" id="case-pftb">
             <rect class="card-box" x="16" y="412" width="242" height="120" rx="9"/>
             <rect class="card-accent" x="16" y="412" width="4" height="120" rx="0" clip-path="url(#cq-clip-l3)"/>
-            <a class="card-link" id="line-a03" href="pftb/index.html" aria-label="全氟叔丁基（PFtB）化学（1966年及后续）">
-              <rect class="hit-area" x="21" y="414" width="234" height="45" rx="5"/>
-              <text class="card-kicker" x="31" y="430">1966年及后续</text>
-              <text class="card-title" x="31" y="452">全氟叔丁基（PFtB）化学</text>
+            <a class="card-link" id="line-a03" href="pftb/index.html" aria-label="全氟叔丁基化学（PFtB，1964 年收稿，1966 年发表）">
+              <rect class="hit-area" x="21" y="413" width="234" height="34" rx="5"/>
+              <text class="card-kicker" x="31" y="425">1964 年收稿 · 1966 年发表</text>
+              <text class="card-title" x="31" y="442">全氟叔丁基化学</text>
             </a>
-            <a class="topic-link" href="pftb/index.html#pftb-feedstock">
-              <rect class="chip-box" x="28" y="462" width="106" height="28" rx="5"/>
-              <text class="chip-text" x="81" y="480" text-anchor="middle">原料来源与合作</text>
+            <a class="topic-link" href="pftb/origins.html#pftb-feedstock" aria-label="全氟异丁烯的来源与团队合作">
+              <rect class="chip-box" x="28" y="448" width="106" height="26" rx="5"/>
+              <text class="chip-text" x="81" y="465" text-anchor="middle">全氟异丁烯的来源</text>
             </a>
-            <a class="topic-link" href="pftb/index.html#a03-representative-study">
-              <rect class="chip-box" x="140" y="462" width="106" height="28" rx="5"/>
-              <text class="chip-text" x="193" y="480" text-anchor="middle">卤化物制备与鉴定</text>
+            <a class="topic-link" href="pftb/halides.html#a03-representative-study" aria-label="卤化物制备与鉴定，碘化物与溴化物的结构证据">
+              <rect class="chip-box" x="140" y="448" width="106" height="26" rx="5"/>
+              <text class="chip-text" x="193" y="465" text-anchor="middle">卤化物制备与鉴定</text>
             </a>
-            <a class="topic-link" href="pftb/index.html#a03-reaction-evidence">
-              <rect class="chip-box" x="28" y="495" width="106" height="28" rx="5"/>
-              <text class="chip-text" x="81" y="513" text-anchor="middle">产物与先攻卤假说</text>
+            <a class="topic-link" href="pftb/reactions.html#a03-reaction-evidence" aria-label="三条路线同得烯胺，二乙胺反应与先攻卤素假说">
+              <rect class="chip-box" x="28" y="477" width="106" height="26" rx="5"/>
+              <text class="chip-text" x="81" y="494" text-anchor="middle">三条路线同得烯胺</text>
             </a>
-            <a class="topic-link" href="pftb/index.html#a03-deep-reading">
-              <rect class="chip-box" x="140" y="495" width="106" height="28" rx="5"/>
-              <text class="chip-text" x="193" y="513" text-anchor="middle">光谱与诱导效应</text>
+            <a class="topic-link" href="pftb/spectra.html#a03-deep-reading" aria-label="从蓝移看诱导效应，比较三种碘代物的紫外溶剂位移">
+              <rect class="chip-box" x="140" y="477" width="106" height="26" rx="5"/>
+              <text class="chip-text" x="193" y="494" text-anchor="middle">从蓝移看诱导效应</text>
+            </a>
+            <a class="topic-link story-link" href="pftb/spectra.html#ai-a03">
+              <rect class="hit-area" x="28" y="505" width="102" height="26" rx="5"/>
+              <text class="chip-text" x="79" y="522" text-anchor="middle">紫外光谱交互计算</text>
+            </a>
+            <a class="topic-link story-link" id="pftb-story-st09" href="people/stories/index.html#stories-st09" aria-label="合作故事，从裂解产物中分出六氟丙烯">
+              <rect class="hit-area" x="134" y="505" width="54" height="26" rx="5"/>
+              <text class="chip-text" x="161" y="522" text-anchor="middle">合作故事</text>
+            </a>
+            <a class="topic-link story-link" href="pftb/references.html#public-references" aria-label="参考资料（全氟叔丁基化学）">
+              <rect class="hit-area" x="192" y="505" width="54" height="26" rx="5"/>
+              <text class="chip-text" x="219" y="522" text-anchor="middle">参考资料</text>
             </a>
           </g>
 
@@ -1728,6 +1740,7 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
     const lines = [...section.querySelectorAll('#cq-lines-svg .line-group')];
     const pairedLines = [industry, methods, activation];
     const enlarge = section.querySelector('#lines-diagram-panel button[aria-haspopup="dialog"]');
+    const storyKey = 'cq-pftb-story-st09';
     const directVisit = performance.getEntriesByType('navigation')[0]?.type === 'navigate';
     const linkedView = directVisit ? mapReturn() : undefined;
     // A fragment can start a smooth scroll before pageshow, including on old deep links.
@@ -1767,6 +1780,9 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
       if (exact && window.navigation?.currentEntry) {
         const state = navigation.currentEntry.getState();
         navigation.updateCurrentEntry({state: {...state, mapView: lineView}});
+      } else if (link.id === 'pftb-story-st09') {
+        // Older browsers cannot inspect the preceding navigation entries.
+        try { sessionStorage.setItem(storyKey, JSON.stringify(lineView)); } catch {}
       }
     }
     lines.forEach(line => line.addEventListener('click', rememberLine));
@@ -1775,17 +1791,34 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
     // Stories share one document, so both the outgoing and return fragments matter.
     function mapReturn() {
       const nav = window.navigation;
-      if (!nav?.currentEntry || !location.hash) return;
-      const entries = nav.entries();
-      const i = nav.currentEntry.index;
+      const entries = nav?.entries() || [];
+      const i = nav?.currentEntry?.index;
       const state = entries[i - 2]?.getState();
-      const view = state?.mapView || state?.reagentView;
-      const link = view && savedLink(view);
-      if (!link || !entries[i - 1]?.url) return;
-      const line = link.closest('.line-group');
+      let view = state?.mapView || state?.reagentView;
       const target = document.getElementById(location.hash.slice(1));
-      if (target !== section && target !== link && target !== line.querySelector('.card-link')) return;
+      if (!nav?.currentEntry) {
+        try {
+          const saved = sessionStorage.getItem(storyKey);
+          sessionStorage.removeItem(storyKey);
+          if (saved && target?.id === 'heritage-story-st09' &&
+              document.referrer === new URL('people/stories/index.html', location.href).href) {
+            view = JSON.parse(saved);
+          }
+        } catch {}
+      }
+      const link = view && savedLink(view);
+      if (!link || !target) return;
       const expected = new URL(view.href, location.href);
+      // The shared story has one static return link, to the fluoromonomer card.
+      // Retarget it only after a visit from the PFtB card in this tab.
+      if (link.id === 'pftb-story-st09' && target.id === 'heritage-story-st09' &&
+          (!nav?.currentEntry || entries[i - 1]?.url === expected.href)) {
+        history.replaceState(history.state, '', '#' + link.id);
+        return view;
+      }
+      if (!entries[i - 1]?.url) return;
+      const line = link.closest('.line-group');
+      if (target !== section && target !== link && target !== line.querySelector('.card-link')) return;
       const previous = new URL(entries[i - 1].url);
       if (previous.href === expected.href) return view;
       // PFtB writes its initial chapter into the URL. Chen chapter aliases replace
@@ -1825,6 +1858,9 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
     window.addEventListener('pageshow', event => {
       const back = event.persisted || performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
       const {lineView, f53View, ...otherState} = history.state || {};
+      if (back && lineView?.id === 'case-pftb' && !window.navigation?.currentEntry) {
+        try { sessionStorage.removeItem(storyKey); } catch {}
+      }
       // Older F-53 history entries predate the shared handler.
       const view = back ? lineView || f53View : linkedView;
       const entry = view && savedLink(view);
@@ -2032,7 +2068,7 @@ html:has(#case-activation:target, #line-a07:target) { scroll-behavior: auto; }
       <ul class="home-lines-nav">
         <li><a class="reference-line-label" href="topics/early-fluoroketones/index.html#public-references">全氟酮化学：六氟丙酮与双酚AF</a></li>
         <li><a class="reference-line-label" href="topics/fluoromonomers/index.html#public-references">含氟单体、氟橡胶与氟溴油</a></li>
-        <li><a class="reference-line-label" href="pftb/index.html#sources">全氟叔丁基（PFtB）化学</a></li>
+        <li><a class="reference-line-label" href="pftb/references.html#public-references">全氟叔丁基化学</a></li>
         <li><a class="reference-line-label" href="topics/f53/index.html#public-references">F-53铬雾抑制剂</a></li>
         <li><a class="reference-line-label" href="topics/refrigerants/index.html#public-references">制冷剂与配套技术</a></li>
         <li><a class="reference-line-label" href="topics/chen-reagent/index.html#public-references">陈试剂、三氟甲基化与二氟卡宾化学</a></li>

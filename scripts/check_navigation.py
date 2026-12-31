@@ -41,6 +41,19 @@ FLUOROMONOMER_LINKS = (
 )
 FLUOROMONOMER_PAGES = tuple(FLUOROMONOMER_DIRECTORY + href.split('#')[0]
                             for _, href in FLUOROMONOMER_LINKS)
+PFTB_TITLE = '全氟叔丁基化学'
+PFTB_LINKS = (
+    (PFTB_TITLE, 'pftb/index.html'),
+    ('全氟异丁烯的来源', 'pftb/origins.html#pftb-feedstock'),
+    ('卤化物制备与鉴定', 'pftb/halides.html#a03-representative-study'),
+    ('三条路线同得烯胺', 'pftb/reactions.html#a03-reaction-evidence'),
+    ('从蓝移看诱导效应', 'pftb/spectra.html#a03-deep-reading'),
+    ('紫外光谱交互计算', 'pftb/spectra.html#ai-a03'),
+    ('合作故事', 'people/stories/index.html#stories-st09'),
+    ('参考资料', 'pftb/references.html#public-references'),
+)
+PFTB_PAGES = tuple(dict.fromkeys(href.partition('#')[0] for _, href in PFTB_LINKS
+                                 if href.startswith('pftb/')))
 PORPHYRIN_TITLE = '氟烷基卟啉与晚年拓展'
 PORPHYRIN_DIRECTORY = 'topics/fluoroporphyrins/'
 PORPHYRIN_LINKS = (
@@ -193,7 +206,8 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, major_ent
 
 
 def inspect_home_diagram(site, science, registry, major_entries, *, set_line=True, porphyrin_line=True,
-                         chapter_only=True, porphyrin_chapter_only=True, fluoromonomer_line=True):
+                         chapter_only=True, porphyrin_chapter_only=True, fluoromonomer_line=True,
+                         pftb_line=True):
     """Check the nine SVG links and former directory targets on the diagram-only homepage."""
     panel = one((n for n in science.nodes() if n.attrs.get('id') == 'lines-diagram-panel'),
                 'Research diagram panel')
@@ -217,7 +231,8 @@ def inspect_home_diagram(site, science, registry, major_entries, *, set_line=Tru
         '含氟离子液体': 'achievements/index.html#record-fluorinated-ionic-liquids',
         '内侧碳氟烷基化': 'topics/fluoroporphyrins/index.html#a08-inner-carbon',
     }
-    subtopics = set()
+    subtopics = {}
+    subtopic_count = 0
     for group, entry, line in zip(groups, entries, registry):
         number = line['id']
         title = one((n for n in entry.nodes() if n.attrs.get('class') in
@@ -257,6 +272,16 @@ def inspect_home_diagram(site, science, registry, major_entries, *, set_line=Tru
                     children[4].attrs.get('id') != 'heritage-story-st09'):
                 raise ValueError('A02 must link to its four chapters, cooperation story and references in order')
             routes.update(FLUOROMONOMER_PAGES)
+        if number == 'A03' and pftb_line:
+            actual = [(title.text(), entry.attrs['href'])]
+            for a in children:
+                caption = one((n for n in a.nodes() if n.tag == 'text'), 'A03 visible link caption')
+                actual.append((caption.text(), a.attrs['href']))
+            if (group.attrs.get('id') != 'case-pftb' or links(group)[0] is not entry
+                    or period.text() != '1964 年收稿 · 1966 年发表' or actual != list(PFTB_LINKS)
+                    or children[5].attrs.get('id') != 'pftb-story-st09'):
+                raise ValueError('A03 must show its chronology and eight ordered PFtB links')
+            routes.update(PFTB_PAGES)
         if number == 'A04':
             # Before v317 the four chapter links were paired with numbered figures.
             chapters = (
@@ -318,14 +343,20 @@ def inspect_home_diagram(site, science, registry, major_entries, *, set_line=Tru
             if number == 'A09' and (page == 'people/sources/index.html' or link.text() == '学术档案'):
                 if (link.text(), page, anchor) != ('学术档案', 'people/sources/index.html', 'a09-academic-archive'):
                     raise ValueError('The academic archive must open the bibliography directly')
+            previous = subtopics.get((page, anchor))
+            # The two lines share this one collaboration story through distinct SVG links.
+            shared_story = (pftb_line and previous == 'A02' and number == 'A03'
+                            and (page, anchor) == ('people/stories/index.html', 'stories-st09')
+                            and link.attrs.get('id') == 'pftb-story-st09')
             if (not link.text() or not anchor or page not in routes | {'people/stories/index.html'}
-                    or (page, anchor) in subtopics):
+                    or (previous and not shared_story)):
                 raise ValueError(number+' has an incorrect or duplicate entry: '+link.text())
-            subtopics.add((page, anchor))
+            subtopics[page, anchor] = number
+            subtopic_count += 1
     return {'primary_line_labels': titles, 'label_location': 'names', 'supplemental_archives_nested': True,
             'achievement_preview_lines': LINES[:8], 'heritage_entry': 'A09',
             'compatibility_anchors': ['topic-preview', 'overview', *aliases],
-            'directory_layout': 'interactive-diagram', 'subtopic_links': len(subtopics)}
+            'directory_layout': 'interactive-diagram', 'subtopic_links': subtopic_count}
 
 
 def inspect_navigation(root: Path = ROOT) -> dict:
@@ -367,6 +398,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
         chapter_only = root == ROOT or (root/'provenance/platform-presentation.v317.json').is_file()
         porphyrin_chapter_only = root == ROOT or (root/'provenance/platform-presentation.v318.json').is_file()
         fluoromonomer_line = root == ROOT or (root/'provenance/platform-presentation.v343.json').is_file()
+        pftb_line = root == ROOT or (root/'provenance/platform-presentation.v347.json').is_file()
         major_entries = (HOMEPAGE_MAJOR_ENTRIES
                          if (root/'provenance/platform-presentation.v126.json').is_file() else {})
 
@@ -416,6 +448,13 @@ def inspect_navigation(root: Path = ROOT) -> dict:
             for name in FLUOROMONOMER_PAGES:
                 if owners.setdefault(name, 'A02') != 'A02':
                     raise ValueError('An A02 chapter belongs to another research line')
+        if pftb_line:
+            for name in PFTB_PAGES:
+                if owners.setdefault(name, 'A03') != 'A03':
+                    raise ValueError('A PFtB page belongs to another research line')
+            for _, href in PFTB_LINKS[1:]:
+                name, _, anchor = href.partition('#')
+                one((n for n in page(name).nodes() if n.attrs.get('id') == anchor), href)
         for name, owner in owners.items():
             def topic_check(name=name, owner=owner):
                 anchors = links(page(name))
@@ -434,6 +473,8 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                     return {'achievement_line': owner, 'directory_links_checked': len(indexes)}
                 if fluoromonomer_line and owner == 'A02' and name.startswith(FLUOROMONOMER_DIRECTORY):
                     valid_labels = {f'所属成果线：{FLUOROMONOMER_TITLE}'}
+                elif pftb_line and owner == 'A03':
+                    valid_labels = {f'所属成果线：{PFTB_TITLE}'}
                 elif porphyrin_line and owner == 'A08' and name.startswith(PORPHYRIN_DIRECTORY):
                     valid_labels = {f'所属成果线：{PORPHYRIN_TITLE}'}
                 else:
@@ -486,11 +527,19 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                         raise ValueError(ident+' must remain inside the retained achievement-line preview')
                 if name == 'index.html' and 'home-research-lines' in science.attrs.get('class', '').split():
                     if diagram_only:
+                        if pftb_line:
+                            refs = one((n for n in overview.nodes() if n.tag == 'nav' and
+                                        'home-reference-topics' in n.attrs.get('class', '').split()),
+                                       'Homepage reference index')
+                            ref = one((a for a in links(refs) if a.attrs['href'].startswith('pftb/')),
+                                      'A03 reference index entry')
+                            if ref.text() != PFTB_TITLE or ref.attrs['href'] != PFTB_LINKS[-1][1]:
+                                raise ValueError('The A03 reference entry must open the PFtB references')
                         return inspect_home_diagram(site, science, registry, major_entries,
                                                     set_line=set_line, porphyrin_line=porphyrin_line,
                                                     chapter_only=chapter_only,
                                                     porphyrin_chapter_only=porphyrin_chapter_only,
-                                                    fluoromonomer_line=fluoromonomer_line)
+                                                    fluoromonomer_line=fluoromonomer_line, pftb_line=pftb_line)
                     result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries,
                                                           label_location=result['label_location']))
                     return result

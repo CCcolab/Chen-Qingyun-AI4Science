@@ -1,0 +1,285 @@
+{
+  "schema_version": "347.0",
+  "presentation_id": "PLATFORM-PFTB-MAP-20261231-v347",
+  "publication_kind": "pftb_map",
+  "previous_presentation_commit": "11112321ebd075832780f5c3eb03d901c4afde66",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v346.json",
+    "sha256": "e11da0635e9901d7dcba85e623745653d4127023f6c8b03f633944f360e87ab9",
+    "presentation_id": "PLATFORM-PFTB-REVIEW-20261231-v346"
+  },
+  "change_reason": "更新首页全氟叔丁基化学模块与资料索引，标明收稿和发表年份。八个入口直达总览、四个研究板块、紫外光谱交互计算、合作故事和参考资料。保留原有定位，校验与含氟单体专题共用的合作故事及六页回链。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "99ff4d380cfa3e7b0a4a9b0639d5eea332450b9ee7af47db0af678c675d21949",
+      "old_bytes": 317841,
+      "new_sha256": "68f55c7d67069764cd5b7f57c96a82762af27494e3c8c903992583292882d5b9",
+      "new_bytes": 320350,
+      "edits": [
+        {
+          "old_offset": 117687,
+          "replacement": 0
+        },
+        {
+          "old_offset": 118099,
+          "replacement": 1
+        },
+        {
+          "old_offset": 118377,
+          "replacement": 2
+        },
+        {
+          "old_offset": 118670,
+          "replacement": 3
+        },
+        {
+          "old_offset": 118958,
+          "replacement": 4
+        },
+        {
+          "old_offset": 143916,
+          "replacement": 5
+        },
+        {
+          "old_offset": 146128,
+          "replacement": 6
+        },
+        {
+          "old_offset": 146448,
+          "replacement": 7
+        },
+        {
+          "old_offset": 146629,
+          "replacement": 8
+        },
+        {
+          "old_offset": 146730,
+          "replacement": 9
+        },
+        {
+          "old_offset": 146827,
+          "replacement": 10
+        },
+        {
+          "old_offset": 147001,
+          "replacement": 11
+        },
+        {
+          "old_offset": 149015,
+          "replacement": 12
+        },
+        {
+          "old_offset": 193387,
+          "replacement": 13
+        }
+      ]
+    },
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "0c1529bdcddacb4b138c6f4d0a4c4deb8021c1a3ec14353d5b91f0c7b71c31e7",
+      "old_bytes": 33691,
+      "new_sha256": "081867c955358e54545125b1459ee7326b0b7c5168ac773a536ebced68033c6c",
+      "new_bytes": 36910,
+      "edits": [
+        {
+          "old_offset": 1960,
+          "replacement": 14
+        },
+        {
+          "old_offset": 8914,
+          "replacement": 15
+        },
+        {
+          "old_offset": 10714,
+          "replacement": 16
+        },
+        {
+          "old_offset": 13419,
+          "replacement": 17
+        },
+        {
+          "old_offset": 17651,
+          "replacement": 18
+        },
+        {
+          "old_offset": 17751,
+          "replacement": 19
+        },
+        {
+          "old_offset": 17898,
+          "replacement": 20
+        },
+        {
+          "old_offset": 18203,
+          "replacement": 21
+        },
+        {
+          "old_offset": 20645,
+          "replacement": 22
+        },
+        {
+          "old_offset": 24145,
+          "replacement": 23
+        },
+        {
+          "old_offset": 25633,
+          "replacement": 24
+        },
+        {
+          "old_offset": 29635,
+          "replacement": 25
+        },
+        {
+          "old_offset": 30007,
+          "replacement": 26
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "48a97d02063ee50065c9d90b340063ef8126ad9ef5449e91dc2bb22adb65f971",
+      "old_bytes": 49709,
+      "new_sha256": "ff45330c787e8d5ec6122662bd5f8069da75b6d0f7799dd5794c43c60ce84182",
+      "new_bytes": 49803,
+      "edits": [
+        {
+          "old_offset": 18889,
+          "replacement": 27
+        },
+        {
+          "old_offset": 44667,
+          "replacement": 28
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "            <a class=\"card-link\" id=\"line-a03\" href=\"pftb/index.html\" aria-label=\"全氟叔丁基（PFtB）化学（1966年及后续）\">\n              <rect class=\"hit-area\" x=\"21\" y=\"414\" width=\"234\" height=\"45\" rx=\"5\"/>\n              <text class=\"card-kicker\" x=\"31\" y=\"430\">1966年及后续</text>\n              <text class=\"card-title\" x=\"31\" y=\"452\">全氟叔丁基（PFtB）化学</text>\n",
+      "new": "            <a class=\"card-link\" id=\"line-a03\" href=\"pftb/index.html\" aria-label=\"全氟叔丁基化学（PFtB，1964 年收稿，1966 年发表）\">\n              <rect class=\"hit-area\" x=\"21\" y=\"413\" width=\"234\" height=\"34\" rx=\"5\"/>\n              <text class=\"card-kicker\" x=\"31\" y=\"425\">1964 年收稿 · 1966 年发表</text>\n              <text class=\"card-title\" x=\"31\" y=\"442\">全氟叔丁基化学</text>\n"
+    },
+    {
+      "old": "            <a class=\"topic-link\" href=\"pftb/index.html#pftb-feedstock\">\n              <rect class=\"chip-box\" x=\"28\" y=\"462\" width=\"106\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"81\" y=\"480\" text-anchor=\"middle\">原料来源与合作</text>\n",
+      "new": "            <a class=\"topic-link\" href=\"pftb/origins.html#pftb-feedstock\" aria-label=\"全氟异丁烯的来源与团队合作\">\n              <rect class=\"chip-box\" x=\"28\" y=\"448\" width=\"106\" height=\"26\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"81\" y=\"465\" text-anchor=\"middle\">全氟异丁烯的来源</text>\n"
+    },
+    {
+      "old": "            <a class=\"topic-link\" href=\"pftb/index.html#a03-representative-study\">\n              <rect class=\"chip-box\" x=\"140\" y=\"462\" width=\"106\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"193\" y=\"480\" text-anchor=\"middle\">卤化物制备与鉴定</text>\n",
+      "new": "            <a class=\"topic-link\" href=\"pftb/halides.html#a03-representative-study\" aria-label=\"卤化物制备与鉴定，碘化物与溴化物的结构证据\">\n              <rect class=\"chip-box\" x=\"140\" y=\"448\" width=\"106\" height=\"26\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"193\" y=\"465\" text-anchor=\"middle\">卤化物制备与鉴定</text>\n"
+    },
+    {
+      "old": "            <a class=\"topic-link\" href=\"pftb/index.html#a03-reaction-evidence\">\n              <rect class=\"chip-box\" x=\"28\" y=\"495\" width=\"106\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"81\" y=\"513\" text-anchor=\"middle\">产物与先攻卤假说</text>\n",
+      "new": "            <a class=\"topic-link\" href=\"pftb/reactions.html#a03-reaction-evidence\" aria-label=\"三条路线同得烯胺，二乙胺反应与先攻卤素假说\">\n              <rect class=\"chip-box\" x=\"28\" y=\"477\" width=\"106\" height=\"26\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"81\" y=\"494\" text-anchor=\"middle\">三条路线同得烯胺</text>\n"
+    },
+    {
+      "old": "            <a class=\"topic-link\" href=\"pftb/index.html#a03-deep-reading\">\n              <rect class=\"chip-box\" x=\"140\" y=\"495\" width=\"106\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"193\" y=\"513\" text-anchor=\"middle\">光谱与诱导效应</text>\n",
+      "new": "            <a class=\"topic-link\" href=\"pftb/spectra.html#a03-deep-reading\" aria-label=\"从蓝移看诱导效应，比较三种碘代物的紫外溶剂位移\">\n              <rect class=\"chip-box\" x=\"140\" y=\"477\" width=\"106\" height=\"26\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"193\" y=\"494\" text-anchor=\"middle\">从蓝移看诱导效应</text>\n            </a>\n            <a class=\"topic-link story-link\" href=\"pftb/spectra.html#ai-a03\">\n              <rect class=\"hit-area\" x=\"28\" y=\"505\" width=\"102\" height=\"26\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"79\" y=\"522\" text-anchor=\"middle\">紫外光谱交互计算</text>\n            </a>\n            <a class=\"topic-link story-link\" id=\"pftb-story-st09\" href=\"people/stories/index.html#stories-st09\" aria-label=\"合作故事，从裂解产物中分出六氟丙烯\">\n              <rect class=\"hit-area\" x=\"134\" y=\"505\" width=\"54\" height=\"26\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"161\" y=\"522\" text-anchor=\"middle\">合作故事</text>\n            </a>\n            <a class=\"topic-link story-link\" href=\"pftb/references.html#public-references\" aria-label=\"参考资料（全氟叔丁基化学）\">\n              <rect class=\"hit-area\" x=\"192\" y=\"505\" width=\"54\" height=\"26\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"219\" y=\"522\" text-anchor=\"middle\">参考资料</text>\n"
+    },
+    {
+      "old": "",
+      "new": "    const storyKey = 'cq-pftb-story-st09';\n"
+    },
+    {
+      "old": "",
+      "new": "      } else if (link.id === 'pftb-story-st09') {\n        // Older browsers cannot inspect the preceding navigation entries.\n        try { sessionStorage.setItem(storyKey, JSON.stringify(lineView)); } catch {}\n"
+    },
+    {
+      "old": "      if (!nav?.currentEntry || !location.hash) return;\n      const entries = nav.entries();\n      const i = nav.currentEntry.index;\n",
+      "new": "      const entries = nav?.entries() || [];\n      const i = nav?.currentEntry?.index;\n"
+    },
+    {
+      "old": "      const view = state?.mapView || state?.reagentView;\n",
+      "new": "      let view = state?.mapView || state?.reagentView;\n      const target = document.getElementById(location.hash.slice(1));\n      if (!nav?.currentEntry) {\n        try {\n          const saved = sessionStorage.getItem(storyKey);\n          sessionStorage.removeItem(storyKey);\n          if (saved && target?.id === 'heritage-story-st09' &&\n              document.referrer === new URL('people/stories/index.html', location.href).href) {\n            view = JSON.parse(saved);\n          }\n        } catch {}\n      }\n"
+    },
+    {
+      "old": "      if (!link || !entries[i - 1]?.url) return;\n",
+      "new": "      if (!link || !target) return;\n      const expected = new URL(view.href, location.href);\n      // The shared story has one static return link, to the fluoromonomer card.\n      // Retarget it only after a visit from the PFtB card in this tab.\n      if (link.id === 'pftb-story-st09' && target.id === 'heritage-story-st09' &&\n          (!nav?.currentEntry || entries[i - 1]?.url === expected.href)) {\n        history.replaceState(history.state, '', '#' + link.id);\n        return view;\n      }\n      if (!entries[i - 1]?.url) return;\n"
+    },
+    {
+      "old": "      const target = document.getElementById(location.hash.slice(1));\n",
+      "new": ""
+    },
+    {
+      "old": "      const expected = new URL(view.href, location.href);\n",
+      "new": ""
+    },
+    {
+      "old": "",
+      "new": "      if (back && lineView?.id === 'case-pftb' && !window.navigation?.currentEntry) {\n        try { sessionStorage.removeItem(storyKey); } catch {}\n      }\n"
+    },
+    {
+      "old": "        <li><a class=\"reference-line-label\" href=\"pftb/index.html#sources\">全氟叔丁基（PFtB）化学</a></li>\n",
+      "new": "        <li><a class=\"reference-line-label\" href=\"pftb/references.html#public-references\">全氟叔丁基化学</a></li>\n"
+    },
+    {
+      "old": "",
+      "new": "PFTB_TITLE = '全氟叔丁基化学'\nPFTB_LINKS = (\n    (PFTB_TITLE, 'pftb/index.html'),\n    ('全氟异丁烯的来源', 'pftb/origins.html#pftb-feedstock'),\n    ('卤化物制备与鉴定', 'pftb/halides.html#a03-representative-study'),\n    ('三条路线同得烯胺', 'pftb/reactions.html#a03-reaction-evidence'),\n    ('从蓝移看诱导效应', 'pftb/spectra.html#a03-deep-reading'),\n    ('紫外光谱交互计算', 'pftb/spectra.html#ai-a03'),\n    ('合作故事', 'people/stories/index.html#stories-st09'),\n    ('参考资料', 'pftb/references.html#public-references'),\n)\nPFTB_PAGES = tuple(dict.fromkeys(href.partition('#')[0] for _, href in PFTB_LINKS\n                                 if href.startswith('pftb/')))\n"
+    },
+    {
+      "old": "                         chapter_only=True, porphyrin_chapter_only=True, fluoromonomer_line=True):\n",
+      "new": "                         chapter_only=True, porphyrin_chapter_only=True, fluoromonomer_line=True,\n                         pftb_line=True):\n"
+    },
+    {
+      "old": "    subtopics = set()\n",
+      "new": "    subtopics = {}\n    subtopic_count = 0\n"
+    },
+    {
+      "old": "",
+      "new": "        if number == 'A03' and pftb_line:\n            actual = [(title.text(), entry.attrs['href'])]\n            for a in children:\n                caption = one((n for n in a.nodes() if n.tag == 'text'), 'A03 visible link caption')\n                actual.append((caption.text(), a.attrs['href']))\n            if (group.attrs.get('id') != 'case-pftb' or links(group)[0] is not entry\n                    or period.text() != '1964 年收稿 · 1966 年发表' or actual != list(PFTB_LINKS)\n                    or children[5].attrs.get('id') != 'pftb-story-st09'):\n                raise ValueError('A03 must show its chronology and eight ordered PFtB links')\n            routes.update(PFTB_PAGES)\n"
+    },
+    {
+      "old": "",
+      "new": "            previous = subtopics.get((page, anchor))\n            # The two lines share this one collaboration story through distinct SVG links.\n            shared_story = (pftb_line and previous == 'A02' and number == 'A03'\n                            and (page, anchor) == ('people/stories/index.html', 'stories-st09')\n                            and link.attrs.get('id') == 'pftb-story-st09')\n"
+    },
+    {
+      "old": "                    or (page, anchor) in subtopics):\n",
+      "new": "                    or (previous and not shared_story)):\n"
+    },
+    {
+      "old": "            subtopics.add((page, anchor))\n",
+      "new": "            subtopics[page, anchor] = number\n            subtopic_count += 1\n"
+    },
+    {
+      "old": "            'directory_layout': 'interactive-diagram', 'subtopic_links': len(subtopics)}\n",
+      "new": "            'directory_layout': 'interactive-diagram', 'subtopic_links': subtopic_count}\n"
+    },
+    {
+      "old": "",
+      "new": "        pftb_line = root == ROOT or (root/'provenance/platform-presentation.v347.json').is_file()\n"
+    },
+    {
+      "old": "",
+      "new": "        if pftb_line:\n            for name in PFTB_PAGES:\n                if owners.setdefault(name, 'A03') != 'A03':\n                    raise ValueError('A PFtB page belongs to another research line')\n            for _, href in PFTB_LINKS[1:]:\n                name, _, anchor = href.partition('#')\n                one((n for n in page(name).nodes() if n.attrs.get('id') == anchor), href)\n"
+    },
+    {
+      "old": "",
+      "new": "                elif pftb_line and owner == 'A03':\n                    valid_labels = {f'所属成果线：{PFTB_TITLE}'}\n"
+    },
+    {
+      "old": "",
+      "new": "                        if pftb_line:\n                            refs = one((n for n in overview.nodes() if n.tag == 'nav' and\n                                        'home-reference-topics' in n.attrs.get('class', '').split()),\n                                       'Homepage reference index')\n                            ref = one((a for a in links(refs) if a.attrs['href'].startswith('pftb/')),\n                                      'A03 reference index entry')\n                            if ref.text() != PFTB_TITLE or ref.attrs['href'] != PFTB_LINKS[-1][1]:\n                                raise ValueError('The A03 reference entry must open the PFtB references')\n"
+    },
+    {
+      "old": "                                                    fluoromonomer_line=fluoromonomer_line)\n",
+      "new": "                                                    fluoromonomer_line=fluoromonomer_line, pftb_line=pftb_line)\n"
+    },
+    {
+      "old": "",
+      "new": "import pftb_map_publication as pftb_map\n"
+    },
+    {
+      "old": "                 (pftb_review, pftb_review.V345_ADDITIONS))\n",
+      "new": "                 (pftb_review, pftb_review.V345_ADDITIONS),\n                 (pftb_map, pftb_map.V346_ADDITIONS))\n"
+    }
+  ]
+}
