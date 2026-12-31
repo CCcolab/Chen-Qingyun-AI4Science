@@ -1,0 +1,955 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" id="cq-panorama-brief-v2" width="1440" height="820" role="img" aria-labelledby="bv2-title bv2-desc">
+  <title id="bv2-title">陈庆云与合作者的有机氟化学核心反应</title>
+  <desc id="bv2-desc">按八条有机氟化学成果线模块化呈现的核心实验转化与结构对照：01 六氟丙酮与苯酚缩合制双酚 AF（双 CF3 中心非手性，楔线仅示空间取向）；02 含氟单体与调聚（CF2=CFBr 调聚制氟溴油，裂解混合物低温分馏得 HFP、副产全氟异丁烯，另列 VDF 为共聚及 1980 年调聚研究单体）；03 全氟叔丁基卤化物反应性（全氟叔丁基碘、溴与全氟异丁烯同得烯胺 VII 及先攻卤素假说）；04 四氟乙烷-β-磺内酯非电解开环制 F-53 钾盐（2001 年回顾所列结构）；05 含氟制冷剂转化（1978 年致冷剂小组报道 F-115 制备，另与 F-22 配制 F-502；1989 年后开展 HFC-134a 液相氟化及配套冷冻机油研究）；06 陈试剂（MFSDA，本身无 CF3，拟 CuCF3 中间体）铜催化三氟甲基化及硅酯 TFDA 无铜（拟 :CF2 中间体）二氟环丙烷化；07 1984 年起单电子转移氟烷基化及 2006 年经四碳侧链中间体 3a 先断 C–I 后断 C–Cl 关环得 4a；08 2003—2022 年氟烷基卟啉与大环重构（2007 年同一四-CF3 铜卟啉分叉得 18π 芳香游离碱与 20π 非芳香异卟啉 2，以及 2022 年 Ag(III) 氮错位卟啉吡咯开环得产物无氟无银的嵌环三键大环 Pyne1）。</desc>
+
+  <defs>
+    <style>
+      #cq-panorama-brief-v2 .bg { fill: #fffefa; }
+      #cq-panorama-brief-v2 .card { fill: #f9fbfa; stroke: #cfe0d9; stroke-width: 1.35; }
+      #cq-panorama-brief-v2 .card-bar { fill: #ebf5f0; }
+      #cq-panorama-brief-v2 .card-num { font-family: Verdana, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #fffefa; }
+      #cq-panorama-brief-v2 .card-yr { font-family: "Noto Sans SC", Verdana, "Microsoft YaHei", sans-serif; font-size: 13.5px; font-weight: 700; fill: #0d6a5d; }
+      #cq-panorama-brief-v2 .card-ttl { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 16.5px; font-weight: 700; fill: #123336; }
+
+      #cq-panorama-brief-v2 .title-main { font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; font-size: 25px; font-weight: 700; fill: #122d30; letter-spacing: 0.4px; }
+      #cq-panorama-brief-v2 .title-yr { font-family: "Noto Sans SC", Verdana, sans-serif; font-size: 15px; font-weight: 600; fill: #3f6166; }
+
+      #cq-panorama-brief-v2 .cond { font-family: Verdana, "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 14.5px; font-weight: 700; fill: #1b3f46; }
+      #cq-panorama-brief-v2 .cond-sm { font-family: Verdana, "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 14px; font-weight: 700; fill: #1b3f46; }
+      #cq-panorama-brief-v2 .tag-t { font-family: "Noto Sans SC", Verdana, "Microsoft YaHei", sans-serif; font-size: 14px; font-weight: 700; fill: #0d6a5d; }
+      #cq-panorama-brief-v2 .tag-g { font-family: "Noto Sans SC", Verdana, "Microsoft YaHei", sans-serif; font-size: 13.8px; font-weight: 700; fill: #9c5510; }
+      #cq-panorama-brief-v2 .tag-n { font-family: "Noto Sans SC", Verdana, "Microsoft YaHei", sans-serif; font-size: 14px; font-weight: 700; fill: #1c5682; }
+      #cq-panorama-brief-v2 .tag-r { font-family: "Noto Sans SC", Verdana, "Microsoft YaHei", sans-serif; font-size: 14px; font-weight: 700; fill: #b83227; }
+      #cq-panorama-brief-v2 .sub-note { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 13.2px; font-weight: 500; fill: #4a656c; }
+      #cq-panorama-brief-v2 .foot { font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif; font-size: 14px; fill: #526c73; }
+
+      #cq-panorama-brief-v2 .chem-xl { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 16.5px; font-weight: 700; fill: #142a2f; }
+      #cq-panorama-brief-v2 .chem-lg { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #142a2f; }
+      #cq-panorama-brief-v2 .chem-md { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #142a2f; }
+      #cq-panorama-brief-v2 .chem-sm { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 12.6px; font-weight: 700; fill: #142a2f; }
+      #cq-panorama-brief-v2 .chem-xs { font-family: Verdana, "DejaVu Sans", Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #142a2f; }
+
+      #cq-panorama-brief-v2 .c-ink { fill: #142a2f; }
+      #cq-panorama-brief-v2 .c-slate { fill: #3f5860; }
+      #cq-panorama-brief-v2 .c-teal { fill: #0d6a5d; }
+      #cq-panorama-brief-v2 .c-blue { fill: #1c5682; }
+      #cq-panorama-brief-v2 .c-gold { fill: #9c5510; }
+      #cq-panorama-brief-v2 .c-red { fill: #b83227; }
+      #cq-panorama-brief-v2 .c-violet { fill: #6d32a8; }
+
+      #cq-panorama-brief-v2 .pill-teal { fill: #e8f5f0; stroke: #a8d2c3; stroke-width: 1.1; }
+      #cq-panorama-brief-v2 .pill-gold { fill: #fdf4e7; stroke: #deb988; stroke-width: 1.15; }
+      #cq-panorama-brief-v2 .pill-gold-dash { fill: #fffaf2; stroke: #c99758; stroke-width: 1.25; stroke-dasharray: 4 2.5; }
+      #cq-panorama-brief-v2 .pill-blue { fill: #eef5fa; stroke: #b3cee0; stroke-width: 1.1; }
+      #cq-panorama-brief-v2 .pill-white { fill: #ffffff; stroke: #c6dcd4; stroke-width: 1.15; }
+
+      #cq-panorama-brief-v2 .hit { fill: transparent; }
+      #cq-panorama-brief-v2 .svg-link { cursor: pointer; text-decoration: none; transition: opacity 0.15s ease; }
+      #cq-panorama-brief-v2 .svg-link:hover .card,
+      #cq-panorama-brief-v2 .svg-link:focus .card { stroke: #0d6a5d; stroke-width: 2; fill: #f4faf7; }
+      #cq-panorama-brief-v2 .svg-link:hover .card-ttl,
+      #cq-panorama-brief-v2 .svg-link:focus .card-ttl { fill: #0d6a5d; text-decoration: underline; }
+      #cq-panorama-brief-v2 .svg-link.sub-link:hover { opacity: 0.84; }
+    </style>
+
+    <!-- Unique bv2-* marker IDs to prevent any cross-SVG ID collision -->
+    <marker id="bv2-a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.4" markerHeight="6.4" orient="auto-start-reverse">
+      <path d="M 1 1.4 L 8.8 5 L 1 8.6 z" fill="#0d6a5d"/>
+    </marker>
+    <marker id="bv2-a-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.2" markerHeight="6.2" orient="auto-start-reverse">
+      <path d="M 1 1.4 L 8.8 5 L 1 8.6 z" fill="#1c5682"/>
+    </marker>
+    <marker id="bv2-a-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.0" markerHeight="6.0" orient="auto-start-reverse">
+      <path d="M 1 1.4 L 8.8 5 L 1 8.6 z" fill="#b36518"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1440" height="820"/>
+
+  <!-- =========================================================================
+       HEADER & COMPACT LEGEND (y = 0..60)
+       ========================================================================= -->
+  <text class="title-main" x="18" y="38">陈庆云与合作者的有机氟化学核心反应</text>
+  <text class="title-yr" x="478" y="37">1958—2022 年</text>
+
+  <g transform="translate(636, 11)" aria-label="图例：实验转化、原料联系、反应断键、新成键与含氟核心、拟议机理与中间体、楔线仅示空间取向">
+    <rect x="0" y="0" width="788" height="40" rx="11" fill="#f5f9f7" stroke="#cfe0d9" stroke-width="1.1"/>
+    <line x1="14" y1="20" x2="40" y2="20" stroke="#0d6a5d" stroke-width="2.5" marker-end="url(#bv2-a-teal)"/>
+    <text class="tag-t" x="47" y="25">实验转化</text>
+
+    <line x1="113" y1="20" x2="139" y2="20" stroke="#b36518" stroke-width="2.2" stroke-dasharray="4.5 3" marker-end="url(#bv2-a-gold)"/>
+    <text class="tag-g" x="146" y="25">联系</text>
+
+    <line x1="184" y1="10" x2="184" y2="30" stroke="#cfe0d9" stroke-width="1"/>
+
+    <line x1="196" y1="20" x2="218" y2="20" stroke="#b83227" stroke-width="3.2" stroke-linecap="round"/>
+    <text class="cond-sm" x="225" y="25">反应断键</text>
+
+    <line x1="292" y1="20" x2="314" y2="20" stroke="#0d6a5d" stroke-width="3.2" stroke-linecap="round"/>
+    <text class="cond-sm" x="321" y="25">新成键 / 含氟核心</text>
+
+    <rect class="pill-gold-dash" x="454" y="10" width="16" height="20" rx="4"/>
+    <text class="cond-sm" x="477" y="25">拟议机理与中间体</text>
+
+    <line x1="600" y1="10" x2="600" y2="30" stroke="#cfe0d9" stroke-width="1"/>
+
+    <polygon points="612.0,26.0 626.6,15.4 621.4,10.6" fill="#1c5682"/>
+    <line x1="633.4" y1="23.5" x2="632.2" y2="22.4" stroke="#1c5682" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="636.8" y1="21.1" x2="634.4" y2="18.8" stroke="#1c5682" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="640.2" y1="18.6" x2="636.5" y2="15.2" stroke="#1c5682" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="643.6" y1="16.2" x2="638.7" y2="11.6" stroke="#1c5682" stroke-width="1.5" stroke-linecap="round"/>
+    <text class="tag-n" x="650" y="25">楔线仅示空间取向</text>
+  </g>
+
+
+  <!-- =========================================================================
+       ROW 1 (y = 66..418, h = 352): CARDS 01-04 (w = 343 each, gap = 12)
+       x: 16, 371, 726, 1081
+       ========================================================================= -->
+
+  <!-- ==================== CARD 01: A01 Hexafluoroacetone + Phenol -> Bisphenol AF ==================== -->
+  <a id="bv2-link-a01" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/early-fluoroketones/index.html" target="_top" aria-label="01 六氟丙酮与苯酚缩合：无水 HF 下对位缩合制双酚 AF">
+    <title>1958—1960 年：两个 CF₃ 强吸电子活化六氟丙酮羰基，无水 HF 下与苯酚对位双缩合制得双酚 AF（双 CF₃ 中心非手性，楔线仅示空间取向）</title>
+    <g id="mech-a01" transform="translate(16, 66)">
+      <rect class="card" x="0" y="0" width="343" height="352" rx="14"/>
+      <path class="card-bar" d="M 14,1 H 329 Q 342,1 342,14 V 44 H 1 V 14 Q 1,1 14,1 Z"/>
+      <rect x="10" y="10" width="28" height="24" rx="7" fill="#0d6a5d"/>
+      <text class="card-num" x="24" y="27" text-anchor="middle">01</text>
+      <text class="card-ttl" x="45" y="28">六氟丙酮与苯酚缩合</text>
+      <text class="card-yr" x="331" y="27" text-anchor="end">1958—1960 年</text>
+
+      <!-- (CF3)2C=O + 2 PhOH -->
+      <g transform="translate(22, 122)">
+        <line x1="57.0" y1="0.0" x2="57.0" y2="-32.0" stroke="#b83227" stroke-width="2.4" stroke-linecap="round"/>
+        <line x1="51.0" y1="0.0" x2="51.0" y2="-32.0" stroke="#b83227" stroke-width="2.4" stroke-linecap="round"/>
+        <text class="chem-xl c-ink" x="54" y="-38" text-anchor="middle">O</text>
+        <text class="tag-r" x="74" y="-4" text-anchor="start">δ⁺</text>
+        <line x1="54" y1="0" x2="28" y2="24" stroke="#0d6a5d" stroke-width="2.5"/>
+        <line x1="54" y1="0" x2="80" y2="24" stroke="#0d6a5d" stroke-width="2.5"/>
+        <text class="chem-md c-teal" x="24" y="40" text-anchor="end">F<tspan dy="2.5" font-size="10">3</tspan><tspan dy="-2.5">C</tspan></text>
+        <text class="chem-md c-teal" x="84" y="40" text-anchor="start">CF<tspan dy="2.5" font-size="10">3</tspan></text>
+
+        <text class="chem-lg" x="142" y="5" text-anchor="middle">+ 2</text>
+
+        <g transform="translate(216, 0)">
+          <polygon points="0,-24 20.8,-12 20.8,12 0,24 -20.8,12 -20.8,-12" fill="#ffffff" stroke="#142a2f" stroke-width="2.3"/>
+          <line x1="0" y1="-17.5" x2="15.2" y2="-8.8" stroke="#142a2f" stroke-width="1.6"/>
+          <line x1="15.2" y1="8.8" x2="0" y2="17.5" stroke="#142a2f" stroke-width="1.6"/>
+          <line x1="-15.2" y1="8.8" x2="-15.2" y2="-8.8" stroke="#142a2f" stroke-width="1.6"/>
+          <line x1="0" y1="-24" x2="0" y2="-38" stroke="#142a2f" stroke-width="2.2"/>
+          <text class="chem-md c-ink" x="0" y="-43" text-anchor="middle">OH</text>
+          <circle cx="0" cy="24" r="4.2" fill="#0d6a5d"/>
+        </g>
+      </g>
+
+      <line x1="171" y1="166" x2="171" y2="216" stroke="#0d6a5d" stroke-width="2.7" marker-end="url(#bv2-a-teal)"/>
+      <rect class="pill-teal" x="186" y="175" width="90" height="29" rx="14.5"/>
+      <text class="cond" x="231" y="195" text-anchor="middle">无水 HF</text>
+
+      <!-- Stereo Bisphenol AF (non-chiral center) -->
+      <g transform="translate(171, 274)">
+        <polygon points="-86,0 -67,-22 -36,-22 -17,0 -36,22 -67,22" fill="#ffffff" stroke="#142a2f" stroke-width="2.3"/>
+        <line x1="-63" y1="-16" x2="-40" y2="-16" stroke="#142a2f" stroke-width="1.5"/>
+        <line x1="-25" y1="3" x2="-38" y2="16" stroke="#142a2f" stroke-width="1.5"/>
+        <line x1="-78" y1="3" x2="-65" y2="16" stroke="#142a2f" stroke-width="1.5"/>
+        <line x1="-86" y1="0" x2="-102" y2="0" stroke="#142a2f" stroke-width="2.2"/>
+        <text class="chem-md c-ink" x="-106" y="5" text-anchor="end">HO</text>
+
+        <line x1="-17" y1="0" x2="17" y2="0" stroke="#0d6a5d" stroke-width="3.6"/>
+        <circle cx="0" cy="0" r="2.8" fill="#0d6a5d"/>
+
+        <polygon points="0.0,0.0 4.4,-29.0 -4.4,-29.0" fill="#0d6a5d"/>
+        <line x1="-0.8" y1="5.5" x2="0.8" y2="5.5" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="-1.7" y1="10.9" x2="1.7" y2="10.9" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="-2.5" y1="16.4" x2="2.5" y2="16.4" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="-3.3" y1="21.9" x2="3.3" y2="21.9" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="-4.2" y1="27.4" x2="4.2" y2="27.4" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <text class="chem-md c-teal" x="0" y="-34" text-anchor="middle">CF<tspan dy="2.5" font-size="10">3</tspan></text>
+        <text class="chem-md c-teal" x="0" y="45" text-anchor="middle">CF<tspan dy="2.5" font-size="10">3</tspan></text>
+
+        <polygon points="17,0 36,-22 67,-22 86,0 67,22 36,22" fill="#ffffff" stroke="#142a2f" stroke-width="2.3"/>
+        <line x1="40" y1="-16" x2="63" y2="-16" stroke="#142a2f" stroke-width="1.5"/>
+        <line x1="78" y1="3" x2="65" y2="16" stroke="#142a2f" stroke-width="1.5"/>
+        <line x1="25" y1="3" x2="38" y2="16" stroke="#142a2f" stroke-width="1.5"/>
+        <line x1="86" y1="0" x2="102" y2="0" stroke="#142a2f" stroke-width="2.2"/>
+        <text class="chem-md c-ink" x="106" y="5" text-anchor="start">OH</text>
+      </g>
+
+      <rect class="pill-teal" x="118" y="322" width="106" height="25" rx="12.5"/>
+      <text class="tag-t" x="171" y="340" text-anchor="middle">双酚 AF</text>
+    </g>
+  </a>
+
+
+  <!-- ==================== CARD 02: A02 Fluoromonomers ==================== -->
+  <a id="bv2-link-a02" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/fluoromonomers/index.html" target="_top" aria-label="02 含氟单体与调聚：CF2=CFBr 调聚制氟溴油，裂解混合物低温分馏得 HFP 及副产全氟异丁烯，另列共聚、调聚单体 VDF">
+    <title>1960 年代起：CF₂=CFBr 调聚制氟溴油；裂解混合物低温分馏得 HFP、副产全氟异丁烯；VDF 另列为共聚及 1980 年调聚研究单体</title>
+    <g id="mech-a02" transform="translate(371, 66)">
+      <rect class="card" x="0" y="0" width="343" height="352" rx="14"/>
+      <path class="card-bar" d="M 14,1 H 329 Q 342,1 342,14 V 44 H 1 V 14 Q 1,1 14,1 Z"/>
+      <rect x="10" y="10" width="28" height="24" rx="7" fill="#0d6a5d"/>
+      <text class="card-num" x="24" y="27" text-anchor="middle">02</text>
+      <text class="card-ttl" x="45" y="28">含氟单体与调聚</text>
+      <text class="card-yr" x="331" y="27" text-anchor="end">1960 年代起</text>
+
+      <!-- CF2=CFBr -> 氟溴油 -->
+      <g transform="translate(72, 102)">
+        <line x1="-19.0" y1="2.9" x2="19.0" y2="2.9" stroke="#142a2f" stroke-width="2.4" stroke-linecap="round"/>
+        <line x1="-19.0" y1="-2.9" x2="19.0" y2="-2.9" stroke="#142a2f" stroke-width="2.4" stroke-linecap="round"/>
+        <line x1="-19" y1="0" x2="-34" y2="-17" stroke="#0d6a5d" stroke-width="2.3"/>
+        <line x1="-19" y1="0" x2="-34" y2="17" stroke="#0d6a5d" stroke-width="2.3"/>
+        <line x1="19" y1="0" x2="34" y2="-17" stroke="#0d6a5d" stroke-width="2.3"/>
+        <line x1="19" y1="0" x2="34" y2="17" stroke="#6d32a8" stroke-width="2.4"/>
+        <text class="chem-md c-teal" x="-38" y="-16" text-anchor="end">F</text>
+        <text class="chem-md c-teal" x="-38" y="24" text-anchor="end">F</text>
+        <text class="chem-md c-teal" x="38" y="-16" text-anchor="start">F</text>
+        <text class="chem-md c-violet" x="38" y="24" text-anchor="start">Br</text>
+
+        <line x1="72" y1="0" x2="144" y2="0" stroke="#0d6a5d" stroke-width="2.5" marker-end="url(#bv2-a-teal)"/>
+        <text class="cond" x="108" y="-10" text-anchor="middle">调聚</text>
+
+        <rect class="pill-teal" x="154" y="-20" width="102" height="40" rx="10"/>
+        <text class="tag-t" x="205" y="6" text-anchor="middle" style="font-size:15.5px;">氟溴油</text>
+      </g>
+
+      <line x1="16" y1="146" x2="327" y2="146" stroke="#ddeae5" stroke-width="1.2"/>
+
+      <!-- Pyrolysis mixture -> ONLY HFP & PFIB; VDF in separate dashed box -->
+      <rect class="pill-blue" x="12" y="222" width="94" height="34" rx="17"/>
+      <text class="tag-n" x="59" y="244" text-anchor="middle" style="font-size:13.5px;">裂解混合物</text>
+
+      <path d="M 106,230 Q 118,202 138,200" fill="none" stroke="#1c5682" stroke-width="2.1" stroke-dasharray="5 3" marker-end="url(#bv2-a-navy)"/>
+      <text class="tag-n" x="84" y="184" text-anchor="middle" style="font-size:13.2px;">低温分馏</text>
+
+      <!-- HFP ONLY -->
+      <g transform="translate(182, 200)">
+        <line x1="-12.0" y1="2.5" x2="12.0" y2="2.5" stroke="#142a2f" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="-12.0" y1="-2.5" x2="12.0" y2="-2.5" stroke="#142a2f" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="-12" y1="0" x2="-22" y2="-13" stroke="#0d6a5d" stroke-width="2.2"/>
+        <line x1="-12" y1="0" x2="-22" y2="13" stroke="#0d6a5d" stroke-width="2.1"/>
+        <line x1="12" y1="0" x2="22" y2="-13" stroke="#0d6a5d" stroke-width="2.1"/>
+        <line x1="12" y1="0" x2="22" y2="13" stroke="#0d6a5d" stroke-width="2.1"/>
+        <text class="chem-sm c-teal" x="-24" y="-10" text-anchor="end">F<tspan dy="2" font-size="9">3</tspan><tspan dy="-2">C</tspan></text>
+        <text class="chem-sm c-teal" x="-24" y="20" text-anchor="end">F</text>
+        <text class="chem-sm c-teal" x="24" y="-10" text-anchor="start">F</text>
+        <text class="chem-sm c-teal" x="24" y="20" text-anchor="start">F</text>
+        <text class="tag-n" x="0" y="38" text-anchor="middle">HFP</text>
+      </g>
+
+      <!-- Separate dashed box for VDF -->
+      <g transform="translate(232, 156)">
+        <rect x="0" y="0" width="102" height="96" rx="10" fill="#ffffff" stroke="#b9d0dc" stroke-width="1.2" stroke-dasharray="3.5 2.5"/>
+        <text class="tag-n" x="51" y="18" text-anchor="middle" style="font-size:13.2px;">另列 VDF</text>
+        <g transform="translate(51, 48)">
+          <line x1="-12.0" y1="2.5" x2="12.0" y2="2.5" stroke="#142a2f" stroke-width="2.1" stroke-linecap="round"/>
+        <line x1="-12.0" y1="-2.5" x2="12.0" y2="-2.5" stroke="#142a2f" stroke-width="2.1" stroke-linecap="round"/>
+          <line x1="-12" y1="0" x2="-22" y2="-12" stroke="#506970" stroke-width="1.9"/>
+          <line x1="-12" y1="0" x2="-22" y2="12" stroke="#506970" stroke-width="1.9"/>
+          <line x1="12" y1="0" x2="22" y2="-12" stroke="#0d6a5d" stroke-width="2.0"/>
+          <line x1="12" y1="0" x2="22" y2="12" stroke="#0d6a5d" stroke-width="2.0"/>
+          <text class="chem-sm c-ink" x="-24" y="-10" text-anchor="end">H</text>
+          <text class="chem-sm c-ink" x="-24" y="19" text-anchor="end">H</text>
+          <text class="chem-sm c-teal" x="24" y="-10" text-anchor="start">F</text>
+          <text class="chem-sm c-teal" x="24" y="19" text-anchor="start">F</text>
+        </g>
+        <text class="sub-note" x="51" y="86" text-anchor="middle" style="font-size:12.6px;">1980 年调聚</text>
+      </g>
+
+      <!-- Lower branch: pyrolysis byproduct -> PFIB -->
+      <path d="M 106,248 Q 126,288 164,292" fill="none" stroke="#b36518" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#bv2-a-gold)"/>
+      <text class="tag-g" x="110" y="304" text-anchor="middle" style="font-size:13px;">裂解副产</text>
+
+      <g transform="translate(234, 292)">
+        <rect class="pill-gold" x="-64" y="-28" width="128" height="56" rx="10"/>
+        <line x1="-14.0" y1="2.7" x2="14.0" y2="2.7" stroke="#9c5510" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="-14.0" y1="-2.7" x2="14.0" y2="-2.7" stroke="#9c5510" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="-14" y1="0" x2="-26" y2="-14" stroke="#9c5510" stroke-width="2.2"/>
+        <line x1="-14" y1="0" x2="-26" y2="14" stroke="#9c5510" stroke-width="2.2"/>
+        <line x1="14" y1="0" x2="26" y2="-14" stroke="#0d6a5d" stroke-width="2.1"/>
+        <line x1="14" y1="0" x2="26" y2="14" stroke="#0d6a5d" stroke-width="2.1"/>
+        <text class="chem-sm c-gold" x="-29" y="-11" text-anchor="end">F<tspan dy="2" font-size="9">3</tspan><tspan dy="-2">C</tspan></text>
+        <text class="chem-sm c-gold" x="-29" y="21" text-anchor="end">F<tspan dy="2" font-size="9">3</tspan><tspan dy="-2">C</tspan></text>
+        <text class="chem-sm c-teal" x="29" y="-11" text-anchor="start">F</text>
+        <text class="chem-sm c-teal" x="29" y="21" text-anchor="start">F</text>
+      </g>
+      <text class="tag-g" x="234" y="340" text-anchor="middle">全氟异丁烯</text>
+    </g>
+  </a>
+
+
+  <!-- ==================== CARD 03: A03 Perfluoro-tert-butyl ==================== -->
+  <a id="bv2-link-a03" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/pftb/index.html" target="_top" aria-label="03 全氟叔丁基卤化物反应性：全氟叔丁基碘/溴与对照全氟异丁烯经二乙胺同得烯胺 VII">
+    <title>1966 年：沿用 Krespan 法并拓展至溴化物，(CF₃)₃C–I / Br 与对照全氟异丁烯经 Et₂NH 同得烯胺 VII，作者提出先攻卤素假说</title>
+    <g id="mech-a03" transform="translate(726, 66)">
+      <rect class="card" x="0" y="0" width="343" height="352" rx="14"/>
+      <path class="card-bar" d="M 14,1 H 329 Q 342,1 342,14 V 44 H 1 V 14 Q 1,1 14,1 Z"/>
+      <rect x="10" y="10" width="28" height="24" rx="7" fill="#0d6a5d"/>
+      <text class="card-num" x="24" y="27" text-anchor="middle">03</text>
+      <text class="card-ttl" x="45" y="28">全氟叔丁基卤化物反应性</text>
+      <text class="card-yr" x="331" y="27" text-anchor="end">1966 年</text>
+
+      <!-- (CF3)3C-X (I, Br) -->
+      <g transform="translate(18, 132)">
+        <circle cx="52" cy="0" r="2.6" fill="#142a2f"/>
+        <line x1="52" y1="0" x2="52" y2="-32" stroke="#0d6a5d" stroke-width="2.4"/>
+        <polygon points="52.0,0.0 23.3,18.8 28.7,25.2" fill="#0d6a5d"/>
+        <line x1="48.0" y1="-4.4" x2="47.0" y2="-3.2" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="43.9" y1="-8.7" x2="42.0" y2="-6.4" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="39.9" y1="-13.1" x2="37.0" y2="-9.6" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="35.8" y1="-17.4" x2="32.0" y2="-12.8" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="31.8" y1="-21.8" x2="26.9" y2="-16.0" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="52" y1="0" x2="92" y2="0" stroke="#b83227" stroke-width="3.0"/>
+        <line x1="71" y1="-9" x2="77" y2="9" stroke="#b83227" stroke-width="1.8" stroke-dasharray="2.5 2"/>
+
+        <text class="chem-sm c-teal" x="52" y="-37" text-anchor="middle">CF<tspan dy="2" font-size="9.5">3</tspan></text>
+        <text class="chem-sm c-teal" x="21" y="-17" text-anchor="end">F<tspan dy="2" font-size="9.5">3</tspan><tspan dy="-2">C</tspan></text>
+        <text class="chem-sm c-teal" x="21" y="27" text-anchor="end">F<tspan dy="2" font-size="9.5">3</tspan><tspan dy="-2">C</tspan></text>
+
+        <text class="chem-xl c-violet" x="98" y="6" text-anchor="start">X</text>
+        <text class="cond-sm" x="103" y="24" text-anchor="middle">(I, Br)</text>
+      </g>
+
+      <path d="M 146,132 Q 178,140 196,188" fill="none" stroke="#0d6a5d" stroke-width="2.6" marker-end="url(#bv2-a-teal)"/>
+      <text class="cond" x="200" y="126" text-anchor="start">Et₂NH</text>
+      <rect class="pill-gold-dash" x="192" y="138" width="142" height="28" rx="14"/>
+      <text class="tag-g" x="263" y="157" text-anchor="middle">先攻卤素（假说）</text>
+
+      <!-- Control PFIB -->
+      <g transform="translate(76, 292)">
+        <rect class="pill-gold" x="-62" y="-28" width="124" height="56" rx="10"/>
+        <line x1="-14.0" y1="2.7" x2="14.0" y2="2.7" stroke="#9c5510" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="-14.0" y1="-2.7" x2="14.0" y2="-2.7" stroke="#9c5510" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="-14" y1="0" x2="-26" y2="-14" stroke="#9c5510" stroke-width="2.2"/>
+        <line x1="-14" y1="0" x2="-26" y2="14" stroke="#9c5510" stroke-width="2.2"/>
+        <line x1="14" y1="0" x2="26" y2="-14" stroke="#0d6a5d" stroke-width="2.1"/>
+        <line x1="14" y1="0" x2="26" y2="14" stroke="#0d6a5d" stroke-width="2.1"/>
+        <text class="chem-sm c-gold" x="-29" y="-11" text-anchor="end">F<tspan dy="2" font-size="9">3</tspan><tspan dy="-2">C</tspan></text>
+        <text class="chem-sm c-gold" x="-29" y="21" text-anchor="end">F<tspan dy="2" font-size="9">3</tspan><tspan dy="-2">C</tspan></text>
+        <text class="chem-sm c-teal" x="29" y="-11" text-anchor="start">F</text>
+        <text class="chem-sm c-teal" x="29" y="21" text-anchor="start">F</text>
+      </g>
+      <text class="sub-note" x="76" y="340" text-anchor="middle">独立对照</text>
+
+      <path d="M 142,292 Q 182,292 198,256" fill="none" stroke="#0d6a5d" stroke-width="2.6" marker-end="url(#bv2-a-teal)"/>
+      <text class="cond" x="190" y="302" text-anchor="start">Et₂NH</text>
+
+      <!-- Convergent Product: Enamine VII -->
+      <g transform="translate(256, 224)">
+        <rect class="pill-white" x="-70" y="-40" width="148" height="80" rx="12" stroke="#0d6a5d" stroke-width="1.5"/>
+        <line x1="-16.0" y1="2.9" x2="16.0" y2="2.9" stroke="#0d6a5d" stroke-width="2.4" stroke-linecap="round"/>
+        <line x1="-16.0" y1="-2.9" x2="16.0" y2="-2.9" stroke="#0d6a5d" stroke-width="2.4" stroke-linecap="round"/>
+        <line x1="-16" y1="0" x2="-30" y2="-16" stroke="#0d6a5d" stroke-width="2.2"/>
+        <line x1="-16" y1="0" x2="-30" y2="16" stroke="#0d6a5d" stroke-width="2.2"/>
+        <line x1="16" y1="0" x2="30" y2="-16" stroke="#0d6a5d" stroke-width="2.2"/>
+        <line x1="16" y1="0" x2="30" y2="16" stroke="#1c5682" stroke-width="2.3"/>
+        <text class="chem-sm c-teal" x="-32" y="-13" text-anchor="end">F<tspan dy="2" font-size="9">3</tspan><tspan dy="-2">C</tspan></text>
+        <text class="chem-sm c-teal" x="-32" y="22" text-anchor="end">F<tspan dy="2" font-size="9">3</tspan><tspan dy="-2">C</tspan></text>
+        <text class="chem-sm c-teal" x="33" y="-13" text-anchor="start">F</text>
+        <text class="chem-sm c-blue" x="33" y="22" text-anchor="start">NEt<tspan dy="2" font-size="9">2</tspan></text>
+        <text class="tag-t" x="4" y="59" text-anchor="middle">同得烯胺 VII</text>
+      </g>
+    </g>
+  </a>
+
+  <!-- Horizontal bridge across gutter: Card 02 PFIB -> Card 03 PFIB -->
+  <path d="M 672,358 H 736" fill="none" stroke="#b36518" stroke-width="2.2" stroke-dasharray="4.5 3" marker-end="url(#bv2-a-gold)"/>
+
+
+  <!-- ==================== CARD 04: A04 F-53 Non-electrolytic ==================== -->
+  <a id="bv2-link-a04" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/f53/index.html#a04-contributions" target="_top" aria-label="04 β-磺内酯非电解合成 F-53：开环得四碳含醚磺酰氟，经调聚换氟碱解制得 F-53 钾盐（2001 年回顾所列结构）">
+    <title>1975 年起：四氟乙烷-β-磺内酯经非电解开环引入醚氧得四碳磺酰氟枢纽，再调聚取八碳、换氟、碱解得 F-53 钾盐（2001 年回顾所列结构）</title>
+    <g id="mech-a04" transform="translate(1081, 66)">
+      <rect class="card" x="0" y="0" width="343" height="352" rx="14"/>
+      <path class="card-bar" d="M 14,1 H 329 Q 342,1 342,14 V 44 H 1 V 14 Q 1,1 14,1 Z"/>
+      <rect x="10" y="10" width="28" height="24" rx="7" fill="#0d6a5d"/>
+      <text class="card-num" x="24" y="27" text-anchor="middle">04</text>
+      <text class="card-ttl" x="45" y="28">β-磺内酯非电解 F-53</text>
+      <text class="card-yr" x="331" y="27" text-anchor="end">1975 年起</text>
+
+      <!-- Beta-sultone ring (ONLY O-SO2 cleavage in red) -->
+      <g transform="translate(64, 122)">
+        <circle cx="0" cy="0" r="53" fill="#ffffff" stroke="#0d6a5d" stroke-width="2" stroke-dasharray="5 3"/>
+        <g transform="translate(-26, -24)">
+          <line x1="10" y1="0" x2="46" y2="0" stroke="#142a2f" stroke-width="2.6"/>
+          <line x1="10" y1="0" x2="10" y2="30" stroke="#142a2f" stroke-width="2.6"/>
+          <line x1="46" y1="0" x2="46" y2="30" stroke="#142a2f" stroke-width="2.6"/>
+          <line x1="10" y1="30" x2="46" y2="30" stroke="#b83227" stroke-width="2.8"/>
+          <line x1="23" y1="22" x2="31" y2="38" stroke="#b83227" stroke-width="2.1" stroke-dasharray="3 2"/>
+
+          <rect x="-12" y="-12" width="32" height="16" fill="#ffffff"/>
+          <rect x="34" y="-12" width="32" height="16" fill="#ffffff"/>
+          <rect x="2" y="22" width="16" height="16" fill="#ffffff"/>
+          <rect x="34" y="22" width="34" height="16" fill="#ffffff"/>
+
+          <text class="chem-sm c-teal" x="6" y="1" text-anchor="middle">F<tspan dy="2" font-size="9">2</tspan><tspan dy="-2">C</tspan></text>
+          <text class="chem-sm c-teal" x="49" y="1" text-anchor="middle">CF<tspan dy="2" font-size="9">2</tspan></text>
+          <text class="chem-sm c-gold" x="10" y="36" text-anchor="middle">O</text>
+          <text class="chem-sm c-ink" x="50" y="36" text-anchor="middle">SO<tspan dy="2" font-size="9">2</tspan></text>
+        </g>
+        <text class="tag-t" x="0" y="42" text-anchor="middle" style="font-size:13.5px;">β-磺内酯</text>
+      </g>
+
+      <line x1="120" y1="122" x2="174" y2="122" stroke="#0d6a5d" stroke-width="2.5" marker-end="url(#bv2-a-teal)"/>
+      <text class="cond-sm" x="147" y="102" text-anchor="middle">C₂F₄</text>
+      <text class="cond-sm" x="147" y="143" text-anchor="middle">ICl/KF</text>
+
+      <!-- 4-C Ether Sulfonyl Fluoride -->
+      <g transform="translate(180, 122)">
+        <rect class="pill-white" x="0" y="-34" width="152" height="68" rx="10"/>
+        <text class="chem-sm" x="76" y="-6" text-anchor="middle">
+          <tspan class="c-violet">I</tspan><tspan class="c-teal">–(CF₂)₂</tspan><tspan class="c-gold">–O–</tspan><tspan class="c-teal">(CF₂)₂</tspan>
+        </text>
+        <text class="chem-sm" x="76" y="20" text-anchor="middle">
+          <tspan class="c-ink">–SO₂</tspan><tspan class="c-teal">F</tspan>
+        </text>
+      </g>
+
+      <line x1="171" y1="178" x2="171" y2="226" stroke="#0d6a5d" stroke-width="2.6" marker-end="url(#bv2-a-teal)"/>
+      <rect class="pill-teal" x="184" y="186" width="144" height="29" rx="14.5"/>
+      <text class="cond-sm" x="256" y="205.5" text-anchor="middle">调聚八碳 · 换氟碱解</text>
+
+      <!-- Exact 8-C F-53 Potassium Salt Zigzag (neutral slate S=O / O-K+) -->
+      <g transform="translate(12, 280)">
+        <rect x="0" y="-42" width="319" height="84" rx="12" fill="#ebf6f1" stroke="#0d6a5d" stroke-width="1.8"/>
+        <polyline points="42,8 65,-10 88,8 111,-10 134,8 157,-10 180,8 203,-10 226,8 254,-4" fill="none" stroke="#0d6a5d" stroke-width="2.6" stroke-linejoin="round"/>
+        <text class="chem-sm c-teal" x="38" y="13" text-anchor="end">F₃C</text>
+        <text class="chem-xs c-teal" x="65" y="-16" text-anchor="middle">CF₂</text>
+        <text class="chem-xs c-teal" x="88" y="25" text-anchor="middle">CF₂</text>
+        <text class="chem-xs c-teal" x="111" y="-16" text-anchor="middle">CF₂</text>
+        <text class="chem-xs c-teal" x="134" y="25" text-anchor="middle">CF₂</text>
+        <text class="chem-xs c-teal" x="157" y="-16" text-anchor="middle">CF₂</text>
+        <circle cx="180" cy="8" r="11" fill="#fdf4e7" stroke="#deb988" stroke-width="1.2"/>
+        <text class="chem-md c-gold" x="180" y="13" text-anchor="middle">O</text>
+        <text class="chem-xs c-teal" x="203" y="-16" text-anchor="middle">CF₂</text>
+        <text class="chem-xs c-teal" x="226" y="25" text-anchor="middle">CF₂</text>
+        <circle cx="254" cy="-4" r="10" fill="#ebf6f1"/>
+        <text class="chem-sm c-ink" x="254" y="1" text-anchor="middle">S</text>
+        <line x1="256.2" y1="-14.0" x2="256.2" y2="-26.0" stroke="#3f5860" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="251.8" y1="-14.0" x2="251.8" y2="-26.0" stroke="#3f5860" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="251.8" y1="6.0" x2="251.8" y2="18.0" stroke="#3f5860" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="256.2" y1="6.0" x2="256.2" y2="18.0" stroke="#3f5860" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="264" y1="-4" x2="278" y2="-4" stroke="#3f5860" stroke-width="2"/>
+        <text class="chem-xs c-slate" x="254" y="-29" text-anchor="middle">O</text>
+        <text class="chem-xs c-slate" x="254" y="31" text-anchor="middle">O</text>
+        <text class="chem-sm c-ink" x="280" y="1" text-anchor="start" style="font-size:11.5px;">O⁻K⁺</text>
+      </g>
+      <text class="tag-t" x="171" y="342" text-anchor="middle" style="font-size:13.5px;">F-53 钾盐（2001 年回顾所列结构）</text>
+    </g>
+  </a>
+
+
+  <!-- =========================================================================
+       ROW 2 (y = 430..786, h = 356): CARDS 05-08 (w = 343 each)
+       ========================================================================= -->
+
+  <!-- ==================== CARD 05: A05 Fluorinated Refrigerants ==================== -->
+  <a id="bv2-link-a05" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/refrigerants/index.html" target="_top" aria-label="05 含氟制冷剂转化：1978 年 F-115 氟化制备及配制 F-502，1989 年后 HFC-134a 液相氟化及配套冷冻机油研究">
+    <title>1978 年致冷剂小组报道 F-115 制备，另与 F-22 配制 F-502。1989 年后开展 HFC-134a 液相氟化及配套冷冻机油研究。</title>
+    <g id="mech-a05" transform="translate(16, 430)">
+      <rect class="card" x="0" y="0" width="343" height="356" rx="14"/>
+      <path class="card-bar" d="M 14,1 H 329 Q 342,1 342,14 V 44 H 1 V 14 Q 1,1 14,1 Z"/>
+      <rect x="10" y="10" width="28" height="24" rx="7" fill="#0d6a5d"/>
+      <text class="card-num" x="24" y="27" text-anchor="middle">05</text>
+      <text class="card-ttl" x="45" y="28">含氟制冷剂转化</text>
+      <text class="card-yr" x="331" y="27" text-anchor="end">1978 年 / 1989 年后</text>
+
+      <!-- Route A: 1978 F-115 -->
+      <g transform="translate(46, 128)">
+        <line x1="-18" y1="7" x2="6" y2="-7" stroke="#9c5510" stroke-width="2.3"/>
+        <line x1="6" y1="-7" x2="34" y2="7" stroke="#142a2f" stroke-width="2.4"/>
+        <line x1="34" y1="7" x2="54" y2="-7" stroke="#b83227" stroke-width="2.8"/>
+        <polygon points="6.0,-7.0 -3.2,-27.8 -8.8,-24.2" fill="#0d6a5d"/>
+        <line x1="9.4" y1="-11.0" x2="8.1" y2="-11.8" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="12.9" y1="-15.0" x2="10.3" y2="-16.7" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="16.3" y1="-19.0" x2="12.4" y2="-21.5" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="19.8" y1="-23.0" x2="14.6" y2="-26.3" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <polygon points="34.0,7.0 19.2,24.2 24.8,27.8" fill="#0d6a5d"/>
+        <line x1="36.1" y1="11.8" x2="37.4" y2="11.0" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="38.3" y1="16.7" x2="40.9" y2="15.0" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="40.4" y1="21.5" x2="44.3" y2="19.0" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="42.6" y1="26.3" x2="47.8" y2="23.0" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <text class="chem-sm c-gold" x="-21" y="12" text-anchor="end">Cl</text>
+        <text class="chem-sm c-teal" x="-8" y="-29" text-anchor="middle">F</text>
+        <text class="chem-sm c-teal" x="20" y="-29" text-anchor="middle">F</text>
+        <text class="chem-sm c-teal" x="20" y="39" text-anchor="middle">F</text>
+        <text class="chem-sm c-teal" x="48" y="39" text-anchor="middle">F</text>
+        <text class="chem-md c-violet" x="58" y="-3" text-anchor="start">I</text>
+
+        <line x1="76" y1="0" x2="152" y2="0" stroke="#0d6a5d" stroke-width="2.5" marker-end="url(#bv2-a-teal)"/>
+        <text class="cond-sm" x="115" y="-14" text-anchor="middle">1978 年氟化</text>
+
+        <g transform="translate(198, 0)">
+          <line x1="-18" y1="7" x2="8" y2="-7" stroke="#0d6a5d" stroke-width="2.5"/>
+          <line x1="8" y1="-7" x2="32" y2="7" stroke="#9c5510" stroke-width="2.3"/>
+          <polygon points="8.0,-7.0 -1.2,-27.8 -6.8,-24.2" fill="#0d6a5d"/>
+          <line x1="11.4" y1="-11.0" x2="10.1" y2="-11.8" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="14.9" y1="-15.0" x2="12.3" y2="-16.7" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="18.3" y1="-19.0" x2="14.4" y2="-21.5" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="21.8" y1="-23.0" x2="16.6" y2="-26.3" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+          <text class="chem-sm c-teal" x="-21" y="12" text-anchor="end">F<tspan dy="2" font-size="9">3</tspan><tspan dy="-2">C</tspan></text>
+          <text class="chem-sm c-teal" x="-6" y="-29" text-anchor="middle">F</text>
+          <text class="chem-sm c-teal" x="22" y="-29" text-anchor="middle">F</text>
+          <text class="chem-sm c-gold" x="35" y="12" text-anchor="start">Cl</text>
+        </g>
+      </g>
+      <rect class="pill-teal" x="150" y="164" width="180" height="27" rx="13.5"/>
+      <text class="tag-t" x="240" y="183" text-anchor="middle">F-115 · 另配制 F-502</text>
+
+      <line x1="16" y1="206" x2="327" y2="206" stroke="#ddeae5" stroke-width="1.2"/>
+
+      <!-- Route B: post-1989 HFC-134a -->
+      <g transform="translate(58, 276)">
+        <line x1="-22" y1="7" x2="8" y2="-7" stroke="#0d6a5d" stroke-width="2.5"/>
+        <line x1="8" y1="-7" x2="34" y2="7" stroke="#b83227" stroke-width="2.8"/>
+        <polygon points="8.0,-7.0 -1.3,-27.7 -6.7,-24.3" fill="#506970"/>
+        <line x1="11.4" y1="-11.0" x2="10.2" y2="-11.8" stroke="#506970" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="14.8" y1="-15.0" x2="12.3" y2="-16.6" stroke="#506970" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="18.3" y1="-19.1" x2="14.5" y2="-21.4" stroke="#506970" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="21.7" y1="-23.1" x2="16.6" y2="-26.3" stroke="#506970" stroke-width="1.5" stroke-linecap="round"/>
+        <text class="chem-sm c-teal" x="-25" y="12" text-anchor="end">F<tspan dy="2" font-size="9">3</tspan><tspan dy="-2">C</tspan></text>
+        <text class="chem-sm c-ink" x="-6" y="-29" text-anchor="middle">H</text>
+        <text class="chem-sm c-ink" x="22" y="-29" text-anchor="middle">H</text>
+        <text class="chem-md c-ink" x="38" y="12" text-anchor="start">Cl</text>
+
+        <line x1="64" y1="0" x2="146" y2="0" stroke="#0d6a5d" stroke-width="2.5" marker-end="url(#bv2-a-teal)"/>
+        <text class="cond-sm" x="105" y="-26" text-anchor="middle" style="fill:#0d6a5d;">1989 年后</text>
+        <text class="cond-sm" x="105" y="-9" text-anchor="middle">液相催化</text>
+
+        <g transform="translate(198, 0)">
+          <line x1="-22" y1="7" x2="8" y2="-7" stroke="#0d6a5d" stroke-width="2.5"/>
+          <line x1="8" y1="-7" x2="34" y2="7" stroke="#0d6a5d" stroke-width="3.0"/>
+          <polygon points="8.0,-7.0 -1.3,-27.7 -6.7,-24.3" fill="#506970"/>
+          <line x1="11.4" y1="-11.0" x2="10.2" y2="-11.8" stroke="#506970" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="14.8" y1="-15.0" x2="12.3" y2="-16.6" stroke="#506970" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="18.3" y1="-19.1" x2="14.5" y2="-21.4" stroke="#506970" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="21.7" y1="-23.1" x2="16.6" y2="-26.3" stroke="#506970" stroke-width="1.5" stroke-linecap="round"/>
+          <text class="chem-sm c-teal" x="-25" y="12" text-anchor="end">F<tspan dy="2" font-size="9">3</tspan><tspan dy="-2">C</tspan></text>
+          <text class="chem-sm c-ink" x="-6" y="-29" text-anchor="middle">H</text>
+          <text class="chem-sm c-ink" x="22" y="-29" text-anchor="middle">H</text>
+          <text class="chem-md c-teal" x="38" y="12" text-anchor="start">F</text>
+        </g>
+      </g>
+      <rect class="pill-teal" x="196" y="316" width="128" height="27" rx="13.5"/>
+      <text class="tag-t" x="260" y="335" text-anchor="middle">HFC-134a</text>
+    </g>
+  </a>
+
+
+  <!-- ==================== CARD 06: A06 Chen's Reagent & TFDA ==================== -->
+  <g id="mech-a06" transform="translate(371, 430)">
+    <rect class="card" x="0" y="0" width="343" height="356" rx="14"/>
+    <path class="card-bar" d="M 14,1 H 329 Q 342,1 342,14 V 44 H 1 V 14 Q 1,1 14,1 Z"/>
+    <rect x="10" y="10" width="28" height="24" rx="7" fill="#0d6a5d"/>
+    <text class="card-num" x="24" y="27" text-anchor="middle">06</text>
+    <text class="card-ttl" x="45" y="28">陈试剂与 TFDA</text>
+    <text class="card-yr" x="331" y="27" text-anchor="end">1989 年 / 2000 年</text>
+
+    <!-- Upper sub-link: direct link to trifluoromethylation.html -->
+    <a id="bv2-link-a06-mfsda" class="svg-link sub-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/chen-reagent/trifluoromethylation.html#a06-representative-study" target="_top" aria-label="1989 年陈试剂 MFSDA：甲酯本身无 CF3，CuI/DMF 下换碘留氯得三氟甲基芳烃">
+      <title>1989 年陈试剂（MFSDA，与 β-磺内酯同源，本身不含 CF₃）：CuI / DMF 下换碘留氯（按甲酯计分离收率 78%），拟 CuCF₃ 中间体</title>
+      <g>
+        <rect class="hit" x="4" y="0" width="335" height="242"/>
+
+        <rect class="pill-teal" x="102" y="52" width="140" height="25" rx="12.5"/>
+        <text class="tag-t" x="172" y="70" text-anchor="middle" style="font-size:13.5px;">甲酯本身无 CF₃</text>
+
+        <!-- p-Cl-Ph-I + Tetrahedral MFSDA -->
+        <g transform="translate(8, 120)">
+          <text class="chem-sm c-gold" x="15" y="4.5" text-anchor="end">Cl</text>
+          <line x1="18" y1="0" x2="28" y2="0" stroke="#9c5510" stroke-width="2.2"/>
+          <polygon points="28,0 38,-14 55,-14 65,0 55,14 38,14" fill="#ffffff" stroke="#142a2f" stroke-width="2.1"/>
+          <line x1="41" y1="-10" x2="52" y2="-10" stroke="#142a2f" stroke-width="1.4"/>
+          <line x1="60" y1="2" x2="52.5" y2="10.2" stroke="#142a2f" stroke-width="1.4"/>
+          <line x1="33" y1="2" x2="40.5" y2="10.2" stroke="#142a2f" stroke-width="1.4"/>
+          <line x1="65" y1="0" x2="77" y2="0" stroke="#b83227" stroke-width="2.8"/>
+          <text class="chem-md c-violet" x="81" y="5">I</text>
+
+          <text class="chem-md" x="99" y="5" text-anchor="middle">+</text>
+
+          <g transform="translate(116, 0)">
+            <rect class="pill-white" x="-6" y="-35" width="208" height="70" rx="10" stroke="#9ec9bc" stroke-width="1.4"/>
+            <line x1="15" y1="-6" x2="30" y2="4" stroke="#0d6a5d" stroke-width="2.2"/>
+            <text class="chem-sm c-teal" x="12" y="-5" text-anchor="end">F</text>
+            <text class="chem-md c-ink" x="38" y="10" text-anchor="middle">S</text>
+            <line x1="40.2" y1="-3.0" x2="40.2" y2="-18.0" stroke="#3f5860" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="35.8" y1="-3.0" x2="35.8" y2="-18.0" stroke="#3f5860" stroke-width="1.6" stroke-linecap="round"/>
+            <line x1="35.8" y1="13.0" x2="35.8" y2="24.0" stroke="#3f5860" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="40.2" y1="13.0" x2="40.2" y2="24.0" stroke="#3f5860" stroke-width="1.6" stroke-linecap="round"/>
+            <text class="chem-xs c-slate" x="38" y="-21" text-anchor="middle">O</text>
+            <text class="chem-xs c-slate" x="38" y="33" text-anchor="middle">O</text>
+
+            <line x1="46" y1="2" x2="82" y2="-9" stroke="#142a2f" stroke-width="2.3"/>
+            <line x1="82" y1="-9" x2="118" y2="7" stroke="#142a2f" stroke-width="2.3"/>
+            <circle cx="82" cy="-9" r="2.2" fill="#142a2f"/>
+
+            <polygon points="82.0,-9.0 72.4,-26.8 67.6,-23.2" fill="#0d6a5d"/>
+            <line x1="85.3" y1="-12.3" x2="84.2" y2="-13.1" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="88.7" y1="-15.6" x2="86.5" y2="-17.3" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="92.0" y1="-18.9" x2="88.7" y2="-21.4" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="95.4" y1="-22.2" x2="90.9" y2="-25.6" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+            <text class="chem-sm c-teal" x="67" y="-24" text-anchor="end" style="font-size:11.5px;">F</text>
+            <text class="chem-sm c-teal" x="97" y="-24" text-anchor="start" style="font-size:11.5px;">F</text>
+
+            <line x1="115.8" y1="7.0" x2="115.8" y2="24.0" stroke="#3f5860" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="120.2" y1="7.0" x2="120.2" y2="24.0" stroke="#3f5860" stroke-width="1.6" stroke-linecap="round"/>
+            <text class="chem-xs c-slate" x="118" y="33" text-anchor="middle">O</text>
+            <line x1="118" y1="7" x2="140" y2="-5" stroke="#142a2f" stroke-width="2.1"/>
+            <text class="chem-sm c-slate" x="144" y="-1" text-anchor="start" style="font-size:12px;">OMe</text>
+          </g>
+        </g>
+
+        <!-- Single continuous conversion arrow -> p-Cl-Ph-CF3 -->
+        <g transform="translate(14, 196)">
+          <line x1="4" y1="0" x2="188" y2="0" stroke="#0d6a5d" stroke-width="2.6" marker-end="url(#bv2-a-teal)"/>
+          <text class="cond-sm" x="96" y="-10" text-anchor="middle">CuI / DMF · 换碘留氯</text>
+          <rect class="pill-gold-dash" x="18" y="9" width="156" height="27" rx="13.5"/>
+          <text class="tag-g" x="96" y="27.5" text-anchor="middle">拟 CuCF₃ 中间体</text>
+
+          <g transform="translate(202, 0)">
+            <text class="chem-sm c-gold" x="15" y="4.5" text-anchor="end">Cl</text>
+            <line x1="18" y1="0" x2="28" y2="0" stroke="#9c5510" stroke-width="2.2"/>
+            <polygon points="28,0 37,-14 54,-14 63,0 54,14 37,14" fill="#ffffff" stroke="#142a2f" stroke-width="2.1"/>
+            <line x1="40" y1="-9.8" x2="51" y2="-9.8" stroke="#142a2f" stroke-width="1.4"/>
+            <line x1="58" y1="1.8" x2="51" y2="10.2" stroke="#142a2f" stroke-width="1.4"/>
+            <line x1="33" y1="1.8" x2="40" y2="10.2" stroke="#142a2f" stroke-width="1.4"/>
+            <line x1="63" y1="0" x2="76" y2="0" stroke="#0d6a5d" stroke-width="3.0"/>
+            <text class="chem-md c-teal" x="79" y="5" text-anchor="start">CF<tspan dy="2" font-size="9.5">3</tspan></text>
+          </g>
+        </g>
+      </g>
+    </a>
+
+    <line x1="16" y1="244" x2="327" y2="244" stroke="#ddeae5" stroke-width="1.2"/>
+
+    <!-- Lower sub-link: 2000 TFDA -->
+    <a id="bv2-link-a06-tfda" class="svg-link sub-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/chen-reagent/tfda.html#a06-tfda-cooperation" target="_top" aria-label="2000 年硅酯 TFDA：NaF 无铜经拟 :CF2 中间体实现丙烯酸正丁酯二氟环丙烷化">
+      <title>2000 年中美合作：硅酯 TFDA 与 NaF 无铜条件（拟 :CF₂ 中间体），实现丙烯酸正丁酯二氟环丙烷化（73%）</title>
+      <g transform="translate(8, 302)">
+        <rect class="hit" x="-4" y="-56" width="335" height="106"/>
+        <line x1="5.3" y1="6.4" x2="31.3" y2="-7.6" stroke="#142a2f" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="2.7" y1="1.6" x2="28.7" y2="-12.4" stroke="#142a2f" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="30" y1="-10" x2="54" y2="4" stroke="#142a2f" stroke-width="2.2"/>
+        <line x1="56.3" y1="4.0" x2="56.3" y2="-18.0" stroke="#3f5860" stroke-width="1.7" stroke-linecap="round"/>
+        <line x1="51.7" y1="4.0" x2="51.7" y2="-18.0" stroke="#3f5860" stroke-width="1.7" stroke-linecap="round"/>
+        <text class="chem-xs c-slate" x="54" y="-22" text-anchor="middle">O</text>
+        <line x1="54" y1="4" x2="71" y2="14" stroke="#142a2f" stroke-width="2"/>
+        <text class="chem-sm c-ink" x="74" y="20" text-anchor="start" style="font-size:11.8px;">O<tspan font-style="italic">n</tspan>-Bu</text>
+
+        <line x1="120" y1="0" x2="198" y2="0" stroke="#0d6a5d" stroke-width="2.5" marker-end="url(#bv2-a-teal)"/>
+        <text class="cond-sm" x="159" y="-11" text-anchor="middle">TFDA / NaF</text>
+        <rect class="pill-gold-dash" x="122" y="9" width="76" height="25" rx="12.5"/>
+        <text class="tag-g" x="160" y="26.5" text-anchor="middle" style="font-size:13px;">拟 :CF₂</text>
+
+        <g transform="translate(226, 4)">
+          <polygon points="0,-18 -18,14 18,14" fill="#e5f4ee" stroke="#0d6a5d" stroke-width="2.5" stroke-linejoin="round"/>
+          <polygon points="0.0,-18.0 -7.4,-35.6 -12.6,-32.4" fill="#0d6a5d"/>
+          <line x1="2.9" y1="-21.3" x2="1.7" y2="-22.1" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="5.9" y1="-24.7" x2="3.4" y2="-26.2" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="8.8" y1="-28.0" x2="5.1" y2="-30.3" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="11.7" y1="-31.4" x2="6.9" y2="-34.4" stroke="#0d6a5d" stroke-width="1.5" stroke-linecap="round"/>
+          <text class="chem-sm c-teal" x="-13" y="-34" text-anchor="end">F</text>
+          <text class="chem-sm c-teal" x="13" y="-34" text-anchor="start">F</text>
+          <line x1="18" y1="14" x2="30" y2="14" stroke="#142a2f" stroke-width="2.2"/>
+          <text class="chem-sm c-ink" x="33" y="18" text-anchor="start" style="font-size:11.5px;">CO₂<tspan font-style="italic">n</tspan>-Bu</text>
+        </g>
+      </g>
+    </a>
+  </g>
+
+
+  <!-- ==================== CARD 07: A07 SET & Stepwise Bond Formation (EXACT 4-CARBON 3a!) ==================== -->
+  <a id="bv2-link-a07" class="svg-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/single-electron-transfer/index.html#a07-contributions" target="_top" aria-label="07 单电子转移成键：1984 年起 SET 氟烷基化，2006 年经四碳侧链中间体 3a 先断 C-I 后断 C-Cl 关环得 4a">
+    <title>1984 年起：单电子转移（SET）氟烷基化（还原型 RF–I + e⁻ → RF• + I⁻，另具氧化/光引发）；2006 年：先断 C–I 接芳环得四碳侧链中间体 3a（分离收率 47%），再断 C–Cl 关环得 4a（本步收率 85%，双氨基均保留）</title>
+    <g id="mech-a07" transform="translate(726, 430)">
+      <rect class="card" x="0" y="0" width="343" height="356" rx="14"/>
+      <path class="card-bar" d="M 14,1 H 329 Q 342,1 342,14 V 44 H 1 V 14 Q 1,1 14,1 Z"/>
+      <rect x="10" y="10" width="28" height="24" rx="7" fill="#0d6a5d"/>
+      <text class="card-num" x="24" y="27" text-anchor="middle">07</text>
+      <text class="card-ttl" x="45" y="28">单电子转移成键</text>
+      <text class="card-yr" x="331" y="27" text-anchor="end">1984 年起 / 2006 年</text>
+
+      <!-- Top SET initiation equation (plain text note for oxidation/photo initiation) -->
+      <rect class="pill-white" x="10" y="52" width="210" height="34" rx="10"/>
+      <text class="chem-md c-teal" x="115" y="74" text-anchor="middle">R<tspan dy="2" font-size="10">F</tspan><tspan dy="-2">–I + e</tspan><tspan dy="-4" font-size="10">−</tspan><tspan dy="4"> → </tspan><tspan class="c-gold">R</tspan><tspan class="c-gold" dy="2" font-size="10">F</tspan><tspan class="c-gold" dy="-2">•</tspan><tspan> + I</tspan><tspan dy="-4" font-size="10">−</tspan></text>
+
+      <text class="sub-note" x="279" y="74" text-anchor="middle" style="font-size:13px;">另有氧化或光引发</text>
+
+      <!-- Z-FLOW ROW 1: Cl-(CF2)4-I (4 bends) + p-Ph(NH2)2 -> 3a (EXACT 4-CARBON ZIGZAG!) -->
+      <g transform="translate(14, 154)">
+        <!-- Exact 4-carbon Cl-(CF2)4-I -->
+        <polyline points="14,8 28,-6 42,8 56,-6 70,8 83,-4" fill="none" stroke="#0d6a5d" stroke-width="2.3" stroke-linejoin="round"/>
+        <line x1="70" y1="8" x2="83" y2="-4" stroke="#b83227" stroke-width="2.8"/>
+        <text class="chem-xs c-gold" x="12" y="13" text-anchor="end">Cl</text>
+        <text class="chem-xs c-teal" x="28" y="-12" text-anchor="middle">CF₂</text>
+        <text class="chem-xs c-teal" x="42" y="22" text-anchor="middle">CF₂</text>
+        <text class="chem-xs c-teal" x="56" y="-12" text-anchor="middle">CF₂</text>
+        <text class="chem-xs c-teal" x="70" y="22" text-anchor="middle">CF₂</text>
+        <text class="chem-md c-violet" x="86" y="-2" text-anchor="start">I</text>
+
+        <text class="chem-md" x="102" y="5" text-anchor="middle">+</text>
+
+        <!-- p-Phenylenediamine -->
+        <g transform="translate(126, 0)">
+          <polygon points="0,-15 13,-7.5 13,7.5 0,15 -13,7.5 -13,-7.5" fill="#ffffff" stroke="#142a2f" stroke-width="2.0"/>
+          <line x1="0" y1="-10.8" x2="9.4" y2="-5.4" stroke="#142a2f" stroke-width="1.35"/>
+          <line x1="9.4" y1="5.4" x2="0" y2="10.8" stroke="#142a2f" stroke-width="1.35"/>
+          <line x1="-9.4" y1="5.4" x2="-9.4" y2="-5.4" stroke="#142a2f" stroke-width="1.35"/>
+          <line x1="0" y1="-15" x2="0" y2="-23" stroke="#1c5682" stroke-width="2.0"/>
+          <line x1="0" y1="15" x2="0" y2="23" stroke="#1c5682" stroke-width="2.0"/>
+          <text class="chem-xs c-blue" x="0" y="-26" text-anchor="middle">NH₂</text>
+          <text class="chem-xs c-blue" x="0" y="35" text-anchor="middle">NH₂</text>
+        </g>
+
+        <!-- Step 1 Arrow -->
+        <line x1="145" y1="0" x2="200" y2="0" stroke="#0d6a5d" stroke-width="2.5" marker-end="url(#bv2-a-teal)"/>
+        <text class="tag-r" x="172" y="-10" text-anchor="middle" style="font-size:13.2px;">① 断 C–I</text>
+      </g>
+
+      <!-- Intermediate 3a: UNAMBIGUOUS 4-CARBON ZIGZAG (C1, C2, C3, C4 all explicit!) -->
+      <g transform="translate(232, 154)" aria-label="中间体 3a：对苯二胺接四碳全氟链 Ar-CF2-CF2-CF2-CF2-Cl">
+        <polygon points="0,-15 13,-7.5 13,7.5 0,15 -13,7.5 -13,-7.5" fill="#ffffff" stroke="#142a2f" stroke-width="2.0"/>
+        <line x1="0" y1="-10.8" x2="9.4" y2="-5.4" stroke="#142a2f" stroke-width="1.35"/>
+        <line x1="9.4" y1="5.4" x2="0" y2="10.8" stroke="#142a2f" stroke-width="1.35"/>
+        <line x1="-9.4" y1="5.4" x2="-9.4" y2="-5.4" stroke="#142a2f" stroke-width="1.35"/>
+        <line x1="0" y1="-15" x2="0" y2="-23" stroke="#1c5682" stroke-width="2.0"/>
+        <line x1="0" y1="15" x2="0" y2="23" stroke="#1c5682" stroke-width="2.0"/>
+        <text class="chem-xs c-blue" x="0" y="-26" text-anchor="middle">NH₂</text>
+        <text class="chem-xs c-blue" x="0" y="35" text-anchor="middle">NH₂</text>
+
+        <!-- EXACT 4 CARBON BENDS: C1(28,7) - C2(42,-7) - C3(56,7) - C4(70,-7) - red bond - Cl(83,5) -->
+        <polyline points="13,-7.5 28,7 42,-7 56,7 70,-7 83,5" fill="none" stroke="#0d6a5d" stroke-width="2.3" stroke-linejoin="round"/>
+        <line x1="70" y1="-7" x2="83" y2="5" stroke="#b83227" stroke-width="2.6"/>
+        <text class="chem-xs c-teal" x="28" y="21" text-anchor="middle">CF₂</text>
+        <text class="chem-xs c-teal" x="42" y="-13" text-anchor="middle">CF₂</text>
+        <text class="chem-xs c-teal" x="56" y="21" text-anchor="middle">CF₂</text>
+        <text class="chem-xs c-teal" x="70" y="-13" text-anchor="middle">CF₂</text>
+        <text class="chem-xs c-gold" x="86" y="9" text-anchor="start">Cl</text>
+        <text class="tag-g" x="54" y="40" text-anchor="middle" style="font-size:13.2px;">3a（留 Cl）</text>
+      </g>
+
+      <!-- Step 2 Curved Arrow (clean clearance from ② 断 C-Cl pill) -->
+      <path d="M 222,202 Q 214,246 196,272" fill="none" stroke="#0d6a5d" stroke-width="2.6" marker-end="url(#bv2-a-teal)"/>
+      <rect class="pill-gold" x="232" y="226" width="102" height="29" rx="14.5"/>
+      <text class="tag-r" x="283" y="246" text-anchor="middle">② 断 C–Cl</text>
+      <text class="cond-sm" x="283" y="274" text-anchor="middle" style="font-size:13.2px;">DMSO</text>
+
+      <!-- Z-FLOW ROW 2: Product 4a -->
+      <g transform="translate(114, 280)">
+        <rect class="pill-white" x="-86" y="-52" width="172" height="104" rx="12" stroke="#0d6a5d" stroke-width="1.6"/>
+        <polygon points="-44,-14 -24,-25 -4,-14 -4,14 -24,25 -44,14" fill="#ffffff" stroke="#142a2f" stroke-width="2.2"/>
+        <line x1="-39" y1="-10.5" x2="-24" y2="-19" stroke="#142a2f" stroke-width="1.5"/>
+        <line x1="-9.5" y1="-10.5" x2="-9.5" y2="10.5" stroke="#142a2f" stroke-width="1.5"/>
+        <line x1="-39" y1="10.5" x2="-24" y2="19" stroke="#142a2f" stroke-width="1.5"/>
+        <line x1="-24" y1="-25" x2="-24" y2="-33" stroke="#1c5682" stroke-width="2.2"/>
+        <line x1="-24" y1="25" x2="-24" y2="33" stroke="#1c5682" stroke-width="2.2"/>
+        <text class="chem-xs c-blue" x="-24" y="-36" text-anchor="middle">NH₂</text>
+        <text class="chem-xs c-blue" x="-24" y="45" text-anchor="middle">NH₂</text>
+
+        <polygon points="-4,-14 20,-25 44,-14 44,14 20,25 -4,14" fill="#e5f4ee" stroke="#0d6a5d" stroke-width="2.7"/>
+        <text class="chem-xs c-teal" x="20" y="-29" text-anchor="middle">CF₂</text>
+        <text class="chem-xs c-teal" x="48" y="-9" text-anchor="start">CF₂</text>
+        <text class="chem-xs c-teal" x="48" y="17" text-anchor="start">CF₂</text>
+        <text class="chem-xs c-teal" x="20" y="38" text-anchor="middle">CF₂</text>
+      </g>
+      <text class="tag-t" x="148" y="348" text-anchor="middle">2006 年 4a（留双氨基）</text>
+    </g>
+  </a>
+
+
+  <!-- ==================== CARD 08: A08 Fluoroporphyrins & Macrocycle Reconstruction ==================== -->
+  <g id="mech-a08" transform="translate(1081, 430)">
+    <rect class="card" x="0" y="0" width="343" height="356" rx="14"/>
+    <path class="card-bar" d="M 14,1 H 329 Q 342,1 342,14 V 44 H 1 V 14 Q 1,1 14,1 Z"/>
+    <rect x="10" y="10" width="28" height="24" rx="7" fill="#0d6a5d"/>
+    <text class="card-num" x="24" y="27" text-anchor="middle">08</text>
+    <text class="card-ttl" x="45" y="28">氟烷基卟啉与大环重构</text>
+    <text class="card-yr" x="331" y="27" text-anchor="end">2003—2022 年</text>
+
+    <!-- Upper sub-link: 2007 Bifurcation 18pi vs 20pi -->
+    <a id="bv2-link-a08-isophlorin" class="svg-link sub-link" href="https://cccolab.github.io/Chen-Qingyun-AI4Science/topics/fluoroporphyrins/isophlorin.html" target="_top" aria-label="2007 年 20π 非芳香异卟啉 2：同一四-CF3 铜卟啉经酸脱铜得 18π 芳香游离碱、经 Zn/DMSO 还原脱铜得 20π 非芳香异卟啉 2">
+      <title>2003—2022 年：氟烷基卟啉外围修饰与电子结构调控；2007 年同一四-CF₃ 铜卟啉，酸脱铜得 18π 二 N–H 芳香游离碱，活化 Zn / DMSO 还原脱铜得中性 20π 四 N–H 非芳香异卟啉 2</title>
+      <g>
+        <rect class="hit" x="4" y="0" width="335" height="244"/>
+
+        <rect class="pill-teal" x="88" y="51" width="168" height="27" rx="13.5"/>
+        <text class="tag-t" x="172" y="70" text-anchor="middle">四-CF₃ 铜卟啉</text>
+
+        <path d="M 124,78 Q 88,86 84,106" fill="none" stroke="#1c5682" stroke-width="2.2" marker-end="url(#bv2-a-navy)"/>
+        <text class="tag-n" x="78" y="96" text-anchor="end">H⁺</text>
+
+        <!-- 18pi Aromatic Free Base -->
+        <g transform="translate(84, 162) scale(0.55)" aria-label="18π 二 N-H 芳香游离碱">
+          <circle cx="0" cy="0" r="88" fill="#f2f8fb" stroke="none"/>
+          <g stroke="#294c46" stroke-width="2.1" stroke-linecap="round">
+            <line x1="-18" y1="-38" x2="-6" y2="-28"/><line x1="18" y1="-38" x2="6" y2="-28"/>
+            <line x1="-18" y1="38" x2="-6" y2="28"/><line x1="18" y1="38" x2="6" y2="28"/>
+            <line x1="-42" y1="-17" x2="-30" y2="-7"/><line x1="-42" y1="17" x2="-30" y2="7"/>
+            <line x1="42" y1="-17" x2="30" y2="-7"/><line x1="42" y1="17" x2="30" y2="7"/>
+          </g>
+          <g stroke="#294c46" stroke-width="1.9" stroke-linecap="round">
+            <line x1="-37" y1="-33" x2="-47" y2="-44"/><line x1="37" y1="-33" x2="47" y2="-44"/>
+            <line x1="-37" y1="33" x2="-47" y2="44"/><line x1="37" y1="33" x2="47" y2="44"/>
+          </g>
+          <g stroke="#9c5510" stroke-width="2.4" stroke-linecap="round">
+            <line x1="-62" y1="-11" x2="-74" y2="-17"/><line x1="-62" y1="11" x2="-74" y2="17"/>
+            <line x1="62" y1="-11" x2="74" y2="-17"/><line x1="62" y1="11" x2="74" y2="17"/>
+          </g>
+          <polygon points="-11,-58 11,-58 18,-38 37,-33 42,-17 62,-11 62,11 42,17 37,33 18,38 11,58 -11,58 -18,38 -37,33 -42,17 -62,11 -62,-11 -42,-17 -37,-33 -18,-38" fill="none" stroke="#142a2f" stroke-width="2.7" stroke-linejoin="round"/>
+          <g stroke="#1c5682" stroke-width="2.6" stroke-linecap="round">
+            <line x1="-13.6" y1="-39.5" x2="-8.2" y2="-53.5"/>
+            <line x1="8.2" y1="-53.5" x2="13.6" y2="-39.5"/>
+            <line x1="33.5" y1="-29.5" x2="37.8" y2="-16.5"/>
+            <line x1="56.6" y1="-9" x2="56.6" y2="9"/>
+            <line x1="30.5" y1="10.0" x2="40.2" y2="17.2"/>
+            <line x1="34.2" y1="28.8" x2="19.5" y2="32.6"/>
+            <line x1="-8.5" y1="53.0" x2="8.5" y2="53.0"/>
+            <line x1="-19.5" y1="32.6" x2="-34.2" y2="28.8"/>
+            <line x1="-40.2" y1="17.2" x2="-30.5" y2="10.0"/>
+            <line x1="-56.6" y1="9" x2="-56.6" y2="-9"/>
+            <line x1="-37.8" y1="-16.5" x2="-33.5" y2="-29.5"/>
+          </g>
+          <text class="chem-xl c-blue" x="0" y="-11" text-anchor="middle">NH</text>
+          <text class="chem-xl c-blue" x="0" y="25" text-anchor="middle">NH</text>
+          <text class="chem-xl c-blue" x="-24" y="6" text-anchor="middle">N</text>
+          <text class="chem-xl c-blue" x="24" y="6" text-anchor="middle">N</text>
+          <text class="chem-md" x="-50" y="-45" text-anchor="end">Ph</text>
+          <text class="chem-md" x="50" y="-45" text-anchor="start">Ph</text>
+          <text class="chem-md" x="-50" y="55" text-anchor="end">Ph</text>
+          <text class="chem-md" x="50" y="55" text-anchor="start">Ph</text>
+          <text class="chem-md c-gold" x="-77" y="-12" text-anchor="end">F₃C</text>
+          <text class="chem-md c-gold" x="-77" y="22" text-anchor="end">F₃C</text>
+          <text class="chem-md c-gold" x="77" y="-12" text-anchor="start">CF₃</text>
+          <text class="chem-md c-gold" x="77" y="22" text-anchor="start">CF₃</text>
+        </g>
+        <text class="tag-n" x="84" y="234" text-anchor="middle">18π 芳香</text>
+
+        <path d="M 220,78 Q 254,86 254,106" fill="none" stroke="#0d6a5d" stroke-width="2.5" marker-end="url(#bv2-a-teal)"/>
+        <text class="tag-t" x="262" y="96" text-anchor="start" style="font-size:13px;">Zn/DMSO</text>
+
+        <!-- 20pi Nonaromatic Isophlorin 2 -->
+        <g transform="translate(254, 162) scale(0.58)" aria-label="20π 四 N-H 非芳香异卟啉 2">
+          <circle cx="0" cy="0" r="88" fill="#edf7f3" stroke="none"/>
+          <g stroke="#294c46" stroke-width="2.0" stroke-linecap="round">
+            <line x1="-18" y1="-38" x2="-6" y2="-28"/><line x1="18" y1="-38" x2="6" y2="-28"/>
+            <line x1="-18" y1="38" x2="-6" y2="28"/><line x1="18" y1="38" x2="6" y2="28"/>
+            <line x1="-42" y1="-17" x2="-30" y2="-7"/><line x1="-42" y1="17" x2="-30" y2="7"/>
+            <line x1="42" y1="-17" x2="30" y2="-7"/><line x1="42" y1="17" x2="30" y2="7"/>
+          </g>
+          <g stroke="#294c46" stroke-width="1.9" stroke-linecap="round">
+            <line x1="-37" y1="-33" x2="-47" y2="-44"/><line x1="37" y1="-33" x2="47" y2="-44"/>
+            <line x1="-37" y1="33" x2="-47" y2="44"/><line x1="37" y1="33" x2="47" y2="44"/>
+          </g>
+          <g stroke="#9c5510" stroke-width="2.4" stroke-linecap="round">
+            <line x1="-62" y1="-11" x2="-74" y2="-17"/><line x1="-62" y1="11" x2="-74" y2="17"/>
+            <line x1="62" y1="-11" x2="74" y2="-17"/><line x1="62" y1="11" x2="74" y2="17"/>
+          </g>
+          <polygon points="-11,-58 11,-58 18,-38 37,-33 42,-17 62,-11 62,11 42,17 37,33 18,38 11,58 -11,58 -18,38 -37,33 -42,17 -62,11 -62,-11 -42,-17 -37,-33 -18,-38" fill="none" stroke="#142a2f" stroke-width="2.6" stroke-linejoin="round"/>
+          <g stroke="#0d6a5d" stroke-width="2.6" stroke-linecap="round">
+            <line x1="-34.2" y1="-28.8" x2="-19.5" y2="-32.6"/>
+            <line x1="-8.5" y1="-53.3" x2="8.5" y2="-53.3"/>
+            <line x1="19.5" y1="-32.6" x2="34.2" y2="-28.8"/>
+            <line x1="44.0" y1="-12.5" x2="57.8" y2="-8.3"/>
+            <line x1="44.0" y1="12.5" x2="57.8" y2="8.3"/>
+            <line x1="34.2" y1="28.8" x2="19.5" y2="32.6"/>
+            <line x1="-8.5" y1="53.3" x2="8.5" y2="53.3"/>
+            <line x1="-19.5" y1="32.6" x2="-34.2" y2="28.8"/>
+            <line x1="-44.0" y1="12.5" x2="-57.8" y2="8.3"/>
+            <line x1="-44.0" y1="-12.5" x2="-57.8" y2="-8.3"/>
+          </g>
+          <text class="chem-lg c-teal" x="0" y="-12" text-anchor="middle">NH</text>
+          <text class="chem-lg c-teal" x="0" y="24" text-anchor="middle">NH</text>
+          <text class="chem-md c-teal" x="-23" y="5" text-anchor="middle">NH</text>
+          <text class="chem-md c-teal" x="23" y="5" text-anchor="middle">HN</text>
+          <text class="chem-md" x="-50" y="-45" text-anchor="end">Ph</text>
+          <text class="chem-md" x="50" y="-45" text-anchor="start">Ph</text>
+          <text class="chem-md" x="-50" y="55" text-anchor="end">Ph</text>
+          <text class="chem-md" x="50" y="55" text-anchor="start">Ph</text>
+          <text class="chem-md c-gold" x="-77" y="-12" text-anchor="end">F₃C</text>
+          <text class="chem-md c-gold" x="-77" y="22" text-anchor="end">F₃C</text>
+          <text class="chem-md c-gold" x="77" y="-12" text-anchor="start">CF₃</text>
+          <text class="chem-md c-gold" x="77" y="22" text-anchor="start">CF₃</text>
+        </g>
+        <text class="tag-t" x="254" y="234" text-anchor="middle">20π 非芳香 2</text>
+      </g>
+    </a>
+
+    <line x1="16" y1="246" x2="327" y2="246" stroke="#ddeae5" stroke-width="1.2"/>
+
+    <!-- Lower sub-link A: Pyne1 structure -> PDF #page=3 (Figure 2 single crystal & 1.221(3) Å) -->
+    <a id="bv2-link-a08-pyne1" class="svg-link sub-link" href="https://sioc.cas.cn/xiaogroup/publications/thesis/2022/202407/P020240725607972054645.pdf#page=3" target="_blank" rel="noopener noreferrer" aria-label="查看 2022 年 Org. Lett. 第 1718 页（PDF 第 3 页）Figure 2：Pyne1 单晶与 1.221(3) Å 键长">
+      <title>2022 年：Ag(III) 氮错位卟啉吡咯开环得 18π 嵌环三键大环 Pyne1，产物无氟、无银（点击直达原刊 Fig. 2 单晶，PDF 第 3 页）</title>
+      <g>
+        <rect class="hit" x="4" y="248" width="335" height="104"/>
+
+        <g transform="translate(82, 302) scale(0.58)" aria-label="2022 年 Pyne1 精确骨架">
+          <polyline fill="none" stroke="#142a2f" stroke-width="2.5" stroke-linejoin="round"
+            points="-26,-38 -46,-32 -52,-16 -72,-10 -72,10 -52,16 -46,34 -20,38 -12,58 12,58 20,38 46,34 52,16 72,10 72,-10 52,-16 50,-28 40,-38 26,-38"/>
+          <g stroke="#294c46" stroke-width="2.1">
+            <line x1="-52" y1="-16" x2="-38" y2="-6"/><line x1="-52" y1="16" x2="-38" y2="6"/>
+            <line x1="52" y1="-16" x2="38" y2="-6"/><line x1="52" y1="16" x2="38" y2="6"/>
+            <line x1="-20" y1="38" x2="-7" y2="27"/><line x1="20" y1="38" x2="7" y2="27"/>
+          </g>
+          <g stroke="#142a2f" stroke-width="2.1" stroke-linecap="round">
+            <line x1="-67" y1="-8" x2="-67" y2="8"/>
+            <line x1="-47.2" y1="-15.8" x2="-42.4" y2="-29.4"/>
+            <line x1="-47.2" y1="15.8" x2="-42.4" y2="30.6"/>
+            <line x1="-9.5" y1="53" x2="9.5" y2="53"/>
+            <line x1="-17.5" y1="31.5" x2="-6.5" y2="22.3"/>
+            <line x1="22.0" y1="33.4" x2="43.2" y2="29.5"/>
+            <line x1="53.6" y1="11.0" x2="68.5" y2="6.5"/>
+            <line x1="53.6" y1="-11.0" x2="68.5" y2="-6.5"/>
+            <line x1="38.2" y1="-34.2" x2="46.2" y2="-26.2"/>
+          </g>
+          <g stroke="#9c5510" stroke-width="1.9">
+            <line x1="-46" y1="-32" x2="-58" y2="-42"/>
+            <line x1="50" y1="-28" x2="65" y2="-28"/>
+            <line x1="-46" y1="34" x2="-58" y2="44"/>
+            <line x1="46" y1="34" x2="58" y2="44"/>
+          </g>
+          <text class="chem-md c-gold" x="-61" y="-44" text-anchor="end">Ph</text>
+          <text class="chem-md c-gold" x="68" y="-23" text-anchor="start">Ph</text>
+          <text class="chem-md c-gold" x="-61" y="55" text-anchor="end">Ph</text>
+          <text class="chem-md c-gold" x="61" y="55" text-anchor="start">Ph</text>
+
+          <rect x="-31" y="-51" width="62" height="26" rx="6" fill="#eaf4ef" stroke="#0d6a5d" stroke-width="1.5" stroke-dasharray="3 2"/>
+          <g stroke="#0d6a5d" stroke-width="2.7" stroke-linecap="round">
+            <line x1="-22" y1="-44" x2="22" y2="-44"/>
+            <line x1="-26" y1="-38" x2="26" y2="-38"/>
+            <line x1="-22" y1="-32" x2="22" y2="-32"/>
+          </g>
+          <circle cx="-26" cy="-38" r="3.4" fill="#0d6a5d"/>
+          <circle cx="26" cy="-38" r="3.4" fill="#0d6a5d"/>
+
+          <line x1="40" y1="-38" x2="62" y2="-50" stroke="#9c5510" stroke-width="2.3"/>
+          <text class="chem-sm c-gold" x="65" y="-46" text-anchor="start">N(Me)CHO</text>
+
+          <text class="chem-md c-teal" x="-33" y="5" text-anchor="middle">N</text>
+          <line x1="-23" y1="0" x2="-11" y2="0" stroke="#0d6a5d" stroke-width="2.2"/>
+          <text class="chem-sm c-teal" x="-8" y="4" text-anchor="start">Me</text>
+          <text class="chem-md" x="0" y="29" text-anchor="middle">N</text>
+          <text class="chem-md" x="34" y="5" text-anchor="middle">NH</text>
+        </g>
+
+        <text class="tag-t" x="188" y="272" style="font-size:14.2px;">2022 年 · Pyne1</text>
+        <text class="cond-sm" x="188" y="294" style="font-size:13.5px;">18π 嵌环 C≡C</text>
+        <text class="sub-note" x="188" y="314" style="font-size:12.8px;">产物无氟、无银</text>
+      </g>
+    </a>
+
+    <!-- Lower sub-link B: Separate Scheme 1 synthesis entry -> PDF #page=2 -->
+    <a id="bv2-link-a08-pyne1-s1" class="svg-link sub-link" href="https://sioc.cas.cn/xiaogroup/publications/thesis/2022/202407/P020240725607972054645.pdf#page=2" target="_blank" rel="noopener noreferrer" aria-label="查看 2022 年 Org. Lett. 第 1717 页（PDF 第 2 页）Scheme 1 合成路线">
+      <title>点击直达 2022 年 Org. Lett. Scheme 1 合成路线（第 1717 页，PDF 第 2 页）</title>
+      <g>
+        <rect class="pill-blue" x="188" y="324" width="138" height="24" rx="12"/>
+        <text class="tag-n" x="257" y="340.5" text-anchor="middle" style="font-size:12.2px;">图式 1 (p.1717) ↗</text>
+      </g>
+    </a>
+  </g>
+
+
+  <!-- =========================================================================
+       FOOTER (y = 786..820)
+       ========================================================================= -->
+  <text class="foot" x="18" y="809">点击各反应卡片直达对应专题（悬停可见要点）；完整实验条件、收率、谱学与跨线联系请查看右上角详图。</text>
+  <text class="foot" x="1422" y="809" text-anchor="end">陈庆云院士科研成就与学术传承平台</text>
+</svg>
