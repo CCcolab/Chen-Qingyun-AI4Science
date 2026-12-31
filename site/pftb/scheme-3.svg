@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 760" width="1320" height="760">
+  <title>图 3 三种原料怎样得到同一烯胺？</title>
+  <desc>I、II、III 三条实线各自与 Et₂NH 生成烯胺 VII，经水解得酰胺 VIII（84%，与已知样品混熔无降点），底部虚线框标注作者推测及未直接观测的负离子 VI。</desc>
+  <style>
+    text { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; }
+    .bg { fill: #FAF7F0; }
+    .hdr { fill: #123e39; }
+    .card { fill: #FFFFFF; stroke: #D5DCD9; stroke-width: 2; }
+    .card-c { fill: #FDF9F0; stroke: #B8860B; stroke-width: 2.5; }
+    .hyp { fill: #F5F2EA; stroke: #A66E14; stroke-width: 2.5; stroke-dasharray: 10 7; }
+    .title { fill: #FFFFFF; font-size: 32px; font-weight: 700; }
+    .sub { fill: #D8E6E2; font-size: 22px; }
+    .h2 { fill: #123e39; font-size: 25px; font-weight: 700; }
+    .body { fill: #1D4A44; font-size: 23px; }
+    .muted { fill: #4E6B66; font-size: 21px; }
+    .atom { fill: #123e39; font-size: 25px; font-weight: 700; }
+    .tag-g { fill: #1E6B5E; font-size: 23px; font-weight: 700; }
+    .tag-c { fill: #A66E14; font-size: 23px; font-weight: 700; }
+    .bond { stroke: #123e39; stroke-width: 3.5; stroke-linecap: round; }
+    .arr { stroke: #123e39; stroke-width: 3.5; fill: none; }
+  </style>
+  <rect class="bg" width="1320" height="760" />
+  <rect class="hdr" width="1320" height="96" />
+  <text class="title" x="48" y="48">图 3  三种原料怎样得到同一烯胺？</text>
+  <text class="sub" x="48" y="80">分别与二乙胺反应，再用红外光谱和水解产物鉴别烯胺。图中百分数为各次实验的原报收率。</text>
+
+  <rect class="card" x="48" y="130" width="320" height="114" rx="12" />
+  <text class="h2" x="72" y="176">I   (CF₃)₃C–I</text>
+  <text class="tag-g" x="72" y="218">室温 74%</text>
+
+  <rect class="card" x="48" y="274" width="320" height="114" rx="12" />
+  <text class="h2" x="72" y="320">II  (CF₃)₃C–Br</text>
+  <text class="tag-c" x="72" y="362">室温 40.5%　回流 74%</text>
+
+  <rect class="card" x="48" y="418" width="320" height="114" rx="12" />
+  <text class="h2" x="72" y="464">III  (CF₃)₂C=CF₂</text>
+  <text class="muted" x="72" y="506">已知方法制备对照品</text>
+
+  <path class="arr" d="M 368 187 L 417 187 L 494 245" />
+  <path class="arr" d="M 368 331 L 494 331" />
+  <path class="arr" d="M 368 475 L 417 475 L 494 417" />
+  <polygon points="494,331 480,323 480,339" fill="#123e39" />
+  <text class="body" x="430" y="310" text-anchor="middle">Et₂NH</text>
+  <polygon points="494,245 476,242 486,229" fill="#123e39" />
+  <polygon points="494,417 476,420 486,433" fill="#123e39" />
+  <text class="body" x="430" y="167" text-anchor="middle">Et₂NH</text>
+  <text class="body" x="430" y="510" text-anchor="middle">Et₂NH</text>
+
+  <rect class="card-c" x="502" y="220" width="340" height="222" rx="14" />
+  <text class="tag-c" x="672" y="266" text-anchor="middle">同一烯胺 VII</text>
+  <text class="atom" x="526" y="326">F₃C</text>
+  <text class="atom" x="526" y="394">F₃C</text>
+  <line class="bond" x1="582" y1="320" x2="622" y2="346" />
+  <line class="bond" x1="582" y1="386" x2="622" y2="360" />
+  <text class="atom" x="626" y="362">C</text>
+  <line class="bond" x1="652" y1="348" x2="692" y2="348" />
+  <line class="bond" x1="652" y1="358" x2="692" y2="358" />
+  <text class="atom" x="696" y="362">CF</text>
+  <line class="bond" x1="737" y1="353" x2="754" y2="353" />
+  <text class="atom" x="763" y="362">NEt₂</text>
+  <text class="muted" x="672" y="422" text-anchor="middle">(CF₃)₂C=CF–NEt₂</text>
+
+  <line class="arr" x1="842" y1="331" x2="928" y2="331" />
+  <polygon points="928,331 914,323 914,339" fill="#123e39" />
+  <text class="body" x="885" y="314" text-anchor="middle">水解</text>
+
+  <rect class="card" x="936" y="220" width="336" height="222" rx="14" />
+  <text class="tag-g" x="1104" y="266" text-anchor="middle">酰胺 VIII · 84%</text>
+  <text class="atom" x="1124" y="308" text-anchor="middle">O</text>
+  <line class="bond" x1="1119" y1="314" x2="1119" y2="340" />
+  <line class="bond" x1="1129" y1="314" x2="1129" y2="340" />
+  <text class="atom" x="960" y="368">(CF₃)₂CH</text>
+  <line class="bond" x1="1079" y1="359" x2="1107" y2="359" />
+  <text class="atom" x="1115" y="368">C</text>
+  <line class="bond" x1="1141" y1="359" x2="1168" y2="359" />
+  <text class="atom" x="1174" y="368">NEt₂</text>
+  <text class="body" x="1104" y="418" text-anchor="middle">与已知样品混熔无降点</text>
+
+  <rect class="hyp" x="48" y="576" width="1224" height="148" rx="14" />
+  <text class="tag-c" x="82" y="622">由产物提出的假说</text>
+  <text class="body" x="82" y="666">作者推测，二乙胺先攻击卤素，反应可能经全氟异丁烯 III 生成烯胺 VII。</text>
+  <text class="body" x="82" y="704">实验未直接观测到游离的全氟叔丁基负离子 VI。作者也保留了一步消除的可能。</text>
+</svg>

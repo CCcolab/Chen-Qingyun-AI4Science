@@ -1,0 +1,14 @@
+.citation-archive .records h2 { font-size: var(--archive-card-size); margin-bottom: .4rem; }
+.records .bibliography { color: var(--muted); line-height: 1.6; }
+.records .source-links { align-items: center; }
+.records .copy-citation {
+  font: inherit;
+  padding: .25rem .75rem;
+  border: 1px solid #9ab1a6;
+  border-radius: 1rem;
+  background: var(--surface);
+  color: var(--green);
+  cursor: pointer;
+}
+.records .copy-citation:hover { border-color: var(--green); }
+.records .a03-source { margin-bottom: 0; }

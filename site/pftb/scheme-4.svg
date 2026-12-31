@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 760" width="1320" height="760">
+  <title>图 4 紫外溶剂位移与诱导效应</title>
+  <desc>依据 1966年原刊第21页表1绘制三种全氟烷基碘代物以 C₆H₁₄ 为参照在乙醇和乙醚中的蓝移横条图（等比例），并另区列出四基团诱导效应初步推断。</desc>
+  <style>
+    text { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; }
+    .bg { fill: #FAF7F0; }
+    .hdr { fill: #123e39; }
+    .card { fill: #FFFFFF; stroke: #D5DCD9; stroke-width: 2; }
+    .card-c { fill: #FDF9F0; stroke: #B8860B; stroke-width: 2.5; }
+    .title { fill: #FFFFFF; font-size: 32px; font-weight: 700; }
+    .sub { fill: #D8E6E2; font-size: 22px; }
+    .h2 { fill: #123e39; font-size: 25px; font-weight: 700; }
+    .body { fill: #1D4A44; font-size: 23px; }
+    .muted { fill: #4E6B66; font-size: 21px; }
+    .num { fill: #123e39; font-size: 23px; font-weight: 700; }
+    .bar-g { fill: #1E6B5E; }
+    .bar-c { fill: #C8921F; }
+    .grid { stroke: #E2E7E4; stroke-width: 2; }
+  </style>
+  <rect class="bg" width="1320" height="760" />
+  <rect class="hdr" width="1320" height="96" />
+  <text class="title" x="48" y="48">图 4  紫外溶剂位移与诱导效应</text>
+  <text class="sub" x="48" y="80">1966 年《化学学报》第 21 页表 1　·　相对于 C₆H₁₄ 的蓝移量（nm）</text>
+
+  <rect class="card" x="48" y="128" width="1224" height="414" rx="14" />
+  <rect class="bar-g" x="780" y="158" width="28" height="22" rx="4" />
+  <text class="body" x="818" y="178">乙醇（EtOH）蓝移</text>
+  <rect class="bar-c" x="1034" y="158" width="28" height="22" rx="4" />
+  <text class="body" x="1072" y="178">乙醚（Et₂O）蓝移</text>
+
+  <line class="grid" x1="390" y1="204" x2="390" y2="478" />
+  <line class="grid" x1="650" y1="204" x2="650" y2="478" />
+  <line class="grid" x1="910" y1="204" x2="910" y2="478" />
+  <line class="grid" x1="1170" y1="204" x2="1170" y2="478" />
+  <text class="muted" x="390" y="510" text-anchor="middle">0</text>
+  <text class="muted" x="650" y="510" text-anchor="middle">10</text>
+  <text class="muted" x="910" y="510" text-anchor="middle">20</text>
+  <text class="muted" x="1170" y="510" text-anchor="middle">30 nm</text>
+
+  <text class="h2" x="80" y="250">n-C₃F₇I</text>
+  <text class="muted" x="80" y="280">λmax　 270.0 / 250.0 / 256.0</text>
+  <rect class="bar-g" x="390" y="218" width="520" height="32" rx="4" />
+  <text class="num" x="922" y="243">20.0 nm</text>
+  <rect class="bar-c" x="390" y="256" width="364" height="32" rx="4" />
+  <text class="num" x="766" y="281">14.0 nm</text>
+
+  <text class="h2" x="80" y="344">i-C₃F₇I</text>
+  <text class="muted" x="80" y="374">λmax　 274.0 / 250.0 / 257.0</text>
+  <rect class="bar-g" x="390" y="312" width="624" height="32" rx="4" />
+  <text class="num" x="1026" y="337">24.0 nm</text>
+  <rect class="bar-c" x="390" y="350" width="442" height="32" rx="4" />
+  <text class="num" x="844" y="375">17.0 nm</text>
+
+  <text class="h2" x="80" y="438">t-C₄F₉I</text>
+  <text class="muted" x="80" y="468">λmax　 288.0 / 260.5 / 264.0</text>
+  <rect class="bar-g" x="390" y="406" width="715" height="32" rx="4" />
+  <text class="num" x="1117" y="431">27.5 nm</text>
+  <rect class="bar-c" x="390" y="444" width="624" height="32" rx="4" />
+  <text class="num" x="1026" y="469">24.0 nm</text>
+  <text class="muted" x="80" y="178">吸收峰波长（nm）　C₆H₁₄ / 乙醇 / 乙醚</text>
+
+  <rect class="card-c" x="48" y="570" width="1224" height="154" rx="14" />
+  <text class="h2" x="80" y="616">结合光谱和其他证据，作者初步提出饱和全氟烷基吸电子能力的顺序</text>
+  <text style="fill:#A66E14;font-size:30px;font-weight:700;" x="660" y="668" text-anchor="middle">–C(CF₃)₃  ＞  –CF(CF₃)₂  ＞  –CF₂CF₃  ＞  –CF₃</text>
+  <text class="muted" x="660" y="706" text-anchor="middle">原刊表 1 没有 C₂F₅I 和 CF₃I 的相应数据。</text>
+</svg>
