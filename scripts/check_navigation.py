@@ -54,6 +54,20 @@ PFTB_LINKS = (
 )
 PFTB_PAGES = tuple(dict.fromkeys(href.partition('#')[0] for _, href in PFTB_LINKS
                                  if href.startswith('pftb/')))
+REFRIGERANT_TITLE = '制冷剂与配套技术'
+REFRIGERANT_LINKS = (
+    'topics/refrigerants/index.html',
+    'topics/refrigerants/f115-f502.html#topic-refrigerants',
+    'topics/refrigerants/hfc134a.html#a05-representative-study',
+    'topics/refrigerants/lubricants.html#a05-lubricants-and-equipment',
+    'topics/refrigerants/fridge-trials.html#refrigerant-fridge-trial',
+    'topics/refrigerants/hfc134a.html#yield-lab',
+    'topics/refrigerants/lubricants.html#oil-lab',
+    'people/stories/index.html#stories-st10',
+    'topics/refrigerants/references.html#public-references',
+)
+REFRIGERANT_PAGES = tuple(dict.fromkeys(href.partition('#')[0] for href in REFRIGERANT_LINKS
+                                        if href.startswith('topics/refrigerants/')))
 PORPHYRIN_TITLE = '氟烷基卟啉与晚年拓展'
 PORPHYRIN_DIRECTORY = 'topics/fluoroporphyrins/'
 PORPHYRIN_LINKS = (
@@ -207,7 +221,7 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, major_ent
 
 def inspect_home_diagram(site, science, registry, major_entries, *, set_line=True, porphyrin_line=True,
                          chapter_only=True, porphyrin_chapter_only=True, fluoromonomer_line=True,
-                         pftb_line=True):
+                         pftb_line=True, refrigerant_line=True):
     """Check the nine SVG links and former directory targets on the diagram-only homepage."""
     panel = one((n for n in science.nodes() if n.attrs.get('id') == 'lines-diagram-panel'),
                 'Research diagram panel')
@@ -282,6 +296,12 @@ def inspect_home_diagram(site, science, registry, major_entries, *, set_line=Tru
                     or children[5].attrs.get('id') != 'pftb-story-st09'):
                 raise ValueError('A03 must show its chronology and eight ordered PFtB links')
             routes.update(PFTB_PAGES)
+        if number == 'A05' and refrigerant_line:
+            if (group.attrs.get('id') != 'case-refrigerant' or title.text() != REFRIGERANT_TITLE
+                    or tuple(a.attrs['href'] for a in links(group)) != REFRIGERANT_LINKS
+                    or children[6].attrs.get('id') != 'heritage-story-st10'):
+                raise ValueError('A05 requires its overview, four chapters, two tools, story and references')
+            routes.update(REFRIGERANT_PAGES)
         if number == 'A04':
             # Before v317 the four chapter links were paired with numbered figures.
             chapters = (
@@ -399,6 +419,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
         porphyrin_chapter_only = root == ROOT or (root/'provenance/platform-presentation.v318.json').is_file()
         fluoromonomer_line = root == ROOT or (root/'provenance/platform-presentation.v343.json').is_file()
         pftb_line = root == ROOT or (root/'provenance/platform-presentation.v347.json').is_file()
+        refrigerant_line = root == ROOT or (root/'provenance/platform-presentation.v352.json').is_file()
         major_entries = (HOMEPAGE_MAJOR_ENTRIES
                          if (root/'provenance/platform-presentation.v126.json').is_file() else {})
 
@@ -453,6 +474,15 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                 if owners.setdefault(name, 'A03') != 'A03':
                     raise ValueError('A PFtB page belongs to another research line')
             for _, href in PFTB_LINKS[1:]:
+                name, _, anchor = href.partition('#')
+                one((n for n in page(name).nodes() if n.attrs.get('id') == anchor), href)
+        if refrigerant_line:
+            if owners.get(REFRIGERANT_LINKS[0]) != 'A05':
+                raise ValueError('The refrigerant overview must remain registered to A05')
+            for name in REFRIGERANT_PAGES:
+                if owners.setdefault(name, 'A05') != 'A05':
+                    raise ValueError('A refrigerant page belongs to another research line')
+            for href in REFRIGERANT_LINKS[1:]:
                 name, _, anchor = href.partition('#')
                 one((n for n in page(name).nodes() if n.attrs.get('id') == anchor), href)
         for name, owner in owners.items():
@@ -535,11 +565,20 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                                       'A03 reference index entry')
                             if ref.text() != PFTB_TITLE or ref.attrs['href'] != PFTB_LINKS[-1][1]:
                                 raise ValueError('The A03 reference entry must open the PFtB references')
+                        if refrigerant_line:
+                            refs = one((n for n in overview.nodes() if n.tag == 'nav' and
+                                        'home-reference-topics' in n.attrs.get('class', '').split()),
+                                       'Homepage reference index')
+                            ref = one((a for a in links(refs) if a.attrs['href'].startswith('topics/refrigerants/')),
+                                      'A05 reference index entry')
+                            if ref.text() != REFRIGERANT_TITLE or ref.attrs['href'] != REFRIGERANT_LINKS[-1]:
+                                raise ValueError('The A05 reference entry must open the refrigerant references')
                         return inspect_home_diagram(site, science, registry, major_entries,
                                                     set_line=set_line, porphyrin_line=porphyrin_line,
                                                     chapter_only=chapter_only,
                                                     porphyrin_chapter_only=porphyrin_chapter_only,
-                                                    fluoromonomer_line=fluoromonomer_line, pftb_line=pftb_line)
+                                                    fluoromonomer_line=fluoromonomer_line, pftb_line=pftb_line,
+                                                    refrigerant_line=refrigerant_line)
                     result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries,
                                                           label_location=result['label_location']))
                     return result

@@ -306,6 +306,7 @@ import home_panorama_v9_publication as home_panorama_v9
 import refrigerant_chapters_publication as refrigerant_chapters
 import refrigerant_access_publication as refrigerant_access
 import refrigerant_review_publication as refrigerant_review
+import refrigerant_map_publication as refrigerant_map
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -671,7 +672,8 @@ def _previous(root):
                  (home_panorama_v9, home_panorama_v9.V347_ADDITIONS),
                  (refrigerant_chapters, refrigerant_chapters.V348_ADDITIONS),
                  (refrigerant_access, refrigerant_access.V349_ADDITIONS),
-                 (refrigerant_review, refrigerant_review.V350_ADDITIONS))
+                 (refrigerant_review, refrigerant_review.V350_ADDITIONS),
+                 (refrigerant_map, refrigerant_map.V351_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None

@@ -1,0 +1,197 @@
+{
+  "schema_version": "352.0",
+  "presentation_id": "PLATFORM-REFRIGERANT-MAP-20270101-v352",
+  "publication_kind": "refrigerant_map",
+  "previous_presentation_commit": "7205dc2fd21f60ddfee398735efa81f417b5db34",
+  "changed_html_paths": [
+    "index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v351.json",
+    "sha256": "21516afdc3ebd744173349916b5b73d33d6e9ed44f69771bfc01aacb31d32fee",
+    "presentation_id": "PLATFORM-REFRIGERANT-REVIEW-20270101-v351"
+  },
+  "change_reason": "更新首页制冷剂与配套技术模块，九个入口直达总览、四个研究板块、专利收率交互计算、润滑油物性比较、合作故事和参考资料。同步参考索引与 1998 年综述页码及原刊链接，保留模块尺寸、研究箭头和原有定位。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/index.html",
+      "old_sha256": "568eae20a1193e977b43e19bc51ef9d36e08419f4fab3e86fb14e3d61d2da85d",
+      "old_bytes": 328869,
+      "new_sha256": "86482f4a4ee16adf553eb1996dfc809ef3d1eef6769c1421c59c745b6d3b6c43",
+      "new_bytes": 330921,
+      "edits": [
+        {
+          "old_offset": 132338,
+          "replacement": 0
+        },
+        {
+          "old_offset": 132571,
+          "replacement": 1
+        },
+        {
+          "old_offset": 132759,
+          "replacement": 2
+        },
+        {
+          "old_offset": 133079,
+          "replacement": 3
+        },
+        {
+          "old_offset": 133390,
+          "replacement": 4
+        },
+        {
+          "old_offset": 133696,
+          "replacement": 5
+        },
+        {
+          "old_offset": 134013,
+          "replacement": 6
+        },
+        {
+          "old_offset": 204651,
+          "replacement": 7
+        },
+        {
+          "old_offset": 252901,
+          "replacement": 8
+        }
+      ]
+    },
+    {
+      "path": "scripts/check_navigation.py",
+      "old_sha256": "081867c955358e54545125b1459ee7326b0b7c5168ac773a536ebced68033c6c",
+      "old_bytes": 36910,
+      "new_sha256": "d73188518a302ba597e4260292007ab09cacfc0c33e9e6466a1416b65d137b80",
+      "new_bytes": 39633,
+      "edits": [
+        {
+          "old_offset": 2687,
+          "replacement": 9
+        },
+        {
+          "old_offset": 9739,
+          "replacement": 10
+        },
+        {
+          "old_offset": 14901,
+          "replacement": 11
+        },
+        {
+          "old_offset": 22659,
+          "replacement": 12
+        },
+        {
+          "old_offset": 26405,
+          "replacement": 13
+        },
+        {
+          "old_offset": 32833,
+          "replacement": 14
+        },
+        {
+          "old_offset": 33205,
+          "replacement": 15
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "2fcb168e14f8676d7e60f948392b29d744689a644dcc5e2b3a82184d524327fc",
+      "old_bytes": 50339,
+      "new_sha256": "eba85867ae292b71afea0a089a177ea81748df8761d88ad9a5d7ff6d7eccc1c3",
+      "new_bytes": 50461,
+      "edits": [
+        {
+          "old_offset": 19169,
+          "replacement": 16
+        },
+        {
+          "old_offset": 45283,
+          "replacement": 17
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "            <a class=\"card-link\" id=\"line-a05\" href=\"topics/refrigerants/index.html\" aria-label=\"制冷剂与配套技术（1970至1990年代）\">\n",
+      "new": "            <a class=\"card-link\" id=\"line-a05\" href=\"topics/refrigerants/index.html\" aria-label=\"制冷剂与配套技术（1978 年 F-115 简报，1992 年嘉兴试用）\">\n"
+    },
+    {
+      "old": "              <text class=\"card-kicker\" x=\"313\" y=\"332\">1970–1990年代</text>\n",
+      "new": "              <text class=\"card-kicker\" x=\"313\" y=\"332\">1978 年 F-115 简报 · 1992 年嘉兴试用</text>\n"
+    },
+    {
+      "old": "            <a class=\"topic-link\" href=\"topics/refrigerants/index.html#topic-refrigerants\">\n              <rect class=\"chip-box\" x=\"310\" y=\"366\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"419\" y=\"384\" text-anchor=\"middle\">F-115 制法（1978 年）与 F-502 配制</text>\n",
+      "new": "            <a class=\"topic-link\" href=\"topics/refrigerants/f115-f502.html#topic-refrigerants\" aria-label=\"F-115 合成与鉴定，F-502 的配制\">\n              <rect class=\"chip-box\" x=\"310\" y=\"366\" width=\"106\" height=\"42\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"363\" y=\"382\" text-anchor=\"middle\">F-115 合成与鉴定<tspan x=\"363\" y=\"399\" font-weight=\"500\">F-502 配制</tspan></text>\n"
+    },
+    {
+      "old": "            <a class=\"topic-link\" href=\"topics/refrigerants/index.html#a05-representative-study\">\n              <rect class=\"chip-box\" x=\"310\" y=\"400\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"419\" y=\"418\" text-anchor=\"middle\">HFC-134a 液相连续中试</text>\n",
+      "new": "            <a class=\"topic-link\" href=\"topics/refrigerants/hfc134a.html#a05-representative-study\" aria-label=\"HFC-134a 液相氟化与连续中试\">\n              <rect class=\"chip-box\" x=\"422\" y=\"366\" width=\"106\" height=\"42\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"475\" y=\"382\" text-anchor=\"middle\">HFC-134a<tspan x=\"475\" y=\"399\" font-weight=\"500\">液相氟化与中试</tspan></text>\n"
+    },
+    {
+      "old": "            <a class=\"topic-link\" href=\"topics/refrigerants/index.html#a05-lubricants-and-equipment\">\n              <rect class=\"chip-box\" x=\"310\" y=\"434\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"419\" y=\"452\" text-anchor=\"middle\">配套冷冻机油</text>\n",
+      "new": "            <a class=\"topic-link\" href=\"topics/refrigerants/lubricants.html#a05-lubricants-and-equipment\" aria-label=\"冷冻机油设计，比较羟基型聚醚和聚醚醇脂肪酸酯\">\n              <rect class=\"chip-box\" x=\"310\" y=\"414\" width=\"106\" height=\"42\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"363\" y=\"430\" text-anchor=\"middle\">冷冻机油设计<tspan x=\"363\" y=\"447\" font-weight=\"500\">羟基与酯基</tspan></text>\n"
+    },
+    {
+      "old": "            <a class=\"topic-link\" href=\"topics/refrigerants/index.html#refrigerant-fridge-trial\">\n              <rect class=\"chip-box\" x=\"310\" y=\"468\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"419\" y=\"486\" text-anchor=\"middle\">1992 年 50 台冰箱整机试用</text>\n",
+      "new": "            <a class=\"topic-link\" href=\"topics/refrigerants/fridge-trials.html#refrigerant-fridge-trial\" aria-label=\"冰箱整机试验，换油与工质配比的功耗对照、嘉兴 50 台试用和北京雪花试验\">\n              <rect class=\"chip-box\" x=\"422\" y=\"414\" width=\"106\" height=\"42\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"475\" y=\"430\" text-anchor=\"middle\">冰箱整机试验<tspan x=\"475\" y=\"447\" font-weight=\"500\">换油与工质配比</tspan></text>\n"
+    },
+    {
+      "old": "            <a class=\"topic-link story-link\" id=\"heritage-story-st10\" href=\"people/stories/index.html#stories-st10\">\n              <rect class=\"hit-area\" x=\"310\" y=\"500\" width=\"218\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"419\" y=\"518\" text-anchor=\"middle\">把制冷剂和配套油用到冰箱上</text>\n",
+      "new": "            <a class=\"topic-link story-link\" href=\"topics/refrigerants/hfc134a.html#yield-lab\" aria-label=\"专利收率交互计算，比较四个实施例的两种计算分母\">\n              <rect class=\"hit-area\" x=\"310\" y=\"462\" width=\"106\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"363\" y=\"480\" text-anchor=\"middle\">专利收率交互计算</text>\n            </a>\n            <a class=\"topic-link story-link\" href=\"topics/refrigerants/lubricants.html#oil-lab\" aria-label=\"润滑油物性比较，比较六种聚醚酯在两个温度下的运动黏度\">\n              <rect class=\"hit-area\" x=\"422\" y=\"462\" width=\"106\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"475\" y=\"480\" text-anchor=\"middle\">润滑油物性比较</text>\n            </a>\n            <a class=\"topic-link story-link\" id=\"heritage-story-st10\" href=\"people/stories/index.html#stories-st10\" aria-label=\"合作故事，把制冷剂和配套油用到冰箱上\">\n              <rect class=\"hit-area\" x=\"310\" y=\"496\" width=\"106\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"363\" y=\"514\" text-anchor=\"middle\">合作故事</text>\n            </a>\n            <a class=\"topic-link story-link\" href=\"topics/refrigerants/references.html#public-references\" aria-label=\"参考资料（制冷剂与配套技术）\">\n              <rect class=\"hit-area\" x=\"422\" y=\"496\" width=\"106\" height=\"28\" rx=\"5\"/>\n              <text class=\"chip-text\" x=\"475\" y=\"514\" text-anchor=\"middle\">参考资料</text>\n"
+    },
+    {
+      "old": "        <li><a class=\"reference-line-label\" href=\"topics/refrigerants/index.html#public-references\">制冷剂与配套技术</a></li>\n",
+      "new": "        <li><a class=\"reference-line-label\" href=\"topics/refrigerants/references.html#public-references\">制冷剂与配套技术</a></li>\n"
+    },
+    {
+      "old": "<article id=\"heritage-source-s05\" data-source-group=\"research\" data-source-year=\"1998\"><code class=\"cq-display-search-key\" hidden aria-hidden=\"true\">A05 制冷剂 臭氧层 林永达 CFC refrigerants ozone depletion 陈庆云 Qing-Yun Chen Qingyun Chen</code><span class=\"source-kind reference-line-label\">学术综述</span><h3><a href=\"https://manu56.magtech.com.cn/progchem/CN/volumn/volumn_1306.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">大气臭氧层破坏和CFCs替代物</a></h3><p>林永达、陈庆云，1998；化学进展，10(2)：228起。</p></article>\n",
+      "new": "<article id=\"heritage-source-s05\" data-source-group=\"research\" data-source-year=\"1998\">\n  <code class=\"cq-display-search-key\" hidden aria-hidden=\"true\">A05 制冷剂 臭氧层 林永达 CFC refrigerants ozone depletion 陈庆云 Qing-Yun Chen Qingyun Chen</code>\n  <span class=\"source-kind reference-line-label\">学术综述</span>\n  <h3><a href=\"https://hxjz.magtechjournal.com/CN/1302627413474480360\" target=\"_blank\" rel=\"noopener noreferrer\">大气臭氧层破坏和CFCs替代物</a></h3>\n  <p>林永达、陈庆云。《化学进展》1998 年，10(2)，228–235 页。</p>\n  <p><a href=\"https://hxjz.magtechjournal.com/CN/PDF/1302627413474480360\" target=\"_blank\" rel=\"noopener noreferrer\">原刊全文（PDF）</a> · <a href=\"https://hxjz.magtechjournal.com/CN/1998/10/02\" target=\"_blank\" rel=\"noopener noreferrer\">本期目录</a></p>\n</article>\n"
+    },
+    {
+      "old": "",
+      "new": "REFRIGERANT_TITLE = '制冷剂与配套技术'\nREFRIGERANT_LINKS = (\n    'topics/refrigerants/index.html',\n    'topics/refrigerants/f115-f502.html#topic-refrigerants',\n    'topics/refrigerants/hfc134a.html#a05-representative-study',\n    'topics/refrigerants/lubricants.html#a05-lubricants-and-equipment',\n    'topics/refrigerants/fridge-trials.html#refrigerant-fridge-trial',\n    'topics/refrigerants/hfc134a.html#yield-lab',\n    'topics/refrigerants/lubricants.html#oil-lab',\n    'people/stories/index.html#stories-st10',\n    'topics/refrigerants/references.html#public-references',\n)\nREFRIGERANT_PAGES = tuple(dict.fromkeys(href.partition('#')[0] for href in REFRIGERANT_LINKS\n                                        if href.startswith('topics/refrigerants/')))\n"
+    },
+    {
+      "old": "                         pftb_line=True):\n",
+      "new": "                         pftb_line=True, refrigerant_line=True):\n"
+    },
+    {
+      "old": "",
+      "new": "        if number == 'A05' and refrigerant_line:\n            if (group.attrs.get('id') != 'case-refrigerant' or title.text() != REFRIGERANT_TITLE\n                    or tuple(a.attrs['href'] for a in links(group)) != REFRIGERANT_LINKS\n                    or children[6].attrs.get('id') != 'heritage-story-st10'):\n                raise ValueError('A05 requires its overview, four chapters, two tools, story and references')\n            routes.update(REFRIGERANT_PAGES)\n"
+    },
+    {
+      "old": "",
+      "new": "        refrigerant_line = root == ROOT or (root/'provenance/platform-presentation.v352.json').is_file()\n"
+    },
+    {
+      "old": "",
+      "new": "                name, _, anchor = href.partition('#')\n                one((n for n in page(name).nodes() if n.attrs.get('id') == anchor), href)\n        if refrigerant_line:\n            if owners.get(REFRIGERANT_LINKS[0]) != 'A05':\n                raise ValueError('The refrigerant overview must remain registered to A05')\n            for name in REFRIGERANT_PAGES:\n                if owners.setdefault(name, 'A05') != 'A05':\n                    raise ValueError('A refrigerant page belongs to another research line')\n            for href in REFRIGERANT_LINKS[1:]:\n"
+    },
+    {
+      "old": "",
+      "new": "                        if refrigerant_line:\n                            refs = one((n for n in overview.nodes() if n.tag == 'nav' and\n                                        'home-reference-topics' in n.attrs.get('class', '').split()),\n                                       'Homepage reference index')\n                            ref = one((a for a in links(refs) if a.attrs['href'].startswith('topics/refrigerants/')),\n                                      'A05 reference index entry')\n                            if ref.text() != REFRIGERANT_TITLE or ref.attrs['href'] != REFRIGERANT_LINKS[-1]:\n                                raise ValueError('The A05 reference entry must open the refrigerant references')\n"
+    },
+    {
+      "old": "                                                    fluoromonomer_line=fluoromonomer_line, pftb_line=pftb_line)\n",
+      "new": "                                                    fluoromonomer_line=fluoromonomer_line, pftb_line=pftb_line,\n                                                    refrigerant_line=refrigerant_line)\n"
+    },
+    {
+      "old": "",
+      "new": "import refrigerant_map_publication as refrigerant_map\n"
+    },
+    {
+      "old": "                 (refrigerant_review, refrigerant_review.V350_ADDITIONS))\n",
+      "new": "                 (refrigerant_review, refrigerant_review.V350_ADDITIONS),\n                 (refrigerant_map, refrigerant_map.V351_ADDITIONS))\n"
+    }
+  ]
+}
