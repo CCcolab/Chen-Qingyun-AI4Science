@@ -303,6 +303,7 @@ import pftb_access_publication as pftb_access
 import pftb_review_publication as pftb_review
 import pftb_map_publication as pftb_map
 import home_panorama_v9_publication as home_panorama_v9
+import refrigerant_chapters_publication as refrigerant_chapters
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -665,7 +666,8 @@ def _previous(root):
                  (pftb_access, pftb_access.V344_ADDITIONS),
                  (pftb_review, pftb_review.V345_ADDITIONS),
                  (pftb_map, pftb_map.V346_ADDITIONS),
-                 (home_panorama_v9, home_panorama_v9.V347_ADDITIONS))
+                 (home_panorama_v9, home_panorama_v9.V347_ADDITIONS),
+                 (refrigerant_chapters, refrigerant_chapters.V348_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
