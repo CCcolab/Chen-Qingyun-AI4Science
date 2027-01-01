@@ -212,3 +212,29 @@
   .metrics { gap: .45rem; }
   .metrics > div { font-size: .83rem; padding: .55rem; }
 }
+
+.citation-archive .records .reading-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem .6rem;
+  margin: .65rem 0;
+}
+.citation-archive .records .reading-links a {
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: .38rem .65rem;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--wash);
+  color: var(--green);
+  font-weight: 600;
+  line-height: 1.55;
+}
+.citation-archive .records .reading-links a:is(:hover, :focus-visible) {
+  border-color: var(--green);
+  text-decoration: underline;
+}
+.citation-archive .records .reading-more { font-size: .92rem; color: var(--muted); }
+@media (max-width: 520px) {
+  .citation-archive .records .reading-links a { padding-block: .58rem; }
+}
