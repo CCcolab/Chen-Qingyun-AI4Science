@@ -106,7 +106,7 @@ for (const link of document.querySelectorAll('a[href="../../index.html#line-a01"
     const original = new URL(map.href, previous.url);
     const overview = new URL('index.html', location.href);
     if (original.pathname !== overview.pathname || original.hash !== location.hash ||
-        new URL(previous.url).pathname !== new URL(link.href).pathname) return;
+        new URL('index.html', previous.url).pathname !== new URL(link.href).pathname) return;
     event.preventDefault();
     history.back();
   });

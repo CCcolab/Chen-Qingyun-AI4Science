@@ -54,6 +54,36 @@ PFTB_LINKS = (
 )
 PFTB_PAGES = tuple(dict.fromkeys(href.partition('#')[0] for _, href in PFTB_LINKS
                                  if href.startswith('pftb/')))
+# From v353 the topic cards link to the individual chapters and bibliographies.
+DIRECT_LINE_TARGETS = {
+    'A01': (
+        'topics/early-fluoroketones/carbonyl.html#a01-first-report',
+        'topics/early-fluoroketones/bisphenol.html#a01-representative-study',
+        'topics/early-fluoroketones/structures.html#topic-early-fluoroketones',
+        'topics/early-fluoroketones/materials.html#a01-reception',
+        'people/stories/index.html#stories-st17',
+        'topics/early-fluoroketones/references.html#public-references',
+    ),
+    'A04': (
+        'topics/f53/design.html#a04-design',
+        'topics/f53/application.html#a04-industrial-use',
+        'topics/f53/legacy.html#a04-science',
+        'topics/f53/perspective.html#a04-perspective',
+        'people/stories/index.html#stories-st03',
+        'people/stories/index.html#stories-st20',
+        'topics/f53/references.html#public-references',
+    ),
+    'A06': (
+        'topics/perfluorosulfonates/index.html#a06-deep-reading',
+        'topics/perfluorosulfonates/index.html#a06-difluorocarbene',
+        'topics/chen-reagent/trifluoromethylation.html#a06-representative-study',
+        'topics/chen-reagent/tfda.html#a06-tfda-cooperation',
+        'topics/chen-reagent/applications.html#a06-steroid-application',
+        'topics/chen-reagent/mechanism.html#a06-evolution',
+        'people/stories/index.html#stories-st24',
+        'topics/chen-reagent/references.html#public-references',
+    ),
+}
 REFRIGERANT_TITLE = '制冷剂与配套技术'
 REFRIGERANT_LINKS = (
     'topics/refrigerants/index.html',
@@ -221,7 +251,7 @@ def inspect_home_line_cards(site, science, registry, use_topic_groups, major_ent
 
 def inspect_home_diagram(site, science, registry, major_entries, *, set_line=True, porphyrin_line=True,
                          chapter_only=True, porphyrin_chapter_only=True, fluoromonomer_line=True,
-                         pftb_line=True, refrigerant_line=True):
+                         pftb_line=True, refrigerant_line=True, direct_lines=True):
     """Check the nine SVG links and former directory targets on the diagram-only homepage."""
     panel = one((n for n in science.nodes() if n.attrs.get('id') == 'lines-diagram-panel'),
                 'Research diagram panel')
@@ -236,6 +266,13 @@ def inspect_home_diagram(site, science, registry, major_entries, *, set_line=Tru
         raise ValueError('The diagram must retain all nine line anchors in order')
     aliases = {**LEGACY_ARCHIVES, 'group-community': 'A09', 'record-publication-index': 'A09',
                'record-fluorinated-ionic-liquids': 'A08'}
+    if direct_lines:
+        if [len(links(group)) for group in groups] != [7, 7, 8, 8, 9, 9, 7, 15, 17]:
+            raise ValueError('Research lines require 70 research links and 17 heritage links')
+        connectors = [n for n in diagram.nodes() if n.attrs.get('class') == 'flow-line']
+        if [n.attrs.get('marker-end') for n in connectors] != ['url(#cq-lines-arrow)', None,
+                                                              'url(#cq-lines-arrow)', 'url(#cq-lines-arrow)']:
+            raise ValueError('Only the common precursor link must be undirected')
     titles = []
     materials = {
         '含氟小环': 'topics/fluorinated-small-rings/index.html#record-small-rings',
@@ -243,7 +280,8 @@ def inspect_home_diagram(site, science, registry, major_entries, *, set_line=Tru
         '氟磺酰化': 'topics/sulfonyl-fluoride/index.html#topic-sulfonyl-fluoride',
         '表面活性剂': 'topics/sulfonyl-fluoride/index.html#a08-surfactants',
         '含氟离子液体': 'achievements/index.html#record-fluorinated-ionic-liquids',
-        '内侧碳氟烷基化': 'topics/fluoroporphyrins/index.html#a08-inner-carbon',
+        '内侧碳氟烷基化': ('topics/fluoroporphyrins/expansion.html#a08-inner-carbon' if direct_lines
+                         else 'topics/fluoroporphyrins/index.html#a08-inner-carbon'),
     }
     subtopics = {}
     subtopic_count = 0
@@ -276,8 +314,14 @@ def inspect_home_diagram(site, science, registry, major_entries, *, set_line=Tru
         if not children or any(links(a) for a in links(group)):
             raise ValueError(number+' requires independent, non-nested subtopic links')
         if chapter_only and number in ('A04', 'A07'):
-            if len(children) != 6 or any('figure-link' in a.attrs.get('class', '').split() for a in children):
-                raise ValueError(number+' requires four chapter links and two auxiliary links')
+            auxiliary = 3 if number == 'A04' and direct_lines else 2
+            if len(children) != 4 + auxiliary or any('figure-link' in a.attrs.get('class', '').split() for a in children):
+                raise ValueError(number+' requires four chapters and its auxiliary links')
+        if direct_lines and number in DIRECT_LINE_TARGETS:
+            expected = DIRECT_LINE_TARGETS[number]
+            if tuple(a.attrs['href'] for a in children) != expected:
+                raise ValueError(number+' chapter, story and reference links must match the direct destinations')
+            routes.update(href.partition('#')[0] for href in expected if href.startswith('topics/'))
         if number == 'A02' and fluoromonomer_line:
             expected = [(caption, FLUOROMONOMER_DIRECTORY + href) for caption, href in FLUOROMONOMER_LINKS]
             expected.insert(4, ('从裂解产物中分出六氟丙烯', 'people/stories/index.html#stories-st09'))
@@ -419,6 +463,7 @@ def inspect_navigation(root: Path = ROOT) -> dict:
         porphyrin_chapter_only = root == ROOT or (root/'provenance/platform-presentation.v318.json').is_file()
         fluoromonomer_line = root == ROOT or (root/'provenance/platform-presentation.v343.json').is_file()
         pftb_line = root == ROOT or (root/'provenance/platform-presentation.v347.json').is_file()
+        direct_lines = root == ROOT or (root/'provenance/platform-presentation.v353.json').is_file()
         refrigerant_line = root == ROOT or (root/'provenance/platform-presentation.v352.json').is_file()
         major_entries = (HOMEPAGE_MAJOR_ENTRIES
                          if (root/'provenance/platform-presentation.v126.json').is_file() else {})
@@ -573,12 +618,21 @@ def inspect_navigation(root: Path = ROOT) -> dict:
                                       'A05 reference index entry')
                             if ref.text() != REFRIGERANT_TITLE or ref.attrs['href'] != REFRIGERANT_LINKS[-1]:
                                 raise ValueError('The A05 reference entry must open the refrigerant references')
+                        if direct_lines:
+                            expected = [DIRECT_LINE_TARGETS['A01'][-1],
+                                        FLUOROMONOMER_DIRECTORY+'references.html#public-references',
+                                        PFTB_LINKS[-1][1], DIRECT_LINE_TARGETS['A04'][-1],
+                                        REFRIGERANT_LINKS[-1], DIRECT_LINE_TARGETS['A06'][-1],
+                                        SET_DIRECTORY+'references.html#public-references',
+                                        PORPHYRIN_DIRECTORY+'references.html#public-references']
+                            if [a.attrs['href'] for a in links(refs)][:8] != expected:
+                                raise ValueError('Homepage reference links must open the eight bibliographies directly')
                         return inspect_home_diagram(site, science, registry, major_entries,
                                                     set_line=set_line, porphyrin_line=porphyrin_line,
                                                     chapter_only=chapter_only,
                                                     porphyrin_chapter_only=porphyrin_chapter_only,
                                                     fluoromonomer_line=fluoromonomer_line, pftb_line=pftb_line,
-                                                    refrigerant_line=refrigerant_line)
+                                                    refrigerant_line=refrigerant_line, direct_lines=direct_lines)
                     result.update(inspect_home_line_cards(site, science, registry, use_topic_groups, major_entries,
                                                           label_location=result['label_location']))
                     return result
