@@ -1,0 +1,25 @@
+/* Shared by the homepage catalogue and the two searchable topic bibliographies. */
+#source-scope,#line-query {box-sizing:border-box;min-width:0;max-width:100%;font:inherit;color:#153e37;background:#fff;border:1px solid #327268;border-radius:.36rem;padding:.45rem .55rem;min-height:46px}
+#source-scope {width:15rem}
+#line-reading a {white-space:nowrap;display:inline-block;margin-right:1em;text-underline-offset:.18em}
+#line-results {padding-inline-start:1.8rem}
+#line-results li {padding:.7rem .2rem;border-bottom:1px solid #d6e0d9;overflow-wrap:anywhere}
+#line-results li::marker,#line-results strong {color:#166356;font-weight:650}
+#line-results p {margin:.3rem 0}
+#line-results a,.catalog-return {display:inline-block;padding:.5rem .8rem .5rem 0;font-weight:600;text-underline-offset:.2em}
+ol.records .catalog-return {display:block;width:fit-content;color:#176358}
+#local-literature {margin:.8rem 0;display:flex;align-items:center;flex-wrap:wrap;gap:.45rem}
+#local-literature[hidden],#line-catalog[hidden],#line-more[hidden],#source-scope[hidden] {display:none}
+#local-literature label {width:100%;font-weight:600}
+#line-query {flex:1 1 10rem}
+#local-clear,.cite-copy {background:#f6faf7;color:#145c50;border:1px solid #8bad9e;border-radius:.38rem;min-height:42px;cursor:pointer;font:inherit;padding:.3rem .68rem}
+.cite-action {margin-top:.45rem;display:flex;gap:.7rem;align-items:center;flex-wrap:wrap}
+.cite-action span {max-width:100%;color:#145c50}
+.cite-action textarea {width:100%;min-height:8rem;font:inherit}
+#source-scope:focus-visible,#line-query:focus-visible,#line-results a:focus-visible,.cite-copy:focus-visible {outline:3px solid #bc7c38;outline-offset:2px}
+@media(max-width:560px){#source-scope{width:100%}#source-search input{flex-basis:100%}}
+@media print {#local-literature,.cite-action,.catalog-return{display:none}}
+#line-companions {padding:.75rem 1rem;border-left:3px solid #b88850;background:#fcf7ed;overflow-wrap:anywhere}
+#line-companions p {margin:.28em 0}
+#line-companions a {display:block;padding:.45rem 0}
+ol.records .catalog-return[hidden] {display:none}

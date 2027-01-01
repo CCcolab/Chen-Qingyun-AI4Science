@@ -9,6 +9,8 @@
   <link rel="stylesheet" href="reader.css">
   <script defer src="reader.js"></script>
   <link rel="stylesheet" href="../../assets/reading-menu.css">
+<link rel="stylesheet" href="../../assets/line-reading.css">
+  <script defer src="../../assets/line-reading.js"></script>
 </head>
 <body>
 <main>
@@ -45,6 +47,11 @@
       <a id="for-applications" href="#for-applications" data-filter="applications">合成与工艺</a>
       <a id="for-mechanism" href="#for-mechanism" data-filter="mechanism">反应拓展与机理</a>
     </nav>
+    <div id="local-literature" role="search" hidden>
+      <label for="line-query">在所选板块中检索书目</label>
+      <input type="search" id="line-query" autocomplete="off" placeholder="作者、题名、年份或 DOI">
+      <button type="button" id="local-clear">清除</button>
+    </div>
     <p class="muted" id="filter-count" role="status"></p>
     <ol class="records" role="list">
     <li id="a06-source-book" data-chapters="trifluoromethylation tfda mechanism"><span id="a06-study-source-heritage-s01" class="cq-display-alias"></span>朱晶、刘超：《氟缘笃志：陈庆云传》。中国科学技术出版社，2024年6月第1版。ISBN 978-7-5236-0741-1。第 65–69 页记二氟卡宾前体、甲酯用途与接续研究。第 75–77 页记硅酯合作。第 109 页记国际同行所用名称，第 164–165 页后记记述科克大学综述及访谈。</li>

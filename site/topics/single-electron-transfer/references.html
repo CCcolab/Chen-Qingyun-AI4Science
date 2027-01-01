@@ -9,6 +9,8 @@
   <link rel="stylesheet" href="reader.css">
   <script defer src="reader.js"></script>
   <link rel="stylesheet" href="../../assets/reading-menu.css">
+<link rel="stylesheet" href="../../assets/line-reading.css">
+  <script defer src="../../assets/line-reading.js"></script>
 </head>
 <body>
 <main>
@@ -48,7 +50,12 @@
     <a id="for-selectivity" data-filter="selectivity" href="#for-selectivity">原料转化</a>
   </nav>
   <p class="muted">部分原刊需机构权限或浏览器验证。可先读同条所列的开放全文、作者稿或补充材料。纯文本摘要和 Crossref 题录便于查档，题录以 JSON 格式显示。原刊页码与 PDF 页序可能不同，下载后请按所列页码查阅。</p>
-  <p class="muted" id="filter-count" aria-live="polite">全部 74 条资料</p>
+  <div id="local-literature" role="search" hidden>
+      <label for="line-query">在所选板块中检索书目</label>
+      <input type="search" id="line-query" autocomplete="off" placeholder="作者、题名、年份或 DOI">
+      <button type="button" id="local-clear">清除</button>
+    </div>
+    <p class="muted" id="filter-count" aria-live="polite">全部 74 条资料</p>
   <ol class="records">
     <li id="a07-source-book" data-chapters="solvent initiation chlorides selectivity"><span class="a07-anchor-alias" id="a07-study-source-heritage-s01" aria-hidden="true"></span>朱晶、刘超：《氟缘笃志：陈庆云传》。中国科学技术出版社，2024年6月第1版。ISBN 978-7-5236-0741-1。第60、69–73、83–84页，第117–118页年表。附录二第139页第159条著录2001年芳环论文，第141页第177条著录2004年溶剂效应论文。第 71 页图 6-5 为文献学习笔记，第 72 页记复验过程，第 118 页在 1990 年 8 月条目下记载 1989 年度国家奖。<a target="_blank" rel="noopener noreferrer" href="https://www.dushu.com/book/14171733/">读书网书目（核对书名与 ISBN）</a>，版次与页码据纸本。</li>
     <li id="ref-a07-sioc-award-profile" data-chapters="initiation">中国科学院上海有机化学研究所。<a target="_blank" rel="noopener noreferrer" href="https://sioc.cas.cn/sourcedb/cn/team/ys/200906/t20090621_6770739.html">陈庆云院士简历</a>。获奖栏目记载国家自然科学奖二等奖一次，排名第一。</li>
