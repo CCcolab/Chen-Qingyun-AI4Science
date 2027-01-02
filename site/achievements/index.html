@@ -156,6 +156,15 @@
 <!-- HERITAGE_INVENTORY_BEGIN -->
 <style id="heritage-achievements-style">
 /* Existing-page historical cards; no viewport-width layout. */
+
+#heritage-stories-all .heritage-card li{scroll-margin-top:5rem;padding:.25rem 0}
+#heritage-stories-all .heritage-card li:target{background:#e6f2eb}
+#heritage-stories-all .heritage-card a{display:flex;align-items:baseline;line-height:1.6;padding:.25rem 0}
+#heritage-stories-all .heritage-card ul{list-style:none;padding:0}
+#heritage-stories-all .heritage-card li+li{border-top:1px solid #e0e9e3}
+#heritage-stories-all .heritage-card small{flex:none;white-space:nowrap;color:#176e62;margin-right:.5em;font-weight:650}
+@media(min-width:960px){#heritage-stories-all .heritage-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:959px){#heritage-stories-all .heritage-grid{grid-template-columns:1fr}}
 .heritage-section{max-width:100%;min-width:0;margin:2rem auto;overflow-wrap:anywhere}
 .heritage-section>h2{font-size:clamp(28px,3.4vw,40px);margin:.3em 0 .6em}
 .heritage-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:100%;min-width:0}
@@ -307,42 +316,40 @@
 <!-- HERITAGE_STORIES_ALL_BEGIN -->
 <section id="heritage-stories-all" class="wrap heritage-section">
 <h2>人物与合作故事索引</h2>
-<p>按主题进入故事全文。独立的专题短篇列在索引下方。</p>
+<p><a href="../people/stories/index.html#story-index">查找全部 24 篇故事</a>　<a href="../people/stories/index.html#references">参考资料</a></p>
 <div class="heritage-grid">
   <div class="heritage-card"><h3>师承与育人</h3><ul>
-    <li class="cq-display-anchor" id="heritage-story-st17"><a href="../people/stories/index.html#stories-st17">在“小导师”丹娘与克鲁扬茨身边学习研究</a></li>
-    <li class="cq-display-anchor" id="heritage-story-st18"><a href="../people/stories/index.html#stories-st18">一次校样中的署名选择</a></li>
-    <li class="cq-display-anchor" id="heritage-story-st19"><a href="../people/stories/index.html#stories-st19">稿费相助与多年后的回馈</a></li>
-    <li class="cq-display-anchor" id="heritage-story-st05"><span class="cq-display-anchor" id="heritage-story-st07"></span><span class="cq-display-anchor" id="heritage-story-st14"></span><a href="../people/stories/index.html#stories-st05">选题、共学与论文指导</a></li>
-    <li class="cq-display-anchor" id="heritage-story-st22"><a href="../people/stories/index.html#stories-st22">伯顿来信中，学生带走的研究训练</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st01"><a href="../people/stories/index.html#stories-st01"><small>01</small>从四院的图书馆到三院的化学课堂</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st17"><a href="../people/stories/index.html#stories-st17"><small>02</small>在克鲁扬茨和“小导师”丹娘身边</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st02"><a href="../people/stories/index.html#stories-st02"><small>03</small>一个沸点，半年多的追问</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st18"><a href="../people/stories/index.html#stories-st18"><small>04</small>校样上少了一位作者</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st19"><a href="../people/stories/index.html#stories-st19"><small>05</small>丹娘买来的维生素和多年后的回馈</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st06"><a href="../people/stories/index.html#stories-st06"><small>06</small>新同学进组，谁来带着做实验？</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st05"><span class="cq-display-anchor" id="heritage-story-st07"></span><span class="cq-display-anchor" id="heritage-story-st14"></span><a href="../people/stories/index.html#stories-st05"><small>07</small>从学生自己选题到老师春节改稿</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st16"><a href="../people/stories/index.html#stories-st16"><small>08</small>带齐谱图，把结构讲给老师听</a></li>
   </ul></div>
   <div class="heritage-card"><h3>合作攻关</h3><ul>
-    <li class="cq-display-anchor" id="heritage-story-st09"><a href="../people/stories/index.html#stories-st09">把少量六氟丙烯变成可用单体</a></li>
-    <li class="cq-display-anchor" id="heritage-story-st03"><a href="../people/stories/index.html#stories-st03">从实验室到实验厂：与顾子恺共同推进F-53</a></li>
-    <li class="cq-display-anchor" id="heritage-story-st10"><a href="../people/stories/index.html#stories-st10">把制冷剂、润滑油与冰箱接起来</a></li>
-    <li class="cq-display-anchor" id="heritage-story-st25"><a href="../people/stories/index.html#stories-st25">从企业原料问题接续碳–氯键转化研究</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st09"><a href="../people/stories/index.html#stories-st09"><small>09</small>从裂解混合物里分出六氟丙烯</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st03"><a href="../people/stories/index.html#stories-st03"><small>10</small>陈庆云和顾子恺在实验厂试制 F-53</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st11"><a href="../people/stories/index.html#stories-st11"><small>11</small>从 F-53 的副产物到制冷剂 F-502</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st10"><a href="../people/stories/index.html#stories-st10"><small>12</small>HFC-134a 和嘉兴的 50 台冰箱</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st04"><a href="../people/stories/index.html#stories-st04"><small>13</small>从氟仿副产物到三氟甲基化的复验</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st12"><a href="../people/stories/index.html#stories-st12"><small>14</small>陈亚雄换了溶剂，碘还在吗？</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st25"><a href="../people/stories/index.html#stories-st25"><small>15</small>张成潘回忆五氟氯乙烷的再利用</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st08"><a href="../people/stories/index.html#stories-st08"><small>16</small>陈庆云与郭勇的表面活性剂研究</a></li>
   </ul></div>
   <div class="heritage-card"><h3>国际交流</h3><ul>
-    <li class="cq-display-anchor" id="heritage-story-st20"><a href="../people/stories/index.html#stories-st20">把F-53研究带到杜邦与3M的报告中</a></li>
-    <li class="cq-display-anchor" id="heritage-story-st21"><a href="../people/stories/index.html#stories-st21">向杜邦工艺发明者请教之后</a></li>
-    <li class="cq-display-anchor" id="heritage-story-st23"><a href="../people/stories/index.html#stories-st23">论文册与祝贺邮件：大須賀篤弘的回应</a></li>
-    <li class="cq-display-anchor" id="heritage-story-st24"><a href="../people/stories/index.html#stories-st24">宇根山健治贺信里的研究线索</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st15"><a href="../people/stories/index.html#stories-st15"><small>17</small>1979 年，陈庆云第一次赴美参会</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st20"><a href="../people/stories/index.html#stories-st20"><small>18</small>把 F-53 研究带到杜邦和 3M</a></li>
+    <li class="cq-display-anchor" id="heritage-story-novosibirsk-1989"><a href="../people/stories/index.html#stories-novosibirsk-1989"><small>19</small>1989 年，与新西伯利亚同行互访</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st21"><a href="../people/stories/index.html#stories-st21"><small>20</small>在杜邦追问氟怎样换下氯</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st13"><a href="../people/stories/index.html#stories-st13"><small>21</small>一份 TFDA 实验记录里的两组名字</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st22"><a href="../people/stories/index.html#stories-st22"><small>22</small>伯顿来信，谈起学生怎样读谱</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st23"><a href="../people/stories/index.html#stories-st23"><small>23</small>大須賀篤弘的论文册与一封祝贺邮件</a></li>
+    <li class="cq-display-anchor" id="heritage-story-st24"><a href="../people/stories/index.html#stories-st24"><small>24</small>宇根山健治贺信中的两种试剂</a></li>
   </ul></div>
 </div>
-<h3>专题短篇</h3>
-<div class="heritage-grid">
-<article class="heritage-card" id="heritage-story-st01"><p class="heritage-meta">求学与成长</p><h3>从文学兴趣走进化学课堂</h3><p class="heritage-meta">人物：陈庆云、邢其毅</p><p>陈庆云最初入读西方语文学，后来选择化学。在北大，他担任有机化学课代表，课后向邢其毅请教；回忆求学时，他特别提到老师由浅入深的引导。</p><span class="heritage-tag">学科建设与人才培养</span></article>
-<article class="heritage-card" id="heritage-story-st02"><p class="heritage-meta">早期研究与训练</p><h3>把异常现象留在讨论中</h3><p class="heritage-meta">人物：陈庆云、克鲁扬茨</p><p>一份六氟丙酮反应样品的沸点不合预期，陈庆云与导师克鲁扬茨反复讨论，最后把问题联系到产物与乙醚的恒沸现象。把异常观察继续追问下去，是早期研究训练的一部分。这里讨论的是反应产物，不是六氟丙酮本体的沸点。</p><span class="heritage-tag">全氟酮化学：六氟丙酮与双酚AF</span><p class="heritage-locator">原实验、原文与后来的独立研究分别理解，不把历史回忆当成新的实验验证。</p></article>
-<article class="heritage-card" id="heritage-story-st04"><p class="heritage-meta">方法开拓与后续研究</p><h3>沿着副产物线索，也认真追查重复条件</h3><p class="heritage-meta">人物：陈庆云、吴生文、杨国英</p><p>陈庆云与吴生文沿副产物线索追问三氟甲基化用途。杨国英接续研究时，又关注结果波动和溶剂处理问题。开拓、重复与改进相连，体现一项合成方法背后的团队接力。</p><span class="heritage-tag">陈试剂、三氟甲基化与二氟卡宾化学</span><p class="heritage-locator">副产物故事呈现研究过程，不能单凭回忆判定完整机理。</p></article>
-<article class="heritage-card" id="heritage-story-st06"><p class="heritage-meta">团队协作与育人</p><h3>让带教成为课题组的共同责任</h3><p class="heritage-meta">人物：陈庆云、刘超、课题组高年级与新进学生</p><p>刘超回忆，刚进组的研究生会由高年级同学带着学习实验。陈庆云重视同学之间的帮助和为集体服务的意识，让科研训练成为课题组共同承担的工作。</p><span class="heritage-tag">学科建设与人才培养</span><p class="heritage-locator">团队带教的具体经历，不代表培养人数或效果统计。</p></article>
-<article class="heritage-card" id="heritage-story-st08"><p class="heritage-meta">应用责任与后续方向</p><h3>关于含氟表面活性剂的后续提问</h3><p>陈庆云晚年关注长链含氟表面活性剂的持久性，也提及郭勇的替代化学研究。</p><p class="heritage-deep-entry"><a href="../people/stories/index.html#stories-st08">阅读故事全文 →</a> · <a href="../topics/sulfonyl-fluoride/index.html#a08-surfactants">阅读表面活性分子研究 →</a></p></article>
-<article class="heritage-card" id="heritage-story-st11"><p class="heritage-meta">应用研究之间的接续</p><h3>从F-53研究线索走向F-115与F-502</h3><p class="heritage-meta">人物：陈庆云、605研究小组</p><p>605研究小组从F-53研究的原料线索转向F-115制备，再将所得组分用于F-502试配。制备单一组分、配成混合制冷剂、评价用途，成为相接而有区别的研究环节。</p><span class="heritage-tag">F-53铬雾抑制剂</span><span class="heritage-tag">制冷剂与配套技术</span><p class="heritage-locator">历史研制记录不单独裁定国际优先权，也不代表今天的环境适用性。</p></article>
-<article class="heritage-card" id="heritage-story-st12"><p class="heritage-meta">问题意识与科研训练</p><h3>换了溶剂，先让异常结果经得起重复</h3><p class="heritage-meta">人物：陈庆云、陈亚雄</p><p>陈亚雄研究全氟烷基碘代烷、铜粉与碘苯时，发现更换溶剂后结果与文献不同。陈庆云让他多次重复，确认变化后再通过实验追问原因，从异常现象中形成新的研究问题。</p><span class="heritage-tag">单电子转移与 C–Cl 键活化</span><span class="heritage-tag">学科建设与人才培养</span><p class="heritage-locator">故事涉及碘代物／铜粉／碘苯体系，不作为后续C–Cl 键活化机理或全部单电子转移理论优先权的证明。</p></article>
-<article class="heritage-card" id="heritage-story-st13"><p class="heritage-meta">共同开发与具名方法核查</p><h3>TFDA：把国际合作与方法核查看清楚</h3><p class="heritage-meta">人物：陈庆云、W. R. Dolbier, Jr.、F. Tian、J.-X. Duan</p><p>陈庆云小组与W. R. Dolbier, Jr.合作开发TFDA。2003年《Organic Syntheses》方法列出Dolbier、F. Tian、J.-X. Duan、Q.-Y. Chen四位提交者，以及Bock、Richardson、Wolff三位核查者，共同开发与独立方法核查的角色分别保留。</p><span class="heritage-tag">陈试剂、三氟甲基化与二氟卡宾化学</span><span class="heritage-tag">交叉研究与晚年拓展</span><p class="heritage-locator">TFDA制备与环丙烷化方法限于原作所列对象和条件，不推广为全部底物、工业生产或平台实验验证。</p></article>
-<article class="heritage-card" id="heritage-story-st15"><p class="heritage-meta">国际交流与学术共同体</p><h3>从共同出访打开同行交流的门</h3><p class="heritage-meta">人物：陈庆云、黄维垣、冯允恭、Donald Burton</p><p>1979年，陈庆云与黄维垣、冯允恭赴美参加冬季氟化学会议，与Donald Burton等同行交流。陈庆云后来回忆，随着彼此熟悉，学生到不同实验室交流的机会也逐步增加。</p><span class="heritage-tag">学科建设与人才培养</span><p class="heritage-locator">交流回忆和照片呈现学术交往，不据一句回忆量化学生交流机会或工作成果。</p></article>
-<article class="heritage-card" id="heritage-story-st16"><p class="heritage-meta">实验可信度与育人</p><h3>带着完整谱图，讲清结构判断</h3><p class="heritage-meta">人物：陈庆云</p><p>学生完成新反应后，要带着完整谱图和自己的解释，与陈庆云当面讨论结构是否得到充分确证。他尊重学生的选题兴趣，也要求每个判断能由实验数据支撑。</p><span class="heritage-tag">学科建设与人才培养</span><p class="heritage-locator">故事呈现谱图讨论和研究训练，不构成平台对某个结构的新鉴定。</p></article>
-</div>
-<p><a href="../people/stories/index.html#references">人物故事参考资料</a></p>
+<p>延伸阅读　<a href="../topics/sulfonyl-fluoride/index.html#a08-surfactants">含氟表面活性剂的后续研究</a></p>
 </section>
 <!-- HERITAGE_STORIES_ALL_END -->
 <section class="cq-display-references shell-section" id="public-references"><div class="wrap">
