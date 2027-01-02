@@ -1,0 +1,284 @@
+{
+  "schema_version": "357.0",
+  "presentation_id": "PLATFORM-STORY-READING-20270102-v357",
+  "publication_kind": "story_reading",
+  "previous_presentation_commit": "8c4f2ba29d83f31fa41783fd9a5ddb45417fd6de",
+  "changed_html_paths": [
+    "people/stories/index.html"
+  ],
+  "previous_presentation": {
+    "path": "provenance/platform-presentation.v356.json",
+    "sha256": "603ff43a98770670e95c7621827cc86a4eb91cbe66fc9c22efe381b90754cc6f",
+    "presentation_id": "PLATFORM-STORY-CENTER-20270102-v356"
+  },
+  "change_reason": "为人物与合作的故事补充公开原刊、作者附录和馆藏入口，标明访谈、书信与邮件的转引页和论文署名依据，保留原刊链接及往返定位。",
+  "scientific_review_status": "review_required",
+  "release_eligible": false,
+  "scientific_data_unchanged": true,
+  "historical_achievement_independent_of_AI_review": true,
+  "M0_resumed": false,
+  "Nemotron_training_resumed": false,
+  "added_site_entries": [],
+  "reversible_text_files": [
+    {
+      "path": "site/people/stories/index.html",
+      "old_sha256": "b3306ce6742153d1338b8cebaa85910ddc24add6e7d37209b591814c2a544393",
+      "old_bytes": 67453,
+      "new_sha256": "d018b96d82fdcd899ce47ec91114f10804513b986a9efa0de95d7b912a908f97",
+      "new_bytes": 84280,
+      "edits": [
+        {
+          "old_offset": 5367,
+          "replacement": 0
+        },
+        {
+          "old_offset": 10832,
+          "replacement": 1
+        },
+        {
+          "old_offset": 11876,
+          "replacement": 2
+        },
+        {
+          "old_offset": 12807,
+          "replacement": 3
+        },
+        {
+          "old_offset": 14857,
+          "replacement": 4
+        },
+        {
+          "old_offset": 16881,
+          "replacement": 5
+        },
+        {
+          "old_offset": 18761,
+          "replacement": 6
+        },
+        {
+          "old_offset": 20219,
+          "replacement": 7
+        },
+        {
+          "old_offset": 22123,
+          "replacement": 8
+        },
+        {
+          "old_offset": 24078,
+          "replacement": 9
+        },
+        {
+          "old_offset": 26007,
+          "replacement": 10
+        },
+        {
+          "old_offset": 28054,
+          "replacement": 11
+        },
+        {
+          "old_offset": 29944,
+          "replacement": 12
+        },
+        {
+          "old_offset": 32314,
+          "replacement": 13
+        },
+        {
+          "old_offset": 34575,
+          "replacement": 14
+        },
+        {
+          "old_offset": 36658,
+          "replacement": 15
+        },
+        {
+          "old_offset": 38837,
+          "replacement": 16
+        },
+        {
+          "old_offset": 40700,
+          "replacement": 17
+        },
+        {
+          "old_offset": 42694,
+          "replacement": 18
+        },
+        {
+          "old_offset": 44497,
+          "replacement": 19
+        },
+        {
+          "old_offset": 46615,
+          "replacement": 20
+        },
+        {
+          "old_offset": 48411,
+          "replacement": 21
+        },
+        {
+          "old_offset": 50449,
+          "replacement": 22
+        },
+        {
+          "old_offset": 52289,
+          "replacement": 23
+        },
+        {
+          "old_offset": 53829,
+          "replacement": 24
+        },
+        {
+          "old_offset": 55881,
+          "replacement": 25
+        },
+        {
+          "old_offset": 57216,
+          "replacement": 26
+        },
+        {
+          "old_offset": 58017,
+          "replacement": 27
+        }
+      ]
+    },
+    {
+      "path": "scripts/story_sources_publication.py",
+      "old_sha256": "8b27ca1521b84c0fa75f0c22b42fee37d90f6d7436878cb2583fc1c9271c7dc8",
+      "old_bytes": 50965,
+      "new_sha256": "d711034ffbec6f1dc29942915b14f423c94e2a4a7c260357dc7bd503ca41f244",
+      "new_bytes": 51079,
+      "edits": [
+        {
+          "old_offset": 19447,
+          "replacement": 28
+        },
+        {
+          "old_offset": 45921,
+          "replacement": 29
+        }
+      ]
+    }
+  ],
+  "reverse_text_patch_pool": [
+    {
+      "old": "",
+      "new": ".story-reading{display:block;margin-top:.48em;line-height:1.9;font-size:.97em}\n.story-reading a{font-weight:600;text-underline-offset:.18em}\n.story-reading a:focus-visible{outline:2px solid currentColor;outline-offset:2px}\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 13–18 页。陈庆云《师恩难忘——纪念邢其毅先生百年诞辰》，载钱存柔编《松风岁月——邢其毅教授百年诞辰纪念文集》，2011 年，第 42–44 页，转引自传记第 17–18 页。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 13–18 页。陈庆云《师恩难忘——纪念邢其毅先生百年诞辰》，载钱存柔编《松风岁月——邢其毅教授百年诞辰纪念文集》，2011 年，第 42–44 页，转引自传记第 17–18 页。<span class=\"story-reading\"><a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zgsl4918/art/2023/art_c0ae8f45692449879164e569f2b0f482.html\" target=\"_blank\" rel=\"noopener noreferrer\">1951 年北大师生合影</a> · <a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/bd0292/art/2023/art_e2d76717639749c0a6713c2b08a9971a.html\" target=\"_blank\" rel=\"noopener noreferrer\">采集工程报道中的转系与求教经历</a></span></aside>\n"
+    },
+    {
+      "old": "<p>陈庆云在<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538593515026.jpg\">《难忘的莫斯科岁月》第 437 页</a>写到，克鲁扬茨每周二、周四上午来到实验室，逐个问大家做出了什么。他要求陈庆云完成指定的实验，也鼓励他试自己的想法。</p>\n",
+      "new": "<p>陈庆云在<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538593515026.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">《难忘的莫斯科岁月》第 437 页</a>写到，克鲁扬茨每周二、周四上午来到实验室，逐个问大家做出了什么。他要求陈庆云完成指定的实验，也鼓励他试自己的想法。</p>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>陈庆云<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/tnull_6866369.html\" target=\"_blank\" rel=\"noopener noreferrer\">《难忘的莫斯科岁月》</a>，载《科学的道路》上卷，2005 年，第 436–437 页。朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 23、25、30–31 页。延伸阅读见尤里·切布尔科夫<a href=\"https://doi.org/10.1016/j.jfluchem.2007.04.021\" target=\"_blank\" rel=\"noopener noreferrer\">纪念克鲁扬茨的文章</a>，<i>Journal of Fluorine Chemistry</i>，2007 年第 128 卷，第 693–698 页。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>陈庆云<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/tnull_6866369.html\" target=\"_blank\" rel=\"noopener noreferrer\">《难忘的莫斯科岁月》</a>，载《科学的道路》上卷，2005 年，第 436–437 页。朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 23、25、30–31 页。延伸阅读见尤里·切布尔科夫纪念克鲁扬茨的文章，<i>Journal of Fluorine Chemistry</i>，2007 年第 128 卷，第 693–698 页。<span class=\"story-reading\"><a href=\"#story-ref-moscow\">《难忘的莫斯科岁月》三页原文</a> · <a href=\"https://hero.epa.gov/reference/13186706/\" target=\"_blank\" rel=\"noopener noreferrer\">切布尔科夫文章摘要（美国环保署 HERO）</a></span><span class=\"story-reading\"><a href=\"https://doi.org/10.1016/j.jfluchem.2007.04.021\" target=\"_blank\" rel=\"noopener noreferrer\">切布尔科夫原刊 DOI（可能需验证）</a></span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>陈庆云<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538593515026.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">《难忘的莫斯科岁月》第 437 页</a>，师生讨论见朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 27 页。实验读数见克鲁扬茨、陈庆云、甘巴里扬<a href=\"https://doi.org/10.1007/BF00910798\" target=\"_blank\" rel=\"noopener noreferrer\">《含氟酮》第一报</a>，1960 年英译本第 9 卷第 4 期，第 647–653 页，详见<a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n103.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">第 650 页实验部分</a>。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>陈庆云<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538593515026.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">《难忘的莫斯科岁月》第 437 页</a>，师生讨论见朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 27 页。实验读数见克鲁扬茨、陈庆云、甘巴里扬<a href=\"https://doi.org/10.1007/BF00910798\" target=\"_blank\" rel=\"noopener noreferrer\">《含氟酮》第一报</a>，1960 年英译本第 9 卷第 4 期，第 647–653 页，详见<a href=\"https://archive.org/download/sim_russian-chemical-bulletin_1960-04_4/page/n103.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">第 650 页实验部分</a>。<span class=\"story-reading\"><a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zgsl4918/art/2023/art_e57427f0e6b84772afb168c598d7750a.html\" target=\"_blank\" rel=\"noopener noreferrer\">1959 年青年专家会议证书</a> · <a href=\"#story-ref-moscow\">《难忘的莫斯科岁月》三页原文</a></span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>陈庆云<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538593515026.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">《难忘的莫斯科岁月》第 437 页</a>及<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538594216371.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">第 438 页</a>。署名参见陈庆云、甘巴里扬、克鲁扬茨<a href=\"https://www.mathnet.ru/rus/dan23922\" target=\"_blank\" rel=\"noopener noreferrer\">《苏联科学院报告》1960 年第 133 卷第 5 期，第 1113–1116 页</a>。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>陈庆云<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538593515026.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">《难忘的莫斯科岁月》第 437 页</a>及<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538594216371.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">第 438 页</a>。署名参见陈庆云、甘巴里扬、克鲁扬茨<a href=\"https://www.mathnet.ru/rus/dan23922\" target=\"_blank\" rel=\"noopener noreferrer\">《苏联科学院报告》1960 年第 133 卷第 5 期，第 1113–1116 页</a>。<span class=\"story-reading\"><a href=\"https://www.mathnet.ru/php/getFT.phtml?jrnid=dan&amp;paperid=23922&amp;what=fullt&amp;option_lang=rus\" target=\"_blank\" rel=\"noopener noreferrer\">俄文原刊全文（第 1113 页署名）</a> · 改校样的经过见陈庆云回忆</span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>陈庆云<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538594216371.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">《难忘的莫斯科岁月》第 438 页</a>，载《科学的道路》上卷，2005 年。陈肖《我心目中的父亲》，见朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>序二第 2 页。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>陈庆云<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538594216371.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">《难忘的莫斯科岁月》第 438 页</a>，载《科学的道路》上卷，2005 年。陈肖《我心目中的父亲》，见朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>序二第 2 页。<span class=\"story-reading\"><a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/bd0292/art/2023/art_2512e25d46904a6f9b56acdd713d45b8.html\" target=\"_blank\" rel=\"noopener noreferrer\">中国科学家博物馆记述购药与答辩经过</a> · 后来回访的细节见陈肖回忆</span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>刘超 2018 年 5 月 15 日访谈、郭彩云 2019 年 9 月 24 日访谈，分别见朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 102、93 页。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>刘超 2018 年 5 月 15 日访谈、郭彩云 2019 年 9 月 24 日访谈，见朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>。<span class=\"story-reading\"><a href=\"#story-ref-voices\">访谈出处与公开节录</a> · 刘超谈同学互助见第 102 页注①，郭彩云谈辅导学生见第 93 页注③。</span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 78–80 页（刘超访谈及图 7-2 学习笔记）、第 91–93 页（陈庆云、刘超、郭勇访谈）。金利美、曾卓、郭灿城、陈庆云，<a href=\"https://doi.org/10.1021/jo0207269\" target=\"_blank\" rel=\"noopener noreferrer\">β-氟烷基四芳基卟啉的合成与反应</a>，<i>Journal of Organic Chemistry</i>，2003 年第 68 卷第 10 期，第 3912–3917 页。 <a href=\"../../topics/fluoroporphyrins/references.html#ref-cq-h09\">卟啉论文及谱图</a>。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 78–80 页（刘超访谈及图 7-2 学习笔记）、第 91–93 页（选题见第 92 页注①刘超访谈，春节改稿见第 93 页注②郭勇访谈）。金利美、曾卓、郭灿城、陈庆云，β-氟烷基四芳基卟啉的合成与反应，<i>Journal of Organic Chemistry</i>，2003 年第 68 卷第 10 期，第 3912–3917 页。 <a href=\"../../topics/fluoroporphyrins/references.html#ref-cq-h09\">卟啉论文及谱图</a>。<span class=\"story-reading\"><a href=\"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=12737571&amp;rettype=abstract&amp;retmode=text\" target=\"_blank\" rel=\"noopener noreferrer\">2003 年论文摘要</a> · <a href=\"https://ndownloader.figshare.com/files/5784828#page=10\" target=\"_blank\" rel=\"noopener noreferrer\">作者谱图（PDF 第 10–12 页）</a> · <a href=\"#story-ref-porphyrin\">两册附录与署名</a> · <a href=\"#story-ref-voices\">访谈出处与公开节录</a></span><span class=\"story-reading\"><a href=\"https://doi.org/10.1021/jo0207269\" target=\"_blank\" rel=\"noopener noreferrer\">2003 年原刊 DOI（可能需验证）</a></span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 91–92 页、第 111 页。第 111 页记述当面讨论谱图的经过。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 91–92 页、第 111 页。<span class=\"story-reading\"><a href=\"#story-ref-voices\">访谈出处与公开节录</a> · 伯顿来信谈学生读谱能力，师生讨论的经过另见同页记述。</span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 35–37、114 页，第 36 页注①引陈庆云 2018 年 1 月 3 日访谈。另见黎占亭、王璐<a href=\"https://hxjz.magtechjournal.com/CN/PDF/1302640569735254953#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">《蒋锡夔研究员及其在物理有机化学和有机氟化学领域的成就》</a>，《化学进展》2009 年第 21 卷第 6 期，第 1076–1077 页。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 35–37、114 页，第 36 页注①引陈庆云 2018 年 1 月 3 日访谈。另见黎占亭、王璐<a href=\"https://hxjz.magtechjournal.com/CN/PDF/1302640569735254953#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">《蒋锡夔研究员及其在物理有机化学和有机氟化学领域的成就》</a>，《化学进展》2009 年第 21 卷第 6 期，第 1076–1077 页。<span class=\"story-reading\"><a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy/zgsl4918/art/2023/art_ffaafa3237f3433f975e250c5536bd5c.html\" target=\"_blank\" rel=\"noopener noreferrer\">中国科学院化学研究所同事合影</a> · <a href=\"#story-ref-voices\">访谈出处与公开节录</a></span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 48–52 页，第 51 页注③引《中国科学院环境科学成果简介》第 149–150 页，第 52 页注①引陈庆云 2018 年 2 月 2 日访谈。另见陈庆云<a href=\"https://sioc-journal.cn/Jwk_yjhx/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=325798#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">《抑铬雾剂 F-53 的研制带动了有机氟化学的发展》</a>，《有机化学》2001 年第 21 卷第 11 期，第 805–809 页。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 48–52 页，第 51 页注③引《中国科学院环境科学成果简介》第 149–150 页，第 52 页注①引陈庆云 2018 年 2 月 2 日访谈。另见陈庆云<a href=\"https://sioc-journal.cn/Jwk_yjhx/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=325798#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">《抑铬雾剂 F-53 的研制带动了有机氟化学的发展》</a>，《有机化学》2001 年第 21 卷第 11 期，第 805–809 页。<span class=\"story-reading\"><a href=\"https://sioc-journal.cn/Jwk_yjhx/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=325798#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">合成路线（第 806 页）</a> · <a href=\"https://sioc-journal.cn/Jwk_yjhx/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=325798#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">参与者致谢（第 808 页）</a> · <a href=\"#story-ref-voices\">访谈出处与公开节录</a></span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 55 页。致冷剂小组<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=342568#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">《五氟氯乙烷合成简法》</a>，《化学学报》1978 年第 36 卷第 1 期，第 77–79 页。副产物见全氟磺酸组<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=342500#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">《一些多氟烷基醚磺酸的合成》</a>，《化学学报》1979 年第 37 卷第 4 期，第 316 页图 1 的 6 号峰。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 55 页。致冷剂小组<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=342568#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">《五氟氯乙烷合成简法》</a>，《化学学报》1978 年第 36 卷第 1 期，第 77–79 页。副产物见全氟磺酸组<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=342500#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">《全氟和多氟烷基磺酸的研究Ⅱ．一些多氟烷基醚磺酸的合成》</a>，《化学学报》1979 年第 37 卷第 4 期，第 315–324 页，见第 316 页图 1 的 6 号峰。<span class=\"story-reading\"><a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/abstract/abstract342568.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">1978 年期刊页</a> · <a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/abstract/abstract342500.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">1979 年期刊页</a> · 1978 年论文第 77 页列配比，第 78 页记分馏得到 1.22 千克 F-115。两篇论文均以小组署名。</span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 58–59 页记中试与嘉兴试用。林永达、梁与达的制备专利申请见 <a href=\"https://patents.google.com/patent/CN1075709A/zh\" target=\"_blank\" rel=\"noopener noreferrer\">CN1075709A</a>、<a href=\"https://patents.google.com/patent/CN1075708A/zh\" target=\"_blank\" rel=\"noopener noreferrer\">CN1075708A</a>。杨映松等<a href=\"https://opaj.napstic.cn/periodicalArticle/0120100119752489\" target=\"_blank\" rel=\"noopener noreferrer\">《与制冷新工质 HFC-134a 相匹配润滑油的性能和应用研究》</a>，《制冷》1994 年第 3 期，第 1–6 页。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 58–59 页记中试与嘉兴试用。林永达、梁与达的制备专利申请见 <a href=\"https://patents.google.com/patent/CN1075709A/zh\" target=\"_blank\" rel=\"noopener noreferrer\">CN1075709A</a>、<a href=\"https://patents.google.com/patent/CN1075708A/zh\" target=\"_blank\" rel=\"noopener noreferrer\">CN1075708A</a>。杨映松等<a href=\"https://opaj.napstic.cn/periodicalArticle/0120100119752489\" target=\"_blank\" rel=\"noopener noreferrer\">《与制冷新工质 HFC-134a 相匹配润滑油的性能和应用研究》</a>，《制冷》1994 年第 3 期，第 1–6 页。<span class=\"story-reading\"><a href=\"https://patentimages.storage.googleapis.com/16/89/04/2d46fb22dee0a5/CN1036925C.pdf#page=1\" target=\"_blank\" rel=\"noopener noreferrer\">两所合作专利 CN1036925C（首页）</a> · 《制冷》链接可查十位作者。专利首页列六位发明人，嘉兴试用的 50 台冰箱见传记第 58 页。</span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 67–69 页，第 68 页注①引杨国英 2018 年 10 月 23 日访谈。陈庆云、吴生文<a href=\"https://pubs.rsc.org/en/content/articlelanding/1989/c3/c39890000705\" target=\"_blank\" rel=\"noopener noreferrer\">甲酯三氟甲基化论文</a>，<i>J. Chem. Soc., Chem. Commun.</i>，1989 年，第 705–706 页。陈庆云、杨国英、吴生文<a href=\"../../topics/chen-reagent/references.html#ref-a06-copper1991\">铜粉体系论文题录及摘要入口</a>，<i>Journal of Fluorine Chemistry</i>，1991 年第 55 卷，第 291–298 页。 <a href=\"../../topics/chen-reagent/references.html#ref-cq-r05\">1989 年原刊与实验记录</a>。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 67–69 页，第 68 页注①引杨国英 2018 年 10 月 23 日访谈。陈庆云、吴生文的甲酯三氟甲基化论文，<i>J. Chem. Soc., Chem. Commun.</i>，1989 年，第 705–706 页。陈庆云、杨国英、吴生文<a href=\"../../topics/chen-reagent/references.html#ref-a06-copper1991\">铜粉体系论文题录及摘要入口</a>，<i>Journal of Fluorine Chemistry</i>，1991 年第 55 卷第 3 期，第 291–298 页。 <a href=\"../../topics/chen-reagent/references.html#ref-cq-r05\">1989 年原刊与实验记录</a>。<span class=\"story-reading\"><a href=\"https://sioc-journal.cn/Jwk_yjhx/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=325798#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">陈庆云自述第 808 页</a> · <a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">公开综述第 203–204 页</a> · <a href=\"https://hero.epa.gov/reference/7860141/\" target=\"_blank\" rel=\"noopener noreferrer\">1991 年论文摘要</a> · <a href=\"#story-ref-copper\">两种铜体系与署名</a> · <a href=\"#story-ref-voices\">访谈出处与公开节录</a></span><span class=\"story-reading\"><a href=\"https://pubs.rsc.org/en/content/articlelanding/1989/c3/c39890000705\" target=\"_blank\" rel=\"noopener noreferrer\">1989 年英国皇家化学会原刊（可能需验证）</a></span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 72 页注②引陈庆云 2018 年 2 月 9 日访谈。陈庆云、陈亚雄、黄维垣<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=333975#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">《氟烷基化和氟烷氧基化的研究 I. 溶剂对碘苯氟烷基化的影响》</a>，《化学学报》1984 年第 42 卷第 9 期，第 906–912 页，标准品比对见第 907 页。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 72 页注②引陈庆云 2018 年 2 月 9 日访谈。陈庆云、陈亚雄、黄维垣<a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/article/downloadArticleFile.do?attachType=PDF&amp;id=333975#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">《氟烷基化和氟烷氧基化的研究 I. 溶剂对碘苯氟烷基化的影响》</a>，《化学学报》1984 年第 42 卷第 9 期，第 906–912 页，标准品比对见第 907 页。<span class=\"story-reading\"><a href=\"https://sioc-journal.cn/Jwk_hxxb/CN/abstract/abstract333975.shtml\" target=\"_blank\" rel=\"noopener noreferrer\">期刊题录与下载页</a> · <a href=\"https://sioc-journal.cn/Jwk_hxxb/EN/article/downloadArticleFile.do?attachType=PDF&amp;id=333975#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">同刊英文站所载中文原文（第 907 页）</a> · <a href=\"#story-ref-voices\">访谈出处与公开节录</a></span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 103–104 页。第 104 页注①引张成潘 2018 年 10 月 21 日访谈，注②、③分别引胡金波、肖吉昌 2018 年 5 月 15 日访谈。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 103–104 页。第 104 页注①引张成潘 2018 年 10 月 21 日访谈，注②、③分别引胡金波、肖吉昌 2018 年 5 月 15 日访谈。<span class=\"story-reading\"><a href=\"#story-ref-voices\">访谈出处与公开节录</a> · 企业反馈据张成潘口述，第 104 页注②、③所引两位同行谈的是选题。</span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 86 页及注①。Longhao Dai 等<a href=\"https://doi.org/10.1016/j.jfluchem.2021.109793\" target=\"_blank\" rel=\"noopener noreferrer\">含氟醚链氧化胺研究</a>，<i>Journal of Fluorine Chemistry</i>，2021 年第 246 卷，文章号 109793。Shanwei Guo 等<a href=\"https://www.ncbi.nlm.nih.gov/research/pubtator3/publication/37802506\" target=\"_blank\" rel=\"noopener noreferrer\">短链含氟磺酸盐研究</a>，<i>Langmuir</i>，2023 年第 39 卷第 41 期，第 14519–14527 页。 <a href=\"../../topics/sulfonyl-fluoride/index.html#ref-cq-h11\">短链含氟磺酸盐题录</a>。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 86 页及注①。Longhao Dai 等的含氟醚链氧化胺研究，<i>Journal of Fluorine Chemistry</i>，2021 年第 246 卷，文章号 109793。Shanwei Guo 等<a href=\"https://www.ncbi.nlm.nih.gov/research/pubtator3/publication/37802506\" target=\"_blank\" rel=\"noopener noreferrer\">短链含氟磺酸盐研究</a>，<i>Langmuir</i>，2023 年第 39 卷第 41 期，第 14519–14527 页。 <a href=\"../../topics/sulfonyl-fluoride/index.html#ref-cq-h11\">短链含氟磺酸盐题录</a>。<span class=\"story-reading\"><a href=\"https://sioc.cas.cn/sourcedb/cn/expert/fyjy/201005/t20100521_2852590.html\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所郭勇履历</a> · <a href=\"https://sioc.cas.cn/kxj/ml/cqy/xscj/\" target=\"_blank\" rel=\"noopener noreferrer\">2021 年论文题录（所方目录第 2 条）</a> · <a href=\"https://ndownloader.figshare.com/files/42591374\" target=\"_blank\" rel=\"noopener noreferrer\">2023 年作者补充资料（S1–S11）</a> · <a href=\"#story-ref-surface\">两篇论文的署名</a></span><span class=\"story-reading\"><a href=\"https://doi.org/10.1016/j.jfluchem.2021.109793\" target=\"_blank\" rel=\"noopener noreferrer\">2021 年原刊 DOI（可能需验证）</a></span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 54 页图 5-4、第 95–97 页及图 8-6、第 100 页所引陈庆云 2018 年 3 月 9 日访谈。另见上海有机所<a href=\"https://sioc.cas.cn/dncqy/sptj/#:~:text=1979年参加美国冬季氟化学会议后与Tamborski教授交流照片\" target=\"_blank\" rel=\"noopener noreferrer\">会后交流照片</a>。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 54 页图 5-4、第 95–97 页及图 8-6、第 100 页注②所引陈庆云 2018 年 3 月 9 日访谈。另见上海有机所<a href=\"https://sioc.cas.cn/dncqy/sptj/#:~:text=1979年参加美国冬季氟化学会议后与Tamborski教授交流照片\" target=\"_blank\" rel=\"noopener noreferrer\">会后交流照片</a>。<span class=\"story-reading\"><a href=\"#story-ref-voices\">访谈出处与公开节录</a> · <a href=\"https://sioc.cas.cn/kxj/ml/cqy/shhd/201702/t20170214_6866345.html\" target=\"_blank\" rel=\"noopener noreferrer\">陈庆云的会议报道</a> · 图 8-6 为伯顿交谈照，所方另存与 Tamborski 交流的照片。</span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>陈庆云，<a href=\"https://sioc.cas.cn/kxj/ml/cqy/shhd/201702/W020230825637128817177.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">《氟化学的进展——介绍美国第四次冬季氟化学会议》</a>，《自然杂志》第 360 页左栏。陈庆云，<a href=\"https://www.sioc.ac.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf#page=28\" target=\"_blank\" rel=\"noopener noreferrer\">《高山景行 士之楷模》</a>，《黄维垣院士 90 华诞志庆集》，2011 年，第 54–55 页。朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 53、96–97 页。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>陈庆云，<a href=\"https://sioc.cas.cn/kxj/ml/cqy/shhd/201702/W020230825637128817177.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">《氟化学的进展——介绍美国第四次冬季氟化学会议》</a>，《自然杂志》1979 年第 360 页左栏。陈庆云，<a href=\"https://www.sioc.ac.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf#page=28\" target=\"_blank\" rel=\"noopener noreferrer\">《高山景行 士之楷模》</a>，《黄维垣院士 90 华诞志庆集》，2011 年，第 54–55 页。朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 53、96–97 页。<span class=\"story-reading\"><a href=\"https://sioc.cas.cn/kxj/ml/cqy/shhd/201702/t20170214_6866345.html\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所所藏报道原页</a> · <a href=\"https://sioc.cas.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf#page=28\" target=\"_blank\" rel=\"noopener noreferrer\">志庆集第 54–55 页（右页第二段）</a></span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>上海有机所<a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/shhd/202308/t20230825_6867671.html\" target=\"_blank\" rel=\"noopener noreferrer\">1989 年 9 月 30 日访问照片及图注</a>，来源为学部工作局。朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 99 页引陈庆云 2018 年 3 月 9 日访谈，第 118 页年表分记两次访问。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>上海有机所<a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/shhd/202308/t20230825_6867671.html\" target=\"_blank\" rel=\"noopener noreferrer\">1989 年 9 月 30 日访问照片及图注</a>，来源为学部工作局。朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 99 页引陈庆云 2018 年 3 月 9 日访谈，第 118 页年表分记两次访问。<span class=\"story-reading\"><a href=\"https://sioc.cas.cn/kxj/ml/cqy/shhd/202308/t20230825_6867671.html\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所现址图注</a> · <a href=\"#story-ref-voices\">访谈出处与公开节录</a> · 9 月出访和 10 月接待来访见年表第 118 页。</span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 57–58 页、第 99、119 页，含 2018 年 2 月 9 日陈庆云访谈。William H. Gumprecht，<a href=\"https://patents.google.com/patent/US4311863A/en\" target=\"_blank\" rel=\"noopener noreferrer\">美国专利 US4311863A</a>，1982 年 1 月 19 日，见<a href=\"https://patentimages.storage.googleapis.com/f1/05/fc/5c6dcaacc6d4ba/US4311863.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">专利首页、摘要及表 I</a>。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 57–58 页、第 99、119 页，含 2018 年 2 月 9 日陈庆云访谈。William H. Gumprecht，<a href=\"https://patents.google.com/patent/US4311863A/en\" target=\"_blank\" rel=\"noopener noreferrer\">美国专利 US4311863A</a>，1982 年 1 月 19 日，见<a href=\"https://patentimages.storage.googleapis.com/f1/05/fc/5c6dcaacc6d4ba/US4311863.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">专利首页、摘要及表 I</a>。<span class=\"story-reading\"><a href=\"#story-ref-voices\">访谈出处与公开节录</a> · 访谈记林永达等人在上海的试验。美国专利首页列 Gumprecht 为发明人、杜邦为受让人。</span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>Terjeson 等，<a href=\"https://doi.org/10.1016/S0022-1139(00)82749-9\" target=\"_blank\" rel=\"noopener noreferrer\">硅酯的早期制备</a>，1989 年，<em>J. Fluorine Chem.</em> 42 卷，第 187–200 页。Tian 等，<a href=\"../../topics/chen-reagent/references.html#ref-cq-r07\">烯烃的偕二氟环丙烷化</a>，2000 年，<em>Org. Lett.</em> 2 卷，第 563–564 页。Dolbier 等，<a href=\"https://www.orgsyn.org/demo.aspx?prep=v80p0172\" target=\"_blank\" rel=\"noopener noreferrer\">TFDA 的制备和应用</a>，2003 年，<em>Organic Syntheses</em> 80 卷，第 172–176 页，见署名、B 段和附注 11。另见<a href=\"../../topics/chen-reagent/references.html#ref-cq-r08\">硅酯专题的原刊与附注索引</a>。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>Terjeson、Mohtasham、Peyton、Gard，硅酯的早期制备，1989 年，<em>J. Fluorine Chem.</em> 42 卷，第 187–200 页。Tian 等，<a href=\"../../topics/chen-reagent/references.html#ref-cq-r07\">烯烃的偕二氟环丙烷化</a>，2000 年，<em>Org. Lett.</em> 2 卷，第 563–564 页。Dolbier 等，<a href=\"https://www.orgsyn.org/demo.aspx?prep=v80p0172\" target=\"_blank\" rel=\"noopener noreferrer\">TFDA 的制备和应用</a>，2003 年，<em>Organic Syntheses</em> 80 卷，第 172–176 页，见署名、B 段和附注 11。另见<a href=\"../../topics/chen-reagent/references.html#ref-cq-r08\">硅酯专题的原刊与附注索引</a>。<span class=\"story-reading\"><a href=\"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=10814377&amp;rettype=abstract&amp;retmode=text\" target=\"_blank\" rel=\"noopener noreferrer\">2000 年论文摘要</a> · <a href=\"https://www.orgsyn.org/Content/pdfs/procedures/v80p0172.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">期刊全文（第 174 页附注 11）</a> · <a href=\"#story-ref-tfda\">原料制备、新用途与独立复核</a></span><span class=\"story-reading\"><a href=\"https://doi.org/10.1016/S0022-1139(00)82749-9\" target=\"_blank\" rel=\"noopener noreferrer\">1989 年原刊 DOI（可能需验证）</a></span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 111 页所引伯顿来信及同页关于当面讨论谱图的记述。两位学者早年交流的照片见第 97 页图 8-6。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 111 页所引伯顿来信及同页关于当面讨论谱图的记述。两位学者早年交流的照片见第 97 页图 8-6。<span class=\"story-reading\"><a href=\"#story-ref-letters\">来信与邮件的出处</a> · 第 111 页节引伯顿来信，未列信件日期及学生姓名。</span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 77、82 页，分别引肖吉昌 2018 年 5 月 14 日和刘超 5 月 15 日访谈。刘超、沈冬梅、陈庆云，<a href=\"https://doi.org/10.1021/ja070855c\" target=\"_blank\" rel=\"noopener noreferrer\">20π 大环研究论文</a>，2007 年，<em>J. Am. Chem. Soc.</em> 129 卷，第 5814–5815 页。<a href=\"https://ndownloader.figshare.com/files/4710160\" target=\"_blank\" rel=\"noopener noreferrer\">作者补充资料</a>第 S1–S2 页。 <a href=\"../../topics/fluoroporphyrins/references.html#ref-cq-r10\">原刊与晶体数据</a>。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 77、82 页，论文册见第 77 页注①肖吉昌 2018 年 5 月 14 日访谈，邮件见第 82 页注①刘超 2018 年 5 月 15 日访谈。刘超、沈冬梅、陈庆云，20π 大环研究论文，2007 年，<em>J. Am. Chem. Soc.</em> 129 卷，第 5814–5815 页。<a href=\"https://ndownloader.figshare.com/files/4710160\" target=\"_blank\" rel=\"noopener noreferrer\">作者补充资料</a>第 S1–S2 页。 <a href=\"../../topics/fluoroporphyrins/references.html#ref-cq-r10\">原刊与晶体数据</a>。<span class=\"story-reading\"><a href=\"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=17439129&amp;rettype=abstract&amp;retmode=text\" target=\"_blank\" rel=\"noopener noreferrer\">美国国家医学图书馆题录</a> · <a href=\"#story-ref-isoporphyrin\">补充资料与晶体数据</a> · <a href=\"#story-ref-letters\">来信与邮件的出处</a></span><span class=\"story-reading\"><a href=\"https://doi.org/10.1021/ja070855c\" target=\"_blank\" rel=\"noopener noreferrer\">2007 年原刊 DOI（可能需验证）</a></span></aside>\n"
+    },
+    {
+      "old": "<aside class=\"story-source\"><strong>出处</strong>上海有机所<a href=\"https://sioc.cas.cn/dncqy/sptj/index_2.html\" target=\"_blank\" rel=\"noopener noreferrer\">《生平图集》</a>及<a href=\"https://sioc.cas.cn/dncqy/sptj/202303/W020230305370739302318.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">1996 年露台合影</a>。上海有机所党政办公室，<a href=\"https://sioc.cas.cn/cxwh/whhd/200902/t20090220_1747976.html\" target=\"_blank\" rel=\"noopener noreferrer\">《有机所庆贺陈庆云院士八十华诞》</a>，2009 年 2 月 20 日。贺信见朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 87 页。</aside>\n",
+      "new": "<aside class=\"story-source\"><strong>出处</strong>上海有机所<a href=\"https://sioc.cas.cn/dncqy/sptj/index_2.html\" target=\"_blank\" rel=\"noopener noreferrer\">《生平图集》</a>及<a href=\"https://sioc.cas.cn/dncqy/sptj/202303/W020230305370739302318.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">1996 年露台合影</a>。上海有机所党政办公室，<a href=\"https://sioc.cas.cn/cxwh/whhd/200902/t20090220_1747976.html\" target=\"_blank\" rel=\"noopener noreferrer\">《有机所庆贺陈庆云院士八十华诞》</a>，2009 年 2 月 20 日。贺信见朱晶、刘超<a href=\"#story-ref-biography\">《氟缘笃志：陈庆云传》</a>第 87 页。<span class=\"story-reading\"><a href=\"https://www.okayama-u.ac.jp/jp/press/data/181026/shiryou6.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">冈山大学公告（第 1 页）</a> · <a href=\"#story-ref-letters\">来信与邮件的出处</a> · 传记导言第 2 页列出采集到的通信，第 87 页节录贺信。</span></aside>\n"
+    },
+    {
+      "old": "<section class=\"references\" id=\"references\"><h2>参考资料</h2><p>各篇文末列出对应史料。传记页码按纸本标注，访谈与回忆按讲述人署名，论文和专利按原刊及著录记录列名。</p><ol>\n",
+      "new": "<section class=\"references\" id=\"references\"><h2>参考资料</h2><p>传记按纸本页码引用，序言另计。文献外链在新窗口打开或下载。若原刊要求验证，可先读同条下的公开资料。标为“题录”的入口只供核对书目信息。</p><ol>\n"
+    },
+    {
+      "old": "<li>Li-Mei Jin、Zhuo Zeng、Can-Cheng Guo、Qing-Yun Chen：<a href=\"https://doi.org/10.1021/jo0207269\">Fluoroalkylation of Porphyrins: Synthesis and Reactions of β-Fluoroalkyltetraarylporphyrins</a>，Journal of Organic Chemistry，2003，68(10)：3912—3917。</li>\n<li>中国科学院上海有机化学研究所：<a href=\"https://sioc.cas.cn/dncqy/sp/\">陈庆云院士生平</a>，陈庆云纪念专题。用于研究领域与生平背景。</li>\n<li>肖关根：<a href=\"https://cn.govopendata.com/renminribao/1982/04/08/3/\">上海科技新花</a>，《人民日报》1982年4月8日第3版，铬雾抑制相关报道。作为同期应用报道阅读。</li>\n<li>中国科学院上海有机化学研究所：<a href=\"https://sioc.cas.cn/xwzx/zhxw/201901/t20190128_5236051.html\">上海有机所举办陈庆云院士九十华诞学术报告会</a>，2019年1月28日。同行与学生代表的公开活动记录。</li>\n<li>Chao Liu、Dong-Mei Shen、Qing-Yun Chen：<a href=\"https://doi.org/10.1021/ja070855c\">2007年20π大环研究论文</a>，Journal of the American Chemical Society，129(18)：5814—5815。</li><li>上海有机所党政办公室，<a href=\"https://sioc.cas.cn/cxwh/whhd/200902/t20090220_1747976.html\">《有机所庆贺陈庆云院士八十华诞》</a>，2009年2月20日。首段列到场嘉宾，末段记学术报告会的主持人与报告人。</li><li>上海有机所陈庆云院士纪念专题，<a href=\"https://sioc.cas.cn/dncqy/sptj/index_2.html\">《生平图集》</a>，图注“1996年与K.Uneyama教授在露台上合影留念”。<a href=\"https://sioc.cas.cn/dncqy/sptj/202303/W020230305370739302318.jpg\">查看馆方照片</a>。</li><li>William H. Gumprecht，<a href=\"https://patents.google.com/patent/US4311863A/en\">美国专利US4311863A</a>，1982年1月19日。首页、摘要及实施例载发明人、受让人和制备方法。</li><li>陈庆云，<a href=\"https://www.sioc.ac.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf\">《黄维垣院士90华诞志庆集》“同事眼中的黄先生”栏目署名回忆</a>，2011年，第54—55页，见“1979年初”一段。</li><li>陈庆云，<a href=\"https://sioc.cas.cn/kxj/ml/cqy/shhd/201702/W020230825637128817177.jpg\">《氟化学的进展——介绍美国第四次冬季氟化学会议》原页</a>，《自然杂志》第360页左栏，上海有机所公开。</li><li id=\"story-ref-novosibirsk-1989\">中国科学院上海有机化学研究所，<a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/shhd/202308/t20230825_6867671.html\">1989年9月30日访问新西伯利亚有机化学研究所的照片</a>。「社会活动」档案页著录来源为学部工作局。</li>\n<li>陈庆云，<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/tnull_6866369.html\">《难忘的莫斯科岁月》</a>，载《科学的道路》上卷，上海教育出版社，2005年，第436—438页。上海有机所公开原页：<a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/xsff/W020230824538594736781.jpg\">第436页（专业选择与赴苏）</a>、<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538593515026.jpg\">第437页（实验室讨论与署名）</a>、<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538594216371.jpg\">第438页（校样、购药与答辩）</a>。</li><li>Yuri Cheburkov，<a href=\"https://doi.org/10.1016/j.jfluchem.2007.04.021\">About Ivan Ludvigovich Knunyants, INEOS, and a Little Bit About Myself</a>，Journal of Fluorine Chemistry，2007，128：693—698。关于克鲁扬茨与研究所的延伸阅读。</li><li>陈庆云、甘巴里扬、克鲁扬茨，<a href=\"https://www.mathnet.ru/rus/dan23922\">六氟丙酮衍生物的共轭研究</a>，Доклады АН СССР，1960，133（5）：1113—1116。第1113页载正式发表的作者次序。</li></ol><a href=\"#story-index\">返回故事目录 ↑</a></section>\n",
+      "new": "<li id=\"story-ref-voices\"><strong>访谈与回忆</strong>　《氟缘笃志：陈庆云传》导言第 2 页介绍采集经过，书中多处注明访谈资料存于采集工程数据库。第 36、52、58、72 页分别引陈庆云谈单体、抑雾剂、制冷剂和溶剂效应。第 92–93、102 页引刘超、郭勇和郭彩云等回忆组内教学。各篇据书中节录，未见这些访谈的公开完整记录。<span class=\"story-reading\"><a href=\"https://www.mmcs.org.cn/xwz/kxjrl/art/2026/art_86a4a9d7436b43138e87698e04bdbacd.html\" target=\"_blank\" rel=\"noopener noreferrer\">馆方节录陈庆云访谈及郭勇回忆</a> · <a href=\"https://www.mmcs.org.cn/kxjfc/kxjfc/cqy9449/index.html\" target=\"_blank\" rel=\"noopener noreferrer\">中国科学家博物馆陈庆云专题</a></span></li>\n<li id=\"story-ref-letters\"><strong>书信与邮件</strong>　传记第 87 页节引伯顿和宇根山健治的贺信，第 90 页引施里夫来信，第 111 页另引伯顿谈学生的谱图训练。仅凭节文无法断定两段伯顿来信是否出自同一封信。第 77 页所记论文册据肖吉昌口述，第 82 页所记大須賀篤弘的邮件据刘超回忆。尚未见上述信件和邮件的公开原件。<span class=\"story-reading\"><a href=\"https://www.okayama-u.ac.jp/jp/press/data/181026/shiryou6.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">宇根山健治姓名与任职（冈山大学）</a> · <a href=\"https://sioc.cas.cn/cxwh/whhd/200902/t20090220_1747976.html\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所庆贺会报道</a></span></li>\n\n<li id=\"story-ref-porphyrin\">Li-Mei Jin、Zhuo Zeng、Can-Cheng Guo、Qing-Yun Chen：Fluoroalkylation of Porphyrins: Synthesis and Reactions of β-Fluoroalkyltetraarylporphyrins，Journal of Organic Chemistry，2003，68(10)：3912—3917。<span class=\"story-reading\"><a href=\"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=12737571&amp;rettype=abstract&amp;retmode=text\" target=\"_blank\" rel=\"noopener noreferrer\">美国国家医学图书馆摘要</a> · <a href=\"https://ndownloader.figshare.com/files/5784828#page=10\" target=\"_blank\" rel=\"noopener noreferrer\">第一册，第 10–12 页为 3aa 的氢、氟、碳谱</a> · <a href=\"https://ndownloader.figshare.com/files/5784834\" target=\"_blank\" rel=\"noopener noreferrer\">第二册，第 41 页</a> · <a href=\"https://www.sioc.ac.cn/xiaogroup/publications/thesis/2012/202407/P020240725458164601725.pdf#page=17\" target=\"_blank\" rel=\"noopener noreferrer\">张成潘、陈庆云等 2012 年综述第 4552 页图式 69</a></span><span class=\"story-reading\"><a href=\"https://doi.org/10.1021/jo0207269\" target=\"_blank\" rel=\"noopener noreferrer\">2003 年原刊 DOI（可能需验证）</a></span></li>\n<li>中国科学院上海有机化学研究所：<a href=\"https://sioc.cas.cn/dncqy/sp/\" target=\"_blank\" rel=\"noopener noreferrer\">陈庆云院士生平</a>，陈庆云纪念专题。用于研究领域与生平背景。</li>\n<li>肖关根：<a href=\"https://cn.govopendata.com/renminribao/1982/04/08/3/\" target=\"_blank\" rel=\"noopener noreferrer\">上海科技新花</a>，《人民日报》1982年4月8日第3版，铬雾抑制相关报道。作为同期应用报道阅读。</li>\n<li>中国科学院上海有机化学研究所：<a href=\"https://sioc.cas.cn/xwzx/zhxw/201901/t20190128_5236051.html\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所举办陈庆云院士九十华诞学术报告会</a>，2019年1月28日。同行与学生代表的公开活动记录。</li>\n<li id=\"story-ref-isoporphyrin\">Chao Liu、Dong-Mei Shen、Qing-Yun Chen：Synthesis and Reactions of 20 π-Electron β-Tetrakis(trifluoromethyl)-meso-tetraphenylporphyrins，Journal of the American Chemical Society，129(18)：5814—5815。作者补充资料第 S1 页列三位作者，第 S2 页记化合物 2 的分离收率为 82%，第 S9–S11 页列晶体数据和结构图。<span class=\"story-reading\"><a href=\"https://ndownloader.figshare.com/files/4710160\" target=\"_blank\" rel=\"noopener noreferrer\">作者补充资料（S1–S13）</a> · <a href=\"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=17439129&amp;rettype=abstract&amp;retmode=text\" target=\"_blank\" rel=\"noopener noreferrer\">美国国家医学图书馆题录</a></span><span class=\"story-reading\"><a href=\"https://doi.org/10.1021/ja070855c\" target=\"_blank\" rel=\"noopener noreferrer\">2007 年原刊 DOI（可能需验证）</a></span></li><li>上海有机所党政办公室，<a href=\"https://sioc.cas.cn/cxwh/whhd/200902/t20090220_1747976.html\" target=\"_blank\" rel=\"noopener noreferrer\">《有机所庆贺陈庆云院士八十华诞》</a>，2009年2月20日。首段列到场嘉宾，末段记学术报告会的主持人与报告人。</li><li>上海有机所陈庆云院士纪念专题，<a href=\"https://sioc.cas.cn/dncqy/sptj/index_2.html\" target=\"_blank\" rel=\"noopener noreferrer\">《生平图集》</a>，图注“1996年与K.Uneyama教授在露台上合影留念”。<a href=\"https://sioc.cas.cn/dncqy/sptj/202303/W020230305370739302318.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">查看馆方照片</a>。</li><li>William H. Gumprecht，<a href=\"https://patents.google.com/patent/US4311863A/en\" target=\"_blank\" rel=\"noopener noreferrer\">美国专利US4311863A</a>，1982年1月19日。首页、摘要及实施例载发明人、受让人和制备方法。</li><li id=\"story-ref-recollections\">陈庆云，<a href=\"https://www.sioc.ac.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">《黄维垣院士90华诞志庆集》“同事眼中的黄先生”栏目署名回忆</a>，2011年，第54—55页，见“1979年初”一段。<span class=\"story-reading\"><a href=\"https://sioc.cas.cn/kxj/ml/hwy/jnc/202308/P020230824356102730823.pdf#page=28\" target=\"_blank\" rel=\"noopener noreferrer\">上海有机所存档第 54–55 页</a></span></li><li id=\"story-ref-meeting\">陈庆云，<a href=\"https://sioc.cas.cn/kxj/ml/cqy/shhd/201702/W020230825637128817177.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">《氟化学的进展——介绍美国第四次冬季氟化学会议》原页</a>，《自然杂志》1979 年第 360 页左栏，上海有机所公开。<span class=\"story-reading\"><a href=\"https://sioc.cas.cn/kxj/ml/cqy/shhd/201702/t20170214_6866345.html\" target=\"_blank\" rel=\"noopener noreferrer\">馆藏页面与扫描件</a></span></li><li id=\"story-ref-novosibirsk-1989\">中国科学院上海有机化学研究所，<a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/shhd/202308/t20230825_6867671.html\" target=\"_blank\" rel=\"noopener noreferrer\">1989年9月30日访问新西伯利亚有机化学研究所的照片</a>。「社会活动」档案页著录来源为学部工作局。</li>\n<li id=\"story-ref-moscow\">陈庆云，<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/tnull_6866369.html\" target=\"_blank\" rel=\"noopener noreferrer\">《难忘的莫斯科岁月》</a>，载《科学的道路》上卷，上海教育出版社，2005年，第436—438页。上海有机所公开原页：<a href=\"https://www.sioc.ac.cn/kxj/ml/cqy/xsff/W020230824538594736781.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">第436页（专业选择与赴苏）</a>、<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538593515026.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">第437页（实验室讨论与署名）</a>、<a href=\"https://sioc.cas.cn/kxj/ml/cqy/xsff/W020230824538594216371.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">第438页（校样、购药与答辩）</a>。</li><li id=\"story-ref-cheburkov\">Yuri Cheburkov，About Ivan Ludvigovich Knunyants, INEOS, and a Little Bit About Myself，Journal of Fluorine Chemistry，2007，128：693—698。关于克鲁扬茨与研究所的延伸阅读。<span class=\"story-reading\"><a href=\"https://hero.epa.gov/reference/13186706/\" target=\"_blank\" rel=\"noopener noreferrer\">美国环保署 HERO 题录与摘要（短题名）</a></span><span class=\"story-reading\"><a href=\"https://doi.org/10.1016/j.jfluchem.2007.04.021\" target=\"_blank\" rel=\"noopener noreferrer\">切布尔科夫原刊 DOI（可能需验证）</a></span></li><li id=\"story-ref-authorship\">陈庆云、甘巴里扬、克鲁扬茨，<a href=\"https://www.mathnet.ru/rus/dan23922\" target=\"_blank\" rel=\"noopener noreferrer\">六氟丙酮衍生物的共轭研究</a>，Доклады АН СССР，1960，133（5）：1113—1116。第1113页载正式发表的作者次序。<span class=\"story-reading\"><a href=\"https://www.mathnet.ru/php/getFT.phtml?jrnid=dan&amp;paperid=23922&amp;what=fullt&amp;option_lang=rus\" target=\"_blank\" rel=\"noopener noreferrer\">俄罗斯数学门户 Math-Net.Ru 原刊全文</a></span></li>\n<li id=\"story-ref-copper\"><strong>两种铜体系</strong>　1989 年陈庆云、吴生文报道碘化亚铜体系（第 705–706 页）。1991 年铜粉体系论文署名陈庆云、杨国英、吴生文（第 291–298 页）。谢奇强、胡金波的综述第 203 页记述发现经过，第 204 页图式 2、3 与 4、5 分列两种体系及各自提出的机理。<span class=\"story-reading\"><a href=\"https://sioc.cas.cn/hjbktz/lwfb/202109/P020210923609239291053.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">2020 年综述全文</a> · <a href=\"https://hero.epa.gov/reference/7860141/\" target=\"_blank\" rel=\"noopener noreferrer\">1991 年原作者摘要</a> · <a href=\"https://pubs.rsc.org/en/content/articlelanding/1989/c3/c39890000705\" target=\"_blank\" rel=\"noopener noreferrer\">1989 年原刊（可能需验证）</a></span></li>\n<li id=\"story-ref-tfda\"><strong>硅酯的制备与应用</strong>　Terjeson 等在 1989 年报道酯的制备（第 187–200 页）。田丰等七人在 2000 年报道环丙烷化应用（第 563–564 页）。2003 年《Organic Syntheses》第 172 页分别列出四位提交者和三位复核者，第 173 页 B 段为成环操作，第 174 页附注 11 说明复核样品含少量残留原料。<span class=\"story-reading\"><a href=\"https://api.crossref.org/works/10.1016/S0022-1139(00)82749-9\" target=\"_blank\" rel=\"noopener noreferrer\">1989 年 Crossref 题录</a> · <a href=\"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=10814377&amp;rettype=abstract&amp;retmode=text\" target=\"_blank\" rel=\"noopener noreferrer\">2000 年摘要</a> · <a href=\"https://www.orgsyn.org/Content/pdfs/procedures/v80p0172.pdf#page=2\" target=\"_blank\" rel=\"noopener noreferrer\">2003 年期刊全文</a></span></li>\n<li id=\"story-ref-surface\"><strong>两篇表面活性剂论文</strong>　2021 年氧化胺论文共九人署名，Dai L H 列首位，郭勇列第二，陈庆云列第五。109793 为文章号。2023 年磺酸盐论文共八人署名，Shanwei Guo 列首位，陈庆云列第六。补充资料第 S1 页标出三位通讯作者 Yong Guo、Meiwei Huang 和 Chao Liu。<span class=\"story-reading\"><a href=\"https://sioc.cas.cn/kxj/ml/cqy/xscj/\" target=\"_blank\" rel=\"noopener noreferrer\">2021 年所方题录</a> · <a href=\"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=37802506&amp;rettype=abstract&amp;retmode=text\" target=\"_blank\" rel=\"noopener noreferrer\">2023 年摘要</a> · <a href=\"https://ndownloader.figshare.com/files/42591374\" target=\"_blank\" rel=\"noopener noreferrer\">2023 年作者补充资料</a></span></li></ol><a href=\"#story-index\">返回故事目录 ↑</a></section>\n"
+    },
+    {
+      "old": "",
+      "new": "import story_reading_publication as story_reading\n"
+    },
+    {
+      "old": "                 (story_center, story_center.V355_ADDITIONS))\n",
+      "new": "                 (story_center, story_center.V355_ADDITIONS),\n                 (story_reading, story_reading.V356_ADDITIONS))\n"
+    }
+  ]
+}

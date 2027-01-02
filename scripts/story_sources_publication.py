@@ -311,6 +311,7 @@ import eight_line_review_publication as eight_line_review
 import eight_line_literature_publication as eight_line_literature
 import branch_schemes_publication as branch_schemes
 import story_center_publication as story_center
+import story_reading_publication as story_reading
 from stories_rebalance_publication import PUBLICATION_PATHS, _file, _identity, _reconstruct, _sha
 
 
@@ -681,7 +682,8 @@ def _previous(root):
                  (eight_line_review, eight_line_review.V352_ADDITIONS),
                  (eight_line_literature, eight_line_literature.V353_ADDITIONS),
                  (branch_schemes, branch_schemes.V354_ADDITIONS),
-                 (story_center, story_center.V355_ADDITIONS))
+                 (story_center, story_center.V355_ADDITIONS),
+                 (story_reading, story_reading.V356_ADDITIONS))
     latest = next((revision for revision, _ in reversed(revisions) if (root/revision.MANIFEST).is_file()), None)
     if latest is None and not (root/MANIFEST).is_file():
         return root, None
