@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="710" viewBox="0 0 1120 710" font-family="'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif">
+  <title>磺酸酯的断键位置</title>
+  <desc>陈庆云等关于含氟磺酸酯断键位置的两个独立实验实例对比图：上栏为 1982 年第 IV 报第 348 页底物 1a 的酯氧右侧 C–O 断键生成 2a；下栏为 1983 年第 X 报据第 1054 页实验段底物 1b 的硫右侧 S–O 断键生成共生产物磺酰氟 2b 与酰氟 3b。</desc>
+
+  <!-- 暖白底色 -->
+  <rect x="0" y="0" width="1120" height="710" fill="#FAF8F3"/>
+
+  <!-- 左上题头与紧凑图例 -->
+  <text x="28" y="45" font-size="26" font-weight="700" fill="#1B4338" font-family="'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif">磺酸酯的断键位置</text>
+
+  <g font-family="'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif">
+    <text x="794" y="44" font-size="19" font-weight="700" fill="#1B7A6E">O</text>
+    <text x="816" y="43" font-size="16" fill="#34544A">链内醚氧</text>
+
+    <text x="906" y="44" font-size="19" font-weight="700" fill="#C05A17">O</text>
+    <text x="928" y="43" font-size="16" fill="#34544A">酯氧</text>
+
+    <line x1="984" y1="37" x2="1012" y2="37" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+    <line x1="1002" y1="27" x2="994" y2="47" stroke="#C62828" stroke-width="2.4" stroke-dasharray="4,2.5" stroke-linecap="round"/>
+    <text x="1022" y="43" font-size="16" font-weight="700" fill="#C62828">断键位置</text>
+  </g>
+
+  <line x1="28" y1="60" x2="1092" y2="60" stroke="#C9DAD3" stroke-width="1.5"/>
+
+  <!-- ==================== 上栏：C–O 断键（1982 年第 IV 报） ==================== -->
+  <g id="panel-top" font-family="'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif">
+    <rect x="28" y="74" width="1064" height="214" rx="8" fill="#FFFFFF" stroke="#C5D8D0" stroke-width="1.5"/>
+    <path d="M 36 74 H 1084 A 8 8 0 0 1 1092 82 V 116 H 28 V 82 A 8 8 0 0 1 36 74 Z" fill="#E8F2EE"/>
+    <line x1="28" y1="116" x2="1092" y2="116" stroke="#CFE0D9" stroke-width="1.2"/>
+    <rect x="42" y="84" width="5" height="22" rx="2.5" fill="#1B4338"/>
+
+    <text x="56" y="102" font-size="21" font-weight="700" fill="#1B4338">酯氧右侧 C–O 断键</text>
+    <text x="1074" y="101" text-anchor="end" font-size="17" fill="#34544A">陈庆云、朱蓉仙等，1982 年第 IV 报第 348 页</text>
+
+    <!-- 底物 1a：ICF2CF2–O–CF2CF2–S(=O)2–O–CH2CF2CF2H -->
+    <g id="substrate-1a">
+      <!-- 链左端 ICF2CF2 -->
+      <text x="184" y="200" text-anchor="end" font-size="22" fill="#1B2824">ICF<tspan font-size="16" dy="5">2</tspan><tspan dy="-5">CF</tspan><tspan font-size="16" dy="5">2</tspan></text>
+      <line x1="189" y1="192" x2="205" y2="192" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- 链内醚氧 -->
+      <text x="218" y="200" text-anchor="middle" font-size="22" font-weight="700" fill="#1B7A6E">O</text>
+      <line x1="231" y1="192" x2="247" y2="192" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- 中段 CF2CF2 -->
+      <text x="292" y="200" text-anchor="middle" font-size="22" fill="#1B2824">CF<tspan font-size="16" dy="5">2</tspan><tspan dy="-5">CF</tspan><tspan font-size="16" dy="5">2</tspan></text>
+      <line x1="336" y1="192" x2="352" y2="192" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- 磺酰基 S(=O)2 -->
+      <text x="364" y="200" text-anchor="middle" font-size="22" font-weight="700" fill="#1B2824">S</text>
+      <!-- 上 =O -->
+      <line x1="361" y1="163" x2="361" y2="179" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="367" y1="163" x2="367" y2="179" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <text x="364" y="158" text-anchor="middle" font-size="22" fill="#1B2824">O</text>
+      <!-- 下 =O -->
+      <line x1="361" y1="205" x2="361" y2="221" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="367" y1="205" x2="367" y2="221" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <text x="364" y="242" text-anchor="middle" font-size="22" fill="#1B2824">O</text>
+
+      <!-- 酯氧左侧 S–O 键（保持完整） -->
+      <line x1="376" y1="192" x2="409" y2="192" stroke="#1B2824" stroke-width="2.1" stroke-linecap="round"/>
+
+      <!-- 酯氧（赭色） -->
+      <text x="422" y="200" text-anchor="middle" font-size="22" font-weight="700" fill="#C05A17">O</text>
+
+      <!-- 酯氧右侧 O–CH2 键（C–O 断裂） -->
+      <line x1="435" y1="192" x2="477" y2="192" stroke="#1B2824" stroke-width="2.1" stroke-linecap="round"/>
+      <!-- 红色断键标记 -->
+      <line x1="462" y1="168" x2="450" y2="216" stroke="#C62828" stroke-width="2.8" stroke-dasharray="6,3.5" stroke-linecap="round"/>
+      <text x="456" y="158" text-anchor="middle" font-size="17" font-weight="700" fill="#C62828">C–O 断裂</text>
+
+      <!-- 链右端 CH2CF2CF2H -->
+      <text x="483" y="200" text-anchor="start" font-size="22" fill="#1B2824">CH<tspan font-size="16" dy="5">2</tspan><tspan dy="-5">CF</tspan><tspan font-size="16" dy="5">2</tspan><tspan dy="-5">CF</tspan><tspan font-size="16" dy="5">2</tspan><tspan dy="-5">H</tspan></text>
+
+      <!-- 底物编号 1a -->
+      <text x="292" y="270" text-anchor="middle" font-size="19" font-weight="700" fill="#1B4338">1a</text>
+    </g>
+
+    <!-- 反应箭头与条件 -->
+    <g id="arrow-top">
+      <line x1="650" y1="192" x2="828" y2="192" stroke="#1B4338" stroke-width="2.2" stroke-linecap="round"/>
+      <polygon points="826,186 841,192 826,198" fill="#1B4338"/>
+      <text x="742" y="177" text-anchor="middle" font-size="17" fill="#1B2824">KI，二乙二醇</text>
+      <text x="742" y="218" text-anchor="middle" font-size="17" fill="#1B2824">70 °C，12.5 h</text>
+    </g>
+
+    <!-- 有机产物 2a -->
+    <g id="product-2a">
+      <text x="958" y="200" text-anchor="middle" font-size="22" fill="#1B2824">HCF<tspan font-size="16" dy="5">2</tspan><tspan dy="-5">CF</tspan><tspan font-size="16" dy="5">2</tspan><tspan dy="-5">CH</tspan><tspan font-size="16" dy="5">2</tspan><tspan dy="-5">I</tspan></text>
+      <text x="958" y="242" text-anchor="middle" font-size="18" fill="#1B4338"><tspan font-weight="700">2a</tspan>（23.5 g，97%）</text>
+    </g>
+  </g>
+
+  <!-- ==================== 下栏：S–O 断键（1983 年第 X 报） ==================== -->
+  <g id="panel-bottom" font-family="'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif">
+    <rect x="28" y="300" width="1064" height="354" rx="8" fill="#FFFFFF" stroke="#C5D8D0" stroke-width="1.5"/>
+    <path d="M 36 300 H 1084 A 8 8 0 0 1 1092 308 V 342 H 28 V 308 A 8 8 0 0 1 36 300 Z" fill="#E8F2EE"/>
+    <line x1="28" y1="342" x2="1092" y2="342" stroke="#CFE0D9" stroke-width="1.2"/>
+    <rect x="42" y="310" width="5" height="22" rx="2.5" fill="#1B4338"/>
+
+    <text x="56" y="328" font-size="21" font-weight="700" fill="#1B4338">硫右侧 S–O 断键</text>
+    <text x="1074" y="327" text-anchor="end" font-size="17" fill="#34544A">陈庆云、朱士正，1983 年第 X 报（据第 1054 页实验段）</text>
+
+    <!-- 底物 1b：ClCF2CF2–O–CF2CF2–S(=O)2–O–CF2CF2–O–CF2CF2Cl -->
+    <g id="substrate-1b">
+      <!-- 链左端 ClCF2CF2 -->
+      <text x="174" y="414" text-anchor="end" font-size="22" fill="#1B2824">ClCF<tspan font-size="16" dy="5">2</tspan><tspan dy="-5">CF</tspan><tspan font-size="16" dy="5">2</tspan></text>
+      <line x1="179" y1="406" x2="195" y2="406" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- 左侧链内醚氧 -->
+      <text x="208" y="414" text-anchor="middle" font-size="22" font-weight="700" fill="#1B7A6E">O</text>
+      <line x1="221" y1="406" x2="237" y2="406" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- 左侧中段 CF2CF2 -->
+      <text x="282" y="414" text-anchor="middle" font-size="22" fill="#1B2824">CF<tspan font-size="16" dy="5">2</tspan><tspan dy="-5">CF</tspan><tspan font-size="16" dy="5">2</tspan></text>
+      <line x1="326" y1="406" x2="342" y2="406" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- 磺酰基 S(=O)2 -->
+      <text x="354" y="414" text-anchor="middle" font-size="22" font-weight="700" fill="#1B2824">S</text>
+      <!-- 上 =O -->
+      <line x1="351" y1="377" x2="351" y2="393" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="357" y1="377" x2="357" y2="393" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <text x="354" y="372" text-anchor="middle" font-size="22" fill="#1B2824">O</text>
+      <!-- 下 =O -->
+      <line x1="351" y1="419" x2="351" y2="435" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="357" y1="419" x2="357" y2="435" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <text x="354" y="456" text-anchor="middle" font-size="22" fill="#1B2824">O</text>
+
+      <!-- 硫右侧紧邻 S–O 键（红色断键） -->
+      <line x1="366" y1="406" x2="409" y2="406" stroke="#1B2824" stroke-width="2.1" stroke-linecap="round"/>
+      <!-- 红色断键标记 -->
+      <line x1="393" y1="382" x2="381" y2="430" stroke="#C62828" stroke-width="2.8" stroke-dasharray="6,3.5" stroke-linecap="round"/>
+      <text x="392" y="372" text-anchor="start" font-size="17" font-weight="700" fill="#C62828">S–O 断裂</text>
+
+      <!-- 酯氧（赭色，与上栏酯氧纵向对齐） -->
+      <text x="422" y="414" text-anchor="middle" font-size="22" font-weight="700" fill="#C05A17">O</text>
+
+      <!-- 酯氧右侧 C–O 键（保持完整） -->
+      <line x1="435" y1="406" x2="468" y2="406" stroke="#1B2824" stroke-width="2.1" stroke-linecap="round"/>
+
+      <!-- 右侧中段 CF2CF2 -->
+      <text x="516" y="414" text-anchor="middle" font-size="22" fill="#1B2824">CF<tspan font-size="16" dy="5">2</tspan><tspan dy="-5">CF</tspan><tspan font-size="16" dy="5">2</tspan></text>
+      <line x1="564" y1="406" x2="580" y2="406" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- 右侧链内醚氧 -->
+      <text x="593" y="414" text-anchor="middle" font-size="22" font-weight="700" fill="#1B7A6E">O</text>
+      <line x1="606" y1="406" x2="622" y2="406" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- 链右端 CF2CF2Cl -->
+      <text x="628" y="414" text-anchor="start" font-size="22" fill="#1B2824">CF<tspan font-size="16" dy="5">2</tspan><tspan dy="-5">CF</tspan><tspan font-size="16" dy="5">2</tspan><tspan dy="-5">Cl</tspan></text>
+
+      <!-- 底物编号 1b -->
+      <text x="282" y="456" text-anchor="middle" font-size="19" font-weight="700" fill="#1B4338">1b</text>
+    </g>
+
+    <!-- 文献提示框（表 1 与实验段差异） -->
+    <g id="note-table1">
+      <rect x="792" y="366" width="276" height="74" rx="6" fill="#FBF3E8" stroke="#DDB384" stroke-width="1.2"/>
+      <rect x="792" y="366" width="5" height="74" rx="2" fill="#C05A17"/>
+      <text x="812" y="396" font-size="16.5" font-weight="700" fill="#8C4310">表 1 与实验段记载有异</text>
+      <text x="812" y="423" font-size="16" fill="#5E4530">本栏据第 1054 页实验段</text>
+    </g>
+
+    <!-- 向下反应箭头与两阶段低温条件 -->
+    <g id="arrow-bottom">
+      <line x1="422" y1="444" x2="422" y2="508" stroke="#1B4338" stroke-width="2.2" stroke-linecap="round"/>
+      <polygon points="416,506 422,520 428,506" fill="#1B4338"/>
+      <text x="446" y="476" font-size="17" fill="#1B2824">无水 KF，二乙二醇二甲醚</text>
+      <text x="446" y="502" font-size="17" fill="#1B2824">先 −70 °C，2 h；后 −60 ± 5 °C，3.5 h</text>
+    </g>
+
+    <!-- 产物 2b（磺酰氟）：ClCF2CF2–O–CF2CF2–S(=O)2F -->
+    <g id="product-2b">
+      <text x="174" y="584" text-anchor="end" font-size="21" fill="#1B2824">ClCF<tspan font-size="16" dy="5">2</tspan><tspan dy="-5">CF</tspan><tspan font-size="16" dy="5">2</tspan></text>
+      <line x1="179" y1="576" x2="195" y2="576" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <text x="208" y="584" text-anchor="middle" font-size="21" font-weight="700" fill="#1B7A6E">O</text>
+      <line x1="221" y1="576" x2="237" y2="576" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <text x="282" y="584" text-anchor="middle" font-size="21" fill="#1B2824">CF<tspan font-size="16" dy="5">2</tspan><tspan dy="-5">CF</tspan><tspan font-size="16" dy="5">2</tspan></text>
+      <line x1="326" y1="576" x2="342" y2="576" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <text x="354" y="584" text-anchor="middle" font-size="21" font-weight="700" fill="#1B2824">S</text>
+      <!-- 上 =O -->
+      <line x1="351" y1="549" x2="351" y2="564" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="357" y1="549" x2="357" y2="564" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <text x="354" y="544" text-anchor="middle" font-size="21" fill="#1B2824">O</text>
+      <!-- 下 =O -->
+      <line x1="351" y1="589" x2="351" y2="604" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="357" y1="589" x2="357" y2="604" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <text x="354" y="624" text-anchor="middle" font-size="21" fill="#1B2824">O</text>
+
+      <!-- S–F -->
+      <line x1="365" y1="576" x2="386" y2="576" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+      <text x="397" y="584" text-anchor="middle" font-size="21" fill="#1B2824">F</text>
+
+      <text x="208" y="636" text-anchor="middle" font-size="18" fill="#1B4338">磺酰氟 <tspan font-weight="700">2b</tspan>（5.4 g，93%）</text>
+    </g>
+
+    <!-- 加号 -->
+    <text x="434" y="584" text-anchor="middle" font-size="24" font-weight="700" fill="#34544A">+</text>
+
+    <!-- 产物 3b（酰氟）：ClCF2CF2–O–CF2–C(=O)F -->
+    <g id="product-3b">
+      <text x="464" y="584" text-anchor="start" font-size="21" fill="#1B2824">ClCF<tspan font-size="16" dy="5">2</tspan><tspan dy="-5">CF</tspan><tspan font-size="16" dy="5">2</tspan></text>
+      <line x1="566" y1="576" x2="582" y2="576" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <text x="595" y="584" text-anchor="middle" font-size="21" font-weight="700" fill="#1B7A6E">O</text>
+      <line x1="608" y1="576" x2="624" y2="576" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <text x="650" y="584" text-anchor="middle" font-size="21" fill="#1B2824">CF<tspan font-size="16" dy="5">2</tspan></text>
+      <line x1="677" y1="576" x2="693" y2="576" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+
+      <text x="706" y="584" text-anchor="middle" font-size="21" font-weight="700" fill="#1B2824">C</text>
+      <!-- 上 =O -->
+      <line x1="703" y1="549" x2="703" y2="564" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <line x1="709" y1="549" x2="709" y2="564" stroke="#1B2824" stroke-width="1.9" stroke-linecap="round"/>
+      <text x="706" y="544" text-anchor="middle" font-size="21" fill="#1B2824">O</text>
+
+      <!-- C–F -->
+      <line x1="718" y1="576" x2="738" y2="576" stroke="#1B2824" stroke-width="2" stroke-linecap="round"/>
+      <text x="749" y="584" text-anchor="middle" font-size="21" fill="#1B2824">F</text>
+
+      <text x="610" y="636" text-anchor="middle" font-size="18" fill="#1B4338">酰氟 <tspan font-weight="700">3b</tspan>（3.8 g，90%）</text>
+    </g>
+
+    <!-- 共生产物收率说明框 -->
+    <g id="note-coproducts">
+      <rect x="798" y="546" width="270" height="74" rx="6" fill="#EEF6F3" stroke="#ADCAC0" stroke-width="1.2"/>
+      <rect x="798" y="546" width="5" height="74" rx="2" fill="#1B4338"/>
+      <text x="818" y="576" font-size="16.5" font-weight="700" fill="#1B4338">同一路径共生产物</text>
+      <text x="818" y="603" font-size="16.5" font-weight="700" fill="#8C4310">2b 与 3b 收率不能相加</text>
+    </g>
+  </g>
+
+  <!-- 底部对照提示 -->
+  <g id="footer-note" font-family="'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif">
+    <rect x="28" y="664" width="1064" height="34" rx="5" fill="#F2F6F4" stroke="#D3E2DC" stroke-width="1"/>
+    <text x="44" y="687" font-size="16" fill="#2F4A41"><tspan font-weight="700" fill="#1B4338">对照提示：</tspan>两例亲核试剂、溶剂与反应温度均不相同，勿将底物结构视为断键位置的唯一变量。</text>
+  </g>
+</svg>

@@ -1,0 +1,82 @@
+.branch-crumb, .branch-index, .branch-sources, .branch-head, .branch-tools {
+  display:flex; flex-wrap:wrap; align-items:center; gap:.35rem 1rem;
+}
+header .branch-crumb, header .branch-index {
+  font-size:.93rem; line-height:1.6; margin:.8rem 0; color:inherit;
+}
+header .branch-crumb a, header .branch-index a { color:inherit; text-underline-offset:.23em }
+header .branch-crumb span { opacity:.6 }
+header .branch-index { gap:.5rem; margin:1.2rem 0 }
+header .branch-index a {
+  border:1px solid currentColor; border-radius:.5rem; padding:.45rem .85rem;
+  text-decoration:none;
+}
+header .branch-index a:hover, header .branch-index a:focus-visible { text-decoration:underline }
+figure.branch-figure {
+  min-width:0; max-width:100%; overflow:hidden; margin:1.6rem 0 2rem;
+  border:1px solid #c0d8cf; border-radius:14px; background:#fff; color:#183e37;
+}
+.branch-figure:target { outline:2px solid #247869; outline-offset:3px }
+.branch-head { justify-content:space-between; padding:.7rem 1rem; background:#eef6f1 }
+.branch-head strong { color:#16483e; font-size:1rem; line-height:1.65 }
+.branch-head a.branch-zoom, .branch-tools button {
+  font:inherit; font-weight:600; font-size:.94rem; cursor:pointer;
+  color:#fff; background:#14685b; border:none; border-radius:.5rem; padding:.45rem .9rem;
+  text-decoration:none; line-height:1.45; min-height:44px; display:inline-flex;
+  align-items:center; justify-content:center; min-width:44px;
+}
+.branch-head a.branch-zoom:hover, .branch-tools button:hover { background:#10453d }
+.branch-tools button:disabled { opacity:.55; cursor:default }
+.branch-sources { padding:.8rem 1rem; line-height:1.7; font-size:.92rem; border-top:1px solid #dbe6de }
+.branch-sources a, a.branch-return { color:#146357; text-underline-offset:.22em; font-weight:600 }
+a.branch-return { display:inline-block; white-space:nowrap; margin-left:.5rem; font-size:.93rem }
+.branch-scroll {
+  overflow:auto; max-width:100%; min-width:0; overscroll-behavior-x:contain;
+  touch-action:pan-x pan-y pinch-zoom; scrollbar-color:#75a598 #eff5f2;
+}
+.branch-scroll:focus-visible { outline:3px solid #b6681e; outline-offset:-3px }
+.branch-scroll img.branch-art { width:100%; height:auto; max-width:none; min-width:910px; margin:0; display:block; border:0 }
+.branch-hint { font-size:.86rem; color:#4b635f }
+.branch-figure .branch-hint { display:none }
+.branch-dialog {
+  width:97vw; height:95vh; height:95dvh; max-width:none; max-height:none;
+  margin:auto; background:#faf8f3; color:#143c36; border:0; padding:0;
+  border-radius:14px; overflow:hidden; box-shadow:0 8px 48px #122c2970;
+}
+.branch-dialog[open] { display:flex; flex-direction:column }
+.branch-dialog::backdrop { background:#091d1ada }
+html:has(.branch-dialog[open]) { overflow:hidden }
+.branch-tools {
+  padding:.65rem 1rem; background:#e7f2ec; border-bottom:1px solid #c0d8cf;
+  flex-shrink:0; gap:.45rem;
+}
+.branch-tools strong { margin-right:auto; line-height:1.5 }
+.branch-tools output { min-width:3.6em; text-align:center; font-variant-numeric:tabular-nums }
+.branch-dialog .branch-scroll { flex:1; min-height:0; overscroll-behavior:contain }
+.branch-dialog img { display:block; margin:0 auto; height:auto; max-width:none }
+.branch-dialog .branch-hint { padding:.35rem .8rem; text-align:center; background:#fff }
+#a06-deep-reading .cq-display-table th[scope=row] { min-width:7em }
+@media (max-width:1100px) {
+  .branch-figure .branch-hint { display:block; padding:.4rem 1rem; border-bottom:1px solid #dbe6de }
+  #a06-deep-reading .cq-display-table caption::after { content:"　左右滑动查看完整表格"; font-size:.85rem; color:#4b635f; font-weight:400 }
+}
+@media (max-width:680px) {
+  header .branch-crumb { gap:.45rem; font-size:.88rem }
+  .branch-head, .branch-sources { padding:.65rem .8rem; gap:.55rem }
+  .branch-sources span, .branch-tools strong { flex-basis:100% }
+  .branch-tools { padding:.6rem; gap:.3rem; justify-content:space-between }
+  .branch-tools button { padding:.4rem .55rem }
+  .branch-tools output { font-size:.9rem; min-width:3em }
+  .branch-dialog { height:98vh; height:98dvh }
+}
+@media (max-height:480px) {
+  .branch-tools strong, .branch-dialog .branch-hint { display:none }
+  .branch-tools { padding:.3rem; justify-content:center }
+}
+@media print {
+  .branch-head .branch-zoom, .branch-figure .branch-hint, .branch-dialog { display:none }
+  .branch-scroll img.branch-art { min-width:0 }
+  .branch-figure { break-inside:avoid }
+}
+header .branch-crumb ~ p { text-wrap:balance }
+.branch-figure + h3 { text-wrap:balance }

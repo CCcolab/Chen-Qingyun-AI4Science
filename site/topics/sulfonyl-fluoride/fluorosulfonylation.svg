@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="670" viewBox="0 0 1120 670" font-family="'Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif">
+  <title>两种氟磺酰化反应</title>
+  <desc>两栏独立展示两种氟磺酰化反应：上栏为 2017 年 Liu、Wu 等报道的未活化末端烯烃双官能化，下栏为 2020 年 Liu、Yu 等报道的铜催化芳基重氮盐氟磺酰化，赭色标示新形成键。</desc>
+
+  <!-- 背景 -->
+  <rect x="0" y="0" width="1120" height="670" fill="#FAF8F4"/>
+
+  <!-- 左上题头与极简键色图例 -->
+  <text x="36" y="48" font-size="26" font-weight="700" fill="#1B4332">两种氟磺酰化反应</text>
+  <line x1="944" y1="40" x2="988" y2="40" stroke="#B85D2A" stroke-width="3.4" stroke-linecap="round"/>
+  <text x="998" y="46" font-size="16" font-weight="600" fill="#B85D2A">新形成键</text>
+  <line x1="36" y1="64" x2="132" y2="64" stroke="#B85D2A" stroke-width="2.6"/>
+  <line x1="132" y1="64" x2="1084" y2="64" stroke="#C5DBD1" stroke-width="1.2"/>
+
+  <!-- 上栏：2017 年 Liu、Wu 等 -->
+  <g id="panel-2017">
+    <rect x="36" y="82" width="1048" height="256" rx="10" fill="#FDFCF9" stroke="#C5DBD1" stroke-width="1.5"/>
+    <path d="M 46,82 H 1074 Q 1084,82 1084,92 V 128 H 36 V 92 Q 36,82 46,82 Z" fill="#E6F2EC"/>
+    <line x1="36" y1="128" x2="1084" y2="128" stroke="#C5DBD1" stroke-width="1"/>
+    <text x="56" y="112" font-size="21" font-weight="700" fill="#1B4332">2017 年 Liu、Wu 等 · 未活化末端烯烃双官能化</text>
+
+    <!-- 反应物：R-CH=CH2 -->
+    <g fill="#1D2D27" stroke="#1D2D27" stroke-linecap="round">
+      <text x="152" y="196.5" font-size="24" font-weight="600" text-anchor="end" stroke="none">R</text>
+      <line x1="158" y1="188" x2="196" y2="188" stroke-width="2.4"/>
+      <text x="220" y="196.5" font-size="24" font-weight="600" text-anchor="middle" stroke="none">CH</text>
+      <line x1="244" y1="184.5" x2="286" y2="184.5" stroke-width="2.4"/>
+      <line x1="244" y1="191.5" x2="286" y2="191.5" stroke-width="2.4"/>
+      <text x="292" y="196.5" font-size="24" font-weight="600" text-anchor="start" stroke="none">CH<tspan dy="5" font-size="17">2</tspan></text>
+    </g>
+
+    <!-- 反应箭头与试剂 -->
+    <g>
+      <line x1="372" y1="188" x2="620" y2="188" stroke="#1B4332" stroke-width="2.4" stroke-linecap="round"/>
+      <polygon points="630,188 614,181 618,188 614,195" fill="#1B4332"/>
+      <text x="499" y="170" font-size="22" font-weight="600" text-anchor="middle" fill="#1B4332">Ag(O<tspan dy="5" font-size="16">2</tspan><tspan dy="-5">CCF</tspan><tspan dy="5" font-size="16">2</tspan><tspan dy="-5">SO</tspan><tspan dy="5" font-size="16">2</tspan><tspan dy="-5">F)</tspan></text>
+      <text x="499" y="218" font-size="21" font-weight="600" text-anchor="middle" fill="#1B4332">NFSI</text>
+    </g>
+
+    <!-- 产物：R-CH(SO2F)-CH2-CF3 -->
+    <g fill="#1D2D27" stroke="#1D2D27" stroke-linecap="round">
+      <text x="692" y="196.5" font-size="24" font-weight="600" text-anchor="end" stroke="none">R</text>
+      <line x1="698" y1="188" x2="736" y2="188" stroke-width="2.4"/>
+      <text x="743" y="196.5" font-size="24" font-weight="600" text-anchor="start" stroke="none">CH</text>
+      <!-- 新 C-S 键（垂直经 S 接于内侧 CH） -->
+      <line x1="752" y1="204" x2="752" y2="242" stroke="#B85D2A" stroke-width="3.2"/>
+      <text x="739" y="229" font-size="16" font-weight="600" text-anchor="end" fill="#B85D2A" stroke="none">新 C–S</text>
+      <text x="744" y="268" font-size="24" font-weight="600" text-anchor="start" stroke="none">SO<tspan dy="5" font-size="17">2</tspan><tspan dy="-5">F</tspan></text>
+      <!-- 原碳链单键 CH-CH2 -->
+      <line x1="785" y1="188" x2="827" y2="188" stroke-width="2.4"/>
+      <text x="834" y="196.5" font-size="24" font-weight="600" text-anchor="start" stroke="none">CH<tspan dy="5" font-size="17">2</tspan></text>
+      <!-- 新 C-C 键（原末端 CH2 接 CF3） -->
+      <line x1="886" y1="188" x2="936" y2="188" stroke="#B85D2A" stroke-width="3.2"/>
+      <text x="911" y="174" font-size="16" font-weight="600" text-anchor="middle" fill="#B85D2A" stroke="none">新 C–C</text>
+      <text x="943" y="196.5" font-size="24" font-weight="600" text-anchor="start" stroke="none">CF<tspan dy="5" font-size="17">3</tspan></text>
+    </g>
+
+    <!-- 上栏底部说明 -->
+    <path d="M 36,294 H 1084 V 328 Q 1084,338 1074,338 H 46 Q 36,338 36,328 Z" fill="#F2F8F5"/>
+    <line x1="36" y1="294" x2="1084" y2="294" stroke="#DCECE5" stroke-width="1"/>
+    <text x="56" y="322" font-size="17" fill="#334E44">试剂：Ag(O₂CCF₂SO₂F) 搭配 NFSI；产物中 CF₃ 与 SO₂ 片段来自银盐。</text>
+  </g>
+
+  <!-- 下栏：2020 年 Liu、Yu 等 -->
+  <g id="panel-2020">
+    <rect x="36" y="358" width="1048" height="290" rx="10" fill="#FDFCF9" stroke="#C5DBD1" stroke-width="1.5"/>
+    <path d="M 46,358 H 1074 Q 1084,358 1084,368 V 404 H 36 V 368 Q 36,358 46,358 Z" fill="#E6F2EC"/>
+    <line x1="36" y1="404" x2="1084" y2="404" stroke="#C5DBD1" stroke-width="1"/>
+    <text x="56" y="388" font-size="21" font-weight="700" fill="#1B4332">2020 年 Liu、Yu 等 · 铜催化芳基重氮盐氟磺酰化</text>
+
+    <!-- 反应物：p-Br-C6H4-N2+ BF4- -->
+    <g fill="#1D2D27" stroke="#1D2D27" stroke-linecap="round" stroke-linejoin="round">
+      <text x="135" y="498.5" font-size="24" font-weight="600" text-anchor="end" stroke="none">Br</text>
+      <line x1="141" y1="490" x2="171" y2="490" stroke-width="2.4"/>
+      <!-- 苯环（含交替双键） -->
+      <polygon points="243,490 225,521.2 189,521.2 171,490 189,458.8 225,458.8" fill="none" stroke-width="2.4"/>
+      <line x1="192.6" y1="465" x2="221.4" y2="465" stroke-width="2.2"/>
+      <line x1="235.8" y1="490" x2="221.4" y2="515" stroke-width="2.2"/>
+      <line x1="192.6" y1="515" x2="178.2" y2="490" stroke-width="2.2"/>
+      <!-- 芳基 C-N 键与重氮四氟硼酸盐（正负离子间留空） -->
+      <line x1="243" y1="490" x2="275" y2="490" stroke-width="2.4"/>
+      <text x="281" y="498.5" font-size="24" font-weight="600" text-anchor="start" stroke="none">N<tspan dy="5" font-size="17">2</tspan><tspan dy="-13" font-size="17">+</tspan><tspan dy="8" dx="8"> BF</tspan><tspan dy="5" font-size="17">4</tspan><tspan dy="-13" font-size="17">−</tspan></text>
+    </g>
+
+    <!-- 反应箭头与条件 -->
+    <g>
+      <line x1="418" y1="490" x2="658" y2="490" stroke="#1B4332" stroke-width="2.4" stroke-linecap="round"/>
+      <polygon points="668,490 652,483 656,490 652,497" fill="#1B4332"/>
+      <text x="541" y="472" font-size="21" font-weight="600" text-anchor="middle" fill="#1B4332">CuCl<tspan dy="5" font-size="16">2</tspan><tspan dy="-5">（20 mol%）</tspan></text>
+      <text x="541" y="520" font-size="21" font-weight="600" text-anchor="middle" fill="#1B4332">DABSO、KHF<tspan dy="5" font-size="16">2</tspan></text>
+    </g>
+
+    <!-- 产物：p-Br-C6H4-SO2F (2p) -->
+    <g fill="#1D2D27" stroke="#1D2D27" stroke-linecap="round" stroke-linejoin="round">
+      <text x="747" y="498.5" font-size="24" font-weight="600" text-anchor="end" stroke="none">Br</text>
+      <line x1="753" y1="490" x2="783" y2="490" stroke-width="2.4"/>
+      <!-- 苯环（含交替双键） -->
+      <polygon points="855,490 837,521.2 801,521.2 783,490 801,458.8 837,458.8" fill="none" stroke-width="2.4"/>
+      <line x1="804.6" y1="465" x2="833.4" y2="465" stroke-width="2.2"/>
+      <line x1="847.8" y1="490" x2="833.4" y2="515" stroke-width="2.2"/>
+      <line x1="804.6" y1="515" x2="790.2" y2="490" stroke-width="2.2"/>
+      <!-- 新芳基 C-S 键 -->
+      <line x1="855" y1="490" x2="907" y2="490" stroke="#B85D2A" stroke-width="3.2"/>
+      <text x="881" y="476" font-size="16" font-weight="600" text-anchor="middle" fill="#B85D2A" stroke="none">C–S</text>
+      <!-- 磺酰基 S(=O)2 -->
+      <text x="921" y="498.5" font-size="24" font-weight="600" text-anchor="middle" stroke="none">S</text>
+      <line x1="917.5" y1="448" x2="917.5" y2="474" stroke-width="2.2"/>
+      <line x1="924.5" y1="448" x2="924.5" y2="474" stroke-width="2.2"/>
+      <text x="921" y="442" font-size="23" font-weight="600" text-anchor="middle" stroke="none">O</text>
+      <line x1="917.5" y1="505" x2="917.5" y2="531" stroke-width="2.2"/>
+      <line x1="924.5" y1="505" x2="924.5" y2="531" stroke-width="2.2"/>
+      <text x="921" y="553" font-size="23" font-weight="600" text-anchor="middle" stroke="none">O</text>
+      <!-- 新 S-F 键 -->
+      <line x1="935" y1="490" x2="987" y2="490" stroke="#B85D2A" stroke-width="3.2"/>
+      <text x="961" y="476" font-size="16" font-weight="600" text-anchor="middle" fill="#B85D2A" stroke="none">S–F</text>
+      <text x="994" y="498.5" font-size="24" font-weight="600" text-anchor="start" stroke="none">F</text>
+      <!-- 产物编号与收率 -->
+      <text x="866" y="585" font-size="17" font-weight="600" text-anchor="middle" fill="#1B4332" stroke="none">2p（分离收率 60%）</text>
+    </g>
+
+    <!-- 下栏底部说明 -->
+    <path d="M 36,604 H 1084 V 638 Q 1084,648 1074,648 H 46 Q 36,648 36,638 Z" fill="#F2F8F5"/>
+    <line x1="36" y1="604" x2="1084" y2="604" stroke="#DCECE5" stroke-width="1"/>
+    <text x="56" y="632" font-size="17" fill="#334E44">CuCl₂（20 mol%）催化，DABSO 供 SO₂，KHF₂ 供氟；对位 Br 保留（据第 2283 页图 2）。</text>
+  </g>
+</svg>
